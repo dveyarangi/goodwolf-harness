@@ -1695,7 +1695,10 @@ def _last_lines(text: str | None, keep: int = 3) -> list[str]:
 METHOD_DIRECTORIES = ("docs/", ".agents/")
 METHOD_FILES = (ENTRY_FILE, HOST_STUB, LOCAL_FILE)
 PUSH_CHECKS = ("questions", "sessions", "tickets", "product", "edges", "mechanisms", "inject_rules", "maintain")
-CHECK_LIMIT = 60.0  # seconds a check may run, counted from its start
+# Seconds a check may run, counted from its start. Every check starts at once, and a tree several
+# sessions work in runs several pushes and suites beside them: a check that takes twenty seconds
+# alone was seen past sixty there, so the limit is what ends a hang, never a measure of a check.
+CHECK_LIMIT = 300.0
 COPY_MARK = "gw-push-"
 OUTPUTS_SUFFIX = "-out"  # beside each copy, the files its checks write
 # The tree's names are fitted to a clone 128 deep: on Windows a copy no deeper than that holds every
