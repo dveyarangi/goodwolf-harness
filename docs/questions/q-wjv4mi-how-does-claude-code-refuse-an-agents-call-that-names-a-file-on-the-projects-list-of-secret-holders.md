@@ -23,7 +23,10 @@
    апгрейде тоже надо бы")*: no home yet. Nothing an update runs carries an instruction said
    once to the tree that takes it; what would is the note of
    [q-j2ryiq](q-j2ryiq-how-does-a-recipient-learn-what-a-harness-change-asks-of-it-before-taking-it.md),
-   planned and not begun.
+   taken into work next, after this ticket's live check, with this question as its first note
+   *(the user, 2026-11-28: "Да, следующими", of the two put to them — the notes next, or a line
+   in every update's report)*. Until a note stands, the keeper tells the sessions of the trees it
+   reaches.
 
 ## What a recipient's sessions show, 2026-11-27
 
