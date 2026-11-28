@@ -244,6 +244,9 @@ What holds it: for whole-disk searches, DriftSense's own hook, built after its r
 struck three times — none since. For secrets, nothing yet: core's refusal of a call that names a
 listed file is in work ([q-wjv4mi](../questions/q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
 ticket 01-0120.0010); DriftSense's register holds the secret's entry, struck four times and open.
+After this round, 2026-11-28, core's harness skill tells how a project closes such a file to
+agents: a line in `local.closed.txt`, then an update (`.agents/skills/harness/SKILL.md`, *Files
+closed to agents*, `e4caf407`). Which of DriftSense's files go on it the person says.
 
 **For the person to set:** whether any read of a file that holds secrets is acceptable — a refusal
 at the host, or reading allowed with printing refused; the next round on safety judges against it.
