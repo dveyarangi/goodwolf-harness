@@ -29,9 +29,9 @@ happening. A host's own instruction to its agent never to stash does not speak o
 
 **What bears on it here.**
 
-- This tree lands nothing by merge: every session commits to main itself, and the standing
-  session for the landing is not opened. The proposal has no customer here until a branch is
-  landed on a tree other sessions write in.
+- It is core's work, though this tree lands nothing by merge: the person, 2026-11-29, "бро,
+  серьезно? оно же пользуется нами" and "и это механизм появившийся из наших попыток сделать
+  мультиагентную работу".
 - It moves another session's uncommitted lines. The session mechanism's rule of a commit and the
   maintain mechanism's rule of drift both leave such lines to the session that wrote them.
 - The parent question holds the two beside it: a change to a shared file committed in the turn

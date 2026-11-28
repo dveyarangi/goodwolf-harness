@@ -18,5 +18,7 @@ run. They pull against each other: a commit in the same turn, a commit that wait
 on one tree shared by every standing session, which game-delta's person decided for that tree on
 2026-11-29; [q-3fds32](q-3fds32-how-do-sessions-running-at-once-in-one-tree-keep-from-overwriting-each-others-writes.md), closed on "the harness locks nothing", stood on a worktree per
 session. A third, sent up from game-delta on 2026-11-29: [q-v4b76u](q-v4b76u-does-a-landing-by-fast-forward-carry-other-sessions-uncommitted-lines-over-in-one-step-refused-only.md), a branch landed on the shared
-tree by fast-forward, other sessions' uncommitted lines set aside and put back in one step; this tree lands
-nothing by merge, and the step moves lines S5 and M2 leave to their writer. Nothing decided.
+tree by fast-forward, other sessions' uncommitted lines set aside and put back in one step; the step moves
+lines S5 and M2 leave to their writer. All three are core's work: the person, 2026-11-29, of the third read as
+no concern of this tree's, "бро, серьезно? оно же пользуется нами" and "и это механизм появившийся из наших
+попыток сделать мультиагентную работу". Nothing decided.
