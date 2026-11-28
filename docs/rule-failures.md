@@ -19,6 +19,30 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## What a recipient sent up was weighed by whether core's own tree uses it — 2026-11-28
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-fable-5-2 · 2026-11-28T22:19Z — chat `1981de0e-7693-4931-aeab-4881f9fa0065`, the keeper's session, recording a recipient's proposal as a question; the model is the one the session reported itself running on.
+
+**Rules in play:** none that covers it. The entry file's *The shape's context* asks for a look in
+every tree core reaches, and the local rules give the keeper what the other trees' keepers send up;
+neither says by whose need such a thing is weighed.
+
+**What happened.** A recipient's orchestrator sent up, on its person's word, the way that tree lands a
+branch over other sessions' uncommitted lines. The keeper recorded it as a question and wrote under
+*what bears on it here* that the proposal had no customer in this tree until a branch is landed here by
+merge; the store's session read the same line as another tree's concern. The person overturned both the
+next day, in words given by the store's session and not read at their source: the recipient uses core,
+and the mechanism came out of the shared attempts at work by several agents. The store's session mended
+the line and the question above it on those words, 57f0e171.
+
+**What it is.** A slip no rule covers: what a tree that runs the harness sends up is the harness's own
+need, the trees that run it being whom it is built for, and it was filtered by whether the origin's
+tree would use it.
+
+**Disposition:** registered 2026-11-29; no rule proposed.
+
 ## A backslash was lost on a text's way through a shell into a file — 2026-11-27
 
 **Source, no case yet:**
