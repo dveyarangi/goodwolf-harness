@@ -32,7 +32,11 @@
    once)*. Run by that tree's own harness session, which did not build it, on its person's word
    there; every call of the trial names a decoy of invented values listed beside the real files,
    the keeper's bound on it. Asked of that session 2026-11-28; its report, nothing of the
-   project's in it, is what the sidecar is written from.
+   project's in it, is what the sidecar is written from. **On the decoy alone** *(the user, the
+   same day: "Да, на подставном")*: that tree's real files stand in repositories beside it,
+   which a line cannot name as built
+   ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md));
+   they stay open until it can.
 
 ## What a recipient's sessions show, 2026-11-27
 
