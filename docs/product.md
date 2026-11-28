@@ -12,7 +12,9 @@ it: a memory of its own, its instructions reaching their occasions, and its amen
 means as the harness amends itself. It is modular: a core of memory and self-improvement, and the
 method for the work at hand installed on it. Software development is the first such method, and
 the one the product is tested by *(the user, 2026-10-25)*: this tree develops the harness with the
-harness, and every project that takes it is a trial.
+harness, and every project that takes it is a trial. What such a project sends up is the product's
+own feedback, weighed as this tree's work whether or not this tree uses what it touches
+*(the user, 2026-11-29: «это наш фидбэк по сути»)*.
 
 The leading product document. The project's goals and its front page are derived from it, and a
 piece of work earns its place by the pain it relieves. It was found, not designed: at the
