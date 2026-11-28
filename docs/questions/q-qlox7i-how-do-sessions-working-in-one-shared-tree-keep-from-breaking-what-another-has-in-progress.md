@@ -21,4 +21,7 @@ session. A third, sent up from game-delta on 2026-11-29: [q-v4b76u](q-v4b76u-doe
 tree by fast-forward, other sessions' uncommitted lines set aside and put back in one step; the step moves
 lines S5 and M2 leave to their writer. All three are core's work: the person, 2026-11-29, of the third read as
 no concern of this tree's, "бро, серьезно? оно же пользуется нами" and "и это механизм появившийся из наших
-попыток сделать мультиагентную работу". Nothing decided.
+попыток сделать мультиагентную работу". A fourth, sent up from game-delta on 2026-11-29: [q-hl5hs3](q-hl5hs3-how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote.md),
+a commit refused where it adds or removes a line none of its session's calls did; the three above each speak
+of another session's lines, and this gate is the only thing that knows which those are. Core holds S5 and
+`pre_commit.sh` alone: a commit's paths, never whose lines are whose. Nothing decided.
