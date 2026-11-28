@@ -1,7 +1,7 @@
 # q-r32l6o How do sessions that share one tree keep to one test run at a time, a commit of the code under test waiting on the run?
 
 - **record of** what it intends to become
-- **part of** q-zxnc6y
+- **part of** q-qlox7i
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-29: a recipient's lock, sent up as its person asked; nothing decided - it meets q-zx7kjv and the closed answer that the harness locks nothing
