@@ -3,9 +3,10 @@ name: harness
 description: >-
   Use when asked to install the harness into a project, to update a tree that already holds it,
   or to confirm a copy is intact; to change one of the tree's settings, or to say how the
-  harness is set up in this tree; in a freshly installed tree, which has core and none of the
-  project's own answers yet; and in a tree that already has a method of its own, to read it and
-  report what the harness would change there before anything is written.
+  harness is set up in this tree; to close a file that holds secrets to agents, or to open one
+  again; in a freshly installed tree, which has core and none of the project's own answers yet;
+  and in a tree that already has a method of its own, to read it and report what the harness
+  would change there before anything is written.
 ---
 
 Mechanism: harness
@@ -79,6 +80,22 @@ setting's `set by` is a rung below the dial, change it by one call, `inject_rule
 installer and reports what the tree now carries, which is what the person hears. Where it is the
 person's, write nothing and name the row to change. Asked how the harness is set up here, show
 the same table.
+
+## Files closed to agents
+
+A project that still keeps secrets in files lists them in `local.closed.txt`, beside the entry
+file: one file a line, its path from the tree's root. Where the list stands, a host that can
+refuses an agent's call that names a listed file, and the agent reads why; a tree with no list
+pays nothing.
+
+Asked to close a file, add its line and run the update at the ref the tree announces,
+`harness.py . --update --at <ref>`: the list refuses nothing until an update has wired it, and a
+session's start says so while it has not. Then show the person the report's note of what the
+refusal does not hold. Never read a file to decide whether it belongs on the list: the person
+says it does.
+
+Asked to open one, the person removes its line and, in the host's settings, the rule the report
+names: an update takes no rule out.
 
 ## Refusals, and what to do
 
@@ -179,7 +196,9 @@ its rules are in your context: read it now — from here they govern this sessio
 every next one.
 
 Take from the person what the install needs, as `What the person hears` says: each ladder's dial,
-their way of working with git, and the links the platform refused, run by them.
+their way of working with git, the files that still hold secrets, and the links the platform
+refused, run by them. A file they name is a line of `local.closed.txt`, as *Files closed to
+agents* says; never open one to see.
 
 With the answers, write `local.rules.md` beside the entry file, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
 project's facts, its dials, its way of working with git, and its verification set — its typechecker,
@@ -216,8 +235,9 @@ for ✋; their way of working with git, asked as where finished work goes, numbe
 terms<straw-dog question="q-2djjb2"> — *1. straight into the shared repository, always
 current on any machine; 2. the agent prepares it, they look and let it in; 3. it stays on this
 computer*</straw-dog>, never as a setting's name, a remote named where there is none yet, the
-origin's own answers offered as no default; the links the platform refused, as the commands to run
-and where.
+origin's own answers offered as no default; whether any file of the project still holds passwords
+or keys, asked for its name alone; the links the platform refused, as the commands to run and
+where.
 
 Once it closes, that it is ready, and the first question the work asks.
 
