@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-28: built through stage 4 of docs/rfc/01-0120.0010, the harness skill lines landed with the question at a first install - decision 2. Not done: the same question at an upgrade, which waits on q-j2ryiq; stage 5, the refusal seen live in a tree with a list
+- **lean** 2026-11-28: built through stage 4 of docs/rfc/01-0120.0010, the harness skill lines landed with the question at a first install - decision 2. Stage 5, the refusal seen live: asked of the harness session of DriftSense on the person's word - decision 3; its report awaited. The same question at an upgrade waits on q-j2ryiq
 - **opened** 2026-11-26T22:00:50Z
 - **struck** 2, last 2026-11-28T20:11Z
 
@@ -27,6 +27,12 @@
    *(the user, 2026-11-28: "Да, следующими", of the two put to them — the notes next, or a line
    in every update's report)*. Until a note stands, the keeper tells the sessions of the trees it
    reaches.
+3. **The refusal is first seen live in DriftSense** *(the user, 2026-11-28: "давай сразу в
+   ДрифтСенс", of the two put to them — a scratch folder of invented secrets, or that tree at
+   once)*. Run by that tree's own harness session, which did not build it, on its person's word
+   there; every call of the trial names a decoy of invented values listed beside the real files,
+   the keeper's bound on it. Asked of that session 2026-11-28; its report, nothing of the
+   project's in it, is what the sidecar is written from.
 
 ## What a recipient's sessions show, 2026-11-27
 
