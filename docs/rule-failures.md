@@ -41,7 +41,11 @@ the line and the question above it on those words, 57f0e171.
 need, the trees that run it being whom it is built for, and it was filtered by whether the origin's
 tree would use it.
 
-**Disposition:** registered 2026-11-29; no rule proposed.
+**Proposed amendment**, on the person's further word of 2026-11-29, given by the store's session and
+not read at its source — «это наш фидбэк по сути. продукт тоже должен это понимать / и хранитель»: the
+keeper's line in the local rules names what the other trees' keepers send up as core's own feedback.
+
+**Disposition:** open — the amendment waits on the person.
 
 ## A backslash was lost on a text's way through a shell into a file — 2026-11-27
 
