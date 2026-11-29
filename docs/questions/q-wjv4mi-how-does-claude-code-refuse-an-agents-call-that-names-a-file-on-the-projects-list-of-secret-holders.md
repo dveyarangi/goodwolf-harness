@@ -35,8 +35,9 @@
    project's in it, is what the sidecar is written from. **On the decoy alone** *(the user, the
    same day: "Да, на подставном")*: that tree's real files stand in repositories beside it,
    which a line cannot name as built
-   ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md));
-   they stay open until it can.
+   ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)).
+   That tree closes them by its own means *(the user, 2026-11-29: «вот пусть сам себе и
+   закроет»)*; whether a line can name such a file is not decided.
 
 ## What a recipient's sessions show, 2026-11-27
 

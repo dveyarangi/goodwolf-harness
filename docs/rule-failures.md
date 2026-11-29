@@ -181,9 +181,10 @@ where they were asked; the whole read by nearly every reader.
 
 **Proposed amendment**, with the closing's text and the stop's form that q-mvd4pi's plan drafts: the shelf
 declares the stop as a part of the body, holding the next step, what waits and what is in doubt, and no
-history; no check, nothing having gone wrong that one would have stopped.
+history; and the form is held by a check, `questions.py --check` — the person's decision of 2026-11-29,
+over this entry's first proposal of no check.
 
-**Disposition:** open; the form waits on [q-rslc3e](questions/q-rslc3e-how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows.md).
+**Disposition:** open; the form and its check land with [q-rslc3e](questions/q-rslc3e-how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows.md).
 
 ## A role was born in four exchanges with the person, and without its mechanism — 2026-11-25
 
