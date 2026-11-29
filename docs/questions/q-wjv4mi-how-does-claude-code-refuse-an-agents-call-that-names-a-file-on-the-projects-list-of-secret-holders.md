@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-29: stage 5 seen live in a recipient's tree by its own session - every call naming the decoy refused, a folder search printing nothing of it, an unlisted read passing. Left with the person: a helper's own call not seen, stopped by the host's classifier; a read or a change shows the host's words and not the reason. The call adds 1.4 to 1.7 s, the wrapper's starts, to be cut. The same question at an upgrade waits on q-j2ryiq
+- **lean** 2026-11-29: stage 5 seen live in a recipient's tree by its own session - every call naming the decoy refused, a folder search printing nothing of it, an unlisted read passing. Left with the person: a helper's own call not seen, stopped by the host's classifier; a read or a change shows the host's words and not the reason. The call added 1.4 s, cut to 0.9 by the wrapper reading its record with no process started. The same question at an upgrade waits on q-j2ryiq
 - **opened** 2026-11-26T22:00:50Z
 - **struck** 3, last 2026-11-29T10:31Z
 
@@ -77,12 +77,17 @@ Two things it leaves with the person, the edge's pending marks standing until th
   neither the list nor what to do; the hook's reason is shown at a search by path and in a shell.
   The edge promises that the agent reads why.
 
-What it costs: 1.4 to 1.7 s a call through the wrapper, about a second of it the wrapper's own
-process starts, paid by every tool call while a list stands. To be cut before the ticket closes.
+What it cost: 1.4 to 1.7 s a call through the wrapper, about a second of it the wrapper's own
+process starts, paid by every tool call while a list stands. Cut the same day: the wrapper reads
+the clone's record with no process started, 1.40 s a call before and 0.89 s after on the
+builder's machine.
 
 Met beside it, at the update: the shape gate failed on a row of the questions mechanism's doc
 that names a record a recipient holds only once its person orders the work, so the update read
-`arrived: false` — told to the session that holds that doc; and no test installs the real core
-into an empty tree and reads its gates, the keeper's to add. A plain clone of the repository
+`arrived: false` — mended in that doc the same day by the session that holds it; and no test
+installed the real core into an empty tree and read its gates, which one now does, finding at
+once that a first install does not arrive either
+([q-dvsn25](q-dvsn25-does-a-first-install-arrive-while-two-mechanisms-rely-on-the-local-file-it-has-not-written-yet.md)).
+A plain clone of the repository
 into a deep folder on Windows failed on two paths under `docs/cases/` as too long; the installer,
 which checks nothing out, did not.

@@ -2532,6 +2532,58 @@ class TheOriginKeepsNoList(unittest.TestCase):
         self.assertTrue(entries[0]["hooks"][0]["command"].endswith(before_tool.ENTRY_ENDS))
 
 
+def origins_core() -> dict[str, bytes]:
+    """What the origin would ship from its working tree, each file as a commit would hold it: a
+    file Git checks out with the platform's line ending is read back with the commit's."""
+    origin = SCRIPTS.parents[2]
+    listed = subprocess.run(
+        ["git", "ls-files", "--eol", "--", harness.CORE.rstrip("/"), harness.ENTRY_FILE, harness.HOST_STUB,
+         harness.LICENSE, harness.FRONT_PAGE],
+        cwd=origin, capture_output=True, encoding="utf-8", check=True,
+    ).stdout
+    files = {}
+    for line in listed.splitlines():
+        endings, name = line.split("\t", 1)
+        held = (origin / name).read_bytes()
+        files[name] = held.replace(b"\r\n", b"\n") if "i/lf" in endings and "w/crlf" in endings else held
+    return files
+
+
+class TheOriginsCoreInAnEmptyTree(TwoTrees):
+    """The origin's core as its working tree holds it, installed into an empty tree — a recipient
+    the way one comes to be. The fixture's small core cannot show a part, a cite or a block of the
+    real one that resolves only where the origin's own records stand."""
+
+    def setUp(self) -> None:
+        if harness.announced(SCRIPTS.parents[2]):
+            self.skipTest("a recipient holds a copy, gated when it arrived; the origin's core is not its to ship")
+        # Read before the fixture forbids a process: Git alone knows which files the origin tracks.
+        self.core = origins_core()
+        super().setUp()
+
+    def seed_source(self) -> None:
+        for name, held in self.core.items():
+            (self.source / name).parent.mkdir(parents=True, exist_ok=True)
+            (self.source / name).write_bytes(held)
+        self.commit("the origin's core")
+
+    def test_it_arrives_once_the_local_file_stands_with_every_gate_passed(self) -> None:
+        # TODO q-dvsn25: the install alone does not arrive — two mechanisms rely on the local
+        # file, which the first install's last step writes — so the gates are read after it.
+        self.run_harness("--install")
+        (self.target / "local.rules.md").write_text(
+            "# local — this project's rules\n\n| target | anchor |\n|---|---|\n| `AGENTS.md` | `## Project-local` |\n\n"
+            "## L1 — ours\n\n- **target** `AGENTS.md`\n- **authority** the user, 2026-09-21\n\n<rule>\nOur answer.\n</rule>\n",
+            encoding="utf-8",
+        )
+
+        status, report = self.run_harness("--update")
+
+        self.assertEqual({}, {name: gate for name, gate in report["gates"].items() if not gate["passed"]})
+        self.assertTrue(report["arrived"], report)
+        self.assertEqual(0, status)
+
+
 class TheOriginsOwnHostFiles(unittest.TestCase):
     """The origin never installs into itself, so nothing merges its host files: this holds them to
     what its shelf ships, the way a check holds a recipient's."""
