@@ -2487,6 +2487,27 @@ class TheClosedFilesWiring(TwoTrees):
             any(before_tool.deny_rule("gone/away.env") in note for note in shrunk["notes"]), shrunk["notes"]
         )
 
+    def test_the_last_line_gone_from_the_list_its_rule_is_still_named_and_nothing_else_said(self) -> None:
+        self.run_harness("--install")
+        self.list_closed(CLOSED)
+        self.run_harness("--update")
+        (self.target / before_tool.LIST).write_text("", encoding="utf-8")
+
+        _, emptied = self.run_harness("--update")
+
+        said = [note for note in emptied["notes"] if before_tool.LIST in note]
+        self.assertTrue(any(before_tool.deny_rule(CLOSED) in note for note in said), emptied["notes"])
+        self.assertFalse(any("Not held" in note for note in said), emptied["notes"])
+
+    def test_a_tree_that_keeps_no_list_is_told_nothing_of_a_rule_of_its_own_in_cores_form(self) -> None:
+        theirs = {"permissions": {"deny": ["Read(/private/notes.md)"]}}
+        (self.target / ".claude").mkdir()
+        (self.target / ".claude/settings.json").write_text(json.dumps(theirs), encoding="utf-8")
+
+        _, report = self.run_harness("--install")
+
+        self.assertEqual([], [note for note in report["notes"] if before_tool.LIST in note])
+
 
 class TheOriginKeepsNoList(unittest.TestCase):
     """A tree that lists no file closed to agents carries no call of core's before a tool, the

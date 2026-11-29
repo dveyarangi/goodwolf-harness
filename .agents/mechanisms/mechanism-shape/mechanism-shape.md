@@ -78,7 +78,7 @@ absence is honestly classified, are judgements it records and never makes.
 | running the installer over every source under the tree's settings, so a changed setting brings the tree to match | `.agents/scripts/gw/inject_rules.py` | |
 | changing one of the tree's settings and bringing the tree to match | `.agents/scripts/gw/inject_rules.py` | |
 | rendering the tree's settings as one table, on request | `.agents/scripts/gw/inject_rules.py` | |
-| telling a session at its start that the tree's blocks are out of step with its settings, and, in a worktree lacking its host's link to the skills, making the links and telling it so | `.agents/scripts/gw/hook.sh` | |
+| telling a session at its start that the tree's blocks are out of step with its settings, where the tree lists files closed to agents, running the harness mechanism's line on whether its host is set to hold the list and telling it what that prints, and, in a worktree lacking its host's link to the skills, making the links and telling it so | `.agents/scripts/gw/hook.sh` | |
 | running the harness mechanism's hook line before the store's hook, and handing the store's hook what it prints | `.agents/scripts/gw/hook.sh` | |
 | running the harness mechanism's answer to a host's call before a tool, <straw-dog question="q-hqk736">and refusing the call where it cannot answer</straw-dog> | `.agents/scripts/gw/hook.sh` | |
 | deciding at a push whether what it sends wakes the method's checks | `.agents/scripts/gw/hook.sh` | |

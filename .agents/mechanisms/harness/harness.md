@@ -1,6 +1,6 @@
 # harness — a project that is not the origin holds core whole, at the ref it announces, and can take a later one
 
-- **instruction** `.agents/skills/harness/SKILL.md` — the four commands, install, update, check and the per-clone links, each refusal and what the person does, the first install's last step
+- **instruction** `.agents/skills/harness/SKILL.md` — the four commands, install, update, check and the per-clone links, closing a file to agents on the person's word and opening one again, each refusal and what the person does, the first install's last step
 - **state** installed
 - **record of** what must always hold
 - **owner** core
@@ -43,7 +43,9 @@ script through the hooks' wrapper. A tree that keeps no list carries no such cal
 session would pay for it, and an update takes it out once the list is gone. In the same file the
 merge writes the host's own rule for every listed file, beside the project's, and never takes
 one out: a rule whose line has left the list cannot be told from the project's own, so the
-report names it. The check holds a tree with a list to the entry and to a rule for each line,
+report names it while the list's file stands, the rule of its last line included once the file
+is empty; in a tree with no list's file every rule of that form is the project's own, and none
+is named. The check holds a tree with a list to the entry and to a rule for each line,
 and a tree without one to the entry's absence — core's entries and rules alone, as before
 *(the user, 2026-11-26 and 2026-11-27)*.
 
@@ -179,6 +181,7 @@ its own.
 | reading the tree again after a migration, as its verification | `.agents/skills/harness/MEETING.md` | |
 | populating the local file after the first install | `.agents/skills/harness/SKILL.md` | |
 | changing one of the tree's settings by the agent's call, or showing how the harness is set up here | `.agents/skills/harness/SKILL.md` | |
+| closing a file to agents on the person's word, and opening one again | `.agents/skills/harness/SKILL.md` | |
 | pointing a tree at another core, as a fork does | `.agents/skills/harness/SKILL.md` | |
 | reporting friction met in a run to the repository | `.agents/skills/harness/SKILL.md` | |
 | re-checking a recipient's copy against its ref in a maintain pass | — | <straw-dog question="q-7caadu">not yet</straw-dog> |
@@ -260,7 +263,9 @@ would otherwise fail the shape check for the same absence the report already nam
   call it was, with its reason; and the line at a session's start where the host is not set to
   hold the list: no call before a tool wired, or a listed line without the host's rule.
 - **The report's notes of a tree with a list** — *what exists* — what the refusal does not hold,
-  each line that is no file, each rule whose line is gone; read by whoever ran the script.
+  each line that is no file, each rule whose line is gone; of a tree whose list's file stands
+  empty, those rules alone, and of a tree with no list's file, nothing; read by whoever ran the
+  script.
 <straw-dog question="q-t3p7na">
 - **The clone's `pre-push`** — *what exists* — in its Git directory or a hooks folder of the
   project's own work tree, run by Git at each push, which it refuses on any finding in a copy of

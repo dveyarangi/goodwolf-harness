@@ -1,8 +1,10 @@
 #!/bin/sh
 # Mechanism: mechanism-shape
-# Every core hook runs here. A host's hooks are launched by a Git alias:
+# Every core hook runs here. A host's hooks are launched by a Git alias, its call before a tool
+# with a second argument:
 #
 #     git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook <host>
+#     git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook <host> before-tool
 #
 # Git is on the path of every shell the hosts were seen to use — Git Bash, Windows PowerShell,
 # cmd — and runs an alias under its own sh from the repository's top level, so one command serves

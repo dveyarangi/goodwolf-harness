@@ -1578,13 +1578,15 @@ _CORE_RULE = re.compile(r"Read\(/(.+)\)")
 
 
 def _what_the_closed_list_holds(target: Path) -> list[str]:
-    """The notes of a tree that lists files closed to agents: what the refusal does not hold, each
-    line that is no file on disk, and each rule of core's form whose line has left the list —
-    which the installer never removes, since it cannot tell it from the project's own."""
-    closed = before_tool.listed(target)
-    if not closed:
+    """The notes of a tree that keeps a list of files closed to agents: where it lists any, what
+    the refusal does not hold and each line that is no file on disk; and each rule of core's form
+    whose line has left the list, its last line's included — which the installer never removes,
+    since it cannot tell it from the project's own. A tree with no list's file is told nothing:
+    there every such rule is the project's."""
+    if not (target / before_tool.LIST).is_file():
         return []
-    notes = [NOT_HELD]
+    closed = before_tool.listed(target)
+    notes = [NOT_HELD] if closed else []
     notes += [
         f"{before_tool.LIST}: no file at {path}; a line closes one file, and a folder is closed by listing its files"
         for path in closed if not (target / path).is_file()
