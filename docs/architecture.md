@@ -74,9 +74,9 @@ reporting completion. Emit operation progress as it occurs; after abrupt termina
 last attempted operation can be uncertain and must be checked against the filesystem.
 
 This contract does not promise atomic multi-file writes or persisted transaction recovery.
-Nor does it promise safe simultaneous writers. Keeping two sessions out of one file is the host's
+Nor does it promise safe simultaneous writers. <straw-dog question="q-qlox7i">Keeping two sessions out of one file is the host's
 responsibility — its edit tool refusing a write over a file changed since the agent read it, and a
-worktree per session where it offers one — not the harness's: <straw-dog question="q-d4gf2u">it locks nothing.</straw-dog> Its own scripts refuse a write to an entry that moved since it was
+worktree per session where it offers one — not the harness's: <straw-dog question="q-d4gf2u">it locks nothing.</straw-dog></straw-dog> Its own scripts refuse a write to an entry that moved since it was
 read. *(the user, 2026-10-11)*
 Whatever stands on the shared main may be published; work the person holds back stays on its own
 branch until they release it. *(the user, 2026-10-12)*
