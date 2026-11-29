@@ -26,6 +26,11 @@ pass over the folder of evidence, the mechanisms' check and `/maintain`'s sweep 
 mechanism's doc naming it; then the evidence moved by a script and each open entry's whole rewritten, at a cost
 put to the person before it runs.
 
+The check of the form reads what the pass with no person found on 2026-11-29 and the store's check does not
+report: the three parts out of order (`## Decisions` before `## Where it stands` in 4 entries, after dated evidence
+in 15), 31 evidence headings with no date in 20 entries, and 92 entries with prose before any section. Cleaning
+rewrites, closes and merges; it deletes no entry, which QUESTION-FORMAT.md forbids.
+
 ## Decisions
 
 1. **A question's evidence stands in a file beside its entry, the whole rewritten at each decision and the
