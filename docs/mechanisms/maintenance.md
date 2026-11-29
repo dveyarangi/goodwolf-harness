@@ -29,7 +29,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | session | parts | 6e7ea549dc83540da9b0296e4144fe5529dfd3b44702559a1285f0598b4d73bb | 2026-11-28 | amended |
 | session | output | baaf253d6df03e822ce9e5e3987ab3a8df354267f5f3c14441c911c9d7d6c8fb | 2026-11-29 | nothing to change |
 | ticket | parts | bbb8bc4eedd486e5b6d4ca1bc94c9973e3339524a48760e068058e5257b12697 | 2026-11-28 | repaired |
-| ticket | output | d7d2d572f4a4376894c21a41f6df51cbb57ccd6ba6870af1cf7aa428d20f5e55 | 2026-11-29 | nothing to change |
+| ticket | output | 86fb208233b159d8708ab65b1586b4a3dd7affdd2ca51f3aeca1b1ed61801843 | 2026-11-29 | repaired |
 | * | decisions | 421ac7a76e1a122a669ffcb0e2536bf5eb099f93 | 2026-11-28 | nothing to change |
 
 | mechanism | level | file | fingerprint |
@@ -217,7 +217,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | ticket | parts | .agents/skills/ticket/TICKET-FORMAT.md | d1c91b9de6d72d306459aee1cebb6e6198bfda49b375a282c40894a0bb28dfe6 |
 | ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 31131657023d812269a246c1ef5ddf75e16597d69f08abb08151ffb0edf61197 |
 | ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| ticket | output | .agents/mechanisms/ticket/ticket.md | df97cdd6ebfbcd5b091b50e7d7ca2c02cf8d1d43af5497a70f3afa9e93a48745 |
+| ticket | output | .agents/mechanisms/ticket/ticket.md | 8c2a6e570fb8a425c10cca8710ffa489abc5873da657ea4592a6cca6f0573a25 |
 | ticket | output | .agents/mechanisms/ticket/ticket.rules.md | 928ca63fe552ebc0095879085ea899d20d6d14ac9ed7d5b37f3cb23db5380f09 |
 | ticket | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | fd234dae8e17cdd05aa9342c7b14ffbfc0d83549780df025e7196abae19d461a |
 | ticket | output | .agents/skills/mechanism/SKILL.md | f68db94d5afa682f0c2a07ad03b20bd5f35becd9551dd5b3b3bbf5eeb76595bf |
