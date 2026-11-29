@@ -4,7 +4,7 @@
 - **part of** q-v6bnoz
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-28: as built a line names a file inside the tree; found before the first live check, whose tree keeps its secrets in repositories beside it - nothing decided
+- **lean** 2026-11-29, the user: not taken first - the notes an update shows come first, and a tree whose files stand outside it closes them by its own means; what it builds is this question's evidence. Whether a line can name such a file is not decided
 - **opened** 2026-11-28T20:52:20Z
 - **struck** 0, last 2026-11-28T20:52Z
 
@@ -31,5 +31,13 @@ host's rule for a file outside the settings' folder, read from the host's docume
 tried; the report's line for a file not found; the edge's promise and the skill's sentence, which
 both say *from the tree's root*.
 
-Nothing is decided. Until it is, a trial in such a tree runs on a decoy inside it, and the real
-files stay open.
+Whether a line can name such a file is not decided. Until it is, a trial in such a tree runs on
+a decoy inside it.
+
+**Not taken first** *(the user, 2026-11-29, of the two put to them for the work after the live
+check — this, or the notes an update shows)*: «DriftSense же получит инструкции миграции? вот
+пусть сам себе и закроет». The notes come first, and the tree whose files stand outside it
+closes them itself. As the keeper reads it, and told the person so: a note saying *list your
+files* does not reach a file outside the tree while a line cannot name one, so such a tree
+closes its own by its own means, on its person's word there, and what it builds comes up to
+core as this question's evidence.
