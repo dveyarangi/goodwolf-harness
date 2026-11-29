@@ -153,7 +153,7 @@ roles, is an open question of the store.
 | the rows' script, for each session's row | `.agents/scripts/gw/sessions.py` | `session` |
 | the ticket maintainer, for the live tickets the counters count and the path reads | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the product document's reader, for how much of each answer is built, which the path shows | `.agents/scripts/gw/product.py` | `product` |
-| the roadmap, whose rows the path prints first | `docs/roadmap.md` | `pathfinder` |
+| the roadmap's keeper — its rows the path prints first, once the person has ordered the work | `.agents/skills/pathfinder/SKILL.md` | `pathfinder` |
 | the mover, which the migration moves the entries with | `.agents/scripts/gw/move_doc.py` | `ticket` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
