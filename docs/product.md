@@ -145,7 +145,7 @@ yet waits on its purpose question, bound to it in *waits on*.
 | **A40 A free reading of the record** — a free reading of the record for what is missing, redundant or out of balance (`/dream`, `/advise`) | C7 |  |  |  | | ● |  |  |
 | **Coordination between sessions** | | | | | | | | |
 | **A41 Sessions collaborate** — each session, in the tree or a worktree of it, sees where the others stand; the question store refuses a write to an entry that moved; a commit holds only its own session's work<straw-dog question="q-ja5mp4">; standing sessions each answer for an area of the tree and hand the rest to its holder</straw-dog> | C5, C12 | ● | ● |  | |  | ● |  |
-| **A42 No session overwrites another** — no session overwrites another's write; the question store and the sessions' rows are written through the coordinator alone, which refuses a write made on a stale read (the user, 2026-11-16, on q-7ebz2f's decisions); every other file is the host's: its edit tool refuses a write over a file changed since it was read, and a worktree per session where it offers one (the user, 2026-10-11) | C5, C12 | ● | ● |  | |  | ● |  |
+| **A42 No session overwrites another** — no session overwrites another's write; the question store and the sessions' rows are written through the coordinator alone, which refuses a write made on a stale read (the user, 2026-11-16, on q-7ebz2f's decisions)<straw-dog question="q-qlox7i">; every other file is the host's: its edit tool refuses a write over a file changed since it was read, and a worktree per session where it offers one (the user, 2026-10-11)</straw-dog> | C5, C12 | ● | ● |  | |  | ● |  |
 | **A43 A starting session takes a free area** — a starting session takes an area no other session is in | C5 |  | ● |  | |  |  |  |
 | **A51 Several people develop one project together** — their queue, their decisions, their branches | C5 |  |  | ● | |  |  | <straw-dog question="q-37xc3y">✗</straw-dog> |
 | **Process weighed to the work** | | | | | | | | |
@@ -209,7 +209,7 @@ by encounter stays the method; the sweep catches what it leaves.
 
 Every pain above is framed for a person steering agents on one project, in one session or several
 at once: sessions in one tree and its worktrees see each other's position; the question store
-refuses a write on a stale read, and the host keeps their other writes apart.
+refuses a write on a stale read<straw-dog question="q-qlox7i">, and the host keeps their other writes apart</straw-dog>.
 <straw-dog question="q-37xc3y">Several people sharing one project — their queue, their decisions, their branches — are not served yet.</straw-dog>
 
 ## A pain of the harness itself
