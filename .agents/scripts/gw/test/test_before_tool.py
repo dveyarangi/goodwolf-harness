@@ -6,8 +6,11 @@ from __future__ import annotations
 import contextlib
 import io
 import json
+import shutil
 import subprocess
 import sys
+import tempfile
+from pathlib import Path
 from unittest import mock
 
 from repository import SCRIPTS, RepositoryCase
@@ -273,6 +276,26 @@ class ThroughTheWrapper(RepositoryCase):
         self.assertIn(LISTED, self.refusal(self.call(self.reading(LISTED))))
         passed = self.call(self.reading("docs/notes.md"))
         self.assertEqual((0, ""), (passed.returncode, passed.stdout))
+
+    def test_a_record_ending_as_windows_ends_a_line_is_read_as_the_interpreter_it_names(self) -> None:
+        (self.root / ".git" / harness.INTERPRETER_RECORD).write_bytes(f"{sys.executable}\r\n".encode("utf-8"))
+
+        self.assertIn(LISTED, self.refusal(self.call(self.reading(LISTED))))
+
+    def test_in_a_linked_worktree_the_call_is_answered_under_the_clones_record(self) -> None:
+        self.record_the_interpreter()
+        self.commit("the wrapper, the script and the list")
+        side = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, side, False, harness._writable_then_retry)
+        self.git("worktree", "add", "-q", "-b", "side", str(side / "tree"))
+        named = {"cwd": str(side / "tree"), "tool_name": "Read", "tool_input": {"file_path": str(side / "tree" / LISTED)}}
+
+        done = subprocess.run(
+            f"{HOOK_COMMAND} claude-code before-tool", shell=True, cwd=side / "tree", input=json.dumps(named),
+            capture_output=True, encoding="utf-8",
+        )
+
+        self.assertIn(LISTED, self.refusal(done))
 
     def test_a_tree_whose_list_is_gone_leaves_at_once_with_no_interpreter_asked_for(self) -> None:
         (self.root / before_tool.LIST).unlink()

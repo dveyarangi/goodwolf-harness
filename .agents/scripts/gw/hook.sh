@@ -36,6 +36,16 @@ interpreter() {
     return 1
 }
 
+recorded() {
+    # The clone's record read into `python` with no process started, which `interpreter` costs
+    # four of: the call before a tool is paid by every tool call. A linked worktree, whose `.git`
+    # is a file, and a record that names no file are left to `interpreter`.
+    [ -f .git/gw-interpreter ] || return 1
+    IFS= read -r python < .git/gw-interpreter || [ -n "$python" ] || return 1
+    case "$python" in *[[:cntrl:]]) python=${python%?} ;; esac
+    [ -n "$python" ] && [ -f "$python" ]
+}
+
 if [ "$2" = "before-tool" ]; then
     # A host calls this before every tool, and is wired to only in a tree that lists files closed
     # to agents; a tree whose list is gone leaves at once. The harness mechanism's script reads the
@@ -44,7 +54,7 @@ if [ "$2" = "before-tool" ]; then
     # since nothing else tells which call names a listed file, and the reason says what mends it.
     # TODO q-hqk736: the refusal of every call where the check cannot run is on trial.
     [ -f local.closed.txt ] || exit 0
-    if python=$(interpreter); then
+    if recorded || python=$(interpreter); then
         if answer=$("$python" .agents/scripts/gw/before_tool.py --hook "$host"); then
             [ -z "$answer" ] || printf '%s\n' "$answer"
             exit 0

@@ -133,7 +133,9 @@
   listed, fifty `Read` payloads through the wrapper, twice: 1.39 s and 1.68 s a call, against
   0.23 to 0.25 s for a bare Git alias and 0.19 s for the script alone under the recorded
   interpreter, 0.15 s of that the interpreter's start — about a second a call is the wrapper's
-  own process starts; the session felt no call as slow.
+  own process starts; the session felt no call as slow. Since then the wrapper reads the clone's
+  record with no process started: timed the same day by its builder, twenty such calls in a
+  scratch repository on Windows 11, 1.40 s a call before and 0.89 s after.
   Of the host's search and ignore files, seen 2026-11-27, desktop app, session `1981de0e`, on
   a scratch folder of fake values: `Grep` over a folder skipped a file named by a `.gitignore`
   inside a repository, by a `.ignore` and by a `.rgignore`, a parent folder's `.ignore` included;
