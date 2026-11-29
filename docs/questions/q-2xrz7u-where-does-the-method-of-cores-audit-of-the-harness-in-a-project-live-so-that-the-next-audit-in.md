@@ -1,4 +1,4 @@
-# q-2xrz7u Where does the method of core's audit of the harness in a project live, so that the next audit, in DriftSense or another tree, runs it and what the last one taught?
+# q-2xrz7u Where does the method of auditing the harness as a project runs it - the harness judged, never the project - live, so that the next such audit runs it with what the last one taught?
 
 - **record of** what it intends to become
 - **part of** q-2iboch
@@ -9,7 +9,16 @@
 
 Raised by the user, 2026-11-29: write the audit's method down too, for the future.
 
-What stands: the method is written, in [q-2iboch](q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)'s
+## Decisions
+
+- What is audited is the harness, as a project runs it — never the project; wherever the method
+  lands, its name and words say so and cannot be read as an audit of the project. *(the user,
+  2026-11-29: "это метод аудита, но в той форме какой он у нас это аудит харнесса по отношению к
+  проекту. он не должен вводить в заблуждение что это аудит самого проекта")*
+
+## What stands
+
+The method is written, in [q-2iboch](q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)'s
 body, *The method*, worded for DriftSense; what each round taught about auditing stands as a line per
 round in [the health record](../research/harness-in-driftsense-audit.md), apart from it; the four
 scripts take any host project folder. No mechanism of core owns audits: six audits under
