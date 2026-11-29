@@ -11,8 +11,8 @@ A ticket is a tracked unit of agreed work: an outcome, observable criteria and t
 one file whose shape is the format shelf's and whose state is a folder. The skill says how work is
 sized and sliced into tickets and how a breakdown is approved; the shelf says what a ticket is —
 the contract any board must state, and as a file its name, its header, the sections it admits,
-what finishes it and what removes it; the mover closes a finished ticket with its RFC and repairs every citation
-that pointed at them; the maintainer holds every live ticket to the shelf's shape.
+what finishes it and what removes it; the mover closes a finished ticket with its RFC, turns the ticket's mark to
+`what happened` and repairs every citation that pointed at them; the maintainer holds every live ticket to the shelf's shape.
 
 **Paired close is a behavior of this mechanism and `/maintain` is its actor.** The duty that a
 finished ticket moves is written once, in this mechanism's rules file, and reaches `/maintain` as
@@ -74,7 +74,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | naming an RFC for a ticket | `.agents/skills/plan/SKILL.md` | |
 | deciding a ticket is finished | `.agents/skills/maintain/SKILL.md` | |
 | closing a finished ticket with its RFC | `.agents/skills/maintain/SKILL.md` | |
-| repairing the citations a close breaks | `.agents/scripts/gw/move_doc.py` | |
+| turning the closed ticket's mark and repairing the citations a close breaks | `.agents/scripts/gw/move_doc.py` | |
 | checking live records against the shape | `.agents/scripts/gw/tickets.py` | |
 | listing the live tickets | `.agents/scripts/gw/tickets.py` | |
 | promoting an open question of the store into a ticket | `.agents/skills/ticket/SKILL.md` | |
