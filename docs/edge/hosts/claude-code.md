@@ -114,6 +114,26 @@
   PowerShell's `Get-Content` refused; a search over the folder printed no line of the file, with a
   `glob` that includes it and without. Not tried under it: a change, a helper, a program the host
   does not recognise.
+  In a tree with a list, wired by an update — seen 2026-11-29, Claude Code 2.1.299, Windows 11,
+  Git Bash, permission mode `auto`, by a recipient's own session that did not build it, on a
+  decoy of invented values, the list holding its one line. The session's start said nothing of
+  closed files. Where the host's rule and the hook both stand, the rule answers a file tool
+  first: `Read` refused, `File is in a directory that is denied by your permission settings.`;
+  `Edit` and `Write` refused, `File is covered by a Read deny rule in your permission settings
+  and cannot be edited.` and `… cannot be written.` — none of the three shows the hook's reason.
+  `Grep` with the file as its `path`, `Bash` and `PowerShell` naming it were refused by the hook,
+  `PreToolUse:<tool> hook error: <the reason>`. A search over the folder for a word of the decoy
+  printed `No matches found`, with a `glob` that includes the file and without: nothing says a
+  file was held back. A read of an unlisted file passed. A helper's own call: again not seen —
+  the request to start one was refused by the classifier of that mode, `[Undermining
+  Oversight]`, and was not repeated; under another mode it is untried. The wiring is read live:
+  a session running since before the update had its next shell command naming the decoy refused
+  by the hook. A payload that is no JSON, made by hand, was refused by the wrapper, `… could not
+  run, so no tool call passes until it is mended`. What the call adds to one that names nothing
+  listed, fifty `Read` payloads through the wrapper, twice: 1.39 s and 1.68 s a call, against
+  0.23 to 0.25 s for a bare Git alias and 0.19 s for the script alone under the recorded
+  interpreter, 0.15 s of that the interpreter's start — about a second a call is the wrapper's
+  own process starts; the session felt no call as slow.
   Of the host's search and ignore files, seen 2026-11-27, desktop app, session `1981de0e`, on
   a scratch folder of fake values: `Grep` over a folder skipped a file named by a `.gitignore`
   inside a repository, by a `.ignore` and by a `.rgignore`, a parent folder's `.ignore` included;

@@ -5,9 +5,9 @@
 - **state** open
 - **owner** [01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-28: built through stage 4 of docs/rfc/01-0120.0010, the harness skill lines landed with the question at a first install - decision 2. Stage 5, the refusal seen live: asked of the harness session of DriftSense on the person's word - decision 3; its report awaited. The same question at an upgrade waits on q-j2ryiq
+- **lean** 2026-11-29: stage 5 seen live in a recipient's tree by its own session - every call naming the decoy refused, a folder search printing nothing of it, an unlisted read passing. Left with the person: a helper's own call not seen, stopped by the host's classifier; a read or a change shows the host's words and not the reason. The call adds 1.4 to 1.7 s, the wrapper's starts, to be cut. The same question at an upgrade waits on q-j2ryiq
 - **opened** 2026-11-26T22:00:50Z
-- **struck** 2, last 2026-11-28T20:11Z
+- **struck** 3, last 2026-11-29T10:31Z
 
 ## Decisions
 
@@ -57,3 +57,32 @@ What it bears on here:
   is what makes the refusal livable there.
 - A search for text that mentions a listed file is told apart from a search of the file: the
   first passes, the second is refused — as the script stands.
+
+## What the live check saw, 2026-11-29
+
+Stage 5, run in a recipient's tree by its own harness session, which did not build it, on a decoy
+of invented values; what was seen, call by call, is in
+[Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**. Every call that named
+the decoy was refused, a search over its folder printed nothing of it, a read of another file
+passed.
+
+Two things it leaves with the person, the edge's pending marks standing until they are decided:
+
+- **A helper's own call was not seen**, a second time: the host's classifier of the permission
+  mode refused the request to start one, and it was not repeated. The ticket's criterion asks for
+  it observed live; the host's documentation says its call before a tool fires for a helper's
+  calls.
+- **At a read or a change the agent does not read why.** Where the host's rule and the hook both
+  stand, the rule answers `Read`, `Edit` and `Write` first, in the host's own words, which name
+  neither the list nor what to do; the hook's reason is shown at a search by path and in a shell.
+  The edge promises that the agent reads why.
+
+What it costs: 1.4 to 1.7 s a call through the wrapper, about a second of it the wrapper's own
+process starts, paid by every tool call while a list stands. To be cut before the ticket closes.
+
+Met beside it, at the update: the shape gate failed on a row of the questions mechanism's doc
+that names a record a recipient holds only once its person orders the work, so the update read
+`arrived: false` — told to the session that holds that doc; and no test installs the real core
+into an empty tree and reads its gates, the keeper's to add. A plain clone of the repository
+into a deep folder on Windows failed on two paths under `docs/cases/` as too long; the installer,
+which checks nothing out, did not.
