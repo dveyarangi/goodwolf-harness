@@ -21,3 +21,14 @@ Two failures, one demand: a decision reaches the person able to be decided from 
 What the tree already says: the entry file's ⚖️ table, *a row each*, read as a row a decision;
 Q2 and `/align` ask for options and a recommendation, and neither for what sets the options apart.
 Nothing is decided; the rule's wording waits on the person.
+
+## Rows carried from reply to reply — 2026-11-30
+
+The keeper's session carried six rows under ⚖️ through some ten replies, each a one-line label. The
+person, said to that session on 2026-11-30 and passed to the Голос session whole: «ну блин, что за
+формулировка - при чтении и правке агент видит слова хоста ИЛИ нашу причину, в зависимости от
+способа доступа и хоста же. не надо ничего расписывать особо. … что за шесть слов, в каком
+контексте, кто владелец? что за проверка под служебные символы, в каком контексте, кто владелец?
+что за перечень. в общем введи меня в курс снова». The keeper's reading: a row carried from reply
+to reply loses what it is about, where it lives and whose it is; and one row stated one side of a
+thing that has two.
