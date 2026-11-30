@@ -870,3 +870,27 @@ clone on one machine — 28; a home per user — 27; path depth — 23; a branch
 guard — 24, save branches in flight; calls waiting — 21; body races — 8; a stale address, two
 raises, another program on the port, the inherited Git environment — RFC 0030's design; the
 interpreter record — 01-0010.0250.0020.
+
+## Where it stood before the rewrite to the form — 2026-11-30
+
+*Accepted by the user, 2026-11-09, and derived anew from decision 1 the same day.*
+
+A tree has one server, raised by the first call that finds none and found across machines by an
+address the person sets (9). It holds the truth: every change of a question, every id, the
+sessions' rows, the window and the web page go through it (1.2, 5, 10). The questions are files on
+a branch of their own, checked out once in the clone's common Git directory and seen in every
+code worktree at `docs/q/` through a link, read-only — writable until .0070, a hand change
+committed by the next write as by an unknown hand (3); the server commits them before it answers and
+pushes after, and no code branch carries one (2, 3, 12). Another machine holds a copy its sessions'
+hook keeps fresh (4); one machine is built first, the other machines' part only as a seam (16). An id is six random characters of base32, given by whoever writes; the tree shows where each
+question stands (6). Where the server cannot be reached, a temporary server on that machine
+takes the writes onto a branch of its own, and the one server merges it, working out which state
+is right and leaving to the person what it cannot (7, 8). The server's check runs before each
+commit, and CI reads the fetched store branch (12, 13).
+
+**What is open.** How a machine meets the tree's one server, q-56s4ar. How ticket, RFC, session-record and ADR numbers are given once across branches,
+q-6up5fc. The web page, q-pcnqd5. Whether one writer retires the answer that
+the harness locks nothing, q-ntoyr3. When a branch counts as abandoned,
+q-5keo3z. Whether the server starts `/maintain`, q-3n54ky, set aside.
+The cut-over — this tree's and the recipients' questions moved to the branch, their ids converted
+once — for the re-cut of 01-0010.0250.

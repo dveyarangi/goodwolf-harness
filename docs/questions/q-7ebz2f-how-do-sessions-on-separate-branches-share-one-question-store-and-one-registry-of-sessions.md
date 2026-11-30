@@ -11,27 +11,44 @@
 
 ## Where it stands
 
-*Accepted by the user, 2026-11-09, and derived anew from decision 1 the same day.*
+Sessions run at once — in worktrees, on branches, on several machines — and each must see one
+tree of questions and one list of sessions, current at every step; but a branch carries its own
+copy of every tracked file, so a question or a row written in one copy is unseen in another, and
+ids minted from local files collide.
 
-A tree has one server, raised by the first call that finds none and found across machines by an
-address the person sets (9). It holds the truth: every change of a question, every id, the
-sessions' rows, the window and the web page go through it (1.2, 5, 10). The questions are files on
-a branch of their own, checked out once in the clone's common Git directory and seen in every
-code worktree at `docs/q/` through a link, read-only — writable until .0070, a hand change
-committed by the next write as by an unknown hand (3); the server commits them before it answers and
-pushes after, and no code branch carries one (2, 3, 12). Another machine holds a copy its sessions'
-hook keeps fresh (4); one machine is built first, the other machines' part only as a seam (16). An id is six random characters of base32, given by whoever writes; the tree shows where each
-question stands (6). Where the server cannot be reached, a temporary server on that machine
-takes the writes onto a branch of its own, and the one server merges it, working out which state
-is right and leaving to the person what it cannot (7, 8). The server's check runs before each
-commit, and CI reads the fetched store branch (12, 13).
+**Agreed.** The shape the user accepted on 2026-11-09, derived from what the store rests on
+(decision 1). A tree has one server, raised on demand and found across machines by an address the
+person sets; every write and id, the sessions' rows in its `gw.sqlite`, the window and the web page
+go through it (5, 9, 10). The questions are files on a branch of their own, checked out once in
+the clone's common Git directory and seen in every worktree at `docs/q/` through a symlink or a
+junction (the user, 2026-11-17), read-only — writable until .0070, a hand change committed by the
+next write (the user, 2026-11-18); a write is checked and committed before its answer and pushed
+after, and no code branch carries a question (2, 3, 12, 13, 19). An id is six random characters of
+base32 and a file keeps `<id>-<slug>.md` for good, a move rewriting only its `part of` (6; the
+user, 2026-11-09 and 2026-11-10). Where the server cannot be reached, a temporary server writes to
+a branch of its own, which the server alone merges, the rest going to the person (7, 8). One
+machine is built first, the other machines' part a seam only (16); a second clone on one machine
+is not provided for (15).
 
-**What is open.** How a machine meets the tree's one server, q-56s4ar. How ticket, RFC, session-record and ADR numbers are given once across branches,
-q-6up5fc. The web page, q-pcnqd5. Whether one writer retires the answer that
-the harness locks nothing, q-ntoyr3. When a branch counts as abandoned,
-q-5keo3z. Whether the server starts `/maintain`, q-3n54ky, set aside.
-The cut-over — this tree's and the recipients' questions moved to the branch, their ids converted
-once — for the re-cut of 01-0010.0250.
+**Standing until the server runs.** `questions.py` writes, commits and pushes the store itself,
+and the session holding the shared state's role does the server's work with judgement (17, the
+user, 2026-11-16). A clone's rows are one set in its main working tree, read and written from
+every worktree ([architecture](../architecture.md#question-store), the user, 2026-11-20). Built:
+the ids converted in this tree ([.0100](../tickets/done/01-0010.0250.0100-a-questions-id-never-changes.md))
+and the harness in a worktree ([.0020](../tickets/done/01-0010.0250.0020-the-harness-runs-in-a-worktree.md)).
+
+**Proposed only.** Which kinds of record go through the server and which travel with the code:
+the agent's line, not decided, at q-cn7gef.
+
+**Open.** How a machine meets the one server, q-56s4ar. How ticket, RFC, session-record and ADR
+numbers are given once across branches, q-6up5fc. The web page, q-pcnqd5. When a branch counts as
+abandoned, q-5keo3z. Whether the server ever starts `/maintain`, q-3n54ky (14). When the harness
+stops reading the old dotted ids, q-ubd6uz.
+
+Next: [.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md), whose
+stage 0 lands these decisions in the architecture, built after
+[`/pack`](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md) as the person ordered;
+nothing here waits on the person.
 
 ## Decisions
 

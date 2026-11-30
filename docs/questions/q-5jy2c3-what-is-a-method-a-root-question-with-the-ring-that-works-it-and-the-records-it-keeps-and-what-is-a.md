@@ -8,6 +8,39 @@
 - **opened** 2026-10-22T00:32:45Z
 - **struck** 0, last 2026-10-22T00:17Z
 
+## Where it stands
+
+The harness is meant to carry more than software development — study, research, a personal
+assistant — each plugged in as a method of its own. For that, *method* and *practice* need
+definitions; neither has a glossary entry yet.
+
+Agreed (the user, 2026-10-22): a method is the machinery of a root question — the question, the
+ring that works it and the records the ring keeps, a tree holding one or more (decision 1); core
+is what every method shares (decision 2); a practice is what a project swaps inside one method
+without leaving it, a method's parameter as a method is the harness's (decision 3). The product
+document says the same from its side: a core of memory and self-improvement, the method for the
+work at hand installed on it, development the first *(the user, 2026-10-25)*.
+
+Agreed later the same day (the user, 2026-10-22), and not yet carried into decision 2: each root
+has the mechanism that works it — purpose the product mechanism, landscape discovery — so the
+roots are each their method's, core owns none, and a tree that adds a method adds a root; decision
+2's *the store with the purpose and landscape roots* is wrong by that (evidence: *The roots,
+2026-10-22*).
+
+Proposed only: a method words its own root — research asking how a thing is known, study how it
+is learned (evidence: *Carried from q-w5ijmk — 2026-11-25*).
+
+Open: what the definitions take from the discovery the user asked for before the terms land — the
+outside passes found the one-line account silent on who holds authority, on self-improvement's
+second loop, and on the records as the agent's memory rather than the ring's output (evidence:
+*The outside view: what the one-line account leaves out, 2026-10-22*); how *method* here meets
+the method, practice and machinery layers of
+[q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md);
+and the glossary entries' wording.
+
+Next: an align that puts the discovery's findings to the person and lands *method* and *practice*
+in the glossary with decision 2 restated; it waits on the person.
+
 ## Decisions
 
 1. **A method is the machinery of a root question** *(the user, 2026-10-22)*: the question, the

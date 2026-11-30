@@ -10,43 +10,58 @@
 
 ## Where it stands
 
-Accepted by the user, 2026-10-21, the entry file's subset taken as its section.
+An amendment to an instruction can fix its target and still break what worked, contradict another
+rule, or change nothing the model would not do anyway. The question is how it is tested before it
+lands: on which cases, chosen how, and against which texts.
 
-An amendment to an instruction is tested before it lands, as a step of self-improvement owned by
-the mechanism shape, between proposing it and landing it. Ownership follows
-[q-tt733j](q-tt733j-how-does-the-harness-amend-its-own-rules-by-stated-meta-rules.md#decisions)
-decision 1, the user, 2026-10-25; no separate self-amendment mechanism is introduced:
+Agreed — the whole shape accepted by the user, 2026-10-21, each point decided as dated below:
 
-- **Two layers.** An audit of the corpus read against the change, itself checked by planted
-  contradictions and by a run on the unchanged text; and behaviour cases run on the subset the
-  change touches — the skills it lands in, the section for the entry file.
-- **Cases** are drawn along one chain — a failure noticed, where the situation is captured; recorded
-  in the rule-failure register, which makes a case of each occurrence, the fix case of an amendment
-  that answers it; the rule written, where near-misses, bias cases and the touched skills' keep
-  cases join it. They live in `docs/`, each tree its own, and hold the situation, the expected
-  behaviour and its checks, and the skills and failure they belong to;
-  a recorded failure's case holds what
-  [q-j5s7gp](q-j5s7gp-how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule.md#where-it-stands)
-  states.
-- **Modes and runs.** No instruction for the amended rule's own cases, the standing text, the new
-  one; three runs each; the standing results reused while text, model, input and criteria hold; a
-  model change runs every case; the cost a formula, checked after the run.
-- **Judging.** Mechanical where it can be; otherwise a judge blind to the mode, several yes-or-no
-  questions to a case, each yes with its quote, each question tried on a right and a wrong answer,
-  a constructed one attributed, independently reviewed and never taken as the only right one,
-  first; a judge's failure left out, never scored.
-- **Verdicts.** Helped, hurt, no observed effect, confounded; keeping the standing text is an answer.
-  A case its executor cannot run gets no verdict and stays in the corpus.
-- **Runs** are staged apart with the cases out of reach; the host is reached through an adapter that
-  lays the harness out, runs, reads the record back and checks health first.
-- **The author** is the session that noticed the failure, and never sees the keep cases.
+- **Where it sits.** A step of self-improvement between proposing an amendment and landing it,
+  owned by the mechanism shape, with no mechanism of its own —
+  [q-tt733j](q-tt733j-how-does-the-harness-amend-its-own-rules-by-stated-meta-rules.md#decisions)
+  decision 1, the user, 2026-10-25.
+- **Two layers** (the user, 2026-10-19): an audit of the corpus read against the change, its
+  sensitivity read from planted contradictions and its background from a run on the unchanged text
+  (the user, 2026-10-21); and behaviour cases run on the subset the change touches — the skills it
+  lands in, the section for the entry file.
+- **Cases** (the user, 2026-10-20) come along one chain: a failure noticed, its situation captured;
+  its register entry, which makes the fix case; the rule written, where near-misses, bias cases and
+  the touched skills' keep cases join it. They live in `docs/`, each tree its own. What a case holds,
+  its checks and controls, and reuse of results follow
+  [q-j5s7gp](q-j5s7gp-how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule.md#decisions)
+  decisions 1–17 (the user, 2026-10-27 to 2026-11-09), which govern where they differ.
+- **Modes and runs** (the user, 2026-10-20): no instruction for the rule's own cases, the standing
+  text, the new one; three runs each; standing results reused while text, model, input and criteria
+  hold; a model change runs every case; the cost a formula checked after the run.
+- **Judging and verdicts** (the user, 2026-10-20): mechanical where it can be, else a judge blind
+  to the mode asking several yes-or-no questions, each yes with its quote; helped, hurt, no observed
+  effect or confounded, keeping the standing text an answer (evidence: *Harness², read for this
+  question, 2026-10-20*). Runs are staged apart, the cases out of reach, through a host adapter.
+- **The author** is the session that noticed the failure and never sees the keep cases (the user,
+  2026-10-21).
 
-Open under it: the types of failure and behaviour the cases are cut by
-([q-z2v465](q-z2v465-what-types-of-failure-and-of-behaviour-are-an-instruction-sets-test-cases-cut-by-and-how-are-the-types.md)),
-whether a fresh author fares better
-([q-vux6nw](q-vux6nw-does-an-amendment-written-by-a-fresh-agent-from-the-failures-account-fare-better-on-the-bench-than-one.md)),
-and the replay of a recorded failure
-([q-j5s7gp](q-j5s7gp-how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule.md)).
+Built: the tracer, [01-0019.0020](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md),
+done 2026-10-26 — rule failure 53's case run on Codex in all three modes, verdict *helped*.
+
+Proposed only: cutting cases by failure types grouped from the register, as the error-analysis
+school does. Open:
+[q-z2v465](q-z2v465-what-types-of-failure-and-of-behaviour-are-an-instruction-sets-test-cases-cut-by-and-how-are-the-types.md)
+(those types),
+[q-vux6nw](q-vux6nw-does-an-amendment-written-by-a-fresh-agent-from-the-failures-account-fare-better-on-the-bench-than-one.md)
+(whether a fresh author fares better), and the remaining slices of
+[01-0019](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md) (evidence: *Impact of
+the split, 2026-10-21*): the audit
+([q-gn6qmj](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md)),
+a noticed failure's case
+([q-j5s7gp](q-j5s7gp-how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule.md)),
+the subset and its cost
+([q-b6pwxy](q-b6pwxy-which-cases-does-an-amendment-run-on-and-what-does-the-run-cost.md)),
+a second host ([q-mky2xr](q-mky2xr-how-does-a-second-host-run-the-same-cases.md)), and the test as
+a step of every amendment
+([q-vc6c73](q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md)).
+
+Next: the four Ready slices, 01-0019.0030 to .0060; then 01-0019.0070, which waits on .0040 and
+.0050. Nothing waits on the person at this question.
 
 ## Decisions
 

@@ -1,0 +1,40 @@
+# Evidence of q-242vqe
+
+- **record of** what happened
+
+## Before the pass — 2026-10-10
+
+The store keeps an entry from being lost as a file, not as a question someone sees: a strike
+ranks a question that is reached again, and one nobody reaches sinks. q-h3lqgx, height, raised
+2026-09-06, has no owner and no reach since the store went live. An owner does not prevent it:
+on 2026-10-03, 28 straw dogs had waited on 01-0017, Planned, since 2026-09-06. A straw dog makes
+such a question heavier, since text in the tree waits on it
+([01-0011.0100.0030 decision 6](../../tickets/done/01-0011.0100.0030-a-straw-dog-is-bound-to-the-question-it-waits-on.md#decisions-landed-at-this-tickets-align)).
+Candidates, none chosen: the wake lists open questions unreached for longer than some span; a
+question shows how many straw dogs wait on it; `/maintain` checks how long questions have stood.
+
+## The person's words, and a pass over the open questions — 2026-11-25
+
+"бро, надо пройти по вопросам без где стоит, хотябы открытым, и вообще проверить что они еще релевантны",
+and while it began: "и это тоже должна быть задача майнтайн". Counted the same day: 243 open, 211 of them
+with no `Where it stands`, 93 of those with no body at all. The 211 are read against the tree by seven
+fresh subagents, a verdict each — live, answered, overtaken, the same as another, to be reworded, to be
+dropped — and what they would close is read again by a second judge before it is put to the person.
+
+## What the path shows of the open questions — 2026-11-25
+
+The person, of the 17 proposed to be deferred: "зачем все это прятать? это реальные открытые вопросы, просто мы
+до них еще не добрались, у многих из них просто либо ниже приоритет, либо не готовы пререквизиты", and "и вообще,
+это задача пасфайндера".
+
+A deferred question is closed. The path's script reads open ones alone: its candidates, the roots' counts and
+the count of work toward an answer all leave a deferred one out; the wake lists it with its condition, for
+whoever wakes to re-check, 8 today; a straw dog bound to it never comes due. A pass over 17 would have taken them
+from the path and put them on the wake.
+
+Counted by the script's own readers, of 217 open below a root: 13 shown as questions, touched within the week or
+struck, 8 of those printed; 15 answered by a Ready ticket, 5 printed, and 4 by one In progress; 15 under such a
+ticket's question. 156 reach it only through a ticket neither Ready nor In progress, which it does not print, and
+14 through nothing. Every one of the 17 but q-i3xruh, under a ticket In progress, is among the last two. *Depends
+on* is read as what a candidate unlocks and never as what it waits on: five open questions wait on an open one,
+and one of them, q-osjub2, is printed as touched lately. No part of an entry says a question is of lower priority.

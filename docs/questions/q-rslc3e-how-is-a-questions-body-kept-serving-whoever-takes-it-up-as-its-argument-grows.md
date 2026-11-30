@@ -11,25 +11,26 @@
 
 ## Where it stands
 
-A question's entry holds its stop, where it stands and its decisions; its dated evidence stands in a file beside
-it (1). The form is held by the store's check, which `/maintain` runs (2), and every entry is brought to it at
-once, the store cleaned on the way (3). How the form was found: [the trial](../research/question-body-2026-11-25/REPORT.md)
-— a whole rewritten with the evidence beside it, 24 thousand tokens an opening against 29, right alike.
+An entry grew hard to take up as its argument grew: dated evidence stood mixed with what holds now. Agreed:
+the entry holds `Where it stands` and `Decisions`, in that order and nothing else, its dated evidence in
+`docs/questions/evidence/<id>.md`, named by the entry's last line *(the user, 2026-11-25, decision 1)*; no stop
+of its own, the next step and what waits on the person closing `Where it stands` *(the user, 2026-11-30,
+decision 4)*; the form held by `questions.py --check`, which `/maintain` runs *(the user, 2026-11-29, decision
+2)*; every entry brought to it at once *(decision 3)*, at about four million tokens *(the user, 2026-11-30,
+decision 5)*. Cleaning rewrites, closes and merges; it deletes no entry. The form was found by
+[a trial](../research/question-body-2026-11-25/REPORT.md): the whole rewritten with the evidence beside it read
+as right as the long entry, at 24 thousand tokens an opening against 29.
 
-Counted 2026-11-29: 241 open entries, 201 closed. Of the open, 188 hold a body and stand outside the subtrees
-other running sessions are on, 161 thousand words, 76 of them with sections besides the three and 37 with a
-`Where it stands`; 13 more stand in those subtrees, theirs to rewrite. Of the closed, 42 hold sections besides
-the three.
+Landed: the shelf's text; the check, judged by a fresh reader and mended on its findings, a finding while the
+store is out of the form; the evidence of 234 entries moved beside them by script, the links repointed. In
+work: each open entry's `Where it stands` rewritten whole by subagents, 12 landed and 141 under way, a sample
+judged by a fresh reader. The 15 entries in other running sessions' subtrees are theirs, each session told on
+2026-11-30 (evidence: *The store counted for the cleanup — 2026-11-29*).
 
-Not landed: the shelf's text, shown to the person before it is written; the store's check of the form and its
-pass over the folder of evidence, the mechanisms' check and `/maintain`'s sweep knowing the folder, the
-mechanism's doc naming it; then the evidence moved by a script and each open entry's whole rewritten, at a cost
-put to the person before it runs.
+Open: the check made a diagnostic once no entry is out of the form.
 
-The check of the form reads what the pass with no person found on 2026-11-29 and the store's check does not
-report: the three parts out of order (`## Decisions` before `## Where it stands` in 4 entries, after dated evidence
-in 15), 31 evidence headings with no date in 20 entries, and 92 entries with prose before any section. Cleaning
-rewrites, closes and merges; it deletes no entry, which QUESTION-FORMAT.md forbids.
+Next: land the rewrites as they come and put their flags — answered, moot, duplicate, asking — to the person
+in batches; nothing else waits on the person.
 
 ## Decisions
 
@@ -51,3 +52,5 @@ rewrites, closes and merges; it deletes no entry, which QUESTION-FORMAT.md forbi
    close — decision 1's stop. → [the format shelf](../../.agents/skills/questions/QUESTION-FORMAT.md)
 5. **The shelf's text as shown, and the cleanup at about four million tokens** — the user, 2026-11-30:
    "принимаю остальное".
+
+Evidence: [q-rslc3e](evidence/q-rslc3e.md)
