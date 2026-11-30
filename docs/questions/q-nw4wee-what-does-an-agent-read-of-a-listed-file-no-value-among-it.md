@@ -32,5 +32,5 @@ live in Claude Code by someone who did not build it.
 Open, the plan's: which forms the reader knows, and its command. Nothing of it is built.
 
 Next: the reader waits on
-[01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
+[01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
 progress, whose refusal text its command joins; nothing waits on the person here.

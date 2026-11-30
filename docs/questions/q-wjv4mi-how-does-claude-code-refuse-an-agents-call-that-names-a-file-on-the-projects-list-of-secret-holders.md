@@ -1,9 +1,10 @@
 # q-wjv4mi How does Claude Code refuse an agent's call that names a file on the project's list of secret holders?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-v6bnoz
-- **state** open
-- **owner** [01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
+- **state** closed:decided
+- **owner** [01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
+- **answer** [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) - the user's decisions 1 to 6, 2026-11-27 to 2026-11-30; passed by a judge that did not build it, 2026-11-30
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-30, the user: at a refusal the agent reads the host's own words or the reason, by the way of access and the host - decision 5; a line may name a file beside the tree through .. - decision 6; a helper's own call taken on the host's documentation - decision 4. Every criterion met but the verification, which waits on its judge; the names not yet the person's. The same question at an upgrade waits on q-j2ryiq
 - **opened** 2026-11-26T22:00:50Z
@@ -34,13 +35,11 @@ folder printing nothing of it, an unlisted read passing, 0.9 s added to a call (
 check saw, 2026-11-29*). A helper's own call is taken on the host's documentation (decision 4).
 Not seen: the terminal, a call under the mode that skips permission prompts, and the host's own
 rule for a line that leaves the tree ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)). A judge that did not build it passed
-the work with findings on its second pass (*The judge's second pass, 2026-11-30*): every
-criterion of the ticket is met but its verification.
+the work on its third pass (*The judge's third pass, 2026-11-30*), and the ticket is closed.
 
-**Open.** The names `local.closed.txt` and `before_tool.py` are shipped and not yet the person's.
-
-**Next.** The judge reads the mends that followed decisions 5 and 6; on its pass the pending
-marks at the hosts edge fall and the ticket closes. Waiting on the person: the names.
+**Open.** Nothing of this question. The names `local.closed.txt` and `before_tool.py`, and the
+shelf's place, are shipped and not yet the person's: kept at the parent, where the other hosts'
+slices use them too.
 
 ## Decisions
 
@@ -49,17 +48,12 @@ marks at the hosts edge fall and the ticket closes. Waiting on the person: the n
    host's rule alone, both)*. The rule, written from the list, is the floor and holds a search
    over a folder; the hook gives the reason and holds a shell's any command. What the try saw of
    each: [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**. Its cost, put
-   with it: the installer writes a rule for every listed file beside the hook's entry.
+   with it: the installer writes a rule for every listed file beside the hook's entry. →
+   [the hosts edge](../edge/hosts.md), its Contract.
 2. **The person is asked which files still hold secrets, at the first install** *(the user,
-   2026-11-28: "Да, с вопросом")* → the harness skill, *After the first install* and *What the
-   person hears*. **And at an upgrade too** *(the user, the same day: "не только в первую. при
-   апгрейде тоже надо бы")*: no home yet. Nothing an update runs carries an instruction said
-   once to the tree that takes it; what would is the note of
-   [q-j2ryiq](q-j2ryiq-how-does-a-recipient-learn-what-a-harness-change-asks-of-it-before-taking-it.md),
-   taken into work next, after this ticket's live check, with this question as its first note
-   *(the user, 2026-11-28: "Да, следующими", of the two put to them — the notes next, or a line
-   in every update's report)*. Until a note stands, the keeper tells the sessions of the trees it
-   reaches.
+   2026-11-28: "Да, с вопросом")* →
+   [the harness skill](../../.agents/skills/harness/SKILL.md), *After the first install* and
+   *What the person hears*. The same at an upgrade is the parent's decision 5.
 3. **The refusal is first seen live in DriftSense** *(the user, 2026-11-28: "давай сразу в
    ДрифтСенс", of the two put to them — a scratch folder of invented secrets, or that tree at
    once)*. Run by that tree's own harness session, which did not build it, on its person's word
@@ -70,15 +64,16 @@ marks at the hosts edge fall and the ticket closes. Waiting on the person: the n
    which a line cannot name as built
    ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)).
    That tree closes them by its own means *(the user, 2026-11-29: «вот пусть сам себе и
-   закроет»)*; whether a line can name such a file is not decided.
+   закроет»)*; whether a line can name such a file is decision 6. →
+   [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**.
 4. **A helper's own call is taken on the host's documentation, not seen live** *(the user,
    2026-11-30: "Да, принять", of the two put to them — take it on the documentation, or try
    again under another permission mode)*. The host documents that its call before a tool fires
    for a helper's calls; both tries to see it were refused by the host's classifier before a
    helper started, and that refusal is not worked round.
-   [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**, keeps it as not
-   seen. → the criterion of
-   [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md).
+   The ticket's criterion says so. →
+   [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**, which keeps it as
+   not seen.
 5. **At a refusal the agent reads the host's own words or the reason, by the way of access and
    the host** *(the user, 2026-11-30: «при чтении и правке агент видит слова хоста ИЛИ нашу
    причину, в зависимости от способа доступа и хоста же. не надо ничего расписывать особо», of
@@ -89,6 +84,7 @@ marks at the hosts edge fall and the ticket closes. Waiting on the person: the n
 6. **The script resolves `..`, so a line may name a file in a folder beside the tree** *(the
    user, 2026-11-30: «да, научи скрипт сворачивать»)*. The hook holds such a line at a path
    field and in a shell; whether the host's own rule holds it is unseen —
-   [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md).
+   [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md). →
+   [the script](../../.agents/scripts/gw/before_tool.py).
 
 Evidence: [q-wjv4mi](evidence/q-wjv4mi.md)

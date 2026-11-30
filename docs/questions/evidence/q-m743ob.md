@@ -37,3 +37,15 @@ closes them itself. As the keeper reads it, and told the person so: a note sayin
 files* does not reach a file outside the tree while a line cannot name one, so such a tree
 closes its own by its own means, on its person's word there, and what it builds comes up to
 core as this question's evidence.
+
+## A line that leaves the tree is held at the hook, 2026-11-30
+
+The person, on the refusal's ticket: «да, научи скрипт сворачивать»
+([q-wjv4mi](../q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md), decision 6). `before_tool.py` resolves `.` and `..` by the text
+alone, so a line `../<folder>/<file>` refuses a file tool's call that names that file by any path
+and a shell command that holds its name; held by a test. Not seen: the host's own rule the
+installer writes for such a line, `Read(/../<folder>/<file>)`. The judge of that ticket, on its
+third pass: the installer's report says without a qualifier that the host's rule keeps a listed
+file out of a search, and the harness skill and the mechanism's doc say nothing of such a line.
+The recipient whose files stand beside its tree was told the same day and asked for what it sees
+of the host's rule on a decoy.

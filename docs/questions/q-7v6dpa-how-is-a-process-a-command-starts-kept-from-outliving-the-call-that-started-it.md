@@ -24,7 +24,7 @@ check, never a rule
 ([q-bsd3ga](q-bsd3ga-which-forbidden-actions-does-the-host-refuse-instead-of-trusting-the-agent.md)
 decision 1, 2026-10-14). Core's one script before a host's call, `before_tool.py`, is wired only in
 a tree that lists files closed to agents; a refusal of this kind would be its second
-([01-0120.0010's plan](../rfc/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)).
+([01-0120.0010's plan](../rfc/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)).
 
 Open: whether a runaway process is of the kind the host refuses; a rule or a check; and a check by
 what, since a filter by name catches only the commands already seen.

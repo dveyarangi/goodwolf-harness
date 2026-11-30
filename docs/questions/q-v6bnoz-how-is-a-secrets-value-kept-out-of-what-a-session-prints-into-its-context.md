@@ -5,9 +5,9 @@
 - **state** open
 - **owner** [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-29: the refusal for Claude Code seen live in a recipient's tree, two points of it left with the person - q-wjv4mi; the reader and the other two hosts not begun
+- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi; the names local.closed.txt and before_tool.py not yet the person's; the question at an upgrade waits on q-j2ryiq; the reader and the other two hosts not begun
 - **opened** 2026-11-25T07:36:53Z
-- **struck** 2, last 2026-11-26T21:53Z
+- **struck** 3, last 2026-11-30T08:33Z
 
 ## Where it stands
 
@@ -16,7 +16,7 @@ in the host's transcript. The shape below was accepted whole by the person on 20
 ("Принимаю") and is built through
 [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md) and its four slices.
 
-Decided by the person, decisions 1 to 4 (2026-11-26 and 2026-11-27): core stops a known holder from
+Decided by the person, decisions 1 to 4 (2026-11-26 and 2026-11-27), with decision 5 below them: core stops a known holder from
 being printed and looks for nothing printed after the fact; the stop is the host's refusal before
 the call, with no rule in the entry file; the host refuses every call of an agent's that names a
 listed file, a read, a search, a change or a shell command, the masking reader alone let through,
@@ -38,18 +38,21 @@ Not held, and said so to a project that installs it: a read that never names the
 such as a script, a glob or a program that loads it; a copy of a value in a file no list names; a
 value already printed.
 
-Where the work is: Claude Code's refusal,
-[01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) under
+Where the work is: Claude Code's refusal is built, seen live in a recipient's tree on 2026-11-29,
+passed by a judge that did not build it, and closed on 2026-11-30 —
+[01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) under
 [q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
-was seen live in a recipient's tree on 2026-11-29, held by both the host's deny rule and the hook;
-its criteria for a failed check, a tree with no list, what an install reports, the hosts edge and
-`/verify` are open. The reader, Codex and Cursor (`.0020` to `.0040`) are planned and not begun.
-Whether a list may name a file outside the tree is open as
+whose decisions it keeps: the host's deny rule and the hook both hold it, the agent reads the host's
+own words or the reason by the way of access and the host, and a line may leave the tree by `..`.
+The reader, Codex and Cursor (`.0020` to `.0040`) are planned and not begun. Whether the host's own
+rule holds a line that leaves the tree is open as
 [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md).
 
-Next: the remaining criteria of `.0010`; what waits on the person stands under
-[q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
-that a refused read or change shows the host's words and not the reason.
+Open: the names `local.closed.txt` and `before_tool.py`, and the shelf's place, are shipped and not
+yet the person's.
+
+Next: the update notes, with the question of which files hold secrets as the first of them; then
+the reader. Waiting on the person: the names.
 
 ## Decisions
 
@@ -82,5 +85,14 @@ that a refused read or change shows the host's words and not the reason.
    be refused every command, the one that returns it included. The narrowing is the keeper's,
    not the person's decision: the person was told of it on 2026-11-27, when the decision was
    asked again and kept, and the same trial watches it.
+5. **The person is asked which files still hold secrets at an upgrade too, not at the first
+   install alone** *(the user, 2026-11-28: "не только в первую. при апгрейде тоже надо бы")*: no
+   home yet. Nothing an update runs carries an instruction said once to the tree that takes it;
+   what would is the note of
+   [q-j2ryiq](q-j2ryiq-how-does-a-recipient-learn-what-a-harness-change-asks-of-it-before-taking-it.md),
+   taken into work next, with this as its first note *(the user, 2026-11-28: "Да, следующими",
+   of the two put to them - the notes next, or a line in every update's report)*. Until a note
+   stands, the keeper tells the sessions of the trees it reaches. Moved here from the closed
+   question of Claude Code's refusal, where it was made.
 
 Evidence: [q-v6bnoz](evidence/q-v6bnoz.md)

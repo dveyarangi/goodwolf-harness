@@ -34,5 +34,5 @@ Open: all of it; Cursor's sidecar has the call refusal unobserved, its form know
 documentation of its edit refusal.
 
 Next: the ticket waits on
-[01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
+[01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
 progress, for the list and the script; nothing waits on the person here.

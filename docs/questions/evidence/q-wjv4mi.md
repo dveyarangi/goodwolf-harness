@@ -114,3 +114,18 @@ The four ticked boxes went to main in another session's commit, ecf4d7ce, whose 
 picked by a pattern; the lines stand as written
 ([the register](../../rule-failures.md), *A directory-wide add committed another session's work
 in progress*).
+
+## The judge's third pass, 2026-11-30
+
+The same judge, on the two commits that landed decisions 5 and 6, with a full run of the suite
+at the second of them, 1354 tests: passes, the ticket's verification met. Every place that spoke
+of what the agent reads at a refusal says decision 5, and the sidecar contradicts none; the test
+of a line that leaves the tree proves decision 6 and claims nothing of the host's rule.
+
+Mended with the close: one flat line of the plan on what the host shows the agent, and the third
+name, the shelf's place, missing from this entry.
+
+Left under [q-m743ob](../q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md): decision 6 stands in the plan, this entry and a `TODO`
+only — the skill and the mechanism's doc say nothing of a line that leaves the tree, and the
+installer's report says without a qualifier that the host's rule keeps a listed file out of a
+search, where that rule is unseen for such a line.

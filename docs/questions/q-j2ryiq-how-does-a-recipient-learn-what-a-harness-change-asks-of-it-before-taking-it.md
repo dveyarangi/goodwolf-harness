@@ -31,7 +31,7 @@ updating. No releases mechanism of its own. Split into three slices, all Planned
 [q-66jqtu](q-66jqtu-how-does-a-recipient-learn-which-releases-stand-between-it-and-the-latest.md).
 
 Taken into work next, after the live check of
-[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
+[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 *(the user, 2026-11-28: «Да, следующими»)*, ahead of
 [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)
 *(the user, 2026-11-29)*. Its first

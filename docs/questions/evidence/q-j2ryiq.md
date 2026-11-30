@@ -5,7 +5,7 @@
 ## As it stood before the form — 2026-11-28
 
 Taken into work next, after the live check of
-[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
+[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
 on the person's word of 2026-11-28: "Да, следующими", of the two put to them for a question an
 upgrade must ask once — the notes next, or a line in every update's report.
 

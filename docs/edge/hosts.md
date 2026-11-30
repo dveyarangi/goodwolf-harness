@@ -13,8 +13,8 @@ message where the host carries them, with the entry file's rule as the floor whe
 with a message, where the host carries it, the passages of the entry file that changed under the
 session since its context took the file in, once, or a request to read it again where they are
 too many; and a hook that never fails the host, so a problem becomes a line of context
-<straw-dog question="q-wjv4mi">— save, in a tree that lists files closed to agents, the one
-before its tools, below</straw-dog> ([architecture](../architecture.md), *the store*).
+— save, in a tree that lists files closed to agents, the one
+before its tools, below ([architecture](../architecture.md), *the store*).
 
 **Required of a host, to be reached in full:**
 
@@ -40,22 +40,19 @@ Where the window does not reach the agent, as in Cursor, a session sees another'
 it draws its window itself, as the entry file's rule asks, and the refusal at a hold is the one
 stop that needs no window.
 
-<straw-dog question="q-wjv4mi">
-**Promised to a project that keeps a list of the files that hold secrets** — **⚠ pending —
-[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
-its verification**:
+**Promised to a project that keeps a list of the files that hold secrets**:
 an agent's call that names a listed file — a read, a search, a change, a shell
 command — is refused before it runs, and the agent reads the host's own words or the reason, by
 the way of access and the host, in each host whose sidecar says the
 refusal was seen there; a tree that keeps no list has no call before its tools. It asks of a host
 a hook before every tool call that can refuse the call and tell the agent why. Not promised: a
 read that never names the file to the host, a copy in a file the list does not name, a value
-already printed, and a file the person hands the agent. Where the check is reached and cannot
+already printed, and a file the person hands the agent. <straw-dog question="q-hqk736">Where the
+check is reached and cannot
 decide — no interpreter recorded, a fault of its own — every call is refused until the person
 mends it: in a tree that keeps a list this is the one hook that may stop the host's work, where
-every other hook's problem becomes a line of context. A hook the host cannot start lets the call
-through.
-</straw-dog>
+every other hook's problem becomes a line of context.</straw-dog> A hook the host cannot start
+lets the call through.
 
 <straw-dog question="q-5jcptm">
 **Required of a host, to guard the files a mechanism controls** — an edit to such a file refused
@@ -130,12 +127,10 @@ Each sidecar names its own parts.
 - <straw-dog question="q-5jcptm">An edit to a file a mechanism controls is refused
   while the skill it names is not loaded in the session — **⚠ unguarded**: the guard is not
   built</straw-dog>
-- <straw-dog question="q-wjv4mi">In a tree that keeps a list of the files that hold secrets, an
+- In a tree that keeps a list of the files that hold secrets, an
   agent's call that names a listed file is refused before it runs — *validated by:*
   `.agents/scripts/gw/test/test_before_tool.py`; the wiring,
-  `.agents/scripts/gw/test/test_harness.py`; live — **Call refusal**, **⚠ pending —**
-  [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
-  its verification</straw-dog>
+  `.agents/scripts/gw/test/test_harness.py`; live — **Call refusal**
 - <straw-dog question="q-hqk736">Where the check of the closed files is reached and cannot
   decide — no interpreter recorded, a fault of its own — every call is refused, and the reason
   names the step the person runs — *validated by:*

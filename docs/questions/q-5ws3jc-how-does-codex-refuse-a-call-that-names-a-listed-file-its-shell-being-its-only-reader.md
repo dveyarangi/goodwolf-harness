@@ -29,9 +29,9 @@ observed live by someone who did not build it; Codex's record at the hosts edge 
 and what the hook does not hold, observed, never assumed from the other host.
 
 Open: what Codex's hook lets past. It waits on
-[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
+[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
 In progress, for the list and the script.
 
-Next: [01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
+Next: [01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 finished, then this ticket's `/plan`; its rung, load-bearing, is above the dial, so the plan's
 decisions are the person's, and nothing waits on the person before then.
