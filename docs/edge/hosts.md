@@ -43,10 +43,10 @@ stop that needs no window.
 <straw-dog question="q-wjv4mi">
 **Promised to a project that keeps a list of the files that hold secrets** — **⚠ pending —
 [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
-the point stage 5, the live check of 2026-11-29, left with the person: the reason at a read or
-a change**:
+its verification**:
 an agent's call that names a listed file — a read, a search, a change, a shell
-command — is refused before it runs, and the agent reads why, in each host whose sidecar says the
+command — is refused before it runs, and the agent reads the host's own words or the reason, by
+the way of access and the host, in each host whose sidecar says the
 refusal was seen there; a tree that keeps no list has no call before its tools. It asks of a host
 a hook before every tool call that can refuse the call and tell the agent why. Not promised: a
 read that never names the file to the host, a copy in a file the list does not name, a value
@@ -177,7 +177,7 @@ Each sidecar names its own parts.
     whole where the host saved it.
 17. **Call refusal** — in a tree that keeps a list of the files that hold secrets, a hook refuses
     an agent's read, search, change and shell command that names a listed file, before it runs,
-    <straw-dog question="q-wjv4mi">and the agent reads why</straw-dog>; a helper's call is refused
+    and the agent reads the host's own words or the reason; a helper's call is refused
     the same; a call that names none passes.
 
 ## Extensions

@@ -90,6 +90,13 @@ class AFileTool(Calls):
         self.assertRefused("Grep", pattern="token", path="config/../config/secrets.yml")
         self.assertPassed("Read", file_path=f"{self.root}/config/../docs/secrets.yml")
 
+    def test_a_line_that_leaves_the_tree_closes_the_file_beside_it(self) -> None:
+        self.write(before_tool.LIST, "../beside/keys.env\n")
+
+        self.assertRefused("Read", file_path=str(self.root.parent / "beside" / "keys.env"))
+        self.assertRefused("Bash", command="cat ../beside/keys.env")
+        self.assertPassed("Read", file_path=str(self.root / "beside" / "keys.env"))
+
     def test_text_that_only_mentions_a_listed_file_is_written_freely(self) -> None:
         notes = str(self.root / "docs" / "notes.md")
 

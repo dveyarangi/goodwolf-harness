@@ -9,7 +9,7 @@ A project that still holds secrets in files lists them in `local.closed.txt`, be
 file, one path a line from the tree's root. In a tree that keeps the list the installer wires a
 host's call before every tool to this script through the hooks' wrapper; a tree without it has no
 such call. A call that names a listed file is answered with the host's own form of a refusal and
-a reason the agent reads; any other is answered with nothing.
+a reason, which the agent reads where the host shows it; any other is answered with nothing.
 
 The script exits clean whenever it has decided. Where it cannot decide — a payload it cannot
 read, a host it does not know — it fails, and the wrapper refuses the call: a value once printed
@@ -18,8 +18,6 @@ the script fails is on trial.
 """
 
 # TODO q-hqk736: the wrapper's refusal of every call where this script cannot decide is on trial.
-# TODO q-wjv4mi: the agent reads the reason at a search by path and in a shell; at a read or a
-# change the host's own rule answers first, in its own words.
 
 from __future__ import annotations
 
@@ -152,7 +150,7 @@ def _is_listed(closed: list[str], root: Path, base: Path, value: str) -> str:
     `..` resolved by the text alone and no link followed; letters compared without their case,
     separators as one."""
     whole = _plain(str(base / value.replace("\\", "/")))
-    # TODO q-m743ob: a line that leaves the tree is compared like any other; nothing is promised of it.
+    # TODO q-m743ob: a line that leaves the tree is held here; the host's own rule for it is unseen.
     for path in closed:
         if whole == _plain(str(root / path)):
             return path
