@@ -72,3 +72,7 @@ The functional question, the three outcomes, one person's saved conversations, a
 > It presumes that “shared context” is identifiable, that lower restoration effort is desirable, and that preserving obligations is usually preferable to revising them. It treats corrections as interventions with recognizable descendants. It also risks treating saved conversations as a complete behavioral record and several weeks as enough exposure to judge prevention.
 > 
 > An evaluation should therefore declare its units and denominators, distinguish observation from inference, and report unresolved cases. Independent coding of a sample can expose ambiguous categories; it cannot repair missing evidence. Confidence: **high** in these limitations as properties of the proposed evidence.
+
+## Where it stood, as written before the rewrite — 2026-10-26
+
+The user asked on 2026-10-26 for a retrospective across all of this project's sessions, including Claude Code: continuity, reliable change, and learning that lasts, read over time. The evidence review distinguishes particular demonstrated improvements from a trend in total human effort, preservation failures, or successful transfer per later opportunity. No change to the method is decided by this reading.

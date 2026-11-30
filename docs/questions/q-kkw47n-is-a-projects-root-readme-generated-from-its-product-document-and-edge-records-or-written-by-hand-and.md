@@ -9,6 +9,35 @@
 - **opened** 2026-10-12T23:49:52Z
 - **struck** 3, last 2026-11-09T12:41Z
 
+## Where it stands
+
+A project's root README says what the project is for and how to take and extend it; the question
+is whether it is generated from the product document and the edge records, or written by hand and
+checked against them.
+
+Agreed *(the user, 2026-10-25)*: one front page per project, its root README, which in this tree
+also ships as the harness's front page as written (decision 1); written by hand and checked, not
+generated (decision 2, a straw dog while [q-i3xruh](q-i3xruh-what-would-show-that-the-root-readme-can-be-generated-from-the-product-document-rather-than-written-by.md) asks what would show it can be generated);
+the check holds both ways — a paragraph saying what the project is for carries a mark naming the
+answers it stands on, and the README comes due for a re-read when the product document or the edge
+records move (decision 3); the page is written in a marked source and the README is its mechanical
+copy, each paragraph a claim, an explanation or an experiment (decision 4, a straw dog while
+[q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md) is open). The page's principles are the re-reader's brief, not the ticket's criteria
+*(the user, 2026-11-09, decision 5)*. Merged here: which text a host's user meets is derived from
+the hosts edge record — the README's list of hosts and the harness skill's install section the
+candidates (evidence: *Carried from q-5prhbl — 2026-11-25*).
+
+Not built: the product mechanism's row for the README reads *not yet*, and the README, written by
+hand, links no part of the product document.
+
+Open: how an experiment's mark names its question, which waits on [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md); the source's path
+and the marks' syntax, which are the plan's.
+
+Next: decisions 1 to 4 landed in their homes and
+[01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), In
+progress, rewritten to the feature and planned; the marks of an experiment wait on the person
+through [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md).
+
 ## Decisions
 
 1. **One front page per project: its root README**, told by the product mechanism from that

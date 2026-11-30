@@ -8,6 +8,30 @@
 - **opened** 2026-10-25T20:49:23Z
 - **struck** 0, last 2026-10-25T20:49Z
 
+## Where it stands
+
+Every session reads one shared place at each step — the others' positions, its own messages —
+and something has to carry it.
+
+Agreed: a tree has one holder of the truth, a server, through which every write, every id, the
+rows, the window and the web page go, in one mode for every session; the rows live in the server's
+`gw.sqlite`; one machine is built first *([q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md) decisions 1, 10 and 16, the user,
+2026-10-26 and 2026-11-09)*. This entry's decisions 1 to 3 — two machines with a local mode first,
+neither a folder outside the tree nor SQLite nor a server, a git ref — are withdrawn, superseded by
+those *(the person, 2026-11-22, [q-4jh6qr](q-4jh6qr-what-do-the-store-decisions-derived-anew-on-2026-11-09-leave-unsaid-of-the-earlier-decisions-they-meet.md) item 1)*; decision 4 cites decisions of
+[q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md) no longer in its list. What bounds any carrier was measured on 2026-10-25
+(evidence: *What bounds it, 2026-10-25*).
+
+Not built: the server, the rows' database and the questions' branch are open slices of
+[01-0010.0250](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md);
+the rows stand as files under `docs/sessions/rows/` meanwhile.
+
+Nothing is open here; what remains is [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)'s.
+
+Next: this entry closes superseded once those decisions land in the architecture with
+[01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)'s
+stage 0; nothing waits on the person.
+
 ## Decisions
 
 1. **Two machines per project, a local mode first** *(the user, 2026-10-25)*: sessions of one

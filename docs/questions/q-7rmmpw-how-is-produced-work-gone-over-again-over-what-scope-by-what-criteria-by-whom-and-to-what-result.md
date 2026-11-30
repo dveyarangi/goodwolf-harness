@@ -10,6 +10,34 @@
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 3, last 2026-11-20T18:22Z
 
+## Where it stands
+
+Produced work — a page, a slice, a rule — is gone over again in many ways, each with its own
+scope, criteria, reader and result, and nothing gives them one shape.
+
+Agreed: the one who built a thing does not judge it; the judge is a subagent the builder starts,
+given what is to be judged and where its evidence stands, never the builder's conclusion, and the
+builder closes on its verdict *(the user, 2026-10-25, decision 1)*, standing as a straw dog in the
+entry file's general rules.
+
+Not built: nothing makes a judge happen or says when one must. An inventory found thirty-nine
+places where the instructions have a thing read, tried or judged, ten kinds of reader, the step
+that closes work run by its producer, and the builder not judging written in three homes in
+different words (evidence: *The person, 2026-11-21: a judging mechanism, with its kinds of
+judges*).
+
+Proposed, for an opinion and not decided: a judging mechanism with kinds of judges, owning the
+principle, how a judge is made to happen, and settings such as the check before a finding that a
+thing cannot be done *(the person, 2026-11-21)*.
+
+Open: whether going over work has one shape — the pass
+[01-0030](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
+whether the review of the front page by outside agents, kept at the user's word, becomes a skill or
+a case of the pass; when a judge must happen; whether judging is a mechanism, and whose.
+
+Next: the align on it after `/pack` is built *(the user, 2026-11-21: "После /pack")*; its
+decisions wait on the person.
+
 ## Decisions
 
 1. The one who built a thing does not judge it; where that applies — a ticket's criterion is one

@@ -12,12 +12,27 @@
 
 ## Where it stands
 
-A rule reaches the agent as text and is trusted; a host's hook can refuse the act instead. An act
-off the agent's autonomy ladder is held by such a check, never by a rule. The guard on the files a
-mechanism controls is aligned under
-[q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md),
-its `Where it stands` accepted 2026-10-25. Open: the switches — a commit or a push while its switch
-says `ask` — on which hosts, and where the hook's configuration stands beside a project's own.
+A rule reaches the agent as text and is trusted; a host's hook can refuse the act instead.
+
+Agreed: an act off the agent's autonomy ladder is a security setting held by a mechanical check,
+never a rule *(the user, 2026-10-14, decision 1)*. [q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md) names such acts — `reset
+--hard`, a force-push, a message to a person, an install outside the tree — and the entry file adds
+the dial itself, whose edit the host is to refuse (a straw dog bound here). Commit and push are not on the ladder:
+work closes with its commit, and a push follows the project's way of working with git
+([q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)). The guard on the files a mechanism controls is aligned under [q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md), its
+`Where it stands` accepted 2026-10-25, and cut into four slices *(the user, 2026-10-26)*;
+[01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md) is Blocked on its
+trigger, taken only if the second reading of [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md), once the new system of roles is built,
+shows sessions still acting without their skill *(the user, 2026-11-25)*.
+
+Built: one refusal — in Claude Code, a call naming a file on the project's list of secret holders
+(01-0120.0010, In progress, under [q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)).
+
+Open: which acts off the ladder the host refuses, on which hosts, and where the hook's
+configuration stands beside a project's own.
+
+Next: the list of acts the host refuses, a load-bearing decision, which waits on the person; the
+guard waits on its trigger.
 
 ## Decisions
 

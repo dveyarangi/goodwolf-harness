@@ -10,6 +10,45 @@
 - **opened** 2026-10-03T11:36:22Z
 - **struck** 3, last 2026-11-16T14:47Z
 
+## Where it stands
+
+A skill that states another's work — `/align` once carried `/impact`'s checks, `/edge`'s and
+`/ticket`'s — makes a rule appear twice and lets two skills contradict. The aim, as
+[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md)
+states it: every skill states only what it owns, what an installed mechanism asks of it arrives
+installed, and a rule appears once.
+
+Agreed:
+- Every skill has a mechanism, with the mechanism's doc at the least; none is left unowned
+  *(the user, 2026-11-16, decision 1)*.
+- What shows the machinery is the debugging mechanism's, a pair of rules swapped by the `debug`
+  setting; the rest of a reply's form is the voice's
+  *(the user, 2026-10-25, [q-l36vii](q-l36vii-which-mechanism-owns-how-a-reply-is-laid-out-for-its-reader-debugging-or-interaction-and-what-does-it.md))*.
+- A spec is no separate document *(the user, 2026-10-15,
+  [q-hzwok3](q-hzwok3-what-does-spec-own.md))*; folding the five left is
+  [q-6mkomo](q-6mkomo-how-are-the-five-specs-folded-into-the-questions-they-argued-and-their-files-retired.md).
+
+Now: twelve mechanisms are declared and sixteen of the twenty-six skills claim one. Ten say `not
+yet`, each a straw dog bound to the question of what it owns: `/advise`, `/align`, `/celebrate`,
+`/commit`, `/devops`, `/discover`, `/dream`, `/impact`, `/review-architecture`, `/skill-up`.
+
+Proposed: one research mechanism holding `/discover` and `/impact` together *(the user, 2026-11-21,
+as a perhaps)*.
+
+Open: which of the ten get a mechanism each and which share one, each at its own question; how the
+shape check holds a skill to naming no skill of another mechanism
+([q-43dten](q-43dten-how-does-the-shape-check-hold-a-skill-to-naming-no-skill-of-another-installed-mechanism.md));
+which rule governs where two meet
+([q-esfr23](q-esfr23-when-two-rules-can-each-be-satisfied-and-they-meet-which-one-governs-and-where-is-that-said.md));
+who owns the straw dogs
+([q-ktwi2e](q-ktwi2e-which-mechanism-is-responsible-for-the-straw-dogs.md)).
+
+Next: 01-0016 is Planned behind
+[01-0014](../tickets/01-0014-scope-reads-the-same-everywhere.md),
+[01-0011.0100](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) and
+[01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md); each
+skill's owner is the person's to decide, above both dials.
+
 ## Decisions
 
 1. **Every skill has a mechanism, with its doc at the least** — the user, 2026-11-16, in the align
