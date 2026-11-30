@@ -7,3 +7,32 @@
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:56Z
 - **struck** 0, last 2026-10-25T22:48Z
+
+## Where it stands
+
+The entry file still carries, as authored text, rules the question store owns — the *Straw dogs*
+section and the head table's rows for a turn's store calls — so an install cannot add the store
+with them or leave them out apart from the rest.
+
+Agreed in
+[q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)
+*(the user, 2026-10-25 and 26)*: every rule has an owner, the store with its straw dogs among them
+(decision 2); a part of a reply moves with the mechanism whose occasion it shows, and a straw dog
+with its text (decision 5); the entry file has one section per mechanism (decision 8).
+
+Proposed only, by
+[01-0017.0050 the-store-takes-its-text-from-the-entry-file](../tickets/01-0017.0050-the-store-takes-its-text-from-the-entry-file.md),
+Planned: both move into the store's rules file, a new id each and one authority line, a citation
+turned to words, a straw dog keeping its wrapper where the rule is authored; each move shown to the
+person before it lands, *a rule* being this tree's dial; a fresh agent reading the entry file before
+and after names no rule lost or changed.
+
+Open: the head-table rows stand inside a straw dog of the voice,
+[q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md),
+and their move is to be agreed with
+[01-0016.0030](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md), In progress. The
+ticket's line numbers no longer match the entry file. Nothing has moved yet.
+
+Next: the ticket waits on
+[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the section per
+owner, Ready; after it, each move waits on the person's look before it lands.

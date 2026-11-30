@@ -7,3 +7,32 @@
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-26T22:00:58Z
 - **struck** 0, last 2026-11-26T22:00Z
+
+## Where it stands
+
+A tree that lists the files holding secrets needs, in Cursor, the refusal Claude Code gives: a
+read, a change or a shell command naming a listed file refused, the masking reader alone let
+through. Cursor lets a call through when its hook fails unless told otherwise, and whether its hooks
+fire in its command-line agent its documentation does not say.
+
+Agreed in
+[q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
+*(the user, 2026-11-26 and 27, decisions 2 to 4)*: the stop is the host's refusal before the call,
+of every call that names a listed file, and where the check cannot run the call is refused — on
+trial under
+[q-hqk736](q-hqk736-does-a-check-of-closed-files-that-refuses-every-call-when-it-cannot-run-stop-work-often-enough-to-be.md).
+Settled by the keeper beneath those: the hosts come one at a time, Cursor last, and a host's record
+claims the refusal only once it was seen live there.
+
+Proposed only, by
+[01-0120.0040 cursor-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0040-cursor-refuses-a-call-that-names-a-listed-file.md),
+Planned: Cursor's hooks before a tool and before a file is read answered by the same script as
+Claude Code's; the entry written to refuse when the hook fails; what is seen of the command-line
+agent written at the [hosts edge](../edge/hosts.md) — or the edge saying what Cursor cannot hold.
+
+Open: all of it; Cursor's sidecar has the call refusal unobserved, its form known only from the
+documentation of its edit refusal.
+
+Next: the ticket waits on
+[01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
+progress, for the list and the script; nothing waits on the person here.

@@ -7,3 +7,30 @@
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-26T22:00:53Z
 - **struck** 0, last 2026-11-26T22:00Z
+
+## Where it stands
+
+In a tree that lists the files holding secrets, the host refuses every call of an agent's that
+names one; the agent still needs a way to learn what such a file holds — its names and its
+structure — with no value reaching its context.
+
+Agreed in
+[q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
+*(the user, 2026-11-26, decisions 2 and 3)*: the masking reader is the one call let through, the
+refusal's own text names it, and the entry file carries no line for it; a listed file is changed by
+the person until the secrets leave it, so the reader changes nothing. Settled by the keeper beneath
+those: the reader prints names and structure and never a value, whatever its key is called — a
+filter by key names has already printed one — and of a form it does not know it prints nothing, so
+an unknown form fails closed.
+
+Proposed only, by
+[01-0120.0020 an-agent-reads-a-listed-file-without-its-values](../tickets/01-0120.0020-an-agent-reads-a-listed-file-without-its-values.md),
+Planned: proved on a fixture whose secret sits under a harmless name and one whose value runs over
+several lines; the reader's command let through by the script that answers the host's call, seen
+live in Claude Code by someone who did not build it.
+
+Open, the plan's: which forms the reader knows, and its command. Nothing of it is built.
+
+Next: the reader waits on
+[01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
+progress, whose refusal text its command joins; nothing waits on the person here.
