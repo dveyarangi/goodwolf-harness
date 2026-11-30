@@ -15,7 +15,7 @@
 
 [q-zxnc6y](../../questions/q-zxnc6y-what-is-a-session-to-the-harness-and-which-mechanism-keeps-its-lifecycle.md),
 its *Where it stands* accepted 2026-10-22 and its six decisions; the split assessed in
-[its impact of the split](../../questions/q-zxnc6y-what-is-a-session-to-the-harness-and-which-mechanism-keeps-its-lifecycle.md#impact-of-the-split-2026-10-22)
+[its impact of the split](../../questions/evidence/q-zxnc6y.md#impact-of-the-split-2026-10-22)
 — proceed, as one ticket. Minted on the user's word, 2026-10-22.
 
 ## What to build
