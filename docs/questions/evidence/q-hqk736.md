@@ -21,3 +21,8 @@ hold it.
 JSON, made by hand by the session that ran the check, was refused by the wrapper as built. No
 session's work was stopped by it; a payload the host itself sends malformed would stop every
 call, and none was seen.
+
+**The step the refusal names, 2026-11-30**, from the judge's second pass on the refusal's ticket:
+where the script fails, the wrapper's text names `harness.py . --check`, which tells whether the
+copy is whole. For the one fault met so far, a payload the script cannot read, it would report
+nothing wrong — a step is named, and it does not mend that case.

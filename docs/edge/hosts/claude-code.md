@@ -114,7 +114,7 @@
   PowerShell's `Get-Content` refused; a search over the folder printed no line of the file, with a
   `glob` that includes it and without. Not tried under it: a change, a helper, a program the host
   does not recognise.
-  In a tree with a list, wired by an update — seen 2026-11-29, desktop app, Claude Code 2.1.299,
+  In a tree with a list, wired by an update — seen 2026-11-29, desktop app as that session said on 2026-11-30, Claude Code 2.1.299,
   Windows 11, Git Bash, permission mode `auto`, by a recipient's own session that did not build it, on a
   decoy of invented values, the list holding its one line. The session's start said nothing of
   closed files. Where the host's rule and the hook both stand, the rule answers a file tool
