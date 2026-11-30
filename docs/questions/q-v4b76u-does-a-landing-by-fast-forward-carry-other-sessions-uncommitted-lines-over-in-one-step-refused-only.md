@@ -34,8 +34,9 @@ happening. A host's own instruction to its agent never to stash does not speak o
   мультиагентную работу".
 - It moves another session's uncommitted lines. The session mechanism's rule of a commit and the
   maintain mechanism's rule of drift both leave such lines to the session that wrote them.
-- The parent question holds the two beside it: a change to a shared file committed in the turn
-  that made it, under which fewer uncommitted lines would stand in a landing's way, and one test
-  run at a time.
+- The parent question holds the three beside it: a change to a shared file committed in the turn
+  that made it, under which fewer uncommitted lines would stand in a landing's way; one test
+  run at a time; and a commit refused where it adds or removes a line none of its session's
+  calls did, the gate that knows whose lines are whose.
 
 Nothing is decided and nothing built in core.
