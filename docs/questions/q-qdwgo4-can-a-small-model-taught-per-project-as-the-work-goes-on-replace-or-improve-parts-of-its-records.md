@@ -9,31 +9,27 @@
 
 ## Where it stands
 
-The person, 2026-11-25, as a research question for later: "is it feasible to teach a lesser model as
-the interaction via harness develops, per project, to replace or improve chunks of md memory in
-/docs and/or instructions and mechanisms?" Nothing is researched and nothing is built.
+The person asked, as research for later, whether a smaller model taught per project, as the work
+through the harness goes on, could replace or improve parts of what the harness keeps as text: the
+records of `docs/`, the instructions an agent reads, or a mechanism's judging step, such as which
+question a message belongs to — in each case in place of the text or beside it.
 
-Asked together, and perhaps answered apart: a taught model in place of the **records** of `docs/`; in
-place of the **instructions** an agent reads; in place of a **mechanism's** judging step, such as
-which question a message belongs to; and in each case replacing the text or standing beside it.
+Agreed: nothing. Nothing is researched and nothing is built.
 
-What the research is owed from here, the agent's reading of 2026-11-25, unresearched:
+Proposed by the agent, unresearched, as what the research is owed (evidence: *The person's question
+and the agent's first reading — 2026-11-25*): what it would relieve — the context re-read that is
+most of this tree's tokens
+([q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md)); what it
+would have to keep — a record's address, date and winning side, a decision rewritten in one place,
+the person reading what the agent reads; what it would learn from — the sessions' transcripts, the
+person's corrections, the rule-failure register, with the secrets a transcript may hold
+([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md));
+what would judge it — the same cases with the text, with the model and with neither
+([q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md));
+and where it would run, at what cost to a project that installs the harness.
 
-- **What it would relieve.** Pain 2, the roadmap's first row: 98.1% of this tree's tokens were context
-  re-read ([q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md), 2026-10-11).
-- **What it would have to keep.** A record has an address, a date, and a side that wins when it
-  disagrees with the code; a decision reversed is rewritten in one place, and the person reads what
-  the agent reads.
-- **What it would learn from.** The sessions' transcripts
-  ([q-xktbb6](q-xktbb6-what-does-this-project-session-history-show-about-continuity-reliable-change-and-lasting-learning-over.md)),
-  the person's corrections
-  ([q-pwf6h5](q-pwf6h5-how-does-a-session-write-the-method-of-its-own-work-as-it-goes-from-the-persons-corrections-or-of-its.md)),
-  the rule-failure register — and a transcript may hold a secret
-  ([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)).
-- **What would judge it.** The same cases with the text, with the model and with neither
-  ([q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md)).
-- **Where it would run.** The hosts answer with models of their own; where a taught one could be
-  called from, and at what cost to a project that installs the harness, is not looked at.
+Open: all of it, and whether the four forms are one question or several.
 
-An outside reading of this harness named parametric memory once, 2026-10-08, and found nothing here
-it maps to: [nothing is trained](../research/discover-recall-structure-2026-10-08.md#nothing-to-take).
+Next: none scheduled — the person raised it for later, and nothing waits on them.
+
+Evidence: [q-qdwgo4](evidence/q-qdwgo4.md)

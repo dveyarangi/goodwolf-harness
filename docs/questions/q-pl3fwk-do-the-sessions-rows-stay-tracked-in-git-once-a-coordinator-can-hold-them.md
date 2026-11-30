@@ -11,11 +11,30 @@
 
 ## Where it stands
 
-The rows leave git: they and each session's sign of life live in `gw.sqlite`, one SQLite database
-in the project's common Git directory, shared by every worktree and in no commit; the window
-memory stays the hook's cache; the questions stay files. Carried by
-[01-0010.0250.0090](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md); messages between
-sessions and a question's counters are thought over apart.
+The sessions' rows are files under `docs/sessions/rows/`, tracked in git: they churn commits and
+stand changed and uncommitted in a shared checkout, while nothing reads their history (evidence:
+*Evidence, 2026-10-30*). Once a server can hold them, do they stay?
+
+**Agreed: they leave git.** The rows live in the server's `gw.sqlite`, one SQLite database in the
+project's common Git directory, shared by every worktree and in no commit; registering, being seen,
+silence, the end, a hold, a take and a release are calls into it, and the session record committed
+at `/conclude` keeps what is kept *(the user, 2026-11-09, decision 10 of
+[q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md#decisions),
+which supersedes decision 1 below)*. Each session's sign of life becomes a field of its row; the
+window memory stays the hook's cache in the temp folder *(the user, 2026-10-30, decision 3)*. The
+questions stay files.
+
+**Until the server runs**, a clone's rows are one set of files in its main working tree, read and
+written from every worktree *(the user, 2026-11-20, [the architecture](../architecture.md))*.
+
+**Open here**: nothing of the answer. Messages between sessions are thought over at the parent,
+[q-2gw24v](q-2gw24v-how-do-running-sessions-reach-each-other-beyond-one-working-directory.md), and a
+question's counters as a question of their own.
+
+Next: [01-0010.0250.0090 the-rows-live-in-a-database](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md)
+builds it once the server stands
+([01-0010.0250.0030](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md));
+nothing waits on the person.
 
 ## Decisions
 

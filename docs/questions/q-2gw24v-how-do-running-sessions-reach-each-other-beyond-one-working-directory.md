@@ -9,6 +9,37 @@
 - **lean** the user, 2026-10-25: only ways that carry over to a network; one shared place every session reads each step by a fast script, for its messages and the others positions; 2026-10-30: messages between sessions to be thought over — a table in the coordinator database proposed
 - **opened** 2026-10-14T21:54:55Z
 
+## Where it stands
+
+Sessions see each other through the rows' folder in one working tree, so sessions in another
+directory, clone or machine do not. The question is how running sessions reach each other — their
+positions and their messages — beyond that.
+
+Agreed *(the user, 2026-10-25)*, decisions 1 to 3, landed in
+[session.md](../../.agents/mechanisms/session/session.md), *Only what a network carries*: only
+ways that carry over to a network; one shared place every session reads at every step by a fast
+mechanical script, for its own messages and the others' positions; the rows' folder, the commits
+and a host's own messages stand in meanwhile, each unreliable.
+
+What carries the place is decided at
+[q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)
+*(the user, 2026-11-09)*: a tree's one server holds the rows in its `gw.sqlite` (its decisions 1
+and 10), and until it runs the scripts write and a session holds the server's role (its 17).
+Building it is
+[01-0010.0250](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md),
+the rows' move
+[01-0010.0250.0090](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md) still
+Planned; how another machine meets the server is
+[q-56s4ar](q-56s4ar-how-does-a-machine-meet-the-trees-one-server.md).
+
+Proposed, not decided: messages between sessions as a table in that database (2026-10-30).
+
+Open: how messages between sessions are carried and read, left here by
+[q-pl3fwk](q-pl3fwk-do-the-sessions-rows-stay-tracked-in-git-once-a-coordinator-can-hold-them.md)
+decision 2.
+
+Next: the messages thought over once the rows live in the database; nothing waits on the person now.
+
 ## Decisions
 
 1. **Only ways that carry over to a network.** The method uses only ways for sessions to reach

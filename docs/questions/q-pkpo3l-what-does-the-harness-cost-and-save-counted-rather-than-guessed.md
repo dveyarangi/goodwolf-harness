@@ -9,4 +9,36 @@
 - **opened** 2026-10-03T10:08:00Z
 - **struck** 2, last 2026-10-11T12:14Z
 
+## Where it stands
+
+What the harness costs — the tokens and the person's turns a unit of work takes — and what it saves
+an agent arriving cold, counted from the hosts' own records rather than guessed. Its ticket,
+[01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md),
+is Planned, its own align not yet held.
+
+**Agreed** *(the user, 2026-10-11)*: it is measured on real product development, not on this tree,
+whose work is conceptual — meteoscape, frost_map and DriftSense's `agents` tree first; tokens are
+counted where a host records them, Claude Code and Codex, and Cursor by turns and steps; a governing
+tree declares the repositories it governs in its `local.rules.md`; the question store is installed
+in DriftSense's `agents` tree; and a comparison with development without the harness stands beside
+the trend. The ledger an install's report keeps of a tree that already has a method is one of its
+instruments *(the user, 2026-10-23,
+[q-n3pc22](q-n3pc22-how-does-an-install-meet-a-tree-that-already-has-a-method-without-losing-it.md))*.
+
+**Read so far**, evidence and no decision (evidence: *As it stood before the form*): a token is
+almost all context re-read, 98.1 % cache reads here, so tokens count steps times context; a ring,
+ticket to commit, reads ≈82,000 tokens in frost_map against 20,000–61,000 for most peers' main
+agents, because this harness re-reads project-wide records at every step
+([the peers](../research/context-tax-peers-2026-10-11.md)); over a week, 37 % of this tree's cost
+is turns another session's letter woke, against 28 % the person's
+([the measure](../research/measures-2026-11-25/REPORT.md)), to be read again once the work on
+sessions lands. Two projects at different stages compare nothing causal.
+
+**Open**: the align the ticket owns — the unit costs are counted against, which of the person's
+turns are burden, the proxies for what it saves, what leaves the machine, the hosts, the cadence and
+a ceiling. Whether sessions load the skill their act needs is counted at
+[q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md).
+
+Next: the ticket's align, which waits on the person to hold it.
+
 Evidence: [q-pkpo3l](evidence/q-pkpo3l.md)
