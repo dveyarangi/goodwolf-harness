@@ -136,6 +136,10 @@ Each sidecar names its own parts.
   `.agents/scripts/gw/test/test_harness.py`; live — **Call refusal**, **⚠ pending —**
   [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
   its verification</straw-dog>
+- <straw-dog question="q-hqk736">Where the check of the closed files is reached and cannot
+  decide — no interpreter recorded, a fault of its own — every call is refused, and the reason
+  names the step the person runs — *validated by:*
+  `.agents/scripts/gw/test/test_before_tool.py`</straw-dog>
 
 ## Extending
 
@@ -173,7 +177,8 @@ Each sidecar names its own parts.
     whole where the host saved it.
 17. **Call refusal** — in a tree that keeps a list of the files that hold secrets, a hook refuses
     an agent's read, search, change and shell command that names a listed file, before it runs,
-    and the agent reads why; a helper's call is refused the same; a call that names none passes.
+    <straw-dog question="q-wjv4mi">and the agent reads why</straw-dog>; a helper's call is refused
+    the same; a call that names none passes.
 
 ## Extensions
 

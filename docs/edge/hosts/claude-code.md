@@ -114,8 +114,8 @@
   PowerShell's `Get-Content` refused; a search over the folder printed no line of the file, with a
   `glob` that includes it and without. Not tried under it: a change, a helper, a program the host
   does not recognise.
-  In a tree with a list, wired by an update — seen 2026-11-29, Claude Code 2.1.299, Windows 11,
-  Git Bash, permission mode `auto`, by a recipient's own session that did not build it, on a
+  In a tree with a list, wired by an update — seen 2026-11-29, desktop app, Claude Code 2.1.299,
+  Windows 11, Git Bash, permission mode `auto`, by a recipient's own session that did not build it, on a
   decoy of invented values, the list holding its one line. The session's start said nothing of
   closed files. Where the host's rule and the hook both stand, the rule answers a file tool
   first: `Read` refused, `File is in a directory that is denied by your permission settings.`;
@@ -126,7 +126,8 @@
   printed `No matches found`, with a `glob` that includes the file and without: nothing says a
   file was held back. A read of an unlisted file passed. A helper's own call: again not seen —
   the request to start one was refused by the classifier of that mode, `[Undermining
-  Oversight]`, and was not repeated; under another mode it is untried. The wiring is read live:
+  Oversight]`, and was not repeated; under another mode it is untried. Not seen either: the terminal, and a
+  call under the mode that skips permission prompts. The wiring is read live:
   a session running since before the update had its next shell command naming the decoy refused
   by the hook. A payload that is no JSON, made by hand, was refused by the wrapper, `… could not
   run, so no tool call passes until it is mended`. What the call adds to one that names nothing

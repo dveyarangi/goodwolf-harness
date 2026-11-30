@@ -2571,17 +2571,30 @@ class TheOriginsCoreInAnEmptyTree(TwoTrees):
         # TODO q-dvsn25: the install alone does not arrive — two mechanisms rely on the local
         # file, which the first install's last step writes — so the gates are read after it.
         self.run_harness("--install")
-        (self.target / "local.rules.md").write_text(
-            "# local — this project's rules\n\n| target | anchor |\n|---|---|\n| `AGENTS.md` | `## Project-local` |\n\n"
-            "## L1 — ours\n\n- **target** `AGENTS.md`\n- **authority** the user, 2026-09-21\n\n<rule>\nOur answer.\n</rule>\n",
-            encoding="utf-8",
-        )
+        self.write_the_local_file()
 
         status, report = self.run_harness("--update")
 
         self.assertEqual({}, {name: gate for name, gate in report["gates"].items() if not gate["passed"]})
         self.assertTrue(report["arrived"], report)
         self.assertEqual(0, status)
+
+    def test_a_list_written_there_is_held_by_the_shelf_the_origin_ships(self) -> None:
+        self.run_harness("--install")
+        self.write_the_local_file()
+        (self.target / before_tool.LIST).write_text("config/secrets.yml\n", encoding="utf-8")
+
+        status, report = self.run_harness("--update")
+
+        self.assertEqual(0, status, report)
+        self.assertEqual("", before_tool._unheld(self.target, before_tool.listed(self.target)))
+
+    def write_the_local_file(self) -> None:
+        (self.target / "local.rules.md").write_text(
+            "# local — this project's rules\n\n| target | anchor |\n|---|---|\n| `AGENTS.md` | `## Project-local` |\n\n"
+            "## L1 — ours\n\n- **target** `AGENTS.md`\n- **authority** the user, 2026-09-21\n\n<rule>\nOur answer.\n</rule>\n",
+            encoding="utf-8",
+        )
 
 
 class TheOriginsOwnHostFiles(unittest.TestCase):

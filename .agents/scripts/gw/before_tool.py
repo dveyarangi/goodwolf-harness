@@ -18,13 +18,16 @@ the script fails is on trial.
 """
 
 # TODO q-hqk736: the wrapper's refusal of every call where this script cannot decide is on trial.
+# TODO q-wjv4mi: the agent reads the reason at a search by path and in a shell; at a read or a
+# change the host's own rule answers first, in its own words.
 
 from __future__ import annotations
 
 import json
+import posixpath
 import re
 import sys
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 
 USAGE = "usage: before_tool.py --hook <host> | --line <host>"
 LIST = "local.closed.txt"
@@ -145,9 +148,11 @@ def _is_held(closed: list[str], command: str) -> str:
 
 
 def _is_listed(closed: list[str], root: Path, base: Path, value: str) -> str:
-    """The listed file a path field's value is, made whole against the call's folder; letters
-    compared without their case, separators as one."""
+    """The listed file a path field's value is, made whole against the call's folder, its `.` and
+    `..` resolved by the text alone and no link followed; letters compared without their case,
+    separators as one."""
     whole = _plain(str(base / value.replace("\\", "/")))
+    # TODO q-m743ob: a line that leaves the tree is compared like any other; nothing is promised of it.
     for path in closed:
         if whole == _plain(str(root / path)):
             return path
@@ -155,7 +160,7 @@ def _is_listed(closed: list[str], root: Path, base: Path, value: str) -> str:
 
 
 def _plain(path: str) -> str:
-    return PurePosixPath(path.replace("\\", "/")).as_posix().casefold()
+    return posixpath.normpath(path.replace("\\", "/")).casefold()
 
 
 def _reason(path: str) -> str:

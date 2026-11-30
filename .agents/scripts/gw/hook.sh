@@ -51,7 +51,8 @@ if [ "$2" = "before-tool" ]; then
     # to agents; a tree whose list is gone leaves at once. The harness mechanism's script reads the
     # host's payload and decides, and what it prints is the host's own form of a refusal. Where
     # it cannot answer — no interpreter recorded, a fault of its own — every call is refused,
-    # since nothing else tells which call names a listed file, and the reason says what mends it.
+    # since nothing else tells which call names a listed file, and the reason names the step the
+    # person runs.
     # TODO q-hqk736: the refusal of every call where the check cannot run is on trial.
     [ -f local.closed.txt ] || exit 0
     if recorded || python=$(interpreter); then
@@ -59,9 +60,9 @@ if [ "$2" = "before-tool" ]; then
             [ -z "$answer" ] || printf '%s\n' "$answer"
             exit 0
         fi
-        why="The check of the files this tree closes to agents could not run, so no tool call passes until it is mended. Tell the person: .agents/scripts/gw/before_tool.py failed on this call."
+        why="The check of the files this tree closes to agents could not run, so no tool call passes until it is mended: .agents/scripts/gw/before_tool.py failed on this call. Tell the person to run once, in a terminal: python .agents/scripts/gw/harness.py . --check - it says whether this tree's copy of the harness is whole. On Windows, py -3 for python."
     else
-        why="The check of the files this tree closes to agents could not run, so no tool call passes: this clone has no interpreter recorded. Tell the person to run once, in a terminal: python .agents/scripts/gw/harness.py . --links"
+        why="The check of the files this tree closes to agents could not run, so no tool call passes: this clone has no interpreter recorded. Tell the person to run once, in a terminal: python .agents/scripts/gw/harness.py . --links - on Windows, py -3 for python, which may be the Store stub."
     fi
     case "$host" in
         claude-code) printf '{"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny", "permissionDecisionReason": "%s"}}\n' "$why" ;;

@@ -84,6 +84,12 @@ class AFileTool(Calls):
         self.assertEqual(0, status)
         self.assertIn("deny", said)
 
+    def test_a_path_that_goes_out_of_a_folder_and_back_is_the_file_it_reaches(self) -> None:
+        self.assertRefused("Read", file_path=f"{self.root}/docs/../config/secrets.yml")
+        self.assertRefused("Read", file_path="config/./secrets.yml")
+        self.assertRefused("Grep", pattern="token", path="config/../config/secrets.yml")
+        self.assertPassed("Read", file_path=f"{self.root}/config/../docs/secrets.yml")
+
     def test_text_that_only_mentions_a_listed_file_is_written_freely(self) -> None:
         notes = str(self.root / "docs" / "notes.md")
 
@@ -307,12 +313,17 @@ class ThroughTheWrapper(RepositoryCase):
     def test_a_clone_with_no_interpreter_refuses_every_call_and_names_the_step_that_mends_it(self) -> None:
         reason = self.refusal(self.call(self.reading("docs/notes.md")))
 
-        self.assertIn("--links", reason)
+        self.assertIn("harness.py . --links", reason)
+        self.assertIn("py -3", reason)
 
-    def test_a_check_that_fails_refuses_the_call(self) -> None:
+    def test_a_check_that_fails_refuses_the_call_and_names_the_step_the_person_runs(self) -> None:
         self.record_the_interpreter()
 
-        self.assertIn("could not", self.refusal(self.call("{not json")))
+        reason = self.refusal(self.call("{not json"))
+
+        self.assertIn("could not", reason)
+        self.assertIn("harness.py . --check", reason)
+        self.assertIn("py -3", reason)
 
     def test_a_host_with_no_known_form_of_refusal_is_stopped_by_the_exit(self) -> None:
         done = self.call(self.reading("docs/notes.md"), host="another-host")
