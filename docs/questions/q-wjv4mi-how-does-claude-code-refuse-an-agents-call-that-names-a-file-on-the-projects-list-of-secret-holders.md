@@ -5,9 +5,9 @@
 - **state** open
 - **owner** [01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-29: stage 5 seen live in a recipient's tree by its own session - every call naming the decoy refused, a folder search printing nothing of it, an unlisted read passing. Left with the person: a helper's own call not seen, stopped by the host's classifier; a read or a change shows the host's words and not the reason. The call added 1.4 s, cut to 0.9 by the wrapper reading its record with no process started. The same question at an upgrade waits on q-j2ryiq
+- **lean** 2026-11-30, the user: a helper's own call taken on the host's documentation, not seen live - decision 4. Left with the person: a read or a change shows the host's words and not the reason. 2026-11-29: stage 5 seen live in a recipient's tree by its own session - every call naming the decoy refused, a folder search printing nothing of it, an unlisted read passing. The call added 1.4 s, cut to 0.9 by the wrapper reading its record with no process started. The same question at an upgrade waits on q-j2ryiq
 - **opened** 2026-11-26T22:00:50Z
-- **struck** 3, last 2026-11-29T10:31Z
+- **struck** 4, last 2026-11-30T07:00Z
 
 ## Decisions
 
@@ -38,6 +38,14 @@
    ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)).
    That tree closes them by its own means *(the user, 2026-11-29: «вот пусть сам себе и
    закроет»)*; whether a line can name such a file is not decided.
+4. **A helper's own call is taken on the host's documentation, not seen live** *(the user,
+   2026-11-30: "Да, принять", of the two put to them — take it on the documentation, or try
+   again under another permission mode)*. The host documents that its call before a tool fires
+   for a helper's calls; both tries to see it were refused by the host's classifier before a
+   helper started, and that refusal is not worked round.
+   [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**, keeps it as not
+   seen. → the criterion of
+   [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md).
 
 ## What a recipient's sessions show, 2026-11-27
 
@@ -66,7 +74,8 @@ of invented values; what was seen, call by call, is in
 the decoy was refused, a search over its folder printed nothing of it, a read of another file
 passed.
 
-Two things it leaves with the person, the edge's pending marks standing until they are decided:
+Two things it left with the person. The first is decided, decision 4; the Contract's pending
+mark at the edge stands until the second is:
 
 - **A helper's own call was not seen**, a second time: the host's classifier of the permission
   mode refused the request to start one, and it was not repeated. The ticket's criterion asks for

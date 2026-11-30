@@ -43,7 +43,8 @@ stop that needs no window.
 <straw-dog question="q-wjv4mi">
 **Promised to a project that keeps a list of the files that hold secrets** — **⚠ pending —
 [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
-the two points stage 5, the live check of 2026-11-29, left with the person**:
+the point stage 5, the live check of 2026-11-29, left with the person: the reason at a read or
+a change**:
 an agent's call that names a listed file — a read, a search, a change, a shell
 command — is refused before it runs, and the agent reads why, in each host whose sidecar says the
 refusal was seen there; a tree that keeps no list has no call before its tools. It asks of a host
@@ -134,7 +135,7 @@ Each sidecar names its own parts.
   `.agents/scripts/gw/test/test_before_tool.py`; the wiring,
   `.agents/scripts/gw/test/test_harness.py`; live — **Call refusal**, **⚠ pending —**
   [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
-  the two points stage 5, the live check of 2026-11-29, left with the person</straw-dog>
+  its verification</straw-dog>
 
 ## Extending
 
