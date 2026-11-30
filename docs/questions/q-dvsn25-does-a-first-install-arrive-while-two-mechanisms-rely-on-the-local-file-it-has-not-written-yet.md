@@ -14,6 +14,9 @@ for `delivery`. Each names the project's local file in its *Relies on* table, ow
 project` — `debugging` since 2026-10-23, `delivery` since 2026-11-16 — and the check holds every
 row of that table to a path that exists. A fresh tree has no local file until the agent writes
 it, the first install's last step; once it is written the gates pass, which the test holds.
+The same failure was met earlier, untraced, by a judge in a scratch recipient, recorded in
+[q-t5vmk3](q-t5vmk3-how-does-core-reach-a-recipient-tree-and-leave-it-working-at-a-first-install-and-at-each-update.md),
+*The migrations of 2026-11-15*.
 
 Not seen in a recipient: every tree that reported an update had its local file. The same check
 failed a recipient's update the same day on a row naming the roadmap, mended in its doc.

@@ -75,7 +75,12 @@ Two things it leaves with the person, the edge's pending marks standing until th
 - **At a read or a change the agent does not read why.** Where the host's rule and the hook both
   stand, the rule answers `Read`, `Edit` and `Write` first, in the host's own words, which name
   neither the list nor what to do; the hook's reason is shown at a search by path and in a shell.
-  The edge promises that the agent reads why.
+  The edge promises that the agent reads why. Three more places state flatly that the agent
+  reads the reason, and the person's decision rewrites or leaves each:
+  `.agents/skills/harness/SKILL.md`, "and the agent reads why";
+  `.agents/mechanisms/harness/harness.md`, its *produces* bullet, "read by the agent whose call
+  it was, with its reason"; `.agents/scripts/gw/before_tool.py`, its docstring, "a reason the
+  agent reads".
 
 What it cost: 1.4 to 1.7 s a call through the wrapper, about a second of it the wrapper's own
 process starts, paid by every tool call while a list stands. Cut the same day: the wrapper reads

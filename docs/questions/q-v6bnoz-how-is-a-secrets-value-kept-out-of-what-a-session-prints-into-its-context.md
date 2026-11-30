@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-27: the refusal built for Claude Code through stage 4, not yet seen live in a tree with a list - q-wjv4mi; the reader and the other two hosts not begun
+- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-29: the refusal for Claude Code seen live in a recipient's tree, two points of it left with the person - q-wjv4mi; the reader and the other two hosts not begun
 - **opened** 2026-11-25T07:36:53Z
 - **struck** 2, last 2026-11-26T21:53Z
 

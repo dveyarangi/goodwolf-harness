@@ -94,8 +94,9 @@ migrated; the session that ran the migrations passed up what each met.
   touched by it.
 - **Open.** A first install from the origin's head ends *not arrived* on the shape check —
   "debugging: local.rules.md does not resolve" — in a tree that has no local file yet. Met by
-  the judge of the mended comparison in a scratch recipient, before and after the mend; not yet
-  traced.
+  the judge of the mended comparison in a scratch recipient, before and after the mend; traced
+  2026-11-29, in
+  [q-dvsn25](q-dvsn25-does-a-first-install-arrive-while-two-mechanisms-rely-on-the-local-file-it-has-not-written-yet.md).
 - **Open.** A tree under its own setting has its entry file written again at every update, the
   same ref included, and the injector re-render it: the outcome is right and the report names a
   file nothing changed in. Whether a copy already holds what ships is not yet read the way the
