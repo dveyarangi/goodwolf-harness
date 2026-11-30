@@ -11,48 +11,45 @@
 
 ## Where it stands
 
-The person's idea for core, sent from a recipient tree. Core guards what a commit could publish
-of the person's own; nothing stands between a session and a file whose values are secrets, and a
-value once printed is in the host's transcript. Accepted whole by the person, 2026-11-26:
-"Принимаю". It is built through
-[01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
-and its four slices, minted 2026-11-27 on the person's word.
+Nothing stood between a session and a file whose values are secrets, and a value once printed stays
+in the host's transcript. The shape below was accepted whole by the person on 2026-11-26
+("Принимаю") and is built through
+[01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md) and its four slices.
 
-Decided by the person:
+Decided by the person, decisions 1 to 4 (2026-11-26 and 2026-11-27): core stops a known holder from
+being printed and looks for nothing printed after the fact; the stop is the host's refusal before
+the call, with no rule in the entry file; the host refuses every call of an agent's that names a
+listed file, a read, a search, a change or a shell command, the masking reader alone let through,
+and a listed file is changed by the person until the secrets leave it; where the check cannot run,
+the call is refused, on trial under
+[q-hqk736](q-hqk736-does-a-check-of-closed-files-that-refuses-every-call-when-it-cannot-run-stop-work-often-enough-to-be.md).
 
-- Core stops a file known to hold secrets from being printed, and looks for no value already
-  printed (decision 1).
-- The stop is the host's refusal before the call; the entry file carries no rule for it
-  (decision 2).
-- The host refuses every call of an agent's that names a listed file - a read, a search, a
-  change, a shell command - the masking reader alone let through. A listed file is changed by the
-  person until the secrets leave it (decision 3).
-- Where the check cannot run, the call is refused, though the refusal close the command that
-  mends it (decision 4, 2026-11-27).
+Settled by the keeper beneath those: the list is the project's, one tracked file of paths, and a
+tree that keeps none has nothing wired; the reader shows a listed file's names and structure and
+never a value, and nothing of a form it does not know; the hosts come one at a time, Claude Code,
+then Codex, then Cursor, a host's record claiming the refusal only once it was seen live there; no
+mechanism is added, the harness mechanism wiring the hook as it wires the others. Decision 4 as
+built holds where the hooks' wrapper is reached; where the host cannot start the hook or stops it at
+its time limit, the call passes and the host's own rule for each listed file holds the file, the
+setting `onFailure: "block"` left unset since it would refuse a shell inside a nested repository
+every command.
 
-Settled by the keeper under those, each below the person's rung:
-
-- **The list** is the project's: one tracked file of paths. A tree that keeps none has no
-  refusal wired and pays nothing for it.
-- **The reader** shows a listed file's names and structure and never a value, whatever its name;
-  of a file whose form it does not know it shows nothing. The refusal's text names its command.
-- **The hosts** come one at a time: Claude Code first, the live try its first step; then Codex,
-  by the hook on its shell, and Cursor. A host's record says the refusal holds only once it was
-  seen live there.
-- **No mechanism is added.** The harness mechanism wires this hook as it wires the others. One
-  script answers the host's call, so the guard on controlled files
-  ([q-bsd3ga](q-bsd3ga-which-forbidden-actions-does-the-host-refuse-instead-of-trusting-the-agent.md))
-  can join it when the person releases it; nothing of that guard is built here.
-- **A check that cannot run** refuses every call, as built, where the hooks' wrapper is reached:
-  with no interpreter recorded, or where the script faults. Where the host cannot start the hook,
-  or stops it at its time limit, the host lets the call through: its setting
-  `onFailure: "block"` is not set, since with it a shell standing in a repository nested in the
-  tree would be refused every command, the one that returns it included. The host's own rule for
-  each listed file holds the file meanwhile (decision 4, below).
-
-Not held, and said so to a project that installs it: a read that never names the file to the
-host - a script, a glob, a program that loads it; a copy of a value in a file no list names; a
+Not held, and said so to a project that installs it: a read that never names the file to the host,
+such as a script, a glob or a program that loads it; a copy of a value in a file no list names; a
 value already printed.
+
+Where the work is: Claude Code's refusal,
+[01-0120.0010](../tickets/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) under
+[q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
+was seen live in a recipient's tree on 2026-11-29, held by both the host's deny rule and the hook;
+its criteria for a failed check, a tree with no list, what an install reports, the hosts edge and
+`/verify` are open. The reader, Codex and Cursor (`.0020` to `.0040`) are planned and not begun.
+Whether a list may name a file outside the tree is open as
+[q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md).
+
+Next: the remaining criteria of `.0010`; what waits on the person stands under
+[q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
+that a refused read or change shows the host's words and not the reason.
 
 ## Decisions
 

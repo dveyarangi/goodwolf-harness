@@ -11,41 +11,41 @@
 
 ## Where it stands
 
-**The problem.** An install that meets a tree with a method of its own stops at the tree's entry
-file, and the step after the person's yes is not carried; live-spec's person, reading the plan,
-asked for it. Carrying the recipient's method into the local rules file would move tons of
-material, and the entry file can reach a recipient only whole: 60% of it by characters belongs to
-no mechanism, and 15 of 25 skills to none.
+An install that meets a tree with a method of its own can carry the entry file only whole, though
+much of it belongs to no mechanism, and carrying the recipient's method into the local rules file
+would move tons of material. So every rule of the entry file is to belong to a mechanism, and an
+install adds mechanisms to the recipient's own `AGENTS.md` or `CLAUDE.md` one at a time, each after
+its overlap with the recipient's method is migrated; how far and how fast is the person's.
 
-**The shape.** Every rule of the entry file belongs to a mechanism, and an install adds mechanisms
-to the recipient's own `AGENTS.md` or `CLAUDE.md` one at a time, each after its overlap with the
-recipient's method is migrated; how far and how fast is the person's. A mechanism that overlaps
-nothing and runs alone may be taken by itself; few can today.
-
-**Who owns what** (decision 2). The principles are a mechanism of meta-principles, installed with
-every install, the reply's common frame among them (decisions 3, 7); how instructions are made and
-amended is the mechanism shape's, self-improvement included; the development method is one
-mechanism, its loop and its practice together, which an instance replaces whole (decision 4); the
-session, the store with its straw dogs, the ticket mechanism and maintain keep their own; each part
-of a reply is installed by the mechanism whose occasion it shows (decision 5). A straw dog moves
-with its text.
-
-**The first package** is the store, the session and maintain (decision 1). They read a unit of
-work through a seam, never tickets by name, perhaps one local rule installed into all three and
-kept at every install (decision 6). The session is to sit on the store, the store importing nothing
-of it, deferred while the three install as one package:
+**Agreed** — the user, 2026-10-25 and 26, who accepted an earlier `Where it stands` of the same
+shape (evidence: *The `Where it stands` the user accepted — 2026-10-26*). Each rule has an owner
+(decision 2): the meta-principles, a mechanism installed with every install, the reply's common
+frame among them (decisions 3, 7); the mechanism shape, self-improvement included; the session;
+the store with its straw dogs; the ticket mechanism; maintain; and the development method. That
+method is two mechanisms since the user's word of 2026-11-16, the delivery ring and the practice,
+both declared and installed (decision 9). Each part of a reply moves with the mechanism whose
+occasion it shows (decision 5); a straw dog moves with its text. The entry file has one section
+per mechanism, and installing one adds its section (decision 8). The first package is the store,
+the session and maintain (decision 1), reading a unit of work through a seam, never tickets by
+name (decision 6); whether the store runs without the session is deferred,
 [q-hpwq4t](q-hpwq4t-can-the-store-run-without-the-session-mechanism-the-session-sitting-on-the-store.md).
 
-**Still open.** Whether autonomy, the dial and the human checkpoints are a mechanism of their own,
+**Open.** Whether autonomy, the dial and the human checkpoints are a mechanism of their own,
 [q-x4flb3](q-x4flb3-is-autonomy-the-dial-the-ladders-read-by-it-the-human-checkpoints-a-mechanism-of-its-own-carrying-the.md);
 the seam through which an installed method's records reach the path and the counters,
-[q-2zouxq](q-2zouxq-how-does-an-installed-method-put-its-own-records-into-the-path-and-the-counters-so-that-the-store-and.md).
+[q-2zouxq](q-2zouxq-how-does-an-installed-method-put-its-own-records-into-the-path-and-the-counters-so-that-the-store-and.md);
+where a reply's form lands while the voice is one local rule,
+[q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md).
 
-**What follows.** The meta-principles and the development method declared; each rule of the entry
-file moved into its mechanism's rules file; the install by mechanism as
+**What follows.** A session already learns the entry file moved
+([01-0018.0010](../tickets/done/01-0018.0010-a-session-learns-the-entry-file-moved.md), done). Next is
+[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), a section per
+owner, Ready; then the store's, the session's and the mechanism shape's text moved into their rules
+files (01-0017.0050 to 0070) and the meta-principles declared (01-0017.0080); then the install by
+mechanism,
 [01-0010.0150.0020](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
-xuanxue-cabinet its first case and live-spec a second check. Declaring every mechanism of this tree
-is [01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md)'s.
+xuanxue-cabinet its first case and live-spec a second check. Nothing here waits on the person;
+01-0017.0040 waits to be taken into work.
 
 ## Decisions
 

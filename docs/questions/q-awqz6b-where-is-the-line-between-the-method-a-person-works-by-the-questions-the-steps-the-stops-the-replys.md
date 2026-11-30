@@ -8,6 +8,38 @@
 - **opened** 2026-10-24T15:43:30Z
 - **struck** 0, last 2026-10-11T11:14Z
 
+## Where it stands
+
+A person works by a method — the questions, the loop's steps, the stops, the reply's form — and the
+harness carries it on machinery nobody works by hand: scripts and their calls, checks, hooks, ids,
+the internals of records. First installs into another tree showed the machinery reaching the person
+in what the agent said (evidence: *As it stood before the form — 2026-11-10*). The question is
+where the line runs, and how the machinery is kept out of what the agent says.
+
+**Agreed.** Three layers — the user, 2026-10-11: the **method**, what the self-improvement promise
+promises to improve; the **practice**, what a project swaps; the **machinery** that carries both
+(evidence: *The records that hold it already, found 2026-10-11*). Tickets are method, sessions are
+machinery; the questions are method with a mechanical part, so the line runs inside a skill, not
+between skills — the user, 2026-10-11. The gloss *the development method and its machinery* is
+struck from the method glossary's **Mechanism** and from `/mechanism` — the user, 2026-10-11. At
+`debug=off` a reply tells nothing of the machinery, at `on` it shows it beside the method — the
+debugging mechanism's D2 and D3, the user, 2026-10-18, a pair since 2026-10-25.
+
+**Proposed, not accepted.** The entry file's *A reply speaks the method* is a straw dog bound here.
+The seventh install graded it as holding, with a residue: the gate retold in plain words, a file
+and an interpreter named (evidence: *The seventh install, 2026-10-11 — v77 holds*). How a skill
+keeps its speech apart from its work, and how a reply is tested for it, is the child
+[q-4xhel7](q-4xhel7-how-does-a-rule-tell-the-work-an-agent-does-unseen-from-what-it-says-to-the-person-about-that-work-and.md)'s.
+
+**Open.** Where the definition of method and the three layers land. The decisions name *the method
+mechanism's doc, once declared*, but the method has since been declared in parts — the delivery
+ring, the ticket, the questions, the session, debugging — and none of them holds the definition.
+Which of the entry file's own sentences are machinery is
+[q-4klcmv](q-4klcmv-which-sentences-of-the-entry-file-are-meta-rules-the-mechanism-shape-should-hold-in-its-skill-and-which.md)'s.
+
+Next: the person names the home of the definition and accepts this `Where it stands`, so the straw
+dog can be rewritten to what stands — it waits on the person.
+
 ## Decisions
 
 - The gloss *the development method and its machinery* is struck from the method glossary's

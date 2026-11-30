@@ -7,6 +7,34 @@
 - **opened** 2026-10-25T08:52:00Z
 - **struck** 0, last 2026-10-25T08:51Z
 
+## Where it stands
+
+Four live meetings of an evaluating agent with the harness, on xuanxue-cabinet, ended against
+installing; the fourth named thirty-seven objections, listed in
+[meeting-run4-objections](../research/meeting-run4-objections.md) (evidence: *As it stood before the
+form — 2026-10-25*). This question walks them at an align and decides, for each, what answers it
+and where the answer lands.
+
+**Agreed** — the user, 2026-10-25. The objections sort three ways and are walked in this order:
+against the core (1, 2, 4, 5, 6, 8–12, 16, 17, 19, 22, 24, 31, 32, 34, 35), against the
+development method installed on it (3, 7, 18, 29, 30), against the meeting and the install (13–15,
+20, 21, 23, 25–28, 33, 36, 37). Since the product is a core with the project's own method built on
+it, an objection to the development method can be answered by offering the core alone. Three
+principles govern every answer: no self-deprecation, the important holes closed rather than
+listed; the evaluating agent brought to check each claim in its own project, by questions spread
+through what it reads; everything that matters on the front page, with why. Answered, the user,
+2026-10-25 and 26: objections 1, 2, 4, 5, 6, 8, 9, 10, 11, 12, 14, 16, 17 and 19 (decisions 1–12),
+landing on the front page, the meeting's shelf, the entry file, and questions and tickets of their
+own.
+
+**Open.** Against the core, 22, 24, 31, 32, 34 and 35; all five against the development method;
+against the meeting, all but 14. Objection 20, Python in a project that runs on Node, waits with
+[q-7kimiz](q-7kimiz-does-a-project-under-node-need-python-for-core-or-do-its-scripts-run-on-node-too.md)
+on which runtime the recipients have.
+
+Next: the walk resumes at objection 22, the next against the core; each answer is the person's to
+decide.
+
 ## Decisions
 
 1. **Objection 1, a memory the project already has** *(the user, 2026-10-25)*: memory is a

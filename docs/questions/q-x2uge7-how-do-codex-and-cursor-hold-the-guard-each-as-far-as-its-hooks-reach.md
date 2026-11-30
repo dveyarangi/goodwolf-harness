@@ -10,5 +10,24 @@
 
 ## Where it stands
 
-Codex holds the three acts by its own lifetime of a skill, the turn; Cursor holds what its hooks
-reach, its skill load not yet seen by any hook. Waits on 01-0010.0125.0030.
+The guard of
+[q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md)
+holds three acts — an edit to a declared file, a reply proposing text for one, and the agent's
+commit — while the skill that keeps the file is not loaded, as the host keeps a skill. This part
+asks how the two hosts other than Claude Code hold it, each as far as its hooks reach.
+
+**Agreed**, with the parent's `Where it stands`, the user, 2026-10-25: Codex holds all three acts,
+its skill's lifetime the turn, by its `turn_id`, since its own catalog tells the model not to carry
+a skill further; Cursor holds what its hooks reach, and while no hook is seen to load a skill its
+edits are not refused, the commit standing in and its reply's end able only to add a follow-up. The
+hosts edge carries each host's **Edit refusal**, **Skill load** and **Skill lifetime** as observed.
+
+**Open.** Cursor's skill load, observed live or recorded absent; Codex's three acts observed live
+by someone who did not build them.
+
+Next: the build is
+[01-0010.0125.0040](../tickets/01-0010.0125.0040-codex-and-cursor-hold-the-guard-as-far-as-they-reach.md),
+Planned behind 01-0010.0125.0030, the three acts in one host; the parent guard,
+[01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md), is Blocked on its
+trigger, a second reading showing sessions still acting without their skill. Nothing waits on the
+person.

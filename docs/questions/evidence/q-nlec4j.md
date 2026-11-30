@@ -89,3 +89,41 @@ q-2zouxq; the first package after the restructure and the meta-principles, with
 stand-ins for the dial and the ladder, S9's wording, 01-0010.0150.0010 and 01-0010.0150.0030, not
 after the development method; q-5cl4no settled before 01-0010.0150.0020 is
 rewritten.
+
+## The `Where it stands` the user accepted — 2026-10-26
+
+**The problem.** An install that meets a tree with a method of its own stops at the tree's entry
+file, and the step after the person's yes is not carried; live-spec's person, reading the plan,
+asked for it. Carrying the recipient's method into the local rules file would move tons of
+material, and the entry file can reach a recipient only whole: 60% of it by characters belongs to
+no mechanism, and 15 of 25 skills to none.
+
+**The shape.** Every rule of the entry file belongs to a mechanism, and an install adds mechanisms
+to the recipient's own `AGENTS.md` or `CLAUDE.md` one at a time, each after its overlap with the
+recipient's method is migrated; how far and how fast is the person's. A mechanism that overlaps
+nothing and runs alone may be taken by itself; few can today.
+
+**Who owns what** (decision 2). The principles are a mechanism of meta-principles, installed with
+every install, the reply's common frame among them (decisions 3, 7); how instructions are made and
+amended is the mechanism shape's, self-improvement included; the development method is one
+mechanism, its loop and its practice together, which an instance replaces whole (decision 4); the
+session, the store with its straw dogs, the ticket mechanism and maintain keep their own; each part
+of a reply is installed by the mechanism whose occasion it shows (decision 5). A straw dog moves
+with its text.
+
+**The first package** is the store, the session and maintain (decision 1). They read a unit of
+work through a seam, never tickets by name, perhaps one local rule installed into all three and
+kept at every install (decision 6). The session is to sit on the store, the store importing nothing
+of it, deferred while the three install as one package:
+[q-hpwq4t](../q-hpwq4t-can-the-store-run-without-the-session-mechanism-the-session-sitting-on-the-store.md).
+
+**Still open.** Whether autonomy, the dial and the human checkpoints are a mechanism of their own,
+[q-x4flb3](../q-x4flb3-is-autonomy-the-dial-the-ladders-read-by-it-the-human-checkpoints-a-mechanism-of-its-own-carrying-the.md);
+the seam through which an installed method's records reach the path and the counters,
+[q-2zouxq](../q-2zouxq-how-does-an-installed-method-put-its-own-records-into-the-path-and-the-counters-so-that-the-store-and.md).
+
+**What follows.** The meta-principles and the development method declared; each rule of the entry
+file moved into its mechanism's rules file; the install by mechanism as
+[01-0010.0150.0020](../../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
+xuanxue-cabinet its first case and live-spec a second check. Declaring every mechanism of this tree
+is [01-0017](../../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md)'s.

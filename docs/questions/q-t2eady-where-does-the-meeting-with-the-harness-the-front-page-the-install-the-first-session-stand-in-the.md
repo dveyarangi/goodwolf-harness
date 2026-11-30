@@ -8,6 +8,37 @@
 - **opened** 2026-10-25T08:53:40Z
 - **struck** 0, last 2026-10-25T08:53Z
 
+## Where it stands
+
+The front page, the install and the first session are where someone meets the harness. None of them
+relieves a pain itself, yet together they present every answer; the question is where that meeting
+stands in the product account, and whether it is the product's outside or the harness's own.
+
+Agreed (the user, 2026-10-26, decision 1): self-presentation is the account told, not an answer to a
+pain. It explains every pain and how the harness answers each to whoever meets the product, through
+the front page, the study's report, the installing agent's words and the release notes; it is the
+telling
+[q-5wbvz6](q-5wbvz6-what-is-a-projects-product-document-to-the-method-and-which-of-the-methods-mechanisms-keeps-it-and-the.md)'s
+decision 10 gives the product mechanism, and its questions are marked as the telling's. *I don't
+know what works and what doesn't* is a pain of its own, pain 4 in the product document, answered by
+A53, the checks the front page puts to the reader about their own project, and A54, the study; the
+document says neither is graded yet.
+
+Proposed, not decided: a section of the product document holding the meetings by who meets the
+project, each measured by what that reader understood and did (evidence: *The product session's
+reading, 2026-10-25*); the front page's rewritten opening, an experiment that enters the document as
+a claim or leaves on this question's answer (evidence: *An experiment on the front page,
+2026-10-25*).
+
+Open: how the telling's questions are marked apart from the answers'; what measures a meeting; which
+reader the front page puts first, a developer with a project or a builder of a harness of their own.
+Decision 1 has no home yet, and
+[q-kkw47n](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md)'s
+decision 4, the README as a marked source's mechanical copy, stands as a straw dog on this question.
+
+Next: an align that gives decision 1 its home in the product mechanism and settles how the telling
+is marked; that decision waits on the person.
+
 ## Decisions
 
 1. **Self-presentation is the account told, not an answer to a pain** *(the user, 2026-10-26,
