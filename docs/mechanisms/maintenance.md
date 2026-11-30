@@ -30,7 +30,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | session | output | 869a3331231f2185af3cfa697fe87f28a7e12c4120a92158f05a27b4f62c5fec | 2026-11-30 | nothing to change |
 | ticket | parts | bbb8bc4eedd486e5b6d4ca1bc94c9973e3339524a48760e068058e5257b12697 | 2026-11-28 | repaired |
 | ticket | output | 82997cf9002d234e944793bafe49d4bb974e6047973ab038e91998426a7df698 | 2026-11-30 | nothing to change |
-| * | decisions | 1cd7e5f57c99e1e122e70694b71aef6a6c77e9f3 | 2026-11-29 | nothing to change |
+| * | decisions | abf02a9f87eb01b2681376c3e00bffe0a7c7fb14 | 2026-11-30 | amended |
 
 | mechanism | level | file | fingerprint |
 |---|---|---|---|
