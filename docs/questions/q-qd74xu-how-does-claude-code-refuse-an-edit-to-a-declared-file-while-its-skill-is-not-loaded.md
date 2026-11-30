@@ -10,11 +10,27 @@
 
 ## Where it stands
 
-The guard's tracer: in Claude Code an edit to the root README or to an instruction file waits for
-`/product`, or `/skill-up`, to be loaded. Its form is the parent's accepted `Where it stands`. Open,
-for its plan: what the guard does when it cannot read a declaration or its record of loads; where a
-load is written, the session rows being tracked in git; whether a subagent's edit passes on its
-parent's load; and how the guard reaches the sessions running and the recipients when it lands.
+The guard's tracer: in Claude Code an edit to the root README, or to an instruction file — a
+skill, a rules file, the entry file — is refused while `/product`, or `/skill-up`, is not loaded in
+the session, and the agent is told which skill to load. Its form is the parent's `Where it stands`,
+accepted by the user on 2026-10-25
+([q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md)).
+
+Agreed: the guard is mechanism-shape's, in `mechanisms.py`, launched by `hook.sh` (decision 1, the
+user, 2026-10-26); a guard that cannot check lets the edit through with one line naming the
+problem, while a session with no load recorded has nothing loaded and is refused (decision 2, the
+user, 2026-10-26). The guard is a reinforcement held back: its ticket,
+[01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md),
+is Blocked on its parent's trigger — the second reading of
+[q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
+taken once the system of roles is built, showing sessions still acting without their skill (the
+user, 2026-11-25).
+
+Open, for its plan: where a load is written, the session rows being tracked in git; whether a
+subagent's edit passes on its parent's load, a subagent not seeing its parent's skills; and how the
+guard reaches the sessions running and the recipients when it lands.
+
+Next: nothing until the trigger fires, then `/plan` on the ticket; nothing waits on the person.
 
 ## Decisions
 
