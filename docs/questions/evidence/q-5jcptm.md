@@ -143,3 +143,9 @@ reinforcement, taken up if the roles and the short sessions leave the skills unr
 is the second reading of
 [q-b4um7c](../q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
 against its base of 2026-11-25, once the roles' cut is built.
+
+## History left in the old account, moved at its rewrite — 2026-11-30
+
+The entry's *Where it stands* before 2026-11-30 said, beside what its decisions hold: register
+entry 50 had been struck three times, each amendment a rewording; and git's own pre-commit, on
+trial in this clone since 2026-11-24, looked at an agent's commits alone.

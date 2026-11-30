@@ -10,18 +10,38 @@
 
 ## Where it stands
 
-A pass with no person is `/maintain` run by the host's scheduler, its task one line calling the
-skill's section for such a pass. Besides the levels its marks call due, it sweeps the whole tree,
-across mechanisms, for what contradicts the decisions landed since the commit a tree-wide mark
-names, and moves that mark when the sweep closes. Below the dial it repairs, by subagents, and
-commits and pushes; at or above it, it asks nothing: it leaves each decision as an open question
-of the store marked as asking the person. Every wake shows every asking question until it
-closes, and `/recall` puts each to the person as a decision; its decision lands in its body when
-it closes.
+Drift is repaired where a session meets it, and `/maintain` also runs on the host's schedule with no
+person present. The question is what such a pass takes as its scope, where it stops for the person,
+and who reads what it leaves.
 
-To build: the store's part *asks* and the wake's section; `/recall`'s rule; the section in
-`/maintain`; the tree-wide mark and a listing of what landed since it; the host's task cut to one
-line.
+Agreed by the user, 2026-10-25, and landed: a pass sweeps the whole tree, across mechanisms, for what
+contradicts the decisions landed since its last sweep, besides the levels its marks call due
+(decision 1); *since* is read from one tree-wide mark, moved only by the pass that closes the sweep
+(decision 2); the instruction is `/maintain`'s section *A pass with no person*, and the host's task
+is one line calling it (decision 4). What a pass leaves at or above the dial is an open question
+marked *asks the person*, which every wake shows until it closes:
+[q-re6h4k](q-re6h4k-how-does-what-a-pass-leaves-for-the-person-wait-in-the-wake-until-it-is-settled.md)
+decision 2, the user, 2026-10-25, which replaced the mark's field of decision 3; built by
+[01-0011.0110.0090 what-a-pass-leaves-waits-until-settled](../tickets/done/01-0011.0110.0090-what-a-pass-leaves-waits-until-settled.md).
+The server starts no `/maintain` for now — the user, 2026-10-26,
+[q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)
+decision 14.
+
+The sweep, [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md),
+is built and runs each night, In progress and not yet verified: the judged runs of 2026-11-21 and
+2026-11-23 each failed narrowly on what they left untold.
+
+Open, each in a question of its own: whether the sweep holds, judged on a night run —
+[q-hh7trc](q-hh7trc-how-does-a-pass-with-no-person-sweep-the-tree-for-what-the-decisions-landed-since-its-last-sweep.md);
+whether a pass takes the role that holds the maintenance —
+[q-m2dquq](q-m2dquq-does-a-pass-with-no-person-take-the-role-that-holds-the-maintenance.md);
+what a pass reads and tells the next —
+[q-tug2bm](q-tug2bm-what-does-a-pass-with-no-person-read-of-a-tree-and-what-does-it-tell-the-next-pass-of-what-was-read-and.md).
+Open here alone: whether the server ever starts `/maintain` (evidence: *As it stood before the form*).
+
+Next: a night run judged, then `/verify` and the close of
+[01-0011.0110.0100](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md).
+Nothing here waits on the person; what does for the sweep stands in q-hh7trc.
 
 ## Decisions
 

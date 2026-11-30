@@ -43,3 +43,18 @@ waits item, the next wake shows it, `/recall` puts it, settling it clears it.
 
 *2026-10-29:* what landed is not read from the history as decisions — the script lists the files
 in the decisions' homes that changed, and the agent reads what each change decides.
+
+## Where it stood, as written at the align — 2026-10-25
+
+A pass with no person is `/maintain` run by the host's scheduler, its task one line calling the
+skill's section for such a pass. Besides the levels its marks call due, it sweeps the whole tree,
+across mechanisms, for what contradicts the decisions landed since the commit a tree-wide mark
+names, and moves that mark when the sweep closes. Below the dial it repairs, by subagents, and
+commits and pushes; at or above it, it asks nothing: it leaves each decision as an open question
+of the store marked as asking the person. Every wake shows every asking question until it
+closes, and `/recall` puts each to the person as a decision; its decision lands in its body when
+it closes.
+
+To build: the store's part *asks* and the wake's section; `/recall`'s rule; the section in
+`/maintain`; the tree-wide mark and a listing of what landed since it; the host's task cut to one
+line.

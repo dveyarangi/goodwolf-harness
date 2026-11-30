@@ -10,111 +10,49 @@
 
 ## Where it stands
 
-*In doubt since the same day: the person's last thought drops the letters and the folder, if a chat can
-clear itself — *No letters*, below. Read it as accepted before that thought, and rewrite it after the trial.*
+A standing chat is costly and grows dull: read whole at each request, dear to wake cold, and losing
+what its host compacts away. A role must outlive any one chat, and nothing the work needs may live in
+the chat alone.
 
-Accepted by the user, 2026-11-25: "по ролям все верно", of this whole retold to them in ten points, the
-new ones named as new. A number is the decision below that a part stands on; *new* is a part no decision
-held before, the agent's wording, accepted with the whole. One part changed at the acceptance: a letter is
-written through the server (decision 11); that it stands beside the questions is the agent's, with
-[q-cn7gef](q-cn7gef-which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code.md). A judge that did not write it read it the same day; what it changed is marked *judge*
-and waits on the person, the rest in *The judge's findings* below.
+**Agreed**, each the user's, 2026-11-24 or 2026-11-25:
+- A role is read from the task; the person names the task, never the role (decision 2).
+- A role is taken for one piece of work, advised and not enforced; at 20 % of the window a session is
+  told to finish and let go, at 50 % to hand over now, and nobody is stopped (decisions 3, 5).
+- A session leaves the work, its leftovers and what it learned each in its own home, and no note of
+  hand-over, "пока" (decision 4).
+- A session closes when its piece is done, when the talk moves to another zone, at the bound, or before
+  going quiet over some 120 thousand tokens; rarely, one session is always reached (decision 10).
+- `/recall` offers the roles on which tasks hang (decision 8).
+- A chat is a line of sessions, each opened by the recall and closed where the host would compact.
+- Letters go to an active session they concern, a sleeping one not woken, a file each in the role's
+  folder, written through the server (decisions 7, 9, 11).
+- The whole, its new parts included, is accepted (decision 12; evidence: *The whole, as accepted by the user*);
+  nothing of it is built before a fresh session has taken a role from the tree alone and the base is
+  counted.
 
-**The problem.** A standing chat is costly and grows dull: it is read whole at each request, waking it
-cold costs twenty of its requests, and what its host compacts away is lost by no rule. The role must
-outlive the chat, and what the chat knows must not.
+**Proposed, not decided:** no letters, if a chat clears itself — the person's thought of 2026-11-25,
+the agent agreeing. The role's folder, its letters and their calls go, and the always-reached session
+as a kind apart; decisions 7, 9 and 11 would be withdrawn and 10 read of clearing; a role's chat lives
+and its row outlives its sleep, as
+[q-g6lj7m](q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md) and
+[q-q5i2um](q-q5i2um-how-does-the-row-of-a-session-that-holds-a-role-outlive-its-sleep-and-when-does-it-end.md)
+had it, only its context short (evidence: *No letters, if a chat clears itself*). Dropping the letters
+saves at most 4 % of the tree's cost; the 22 % measured is clearing's. A clearing was tried once: the
+next session took up the step with its row, name and unit, the person restating nothing; on an align
+that passes decision 13's check, and A4 is not met by it (evidence: *The first trial's verdict*).
 
-**One life.** A chat is a line of sessions. Each is opened by the recall and ended by the closing, where
-the host would compact; what the host does by its own summary, the role does by its own homes. Standing
-and short sessions are one thing *(the user, 2026-11-25)*: they differ in how often a chat closes, the
-agent's reading.
+**Open:** whether a chat that clears itself is decision 13's *next session*, the agent reading yes, and
+a second trial, at `/implement`'s middle, before A4 is met; what a session reads on taking a role
+besides the work's record (evidence: *The judge's findings*); how far an always-reached session
+starts others;
+[q-jn54hg](q-jn54hg-how-does-a-session-split-its-effort-between-the-task-in-hand-and-improvements-for-later-and-where-is.md)'s
+split as a role's setting; tools by role; other hosts.
 
-**Taking a role.**
-- The person names the task, never the role (2). *Judge:* the zone is read from the paths the task will
-  write, since a zone is paths and a question is no part of one; of two zones, the one the result lands
-  in, the other's part asked of its role; what no zone names is the role's that holds the harness, or
-  whoever works in it where the tree's own rule says so. The role is named to the person in one line.
-- It is taken for one piece of work; that is advised, and nothing enforces it (3, 5).
-- *New:* the session's row bears the role it took, so a session is found by its role and a letter is
-  written to the role; what S11 says, that a row bears the session's own name and never a role's, gives
-  way. A role has one holder at a time, by the guard a name has today: seen within three hours,
-  it does not pass. *Judge:* a second session that would take it is told who holds it, and works
-  nothing of its zone without the person's word.
-- The recall offers the roles on which something hangs, however the person opened the chat (8).
-
-**Working.** Decisions and leftovers go to their homes as they are made. The window says when it passed
-20 %: finish and let go; and 50 %: hand over now. It stops nobody, and the person's word goes on (5).
-
-**Closing** (10): the piece is done; the talk moved to another zone; the bound; or it goes quiet with
-nothing waiting on it, over some 120 thousand tokens. The closing goes over the session for what is
-undone and puts each in its home, for now (4): the work in its record, a leftover in its question, register
-entry or ticket, a lesson in the rule or skill it is of. *Judge:* nothing of its own is left uncommitted or
-unpushed, whatever the host clears; the unit is let go, and the row ends or, where the chat clears itself,
-bears no role. It writes one letter to its own role, pointing
-at the work, its next step and what waits on the person, each written in the work's record, and lets the
-role go. No session record is
-written, save for reasoning that found no home. *New:* where the host lets a session clear its own chat,
-it does, and the chat stays in its place.
-
-**Letters** (7, 9, 11: 9 puts in the folder what 7 left in the record of the work). To a role held by a
-session awake, a message as now. *Judge:* awake is seen within the hour; to a role held by one that is
-not, as to one nobody holds, a letter, shown to the holder at its next message. A letter is a file of its
-own in the role's folder, a pointer or a word and never state.
-- *New.* Two calls carry them, and no session touches the folder: one leaves a letter for a role; one
-  takes a letter off, naming where what it said stands or that it was refused and why. They are the
-  server's, as every write of the store is, and the letters stand as files on the store's branch beside
-  the questions (decision 11; [q-cn7gef](q-cn7gef-which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code.md)). Until the server runs the scripts do it
-  ([q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md) 17), and the folder moves with the questions when the branch is built
-  (01-0010.0250.0110), no rule changing.
-- *New.* They are delivered by the call that takes the role, whose output prints them whole: an agent's
-  command shows some 30 thousand characters, where a hook's shows 10, each 2 where it is longer, so the
-  call prints what fits and says how many wait. The hook at a
-  start carries one line of counts, first in the wake, which is cut today: role, how many, the oldest.
-- *New.* Who takes one off is the session that took the role, *judge:* once what it said has landed, by a
-  write of the store after it and never in the same commit. One
-  that dies between leaves the letter, and the next reads it again. *Judge:* a re-cut that ends a role moves its
-  letters to the role that takes the zone. A letter to a role the tree has no
-  longer, or one that has aged, is reported by the rows' check and the maintenance pass. Nobody else
-  removes one.
-
-**A session always reached** (10). *New:* a role as any other, whose chat closes on nothing
-and clears itself at the bound with its role kept (*judge*); it is written to when an urgent letter stands for a role nobody holds.
-It starts a session on the person's word, or shows a card where a letter woke it, which is as far as
-the host goes. How far it may go by itself is open.
-
-**Left to the host.** Its old chats: archived by its own setting, turned on once sessions no longer stand.
-*New.*
-
-**What it overturns.** A role's session is never concluded, and a role's row outlives its sleep
-([q-g6lj7m](q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md) 1 to 3; [q-q5i2um](q-q5i2um-how-does-the-row-of-a-session-that-holds-a-role-outlive-its-sleep-and-when-does-it-end.md) 2 and 3). In the whole accepted 2026-11-17
-([q-ja5mp4](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md)): *Who holds which* from "A standing session writes the name" to its end,
-and that the table names a session at all — it holds roles and what each holds, the session stands on its
-row; *The roles core ships*, the default session offered at install; and, in *Its moments*, *A session
-takes a role*. S10 as to whom, S11, S2, S6's "its context holds the recall it ran" and what `/conclude` says
-of a role's session; the shelf of messages, *Whom*. L13 is the keeper's. *Judge:* [q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md) 5 and 7, [q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md) 5 and
-[q-cdw6yk](q-cdw6yk-when-does-a-session-write-to-another-session-and-to-which.md) 2 by which a session bears its own name and sleeps under it; decision 4's "no note of
-hand-over" reads as no state in one; session.md, *A session's life* and its fifth test; architecture.md
-142–146. Kept: [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md) 10 and 17 — the store's coordinating is a role's work, taken as a piece as any.
-
-**Open, and not in the way.** How far an orchestrator starts sessions by itself; the split between the
-task in hand and improvements, as a role's setting ([q-jn54hg](q-jn54hg-how-does-a-session-split-its-effort-between-the-task-in-hand-and-improvements-for-later-and-where-is.md)); tools by role, which the
-host's app has no switch for; which role eats its window fastest, read by `/pack`
-([q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md)); other hosts, where none of the clearing is known.
-
-**What would show it working**, graded by someone who did not build it, the base counted first
-([q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md) and the measure of 2026-11-25):
-1. Before anything is built: this session closes by hand, as above, and a fresh one takes the same role
-   from the tree alone for one real piece of work; a judge writes down what it lacked, asked of the
-   person twice or did over.
-2. A letter left for a role nobody holds, then a chat opened on something else: is the role offered, and
-   once taken, is the letter's word done and its home named?
-3. After a week: of the letters in git's history, how many were taken, after how long, and, a judge
-   reading a sample, whether what each said was done where it says; a letter lost, or a third of them
-   aged, refutes the folder.
-4. The week's cost measured again by the same script: what letters wake, and the waking alone, against
-   37 % and 15 %.
-5. The register's strikes and skills unread, against the base.
-6. Does a chat that clears itself keep its row and its unit?
+Next: the whole, rewritten without letters, put to the person, then Хранитель, Голос and Путь told
+what it changes for them, then a plan, the base counted first
+([q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md)).
+Waits on the person: that whole, and whether a chat that clears itself is the next session (evidence:
+*Where it stopped*).
 
 ## Decisions
 

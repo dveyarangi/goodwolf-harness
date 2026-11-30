@@ -7,6 +7,46 @@
 - **opened** 2026-11-15T00:43:20Z
 - **struck** 4, last 2026-11-25T10:17Z
 
+## Where it stands
+
+What a tree's standing sessions are cut along — a domain, a layer of the code, a kind of work —
+differs between projects and changes as one grows. The method has to say how a cut is made, what
+shows it gone stale, and who changes it.
+
+**Agreed.** The cut is rebuilt reliably, not held: the roles recorded where they are seen, which
+role an instruction and a zone belong to visible to every session and kept true, a zone shifted
+by the harness itself (the user, 2026-11-15). The rule for choosing and shifting zones is general
+and names no mechanism: a zone is paths (the user, 2026-11-16). A role is a zone with a name; roles
+may outnumber sessions, one session holding several; a shift passes a role whole or moves paths
+between roles (the user, 2026-11-16). Which session holds which role is the tree's own setting,
+with core's default: a table in its local rules, a session named by its name, what it does not
+name held by the session that holds the harness (the user, 2026-11-16); a role is the mechanisms a
+session holds, so the table names those and no mechanism is written for a role (the user,
+2026-11-21, [the plan of 01-0090.0020](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person)).
+A zone has one session; a zone that outgrows it is split, read from its tasks' flow and load, or
+worked through subagents (the user, 2026-11-16). A role's sleeping session is an ordinary one
+(the user, 2026-11-17), never concluded: the person, or the harness at a re-cut, ends it
+([q-g6lj7m](q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md)). The cut is derived
+by `/pack`'s rules, never written by hand (the user, 2026-11-20,
+[q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md)).
+Most of this stands in the whole of
+[q-ja5mp4](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md),
+accepted 2026-11-17; the whole of
+[q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md),
+accepted 2026-11-25 and in doubt since as to its letters, has a role taken for one piece of work.
+
+**Open.** How the cut is read against the work, and who proposes changing it —
+[q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md),
+`/pack`, [01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Ready
+and not built. How each area's context is kept apart,
+[q-gus5k2](q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md).
+The roles core ships, this tree's, and those a project composes, with the rule it composes them
+by (evidence: *As it stood before the form — 2026-11-15*). Whether a long body of work cut by its
+kind, holding no paths, is a role or a unit that closes (evidence: *A case from a recipient: a
+mature product asks how to cut its roles — 2026-11-25*).
+
+Next: build `/pack` through 01-0090.0020; nothing waits on the person here.
+
 ## Decisions
 
 1. **The cut is rebuilt reliably, not held** — the user, 2026-11-15, in the align of

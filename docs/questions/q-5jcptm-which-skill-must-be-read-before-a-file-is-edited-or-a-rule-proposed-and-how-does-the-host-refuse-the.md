@@ -11,37 +11,38 @@
 ## Where it stands
 
 The method's files are kept through their skills, and a session that forgets the skill goes
-unrefused: register entry 50 has been struck three times, each amendment a rewording, so the host
-refuses the act instead of a rule asking for it.
+unrefused; rewording the rule that asks for the skill has not made it fire, so the host is to
+refuse the act made without it.
 
-**What is held.** Every mechanism declares, in one table in its doc, the records it writes and the
-parts it guards, each with the skill that must be loaded before it is changed; mechanism-shape,
-which takes `/skill-up` as its second skill, declares the instruction files — skills, rules files,
-the entry file — under it.
-The same table is the declaration of a mechanism's records that scripts read, and the shape
-check's hand-held list of record paths retires into it. Nothing undeclared is held: the project's
-own code, and the files of a skill with no mechanism yet, save its instruction file.
+**Agreed** (decisions 1 to 6, the user, 2026-10-24 and 2026-10-25; the whole accepted
+2026-10-25). Each mechanism declares, in one table in its doc, the records it writes and the parts
+it guards, each with the skill that must be loaded before it is changed; scripts read the same
+table, and the shape check's hand-held list of record paths retires into it. `/skill-up` is
+mechanism-shape's second skill, under which the instruction files — skills, rules files, the
+entry file — are declared. One generic check asks whether every skill a file's rows name is loaded
+in the session's context as the host keeps it, not whether it was read lately. Each host's row in
+`HOSTS` declares the events that load a skill and how long it stays loaded; what each host gives
+stands at the [hosts edge](../edge/hosts.md). Three acts are held by that test: an edit to a
+declared file; a reply proposing text for one, sent back at its end; and the agent's `git commit`
+while a staged declared file's skill is not loaded. Cursor, which sees no skill load, is guarded in
+part.
 
-**The test.** One generic check asks whether every skill a file's rows name is loaded in the
-session's context, as the host keeps it — not whether it was read lately; a read is not repeated
-by rote. Each host's row in `HOSTS` declares the events that load a skill and the host's lifetime
-rule — on Claude Code the session, until a compaction re-attaches within its budget; on Codex the
-turn, by its `turn_id`, its own catalog telling the model not to carry a skill further — and the
-check reads the row, never the transcript, whose format no host promises. What each host gives is
-the [hosts edge](../edge/hosts.md)'s, under **Edit refusal**, **Skill load** and **Skill lifetime**.
+**When it is built** (the user, 2026-11-25): the guard is a reinforcement, taken up only if the
+roles and the short sessions leave skills unread (evidence: *The person on when the guard is
+built, 2026-11-25*). [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
+is Blocked on that trigger — the second reading of
+[q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
+taken once the roles are built — and its four slices wait with it.
 
-**The acts.** Three acts are held by that one test: an edit to a declared file, refused before it
-is written; a reply proposing text for a declared file — its 🧩, ⚓ or ✏️ header names the file —
-sent back at the reply's end; and the agent's `git commit`, refused before it runs while a staged
-declared file's skill is not loaded, which catches a write through the shell at the one place
-every write passes. A host that cannot hold one is guarded in part: Cursor sees no skill load, so
-its edits are not refused until a load is observed live, and its reply's end can only add a
-follow-up.
+**Open, for the build.** The person's two points against holding the reply: the frame becomes a
+part the guard stands on, and a proposal the person passes over is held for nothing (evidence:
+*The person on holding the reply, 2026-11-24*). A rule drawn from the memory of a loaded skill
+passes the test (evidence: *A case the test passes, 2026-11-24*). Whether a subagent's hook
+carries its own id on Claude Code; whether git's pre-commit holds a commit made outside any agent;
+Cursor's skill load, observed live.
 
-**Left to the build**, none of it a decision of this question: whether a subagent's hook carries its
-own id on Claude Code, since a subagent does not see its parent's skills; whether git's own
-pre-commit is wired for a commit made outside any agent — the one on trial in this clone since
-2026-11-24 looks at an agent's commits alone; and Cursor's skill load, observed live.
+Next: nothing is built until q-b4um7c's second reading shows sessions still acting without their
+skill; nothing waits on the person until then.
 
 ## Decisions
 

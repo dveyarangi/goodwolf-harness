@@ -8,6 +8,40 @@
 - **opened** 2026-11-18T06:07:26Z
 - **struck** 2, last 2026-11-22T00:22Z
 
+## Where it stands
+
+A session of this tree needs one place to read each role's zone and which named session holds it.
+
+**Agreed.** The first cut, five roles on four sessions as reading 9 of
+[the plan of 01-0090.0010](../rfc/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
+lists them (the user, 2026-11-20), grown since to eight roles on seven sessions: Аудит и
+обслуживание (the user, 2026-11-20 and 2026-11-21), Путь (2026-11-21, narrowed on 2026-11-22 to
+weighing and handing on), Голос (2026-11-25) — each written in L13 of the local rules until the
+cut's own record holds it. The cut is never written by hand: `/pack`'s rules derive it, and
+`/pack` says where it is written, in what form, who reads it and when (the user, 2026-11-20). A
+session has one name and a list of the roles it holds (the user, 2026-11-21); S11 has its row bear
+the session's own name. A role is the mechanisms a session holds, so no mechanism is written for a
+role and who holds which is one table in the local rules, a session by its name; a skill every
+session uses has no role and is the harness's session's to edit; records of work are no one's; no
+file stays without a holder (the user, 2026-11-21,
+[the plan of 01-0090.0020](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person)).
+
+**Today.** L13 lists the roles in prose; neither the table nor `/pack` exists.
+[01-0090.0010](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)'s
+premise, a mechanism for each role, no longer stands: the slice shrinks to the table and what
+reads it, planned anew once
+[01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md) sets the table's form.
+
+**Open.** The roles are to be looked at again (the person, 2026-11-22: "надо пересмотреть роли"),
+as material for `/pack`'s reading, with the records the pass found lagging the decisions of
+2026-11-21 (evidence: *Waiting for the roles' review — the pass's findings of 2026-11-24*). L13's
+title `🐺 <role> — <its area>` stands against a session's one name and its list of roles. No record
+says which skills a role always uses and which on occasion (evidence: *The person, 2026-11-25: do
+the roles name skills or mechanisms*).
+
+Next: build `/pack` through 01-0090.0020, then plan 01-0090.0010 anew; nothing waits on the person
+now.
+
 ## Decisions
 
 1. **The first cut of this tree is accepted** *(the user, 2026-11-20: "да")* — five roles on four

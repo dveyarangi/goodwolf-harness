@@ -10,6 +10,45 @@
 - **opened** 2026-10-12T16:04:11Z
 - **struck** 3, last 2026-10-24T23:27Z
 
+## Where it stands
+
+Every project steered under the method keeps a product document — what it is for: its pains,
+goals, causes and answers. The question is how that document and the project's work stay in
+agreement both ways: a decided answer opens its building, and the building is read back against
+the answer it realizes.
+
+**Agreed** (decisions 1 to 11, the user, 2026-10-12 to 2026-10-14). The product document is the
+home of the purpose root's answers. An undecided row is bound, as a straw dog, to the purpose
+question it waits on; a decided row points nowhere. A decided purpose question closes into a row
+and opens its building under the structure root with a trace link to it; an answer's coverage is
+read from the questions that realize it, never written. A pain is measured, never closed. Purpose
+and structure zigzag: building may reopen an answer. The queue's order stays the person's, the
+answers each item realizes shown beside it. Each seeded root, and its words, belong to the
+mechanism whose questions it holds. One mechanism, `product`, with its `/product` skill, tells the
+account to each reader — the document, the root README, the product half of a release note —
+ships in core, and, installed, creates the document.
+
+**Built**: the trace link and coverage, drift found, allocation, a document for a project that has
+none, this tree's account on the mechanism and the queue's rendering —
+[01-0040.0010](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md)
+to [01-0040.0050](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md).
+
+**Open.** Roots seeded from their mechanisms,
+[01-0040.0060](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), Ready, on
+[q-52itgx](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md); the
+root README told from the document,
+[01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), its
+align on [q-kkw47n](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md)
+underway; an existing account brought into the format,
+[q-3o5xai](q-3o5xai-how-does-a-project-that-already-exists-come-to-a-product-document-in-its-format-when-it-has-none-or-has.md),
+waiting on [01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md); how a
+pain is measured, [q-ac5jru](q-ac5jru-how-is-a-pain-in-a-projects-product-document-measured-what-is-counted-from-which-record-and-who-takes.md),
+parked by the user on 2026-10-13; the mechanism taken apart from core,
+[q-o3ps2o](q-o3ps2o-how-does-a-project-take-one-of-the-methods-mechanisms-or-go-without-it-instead-of-taking-core-whole.md).
+
+Next: build 01-0040.0060; nothing waits on the person in this question itself — the README's
+align is q-kkw47n's.
+
 ## Decisions
 
 1. **A row is linked to the work through the question store, never through tickets** *(the user,
