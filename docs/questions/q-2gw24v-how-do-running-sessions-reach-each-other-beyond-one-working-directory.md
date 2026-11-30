@@ -26,17 +26,20 @@ What carries the place is decided at
 *(the user, 2026-11-09)*: a tree's one server holds the rows in its `gw.sqlite` (its decisions 1
 and 10), and until it runs the scripts write and a session holds the server's role (its 17).
 Building it is
-[01-0010.0250](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md),
-the rows' move
-[01-0010.0250.0090](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md) still
-Planned; how another machine meets the server is
+[01-0010.0250 every-session-shares-one-store-through-the-coordinator](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md),
+Partial, the rows' move
+[01-0010.0250.0090 the-rows-live-in-a-database](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md)
+still Planned; how another machine meets the server is
 [q-56s4ar](q-56s4ar-how-does-a-machine-meet-the-trees-one-server.md).
 
 Proposed, not decided: messages between sessions as a table in that database (2026-10-30).
 
 Open: how messages between sessions are carried and read, left here by
 [q-pl3fwk](q-pl3fwk-do-the-sessions-rows-stay-tracked-in-git-once-a-coordinator-can-hold-them.md)
-decision 2.
+decision 2. Letters to a role are agreed elsewhere to be written through the server
+([q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)
+decisions 7, 9 and 11, the user, 2026-11-25), and dropping them is proposed there, waiting on the
+person.
 
 Next: the messages thought over once the rows live in the database; nothing waits on the person now.
 

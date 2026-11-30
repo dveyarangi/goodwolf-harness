@@ -30,13 +30,11 @@ no reply of the October speech bench read in Lem's voice, though L9 stood in eve
   (the user, 2026-10-24, decision 3).
 - Core holds no voice: the voice stays in the local rules, and *Two readers* sends what the person
   reads to the voice they give (the user, 2026-11-17, overturning decision 10 as to a default of
-  core; evidence: *The person, 2026-11-17: the voice stays in the local rules*). A tree whose local
-  rules give none is not told so; nothing broke for want of one, and it is taken up when a reply
-  goes wrong for it (the user, 2026-11-21; evidence: *A recipient's finding, 2026-11-21*).
+  core; evidence: *The person, 2026-11-17: the voice stays in the local rules*).
 
-**Built.** [01-0016.0030](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md)
-installed the rule in both places and cleared core of any voice. Its bench criterion is not met:
-Lem was recognised in none of ten replies.
+**Built.** [01-0016.0030 the-voice-speaks-every-skill-that-speaks](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md),
+In progress, installed the rule in both places and cleared core of any voice. Its bench criterion is
+not met: Lem was recognised in none of ten replies.
 
 **In doubt.** Decision 11 (the user, 2026-11-25) sends the reply's form out of the entry file to a
 mechanism's rules file of its own, the voice's name staying L9's. It was put to the person without
@@ -48,6 +46,11 @@ stands on* in the entry file is wrapped as a straw dog here meanwhile.
 **Open.** Whether Lem stays: the person judges by talking with the voice. Where *A reply speaks the
 method* lives is
 [q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md)'s.
+Whether a tree whose local rules give no voice is told so, a recipient's finding of 2026-11-21: the
+keeper's clause for it was withdrawn after the person asked "а зачем это чинить? кто-то сломался из
+за нехватки голоса?", and nothing is decided; the finding stands as a note, taken up when a reply
+goes wrong for want of a voice (evidence: *A recipient's finding, 2026-11-21: a tree is not told it
+has no voice*).
 
 **Next:** the person decides whether decision 11 or q-nlec4j's 5 and 7 stands; the ticket's bench
 and its `/verify` wait on the person's judgement of the voice.

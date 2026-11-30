@@ -26,6 +26,11 @@ cell names them by bare names; a shared skill has no role, the keeper edits it; 
 are no one's, a bench whose code runs is its mechanism's; no file stays without a holder; the row
 bears the session's own name (S11, landed).
 
+In doubt over them: [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s
+whole, accepted by the user on 2026-11-25 and in doubt since the same day, has a row bear the role it
+took and the table hold roles rather than sessions; accepted anew, it would overturn S11 and the
+table's naming of sessions. It waits on the person.
+
 Proposed, not decided (evidence: *Which role eats its window fastest — 2026-11-25*): the user wants
 it checked which role eats its window fastest, a hint that its zone is overloaded or that it should
 use subagents more; the agent's reading of how — from the host's transcripts by a script, per role,
@@ -35,6 +40,8 @@ Open: the plan's shape worked anew to those decisions, the ticket's text and cri
 installed block's place in a zone; how `/pack` lists the files with no holder, tried on this tree
 first.
 
-Next: the `/plan` pass that reworks the plan; nothing waits on the person until it puts the shape.
+Next: the `/plan` pass that reworks the plan, which waits on q-mvd4pi's whole
+([its evidence](evidence/q-mvd4pi.md), *Where it stopped*); nothing more waits on the person until
+that pass puts the shape.
 
 Evidence: [q-ziw66h](evidence/q-ziw66h.md)

@@ -30,42 +30,43 @@ on. Which sessions does a project need, what does each answer for, and does one 
   and 2026-11-22, in [the plan of 01-0090.0020](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person).
   This tree's roles stand in L13
   ([q-dyc63i](q-dyc63i-which-standing-roles-does-this-tree-have-where-every-session-develops-the-harness-itself.md)).
-- A role is taken for one piece of work and its holder stands on the row; no default session is
-  offered at install —
-  [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md),
-  the user, 2026-11-25, its letters in doubt since.
+- A session may take a role (decision 8, the user, 2026-11-24), for one piece of work
+  ([q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)
+  decision 3, the user, 2026-11-24); how it is taken and let go is q-mvd4pi's, and nothing is built
+  or rewritten on this line before the whole is accepted anew, as decision 8 says.
 - A session that edits in another role's path is told whose it is, never refused — the user,
   2026-11-17.
 - Core ships the holder of the harness and the lander; judges, discovery and audits are subagents
   (decision 4). In this tree each role writes its own mechanisms' rules (decision 7).
-- The rest of the whole accepted 2026-11-17 is read with its overturns marked (evidence: *The whole
-  accepted by the user, its overturns marked since — 2026-11-17*).
+- The rest of the whole accepted 2026-11-17, less its overturns: every role a mechanism of its
+  own (the plan, 2026-11-21); a role's session ending at its own conclude ([q-g6lj7m](q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md) 1,
+  2026-11-18); four standing sessions ([q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md) 4). Three more parts — the table naming a
+  session, *A session takes a role*, and decision 5's default session at install — are marked
+  overturned by q-mvd4pi's whole, accepted by the user on 2026-11-25 and in doubt since the same day;
+  that whole and its judge's marks wait on the person, and the three stand meanwhile (evidence: *The
+  whole accepted by the user, its overturns marked since — 2026-11-17*).
 
 **Only proposed.** The agent's reading, put to the person 2026-11-24: standing sessions, short ones
 taking a role, and a central orchestrator differ only in who starts a session and when it ends, so
-the role alone is written, its holder on the row, and no mode declared (evidence:
-*The person, 2026-11-24 — a central chat, later*).
+the role alone is written, its holder on the row, and no mode declared; S11, by which a row bears
+the session's own name (the person, 2026-11-21), and a message written to a session would give way
+(evidence: *The person, 2026-11-24 — a central chat, later*).
 
-**Open.** Whether a central orchestrator is such a mode, and how far it starts sessions itself;
-the cut's thresholds and who carries out a shift
-([q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md));
-the window drawn for a zone and the files shared for good (q-gus5k2); taking and handing on a role
-(q-mvd4pi); reading the cut against the work
-([q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md));
-where this tree writes its cut
-([q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md));
-telling a crossing
-([q-a3cdyd](q-a3cdyd-how-does-a-session-learn-that-the-file-it-edits-is-in-another-roles-zone.md));
-when one session writes to another
-([q-cdw6yk](q-cdw6yk-when-does-a-session-write-to-another-session-and-to-which.md)); what a fresh
-tree needs
+**Open.** Whether a central orchestrator is such a mode, and how far it starts sessions itself.
+The rest is its children's: thresholds and shifts ([q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md)), a zone's window (q-gus5k2),
+taking a role (q-mvd4pi), reading the cut
+([q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md)),
+where this tree writes it ([q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md)), a crossing
+([q-a3cdyd](q-a3cdyd-how-does-a-session-learn-that-the-file-it-edits-is-in-another-roles-zone.md)),
+writing to another session ([q-cdw6yk](q-cdw6yk-when-does-a-session-write-to-another-session-and-to-which.md)), a fresh tree
 ([q-wit7by](q-wit7by-what-does-a-fresh-tree-under-the-harness-need-to-set-up-standing-sessions-by-itself.md)).
 `/pack` is not built.
 
 **Next.** [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md)
 goes back through `/plan` to work the decisions of 2026-11-21 into its shape, then
 [01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
-writes the cut; the person's decision on the reading of 2026-11-24 waits.
+writes the cut. Waits on the person: the reading of 2026-11-24, and q-mvd4pi's whole, on which the
+three parts above hang.
 
 ## Decisions
 

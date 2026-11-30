@@ -10,36 +10,41 @@
 
 ## Where it stands
 
-A standing chat is costly and grows dull: read whole at each request, dear to wake cold, and losing
-what its host compacts away. A role must outlive any one chat, and nothing the work needs may live in
-the chat alone.
+A standing chat is costly and grows dull: read whole at each request, dear to wake cold, losing what
+its host compacts away. A role must outlive any one chat, and nothing the work needs may live in the
+chat alone.
 
-**Agreed**, each the user's, 2026-11-24 or 2026-11-25:
-- A role is read from the task; the person names the task, never the role (decision 2).
-- A role is taken for one piece of work, advised and not enforced; at 20 % of the window a session is
-  told to finish and let go, at 50 % to hand over now, and nobody is stopped (decisions 3, 5).
-- A session leaves the work, its leftovers and what it learned each in its own home, and no note of
-  hand-over, "пока" (decision 4).
-- A session closes when its piece is done, when the talk moves to another zone, at the bound, or before
-  going quiet over some 120 thousand tokens; rarely, one session is always reached (decision 10).
-- `/recall` offers the roles on which tasks hang (decision 8).
-- A chat is a line of sessions, each opened by the recall and closed where the host would compact.
-- Letters go to an active session they concern, a sleeping one not woken, a file each in the role's
-  folder, written through the server (decisions 7, 9, 11).
-- The whole, its new parts included, is accepted (decision 12; evidence: *The whole, as accepted by the user*);
-  nothing of it is built before a fresh session has taken a role from the tree alone and the base is
-  counted.
+**Agreed**, each the user's, 2026-11-24 or 2026-11-25: a role is read from the task, never named by
+the person (decision 2); it is taken for one piece of work, advised and not held, a reminder at 20 %
+of the window and a hand-over at 50 %, nobody stopped (3, 5); a session leaves the work, its
+leftovers and its lessons in their homes and no note of hand-over, "пока" (4); it closes when its
+piece is done, when the talk moves, at the bound, or before going quiet over some 120 thousand
+tokens, one session rarely always reached (10); `/recall` offers the roles tasks hang on (8); letters
+go to an active session they concern, a sleeping one not woken, a file each in the role's folder,
+written through the server (7, 9, 11); a session that ended mid-ring is resumed at its step by the
+next, the person restating nothing, and that check and A4 are this question's (13); six of the
+host's tools are off in this clone, on trial (6). Decision 1 was overturned on 2026-11-21 by
+[the plan of 01-0090.0020](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person), *Decided by the person*.
+
+**Accepted, and in doubt since.** The whole (decision 12) was accepted by the user on 2026-11-25 and
+put in doubt the same day by the person's own thought below; it is to be rewritten after the trial,
+and its judge's marks wait on the person (evidence:
+*The whole, as accepted by the user*). Beyond the decisions it has a chat be a line of sessions, each
+opened by the recall and closed where the host would compact, and a row bear the role it took. It
+would overturn S11's "a row bears the session's own name", the default session offered at install
+in [q-ja5mp4](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md)'s whole, [q-g6lj7m](q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md) 1 to 3 and [q-q5i2um](q-q5i2um-how-does-the-row-of-a-session-that-holds-a-role-outlive-its-sleep-and-when-does-it-end.md) 2 and 3 — decision 3's
+overturn of those two held to the same re-acceptance — and, by its judge, [q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md) 5 and 7,
+[q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md) 5 and [q-cdw6yk](q-cdw6yk-when-does-a-session-write-to-another-session-and-to-which.md) 2. None of it is overturned while the whole waits, nor
+built before a fresh session has taken a role from the tree alone and the base is
+counted.
 
 **Proposed, not decided:** no letters, if a chat clears itself — the person's thought of 2026-11-25,
-the agent agreeing. The role's folder, its letters and their calls go, and the always-reached session
-as a kind apart; decisions 7, 9 and 11 would be withdrawn and 10 read of clearing; a role's chat lives
-and its row outlives its sleep, as
-[q-g6lj7m](q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md) and
-[q-q5i2um](q-q5i2um-how-does-the-row-of-a-session-that-holds-a-role-outlive-its-sleep-and-when-does-it-end.md)
-had it, only its context short (evidence: *No letters, if a chat clears itself*). Dropping the letters
-saves at most 4 % of the tree's cost; the 22 % measured is clearing's. A clearing was tried once: the
-next session took up the step with its row, name and unit, the person restating nothing; on an align
-that passes decision 13's check, and A4 is not met by it (evidence: *The first trial's verdict*).
+the agent agreeing. The folder, the letters and their calls go, and the always-reached session as a
+kind apart; decisions 7, 9 and 11 would be withdrawn and 10 read of clearing; a role's chat lives and
+its row outlives its sleep, only its context short (evidence: *No letters, if a chat clears itself*).
+It saves at most 4 % of the tree's cost; the 22 % measured is clearing's. One clearing was tried: the
+next session took up the step with its row, name and unit, the person restating nothing — on an
+align, passing decision 13's check, A4 not met by it (evidence: *The first trial's verdict*).
 
 **Open:** whether a chat that clears itself is decision 13's *next session*, the agent reading yes, and
 a second trial, at `/implement`'s middle, before A4 is met; what a session reads on taking a role
@@ -51,8 +56,9 @@ split as a role's setting; tools by role; other hosts.
 Next: the whole, rewritten without letters, put to the person, then Хранитель, Голос and Путь told
 what it changes for them, then a plan, the base counted first
 ([q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md)).
-Waits on the person: that whole, and whether a chat that clears itself is the next session (evidence:
-*Where it stopped*).
+Waits on the person: that whole and its judge's marks; whether a chat that clears itself is the next
+session; the line of [q-cn7gef](q-cn7gef-which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code.md) and the rule-failure register's place (evidence: *Where it
+stopped*).
 
 ## Decisions
 

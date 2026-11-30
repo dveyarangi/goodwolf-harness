@@ -13,9 +13,10 @@
 The record of versions,
 [entry-contract-findings](../research/entry-contract-findings.md), says a version covers the core
 part only — the announce line, the general rules, the loop, the autonomy dial and its ladders, and
-the straw-dog convention — and that the local block's values change without a bump. Versions have
-also been raised for rules a mechanism installs into the file — the questions mechanism's Q1 at
-v106 and v107, debugging's skills row at v105 — so the record and the practice disagree.
+the straw-dog convention — and that the local block's values change without a bump. Yet versions were
+raised for a rule a mechanism installs into the file: the questions mechanism's Q1, at v106
+(d570368c) and v107 (2063c8ab). So the record and the practice disagree. Debugging's skills row at
+v105 (cc7d40af) is no such case: it stood then in core's general rules, outside any installed block.
 
 Agreed so far: the announce line, once this question's second half, is settled — the version line
 is debugging's D1, shown only while the tree's `debug` setting is on *(the user, 2026-10-25,

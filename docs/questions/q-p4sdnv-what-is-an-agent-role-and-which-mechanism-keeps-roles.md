@@ -17,13 +17,15 @@ have it. The other is a tree's standing role — the keeper, the store's session
 across chats. Whether they are one shape, and which mechanism keeps roles, is this question's.
 
 **Agreed, at its neighbours.** What every session needs stays in the entry file; what one role
-needs travels with that role, perhaps as its skill *(the user, 2026-11-15)*. A standing role is the
-mechanisms a session holds, no mechanism is written for a role, and who holds which is one table in
-the local rules *(the user, 2026-11-21)* — this tree's is L13. Standing roles are kept by a part of
-the session mechanism with its skill `/pack`, a role's rights staying here *(the user, 2026-11-15,
+needs travels with that role *(the user, 2026-11-15)* — its "perhaps as its skill" narrowed since: a
+standing role is the mechanisms a session holds, no mechanism is written for a role, and who holds
+which is one table in the local rules *(the user, 2026-11-21)*; this tree's roles stand meanwhile in
+L13, in prose. Standing roles are kept by a part of the session mechanism with its skill `/pack`, a
+role's rights staying here *(the user, 2026-11-15,
 [q-ja5mp4](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md)
 decision 6)*. A session may take a role *(the user, 2026-11-24, q-ja5mp4 decision 8)*; how, at
-[q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md).
+[q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md),
+whose whole, accepted by the user on 2026-11-25 and in doubt since the same day, waits on the person.
 
 **As built**, both straw dogs bound here: the store checks no rights, its one role being the
 person's session holding every right; a session's row admits a role as a seam, which nothing writes
@@ -39,7 +41,7 @@ questions and mailbox, a short run taking on one role or several (evidence: *The
 **Open**: whether the two accounts are one shape; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
-Next: an align on the shape, best after q-mvd4pi's trial of a role taken by a fresh session; it
-waits on the person.
+Next: an align on the shape, best once q-mvd4pi's whole is settled — its first trial of a role
+taken up by a fresh session ran on 2026-11-25, a second is owed; it waits on the person.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)

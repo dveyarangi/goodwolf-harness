@@ -31,21 +31,28 @@ by `/pack`'s rules, never written by hand (the user, 2026-11-20,
 [q-mz6gd4](q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md)).
 Most of this stands in the whole of
 [q-ja5mp4](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md),
-accepted 2026-11-17; the whole of
-[q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md),
-accepted 2026-11-25 and in doubt since as to its letters, has a role taken for one piece of work.
+accepted 2026-11-17.
+
+**In doubt over it.** A role is taken for one piece of work
+([q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)
+decision 3, the user, 2026-11-24), and that decision, with its whole's re-acceptance, overturns that a
+role's session is never concluded and that its row outlives its sleep. That whole was accepted by the
+user on 2026-11-25 and has been in doubt since the same day; its judge marks decisions 5 and 7 here as
+overturned by it — the table naming a session, a row that sleeps under its name. All of it waits on
+the person; until then decisions 5 and 7 and the never-concluded session stand.
 
 **Open.** How the cut is read against the work, and who proposes changing it —
 [q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md),
-`/pack`, [01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Ready
-and not built. How each area's context is kept apart,
+`/pack`, [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md),
+Ready and not built. How each area's context is kept apart,
 [q-gus5k2](q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md).
 The roles core ships, this tree's, and those a project composes, with the rule it composes them
 by (evidence: *As it stood before the form — 2026-11-15*). Whether a long body of work cut by its
 kind, holding no paths, is a role or a unit that closes (evidence: *A case from a recipient: a
 mature product asks how to cut its roles — 2026-11-25*).
 
-Next: build `/pack` through 01-0090.0020; nothing waits on the person here.
+Next: build `/pack` through 01-0090.0020, its plan reworked once q-mvd4pi's whole is settled;
+nothing waits on the person here beyond that whole.
 
 ## Decisions
 

@@ -26,11 +26,17 @@ session uses has no role and is the harness's session's to edit; records of work
 file stays without a holder (the user, 2026-11-21,
 [the plan of 01-0090.0020](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person)).
 
+**In doubt over it.** [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s
+whole, accepted by the user on 2026-11-25 and in doubt since the same day, has a row bear the role it
+took and the table hold roles rather than sessions; by its judge's marks it would overturn decision 5
+here, and S11 with it. It waits on the person; until then both stand.
+
 **Today.** L13 lists the roles in prose; neither the table nor `/pack` exists.
-[01-0090.0010](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)'s
+[01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)'s
 premise, a mechanism for each role, no longer stands: the slice shrinks to the table and what
 reads it, planned anew once
-[01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md) sets the table's form.
+[01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md)
+sets the table's form.
 
 **Open.** The roles are to be looked at again (the person, 2026-11-22: "надо пересмотреть роли"),
 as material for `/pack`'s reading, with the records the pass found lagging the decisions of
@@ -40,7 +46,7 @@ says which skills a role always uses and which on occasion (evidence: *The perso
 the roles name skills or mechanisms*).
 
 Next: build `/pack` through 01-0090.0020, then plan 01-0090.0010 anew; nothing waits on the person
-now.
+here beyond q-mvd4pi's whole.
 
 ## Decisions
 
