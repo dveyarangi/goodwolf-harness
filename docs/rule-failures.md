@@ -2397,6 +2397,33 @@ It is looked at on 2026-12-08, the agent's day, told to the person. S5's text ow
 shown before it lands: a new file is declared with `git add -N`, or the pathed commit does not see it.
 Open.
 
+**Struck 2026-11-30 — a fourth time, the paths named by a pattern.**
+
+**Source**
+
+- Claude desktop app · unknown · 2026-11-30T07:51Z — the store's session, no case yet; commit ecf4d7ce.
+
+**Rule in play, whether loaded not known:** S5, in `/commit`: *"Commit with the paths named … each
+one this session wrote or moved … never a directory, a glob …"*.
+
+**What happened.** The store's session, moving one entry's evidence beside it, picked its commit's
+paths by a pattern on a ticket's id, meant for the ticket's plan. The pattern matched the ticket
+too, where the keeper had ticked four criteria and not yet committed; the four lines went out
+under the store's subject and were pushed, a minute before the keeper's own commit. Nothing was
+lost and the lines were true; the store's session told the keeper at once, and they stand.
+
+**Why it did not fire.** A pattern expanded into paths before the commit reaches the command as
+named paths: S5's *never a glob* is obeyed in form, and Git's `pre-commit` on trial holds only a
+commit that names none. That each path is one this session wrote is still judgement, the part of
+the rule no means holds.
+
+**Proposed amendment:** none of wording — the rule says it. The means that would hold it is a
+commit held to the lines its own session wrote, which is
+[q-hl5hs3](questions/q-hl5hs3-how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote.md)'s, open; this strike is a case for it, and one more for
+the trial above: a commit of another session's lines that the hook let by.
+
+**Disposition:** open with the trial.
+
 ## 55. A decision abandoned twelve days earlier was carried as waiting in six replies running — 2026-10-20
 
 **Source cases, retrospective extraction:**

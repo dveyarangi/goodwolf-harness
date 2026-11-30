@@ -88,3 +88,29 @@ alone, and the whole suite passed with the mends, 1353 tests, other sessions' co
 that run too. The cause is not established.
 
 Left with the person: the names the plan calls not yet theirs.
+
+## The judge's second pass, 2026-11-30
+
+The same judge, at cbaf7c73, on the two commits that answered its first report: passes with
+findings, nothing in them blocking the close, which waits on the person's decision of the reason
+at a read or a change. The ticket's criteria on the check that cannot run, the wiring, the
+report's notes and the edge's promise are met and ticked; its verification is not.
+
+Its notes, each given a home:
+
+- The step the fault's refusal names tells whether the copy is whole, and would report nothing
+  wrong for the one fault met so far, a payload the script cannot read — written in the evidence
+  of [q-hqk736](../q-hqk736-does-a-check-of-closed-files-that-refuses-every-call-when-it-cannot-run-stop-work-often-enough-to-be.md).
+- The suite's two failures in one run are not explained:
+  [q-wfwma6](../q-wfwma6-what-made-two-tests-of-the-installers-real-path-fail-once-in-a-full-run-each-passing-alone.md).
+- A line of the list that leaves the tree is now matched at a path field, and the installer
+  would write the host's rule for it; nothing is promised of it
+  ([q-m743ob](../q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)).
+- A search over a folder with a plain `glob` naming the file passes the hook, as the plan words
+  it, and the host's rule alone holds it; no fixture updates from a previous ref that lacks the
+  shelf.
+
+The four ticked boxes went to main in another session's commit, ecf4d7ce, whose paths were
+picked by a pattern; the lines stand as written
+([the register](../../rule-failures.md), *A directory-wide add committed another session's work
+in progress*).
