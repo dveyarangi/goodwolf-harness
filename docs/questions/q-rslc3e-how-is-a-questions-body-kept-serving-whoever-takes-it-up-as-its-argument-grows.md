@@ -21,16 +21,17 @@ decision 5)*. Cleaning rewrites, closes and merges; it deletes no entry. The for
 [a trial](../research/question-body-2026-11-25/REPORT.md): the whole rewritten with the evidence beside it read
 as right as the long entry, at 24 thousand tokens an opening against 29.
 
-Landed: the shelf's text; the check, judged by a fresh reader and mended on its findings, a finding while the
-store is out of the form; the evidence of 234 entries moved beside them by script, the links repointed. In
-work: each open entry's `Where it stands` rewritten whole by subagents, 12 landed and 141 under way, a sample
-judged by a fresh reader. The 15 entries in other running sessions' subtrees are theirs, each session told on
-2026-11-30 (evidence: *The store counted for the cleanup — 2026-11-29*).
+Landed, 2026-11-30: the shelf's text; the check, judged by a fresh reader and mended on its findings, now a
+diagnostic that fails the run; the evidence of 243 entries moved beside them by script, the links repointed;
+every open entry's `Where it stands` written whole — 188 by this session's subagents, the rest by the sessions
+whose subtrees hold them. A fresh judge read twelve and found six flawed, most one reading of q-mvd4pi's
+doubted whole told three ways and overturn marks left in the evidence; 22 entries were mended on it, not judged
+again (evidence: *What the rewrite flagged for the person — 2026-11-30*).
 
-Open: the check made a diagnostic once no entry is out of the form.
+Open: nothing of this question's own.
 
-Next: land the rewrites as they come and put their flags — answered, moot, duplicate, asking — to the person
-in batches; nothing else waits on the person.
+Next: the person reads the flags the rewrite raised — questions a decision already answers, near-duplicates,
+and decisions waiting on them — and says which to close or take up; then this question closes.
 
 ## Decisions
 

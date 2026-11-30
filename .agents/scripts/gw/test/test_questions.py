@@ -847,12 +847,11 @@ class BodyForm(Store):
         self.write(f"{STORE}/evidence/{identity}.md", f"# Evidence of {identity}\n\n- **record of** what happened\n")
 
     def form(self) -> list[str]:
-        return [note.finding for note in self.checked().findings if "against the form" in note.finding]
+        return [note.problem for note in self.checked().diagnostics if "against the form" in note.problem]
 
     def test_the_two_sections_in_order_are_the_form(self) -> None:
         self.body("## Where it stands\n\nOne flat folder.\n\n### How it is read\n\nWhole.\n\n## Decisions\n\n1. **Flat** - the user, 2026-11-30.\n")
 
-        self.assertEqual([], self.form())
         self.assertEqual([], self.problems())
 
     def test_an_empty_body_is_the_form(self) -> None:
@@ -866,7 +865,7 @@ class BodyForm(Store):
     def test_the_finding_names_the_line(self) -> None:
         self.body("## Where it stands\n\nOne.\n\n## Notes\n")
 
-        [note] = [note for note in self.checked().findings if "against the form" in note.finding]
+        [note] = [note for note in self.checked().diagnostics if "against the form" in note.problem]
         lines = (self.root / note.record).read_text(encoding="utf-8").splitlines()
         self.assertEqual("## Notes", lines[note.line - 1])
 
@@ -909,7 +908,6 @@ class BodyForm(Store):
         self.evidence()
         self.body("## Where it stands\n\nOne flat folder.\n\nEvidence: [q-0001](evidence/q-0001.md)\n")
 
-        self.assertEqual([], self.form())
         self.assertEqual([], self.problems())
 
     def test_the_evidence_line_before_a_section_is_not_last(self) -> None:
@@ -951,6 +949,13 @@ class BodyForm(Store):
         self.body("## Where it stands\n\nOne.\n\nEvidence: [q-0001](evidence/q-0001.md)\n")
 
         self.assertEqual([], self.problems())
+
+    def test_a_body_against_the_form_fails_the_run(self) -> None:
+        self.body("A paragraph nobody headed.\n")
+
+        status, _ = self.run_check()
+
+        self.assertNotEqual(0, status)
 
 
 class WhereItStands(Store):
@@ -1948,7 +1953,8 @@ class TheBody(Declared):
         read = questions.read_store(self.root).index["q-0010"]
 
         self.assertNotIn("lean", read.parts)
-        self.assertEqual(before, self.problems())
+        # The body's own form is BodyForm's; here only what the parts make of the line.
+        self.assertEqual(before, [problem for problem in self.problems() if "against the form" not in problem])
 
     def test_a_line_glued_to_the_parts_is_still_reported(self) -> None:
         self.write(

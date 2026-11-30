@@ -413,13 +413,13 @@ def check(root: Path) -> Checked:
     index = {read.identity: read for read in entries if read.identity}
     row_problems, row_findings, unreadable = sessions.check(root, index)
     diagnostics += _identity_problems(entries) + _relation_problems(entries, index) + row_problems
+    diagnostics += _form_problems(root, entries)
     findings = (
         row_findings
         + _likely_twins(entries)
         + _unstated(entries, index)
         + _unrunged(entries)
         + _former_ids_named(root, entries)
-        + _form_problems(root, entries)
     )
     return Checked(True, len(entries), diagnostics, findings, skipped + unreadable)
 
@@ -1068,26 +1068,24 @@ def _unstated(entries: list[Entry], index: dict[str, Entry]) -> list[Finding]:
     return notes
 
 
-def _form_problems(root: Path, entries: list[Entry]) -> list[Finding]:
+def _form_problems(root: Path, entries: list[Entry]) -> list[Diagnostic]:
     """Each entry whose body leaves the form (q-rslc3e): nothing before its first section but blank
     lines; no section but `Where it stands` and `Decisions`, each once and in that order, and no
     dated heading within them, which is evidence; last, where it has evidence, one line naming its
     own file, which exists; and no file of evidence its entry does not name, or with no entry. A
-    heading in a fenced block is text.
-
-    TODO q-rslc3e: a finding while the store is brought to the form at once (decision 3); a
-    diagnostic once no entry is out of it."""
+    heading in a fenced block is text. A diagnostic: the store was brought to the form at once
+    (decision 3), and the check holds it there (decision 2)."""
     beside = {
         name[len(EVIDENCE) + 1 : -3]
         for name in corpus(root)
         if name.startswith(f"{EVIDENCE}/") and name.endswith(".md")
     }
-    notes: list[Finding] = []
+    notes: list[Diagnostic] = []
     for read in entries:
         notes += _body_form(root, read, beside)
     known = {read.identity for read in entries}
     notes += [
-        Finding(f"{EVIDENCE}/{name}.md", 1, f"{EVIDENCE}/{name}.md is evidence of no entry, against the form")
+        Diagnostic(f"{EVIDENCE}/{name}.md", 1, f"{EVIDENCE}/{name}.md is evidence of no entry, against the form")
         for name in sorted(beside - known)
     ]
     return notes
@@ -1098,7 +1096,7 @@ _ANY_HEADING = re.compile(r"^ {0,3}(?P<level>#{1,6})(?: +(?P<text>.*?))?(?: +#+)
 _DATED = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
-def _body_form(root: Path, read: Entry, beside: set[str]) -> list[Finding]:
+def _body_form(root: Path, read: Entry, beside: set[str]) -> list[Diagnostic]:
     who = read.identity or read.record
     whole = (root / read.record).read_text(encoding="utf-8").replace("\r\n", "\n")
     at = whole.find(read.body) if read.body else -1
@@ -1158,7 +1156,7 @@ def _body_form(root: Path, read: Entry, beside: set[str]) -> list[Finding]:
         notes.append((evidence_at, f"{who} holds its evidence line before its end, against the form"))
     if evidence_at is None and who in beside:
         notes.append((first, f"{who} has evidence beside it and no line naming it, against the form"))
-    return [Finding(read.record, number, note) for number, note in notes]
+    return [Diagnostic(read.record, number, note) for number, note in notes]
 
 
 def _unrunged(entries: list[Entry]) -> list[Finding]:
