@@ -143,3 +143,35 @@ question of a process that outlives its call.
 Proceed, narrowed at its start: the first slice begins with the live try and builds nothing
 before a refusal of a read is seen in Claude Code. One script before a call is a general shape,
 and two other uses already wait for it; it is built for this use alone, the seam kept.
+
+## A recipient asks for values hidden in files no list names, 2026-11-30
+
+[An eighth message, 2026-11-30 — as sent](../../research/recipient-lessons-2026-11-24.md#an-eighth-message-2026-11-30--as-sent), its second item, from the
+session that keeps the harness in the tree where the refusal was seen live. As sent: in one estate
+five different values reached transcripts while a session read settings or searched code, none
+from a file one would think to list; a code file an agent must read for its work, such as a
+settings module that holds a key, can today only be closed to the work or printed. Its proposed
+means: a value shaped like a secret is masked or hashed in what a read or a search returns, held
+by the strongest means the host allows. Its belief of Claude Code, unverified by it and by the
+keeper: a hook after a call does not replace a built-in tool's output, and a hook before a call
+can rewrite a shell command's input.
+
+Against what stands: decision 1 left out "a value printed from a file no list names", and the
+whole accepted on 2026-11-26 tells a project so under *Not held*. The five values are evidence the
+decision did not have. The reader of decision 3 is not built and nothing core ships names it;
+which forms it knows is its plan's, and a code file is now asked of it
+([q-nw4wee](../q-nw4wee-what-does-an-agent-read-of-a-listed-file-no-value-among-it.md)).
+
+Three ways, as put to the person on 2026-11-30:
+
+- The list alone, as decided: a project moves its secrets out of code, and what no list names
+  stays not held.
+- A scan fills the list: where the person is asked which files hold secrets, at an install and
+  an upgrade, a scanner names the files that hold a value shaped like one, printing none, and
+  the person lists them or moves the secrets out. A listed code file is closed whole until the
+  reader knows its form. No read of an unlisted file is touched.
+- Every read and search masked: the host's own file tools give way to a masked reader, or are
+  refused, in every tree and for every file; a tree with no list no longer pays nothing, and a
+  guess by shape both misses values and hides what is none.
+
+The keeper's recommendation: the second.

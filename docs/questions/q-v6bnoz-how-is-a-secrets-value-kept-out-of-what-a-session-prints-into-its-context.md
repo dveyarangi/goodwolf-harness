@@ -49,10 +49,14 @@ rule holds a line that leaves the tree is open as
 [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md).
 
 Open: the names `local.closed.txt` and `before_tool.py`, and the shelf's place, are shipped and not
-yet the person's.
+yet the person's. Whether a value in a file no list names stays left out, as decision 1 has it: a
+recipient's session reported five values printed from such files and asked for values masked in
+every read and search (evidence: *A recipient asks for values hidden in files no list names,
+2026-11-30*, with the three ways put to the person).
 
 Next: the update notes, with the question of which files hold secrets as the first of them; then
-the reader. Waiting on the person: the names.
+the reader. Waiting on the person: the names; and whether decision 1's leaving-out is taken up
+again on the evidence of 2026-11-30.
 
 ## Decisions
 

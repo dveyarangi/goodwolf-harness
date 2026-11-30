@@ -29,8 +29,13 @@ Planned: proved on a fixture whose secret sits under a harmless name and one who
 several lines; the reader's command let through by the script that answers the host's call, seen
 live in Claude Code by someone who did not build it.
 
-Open, the plan's: which forms the reader knows, and its command. Nothing of it is built.
+Open, the plan's: which forms the reader knows, and its command. Nothing of it is built, and
+nothing core ships names it. A recipient's session asked on 2026-11-30 for a code file among the
+forms, a settings module that holds a key
+([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md),
+evidence: *A recipient asks for values hidden in files no list names, 2026-11-30*).
 
-Next: the reader waits on
-[01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md), In
-progress, whose refusal text its command joins; nothing waits on the person here.
+Next: the refusal whose text its command joins is closed
+([01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
+2026-11-30); the reader comes after the update notes, by the parent's order. Nothing waits on the
+person here.

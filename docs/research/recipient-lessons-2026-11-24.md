@@ -301,3 +301,48 @@ here, and has no occurrence in this tree to register.
 | 9, the edge check reads its folder's README | the keeper, no role naming the edge mechanism; mended 2026-11-27 | — |
 | 18, a part judged from lines that left out what decides it | the keeper: the register; no occurrence here | — |
 | 19, a backslash lost through a script's string | the keeper: the register, an entry of 2026-11-27 | — |
+
+## An eighth message, 2026-11-30 — as sent
+
+Two proposed amendments to core, both about secrets, sent on a recipient's person's word. The
+person's word is relayed here and was not read at its source.
+
+1. The setup skill (devops) sets up the toolchain, CI, compose and error tracking, but has no step
+   against secrets.
+   Proposed: it adds a standard secrets scanner (gitleaks or similar, set to report without
+   printing the value) to the project's commit checks and CI. In a project with history, it also
+   runs the scanner once over that history and records what it finds.
+   Evidence from one estate: keys and passwords committed across several repositories over about
+   four years, found only by a hand audit. That person chose to have their repositories fixed
+   through this step rather than wire a scanner of their own.
+
+2. The closed-files guard refuses a listed file whole. The decision of 2026-11-26, as it reached
+   that tree, also let through a reader that hides every value. No such reader shipped in 38be02e3
+   or after.
+   So a code file an agent must read for its work, such as a settings module that holds a key, can
+   only be either closed to the work or printed into the transcript.
+   In the same estate, five different values reached transcripts this way: a map token, a mail
+   key, a signing key, a database password and a weather key. Each came while reading settings or
+   searching code; none came from a file one would think to list.
+   The question: where does that reader stand?
+   Proposed as its means: mask or hash a value shaped like a secret in what a read or search
+   returns, held by the strongest means the host allows.
+   What I believe of Claude Code, unverified: a hook after a call does not replace a built-in
+   tool's output. A hook before a call can rewrite a shell command's input, for example to pipe
+   its output through a masker. So a file tool would need either a refusal or a masked reader in
+   its place.
+
+"Nothing is asked of me otherwise; I wait for your answer on the reader only."
+
+The keeper's reading, 2026-11-30. The reader is decided and not built: it is the second slice of
+the closed files' work, planned, and nothing core ships names it. As decided it reads a listed
+file; a value in a file no list names was left out by the person's first decision of 2026-11-26
+and is told to a project as not held. The five values are new evidence against that leaving-out,
+and the sixth message above had named the same means in passing; whether the decision is taken up
+again is the person's, put to them the same day. The scanner has no question of its own in the
+store until this message.
+
+| lesson | holder in this tree | told |
+|---|---|---|
+| 20, the setup skill has no step against secrets | the keeper: `/devops`, which no mechanism owns; [q-e5rt7f](../questions/q-e5rt7f-does-devops-put-a-secrets-scanner-on-a-projects-commits-and-its-pipeline-and-run-it-once-over-its.md), put to the person | — |
+| 21, a value in a file no list names, and the reader not built | the keeper: [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md), its evidence of 2026-11-30; put to the person | — |
