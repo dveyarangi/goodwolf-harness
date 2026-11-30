@@ -152,7 +152,7 @@ yet waits on its purpose question, bound to it in *waits on*.
 | **A44 A turn runs to the person's next decision** — a turn chains steps up to the first decision at or above the dial and reassesses there; no rule holds it to one step (the user, 2026-11-22, on q-p4mcme's decision 1) | C8, C9 |  | ● | ● | |  |  |  |
 | **A45 Work weighed to its shape** — the work's shape recommended, and a lighter path for small work and a heavier one for large | C8 |  | ● | ● | |  |  |  |
 | **Refusing harm** | | | | | | | | |
-| **A46 Writes that refuse** — writes that refuse rather than overwrite: a refusal writes nothing, interference is a failure, a removal needs the fingerprint it expects, push waits for a yes; the harness's own scripts refuse; an agent's own edits are guarded by the host — its stale-write refusal, its worktrees — not by the harness | C12 |  |  |  | |  | ● |  |
+| **A46 Writes that refuse** — writes that refuse rather than overwrite: a refusal writes nothing, interference is a failure, a removal needs the fingerprint it expects, push waits for a yes; the harness's own scripts refuse<straw-dog question="q-qlox7i">; an agent's own edits are guarded by the host — its stale-write refusal, its worktrees — not by the harness</straw-dog> | C12 |  |  |  | |  | ● |  |
 | **A47 Agent roles** — an agent's role bounding its permissions, its rights over the records and its skills | C12, C5 |  |  |  | |  | ● |  |
 | **A48 The host refuses forbidden actions** — the host refuses an action a rule forbids | C12 |  |  |  | |  | ● |  |
 | **Knowing what works** | | | | | | | | |
@@ -183,10 +183,12 @@ Read by column:
   Claude Code refuses an agent's call that names a file on the project's list of files closed to
   agents, by core's call before a tool and the host's own rule for each listed file — wired
   only in a tree that lists such files,
-  [built](rfc/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) and not yet
-  seen live in one. Git's own `pre-commit` stops an agent's commit that names no paths, in this
-  tree's clone alone and on trial. The question store's writes refuse a stale read; every other
-  file's are the host's.
+  [built](rfc/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) and seen live
+  in a recipient's tree on 2026-11-29, on a decoy, a helper's own call apart
+  ([q-wjv4mi](questions/q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)).
+  Git's own `pre-commit` stops an agent's commit that names no paths, in this tree's clone alone
+  and on trial. The question store's writes refuse a stale read<straw-dog question="q-qlox7i">;
+  every other file's are the host's</straw-dog>.
 </straw-dog>
 
 ## Correction and evaluation, together
