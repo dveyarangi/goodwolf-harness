@@ -1,0 +1,22 @@
+# Evidence of q-p3khdo
+
+- **record of** what happened
+
+## Opened from the person's words — 2026-11-27
+
+Opened from the person's words to the Практика session, 2026-11-27, as where to begin on
+[q-xtv3eb](../q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md):
+
+> я думаю можно начать с того, показывает ли харнесс человеку "интересненькое" ))
+
+## What the tree had against it — 2026-11-27
+
+- Nothing in `.agents/` chooses what to show the person by what may interest them, and no record
+  holds what does: a search of its markdown for interest, curiosity, surprise or learning finds
+  only the ADR test *surprising without context* and the align's note that many open questions
+  are accepted decisions, both about records.
+- What a reply and a wake show is chosen by the method: the decisions waiting at or above the
+  dial, the question the turn stands on, the next step of the path, the commits and counters.
+  `/discover` and `/celebrate` show more, and only when asked.
+- A candidate record of what interested the person, not yet read: the questions they asked on
+  their own in the hosts' transcripts, beside what the agent showed them before each.

@@ -7,4 +7,22 @@
 - **opened** 2026-11-26T23:36:41Z
 - **struck** 0, last 2026-11-26T23:36Z
 
+## Where it stands
+
+A decision put to the person must be decidable from the reply alone. Twice it was not: in core, five
+rows a kind over 47 questions; in DriftSense, options whose difference the reply did not state
+(evidence: *As it stood before the form*).
+
+Agreed: nothing.
+
+Proposed, not decided: by the store's session, a row says the thing decided, a row a thing, and more
+than fit are brought in portions; by DriftSense's local L6, a question comes after the reasoning that
+raised it, and each option says what it costs or changes beyond its label.
+
+Open: whether core takes either, and in which rule — the ⚖️ table's in the entry file, the questions
+mechanism's Q2, or `/align`'s.
+
+Next: the wording, drafted through `/skill-up`, is put to the person after the decision before them
+on where the plan of learning comes from.
+
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
