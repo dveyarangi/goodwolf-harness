@@ -12,57 +12,32 @@
 
 ## Where it stands
 
-**The problem.** The person guesses a lot and closes little; a new idea, said in conversation,
-tends to become the next thing by being the last thing said; the earlier guesses are not held in
-mind; nothing weighs a guess against what the project is for. The queue's ordering rule stood in
-a document no instruction read, and every order in it was an agent's proposal agreed to.
+**The problem.** A new idea tends to become the next work by being the last thing said; earlier guesses
+drop out of mind; nothing weighs a guess against what the project is for.
 
-**The shape agreed.** The *pathfinder* is the agency over which question is worked next. It holds
-the guesses — every open question of the store, 178 on 2026-10-23 — reads them from the three roots, what
-the project is for, how it is built, what landscape it evolves in, and shows the path: what is in
-work, what waits, and why. It investigates nothing itself: purpose is investigated at an align on
-a question under *what is this project for*, by `/discover` and `/advise`, and kept by the product
-mechanism; the pathfinder sends work there when the purpose root is thin. It recommends at the
-rung of what gets built next, and the person decides. Purpose dictates value; priority is value
-under means — dependency, leverage, cost, uncertainty; in this tree leverage is purpose-derived,
-the harness being its own recipient.
+**Agreed.** The *pathfinder* is the agency over which question is worked next (the user, 2026-10-23). It holds
+every open question, reads them from the three roots — what the project is for, how it is built, the landscape
+it evolves in — and shows the path: what is in work, what waits, and why. It investigates nothing, purpose being
+the product mechanism's; it recommends, and the person orders, in the roadmap, in their own words (decision 7).
+Before any weighing stand the cap, eight questions in work (decision 4), and the cadence, two states and three
+boundaries (decision 6); every open question carries its rung (decisions 1, 2, 5). A hazard is a question that
+asks the person and stands before the candidates (decision 8). The question store's script prints the path at
+every wake, the roadmap's rows first. An open question nobody has reached stays open, and seeing it is the
+path's (the user, 2026-11-25, on [q-242vqe](q-242vqe-how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen.md)).
 
-**Before any weighing, two devices, both landed:**
+**Proposed, not agreed.** The path prints under each roadmap row its open questions by name, free or waiting
+and on what, and the rest counted under their answer, in place of the ready work in id order and the most
+struck; a ticket with no status is counted apart, never as not ready. Tried on the one row: the path prints 4
+of the 93 open questions that lead to pain 2, and 3 of the 15 that lead to it through cause C8 (evidence: *The
+open questions read under the roadmap's row*). Proposed with it: the row read as pain 2 with C8.
 
-- **The cap.** A number of open questions in work at once — a running session in the ring, or an
-  owner ticket In progress — set in the local file as the dials are, L12 here; the next is opened
-  and placed and waits. Re-read by what it stops.
-- **The cadence.** A session is in the ring, holding a unit until the person drops it, or in
-  conversation, its position following the message. An idea said in the ring is a side question:
-  opened, placed, given its rung, not entered. An idea said in conversation captures the session
-  only by the person's returning, which `struck` shows. A question enters work at a boundary core
-  holds whatever the method — the session's start, the person's word, a unit's close — never at
-  the ring's step ends, which are delivery's.
+**Open.** The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
+the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 
-**The rung.** Every open question carries its rung as the entry file's *Autonomy* says: 156 given
-theirs in one pass on 2026-10-20, a new one at the open by Q1. Where the store uses the part, an open question without one is the store's finding,
-repaired at `/maintain`. The dials stay; that nearly every question of this tree stands at or
-above them is the dial working, so the cap counts what is in work and the rung says who decides.
+**Next.** Waiting on the person: the path's proposed form, the reading of the row, and whether a waking
+session's advice that did not put cost first is a miss of the roadmap; on a yes, what the path needs goes to
+the question store's keeper.
 
-**What the pathfinder shows,** at every `/recall` and whenever asked: the count in work against the
-cap and what the cap held back; the candidates at the next boundary with each one's reason — the
-answer it serves, how much of it is built, what waits on it, what it unlocks; and the three roots'
-balance, 158 open under *how it is built* and seven under the other two with no ticket on
-2026-10-20. Its unit of output is a question and its unit of work as the installed method names it,
-`/ticket` here, installed into the pathfinder by the method, not looked up. A hazard is put before the
-candidates and is a question like any other, one that asks the person (decision 8).
-
-**Not the pacer.** The pacer dissolved: the ring's rules are delivery's; a driver
-that runs the ring with judges outside the working agent is q-kjd6ej; which
-work comes next is this question's.
-
-**Open here.** The weighing itself — value, leverage, evidence under the person's weights — after
-the cap and the cadence have been watched; the picture, which needs a time axis the store lacks,
-now, next, later; the ring mark, deferred until the cap counts wrongly; the unit of work across
-methods, a seam marked in the ticket mechanism's doc until a second method manifests its unit; and
-whether the roadmap's rows, printed first by the path since 2026-11-25 (bf2ef7ce), are enough for a
-waking session to recommend by them; and whether the path is read under those rows, every open question
-placed, as *The open questions read under the roadmap's row* below tries it, put to the person.
 
 ## Decisions
 

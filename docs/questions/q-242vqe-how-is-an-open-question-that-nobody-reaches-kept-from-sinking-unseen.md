@@ -12,17 +12,21 @@
 
 ## Where it stands
 
-The store keeps an entry from being lost as a file, not as a question someone sees: one nobody reaches sinks.
-Seeing it is the pathfinder's, the user, 2026-11-25: an open question stays open while its turn or what it
-waits on has not come, and the pathfinder holds every open question ([q-huss2x](q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md)). What it shows today is
-counted below, *What the path shows of the open questions*; handed to Путь with the person's words.
+**The problem.** The store keeps an entry from being lost as a file, not as a question someone sees: one
+nobody reaches sinks.
 
-What stays `/maintain`'s, and what closes a question nobody took up, is [q-7g3y6j](q-7g3y6j-when-does-an-open-question-close-with-nobody-taking-it-up-and-who-finds-the-ones-already-answered.md)'s.
+**Agreed.** An open question stays open while its turn, or what it waits on, has not come; seeing it is the
+pathfinder's, which holds every open question (the user, 2026-11-25: "и вообще, это задача пасфайндера"). The
+17 once proposed to be put off stay open. What closes a question nobody took up, and what of that is
+`/maintain`'s, is [q-7g3y6j](q-7g3y6j-when-does-an-open-question-close-with-nobody-taking-it-up-and-who-finds-the-ones-already-answered.md)'s.
+The open questions were read for relevance once, on the person's word, and the answered, the moot and the
+same closed or merged (evidence: *The person's words, and a pass over the open questions*).
 
-Read for relevance on the person's word: [the pass](../research/open-questions-2026-11-25/REPORT.md). Of the 47
-not kept, on the words "отвеченые и отпавшие закрывай" and "принимаю решения по вопросам": 14 closed answered
-or moot, 4 of them by the sessions whose they were; 8 merged, one pruned, one more closed, two reworded; q-4leela
-merged by Продукт. Left open, told: q-7ld3wt, its ticket Partial; q-6kx3m2 and q-3hjxcn. The 17 proposed to be
-put off stay open, the proposal withdrawn.
+**Proposed.** How the path shows each open question — under the roadmap row it leads to, free or waiting —
+is proposed in [q-huss2x](q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md).
+
+**Next.** Nothing waits here on the person beyond that proposal; this closes when the path shows every open
+question.
+
 
 Evidence: [q-242vqe](evidence/q-242vqe.md)

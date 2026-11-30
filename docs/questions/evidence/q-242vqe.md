@@ -38,3 +38,18 @@ ticket's question. 156 reach it only through a ticket neither Ready nor In progr
 14 through nothing. Every one of the 17 but q-i3xruh, under a ticket In progress, is among the last two. *Depends
 on* is read as what a candidate unlocks and never as what it waits on: five open questions wait on an open one,
 and one of them, q-osjub2, is printed as touched lately. No part of an entry says a question is of lower priority.
+
+## Where it stands before the form — 2026-11-25
+
+The store keeps an entry from being lost as a file, not as a question someone sees: one nobody reaches sinks.
+Seeing it is the pathfinder's, the user, 2026-11-25: an open question stays open while its turn or what it
+waits on has not come, and the pathfinder holds every open question ([q-huss2x](../q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md)). What it shows today is
+counted below, *What the path shows of the open questions*; handed to Путь with the person's words.
+
+What stays `/maintain`'s, and what closes a question nobody took up, is [q-7g3y6j](../q-7g3y6j-when-does-an-open-question-close-with-nobody-taking-it-up-and-who-finds-the-ones-already-answered.md)'s.
+
+Read for relevance on the person's word: [the pass](../../research/open-questions-2026-11-25/REPORT.md). Of the 47
+not kept, on the words "отвеченые и отпавшие закрывай" and "принимаю решения по вопросам": 14 closed answered
+or moot, 4 of them by the sessions whose they were; 8 merged, one pruned, one more closed, two reworded; q-4leela
+merged by Продукт. Left open, told: q-7ld3wt, its ticket Partial; q-6kx3m2 and q-3hjxcn. The 17 proposed to be
+put off stay open, the proposal withdrawn.
