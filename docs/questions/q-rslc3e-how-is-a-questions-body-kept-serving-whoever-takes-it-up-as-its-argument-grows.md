@@ -7,7 +7,7 @@
 - **lean** 2026-11-29: the person - the form held by the store check, which /maintain runs, and every entry brought to it at once, the store cleaned; the shelf text and the cleanup cost next
 - **asks** the person, 2026-11-25
 - **opened** 2026-11-25T06:04:50Z
-- **struck** 1, last 2026-11-26T22:06Z
+- **struck** 2, last 2026-11-30T07:01Z
 
 ## Where it stands
 
@@ -38,9 +38,16 @@ rewrites, closes and merges; it deletes no entry, which QUESTION-FORMAT.md forbi
    proposal; the trial's third round, on their word "Доиспытай четвёртый". Not: in the same entry after the
    decisions, read whole by all four of its readers, 29 thousand tokens against 24, right alike; the old
    entry's evidence moved with the head left as it was, which changed nothing.
+   → [the format shelf](../../.agents/skills/questions/QUESTION-FORMAT.md), its stop overturned by decision 4
 2. **The form is held by a check, the store's and the maintenance's** — `questions.py --check`, which `/maintain`
    runs by Q4 — the user, 2026-11-29: "проверка правилом как вопросов так и мэйнтенанса". Not: the form held by
    the format shelf alone.
 3. **Every entry is brought to the form at once, and the store cleaned** — the user, 2026-11-29: "переписываем
    старые записи и вообще все вопросы чистим". Not: each as it is next rewritten, a line of the check counting
    the rest.
+4. **No stop of its own: the next step and what waits on the person close `Where it stands`** — the user,
+   2026-11-30: "убирай", to the agent's account that one entry in 244 held a stop, and that the lean and
+   `Where it stands` already say the rest. Not: `## Where it stopped`, rewritten at each stop and gone at the
+   close — decision 1's stop. → [the format shelf](../../.agents/skills/questions/QUESTION-FORMAT.md)
+5. **The shelf's text as shown, and the cleanup at about four million tokens** — the user, 2026-11-30:
+   "принимаю остальное".

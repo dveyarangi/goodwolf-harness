@@ -19,6 +19,8 @@ not, is not written to: read what it left, then take the matter to the person.
   the mend lands.
 - **A step of an agreed order done** — the commits, what the person approved and what not, what
   the next step waits on.
+- **A change landed that it carries further** — the commits, what in its work they change, and
+  what it takes up from them.
 - **The person's decision in its area, once settled** — their words, dated, and where they are
   recorded if they are; passed as what was said, never as leave to act: what needs the person's
   leave the receiver takes from the person.

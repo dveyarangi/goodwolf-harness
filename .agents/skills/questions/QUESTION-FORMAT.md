@@ -48,15 +48,21 @@ part and nothing else, and a reword changes the title alone.
 ## The body
 
 It follows the parts after one blank line, written by hand with the edit tools; the script keeps it
-as it found it. A line in it shaped like a part is not one. It runs in three parts, in this order:
+as it found it. A line in it shaped like a part is not one. It stands in two files. The entry holds,
+in this order, and nothing else:
 
 - `## Where it stands` — the question as it stands, for a reader arriving cold: the problem, the
-  shape agreed so far, what is open. Rewritten whole whenever a decision lands; it holds no
-  history. A question a ticket answers carries it.
+  shape agreed so far, told from what is only proposed, what is open, and last the next step and
+  what waits on the person. Rewritten whole whenever a decision lands or the work on it stops; it
+  holds no history. A question a ticket answers carries it.
 - `## Decisions` — a decision with nowhere to land yet is an item, `- ` or `N. `, and takes
   `→ <link>` to its home when it lands. A decision that refused an alternative names it and why,
   after `Not:`. The script reads the list at `close` and in the check; prose between the items and
   a fenced block hold no decision.
-- Dated evidence — the case, a discovery's material, an impact — each under its own heading with
-  its date, appended and never rewritten.
+- Last, where it has evidence, the line `Evidence: [<id>](evidence/<id>.md)`.
+
+`docs/questions/evidence/<id>.md` holds the dated evidence — the case, a discovery's material, an
+impact, an argument — each under its own heading with its date, appended and never rewritten. It
+opens with `# Evidence of <id>` and `- **record of** what happened`; no script reads its text. What
+the entry says on the strength of one names its heading.
 
