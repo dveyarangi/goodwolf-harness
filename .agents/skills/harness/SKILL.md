@@ -85,8 +85,8 @@ the same table.
 
 A project that still keeps secrets in files lists them in `local.closed.txt`, beside the entry
 file: one file a line, its path from the tree's root. Where the list stands, a host that can
-refuses an agent's call that names a listed file, <straw-dog question="q-wjv4mi">and the agent
-reads why</straw-dog>; a tree with no list pays nothing.
+refuses an agent's call that names a listed file, and the agent reads the host's own words or
+the reason, by the way of access and the host; a tree with no list pays nothing.
 
 Asked to close a file, add its line and run the update at the ref the tree announces,
 `harness.py . --update --at <ref>`: the list refuses nothing until an update has wired it, and a

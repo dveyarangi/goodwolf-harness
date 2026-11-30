@@ -260,8 +260,8 @@ would otherwise fail the shape check for the same absence the report already nam
   that lists files closed to agents it holds the call before a tool and the host's own rule for
   every line too, read by the host before every tool call.
 - **The refusal of a call that names a listed file** — *what happened* — read by the agent whose
-  call it was, <straw-dog question="q-wjv4mi">with its reason</straw-dog>; and the line at a
-  session's start where the host is not set to
+  call it was, in the host's own words or with its reason; and the line at a session's start
+  where the host is not set to
   hold the list: no call before a tool wired, or a listed line without the host's rule.
 - **The report's notes of a tree with a list** — *what exists* — what the refusal does not hold,
   each line that is no file, each rule whose line is gone; of a tree whose list's file stands
