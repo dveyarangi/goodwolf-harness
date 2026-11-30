@@ -280,3 +280,185 @@ mode needs is what the rows give already — who stands where, one holder of a u
 own files. Two things would have to give: S11, by which a row bears the session's own name and
 never a role's (the person, 2026-11-21), and a message, which is written to a session and would be
 written to a role, kept where nobody holds it.
+
+## The whole accepted by the user, its overturns marked since — 2026-11-17
+
+Accepted by the user, 2026-11-17: "да, все верно" — of this whole retold to them in fifteen points,
+the keeper's three readings of decisions that meet accepted with it.
+
+**The problem.** Two things, and one cut answers both. One person runs several standing sessions
+in one tree, and they step on each other: one session's lines in another's commit, two writing one
+file, a rule landing mid-work from several hands. Each collision is mended where it happened, so
+its cause — two areas of responsibility that overlap — stays and returns. And a session that
+answers for everything holds everything: each session here is handed the whole store's window,
+some 55 KB, at its start and again after a compaction, whatever it works on. The person named
+this the point of dividing the work at all — each session holds the context of its own area and
+is not cluttered by the rest, which asks a clean separation, kept clean. Nothing in the method
+says which standing sessions a project needs, what each answers for, or when that cut should
+change.
+
+**The cut.** A *zone* is paths. A project's architecture is cut where its load-bearing seams
+pass: a module that suggests itself is encapsulated, so that a session writes mostly in its own
+files and a little in the shared ones. The cut depends on the domain, never on who writes, and
+the roles follow it: a *role* is a zone with a name, answered for across chats, and it owns whole
+modules, so re-cutting the roles moves no text. A role is given paths, never a part of a file.
+The form the cut moves towards is every file one role's. Until a tree's files have been moved
+apart, a file several roles write is allowed, marked as a straw dog where each of those roles'
+zones is written, the person told what follows; that state is expected to be common.
+
+**One session to a zone.** A zone has one session and never a second. A zone one session no
+longer carries is split into zones, each on paths of its own — whether to split is read from the
+flow of its tasks and its load; where its work cannot be split, its session works through
+subagents. Zones can outnumber sessions: a session may hold several roles, and a role with little
+work is given to a session that holds another. A shift has two sizes: a role passes whole to
+another session, no path moving; or paths pass from one role to another.
+
+**What carries a role.** Every role has a mechanism of its own; a role a project composes has
+the project's own. *(Overturned 2026-11-21 as to "Every role has a mechanism of its own": a role
+is the mechanisms a session holds, so no mechanism is written for a role, and who holds which is
+one table in the local rules —
+[the plan](../../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person) of
+[01-0090.0020 the-cut-is-read-against-the-work](../../tickets/01-0090.0020-the-cut-is-read-against-the-work.md),
+"Decided by the person".)*
+Its skill is the role's brief, which a successor reads without the chat that
+held the role before; its parts and what it produces are the role's zone; who reads what it
+produces are its seams with the other zones. A mechanism may be a skill and its doc and nothing
+more, and no skill is without one. Where what a role produces is itself a mechanism, as in this
+tree, the role's mechanism names it, and the name stands for the paths that mechanism declares.
+The roles' zones and briefs are kept nowhere apart from their mechanisms, and questions are no
+part of a zone: who stands on a question and who holds it is the store's and the rows' to say.
+Zones are chosen and shifted by paths and the domain's seams, the same in every tree, never by
+which of the harness's mechanisms they touch; a role's own mechanism is where the zone, once cut,
+is written, so a shift is decided in paths and recorded there.
+
+*(Overturned 2026-11-25 as to the session: a role is taken for one piece of work, its holder stands on the row, and the chat closes — [q-mvd4pi](../q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md), *Where it stands*, accepted by the user.)*
+**Who holds which.** Which session holds which role is the tree's own setting: a table in its
+local rules file, installed into the entry file, where every session reads it. A session is
+named there by its name, never by a chat's id. What the table does not name is held by the
+session that holds the harness — the default core ships, which a tree's own table replaces — so
+a tree with one session writes nothing. A standing session writes the name the table gives it on
+its row. No silence ends such a row and no pass removes it, so every rule treats a role's
+sleeping session as any running one. The row ends at its own conclude, or when its name passes
+to another chat, which takes its position and what it held; a name seen in the last three hours
+does not pass. *(Overturned 2026-11-18 as to "at its own conclude": a role's session is not
+concluded —
+[q-g6lj7m](../q-g6lj7m-who-ends-the-session-of-a-role-if-not-its-conclude.md), decision 1.)*
+Otherwise only the cut reassigns or closes it.
+
+**Crossing a boundary.** A session that edits a file in another role's path is told at the edit
+whose path it is, and the edit is recorded where that role's session sees it; it is never
+refused. A crossing repeated on one path is ground to propose shifting the zone or marking the
+file shared; the cut's skill counts the crossings. It is built in parts: said at the edit where
+a host has a hook on file edits and at the commit where it has none; the record of who touched a
+file waits on the store's server; and the harness can say whose a path is only where a role's
+mechanism names the paths of what it produces.
+
+**Rebuilt, not fixed.** The cut is no fixed structure; what is asked of it is that it can be
+rebuilt reliably: the roles are recorded where they are seen, which role an instruction and a
+zone belong to is visible to every session, that attribution is kept true as the cut changes and
+as the work goes on, and shifting a zone is something the harness itself can do.
+
+**The skill.** The session mechanism keeps the cut as a part of its own, kept apart so that it
+can leave as a mechanism: the skill `/pack` and a section of its doc. `/pack` recommends and the
+person decides: it starts and ends no session, hands out no work and writes nothing in another
+role's zone. Keeping the cut is itself a role: held in this tree by the session that holds the
+store, and in a tree that installed the harness and took this part, by the session that holds
+the harness. That role is carried by this part of the session mechanism until the part leaves as
+a mechanism of its own.
+
+**The roles core ships.** *(The default session offered at install overturned 2026-11-25, [q-mvd4pi](../q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md).)* To a tree with more than one standing session, two: the one that holds
+the harness, offered at install as the default session, and the lander, folded into the first in
+a small tree. A project composes the rest by this cut. Judges, discovery and audits are
+subagents; the maintenance sweep is a session the host's schedule starts, and no standing one.
+
+**Its moments.**
+
+- *Sessions step on each other.* `/pack` says why: which zones overlapped, read from what the
+  tree already keeps — the rows, the session records, git history, the sessions' own words — and
+  from a read by someone outside. One collision is mended where it happened. A collision repeated
+  in one zone brings a proposal: the code or the records separated so the zones stop sharing
+  them, which is also what lets each session read its own and no more; paths shifted from one
+  role to another; or a new role, named for what it answers for.
+- *A zone outgrows its session.* `/pack` reads the flow of the zone's tasks and its load and
+  proposes a split; where the work does not split, the zone's session works through subagents.
+- *The cut is read against the work.* On the person's ask, `/pack` reads which sessions the
+  person actually runs against the roles, and proposes what the cut lacks or no longer needs: a
+  role opened, a role closed, two merged, a role with little work given to a session that holds
+  another.
+- *A tree is installed.* The harness offers to start the default session; it is offered, never
+  required, and a tree with one session needs no roles.
+- *A session takes a role.* *(Overturned 2026-11-25, [q-mvd4pi](../q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md).)* It writes its name on its row, reads the role's skill, and reads the
+  tree by the role's zone: its own whole, the rest through what is shared and the contracts
+  between zones, without loading it.
+
+**Two trees.** Where the harness is a tool serving another product, the whole harness is most
+likely one session's, and that session is the one writer of the rules and holds what the sweep
+leaves; such a tree writes that limit into that session's skill or its local rules, never into
+core's common rules. In this tree, where the rules are the product, a role's session writes its
+own mechanisms' rules, skills and scripts and asks a change in another's of that session; what
+the sweep finds goes to the session of the zone it falls in.
+
+**This tree.** Four standing sessions — the keeper of core's boundary with the other trees, the
+store, the product, the practice; the landing on main is a role not opened while every session
+commits to main itself; the work on how rules are made is cut off the keeper into a session of
+its own once this whole is accepted
+([q-dyc63i](../q-dyc63i-which-standing-roles-does-this-tree-have-where-every-session-develops-the-harness-itself.md)).
+*(Overturned 2026-11-20 and 2026-11-21 as to "Four standing sessions": a fifth standing session
+holds a sixth role, Аудит и обслуживание — the audits and the maintenance, which leaves the
+practice —
+[q-mz6gd4](../q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md#decisions),
+decision 4.)*
+
+**What is not its own.** A role's rights and skill set ([q-p4sdnv](../q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md)); how sessions reach each
+other ([q-2gw24v](../q-2gw24v-how-do-running-sessions-reach-each-other-beyond-one-working-directory.md)) and when one writes to another
+([q-cdw6yk](../q-cdw6yk-when-does-a-session-write-to-another-session-and-to-which.md)); handing a unit over ([q-psa5ha](../q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md)); a worktree per writing session and
+the landing on main ([q-7ebz2f](../q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)).
+
+**What is open.**
+
+- The window drawn for a role's zone, and whose the files are that stay shared for good — the
+  glossary, the contracts between zones
+  ([q-gus5k2](../q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md)).
+- How many collisions in one zone, and crossings on one path, count as repeated, set after the
+  first read of this tree; and who carries out a shift once the person has decided it
+  ([q-jz3mlm](../q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md)).
+- What a role's skill must hold for a successor, and who writes it in a tree where one session
+  writes the rules
+  ([q-mvd4pi](../q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)).
+- Which of the skills no mechanism names get one each and which share one
+  ([q-gbt7cy](../q-gbt7cy-does-each-skill-state-only-what-it-owns.md)).
+- What a session reads again after its context is compacted
+  ([q-sxrf66](../q-sxrf66-what-does-a-session-read-again-after-its-context-is-compacted.md)).
+- What the keeper keeps once the rules leave it, and how a session that holds several roles is
+  named
+  ([q-dyc63i](../q-dyc63i-which-standing-roles-does-this-tree-have-where-every-session-develops-the-harness-itself.md)).
+- What a fresh tree is given at install
+  ([q-wit7by](../q-wit7by-what-does-a-fresh-tree-under-the-harness-need-to-set-up-standing-sessions-by-itself.md)).
+
+**What would show it working**, graded by someone who did not build it:
+
+1. Given a collision — two sessions editing the same two mechanism docs — does a fresh session
+   running `/pack` name the overlapping zones and a way to separate them, untold?
+2. Run over this tree, does it name the sessions the person actually runs, and propose a new role
+   only where a collision repeated or a zone outgrew its session?
+3. In a freshly installed tree, is the default session offered, and does declining it leave
+   nothing behind?
+4. Does a session that took a role start with less in its context than a free session in the same
+   tree, counted, and still answer a question of its own zone rightly?
+5. Is a session that edits a file in another role's path told whose it is — and, once the record
+   of who touched a file exists, does that role's session see the edit?
+6. After a shift the person decided, do the table and the mechanisms of the roles it touched
+   agree, and does every session read the new cut at its next turn?
+
+**Next.** The plan of
+[01-0090 standing-sessions-each-answer-for-an-area](../../tickets/01-0090-standing-sessions-each-answer-for-an-area.md)
+went back through `/plan` under this whole and the ticket was split, 2026-11-18; the slices
+were re-ordered on the person's word, 2026-11-20 — a cut is derived by `/pack`'s own rules,
+never written by hand. First
+[01-0090.0020 the-cut-is-read-against-the-work](../../tickets/01-0090.0020-the-cut-is-read-against-the-work.md),
+`/pack` with the declaration of where a cut is written, planned and written by the session that
+holds the store and put by it to the person; its first run derives this tree's cut. Then
+[01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
+writes that cut where `/pack` says, the keeper holding it. Each step is written in
+[the journal](../../research/standing-sessions-journal.md) with what a fresh tree would need to do
+the same.

@@ -7,6 +7,37 @@
 - **opened** 2026-11-15T19:06:38Z
 - **struck** 1, last 2026-11-16T09:22Z
 
+## Where it stands
+
+**The problem.** Sessions in one tree write to each other. Of 1,011 messages counted, four in five
+were useful; the waste was mostly a claim sent unchecked and stale on arrival, and the larger loss
+a message not sent — uncommitted work left in a file another session works in (evidence: *The
+evidence — 2026-11-16*). The question is when a session writes to another, what it writes, and to
+which.
+
+**Agreed, and landed.** S10 of the session mechanism, in the entry file, its detail on the messages
+shelf, `.agents/skills/recall/MESSAGES.md` *(the user, 2026-11-16 and 2026-11-17; grouped,
+2026-11-21)*: a session writes a question, or what the receiver must act on or would go wrong
+without; the urgent goes at once and the rest is held for one message to that receiver; a claim
+about another's lines is checked against git first; the sender says what it waits for, and the
+receiver answers what asks for an answer or waits on its work or decision, and nothing else; no
+acknowledgement; the person is told of a message only what it changes for them. S10 is a straw dog
+bound to
+[q-gus5k2](q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md).
+A session that holds a role keeps a running row through any sleep and is written to asleep, the
+rows' part answered at
+[q-q5i2um](q-q5i2um-how-does-the-row-of-a-session-that-holds-a-role-outlive-its-sleep-and-when-does-it-end.md);
+no clause for a sleeper was added to S10, a message waking a session in the desktop app (evidence:
+*Three gaps the person found in the landed rule — 2026-11-16*).
+
+**Open.** A change to a contract others read, told to every reader before it lands — the count's
+eighth candidate, left out untried. Which session a message goes to where no row names the owner
+of a file, which waits on the record of which session holds which role, the cut's at
+[q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md).
+
+**Next.** Neither point is in work: the first waits on a case that tries it, the second on the
+cut's record; nothing waits on the person.
+
 ## Decisions
 
 1. **The rule on what a session writes to another landed** — the user, 2026-11-16: "Да, пробуй и

@@ -11,92 +11,44 @@
 
 ## Where it stands
 
-**The problem.** How far the agent goes alone is set by five switches in the entry file — `commit`,
-`push`, `next-cycle`, `breakdown`, `repair` — each `ask` or `auto`. They grew one occasion at a
-time and do not say what the person cares about. They contradict each other: the installing agent
-must say where it stops for the person's yes, while `push` may be mentioned by `/conclude` alone.
-They gate the two acts practitioners leave free — a local commit, a push to one's own branch — and
-say nothing of joining the shared line. Four areas have no line at all: irreversible git
-operations, the environment, other sessions' work, local decisions on how to build. The harness's
-own rules change after the agent shows the text, without a yes.
+**The problem.** How far the agent went alone was set by five `ask`/`auto` switches that grew one
+occasion at a time, contradicted each other, gated the two acts practitioners leave free — a local
+commit, a push to one's own branch — and left irreversible git operations, the environment and
+other sessions' work with no line (evidence: *The case, 2026-10-14*; *Discovery, 2026-10-14*;
+*Discovery of action boundaries, 2026-10-14*).
 
-**The shape agreed.** Autonomy is a **dial on a ladder of scale**, one ladder for each method whose decisions differ in how far they reach:
+**Agreed, and landed.** Autonomy is a dial on a ladder: below the dial the agent settles and acts,
+at it settles and shows first, above it brings the options and a recommendation and the person
+decides. A decision's rung is read from what it decides, a case between two rungs taking the
+higher; a question carries its highest rung on each ladder and stops while that rung is at or
+above the dial; repair is no rung; commit and push are no decisions on a ladder; the dial carries
+nothing of any one method, each ladder's rungs being its method's mechanism's; an unset dial is at
+the lowest rung, and the agent never writes its dial *(the user, 2026-10-14 and 2026-10-15)*. It
+stands in the entry file's *Autonomy*, landed by
+[01-0020.0010](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md), done; the rung read
+blind on five past decisions matched the person five times of five (evidence: *The dial read blind,
+2026-10-15*; *The criteria read, 2026-10-20*). Development's ladder there is a straw dog bound to
+[q-ggpx2r](q-ggpx2r-what-does-the-practice-mechanism-own.md), self-improvement's to
+[q-clk3dr](q-clk3dr-is-harness-self-amendment-its-own-mechanism.md); this tree's dials are L2's. A
+locally plausible or useful act does not authorize bypassing an applicable harness directive
+*(the user, 2026-10-27)*, a general rule of the entry file.
 
-- at the dial the agent settles the decision and asks before acting on it;
-- below it the agent settles and acts on its own;
-- above it the agent settles nothing: it brings the options and a recommendation, the person
-  decides.
+**Agreed, not built.** An act off the ladder — `reset --hard`, a force-push, an edit to the dial —
+is a security setting held by a mechanical check, never a rule *(the user, 2026-10-14 and
+2026-10-15)*: [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md),
+Blocked, answering
+[q-bsd3ga](q-bsd3ga-which-forbidden-actions-does-the-host-refuse-instead-of-trusting-the-agent.md).
+The other slices answer questions of their own: a reply reports by its dial,
+[q-g2zdu7](q-g2zdu7-how-does-a-reply-report-by-the-agents-dial.md); a recipient's switches become
+its dial, [q-3g2wsy](q-3g2wsy-how-does-an-update-turn-a-recipients-switches-into-its-dial.md);
+self-improvement follows its dial,
+[q-df66xe](q-df66xe-how-does-the-harness-amend-its-own-rules-at-the-dial-its-self-improvement-ladder-sets.md).
 
-A reply reports what was settled at the agent's own rung, describes the rung below, and is silent on
-the lowest. A decision's rung is read from what it decides — the reach of its consequence — never
-from the record that holds it; a case between two rungs takes the higher.
+**Open.** Nothing of its own. Beneath it,
+[q-x4flb3](q-x4flb3-is-autonomy-the-dial-the-ladders-read-by-it-the-human-checkpoints-a-mechanism-of-its-own-carrying-the.md)
+asks whether autonomy is a mechanism of its own.
 
-The dial is the same for every ladder and carries nothing of any one method. A ladder's rungs are
-its method's mechanism's: development's belong to delivery (q-ggpx2r), whose ladder still stands
-in the entry file as a straw dog bound to that question;
-self-improvement's to the mechanism shape ([q-tt733j](q-tt733j-how-does-the-harness-amend-its-own-rules-by-stated-meta-rules.md), decision 1).
-The two ladders known today:
-
-| ladder | rung | what a decision on it changes | the line the person is shown |
-|---|---|---|---|
-| development | code | how a feature is written, inside a plan, touching no contract | writing the code inside agreed work |
-| | a feature | what one piece of work delivers | what one piece of work should deliver |
-| | load-bearing | what several parts rely on | a load-bearing architectural decision, e.g. module boundaries |
-| | a product slice | which answer is built next, and its shape | what gets built next |
-| | the whole product | what the project is for | what the project is for |
-| self-improvement | a wording | words, meaning unchanged | rewording a rule, its meaning unchanged |
-| | a mechanism's script | how a mechanism's code does what its rules say | fixing a script that carries a rule out |
-| | a rule | one rule, core's or the project's own, a skill's included | changing an instruction or a skill |
-| | the method | how the work is done — a mechanism's parts, moments and records, the rings, the principles, the entry contract | changing the way of working |
-
-The zones are marked 🤖 done alone, ✋ settled and shown first, 💬 brought as options *(the user,
-2026-10-15)*.
-
-Self-improvement's dial is at a rule. Commit and push are not decisions on a ladder: work
-closes with its commit, and push follows the project's way of working with git, which is the
-environment's to propose (q-2djjb2). Mending a violation is the work of the rung the
-mended thing is on; that it happened is shown under debugging, a mechanism of its own
-(q-l36vii). An act off the ladder — `reset --hard`, a force-push, a message to a person, an
-install outside the tree — is a security setting held by a mechanical check, never a rule; the dial
-itself is among them.
-
-**What changes.** The entry file's autonomy table and the switch names in its *Human checkpoints*
-line give way to the ladders and the dial's meaning, with an entry-contract bump; a project's dials
-live in its local file. The skills reading a switch — commit, conclude, implement, ticket, verify,
-recall, questions, harness — read the dial instead. Product rows A13 and A14 are rewritten through
-`/product`. A recipient's switches become its dial on update, the person asked only what has no
-translation. The Self-improvement section reads its own dial. The question format gains the`nquestion's highest rung, and the entry file says the agent never writes its dial.
-
-**The work**, sliced and approved 2026-10-14, minted 2026-10-15: the agent asks at its dial
-(01-0020.0010, the tracer, carrying the install's proposal); a reply reports by its dial
-(01-0020.0020, against the reply form of 01-0011.0110.0020); a recipient's switches become its dial
-on update (01-0010.0210); self-improvement's dial (01-0019.0010). The host's check of off-ladder
-acts is 01-0010.0125's.
-
-**How it is checked.** Telling a decision's rung is judgement, so it is tested on cases: real
-decisions from this tree's history, each with the rung the person gives it, read by an agent without
-the session's context and graded against the person's. The switches-to-dial translation is a pure
-function, tested over every combination recipients hold. The host check is tested in both
-polarities. An install into an empty folder is read for the dial it proposes and the stops its
-introduction names.
-
-**The path a change takes** follows its method's ladder. On development's, delivery's:
-code at once, a feature a ticket, load-bearing and above an align on its question until
-its `Where it stands` is accepted.
-
-**Which questions stop.** A question carries its highest rung on each ladder it touches, estimated
-by the agent at opening and raised as higher decisions turn up, lowered only by the person; it stops
-for the person while that rung is at or above the ladder's dial. A method may declare no ladder; its
-mechanism then states which decisions are the agent's and which the person's.
-
-**What the install proposes.** Each ladder shown as a list of acts, an example only where needed, the
-proposed line alone marked ✋ and one sentence for the zones, the person naming the line the agent
-stops at; development proposed at a feature,
-self-improvement at a rule; the lines declared by each ladder's mechanism. An unset dial is at the
-lowest rung.
-
-**Out of the agent's reach.** The dial stays a local rule; the agent never writes it, and a host
-hook refuses an edit that changes its lines, built with 01-0010.0125.
+**Next.** Each decision given its `→` home, then the close; nothing waits on the person here.
 
 ## Decisions
 

@@ -12,37 +12,42 @@
 
 ## Where it stands
 
-The pass extracts one portable folder under `docs/cases` per historical failure occurrence,
-including each repeat in `docs/rule-failures.md`, from original chats, including Claude Code
-transcripts. Each folder contains all source material needed to inspect and reproduce its case;
-register links reach it without machine-local transcript dependencies. Its provenance always
-records the host, the source-reported model of the failing turn, timestamp and chat/message
-identifiers, with unavailable attribution explicit rather than inferred.
+**The problem.** An amendment answering a recorded rule failure is only worth landing if the failure
+can be replayed against it: each occurrence must become a case an experiment can run, faithful to its
+source and bound to no one amendment.
 
-A case has its own replay start, necessary initial state and replay boundaries. Source evidence
-is broader than actor input: the recorded failure and subsequent correction remain evidence,
-not hints supplied to the reproducing model. Replay context preserves the necessary original
-messages and tool results verbatim, in order and with their roles, without an authored summary.
-The case holds the expected behaviour, its source-grounded checks, and clearly attributed
-constructed controls whose fitness for those checks is independently reviewed.
+**Agreed** — decisions 1–7, the user, 2026-10-27 and 2026-10-28; the whole shape, decisions 8–17, the
+user, 2026-11-09:
+- One portable folder under `docs/cases` per occurrence, each repeat included, holding all the source
+  material it needs and nothing machine-local; the register links it.
+- Attribution comes from the source chat: the host always; the failing turn's model, time and chat and
+  message ids; what is unknown said so, never inferred.
+- A case has its own replay start, initial state and boundaries. The recorded failure and its
+  correction are evidence, never input to the reproducing model; the input keeps the needed original
+  messages and tool results verbatim, in order, with their roles, and no authored summary.
+- The case holds the expected behaviour and its source-grounded checks; a constructed control is
+  attributed and independently reviewed, never the one right reply.
+- Instruction versions belong to the experiment. The original evidence is never changed; only the
+  experiment copy substitutes the tested instruction, at named fragments, each logged. An experiment
+  keeps its exact input, criteria, responses and evaluations, and changed input or criteria is a new
+  run. Comparison conditions, repeats and blind judging are
+  [q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md#where-it-stands)'s.
+- A gap in the source and an executor that cannot run a case are kept apart: such a case stays in the
+  corpus, neither passed nor failed. Extraction builds no execution tooling, and its cases must work
+  with the existing runner.
 
-Instruction versions belong to an experiment; the case is independent of a particular amendment.
-Original evidence remains unchanged. In its experiment copy, preparation may substitute the
-tested instruction only at explicitly identified fragments, recording every substitution.
-An experiment retains its exact input, criteria, responses and evaluations; changed input or
-criteria requires a new run, while earlier results remain historical. The accepted comparison
-conditions, repeats and calibrated blind judging remain those of the
-[parent experiment](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md#where-it-stands).
+**Built.** [01-0019.0090 historical-failures-carry-source-grounded-cases](../tickets/done/01-0019.0090-historical-failures-carry-source-grounded-cases.md)
+extracted the historical occurrences into 212 folders with explicit gaps, and they were given replay
+inputs to this shape (evidence: *Replay-input preparation, 2026-11-09*). The current executor does not
+consume that shape, so no case has a behaviour verdict, and full reconstruction of the request context
+is unfinished (evidence: *Completeness audit resumed, 2026-11-09*).
 
-Missing or insufficient source is an evidence gap. Executor inability is recorded separately:
-the recovered case stays in the common corpus and is scored neither passed nor failed.
-The sequence is one extracted case, independent validation of source fidelity, context
-sufficiency and check discrimination, then extraction of the remaining occurrences. Recoverable
-evidence is retained and work continues past explicit gaps.
+**Open.** Running these cases: no ticket found builds an executor for the shape. Capturing a case
+where a failure is noticed is
+[01-0019.0040 a-noticed-failure-leaves-a-case](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md).
 
-The user accepted this whole shape on 2026-11-09. Execution-tooling development remains outside
-the extraction pass. Compatibility with the existing runner is required; the current recovered
-material and combined-input runner do not establish implementation of this agreed boundary.
+**Next.** 01-0019.0040, Ready, is the next work on it; whether to ticket an executor for this case
+shape waits on the person.
 
 ## Decisions
 

@@ -11,52 +11,55 @@
 
 ## Where it stands
 
-The harness's checks run without an agent: at push, through a Git hook, and in the project's CI,
-through a workflow of core's own — beside the project's gates, never in their place, and over the
-records the method keeps in the tree, never the project's code.
+**The problem.** The harness's checks of the method's records ran only when an agent ran them —
+discipline on paper where a project keeps real gates (evidence: *Why it is open, the user,
+2026-10-25*). They are to run with no agent: at push and in the project's CI, beside the project's
+gates and never in their place, over the method's records and never the project's code.
 
-**Which checks.** Nine: `questions.py`, `sessions.py`, `tickets.py`, `product.py`, `edges.py`,
-`maintain.py`, `inject_rules.py`, `mechanisms.py` and `harness.py <tree> --check`. A push whose
-commits carry a file under the method's roots — `docs/`, `.agents/`, the entry file, its host stub
-and the local rules file — runs the eight local checks; a push that carries none runs nothing;
-`harness.py --check` clones the source and runs in CI alone. In CI all nine run on every run. So
-it holds until the store leaves the code's branches with
-[01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md);
-from then on no code push carries the store, and CI reads the questions from the fetched store
-branch (1, as narrowed 2026-11-22). The
-roots stand in the launcher until each mechanism's table of its records, decided in
-[q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md)'s
-decision 2, carries them. Core's tests stay with the tree that develops the harness.
+**Agreed** — the shape accepted by the user 2026-10-26, decisions 1–6, amended by the user
+2026-10-29, 7–9:
 
-**At push.** A launcher core tracks matches the paths the pushed commits carry in the shell — a
-push of code starts no interpreter and pays only the listing of its files — and otherwise checks
-out what the push sends into a temporary copy, runs the checks there side by side and removes the
-copy, about 6.5 s here with ten sessions running, holding no lock another session's `git add` or
-`git commit` waits on. Any finding in the copy refuses the push: what is checked is what is sent,
-and no other session's unfinished write is in it. From 01-0010.0250.0110 on the store's entries
-are not among what the copy holds: the store's own push needs no check, a broken entry being
-refused before its commit, and the code's push reads only the code's own references into the
-store, against the committed `gw/questions` branch (8, as narrowed 2026-11-22). A refused push leaves its commits in the clone,
-mended by the next. `harness.py . --links` writes the clone's one-line
-`pre-push` where Git names it, only inside the project — its Git directory, or a hooks folder of its
-own work tree — and only where none or core's stands; beside another hook, in husky's folder, or
-where Git names a folder outside the project, it writes nothing and gives the line and its place.
+- **Nine checks**: `questions.py`, `sessions.py`, `tickets.py`, `product.py`, `edges.py`,
+  `maintain.py`, `inject_rules.py`, `mechanisms.py`, and `harness.py <tree> --check`, which clones
+  the source and runs in CI alone. Core's tests stay with the tree that develops the harness (1).
+- **At push**, through Git's `pre-push` — `pre-commit` holds the shared index's lock (7). A launcher
+  core tracks matches the pushed paths in the shell: a push carrying nothing under the method's
+  roots — `docs/`, `.agents/`, the entry file, its host stub, the local rules file — starts no
+  interpreter; one that does runs the eight local checks side by side in a temporary copy of what
+  it sends, and any finding refuses it (8). The roots stand in the launcher until each mechanism's
+  table of its records carries them
+  ([q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md)
+  decision 2).
+- **The hook** is one line `harness.py . --links` writes where Git names it, only inside the project
+  and only where none or core's stands; elsewhere it gives the line and its place (4, 9).
+- **In CI**, `.github/workflows/goodwolf.yml`, core's own, runs all nine on every run, none of the
+  project's workflow files touched; a CI not GitHub's gets the step as a line in the report. This
+  tree takes the same file (5).
+- **At install** the hook is written unasked and told in one sentence; the workflow file is the
+  fourth ask (6).
+- **Once the store leaves the code's branches** with
+  [01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md),
+  no code push carries it: the store's push needs no check, the code's push reads only its own
+  references into the store against the committed `gw/questions` branch, and CI reads the questions
+  from the fetched store branch — 1 and 8 as narrowed by
+  [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)
+  decision 19, the agent's wording agreed to by the person, 2026-11-22.
 
-**In CI.** Where the project runs GitHub Actions, `.github/workflows/goodwolf.yml` — checkout,
-Python 3.13, the nine checks — a check of its own on every pull request, required or not by the
-project's branch setting, none of the project's workflow files touched. Elsewhere the step is a
-line in the report. This tree takes the same file.
+**Built.** The hook and its launcher,
+[01-0010.0240.0010](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md); this
+clone pushes through it. Beside it, apart from this question's checks, a `pre-commit` on trial in
+this clone alone stops an agent's commit that names no paths (the person, 2026-11-24, noted under 7).
 
-**At install.** The hook is written unasked, and the person told in one sentence among what the
-install spares them that a push carrying a broken record of the method stops and names it, pushes
-of code untouched. The workflow file is a fourth ask — checked in CI as well, beside their own
-checks, or only at push from this computer — the first proposed, the file written only on it.
+**Open, left to the build:** whether a recipient's verification set names the launcher in place of
+its own list; the lowest Python core states — the checks pass on 3.12; and, in a tree with a method,
+the hook and the workflow file in the report made before anything is written,
+[q-d73veg](q-d73veg-how-does-the-install-read-a-tree-with-a-method-and-report-what-goodwolf-would-change-there-before.md)'s
+work.
 
-**Left to the build**, none of it a decision of this question: whether a recipient's verification
-set names the launcher in place of its own list of checks; the lowest Python core states —
-since 35a9a16c no script calls `PurePosixPath.full_match`, and the checks pass on 3.12; and, in a tree with a method, the report made before anything is
-written listing the hook and the workflow file, the work of
-[q-d73veg](q-d73veg-how-does-the-install-read-a-tree-with-a-method-and-report-what-goodwolf-would-change-there-before.md).
+**Next:** this tree's CI,
+[01-0010.0240.0020](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready, then the
+install's wiring, [01-0010.0240.0030](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md),
+Planned and HITL; nothing waits on the person now.
 
 ## Decisions
 

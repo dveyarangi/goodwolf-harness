@@ -11,49 +11,40 @@
 
 ## Where it stands
 
-**The problem.** Several sessions run in one tree. One of them, asked by the person about work
-another holds, takes it: verifies, closes, commits. The overlap was visible — a row in the 🪢
-table — and was read past, by the person and by the session, because a row is information and
-nothing made the session stop. No rule said who closes a unit another session worked, or what a
-session does when the person goes on with another's unit anyway. Under it, the agent's standing
-bias: to do as much as it can itself.
+**The problem.** Several sessions run in one tree. Asked about a ticket another session held, one
+of them verified it, closed it and prepared its commit; the overlap stood as a row in the 🪢 table,
+read past by the person and the session, and nothing made the session stop. Under it lies the
+agent's standing bias, to do as much as it can itself (evidence: *The case and what stood when the
+question opened — 2026-10-23*; *Second pass — 2026-10-24, the case taken apart and the shape the
+person wants*).
 
-**The shape agreed.**
+**Agreed, and landed.** [01-0070](../tickets/done/01-0070-sessions-hand-work-over.md) and its
+slices are done.
 
-- **One fact first: who holds the unit.** A unit is an open question with an owner, the record of
-  the work that answers it; its holder is the session whose row names it. A ticket never names a
-  session — sessions are lost and the record stays, and the session mechanism cannot stand on the
-  ticket's format *(the user, 2026-10-24 and 2026-10-25)*. Built as 01-0070.0010. A session's plan
-  — the questions one feature links — is a later reading.
-- **An overlap stops the session.** One rule read off the window, which reaches the session with
-  every message, so it stops every step, free conversation included *(the user, 2026-10-25)*. A turn
-  that would act on a unit another running session holds
-  — finish, close, verify, commit or continue its work — settles nothing there: it
-  says whose the unit is and where the two touch, brings the two ways to act with a
-  recommendation, and does nothing on the unit until the person names one. The weight is not in
-  the prose: nothing proceeds by default. *Serious* is not judged: a held unit stops, an unheld
-  one does not.
-- **Two ways, the person's to name.** This session takes the unit over: the person's word, once
-  said, is acted on without a second ask, and the holder's row keeps the mark of who took it, so a
-  holder still alive learns its unit is gone — from its window, and from a message where the host
-  offers one. Or a sub-task is cut and taken here, the rest left with the holder.
-- **The session mechanism manages every session from any one of them**: any session writes any
-  row through the session script *(the user, 2026-10-25)*.
-- **A judge is a subagent.** The one who built a thing does not judge it; where that applies, the
-  builder starts a subagent, gives it what is to be judged and where its evidence stands — never
-  its own conclusion — and closes on the verdict itself *(the user, 2026-10-25)*. What a new chat
-  receives a subagent reads by running the wake itself; whether the host delivered it is the hosts
-  edge's live check *(the user, 2026-10-25)*. No session
-  judges another running session's unit, so nothing is handed over between sessions to close a
-  unit. The principle is q-7rmmpw's, how produced work is gone over again and by whom.
-- **The bias is named at tier 1.** The entry file's general rules say it: the agent's default is
-  to do as much as it can itself, and work another holds is not done without the person's word.
+- Who holds a unit is one fact, kept in the session's row and never in the ticket *(the user,
+  2026-10-23 and 2026-10-24)*, built by 01-0070.0010.
+- A unit another running session holds is not finished, closed, verified, committed or continued
+  without the person's word; the session says whose it is, brings two ways — take it over, or cut
+  a sub-task and hold that — and does nothing on the unit until the person names one. The word to
+  take it over is acted on without a second ask and marked in the holder's row, which any session
+  may write; it lets go the unit the taker held, as a hold at a step's start does. What a session
+  finds in another running session's subtree or unit it tells that session, writing nothing into
+  its records *(the user, 2026-10-24 and 2026-10-25)*. S9 and S7 of the session mechanism.
+- A judge is a subagent the builder starts, given what is judged and where its evidence stands,
+  never the builder's conclusion; no session judges another's unit *(the user, 2026-10-25)*. The
+  entry file's *The builder does not judge*, a straw dog bound to
+  [q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md).
+- The bias is named at tier 1 *(the user, 2026-10-23)*: the entry file's *Another session's work*.
 
-**What is the method's and what is the host's.** The mark, the stop, the two ways, the takeover's
-mark and the rule against the bias are the session mechanism's and the entry file's; the judge's
-form is the ticket format's. Sending a message, and starting a subagent, are the host's seams.
+**Open.** The plan reading of a session — which questions one feature links, and whether it means
+to go on with suspended work — waits *(the user, 2026-10-23)*. Beneath it: whether a takeover
+between two live sessions holds,
+[q-7nfty7](q-7nfty7-does-a-takeover-between-two-live-sessions-hold-the-holder-sees-the-mark-before-it-clears-and-the-taker.md),
+checked by the first real takeover; and when a branch is abandoned,
+[q-5keo3z](q-5keo3z-when-is-a-branch-abandoned-and-who-notices-it-and-puts-it-to-the-person.md).
 
-**Open here.** The plan reading, later.
+**Next.** It stays open while the live takeover is unchecked *(the user, 2026-10-25)*; nothing
+waits on the person.
 
 ## Decisions
 
@@ -120,26 +111,5 @@ form is the ticket format's. Sending a message, and starting a subagent, are the
     and drafts that touch no record bother no one *(the user, 2026-10-25, on the parent's verify
     judge finding the word in the parent and the question but not in S9)*. A decision not to do; it
     lands in this question alone.
-
-Opened on a case of 2026-10-23. A ticket, 01-0010.0220, had been landed and worked in one
-session, which still held two of its edits uncommitted. A second session, asked whether the ticket
-could be closed, ran the verification, and when the person said *you can send a message to the
-holding session*, read that as leave to ask the holder about its edits, then verified, moved the
-pair to done, closed the question and prepared the commit itself. The person: the close was to be
-handed to the session that worked the ticket, with the verification's results; the second session
-had taken the work instead of passing it. The close was reverted in the working tree and handed
-over by message.
-
-What stands: S4 names a collision between sessions and says it is reported as a tangle; S5 says a
-session commits its own work only and in doubt asks the person; the ticket's close is a duty
-`/maintain` carries, said of no session in particular. None says who closes a ticket another
-session worked, what a handover carries — the verification's results, the criteria met, what is
-left — or when a session may take over what another is on. The host's own rules on starting and
-messaging sessions are the host's, not the method's.
-
-Candidates: the session on a unit owns its close until the person moves it; a verification run
-elsewhere is handed to the owner as results, in a message or a record; a session takes over only
-by the person's word, said to it, and says so in its first reply on the unit. Which of these is a
-rule of the session mechanism and which the host's seam is the question.
 
 Evidence: [q-psa5ha](evidence/q-psa5ha.md)

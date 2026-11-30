@@ -8,6 +8,33 @@
 - **opened** 2026-10-25T19:34:35Z
 - **struck** 3, last 2026-11-24T22:08Z
 
+## Where it stands
+
+The work needs an order the person gives, so that the path stands its candidates by it instead of
+each session recommending from nothing.
+
+Agreed: the roadmap is a record of its own, [docs/roadmap.md](../roadmap.md), kept by the Путь
+session — the person's order of the product's answers, of the holes behind the front page's
+promises, and of pains no one answer relieves, each row in their words and dated (the user,
+2026-11-21 and 2026-11-25). Its first row is pain 2, cost: "расход первым" (the user, 2026-11-25;
+evidence: *The problem now is cost — 2026-11-25*). A candidate is weighed by the product as the
+bearing: a stopgap where the harness already moves toward a fuller answer only well justified and
+wrapped as a straw dog; otherwise work that is a bottleneck, moves many at once, readies the next
+stage, or closes something of the product on its own (the user, 2026-11-22).
+
+Proposed, not decided: inside cost, a session taken for one piece of work and ended first
+([q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)),
+a letter waiting in a sleeping session's record taken inside it, and subagents by the weight of the
+work ([q-p2tgdv](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md))
+after; and seven directions grouping the open work, the agent's grouping (evidence: *The open work
+by direction, 2026-11-24*).
+
+Open: what follows the first row, and what removes a row. The person's wish to see the work better
+is carried by
+[q-p7qw6i](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
+
+Next: the Путь session puts the next rows to the person; the order after pain 2 waits on the person.
+
 ## Decisions
 
 1. **The roadmap is a record of its own, kept by the session holding the Путь role** *(the user,

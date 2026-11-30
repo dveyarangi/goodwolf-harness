@@ -11,34 +11,46 @@
 
 ## Where it stands
 
-**The problem.** How a reply sounds has three homes in tier 1 that do not know their borders:
-*A capable reader*, right for instructions and records and read as governing replies too; five
-phrases in skills and the entry file — *in their words*, *in their terms*, *in their language* —
-each pulling its own way; and L9, the project's voice, a local rule. Core ships the first two to
-every recipient and not the third, so a recipient gets the quarrel and no voice. In this tree the
-voice never showed: across the October speech bench, five moments and up to four editions of the
-speech rules, no reply reads in it, though L9 stood in every run. Where a skill wrote its own speech
-the editions came out near word for word alike; where it bid little, the reply shrank to a line.
+**The problem.** How a reply sounds had three homes in tier 1 that did not know their borders: the
+voice of instructions and records, read as governing replies too; voice phrases in skills and the
+entry file — *in their words*, *in their terms* — each pulling its own way; and L9, the project's
+voice, a local rule core does not ship. A recipient got the quarrel and no voice, and in this tree
+no reply of the October speech bench read in Lem's voice, though L9 stood in every run (evidence:
+*The speech bench read again, 2026-10-24*).
 
-**The shape agreed.** The voice is no mechanism. It is one rule of the project's local file,
-naming the voice — Lem's here, a voice the model already knows, with no description and no samples —
-installed in two places: the entry file's `## Project-local`, read in every turn, for a reply
-outside any skill's moment; and, as a group, under `## What the person hears` in every skill that
-holds that section, for the moment a skill speaks. What is said at a moment stays the skill's; how,
-the voice's; records are not the voice's. Core holds no voice: a tree that writes no such rule has
-none, and core says nothing in its place.
+**Agreed.**
 
-**What it stands on.** The installer's group targets, landed with 01-0080: the local file installs a
-group row as any rules file does.
+- The voice is no mechanism: it is one rule of the local file, L9, naming the voice — Lem's here, a
+  voice the model already knows, no description, no samples — and saying to answer in the language
+  of the person's message (the user, 2026-10-24 and 2026-10-25, decisions 4, 8, 9).
+- It is installed in the entry file's `## Project-local`, for a reply outside any skill's moment,
+  and as a group under every skill's `## What the person hears`, the heading being the mark that a
+  skill speaks (the user, 2026-10-24 and 2026-10-25, decisions 5, 6, 8).
+- What is said at a moment is the skill's, how it is said the voice's; records are not the voice's
+  (the user, 2026-10-24, decision 3).
+- Core holds no voice: the voice stays in the local rules, and *Two readers* sends what the person
+  reads to the voice they give (the user, 2026-11-17, overturning decision 10 as to a default of
+  core; evidence: *The person, 2026-11-17: the voice stays in the local rules*). A tree whose local
+  rules give none is not told so; nothing broke for want of one, and it is taken up when a reply
+  goes wrong for it (the user, 2026-11-21; evidence: *A recipient's finding, 2026-11-21*).
 
-**What changes when it lands.** L9 is shrunk to the name and its two clauses that are not the voice;
-the fourteen places wrapped as straw dogs bound here are rewritten: the voice phrases in `/harness`,
-`/maintain`, `/recall`, `/mechanism`, the align's opening and the entry file go; *A capable reader*
-keeps to instructions and records, as *Two readers* has it since v138; `/harness`'s `MEETING.md`
-loses the Lem passage that stands in core.
+**Built.** [01-0016.0030](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md)
+installed the rule in both places and cleared core of any voice. Its bench criterion is not met:
+Lem was recognised in none of ten replies.
 
-**Open here.** Where *A reply speaks the method* — what a reply outside a skill's moment tells —
-goes, left where it stands.
+**In doubt.** Decision 11 (the user, 2026-11-25) sends the reply's form out of the entry file to a
+mechanism's rules file of its own, the voice's name staying L9's. It was put to the person without
+[q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)
+decisions 5 and 7, accepted 2026-10-26, which install each part of a reply by the mechanism whose
+occasion it shows and give the common frame to the meta-principles. *A paragraph shows what it
+stands on* in the entry file is wrapped as a straw dog here meanwhile.
+
+**Open.** Whether Lem stays: the person judges by talking with the voice. Where *A reply speaks the
+method* lives is
+[q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md)'s.
+
+**Next:** the person decides whether decision 11 or q-nlec4j's 5 and 7 stands; the ticket's bench
+and its `/verify` wait on the person's judgement of the voice.
 
 ## Decisions
 

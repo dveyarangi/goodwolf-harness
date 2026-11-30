@@ -8,6 +8,31 @@
 - **opened** 2026-11-24T17:36:48Z
 - **struck** 0, last 2026-11-24T17:36Z
 
+## Where it stands
+
+The window is drawn before every message, and once the open questions outgrew a host's cap on what a
+hook puts in front of the agent — about 10,000 characters on Claude Code, past which it shows the
+head alone — the agent saw its position and the first lines and nothing more (evidence: *Evidence,
+2026-11-22*).
+
+Agreed and built: the window shows the path, the children of each question on it in a short line
+without their leans, and what must be acted on; the rest on request, by `--tree q-N` (the agent's
+proposal agreed to by the person, 2026-11-24, decision 1; built in 9e37df11). It replaces the
+earlier every open title under the current root. A search was refused. Why one root holds over two
+hundred open questions is steering, apart from the window's form.
+
+Open: the wake, about 16 thousand characters, cut by the same cap — the hooks' notice to stand as an
+entry of its own so the cap does not cut it, and the wake shown by its head; the window remembered
+as the wake drew it, so a cleared chat holding only the wake's head was told the window had not
+changed (seen 2026-11-25); what must be acted on beyond what the window shows, which waits on
+[q-2ng6nb](q-2ng6nb-which-session-puts-a-question-that-asks-the-person-and-how-is-it-known-that-it-was-put.md);
+and Q1's word for a message the short window holds no place for, a change the person refused for
+now (2026-11-24). The short window is still drawn whole at nearly every message, some 1.8 thousand
+tokens each.
+
+Next: the wake's cut and the window's memory, when the work is taken up; nothing waits on the
+person.
+
 ## Decisions
 
 1. **The window shows the path, the children of each question on it, a short line each, and what

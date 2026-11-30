@@ -7,4 +7,33 @@
 - **opened** 2026-11-25T00:16:39Z
 - **struck** 0, last 2026-11-25T00:16Z
 
+## Where it stands
+
+**The problem.** A role's birth — its line in the list of roles, its session started, the mechanism
+its zone lacks made — is walked with no rule under it. The first walk, the role Голос on
+2026-11-25, took four exchanges with the person and left the role without its mechanism; the
+person called it the main path, perhaps a frequent one in new projects or when roles are rebuilt
+(evidence: *As it stood before the form — 2026-11-25*; [the register](../rule-failures.md), *A
+role was born in four exchanges with the person, and without its mechanism*). The question is what
+a role is born with, and how often the person is asked on the way.
+
+**Agreed.** Nothing on this question. What bears on it is settled elsewhere: `/pack` proposes a
+role and writes nothing
+([q-ja5mp4](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md));
+a fresh tree's setup is
+[q-wit7by](q-wit7by-what-does-a-fresh-tree-under-the-harness-need-to-set-up-standing-sessions-by-itself.md)'s;
+who carries out a shift once decided, its parent's.
+
+**Proposed.** Nothing. The plan of
+[01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md) reads a role as the
+mechanisms a session holds, so a role with no mechanism holds nothing; that plan is to be worked
+anew.
+
+**Open.** All of it: what a role is born with, whether its session and its mechanism come in the
+same act as its line, and how many times the person is asked.
+
+**Next.** The plan of 01-0090.0020 answers it when reworked after
+[q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md);
+nothing waits on the person here.
+
 Evidence: [q-gujwd6](evidence/q-gujwd6.md)
