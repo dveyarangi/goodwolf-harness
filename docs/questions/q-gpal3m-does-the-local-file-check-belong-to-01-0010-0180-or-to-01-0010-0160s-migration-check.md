@@ -8,6 +8,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-Whether the local-file check belongs here or is the same check
-[01-0010.0160](../tickets/01-0010.0160-harness-edge-changes-reach-an-update.md) will own once an edge
-change is a trackable migration. If [01-0010.0160](../tickets/01-0010.0160-harness-edge-changes-reach-an-update.md) lands first, this rule may reduce to citing it.
+Evidence: [q-gpal3m](evidence/q-gpal3m.md)

@@ -8,5 +8,4 @@
 - **opened** 2026-10-24T15:43:24Z
 - **struck** 0, last 2026-10-04T20:48Z
 
-The entry file currently answers both ways. Waits at `/align`; held in the queue's prose until
-2026-10-04, when a `/maintain` pass moved it here.
+Evidence: [q-n6lkid](evidence/q-n6lkid.md)

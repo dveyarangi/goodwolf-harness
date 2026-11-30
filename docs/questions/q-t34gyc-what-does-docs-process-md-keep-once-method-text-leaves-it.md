@@ -10,7 +10,4 @@
 - **opened** 2026-10-03T11:36:22Z
 - **struck** 0, last 2026-10-03T10:17Z
 
-**What `docs/process.md` keeps.** Its straw dog gives the document to
-[01-0020](../tickets/done/01-0020-each-turn-knows-its-next-step.md) once the pacer exists. If method text leaves it for core, the
-pacer's claim narrows to sequencing. The two tickets decide this together or one of them is
-wrong.
+Evidence: [q-t34gyc](evidence/q-t34gyc.md)

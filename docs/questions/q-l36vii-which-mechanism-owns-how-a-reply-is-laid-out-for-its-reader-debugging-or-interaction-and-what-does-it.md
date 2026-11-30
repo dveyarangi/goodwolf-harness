@@ -8,13 +8,6 @@
 - **opened** 2026-10-24T22:59:12Z
 - **struck** 4, last 2026-10-25T11:37Z
 
-Opened 2026-10-11 *(the user)*: the reply's layout — the lamps, the framed texts, the footnotes,
-the ⚖️ 🍂 🪢 tables and the 🔁 row — goes under one straw dog in the entry file, bound here, for a
-future mechanism of debugging or of interaction; which of the two is not yet known. Until v61 the
-block was two straw dogs, bound to q-6kx3m2 and q-p4mcme. At v62 the head table left the questions
-mechanism's Q1 for the same block, with L6's emoji; L6 retired *(the user: all of the layout
-goes under the dog)*.
-
 ## Decisions
 
 1. Debugging is a mechanism of its own, not a `debug=on` switch each skill reads as it likes
@@ -42,3 +35,5 @@ goes under the dog)*.
    [q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md),
    not interaction's. Its home is work not done: the voice is not yet a mechanism with a rules file.
    → [AGENTS.md](../../AGENTS.md), the reply form's straw dog bound to q-53jkvy
+
+Evidence: [q-l36vii](evidence/q-l36vii.md)

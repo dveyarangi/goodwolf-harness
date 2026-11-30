@@ -9,6 +9,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:17Z
 
-**What the replay's tester is kept from.** Withholding all of `docs/` *(the user, 2026-09-26)*
-left a `/recall` with no queue to read, so it declined; withholding the register and `git diff`
-left the amendment visible in git status and on this ticket. Undecided.
+Evidence: [q-sgnh33](evidence/q-sgnh33.md)

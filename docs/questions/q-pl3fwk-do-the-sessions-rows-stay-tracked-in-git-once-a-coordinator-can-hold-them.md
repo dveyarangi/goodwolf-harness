@@ -9,13 +9,13 @@
 - **opened** 2026-10-26T09:36:09Z
 - **struck** 1, last 2026-10-29T23:05Z
 
-## Evidence, 2026-10-30
+## Where it stands
 
-Since 2026-10-23, 42 of 444 commits touched the rows; 55 rows stood changed and uncommitted in the
-shared checkout, other sessions' rows a wake had rewritten, which S3 has `/maintain` commit.
-Nothing reads the rows' history: the session script reads the current file alone. Sharing does not
-need git — in the first mode every session reads one folder, in the second the coordinator holds
-them.
+The rows leave git: they and each session's sign of life live in `gw.sqlite`, one SQLite database
+in the project's common Git directory, shared by every worktree and in no commit; the window
+memory stays the hook's cache; the questions stay files. Carried by
+[01-0010.0250.0090](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md); messages between
+sessions and a question's counters are thought over apart.
 
 ## Decisions
 
@@ -46,10 +46,4 @@ them.
    `gw.sqlite`, a table to each owner — the rows' `sessions`, the session script's. Narrows
    decision 2.
 
-## Where it stands
-
-The rows leave git: they and each session's sign of life live in `gw.sqlite`, one SQLite database
-in the project's common Git directory, shared by every worktree and in no commit; the window
-memory stays the hook's cache; the questions stay files. Carried by
-[01-0010.0250.0090](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md); messages between
-sessions and a question's counters are thought over apart.
+Evidence: [q-pl3fwk](evidence/q-pl3fwk.md)

@@ -75,7 +75,8 @@ SWEEP = ("*", "decisions")
 _COMMIT = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
 _GIVEN_COMMIT = re.compile(r"^[0-9a-f]{4,64}$")
 # Where decisions land, the homes a sweep reads (q-3n54ky's Where it stands).
-DECISION_HOMES = ("docs/questions", ":(glob).agents/mechanisms/*/*.rules.md", "local.rules.md", "AGENTS.md")
+# An entry's evidence beside it holds what happened, never a decision, so the sweep reads past it.
+DECISION_HOMES = ("docs/questions", ":(exclude)docs/questions/evidence", ":(glob).agents/mechanisms/*/*.rules.md", "local.rules.md", "AGENTS.md")
 _CHANGES = {"A": "added", "M": "modified", "D": "deleted", "R": "renamed", "C": "copied", "T": "modified"}
 
 

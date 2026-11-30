@@ -7,14 +7,15 @@
 - **opened** 2026-11-20T18:22:06Z
 - **struck** 0, last 2026-11-20T18:22Z
 
-Opened 2026-11-20 from [the outside audit of that day](../research/external-audit-2026-11-20.md):
-77 tracked files carry the person's local home path, 74 of them in `docs/cases`, which holds
-93 MB of raw session and API dumps, and the repository is public. The cases are what a rule
-failure is replayed against ([q-j5s7gp](q-j5s7gp-how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule.md)),
-so removing them is not free. The ways: keep them as they are; scrub the paths and keep the
-cases; move the cases out of the public tree, now and in history; or close this tree and publish
-core from a repository of its own, as
-[q-m3pldh](q-m3pldh-how-is-core-published-as-releases-to-a-repository-of-its-own.md) asks.
+## Where it stands
+
+Decided whole. The tracked tree holds none of the path, the address or the name; the
+commit-author address stays by decision 4. What keeps them out from now:
+[q-47f7je](q-47f7je-what-keeps-a-tracked-file-from-bringing-the-persons-local-home-path-back.md),
+`personal.py --check` in the verification set since `bdfcac93`, refusing a file or an archive's
+member that holds the person's home path or a line of the list the person keeps in
+`.git/gw-personal`. The address and the name are held only once the person writes them into that
+list; the history already pushed, gzip and tar it does not read.
 
 ## Decisions
 
@@ -51,12 +52,4 @@ core from a repository of its own, as
    scrub.
    → [mechanism-shape, `personal.py --check`'s report](../../.agents/mechanisms/mechanism-shape/mechanism-shape.md)
 
-## Where it stands
-
-Decided whole. The tracked tree holds none of the path, the address or the name; the
-commit-author address stays by decision 4. What keeps them out from now:
-[q-47f7je](q-47f7je-what-keeps-a-tracked-file-from-bringing-the-persons-local-home-path-back.md),
-`personal.py --check` in the verification set since `bdfcac93`, refusing a file or an archive's
-member that holds the person's home path or a line of the list the person keeps in
-`.git/gw-personal`. The address and the name are held only once the person writes them into that
-list; the history already pushed, gzip and tar it does not read.
+Evidence: [q-mhwbg3](evidence/q-mhwbg3.md)

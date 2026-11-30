@@ -9,5 +9,4 @@
 - **opened** 2026-10-03T11:36:21Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-Whether the record's rows are written by hand or a script appends them. The align settled that
-they are written at the occasion, not what writes them.
+Evidence: [q-b7kiy7](evidence/q-b7kiy7.md)

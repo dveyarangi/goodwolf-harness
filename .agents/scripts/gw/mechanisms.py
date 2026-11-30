@@ -73,6 +73,9 @@ PAINTED_DOORS = frozenset(
         "docs/questions/done/",
         # The table of the ids a tree's migration replaced, which the store's script reads.
         "docs/questions/former-ids.md",
+        # Each entry's dated evidence, a file per question beside the entries, which the format shelf
+        # declares and the store's check holds an entry's line to.
+        "docs/questions/evidence/",
         "docs/questions/sessions.d/",
         "docs/sessions/rows/",
         # The single sessions file a store from before holds, read until its first write carries it.

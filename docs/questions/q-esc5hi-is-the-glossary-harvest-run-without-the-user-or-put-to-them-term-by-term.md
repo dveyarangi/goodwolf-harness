@@ -8,6 +8,4 @@
 - **opened** 2026-10-03T11:36:22Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-Whether the glossary harvest is run without the user present or put to them term by term.
-ai-game-1's material is in Russian and its terms are a game's, not a codebase's; guessing them
-is worse than leaving them unread.
+Evidence: [q-esc5hi](evidence/q-esc5hi.md)

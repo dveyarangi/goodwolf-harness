@@ -9,10 +9,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:33Z
 
-Found at [01-0011.0100.0020](../tickets/done/01-0011.0100.0020-open-issues-are-entries-of-the-store.md)'s verify, 2026-10-03. The entry file's *Core and instance* says core names a
-ticket only in a straw dog's binding, never as a bare id in prose. The check holds every path under
-`docs/` that core names, and nothing holds a bare id: fourteen comments citing "[01-0011.0100.0020](../tickets/done/01-0011.0100.0020-open-issues-are-entries-of-the-store.md)'s
-decision N" passed it through [01-0011.0100.0018](../tickets/done/01-0011.0100.0018-a-question-id-says-where-it-sits.md)'s verify and were repaired by hand at [01-0011.0100.0020](../tickets/done/01-0011.0100.0020-open-issues-are-entries-of-the-store.md)'s. Older ones
-stand — the questions and ticket rules files' *authority* lines name `01-0011.0100`, and the
-maintain doc names `01-0011.0060` — so either the rule admits an authority line, and says so, or
-the check learns to read a bare id and those lines change.
+Evidence: [q-sonc4m](evidence/q-sonc4m.md)

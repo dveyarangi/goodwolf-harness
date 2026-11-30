@@ -8,5 +8,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:17Z
 
-Whether an edited core file has an override, as an update's `--overwrite` is, or is always the
-person's to resolve by hand before removing. Decide at `/plan`.
+Evidence: [q-2ehlfq](evidence/q-2ehlfq.md)

@@ -1,0 +1,282 @@
+# Evidence of q-ja5mp4
+
+- **record of** what happened
+
+## As it stood before the form — 2026-11-15
+
+The user, 2026-11-15: ask the orchestrator session of game-delta how it works with agents and
+sessions, which problems arose and were solved and which were not, and have it ask the sessions it
+directs where its orchestration is missing or too much — an audit by those it directs; then weigh
+what this harness should add or change, and whether such a way of working is wanted at all.
+Widened the same day: how well the harness's mechanisms hold in such work — its rules, the
+question store and the others — and how often sessions collide.
+
+Evidence: [an outside read of game-delta](../../research/game-delta-orchestration-audit-2026-11-15.md),
+2026-11-15 — nine sessions in one shared tree and index; a commit carrying another session's lines
+8 times, master red for every session at least 5 times, 4 id collisions under hand-given ids.
+The orchestrator's own report with all eight sessions' answers, 2026-11-15:
+`D:\Dev\workspaces\games_workspace\game-delta\docs\sessions\orchestration-report-2026-11-15.md`
+(game-delta f24efe9). Both reads agree the shared checkout is the root of most friction; the
+orchestrator there directs no work — each session works its area with the person — it keeps the
+rules, arbitrates stray lines and broadcasts rules; all eight sessions name the reply's form as
+the main excess.
+
+Options:
+
+1. **No directing session in the method.** The person stays the one judge; areas per session stay
+   a project's practice; what the orchestrator does by hand becomes mechanism in core — a worktree
+   per writing session with one lander, ids no session hands out, a notice of changed rules to
+   running sessions, the scheduled sweep.
+2. **An orchestrator role in core**, with its duties — rules, ids, arbitration, the survey of the
+   sessions it serves.
+3. **As it is**: each project decides alone.
+4. **A keeper of the harness as one area among the others**, raised by the user 2026-11-15 ("нужна
+   сессия которая будет ответственна за правки харнесса и арбитраж, не? … какие-то части ее это
+   безусловно механизмы"). It directs no work. It owns the rules, the mechanisms, the rule-failure
+   register and the updates from core; the other sessions register a failure and hand its
+   amendment to it rather than land it themselves. Its arbitration is finding where areas
+   collide — contradicting records, a boundary gone stale — and bringing each to the person as a
+   decision, never settling one on another area's question. Merging into main is a second
+   such area, the lander. Mechanism takes what needs no judgement: ids, lines kept apart by a
+   worktree per writing session, landing through the lander, a notice of changed rules to running
+   sessions, the scheduled sweep.
+
+Recommendation: 4 — one writer of the rules ends the stream of amendments landing mid-work from
+many hands; arbitration as deciding stays the person's, and arbitration as finding needs one
+session that reads across areas; what option 1 gave to mechanism stays mechanism.
+
+## Impact of the split — 2026-11-15
+
+One ticket,
+[01-0090 standing-sessions-each-answer-for-an-area](../../tickets/01-0090-standing-sessions-each-answer-for-an-area.md),
+not split: the parts are one mechanism's, and none shows anything without the skill.
+
+**Impact.** The session mechanism's declaration, its rules file and a new skill; the method's
+glossary, which defines no role; one new record with its format and its check; an installed block
+in the install's skill. No script of the session mechanism changes.
+
+**Hidden edges.**
+
+- The row has no slot for a role: the seam is the doc's sentence, and the rows' script writes
+  nothing of it. A field there is the rows' script's, in the unit the coordinator's session holds
+  and bound for the server
+  ([01-0010.0250.0090 the-rows-live-in-a-database](../../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md));
+  this ticket leaves the holder to the session's title.
+- The word *role* has two accounts — an area a session answers for, here, and what an agent is
+  granted at its start, in [q-p4sdnv](../q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md); the glossary's entry lands bound to that question.
+- The install's skill has no anchor for other mechanisms' blocks, and the session mechanism is
+  `installed`, so its skill is named there by a block alone.
+- The record's file is a new painted door where core names the file and not its folder; that
+  list is the shape check's, held by hand.
+- A check of the record written into the rows' script lands in the coordinator's unit; a script
+  of its own adds a line to this tree's verification set.
+- Recipients receive the skill at their next update; game-delta keeps its roles in local rules,
+  which then stand beside core's record.
+- The count of what a session with a role starts with moves little until the window is cut by
+  area ([q-gus5k2](../q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md)): an instruction narrows what the session reads at its wake, not what
+  the hook hands it.
+
+**Leave alone.** The row's lifecycle and the holds; the window and the wake's script; the rules
+on who writes a rule; the coordinator's server tickets; a role's rights.
+
+**Recommendation.** Proceed as one ticket, the row's field and the window left out; the plan
+stages it — the skill and the declaration, the record with its check and this tree's roles, the
+two installed rules.
+
+## What the whole of 2026-11-17 changes in the one accepted 2026-11-15
+
+Each line names the decision that changed it; the old whole stands in git at 57abdbb7. A judge
+that did not write the whole read it against the decisions, and what it found is in it.
+
+**Changed.**
+
+- **The roles' record is gone.** As accepted: "one record — the tree's roles", each with its
+  name, map and brief. Now every role has a mechanism of its own, its skill the brief and its
+  parts and outputs the zone
+  ([q-mvd4pi](../q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md),
+  decision 1; [q-gbt7cy](../q-gbt7cy-does-each-skill-state-only-what-it-owns.md), decision 1).
+  Decisions 4, 5, 6 and 7 above read without that record from here: "the map of what it owns",
+  "one record, the tree's roles", "a skill, a record and a section of the doc", "once a record
+  of the roles can say who that is" — the table says who.
+- **Who holds a role is recorded.** As accepted: "which session holds a role now is no part of
+  the record, which names no session: the session's title says it". Now a table in the tree's
+  local file, a session named by its name
+  ([q-jz3mlm](../q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md),
+  decisions 4 and 5), and the name on its row, which no silence ends
+  ([q-q5i2um](../q-q5i2um-how-does-the-row-of-a-session-that-holds-a-role-outlive-its-sleep-and-when-does-it-end.md);
+  q-jz3mlm, decision 7). The title is no longer the sign the whole names.
+- **A zone is paths.** As accepted, a role's map held "paths, mechanisms, questions". Questions
+  left it, and a mechanism named there stands for the paths it declares
+  ([q-gus5k2](../q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md),
+  decisions 3 and 5). The whole says *zone* where the old one said *area* and *map*.
+- **Who keeps the cut in this tree is reversed.** As accepted: in this tree the default session
+  "keeps the sessions first". Now the cut is held here with the store's role (q-jz3mlm,
+  decisions 3 and 4).
+- **The open list, the tests and Next.** Open: "how a role is handed on" is answered by
+  q-q5i2um and by the role's skill being its brief; added are the files shared for good, who
+  carries out a shift, who writes a role's skill where one session writes the rules, the
+  compaction, what the keeper keeps, the name of a session with several roles. Tests 5 and 6 are
+  new. Next no longer mints a ticket: the ticket exists and its plan returns to `/plan`.
+
+**New in the whole:** by what a zone is cut (q-gus5k2, decision 1); one session to a zone, the
+split and the subagents, more roles than sessions, the two sizes of a shift (q-jz3mlm, decisions
+3 and 6); the telling at an edit of another's path (q-gus5k2, decision 4); that the cut is
+rebuilt, not fixed (q-jz3mlm, decision 1); the roles core ships (decision 4 above); this tree's
+four sessions
+([q-dyc63i](../q-dyc63i-which-standing-roles-does-this-tree-have-where-every-session-develops-the-harness-itself.md),
+decision 2); and decision 7 above with q-dyc63i's decision 1 in "Two trees".
+
+**The keeper's readings, put to the person with the whole, and accepted with it** — the user,
+2026-11-17, "да, все верно", once the whole had been retold in plain Russian: its first
+showing, the record's English text under a digest, they could not read.
+
+1. "The rule for choosing and shifting zones names no mechanism" (q-jz3mlm, decision 2) beside
+   "every role has a mechanism of its own" (q-mvd4pi, decision 1). Read: the first is said of
+   what a zone is cut and shifted by — paths and the domain's seams, never which of the harness's
+   mechanisms it touches; the second of where a role, once cut, is written and what carries its
+   skill. The person held both in one breath ("да, но в любом дереве, чтобы поддерживать роль
+   нужен скил") and saw no contradiction; that a shift is *recorded* in the roles' mechanisms is
+   the keeper's step from there.
+2. "Every role has a mechanism of its own" beside the cut's role, which decision 6 above keeps
+   as a part of the session mechanism. Read: the part carries that role until it leaves as a
+   mechanism.
+3. q-dyc63i's decision 2 cuts the work on rules off the keeper "once the align of q-gus5k2 has
+   its whole accepted". q-gus5k2 carries no whole of its own; read: this whole is the one meant.
+
+**Not decided, and stated in Next as intent:** that the unit of
+[01-0090](../../tickets/01-0090-standing-sessions-each-answer-for-an-area.md) is handed to the
+session that holds the cut here. It follows from who holds the cut; the hand-over itself takes
+the person's word and that session's.
+
+That session's answer, the same day, asked whether it takes the unit: it holds a unit of
+eleven stages and would let it go, so the keeper keeps this one and plans it, and asks that
+session for whatever lands in the session mechanism. Next says so now; the hand-over is not put
+to the person.
+
+## Impact of the split — 2026-11-18
+
+The plan of
+[01-0090 standing-sessions-each-answer-for-an-area](../../tickets/01-0090-standing-sessions-each-answer-for-an-area.md)
+went back through `/plan` under the whole accepted 2026-11-17 and is too coarse for one RFC. The
+draft split, put to the person and not minted: the ticket becomes the parent, its end-state the
+whole, with children — (1) this tree's roles each hold a mechanism of their own, and the table of
+who holds which replaces L13's list; (2) `/pack` and the session doc's section, first run on this
+tree; (3) a session that edits a file in another role's path is told whose it is; (4) an install
+offers the default session.
+
+**Impact.** Must change: the ticket's outcome, text and criteria, which still stand on a record
+of the tree's roles; its RFC, which plans `docs/roles.md` and three rules under ids since given
+to other rules, and is dissolved into the children's; L13 in the local rules; the session
+mechanism's doc, rules and a new skill; the first hook on a file edit, where the host's settings
+carry only the session's start and the prompt; the install skill's *After the first install*.
+Must verify: the name on a row and its passing, landed with 01-0100; the nightly pass telling a
+zone's session.
+
+**Hidden edges.**
+
+- No mechanism in this tree is declared local. The four roles' mechanisms are the first, so the
+  shape check's and the ship's rules on a local mechanism meet real files for the first time.
+- A role's mechanism names the mechanisms it produces, the name standing for their paths. The
+  mechanism format has no field for that; adding one is the shape's, the work on rules the keeper
+  still holds.
+- Each role's skill is written by its own session, and `/pack` with the session doc's section by
+  the session that holds the store: children 1 and 2 are the keeper's unit and four sessions'
+  text.
+- Child 3 maps an edited path to the mechanism that declares it, as
+  [01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)
+  does to refuse an edit. Built apart they are two hooks reading the declarations two ways. It
+  delivers the telling alone: the record of who touched a file waits on the store's server.
+- A path no mechanism declares has no role and falls to the session that holds the harness.
+- Child 4 stands on an open question, what a fresh tree is given at install
+  ([q-wit7by](../q-wit7by-what-does-a-fresh-tree-under-the-harness-need-to-set-up-standing-sessions-by-itself.md)),
+  which the journal's steps feed; the lander it would offer has nothing to land with before
+  [q-7ebz2f](../q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md).
+- The work on rules is cut off the keeper once the whole is accepted
+  ([q-dyc63i](../q-dyc63i-which-standing-roles-does-this-tree-have-where-every-session-develops-the-harness-itself.md),
+  decision 2), which it now is. Child 1's table can name that role before a session is opened
+  for it, a session holding several roles.
+- *Role* still has two accounts in the glossary's reach
+  ([q-p4sdnv](../q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md)).
+
+**Leave alone.** The row's lifecycle, its name and its passing; the window; a role's rights; the
+server's tickets; core's common rules on who writes a rule; fimonitor's and game-delta's roles in
+their local rules.
+
+**Recommendation.** Narrow: mint children 1 to 3, in that order, 2 and 3 each after 1. Child 4
+stays a line of the parent until its question is aligned. Child 3 and the guard's first slice
+share one reader of the declarations, built by whichever lands first.
+
+**Minted, 2026-11-18** — the user, of the split as recommended: "Да, режь". The ticket is
+rewritten as the parent's end-state, the whole's six tests its criteria, and three slices are
+minted under it:
+[01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md),
+[01-0090.0020 the-cut-is-read-against-the-work](../../tickets/01-0090.0020-the-cut-is-read-against-the-work.md)
+and
+[01-0090.0030 a-session-crossing-into-anothers-zone-is-told-whose-it-is](../../tickets/01-0090.0030-a-session-crossing-into-anothers-zone-is-told-whose-it-is.md).
+The install's offer stays a line of the parent. The plan written for the whole of 2026-11-15 is
+dissolved: it stands in git at a08b2085, and each slice is planned anew.
+
+## Impact of the re-order — 2026-11-20
+
+The person accepted this tree's first cut and refused its writing by hand: a cut is derived by
+`/pack`'s own rules, and `/pack` says where it is written, in what form, who reads it and when
+([q-mz6gd4](../q-mz6gd4-where-does-a-session-of-this-tree-read-each-roles-zone-and-brief-and-which-session-holds-it.md#decisions)).
+The split of 2026-11-18 had the cut written first and `/pack` built after it, reading it.
+
+**Impact.** Must change: the order of the first two slices and what each depends on; the `/pack`
+slice, which gains the rules a cut is derived by and the declaration of the cut's record; the
+slice that writes this tree's roles, which now waits for `/pack` and writes what its run derived;
+that slice's plan, written for the keeper's hand; the parent's list; *Next* above. Must verify:
+that the declaration `/pack` gains states the home the whole already gives — a role's own
+mechanism, a table in the local rules — and no other.
+
+**Hidden edges.**
+
+- The whole says `/pack` writes nothing in another role's zone. Read with the person's word:
+  `/pack` says where and how the cut is written, and each zone's session writes its own.
+- The first slice is now the store's session's to plan and write, and that session holds another
+  unit in work; when it takes this one is its and the person's.
+- What the mechanism format gains to carry a zone — the plan's readings 1 to 7, a probe and a
+  judge's findings — was the keeper's; it becomes material for `/pack`'s declaration, and the
+  reader in the shape check stays the keeper's to build when the cut is written.
+- Two criteria that need a written cut — a session that takes a role, and a shift the person
+  decided — move with the writing to the second slice.
+- A run that derives a cut unlike the accepted one is a finding put to the person, never mended
+  by copying the accepted cut in.
+
+**Leave alone.** The whole's `Where it stands`; the third slice, which still reads the written
+cut; the row's name and its passing; L13's list until the table replaces it.
+
+**Recommendation.** Proceed: `/pack` first, the cut's writing second, the telling third.
+
+**Re-ordered, 2026-11-20** — the user, of the order as recommended: "Да, перестраивай".
+
+## New evidence, 2026-11-22 — not a decision
+
+The person, in a chat shared with a session of this tree: standing sessions are expensive; a
+compact role and a context made to run short and disappear, the next run picking up where things
+stand for the role. Their words and the reading they agreed with:
+[q-p4sdnv](../evidence/q-p4sdnv.md#the-person-2026-11-22-the-role-lasts-the-session-does-not).
+It touches this whole's premise — that a role is held by a session that stands — and nothing
+here is changed by it until the person decides.
+
+## The person, 2026-11-24 — a central chat, later
+
+"в будущем мы сделаем центральный хаб-чат, в котором пользователь сможет общаться и передавать
+работу любому агенту." Said in answer to whom a question that comes up outside its zone goes to.
+Nothing here is changed by it until the person decides.
+
+**The same day, modes of work.** "в q-ja5mp4 что возможно центральный оркестратор это режим работы -
+другие режимы это постоянные сессии или просто ручные по необходимости - как у нас было до этого
+(пользователь решает, но минимальная кооперация нужна, вероятно, все равно)"; and, asked whether
+`/pack` is built on roles or on standing sessions: "я снова думаю что постоянные сессии vs роли на
+коротких сессиях это режим. надо подумать как их совместить без плождения сущностей."
+
+*The agent's thought, put to the person 2026-11-24, not decided:* the three differ in who starts a
+session and when it ends, and in nothing the cut holds. So the role alone is written — its name and
+what it holds — and which session holds it now stands on that session's row, as a held unit does:
+one for months, one for an hour, or none. No mode is then declared or read by a rule. What every
+mode needs is what the rows give already — who stands where, one holder of a unit, a commit of one's
+own files. Two things would have to give: S11, by which a row bears the session's own name and
+never a role's (the person, 2026-11-21), and a message, which is written to a session and would be
+written to a role, kept where nobody holds it.

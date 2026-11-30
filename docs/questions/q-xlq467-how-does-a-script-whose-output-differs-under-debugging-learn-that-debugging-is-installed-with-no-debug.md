@@ -8,8 +8,4 @@
 - **opened** 2026-10-19T23:47:42Z
 - **struck** 1, last 2026-10-25T00:32Z
 
-Two scripts behave by debugging today: `questions.py`'s `_landed`, the `at` line a person reads
-under `debug=on`, and `harness.py`'s `stamped`, whose announce line a recipient's session repeats
-under it. Each carries a TODO bound to q-l36vii. With the dial gone, a script can read
-whether the mechanism is installed — its blocks present in their targets — or always print and
-leave showing it to an installed rule that tells the agent to relay it.
+Evidence: [q-xlq467](evidence/q-xlq467.md)

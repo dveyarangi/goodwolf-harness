@@ -980,7 +980,7 @@ recommended checking the voice. Asked why the reply did not sound like Lem, the 
 acknowledged the failure, withdrew that recommendation and ended without a replacement next
 move, repair proposal or registration. The user asked why work had stopped. An independent
 reader confirmed the omission; the case and its limits are in
-[q-p4mcme](questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md#evidence--a-correction-ended-the-next-move-2026-10-26).
+[q-p4mcme](questions/evidence/q-p4mcme.md#evidence--a-correction-ended-the-next-move-2026-10-26).
 
 **Why it did not fire.** The observable boundary is the correction: the first reply offered work,
 the explanation that followed did not. The model-internal cause is not established. This is not
@@ -2795,7 +2795,7 @@ the user questioned whether it spoke like Lem and the agent acknowledged a failu
 reader judged the original prose not recognisably Lem's, and a separate writer's pass under
 unchanged L9 more connected but still not confidently recognisable as Lem. The limited
 experiment is in
-[the voice question](questions/q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md#evidence--an-isolated-second-pass-2026-10-26).
+[the voice question](questions/evidence/q-53jkvy.md#evidence--an-isolated-second-pass-2026-10-26).
 The refused description and examples were not reintroduced; no new voice rule was installed.
 
 **Source cases, retrospective extraction:**

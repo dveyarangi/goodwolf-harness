@@ -8,5 +8,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-Which anchor in `/implement` and `/verify` the block lands at. Both are dense and neither has a
-section that is obviously the occasion; decide at `/plan`.
+Evidence: [q-4baege](evidence/q-4baege.md)

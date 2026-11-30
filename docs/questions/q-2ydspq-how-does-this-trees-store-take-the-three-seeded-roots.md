@@ -8,11 +8,6 @@
 - **opened** 2026-10-13T14:10:51Z
 - **struck** 0, last 2026-10-13T14:09Z
 
-Every tree that took the method was seeded with three roots; this one predates the seed and holds
-twenty roots of its own. The product check finds the purpose root and the structure root by their
-words, so this tree takes them rather than naming its roots apart *(the user, 2026-10-13: "massive,
-but it will be useful")*.
-
 ## Decisions
 
 1. **The purpose root** *(the user, 2026-10-13)*: q-m6unv4 is reworded to *What is this project
@@ -24,7 +19,4 @@ but it will be useful")*.
    evolve in?*, and q-6ezmbo, whether working under the harness is better than without it, moves
    under it — a study, not a building. → [the spec](../spec/01-0040-a-projects-account-stays-in-agreement-with-its-work.md)
 
-## Carried out, 2026-10-13
-
-4. **When** *(the user, 2026-10-13)*: before the drift findings, which read the structure root, and
-   while no other session runs, since a move takes away the ids a running session holds.
+Evidence: [q-2ydspq](evidence/q-2ydspq.md)

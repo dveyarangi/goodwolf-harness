@@ -8,5 +8,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-What the fixed recipe's list of places actually is. The align settled that it is fixed and small;
-which places, and in what order, is `/plan`'s against the two real trees.
+Evidence: [q-om7rju](evidence/q-om7rju.md)

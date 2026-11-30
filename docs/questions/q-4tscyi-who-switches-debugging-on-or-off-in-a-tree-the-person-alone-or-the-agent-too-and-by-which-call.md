@@ -8,9 +8,4 @@
 - **opened** 2026-10-19T23:47:40Z
 - **struck** 0, last 2026-10-19T23:44Z
 
-The entry file says the agent never writes its dial and the host refuses an edit that changes one.
-Debugging is no dial now (q-l36vii, decision 2), so that refusal no longer reaches it by its
-letter. If installing or retracting debugging is the person's act, the injector or the harness must
-refuse it from the agent the way the host refuses a dial edit; if it is the agent's, the person
-asks for it in words and the agent runs it. The call is either the injector's `--install` /
-`--retract` for the mechanism's slug, or a harness verb that wraps them.
+Evidence: [q-4tscyi](evidence/q-4tscyi.md)

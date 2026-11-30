@@ -15,11 +15,4 @@ The [accepted retrospective scope](q-j5s7gp-how-is-a-recorded-rule-failure-repla
 is delivered by [01-0019.0090 historical-failures-carry-source-grounded-cases](../tickets/done/01-0019.0090-historical-failures-carry-source-grounded-cases.md).
 Its first extracted case is independently validated before the remaining occurrences are recovered.
 
-## Evidence — retrospective extraction, 2026-10-27
-
-The [register](../rule-failures.md) links each of its 90 original accounts and 36 strikes to
-retained source cases or explicit evidence gaps. The extraction retained 212 case folders;
-18 gap descriptions cover 16 accounts, and nine specimens have blocked checks.
-The [independent review](../cases/historical-extraction/validation.md) passed the bounded
-extraction after source/context repairs; the [verification record](../cases/historical-extraction/validation.json)
-holds attribution counts, integrity comparisons and the project checks.
+Evidence: [q-5s6son](evidence/q-5s6son.md)

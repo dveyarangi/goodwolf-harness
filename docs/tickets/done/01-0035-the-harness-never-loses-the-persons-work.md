@@ -13,7 +13,7 @@
 [Interruption and recovery](../../architecture.md#interruption-and-recovery), which owns the
 contract; the findings come from [the outside audit of 2026-10-13](../../research/external-audit-2026-10-13.md)
 and [the audit of 2026-09-30](../../research/project-evaluation-2026-09-30/REPORT.md) (E1, E2, E3).
-Split assessed in [q-io7a43's impact of the split](../../questions/q-io7a43-does-the-harness-ever-lose-the-persons-work-or-leave-it-half-written.md#impact-of-the-split-2026-10-13).
+Split assessed in [q-io7a43's impact of the split](../../questions/evidence/q-io7a43.md#impact-of-the-split-2026-10-13).
 
 ## What to build
 

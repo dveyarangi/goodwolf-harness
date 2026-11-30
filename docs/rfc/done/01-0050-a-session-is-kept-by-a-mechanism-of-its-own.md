@@ -21,7 +21,7 @@ where read, records declared beside the skill, a part's claim at its head, the i
 steps. [Interruption and recovery](../../architecture.md#interruption-and-recovery): nothing is
 locked, a write refuses interference; [the question store](../../architecture.md#question-store):
 each session replaces its own row and no other, a rename the one write touching every row.
-[The sessions folder's decision](../../questions/q-w4tqtr-how-do-session-lines-written-at-once-all-survive-when-the-harness-locks-nothing.md#decision):
+[The sessions folder's decision](../../questions/evidence/q-w4tqtr.md#decision--2026-10-13):
 one file per session, the single file from before carried over by copies that never overwrite.
 
 ## The shape

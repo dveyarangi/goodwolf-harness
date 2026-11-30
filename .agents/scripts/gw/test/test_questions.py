@@ -835,6 +835,124 @@ class RungsInUse(Store):
         self.assertNotIn("q-0013 is open and has no rung", self.unrunged())
 
 
+class BodyForm(Store):
+    """An entry's body holds `Where it stands` and `Decisions`, in that order, and nothing else; last,
+    where it has evidence, the line naming its file beside it (q-rslc3e, decisions 1 to 4)."""
+
+    def body(self, text: str) -> None:
+        name = f"{STORE}/q-0001-which-store-holds-the-questions.md"
+        self.write(name, (self.root / name).read_text(encoding="utf-8") + "\n" + text)
+
+    def evidence(self, identity: str = "q-0001") -> None:
+        self.write(f"{STORE}/evidence/{identity}.md", f"# Evidence of {identity}\n\n- **record of** what happened\n")
+
+    def form(self) -> list[str]:
+        return [note.finding for note in self.checked().findings if "against the form" in note.finding]
+
+    def test_the_two_sections_in_order_are_the_form(self) -> None:
+        self.body("## Where it stands\n\nOne flat folder.\n\n### How it is read\n\nWhole.\n\n## Decisions\n\n1. **Flat** - the user, 2026-11-30.\n")
+
+        self.assertEqual([], self.form())
+        self.assertEqual([], self.problems())
+
+    def test_an_empty_body_is_the_form(self) -> None:
+        self.assertEqual([], self.form())
+
+    def test_text_before_the_first_section_is_not(self) -> None:
+        self.body("A paragraph nobody headed.\n\n## Where it stands\n\nOne flat folder.\n")
+
+        self.assertEqual(["q-0001 holds text before its first section, against the form"], self.form())
+
+    def test_the_finding_names_the_line(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Notes\n")
+
+        [note] = [note for note in self.checked().findings if "against the form" in note.finding]
+        lines = (self.root / note.record).read_text(encoding="utf-8").splitlines()
+        self.assertEqual("## Notes", lines[note.line - 1])
+
+    def test_a_section_the_form_has_none_of_is_named(self) -> None:
+        self.body("## Where it stands\n\nOne flat folder.\n\n## 2026-11-25 - the trial\n\nIt ran.\n")
+
+        self.assertEqual(["q-0001 holds `## 2026-11-25 - the trial`, a section against the form"], self.form())
+
+    def test_a_dated_heading_within_a_section_is_evidence(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n### 2026-11-25 - the trial\n\nIt ran.\n")
+
+        self.assertEqual(["q-0001 holds the dated heading `### 2026-11-25 - the trial`, evidence against the form"], self.form())
+
+    def test_a_first_level_heading_is_a_section(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n# Notes\n")
+
+        self.assertEqual(["q-0001 holds `# Notes`, a section against the form"], self.form())
+
+    def test_decisions_before_where_it_stands_are_out_of_order(self) -> None:
+        self.body("## Decisions\n\n1. **Flat** - the user.\n\n## Where it stands\n\nOne flat folder.\n")
+
+        self.assertEqual(["q-0001 holds `## Where it stands` after `## Decisions`, against the form"], self.form())
+
+    def test_a_section_twice_is_named(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Where it stands\n\nTwo.\n")
+
+        self.assertEqual(["q-0001 holds `## Where it stands` twice, against the form"], self.form())
+
+    def test_a_heading_in_a_fenced_block_is_text_and_one_after_it_is_not(self) -> None:
+        self.body("## Where it stands\n\n```md\n~~~\n## Not a section\n```\n\n## Notes\n")
+
+        self.assertEqual(["q-0001 holds `## Notes`, a section against the form"], self.form())
+
+    def test_code_on_one_line_opens_no_fence(self) -> None:
+        self.body("## Where it stands\n\n```x``` is code\n\n## Notes\n")
+
+        self.assertEqual(["q-0001 holds `## Notes`, a section against the form"], self.form())
+
+    def test_the_evidence_line_last_with_its_file_is_the_form(self) -> None:
+        self.evidence()
+        self.body("## Where it stands\n\nOne flat folder.\n\nEvidence: [q-0001](evidence/q-0001.md)\n")
+
+        self.assertEqual([], self.form())
+        self.assertEqual([], self.problems())
+
+    def test_the_evidence_line_before_a_section_is_not_last(self) -> None:
+        self.evidence()
+        self.body("Evidence: [q-0001](evidence/q-0001.md)\n\n## Where it stands\n\nOne.\n")
+
+        self.assertEqual(["q-0001 holds its evidence line before its end, against the form"], self.form())
+
+    def test_the_evidence_line_twice_is_named(self) -> None:
+        self.evidence()
+        self.body("## Where it stands\n\nOne.\n\nEvidence: [q-0001](evidence/q-0001.md)\nEvidence: [q-0001](evidence/q-0001.md)\n")
+
+        self.assertEqual(["q-0001 names its evidence twice, against the form"], self.form())
+
+    def test_an_evidence_line_labelled_otherwise_is_named_as_such(self) -> None:
+        self.evidence()
+        self.body("## Where it stands\n\nOne.\n\nEvidence: [the trial](evidence/q-0001.md)\n")
+
+        self.assertEqual(["q-0001 labels its evidence line other than by its id, against the form"], self.form())
+
+    def test_an_evidence_line_whose_file_is_missing_is_named(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\nEvidence: [q-0001](evidence/q-0001.md)\n")
+
+        self.assertEqual([f"q-0001 names {STORE}/evidence/q-0001.md, which does not exist, against the form"], self.form())
+
+    def test_an_evidence_file_no_line_names_is_named(self) -> None:
+        self.evidence()
+        self.body("## Where it stands\n\nOne.\n")
+
+        self.assertEqual(["q-0001 has evidence beside it and no line naming it, against the form"], self.form())
+
+    def test_an_evidence_file_with_no_entry_is_named(self) -> None:
+        self.evidence("q-0099")
+
+        self.assertEqual([f"{STORE}/evidence/q-0099.md is evidence of no entry, against the form"], self.form())
+
+    def test_an_evidence_file_is_no_entry(self) -> None:
+        self.evidence()
+        self.body("## Where it stands\n\nOne.\n\nEvidence: [q-0001](evidence/q-0001.md)\n")
+
+        self.assertEqual([], self.problems())
+
+
 class WhereItStands(Store):
     """A question a ticket answers carries its `Where it stands` (q-0037.0009.0017, decision 2): the
     top of the work an owner owns, read from the store's own parts, is named while it lacks one."""

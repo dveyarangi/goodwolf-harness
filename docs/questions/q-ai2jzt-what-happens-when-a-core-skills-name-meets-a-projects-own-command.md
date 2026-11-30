@@ -8,7 +8,4 @@
 - **opened** 2026-10-03T11:36:21Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-**Core's skill names shadowing a project's commands.** A reader noted that `/commit`, `/plan`,
-`/verify` and `/tdd` land in `.claude/skills` beside a team's own `.claude/commands/`. The flow's
-*a skill colliding by name* covers a project skill meeting core's; a project *command* meeting a
-core skill is not named.
+Evidence: [q-ai2jzt](evidence/q-ai2jzt.md)

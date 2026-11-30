@@ -22,7 +22,7 @@ some not whole yet, and the question names them and whose the rest is
 A turn chains steps until the first decision at or above its ladder's dial, and a resumed session
 reads the question it stands on and the unit it holds from the store's window. That the
 parts carry a resume together is tried elsewhere (*Out of scope*); one resume was read, from before
-units were held ([the judge's reading](../../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md#evidence--a-judges-reading-of-resumed-sessions-2026-11-25)).
+units were held ([the judge's reading](../../questions/evidence/q-p4mcme.md#evidence--a-judges-reading-of-resumed-sessions-2026-11-25)).
 
 ## Acceptance criteria
 

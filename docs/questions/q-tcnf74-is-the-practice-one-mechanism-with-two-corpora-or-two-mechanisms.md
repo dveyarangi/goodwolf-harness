@@ -8,6 +8,4 @@
 - **opened** 2026-10-03T11:36:23Z
 - **struck** 0, last 2026-10-03T10:17Z
 
-**Whether this mechanism is one or several.** TDD practice and architecture documentation are
-swappable independently. One mechanism with two corpora, or two mechanisms — the align decides,
-and one recipient's opinion is one shape.
+Evidence: [q-tcnf74](evidence/q-tcnf74.md)

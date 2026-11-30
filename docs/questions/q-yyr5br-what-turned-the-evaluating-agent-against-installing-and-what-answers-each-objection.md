@@ -7,8 +7,6 @@
 - **opened** 2026-10-25T08:52:00Z
 - **struck** 0, last 2026-10-25T08:51Z
 
-**Why it is open, the user, 2026-10-25.** Four live meetings on xuanxue-cabinet, four verdicts against installing; the fourth, with a study of its own over every part of the harness, named thirty-seven objections, said or implied, listed with what each is in [meeting-run4-objections](../research/meeting-run4-objections.md). The user: *go through each of 1–37 at an align and decide what to do.* Each decision lands where its answer belongs — the front page, the meeting's shelf, a ticket, a question — and is listed here.
-
 ## Decisions
 
 1. **Objection 1, a memory the project already has** *(the user, 2026-10-25)*: memory is a
@@ -137,3 +135,5 @@ by principle 2 the page puts it.
     replacing it rather than standing beside it → [q-7gxrgs](q-7gxrgs-how-does-core-ship-a-default-answer-a-project-may-replace-the-voice-the-commit-convention-how-is-it.md). The front page says it in one
     line: *your voice, your commit format, the shape of your replies stay yours — GoodWolf's are
     defaults until you name your own* → the front page, by the product session.
+
+Evidence: [q-yyr5br](evidence/q-yyr5br.md)

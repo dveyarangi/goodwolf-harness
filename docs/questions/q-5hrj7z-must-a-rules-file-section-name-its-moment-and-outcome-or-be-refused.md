@@ -9,5 +9,4 @@
 - **opened** 2026-10-03T11:36:27Z
 - **struck** 0, last 2026-10-03T10:17Z
 
-The rules-file grammar admitting a principle as a rule —
-[the mechanism-shape spec](../spec/01-0011-mechanism-shape.md#further-notes).
+Evidence: [q-5hrj7z](evidence/q-5hrj7z.md)

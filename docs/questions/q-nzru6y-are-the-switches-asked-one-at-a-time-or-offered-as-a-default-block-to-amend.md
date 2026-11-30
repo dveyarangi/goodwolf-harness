@@ -8,5 +8,4 @@
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-Whether the switches are asked one at a time or offered as a default block the person amends.
-The align settled that they precede setup, not how they are elicited; decide at `/plan`.
+Evidence: [q-nzru6y](evidence/q-nzru6y.md)

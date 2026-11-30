@@ -9,8 +9,4 @@
 - **opened** 2026-10-13T14:38:29Z
 - **struck** 0, last 2026-10-10T21:47Z
 
-Raised 2026-10-11 at the plan of 01-0011.0110.0040.0020 *(the user)*: the straw dogs bound to a
-question are provisional text in force that its answer will settle, so their number — weighted
-by the tier that reads them, a tier-1 dog counting most — is a signal for which question to take
-next. Strikes count how often a question comes back; the dogs would count how much stands on it.
-The wake already reads every binding to say which are due.
+Evidence: [q-2xfkzf](evidence/q-2xfkzf.md)

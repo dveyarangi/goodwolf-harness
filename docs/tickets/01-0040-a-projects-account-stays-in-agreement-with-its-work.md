@@ -13,7 +13,7 @@
 
 [The accepted spec](../spec/01-0040-a-projects-account-stays-in-agreement-with-its-work.md), from
 the align on q-5wbvz6 and its eleven decisions. Split assessed in
-[q-5wbvz6's impact of the split](../questions/q-5wbvz6-what-is-a-projects-product-document-to-the-method-and-which-of-the-methods-mechanisms-keeps-it-and-the.md#impact-of-the-split-2026-10-13).
+[q-5wbvz6's impact of the split](../questions/evidence/q-5wbvz6.md#impact-of-the-split-2026-10-13).
 
 ## What to build
 

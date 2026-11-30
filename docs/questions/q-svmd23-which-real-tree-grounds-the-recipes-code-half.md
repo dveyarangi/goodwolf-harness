@@ -8,6 +8,4 @@
 - **opened** 2026-10-03T11:36:21Z
 - **struck** 0, last 2026-10-03T10:16Z
 
-Which real tree grounds the code half. Neither recipient has undescribed code; `/plan` names one
-— an existing project of the user's, or a public codebase with no agent documents — rather than
-designing the recipe against a fixture alone.
+Evidence: [q-svmd23](evidence/q-svmd23.md)

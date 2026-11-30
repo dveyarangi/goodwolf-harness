@@ -15,7 +15,7 @@ The session mechanism, [session.md](../../../.agents/mechanisms/session/session.
 rule on how sessions interact. The work's shape is
 [its question's *Where it stands*](../../questions/q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md#where-it-stands),
 accepted by the person 2026-10-24 and rewritten to their decisions of 2026-10-25; the split's impact is
-[in the same question](../../questions/q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md#impact-of-the-split--2026-10-24).
+[in the same question](../../questions/evidence/q-psa5ha.md#impact-of-the-split--2026-10-24).
 The end-state of two slices:
 [01-0070.0010 a-sessions-row-names-the-unit-it-holds](./01-0070.0010-a-sessions-row-names-the-unit-it-holds.md)
 and [01-0070.0020 a-session-stops-before-anothers-unit](./01-0070.0020-a-session-stops-before-anothers-unit.md).

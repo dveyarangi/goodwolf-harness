@@ -116,6 +116,12 @@ DECISIONS = "## Decisions"
 # The body's opening part: the question as it stands, which a question a ticket answers carries
 # (the user, 2026-10-15).
 WHERE_IT_STANDS = "## Where it stands"
+# The folder beside the entries that holds each one's dated evidence, a file per question, and the
+# line that names it last in the entry's body (q-rslc3e, decision 1); an entry holds its two parts
+# in this order and nothing else besides (decisions 2 and 4).
+EVIDENCE = f"{STORE}/evidence"
+FORM = (WHERE_IT_STANDS, DECISIONS)
+_EVIDENCE_LINE = re.compile(r"^Evidence: \[(?P<label>[^\]]*)\]\(evidence/(?P<file>[^)]*)\)\s*$")
 ARROW = "→"
 NOT_HOMES = (f"{STORE}/", "docs/tickets/", "docs/rfc/")
 _USAGE = (
@@ -413,6 +419,7 @@ def check(root: Path) -> Checked:
         + _unstated(entries, index)
         + _unrunged(entries)
         + _former_ids_named(root, entries)
+        + _form_problems(root, entries)
     )
     return Checked(True, len(entries), diagnostics, findings, skipped + unreadable)
 
@@ -516,11 +523,14 @@ def _finished(entries: list[Entry]) -> set[str]:
 
 
 def _entry_files(root: Path) -> list[str]:
-    """Every markdown file under the store but the table of former ids."""
+    """Every markdown file under the store but the table of former ids and the entries' evidence."""
     return sorted(
         name
         for name in corpus(root)
-        if name.startswith(f"{STORE}/") and name.endswith(".md") and name != FORMER_IDS
+        if name.startswith(f"{STORE}/")
+        and name.endswith(".md")
+        and name != FORMER_IDS
+        and not name.startswith(f"{EVIDENCE}/")
     )
 
 
@@ -1056,6 +1066,99 @@ def _unstated(entries: list[Entry], index: dict[str, Entry]) -> list[Finding]:
             named = label.group(1) if label else posixpath.basename(owner)
             notes.append(Finding(read.record, 1, f"{read.identity} is answered by {named} and has no Where it stands"))
     return notes
+
+
+def _form_problems(root: Path, entries: list[Entry]) -> list[Finding]:
+    """Each entry whose body leaves the form (q-rslc3e): nothing before its first section but blank
+    lines; no section but `Where it stands` and `Decisions`, each once and in that order, and no
+    dated heading within them, which is evidence; last, where it has evidence, one line naming its
+    own file, which exists; and no file of evidence its entry does not name, or with no entry. A
+    heading in a fenced block is text.
+
+    TODO q-rslc3e: a finding while the store is brought to the form at once (decision 3); a
+    diagnostic once no entry is out of it."""
+    beside = {
+        name[len(EVIDENCE) + 1 : -3]
+        for name in corpus(root)
+        if name.startswith(f"{EVIDENCE}/") and name.endswith(".md")
+    }
+    notes: list[Finding] = []
+    for read in entries:
+        notes += _body_form(root, read, beside)
+    known = {read.identity for read in entries}
+    notes += [
+        Finding(f"{EVIDENCE}/{name}.md", 1, f"{EVIDENCE}/{name}.md is evidence of no entry, against the form")
+        for name in sorted(beside - known)
+    ]
+    return notes
+
+
+_OPENING_FENCE = re.compile(r"^ {0,3}(?P<run>`{3,}|~{3,})(?P<info>.*)$")
+_ANY_HEADING = re.compile(r"^ {0,3}(?P<level>#{1,6})(?: +(?P<text>.*?))?(?: +#+)? *$")
+_DATED = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def _body_form(root: Path, read: Entry, beside: set[str]) -> list[Finding]:
+    who = read.identity or read.record
+    whole = (root / read.record).read_text(encoding="utf-8").replace("\r\n", "\n")
+    at = whole.find(read.body) if read.body else -1
+    first = whole.count("\n", 0, at) + 1 if at >= 0 else 1
+    notes: list[tuple[int, str]] = []
+    seen: list[str] = []
+    evidence_at: int | None = None
+    after_evidence = False
+    fence: str | None = None
+    for offset, line in enumerate(read.body.splitlines()):
+        number = first + offset
+        if fence is not None:
+            if re.match(rf"^ {{0,3}}{re.escape(fence[0])}{{{len(fence)},}}\s*$", line):
+                fence = None
+            continue
+        opening = _OPENING_FENCE.match(line)
+        if opening and not (opening.group("run")[0] == "`" and "`" in opening.group("info")):
+            fence = opening.group("run")
+            after_evidence = after_evidence or evidence_at is not None
+            continue
+        heading = _ANY_HEADING.match(line)
+        if heading:
+            level = len(heading.group("level"))
+            said = f"{heading.group('level')} {heading.group('text') or ''}".rstrip()
+            if evidence_at is not None:
+                after_evidence = True
+            if level <= 2 and said not in FORM:
+                notes.append((number, f"{who} holds `{said}`, a section against the form"))
+            elif level <= 2 and said in seen:
+                notes.append((number, f"{who} holds `{said}` twice, against the form"))
+            elif level <= 2:
+                if seen and FORM.index(said) < FORM.index(seen[-1]):
+                    notes.append((number, f"{who} holds `{said}` after `{seen[-1]}`, against the form"))
+                seen.append(said)
+            elif _DATED.search(said):
+                notes.append((number, f"{who} holds the dated heading `{said}`, evidence against the form"))
+            continue
+        evidence = _EVIDENCE_LINE.match(line)
+        if evidence:
+            if evidence_at is not None:
+                notes.append((number, f"{who} names its evidence twice, against the form"))
+                continue
+            evidence_at = number
+            if evidence.group("file") != f"{who}.md":
+                notes.append((number, f"{who} names a file of evidence not its own, against the form"))
+            elif evidence.group("label") != who:
+                notes.append((number, f"{who} labels its evidence line other than by its id, against the form"))
+            elif who not in beside:
+                notes.append((number, f"{who} names {EVIDENCE}/{who}.md, which does not exist, against the form"))
+            continue
+        if line.strip():
+            if evidence_at is not None:
+                after_evidence = True
+            elif not seen and not any("before its first section" in note for _, note in notes):
+                notes.append((number, f"{who} holds text before its first section, against the form"))
+    if evidence_at is not None and after_evidence:
+        notes.append((evidence_at, f"{who} holds its evidence line before its end, against the form"))
+    if evidence_at is None and who in beside:
+        notes.append((first, f"{who} has evidence beside it and no line naming it, against the form"))
+    return [Finding(read.record, number, note) for number, note in notes]
 
 
 def _unrunged(entries: list[Entry]) -> list[Finding]:

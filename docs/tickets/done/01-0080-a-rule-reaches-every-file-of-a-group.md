@@ -14,7 +14,7 @@
 
 [q-2bhjm6](../../questions/q-2bhjm6-how-does-a-group-install-target-resolve-to-a-file-and-an-anchor-in-each-member.md),
 whose `Where it stands` the user accepted on 2026-10-25. Impact:
-[in the question](../../questions/q-2bhjm6-how-does-a-group-install-target-resolve-to-a-file-and-an-anchor-in-each-member.md#impact-of-the-split-2026-10-25).
+[in the question](../../questions/evidence/q-2bhjm6.md#impact-of-the-split-2026-10-25).
 
 ## What to build
 
