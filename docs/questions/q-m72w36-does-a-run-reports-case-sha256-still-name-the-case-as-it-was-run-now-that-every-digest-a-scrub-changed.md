@@ -16,7 +16,7 @@ holds two sentences that disagree. One, of 2026-11-20: "A run report's `case_sha
 as it was run, before the scrub." The other, of 2026-11-25: every recorded sha256 of a file the
 scrubs changed is brought to the file as it stands *(the user: «пересчитывай все суммы уже»)*;
 4f6268eb did so, the run reports' `case_sha256` among the 1030 places. The later word overturns the
-earlier without saying so; nothing else in the tree states either (evidence: *As it stood before
+earlier without saying so; nothing else in the tree contradicts it (evidence: *As it stood before
 the form — 2026-11-26*).
 
 Agreed: the digests stand as the word of 2026-11-25 made them *(the user, 2026-11-25)*. Only the

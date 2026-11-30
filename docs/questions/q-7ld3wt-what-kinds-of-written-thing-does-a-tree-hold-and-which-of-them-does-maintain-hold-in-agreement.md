@@ -38,8 +38,9 @@ Agreed, by the user on 2026-10-07 unless marked:
 
 Built through [01-0011.0110](../tickets/01-0011.0110-every-written-thing-has-a-source-of-truth.md).
 Its slices `.0010`, `.0030`, `.0050` and `.0055` to `.0090` are done; `.0020`, the marks on a reply,
-waits on the user grading a week of replies; `.0040` stays open on its first criterion until `/plan`
-is a mechanism; `.0100`, the pass with no person, is in progress. The ticket's own criterion, every
+waits on the user grading a week of replies; `.0040` stays open on its first criterion until
+[q-oehis2](q-oehis2-what-does-plan-own.md) declares the plan's record whole; `.0100`, the pass
+with no person, is in progress. The ticket's own criterion, every
 live record under `docs/` of one declared kind, is not yet met.
 
 Open beneath it:

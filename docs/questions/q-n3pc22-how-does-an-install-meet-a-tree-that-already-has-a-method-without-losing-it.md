@@ -37,9 +37,10 @@ Agreed:
   migrated, nothing of the project's moved. It replaced the two modes of 2026-10-08, the method
   carried into the local file or one import line.
 
-Under trial, not accepted: the meeting's two stops, and whether it needs them,
-[q-fw6ac4](q-fw6ac4-does-the-meeting-need-two-stops-and-the-advise-form-at-the-second.md); the name
-GoodWolf and the eight readings, straw dogs in the shelf until
+Under trial: the meeting's two stops and the /advise form, not accepted *(the user, 2026-10-23)*,
+whether it needs them open as
+[q-fw6ac4](q-fw6ac4-does-the-meeting-need-two-stops-and-the-advise-form-at-the-second.md). The name
+GoodWolf and the eight readings stand as straw dogs in the shelf until
 [q-3oz6vg](q-3oz6vg-how-do-the-harnesss-name-and-metadata-its-product-readings-among-them-reach-the-skills-from-one.md)
 gives them a home.
 

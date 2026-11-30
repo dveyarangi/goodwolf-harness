@@ -27,7 +27,11 @@ session is a footnote. Under any setting the entry file's *A paragraph shows wha
 holds the frames of proposed text — 🧩 a rule, ⚓ an invariant, ✏️ any other change, each naming
 its file, linked, and its section — and the ⚖️ table of what waits on the person; that paragraph is
 now a straw dog bound to the voice's question, q-53jkvy. The drift mark, the counters and a
-principle from a document were settled in children, now closed.
+principle from a document were settled in children, now closed. The draft of 2026-10-07 — marks
+opening the paragraph, ⚓ for a footing, 🧩 for a classification, a box where no principle fits —
+is not what stands: the user overturned it on 2026-10-08 and 2026-10-10 into the form above
+(evidence: *The marks leave the text, 2026-10-08*; *The piece marks a candidate, 2026-10-08*; *The
+frame names the statement, 2026-10-10*).
 
 **Open.** Only the owner ticket's grading:
 [01-0011.0110.0020](../tickets/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md) is Partial,
