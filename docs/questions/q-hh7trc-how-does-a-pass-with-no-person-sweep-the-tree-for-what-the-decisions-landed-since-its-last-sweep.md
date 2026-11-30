@@ -11,13 +11,32 @@
 
 ## Where it stands
 
-A pass with no person sweeps, besides what is due, every file in the decisions' homes that changed
-since the tree's sweep mark, finds what contradicts each decision, repairs below the dial in its
-own work or nobody's, tells another session what lies in its work, leaves each decision at or above
-the dial as a question asking the person, and moves the mark once it has finished —
+A decision that lands can leave records elsewhere in the tree saying the opposite, and nobody is
+there at night to see it. The question is how a scheduled pass with no person finds and handles
+that.
+
+Built: besides what is due, the pass sweeps every file in the decisions' homes that changed since
+the tree's sweep mark. It repairs below the dial in its own work or in nobody's, tells another
+session what lies in its work, leaves each decision at or above the dial as a question to the
+person, and moves the mark once it has finished —
 [/maintain, *A pass with no person*](../../.agents/skills/maintain/SKILL.md). A finding told to the
-session whose work holds it is swept. Open: the next night run, swept under that rule, read by a
-judge who did not build it, with the morning's wake.
+session whose work holds it counts as swept (the user, 2026-11-17). The pass runs nightly; its runs
+of 2026-11-25, 2026-11-27 and 2026-11-30 left their marks.
+
+Open: the acceptance of
+[01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md),
+a night run read by a judge who did not build it. The last run judged, 2026-11-23, failed narrow:
+the failure G3 was amended for came back, its second strike, which takes a mechanical amendment
+(evidence: *The night run of 2026-11-23, judged*). Proposed, and put to the person 2026-11-23 and
+2026-11-25, neither accepted nor refused: two checks in `maintain.py` and G3's new text. The roles'
+design does not hold the first check, and whether the pass takes the maintenance role is
+[q-m2dquq](q-m2dquq-does-a-pass-with-no-person-take-the-role-that-holds-the-maintenance.md)
+(evidence: *The two checks and the new G3: the person's answer, 2026-11-25*). What the run of
+2026-11-24 told this unit is mostly not re-read (evidence: *The night run of 2026-11-24: told to
+this unit, waiting*); no run since 2026-11-23 has been judged.
+
+Next: the person decides the two checks and G3's text; then a night run is judged, and the ticket
+goes to `/verify` and its close.
 
 ## Decisions
 
