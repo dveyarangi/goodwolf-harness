@@ -355,6 +355,18 @@ person's words where they said it, with where it stands.
   [q-v4b76u](../q-v4b76u-does-a-landing-by-fast-forward-carry-other-sessions-uncommitted-lines-over-in-one-step-refused-only.md).
   Landed in [the product document](../../product.md)'s *What it is for*: what such a project sends up
   is the product's own feedback.
+- *Visibility into the agent's thinking*, 2026-12-02, said in a recipient tree and relayed by its
+  harness session and the keeper, not read at its source: "our primary goal - new one into the
+  bunch - is to allow visibility into agent thinking process, as the agent gains more autonomy -
+  we should still be sitting at failure points and seams, but to do this we need observable
+  intermediate artifacts." Their case: a pilot session with child sessions, one per area, works
+  out its method from its own record, reading back how an understanding moved version by version
+  and what moved it each time, closing on what is held, whose input stands behind each part and
+  what is still in doubt — "we are actually reverse-engineering the inception method there"; and
+  of roles, sessions are "yours and mine visibility into a seam". Kept as sent in
+  [the recipients' lessons](../../research/recipient-lessons-2026-11-24.md), lesson 23. Not yet
+  landed: put to the person as a fourth goal. The product side: G3 beside it, A16's footing, and
+  pain 3's right point kept as autonomy grows.
 
 **How a complaint is read** *(the user, 2026-11-16)*: "непонятно было бы лучше без харнесс )) я
 считаю что нет, он держит линию хотябы. оптимальность это не только про вес. и не всякая жалоба
