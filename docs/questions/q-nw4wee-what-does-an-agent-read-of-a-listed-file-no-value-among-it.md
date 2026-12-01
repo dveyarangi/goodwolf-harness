@@ -35,6 +35,13 @@ forms, a settings module that holds a key
 ([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md),
 evidence: *A recipient asks for values hidden in files no list names, 2026-11-30*).
 
+Open too, for the plan and its align, neither decided nor seen: how an agent refused in the host's
+own words learns of the reader — at `Read`, `Edit` and `Write` in Claude Code the host's own rule
+answers first, and the agent reads the host's words and never core's text
+([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+decision 5; [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**) — and whether
+the reader's command, naming a listed file, passes Claude Code's own deny rule.
+
 Next: the refusal whose text its command joins is closed
 ([01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
 2026-11-30); the reader comes after the update notes, by the parent's order. Nothing waits on the

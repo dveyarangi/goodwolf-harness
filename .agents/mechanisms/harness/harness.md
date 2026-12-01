@@ -256,9 +256,10 @@ would otherwise fail the shape check for the same absence the report already nam
   including the recipient's own copy at its own `--check`; and by a person or a fork asking where
   this tree's core comes from, or pointing it somewhere else.
 - **Each host's hook file, core's entries merged in** — *what exists* — read by that host at session
-  start and before each message, and by `--check`, which compares core's entries alone. In a tree
-  that lists files closed to agents it holds the call before a tool and the host's own rule for
-  every line too, read by the host before every tool call.
+  start, before each message and, where the file wires one, at a compaction, and by `--check`,
+  which compares core's entries alone. In a tree that lists files closed to agents it holds the
+  call before a tool and the host's own rule for every line too, read by the host before every
+  tool call.
 - **The refusal of a call that names a listed file** — *what happened* — read by the agent whose
   call it was, in the host's own words or with its reason; and the line at a session's start
   where the host is not set to

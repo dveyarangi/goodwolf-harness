@@ -34,8 +34,8 @@ Open: what `--check` says with no network,
 
 Next: the parent
 [q-j2ryiq](q-j2ryiq-how-does-a-recipient-learn-what-a-harness-change-asks-of-it-before-taking-it.md)
-is taken into work after the live check of
+is next in work *(the user, 2026-11-28)*, now that
 [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
-*(the user, 2026-11-28)*, its first slice's align first; this ticket's `/plan` follows
+is closed, its first slice's align first; this ticket's `/plan` follows
 [01-0010.0190](../tickets/01-0010.0190-core-is-published-as-a-release.md), and nothing waits on the
 person here before then.

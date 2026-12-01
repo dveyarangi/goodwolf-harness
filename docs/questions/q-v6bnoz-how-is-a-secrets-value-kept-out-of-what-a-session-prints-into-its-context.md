@@ -27,12 +27,15 @@ the call is refused, on trial under
 Settled by the keeper beneath those: the list is the project's, one tracked file of paths, and a
 tree that keeps none has nothing wired; the reader shows a listed file's names and structure and
 never a value, and nothing of a form it does not know; the hosts come one at a time, Claude Code,
-then Codex, then Cursor, a host's record claiming the refusal only once it was seen live there; no
-mechanism is added, the harness mechanism wiring the hook as it wires the others. Decision 4 as
-built holds where the hooks' wrapper is reached; where the host cannot start the hook or stops it at
-its time limit, the call passes and the host's own rule for each listed file holds the file, the
-setting `onFailure: "block"` left unset since it would refuse a shell inside a nested repository
-every command.
+then Codex, then Cursor, a host's record claiming the refusal only once it was seen live there — a
+helper's own call in Claude Code aside, taken on the host's documentation by the person's decision
+of 2026-11-30
+([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+decision 4); no mechanism is added, the harness mechanism wiring the hook as it wires the others.
+This question's decision 4 as built holds where the hooks' wrapper is reached; where the host
+cannot start the hook or stops it at its time limit, the call passes and the host's own rule for
+each listed file holds the file, the setting `onFailure: "block"` left unset since it would refuse
+a shell inside a nested repository every command.
 
 Not held, and said so to a project that installs it: a read that never names the file to the host,
 such as a script, a glob or a program that loads it; a copy of a value in a file no list names; a
@@ -52,7 +55,11 @@ Open: the names `local.closed.txt` and `before_tool.py`, and the shelf's place, 
 yet the person's. Whether a value in a file no list names stays left out, as decision 1 has it: a
 recipient's session reported five values printed from such files and asked for values masked in
 every read and search (evidence: *A recipient asks for values hidden in files no list names,
-2026-11-30*, with the three ways put to the person).
+2026-11-30*, with the three ways put to the person). Not seen for Claude Code, and owned by no
+narrower question now that
+[q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+is closed: the terminal, and a call under the mode that skips permission prompts. Not settled: which
+standing word a sidecar uses for a check taken on the host's documentation.
 
 Next: the update notes, with the question of which files hold secrets as the first of them; then
 the reader. Waiting on the person: the names; and whether decision 1's leaving-out is taken up

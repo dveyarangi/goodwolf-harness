@@ -126,7 +126,10 @@
   printed `No matches found`, with a `glob` that includes the file and without: nothing says a
   file was held back. A read of an unlisted file passed. A helper's own call: again not seen —
   the request to start one was refused by the classifier of that mode, `[Undermining
-  Oversight]`, and was not repeated; under another mode it is untried. Not seen either: the terminal, and a
+  Oversight]`, and was not repeated; under another mode it is untried, and stays so: a helper's
+  own call is taken on the host's documentation *(the user, 2026-11-30,
+  [q-wjv4mi](../../questions/q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+  decision 4)*. Not seen either: the terminal, and a
   call under the mode that skips permission prompts. The wiring is read live:
   a session running since before the update had its next shell command naming the decoy refused
   by the hook. A payload that is no JSON, made by hand, was refused by the wrapper, `… could not

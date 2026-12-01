@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0010.0160](../tickets/01-0010.0160-harness-edge-changes-reach-an-update.md)
 - **rung** development: load-bearing, self-improvement: a rule
-- **lean** 2026-11-28, the user: taken into work next, after the live check of 01-0120.0010 - Да, следующими; its first note asks a tree at an upgrade which files still hold secrets, q-wjv4mi decision 2; a script run once at an update is in no slice
+- **lean** 2026-11-28, the user: taken into work next - Да, следующими; the live check it followed ran 2026-11-29 and 01-0120.0010 closed 2026-11-30; its first note asks a tree at an upgrade which files still hold secrets, q-v6bnoz decision 5; a script run once at an update is in no slice
 - **opened** 2026-10-03T10:07:56Z
 - **struck** 0, last 2026-10-03T09:54Z
 
@@ -30,19 +30,18 @@ updating. No releases mechanism of its own. Split into three slices, all Planned
 [q-m3pldh](q-m3pldh-how-is-core-published-as-releases-to-a-repository-of-its-own.md),
 [q-66jqtu](q-66jqtu-how-does-a-recipient-learn-which-releases-stand-between-it-and-the-latest.md).
 
-Taken into work next, after the live check of
-[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
-*(the user, 2026-11-28: «Да, следующими»)*, ahead of
+Next in work *(the user, 2026-11-28: «Да, следующими»)*, ahead of
 [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)
-*(the user, 2026-11-29)*. Its first
-note is owed: a tree that updates across the ref that closed files to agents asks its person which
-files still hold secrets
-([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
-decision 2). A note is text read; a script run once at an update is in no slice, and core has none
+*(the user, 2026-11-29)*: the live check it was to follow ran on 2026-11-29, and its ticket,
+[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
+closed on 2026-11-30. Its first note is owed: a tree that updates across the ref that closed files
+to agents asks its person which files still hold secrets
+([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
+decision 5). A note is text read; a script run once at an update is in no slice, and core has none
 (evidence: *As it stood before the form — 2026-11-28*).
 
 Open: the slices' own questions, the first of them decision-bearing.
 
-Next: once 01-0120.0010's live check is done, the first slice's align with the person.
+Next: the first slice's align with the person.
 
 Evidence: [q-j2ryiq](evidence/q-j2ryiq.md)

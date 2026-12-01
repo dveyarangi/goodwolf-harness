@@ -20,7 +20,10 @@ Agreed above it, on
 *(the user, 2026-11-26 and 27)*: the host refuses every call of an agent's that names a listed file,
 the masking reader alone let through. Settled there by its keeper: the hosts come one at a time,
 Claude Code, then Codex, then Cursor, and a host's record claims the refusal only once it was seen
-live there.
+live there — a helper's own call in Claude Code aside, taken on the host's documentation by the
+person's decision of 2026-11-30
+([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+decision 4).
 
 [01-0120.0030 codex-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0030-codex-refuses-a-call-that-names-a-listed-file.md),
 Planned, answers it: the same script that answers Claude Code's hook answers Codex's; a shell
@@ -28,10 +31,13 @@ command and a patch naming a listed file are each refused and the reader's comma
 observed live by someone who did not build it; Codex's record at the hosts edge says what was seen
 and what the hook does not hold, observed, never assumed from the other host.
 
-Open: what Codex's hook lets past. It waits on
-[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
-In progress, for the list and the script.
+Open: what Codex's hook lets past. The plan's: whether Codex's refusal is to be held by both a
+rule of the host's own and the hook, as Claude Code's is by the person's decision
+([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+decision 1), or by the hook alone, as this ticket plans.
 
-Next: [01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
-finished, then this ticket's `/plan`; its rung, load-bearing, is above the dial, so the plan's
-decisions are the person's, and nothing waits on the person before then.
+Next: this ticket's `/plan`; the parent takes the update notes and then the reader first. The list
+and the script it uses are built:
+[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
+closed on 2026-11-30. The ticket's rung, load-bearing, is above the dial, so the plan's decisions
+are the person's, and nothing waits on the person before then.

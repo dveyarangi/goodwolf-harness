@@ -170,10 +170,11 @@ Each sidecar names its own parts.
     carries the changed passages as they were and as they are now, and the message after it
     carries none; a fresh chat's first message carries none; a notice the host cut short is read
     whole where the host saved it.
-17. **Call refusal** — in a tree that keeps a list of the files that hold secrets, a hook refuses
-    an agent's read, search, change and shell command that names a listed file, before it runs,
-    and the agent reads the host's own words or the reason; a helper's call is refused
-    the same; a call that names none passes.
+17. **Call refusal** — in a tree that keeps a list of the files that hold secrets, the host refuses
+    an agent's read, search, change and shell command that names a listed file, before it runs, by
+    the hook or, where one stands beside it, by a rule of the host's own, and the agent reads the
+    host's own words or the reason; a helper's call is refused the same, seen or, where the person
+    so decided, taken on the host's documentation; a call that names none passes.
 
 ## Extensions
 

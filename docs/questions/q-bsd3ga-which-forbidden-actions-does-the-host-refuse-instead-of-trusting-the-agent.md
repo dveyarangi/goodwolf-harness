@@ -26,7 +26,8 @@ trigger, taken only if the second reading of [q-b4um7c](q-b4um7c-do-sessions-loa
 shows sessions still acting without their skill *(the user, 2026-11-25)*.
 
 Built: one refusal — in Claude Code, a call naming a file on the project's list of secret holders
-(01-0120.0010, In progress, under [q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)).
+([01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
+closed 2026-11-30, under [q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)).
 
 Open: which acts off the ladder the host refuses, on which hosts, and where the hook's
 configuration stands beside a project's own.

@@ -11,7 +11,7 @@
 ## Parent
 
 [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md), whose *Where it stands* the person accepted whole on 2026-11-26; its
-*Decisions* hold the four that are theirs. This ticket keeps the end-state; its four slices are
+*Decisions* hold the five that are theirs. This ticket keeps the end-state; its four slices are
 [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](./done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
 [01-0120.0020 an-agent-reads-a-listed-file-without-its-values](./01-0120.0020-an-agent-reads-a-listed-file-without-its-values.md),
 [01-0120.0030 codex-refuses-a-call-that-names-a-listed-file](./01-0120.0030-codex-refuses-a-call-that-names-a-listed-file.md) and
@@ -26,7 +26,10 @@ the project's own, one tracked file of paths; the refusal covers a read, a searc
 shell command alike, because a filter by a command's or a key's name has already failed once; the
 one way through is a reader that shows names and structure and never a value. The entry file
 takes no rule for it. The hosts come one at a time, and a host's record says the refusal holds
-only once it was seen live there.
+only once it was seen live there — a helper's own call in Claude Code aside, taken on the host's
+documentation by the person's decision of 2026-11-30
+([q-wjv4mi](../questions/q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+decision 4).
 
 ## Acceptance criteria
 
@@ -41,6 +44,10 @@ only once it was seen live there.
 
 - A value already printed, and a copy of one in a file no list names: left out by the person's
   first decision on [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md).
+- Asking the person which files still hold secrets at an upgrade: carried by the update notes,
+  [q-j2ryiq](../questions/q-j2ryiq-how-does-a-recipient-learn-what-a-harness-change-asks-of-it-before-taking-it.md),
+  by the person's fifth decision on
+  [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md).
 - A read that never names the file to the host — a script, a program that loads it: not held,
   and said so at an install.
 - Moving the secrets out of a project's files: the project's own mending.
