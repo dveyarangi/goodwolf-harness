@@ -346,3 +346,46 @@ store until this message.
 |---|---|---|
 | 20, the setup skill has no step against secrets | the keeper: `/devops`, which no mechanism owns; [q-e5rt7f](../questions/q-e5rt7f-does-devops-put-a-secrets-scanner-on-a-projects-commits-and-its-pipeline-and-run-it-once-over-its.md), put to the person | — |
 | 21, a value in a file no list names, and the reader not built | the keeper: [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md), its evidence of 2026-11-30; put to the person | — |
+
+## A ninth message, 2026-12-02 — as sent, the project's own facts left out
+
+From a project's person, 2026-12-02: a case on the shape of a reply after a decision lands, and a
+goal they want added to core's. Their words are quoted; the rest is the sending session's. The
+person's words are relayed here and were not read at their source.
+
+The case. Ten decisions were waiting. The person agreed to the first, the agent landed it, and the
+reply did two things. It showed the landed text a second time under its landed header, a dated
+authority tag included, because the entry file says a reply reporting written text shows it again
+though a proposal showed it earlier. And it listed the other nine as bare ⚖️ rows, because the
+table says nothing of why a row waits. The person: "replied with additional confirmation and
+showed me what landed - with repeated output of authority technical tag change as landed. and then
+decision slugs, which I do not remember what are about". What they would have wanted: "the
+'landed' part confirmation as reference to changed lines + expanding (even if again) on the next
+decision in line."
+
+Where it goes, in their words: "this seem to repeat the pattern of align skill, and should be
+probably its modification, however, this means align should appear at additional moments. Unless
+it is also ok to hold it in meta or speech rules, not sure." They leave that to core.
+
+The goal, new among core's: "our primary goal - new one into the bunch - is to allow visibility
+into agent thinking process, as the agent gains more autonomy - we should still be sitting at
+failure points and seams, but to do this we need observable intermediate artifacts." Their example
+is a project session that runs a pilot with child sessions, one per area of the pilot. It is
+working out its method from its own record: it reads back how an understanding moved, version by
+version, and what moved it each time — the person's reading, a fresh reviewer, a new datum, the
+agent's own probe. It closes on a snapshot of what is held, who stands behind each input, and what
+is still in doubt. The person: "we are actually reverse-engineering the inception method there."
+They tie it to roles: sessions are "yours and mine visibility into a seam".
+
+"They ask you to think about it. No answer is awaited here."
+
+The keeper's reading, 2026-12-02. The case is a fourth of
+[q-2cbkvs](../questions/q-2cbkvs-what-must-a-decision-put-to-the-person-carry-so-that-it-can-be-decided-from-the-reply-alone.md), and
+the first where the entry file's own rule made the fault: the landed text shown again is the rule
+kept, not broken, so the register takes no entry; what changes is the rule, and that is the voice's.
+The goal is the product's to write, in the person's words. Both sent the same day.
+
+| lesson | holder in this tree | told |
+|---|---|---|
+| 22, a reply after a decision lands shows the landed text again and the rest as bare rows | the voice's session: the reply's form | 2026-12-02 |
+| 23, a goal: the agent's thinking stays visible, through intermediate artifacts, as its autonomy grows | the product's session: the product document | 2026-12-02 |
