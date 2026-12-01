@@ -16,7 +16,7 @@
 the cut is. The whole is the question's accepted
 [Where it stands](../questions/q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md#where-it-stands),
 of 2026-11-17; the impact of splitting it:
-[q-ja5mp4](../questions/q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md#impact-of-the-split-2026-11-18).
+[q-ja5mp4](../questions/evidence/q-ja5mp4.md#impact-of-the-split--2026-11-18).
 
 ## What to build
 

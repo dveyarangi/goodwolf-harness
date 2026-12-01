@@ -27,9 +27,9 @@ home is read from what it asks, never from the mechanism named to carry it out, 
 kept short (Q1, amended 2026-10-25).
 
 Built: the `questions` mechanism with `questions.py`, the window and the wake, slices `.0010` to
-`.0045` and `.0060` done. In work: the entry's body form,
+`.0045` and `.0060` done. Landed 2026-11-30: the entry's body form,
 [q-rslc3e](q-rslc3e-how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows.md),
-every open entry being brought to it.
+held by the store's check, and every open entry brought to it.
 
 Open: branching a question before it is answered,
 [q-mro2st](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md),

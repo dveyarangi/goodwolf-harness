@@ -31,6 +31,6 @@ questions at their next touch.
    → [the entry file, *The loop*](../../AGENTS.md#the-loop)
 2. A question's body runs `Where it stands`, rewritten whole; `Decisions`, each refused alternative
    named; dated evidence, appended only — and a question a ticket answers carries its `Where it
-   stands`, held by a check *(the user, 2026-10-15)* → [the questions skill, *The body*](../../.agents/skills/questions/SKILL.md).
+   stands`, held by a check *(the user, 2026-10-15)* → [the format shelf, *The body*](../../.agents/skills/questions/QUESTION-FORMAT.md#the-body).
 
 Evidence: [q-hzwok3](evidence/q-hzwok3.md)

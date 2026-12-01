@@ -168,8 +168,10 @@ roles, is an open question of the store.
   mechanisms' scripts through `read_store`: the rows' for what a row names, the ticket maintainer
   for what a ticket answers, the straw dogs' listing and the shape check for whether one is due.
 - **Each entry's evidence**, `docs/questions/evidence/<id>.md` — *what happened* — read by a person
-  or an agent taking the question up, through the line its entry ends with; the check holds the
-  line to the file and reads no evidence's text.
+  or an agent taking the question up, through the line its entry ends with; the check holds each
+  entry to the shelf's form — `Where it stands` and `Decisions`, once each and in order, no dated
+  heading in them, the line last and naming its own file — and every file of evidence to its entry,
+  and reads no evidence's text.
 - **The window** — *what exists* — read by the agent before every message, from the host's hook or the rule.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names
   the straw dogs due, whose text `/maintain` rewrites, and every open question asking the person, which

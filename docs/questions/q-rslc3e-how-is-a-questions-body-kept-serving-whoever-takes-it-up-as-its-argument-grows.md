@@ -4,7 +4,7 @@
 - **part of** q-dmvmf2
 - **state** open
 - **rung** development: load-bearing, self-improvement: a rule
-- **lean** 2026-11-29: the person - the form held by the store check, which /maintain runs, and every entry brought to it at once, the store cleaned; the shelf text and the cleanup cost next
+- **lean** 2026-12-01: the form landed and the store cleaned; what waits is the person's reading of the rewrite's flags
 - **asks** the person, 2026-11-25
 - **opened** 2026-11-25T06:04:50Z
 - **struck** 2, last 2026-11-30T07:01Z
@@ -44,6 +44,7 @@ and decisions waiting on them — and says which to close or take up; then this 
 2. **The form is held by a check, the store's and the maintenance's** — `questions.py --check`, which `/maintain`
    runs by Q4 — the user, 2026-11-29: "проверка правилом как вопросов так и мэйнтенанса". Not: the form held by
    the format shelf alone.
+   → [the questions mechanism, *What it produces, and who reads it*](../../.agents/mechanisms/questions/questions.md#what-it-produces-and-who-reads-it)
 3. **Every entry is brought to the form at once, and the store cleaned** — the user, 2026-11-29: "переписываем
    старые записи и вообще все вопросы чистим". Not: each as it is next rewritten, a line of the check counting
    the rest.
@@ -53,5 +54,6 @@ and decisions waiting on them — and says which to close or take up; then this 
    close — decision 1's stop. → [the format shelf](../../.agents/skills/questions/QUESTION-FORMAT.md)
 5. **The shelf's text as shown, and the cleanup at about four million tokens** — the user, 2026-11-30:
    "принимаю остальное".
+   → [the format shelf](../../.agents/skills/questions/QUESTION-FORMAT.md), [the messages shelf](../../.agents/skills/recall/MESSAGES.md)
 
 Evidence: [q-rslc3e](evidence/q-rslc3e.md)
