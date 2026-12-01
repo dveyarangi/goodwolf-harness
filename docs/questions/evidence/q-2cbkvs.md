@@ -32,3 +32,18 @@ person, said to that session on 2026-11-30 and passed to the Голос session 
 что за перечень. в общем введи меня в курс снова». The keeper's reading: a row carried from reply
 to reply loses what it is about, where it lives and whose it is; and one row stated one side of a
 thing that has two.
+
+## A landed decision shown twice and nine bare rows, in a recipient — 2026-12-02
+
+Relayed by the keeper's session from a recipient tree's harness session, not read at its source;
+kept as sent in [the recipient lessons](../../research/recipient-lessons-2026-11-24.md), *A ninth
+message, 2026-12-02*, lesson 22. Ten decisions waited; the person agreed to the first; the reply
+showed the landed text again under its landed header, a dated authority tag included, as the entry
+file's *A paragraph shows what it stands on* asks, and listed the other nine as bare ⚖️ rows. The
+person, as quoted: "replied with additional confirmation and showed me what landed - with repeated
+output of authority technical tag change as landed. and then decision slugs, which I do not remember
+what are about". What they wanted: "the 'landed' part confirmation as reference to changed lines +
+expanding (even if again) on the next decision in line." Where it goes, in their words: "this seem
+to repeat the pattern of align skill, and should be probably its modification, however, this means
+align should appear at additional moments. Unless it is also ok to hold it in meta or speech rules,
+not sure." The keeper registered no failure: the rule was kept, and the fault is the rule's own.
