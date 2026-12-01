@@ -52,3 +52,14 @@ It bears on the whole accepted 2026-11-17 in
 [q-ja5mp4](../q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md),
 which has standing sessions each answer for an area: new evidence against its premise, to be put
 to the person there before more is built on it.
+
+## A recipient's account of roles formed by looking back, 2026-12-02
+
+[A tenth message, 2026-12-02 — as sent, the project's own facts left out](../../research/recipient-lessons-2026-11-24.md#a-tenth-message-2026-12-02--as-sent-the-projects-own-facts-left-out):
+a recipient's session reverse-engineers the research method of a pilot from its own record, and
+its person sees it as the same work as this tree's roles — "very related to harness own work on
+self-incepting roles, it is basically it" and "sessions are yours and mine visibility into a seam"
+(relayed, not read at their source). What it brings here: a role's cut found by reading back what
+its sessions did and recut from that, no structure fixed up front; and an anchor against regress —
+a level of the method is worth keeping only if the level below gets better. Nothing is decided by
+it.

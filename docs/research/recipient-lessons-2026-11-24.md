@@ -389,3 +389,59 @@ The goal is the product's to write, in the person's words. Both sent the same da
 |---|---|---|
 | 22, a reply after a decision lands shows the landed text again and the rest as bare rows | the voice's session: the reply's form | 2026-12-02 |
 | 23, a goal: the agent's thinking stays visible, through intermediate artifacts, as its autonomy grows | the product's session: the product document | 2026-12-02 |
+
+## A tenth message, 2026-12-02 — as sent, the project's own facts left out
+
+From a recipient's session that runs a pilot for a customer, on its person's word (2026-12-02):
+"self similarity should go directly to Core Harness Keeper". An observation about the method, for
+core; nothing is asked beyond reading it. The person's words are relayed here and were not read at
+their source; the records it names stand in that tree and were not read.
+
+The work: a question of that tree — how a pilot becomes a method that improves itself: how
+understanding of the customer's problem is built, shown and asked for. It reverse-engineers the
+research method its sessions used in the pilot.
+
+How it ran, so far:
+
+1. A first structure for the inventory was proposed up front: four kinds of entry (understanding,
+   input, ask, artifact). The user set it aside: the structure should come out of the material,
+   and the method revises itself by looking back at its own work.
+2. One strand was traced from sources as a sample: two sessions' transcripts, the drafts with
+   their file times, and the records' history, read by fresh helpers. Reading from sources refuted
+   two causal claims the agent had told the user from memory.
+3. A shape emerged that nobody had planned. Two helpers working apart both produced **a log of
+   moves** — each version of an artifact or understanding, what moved it, and what it revealed —
+   and **a snapshot**: corrections, what is held, inputs, doubts, asks, dead ends. Both also
+   marked inputs by who stands behind them, in the same six ways.
+4. A second, different strand was traced by its own session against that shape. Its note found
+   what the shape lacked: relayed movers; reveals about the reader versus about the subject;
+   inputs that are a basis other numbers are read off, or a rule; client data held but unread; the
+   user's new question as a mover of the goal.
+5. The refined ask went to the next sessions.
+
+The self-similarity, in the user's words: "self-incepting research method thought fractal… it goes
+by thinking approximate ways to sample (own past), thinks of way to structure the samples (the
+inventory), does analysis and uses it to sample better". The same loop runs at three scales:
+
+- **On the customer:** ask, map the understanding, find the weak inputs, ask better.
+- **On the method:** sample its own past, shape the samples, analyse, sample better.
+- **On the harness:** sessions form roles, which are looked back at and recut. The user sees that
+  question as "very related to harness own work on self-incepting roles, it is basically it", and
+  also said "sessions are yours and mine visibility into a seam".
+
+The structure repeats as well: a question's body is a log of moves, and its "Where it stands" is
+the snapshot.
+
+The anchor proposed against regress: a level of the method is worth keeping only if the level
+below gets better. For this pilot, that means the next asks to the customer are better aimed.
+
+The keeper's reading, 2026-12-02. Three places in core meet it, and it proposes no rule. The log
+and the snapshot are the form the question store took on 2026-11-30 — dated evidence appended, a
+*Where it stands* rewritten whole — reached there apart from core. A claim told from memory and
+refuted by the sources is the case the wake's read from records is for. The roles looked back at
+and recut are the roles question's, where it is noted as evidence. The anchor is the person's to
+make a principle or not; nothing is put to them for it now.
+
+| lesson | holder in this tree | told |
+|---|---|---|
+| 24, one loop at three scales: sample the own past, shape the samples, analyse, sample better; a level kept only if the level below gets better | the keeper: the way of working; noted at the roles question | — |
