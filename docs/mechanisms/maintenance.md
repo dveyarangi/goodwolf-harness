@@ -14,7 +14,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | edge | output | 9fef501f0ba25b6eace6fabddae0a0d5741b7ea20d45a494ff05c59ba85c4388 | 2026-11-30 | nothing to change |
 | harness | parts | 819e343fd2e5c7b1ab99f096318a0baca3d568da99e6d81acd206a573f9e9932 | 2026-12-01 | nothing to change |
 | harness | output | 19723ac3e4efc816dcf900a4912a746575643ac6841a5ad5156adc9c6fc155d2 | 2026-12-01 | nothing to change |
-| maintain | parts | 148a57366c6d47acf98351e2d193d7cf8dda591dd28977ba8bd54d1182cae08e | 2026-12-01 | nothing to change |
+| maintain | parts | c9f0c274bf82e91d108fecadecadb2c740888b9f32dd1afb974c79db671a98b3 | 2026-12-01 | nothing to change |
 | maintain | output | f5eef777efb16433018ba5468d7ad325816478a40d3dfa1cdde905745a5abea0 | 2026-11-30 | nothing to change |
 | mechanism-shape | parts | ab02dc023ac2abe57bb63e00f5d6e73d8b40fcbd3d63686800d72e822f393fe8 | 2026-12-01 | nothing to change |
 | mechanism-shape | output | 52620b76a95a43aa7263236d74a8989b3f9024c75bf06f40cfeef013b03a867e | 2026-11-30 | nothing to change |
@@ -30,7 +30,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | session | output | 1f64a1f2396f034b3cb6161147944809adde7f72458639321489718879851369 | 2026-12-01 | nothing to change |
 | ticket | parts | bbb8bc4eedd486e5b6d4ca1bc94c9973e3339524a48760e068058e5257b12697 | 2026-11-28 | repaired |
 | ticket | output | 82997cf9002d234e944793bafe49d4bb974e6047973ab038e91998426a7df698 | 2026-11-30 | nothing to change |
-| * | decisions | abf02a9f87eb01b2681376c3e00bffe0a7c7fb14 | 2026-11-30 | amended |
+| * | decisions | e2b8def9cc092aeff73ab61c8f3ece96653dfe4f | 2026-12-01 | nothing to change |
 
 | mechanism | level | file | fingerprint |
 |---|---|---|---|
@@ -87,7 +87,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | fd234dae8e17cdd05aa9342c7b14ffbfc0d83549780df025e7196abae19d461a |
 | harness | output | .agents/skills/mechanism/SKILL.md | f68db94d5afa682f0c2a07ad03b20bd5f35becd9551dd5b3b3bbf5eeb76595bf |
 | maintain | parts | .agents/mechanisms/maintain/maintain.rules.md | ea4b63ca08d32bb9d5cb493b41cb804082b1dc13046e52647af9c595fe5191d4 |
-| maintain | parts | .agents/scripts/gw/maintain.py | 50e434eaa8d731b0457db680988d85d978ff45e9be8a35824420eb878b91d7cb |
+| maintain | parts | .agents/scripts/gw/maintain.py | 8d429968c6bb701c341266d703c823b94082150b108feb9c31a9d6b58d25b275 |
 | maintain | parts | .agents/scripts/gw/straw_dogs.py | ce01cdbd5162766129d2b56c1815a3a054ded5167cbce6ba7f47437f22657925 |
 | maintain | parts | .agents/scripts/gw/test/test_maintain.py | 861f0bd80c19777ad0cf1c838da8259688f6f2877f10574f7e62142ad65cf0dc |
 | maintain | parts | .agents/scripts/gw/test/test_straw_dogs.py | d6f39f4245ffff85c0158dbb0202e0338b42238153adcbe33cecb2774b7ac697 |
