@@ -42,7 +42,8 @@ a listed file out of a search; the harness skill's sentence, *its path from the 
 the [hosts edge](../edge/hosts.md), [Claude Code's sidecar](../edge/hosts/claude-code.md) and the
 harness mechanism's doc, which say nothing of a line that leaves the tree.
 
-Next: it waits for what the recipient's session reports of the host's rule; nothing waits on the
-person.
+Next: the recipient's session reports what it sees of the host's rule once its person gives the
+word for that trial there, a decoy in a folder beside its tree; it said so on 2026-12-02. Waiting
+on the person: that word.
 
 Evidence: [q-m743ob](evidence/q-m743ob.md)

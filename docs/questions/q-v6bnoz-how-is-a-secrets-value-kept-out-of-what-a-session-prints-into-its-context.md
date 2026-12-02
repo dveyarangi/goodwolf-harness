@@ -67,6 +67,8 @@ becomes known, and where the record of the burned stands, no value in it; where 
 shown and what a session pays for it; how it is muted and where that word is kept; whether the
 scan is one step with the scanner asked of `/devops`
 ([q-e5rt7f](q-e5rt7f-does-devops-put-a-secrets-scanner-on-a-projects-commits-and-its-pipeline-and-run-it-once-over-its.md)).
+A recipient's own record of its burned secrets answers three of these from a week's use
+(evidence: *What a recipient's record of burned secrets shows, 2026-12-02*).
 Not seen for Claude Code, and owned by no narrower question now that
 [q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
 is closed: the terminal, and a call under the mode that skips permission prompts. Not settled: which

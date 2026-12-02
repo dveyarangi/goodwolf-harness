@@ -175,3 +175,20 @@ Three ways, as put to the person on 2026-11-30:
   guess by shape both misses values and hides what is none.
 
 The keeper's recommendation: the second.
+
+## What a recipient's record of burned secrets shows, 2026-12-02
+
+From the session that keeps the harness in that tree, answering the three points the plan of
+decisions 6 and 7 leaves open; the record is its audit session's, kept since 2026-11-24, and was
+not read by the keeper.
+
+- **What counts as burned.** Its secrets are sorted by where they leaked to: the current code,
+  history only, a chat, session transcripts, email, the project's records repository. Each carries
+  the date since, and "compared by hash" where two copies were matched. A copy in history or in a
+  transcript stops counting only when the value is replaced, never when the copy is deleted.
+- **How a print becomes known.** Seven prints into transcripts so far, each reported by the
+  session that printed it or by one that came across it later; none was found by a scan. One got
+  through a mask that missed a password's symbols, on 2026-12-02. So a session needs a way to
+  declare a print; a scan alone does not find them.
+- **Where the record stands without a value.** Names, file and line, commit and date, and a short
+  hash only where two copies have to be matched. It has worked there for a week.
