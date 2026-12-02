@@ -44,11 +44,18 @@ its dial, [q-3g2wsy](q-3g2wsy-how-does-an-update-turn-a-recipients-switches-into
 self-improvement follows its dial,
 [q-df66xe](q-df66xe-how-does-the-harness-amend-its-own-rules-at-the-dial-its-self-improvement-ladder-sets.md).
 
-**Open.** Nothing of its own. Beneath it,
+**Open.** Since 2026-12-02 the product document names the points where the person stands — pain
+3's right point, by the person's word — and some of them the ladders do not order: a ladder
+orders a decision by how far its consequences reach, and where the person learns, where the
+agent's picture breaks and where the agent persuades are not measured so. Whether the entry
+file's *Autonomy* says anything of those is open, recorded at
+[q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md),
+whose session told the keeper. Beneath this question,
 [q-x4flb3](q-x4flb3-is-autonomy-the-dial-the-ladders-read-by-it-the-human-checkpoints-a-mechanism-of-its-own-carrying-the.md)
 asks whether autonomy is a mechanism of its own.
 
-**Next.** Each decision given its `→` home, then the close; nothing waits on the person here.
+**Next.** Each decision given its `→` home; the close waits on the point above. Nothing waits on
+the person here.
 
 ## Decisions
 
