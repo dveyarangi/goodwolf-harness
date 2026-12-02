@@ -73,7 +73,7 @@ it will deliver.
 ### 3.1 Impact the proposed split
 
 Run [/impact](../impact/SKILL.md) on the draft split. Record its output in
-the body of the parent's question. If the recommendation is narrow or rethink, revise the draft and
+the parent's question's evidence. If the recommendation is narrow or rethink, revise the draft and
 run `/impact` again until the split is what you will present.
 
 <straw-dog question="q-34c7dz">
@@ -135,7 +135,7 @@ for decision-bearing work, after its align.
 
 - **Question promotion:** an open question in `docs/questions/` that becomes
   work is assigned to the ticket minted for it with `assign`; its argument
-  stays in the entry.
+  stays in the question's evidence.
 - **At resolution:** the ticket is minted, or rewritten in place, at feature
   altitude ([TICKET-FORMAT.md](./TICKET-FORMAT.md)); open a new question for
   separately-scoped residue.
