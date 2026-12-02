@@ -445,3 +445,63 @@ make a principle or not; nothing is put to them for it now.
 | lesson | holder in this tree | told |
 |---|---|---|
 | 24, one loop at three scales: sample the own past, shape the samples, analyse, sample better; a level kept only if the level below gets better | the keeper: the way of working; noted at the roles question | — |
+
+## An eleventh message, 2026-12-02 — as sent, the project's own facts left out
+
+From the same recipient's session as the tenth, on its person's word (2026-12-02): "the knowledge
+units work should go to the core harness session". It hands the work to the keeper. The person's
+words are relayed here and were not read at their source; the traces it names stand in that tree
+and were not read.
+
+The user's proposal, in their terms:
+
+- Every incoming file, and every change to what a project knows, should reach the sessions it
+  concerns, and those sessions should know to refer to it.
+- Inputs, derived results and assumptions alike become one abstraction: a "fact", "memo" or
+  "knowledge unit". It has layers of its own: meta about the thing itself (an image's content, for
+  example); provenance and trust; evidence and history; where it stands — what is known and what
+  is assumed. It works much as a question record does.
+- The units' meta is gathered mechanically, so a session can glance at what data is available,
+  which results were reached and which assumptions were taken.
+- The user notes it is self-similar: such a knowledge base has instances at several levels and
+  branches of abstraction.
+
+The evidence for it, from four traces of a customer pilot's work:
+
+- **An input held but unread:** a sheet the client had sent held a count the work needed, until
+  the user pointed at it.
+- **Answers that lived only in chat** were lost and asked again.
+- **A shared basis moved without the sessions that depended on it seeing:** a geometry and a
+  calibration, changed in one session.
+- **A wrong term and a paraphrase passed between sessions as fact.**
+- **A reversal of who stands behind an input:** drawings counted as the client's for a day, then
+  turned out to be the project's own.
+- **Existing assets that went unreferenced** — an access role, old prompts, an earlier study —
+  surfaced only when the user asked or a broad search ran.
+- **Production rows of unknown origin.**
+
+Trust, as the user and the sending session refined it:
+
+- A derived figure inherits its trust: it is as firm as the weakest input it is sensitive to, and
+  firmer where two independent sources agree.
+- "Origin unknown" is kept apart from "assumed", which means chosen knowingly, with a reason.
+- An unclear source is either asked about or marked unknown, never left silent.
+
+The sending session's read, not decided:
+
+- **It reuses the question store's machinery.** Parts are written by script, the body by hand,
+  and a window is drawn into every session. A unit would be a sibling record kind on that
+  machinery, not a new system.
+- **A glance every session reads at its start comes before any push.** Pushing to "relevant
+  sessions" needs a judgement each time, and that judgement is what failed in the traces.
+- **One home per fact:** a unit points to where its fact is argued.
+- **Trial by hand before building it.** The pilot's own bases would make a ready trial ground, if
+  core wants one. The design and the decision are core's and the user's.
+
+The keeper's reading, 2026-12-02. Taken: the question is opened under the purpose root, where a
+new answer of the product waits until the person decides it, and the product's session is told.
+Nothing is built and no trial is started on a session's word.
+
+| lesson | holder in this tree | told |
+|---|---|---|
+| 25, what a project knows — inputs, derived results, assumptions — as one record kind with who stands behind each, glanced at by every session | the keeper: [q-3onwjn](../questions/q-3onwjn-how-does-what-a-project-knows-an-input-a-result-derived-from-it-an-assumption-reach-the-sessions-it.md), waiting on the person; the product's session for its document | 2026-12-02 |
