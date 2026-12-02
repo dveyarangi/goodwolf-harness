@@ -51,3 +51,11 @@ person speaks with woke after it. Голос, new, 00:11Z: it recommended its fi
 three options and one advised, without opening the roadmap or `/pathfinder`. Хранилище, cleared,
 00:19Z: it stood on work already taken, the cost's, and recommended nothing new. `/pathfinder` was
 loaded by no session but the path's. Whether Голос's is a miss is the person's to grade, not graded.
+
+## The roadmap's row read cold, 2026-12-02
+
+The person, of the row they gave: "что вообще такое \"расход первым\"? - я не понимаю о чем речь, модели поймут?".
+A fresh subagent (sonnet), given only the roadmap's lines as the path prints them and no file, read the row as
+token overspend to be dealt with first, would put work that cuts what a session loads ahead of the rest, and
+could not say what `pain 2` is without the product document. The row is understood by a model and not
+recognised by the person who gave it: the bare reference names nothing, and the two quotes carry the meaning.
