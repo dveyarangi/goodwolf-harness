@@ -5,9 +5,9 @@
 - **state** open
 - **owner** [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi; the names local.closed.txt and before_tool.py not yet the person's; the question at an upgrade waits on q-j2ryiq; the reader and the other two hosts not begun
+- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi. 2026-12-02, the user: a scan names the files for the list where the person is asked which hold secrets - decision 6; a secret known to be burned, in the repository or in a session, stays readable and is reminded of at high priority, or muted - decision 7; neither built. The names local.closed.txt and before_tool.py not yet the person's; the reader and the other two hosts not begun
 - **opened** 2026-11-25T07:36:53Z
-- **struck** 3, last 2026-11-30T08:33Z
+- **struck** 4, last 2026-12-02T00:34Z
 
 ## Where it stands
 
@@ -51,19 +51,30 @@ The reader, Codex and Cursor (`.0020` to `.0040`) are planned and not begun. Whe
 rule holds a line that leaves the tree is open as
 [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md).
 
+Decided on the evidence of 2026-11-30 *(the user, 2026-12-02, decisions 6 and 7)*: where the
+person is asked which files hold secrets, at an install and an upgrade, a scan names the files
+that hold a value shaped like one, printing none, and the person lists them or moves the secrets
+out; no read of an unlisted file is masked. A secret known to be burned — committed to the
+repository or printed in a session — is not closed: its file stays readable, and the person is
+reminded of it at high priority until it is replaced or they mute the reminder. Neither is built.
+Decision 7 narrows decision 1's *notices nothing after the fact* to what is not known. Opening a
+listed file stays the person's, by hand, as the harness skill says.
+
 Open: the names `local.closed.txt` and `before_tool.py`, and the shelf's place, are shipped and not
-yet the person's. Whether a value in a file no list names stays left out, as decision 1 has it: a
-recipient's session reported five values printed from such files and asked for values masked in
-every read and search (evidence: *A recipient asks for values hidden in files no list names,
-2026-11-30*, with the three ways put to the person). Not seen for Claude Code, and owned by no
-narrower question now that
+yet the person's. For the plan of decisions 6 and 7: which scanner, and who runs it; what counts
+as burned in a repository — any commit, a pushed one, a public one; how a print in a session
+becomes known, and where the record of the burned stands, no value in it; where the reminder is
+shown and what a session pays for it; how it is muted and where that word is kept; whether the
+scan is one step with the scanner asked of `/devops`
+([q-e5rt7f](q-e5rt7f-does-devops-put-a-secrets-scanner-on-a-projects-commits-and-its-pipeline-and-run-it-once-over-its.md)).
+Not seen for Claude Code, and owned by no narrower question now that
 [q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
 is closed: the terminal, and a call under the mode that skips permission prompts. Not settled: which
 standing word a sidecar uses for a check taken on the host's documentation.
 
-Next: the update notes, with the question of which files hold secrets as the first of them; then
-the reader. Waiting on the person: the names; and whether decision 1's leaving-out is taken up
-again on the evidence of 2026-11-30.
+Next: the update notes, with the question of which files hold secrets as the first of them, and
+with it the slice for decisions 6 and 7, its split put to the person before it is minted; then
+the reader. Waiting on the person: the names.
 
 ## Decisions
 
@@ -105,5 +116,19 @@ again on the evidence of 2026-11-30.
    of the two put to them - the notes next, or a line in every update's report)*. Until a note
    stands, the keeper tells the sessions of the trees it reaches. Moved here from the closed
    question of Claude Code's refusal, where it was made.
+6. **A scan names the files for the list** *(the user, 2026-12-02: «Сканер наполняет список», of
+   the three put to them on the evidence of 2026-11-30 — the list alone, a scan that fills it,
+   every read and search masked)*: where the person is asked which files hold secrets, at an
+   install and an upgrade, a scan names the files that hold a value shaped like one, printing
+   none; the person lists them or moves the secrets out. Not: every read and search masked — put
+   with it as the keeper's reasons, every session in every tree would pay, and a guess by shape
+   both misses values and hides what is none.
+7. **A secret known to be burned is not closed** *(the user, 2026-12-02: «но секреты можно
+   открыть должно быть», and «те, про которые мы знаем что их спалили - либо в репо, либо в
+   сессии - продолжаем их читать и нудим high-priority напоминанием про них - ну или мютим, если
+   юзверь решил»)*: where a secret is known to have been committed to the repository or printed
+   in a session, the agent goes on reading its file, and the person is reminded of it at high
+   priority until it is replaced, or mutes the reminder. It narrows decision 1's *notices
+   nothing after the fact* to what is not known.
 
 Evidence: [q-v6bnoz](evidence/q-v6bnoz.md)

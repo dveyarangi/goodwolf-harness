@@ -29,4 +29,11 @@ Open: whether the step is taken; whether it names a tool or leaves the choice to
 look-up; where the record of a history's scan stands; how a step this tree never runs is verified,
 which is [q-3cx2m3](q-3cx2m3-what-does-setup-devops-own.md)'s.
 
-Next: waiting on the person — whether `/devops` takes the step.
+Since 2026-12-02 a secret found in a repository's history is one known to be burned: its file
+stays readable and the person is reminded of it
+([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md),
+decision 7), and a scan also names the files for the list of closed files (decision 6). Where a
+finding is recorded, and whether this step and that scan are one, is that plan's.
+
+Next: put to the person with the plan of those two decisions, the step's text drafted then;
+whether `/devops` takes the step waits on the person.
