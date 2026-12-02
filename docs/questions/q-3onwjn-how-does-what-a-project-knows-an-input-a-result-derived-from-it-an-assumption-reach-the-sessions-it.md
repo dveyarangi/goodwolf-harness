@@ -42,16 +42,22 @@ taken knowingly. By the pilot's session after the trial: no second file — the 
 fact's own home and the glance collected from homes; one line written when a session introduces
 an assumption or a derived figure; who stands behind a value told from who stands behind its
 meaning, and the channel it came by; a glance ordered by weakness and weight, with what a fact
-rests on, pending asks and known absences.
+rests on, pending asks and known absences. By the person on the report (evidence: *The person on
+the report, 2026-12-02*): what matters for a unit is not a fact's file but a record of the form of
+its existence, which says how a fact of that kind is gathered from what exists; and with it a way
+to tell what deserves such a form.
 
-Open: whether core takes it at all — the gate's customer is one recipient's research work, and
+Open: the reverse direction — how a fact marked at its home is found in time, the person's
+question; whether core takes it at all — the gate's customer is one recipient's research work, and
 this tree holds no such inputs of its own; whether it is core's memory or a part of a method
 installed on core; what triggers the writing, since the trial's misses were mostly of what nobody
 wrote; what every session pays for the glance.
 
 Next: the align with the person, opened on 2026-12-02 on the necessity gate with three ways — a
-second trial in the pilot of the narrower shape, core taking it now, or the work left to the
-project. Waiting on the person: which.
+second trial in the pilot, core taking it now, or the work left to the project. The keeper's
+answer to the person's two points proposes the second trial on forms of a few kinds of fact, with
+the glance gathered from homes by them. Waiting on the person: which way, and whether that reading
+of *the form of its existence* is theirs.
 
 ## Decisions
 

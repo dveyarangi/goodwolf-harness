@@ -55,3 +55,34 @@ trigger, one line written when a session introduces an assumption or a derived f
 split into who stands behind the value and who behind its meaning, with a channel field; a glance
 ordered by weakness and weight, with what a fact rests on, pending asks and a list of known
 absences. The units are left as the trial wrote them, errors included.
+
+## The person on the report, 2026-12-02
+
+On the three ways put to them, before choosing one:
+
+> тут не хватает обратного направления - если запись находится там где факт живет, то как мы
+> вовремя найдем этот факт с его записью. или это решается как-то подругому или не нужно?
+>
+> я думаю что для единицы знания важен не формат файла факта, а запись формы ее существования -
+> которая и обьясняет как собирать факт этого типа из того что есть.что думаешь? если так, то нам
+> нужен мета-способ определять что достойно быть формой описанного факта - а возможно и все
+> вообще достойно
+
+The keeper's answer the same day, its own reading and not decided:
+
+- **The reverse direction** is needed and is never written by hand: marks stand at the fact's
+  home, and a script gathers them into the glance and turns each *rests on* into who depends on
+  it — the way this tree gathers its straw dogs and its mechanisms' first lines. What a script
+  cannot read — a chat, a picture, a row in a database — has no home in the tree, and there
+  alone a record of its own stands in for one. What stays unsolved is the moment a session
+  looks, which the trial's misses were mostly of.
+- **The form of a fact's existence** is the stronger shape: one description per kind of fact —
+  where its instances live, how one is told, what it is gathered or computed from, who may stand
+  behind it — and no record per fact. It is how this tree holds its own records: each opens with
+  what it is a record of, a mechanism declares its kinds, a shelf gives the form, a script reads
+  the instances where they are. It answers the trial's fourth finding, one record kind not
+  fitting all, and for a derived kind it says what a moved base makes stale.
+- **What deserves a form**: not everything. The keeper's proposed test: a kind whose instances
+  cross a seam — between sessions, between the client and the project, from an input to what is
+  derived from it — and are relied on at the far side; it is the entry file's load-bearing test
+  read for a fact, and the person's own anchor, a level kept only if the level below gets better.
