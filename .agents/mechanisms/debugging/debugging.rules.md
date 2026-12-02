@@ -26,14 +26,12 @@ Open your first reply of every session with the entry file's `Entry contract:` l
 - **target** `AGENTS.md`
 - **when** debug=off
 - **authority** the user, in the entry file's *A reply speaks the method* and its commit paragraph
-  (v95, 2026-10-18); here as the plain reading of a pair, 2026-10-25; the frame stands, the
-  person, 2026-12-02
+  (v95, 2026-10-18); here as the plain reading of a pair, 2026-10-25
 
 <rule>
 A reply tells nothing of the machinery behind it: what the work read, ran or wrote on the way,
 or will read next — no script, call, check, report, hook, commit or its hash, rule's id, skill's
-name or record's internals. The table naming the question the reply stands on, and the decisions
-table, are not machinery, and stand.
+name or record's internals.
 </rule>
 
 ## D3 — a reply shows its machinery
