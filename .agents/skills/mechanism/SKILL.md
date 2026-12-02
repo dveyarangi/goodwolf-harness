@@ -18,6 +18,10 @@ The only home of the shape. A rule carrying a name and date is that person's to 
 A mechanism is part of **how the work gets done**. What the project produces is not one,
 however much depends on it.
 
+**A level is kept by the level below** *(the user, 2026-12-02)*. A mechanism serves the work
+beneath it — the project's work, or another mechanism's — and is kept only while that work gets
+better by it. Name at inception what would show that; when nothing does, retire it.
+
 Test: does other work rely on this as a source of instruction or behavior *about how
 to work*? Then it is a mechanism and owes a declaration.
 

@@ -139,3 +139,19 @@ record kind than those pieces offered to a project's facts: a project declaring 
 on the same machinery, which the product's account already promises as a method's own memory.
 Three things no piece gives: seeing a crossing that has no path; a fact born outside the tree;
 trust passed down to what is derived.
+
+## The person, 2026-12-02: the second trial, and one mechanism of seams
+
+> шов по смыслу, разделение зон, роли сессии - все это по сути один и тот же механизм, не?
+> можно делать вторую пробу
+
+The keeper's answer the same day, not decided: one mechanism, yes — the standing roles of the
+session mechanism. A role's area is the declaration of a seam; a session's role says which side
+of it the session stands on; a crossing is an act read against that map. The map is held two
+ways today. By path: a role is given paths and a mechanism
+([q-gus5k2](q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md), decisions 3 to 5), and a crossing by path is to be told at the edit.
+By meaning: the question tree, where each session's position is drawn in every window and what
+falls in another's subtree is told to it by rule. Questions left the roles' map on 2026-11-16,
+so the two are read apart; a seam by meaning is the same map read by question instead of by
+path. What neither gives: a decision made inside one subtree that bears on another. Told to the
+session that holds the roles' work.

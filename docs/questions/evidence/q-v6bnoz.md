@@ -192,3 +192,34 @@ not read by the keeper.
   declare a print; a scan alone does not find them.
 - **Where the record stands without a value.** Names, file and line, commit and date, and a short
   hash only where two copies have to be matched. It has worked there for a week.
+
+## The list's rename and what it touches, 2026-12-02
+
+Read from the tree by the keeper, for the ticket of decision 9.
+
+### Impact
+
+The name stands in one constant of the script that answers the host's call and in its opening
+comment; in two lines of the hooks' wrapper, which leaves at once where the file is gone; in the
+harness skill, the harness mechanism's doc and the hosts edge; in the two test files that hold the
+refusal; and in the records, which the rename leaves as they are where they tell what happened.
+The installer reads the constant.
+
+### Hidden edges
+
+A tree that already holds a list. After an update the wrapper and the script look for the new
+name: a list left under the old one is read by nothing, the call before a tool goes quiet, and
+only the host's own rules, written earlier, still hold its files — silently less than before. The
+update must therefore carry the file across itself, or refuse until the person has.
+One such tree is known, the recipient where the refusal was seen live. A session running across
+the update reads the wiring live, so the old name must not be looked for by a half-updated tree.
+
+### Leave alone
+
+`before_tool.py`, by the person's word. The host's own rules, which name the listed files and not
+the list. The records of what happened under the old name.
+
+### Recommendation
+
+Proceed, as one ticket: the update moves a list it finds under the old name to the new one, says
+so in its report, and a tree with both names is refused with the step the person takes.

@@ -4,7 +4,7 @@
 - **part of** q-m6unv4
 - **state** open
 - **rung** development: the whole product, self-improvement: the method
-- **lean** 2026-12-02, the user: Да, с пробы - a trial by hand in the recipient's pilot first. Its first pass reported the same day: a glance at eight units caught 3 of 20 failures fully, 10 partly, 7 not; who stands behind an input held, a unit as a file of its own did not - it doubled its home and went stale the first day. Put to the person: a second trial of the narrower shape, core taking it now, or the work left to the project
+- **lean** 2026-12-02, the user: a trial by hand in the recipient's pilot first - decision 1; its first pass: a glance at eight units caught 3 of 20 failures fully, 10 partly, 7 not, and a unit as a file of its own doubled its home; the second trial on forms of kinds of fact - decision 2, можно делать вторую пробу; its report awaited
 - **asks** the person, 2026-12-02
 - **opened** 2026-12-02T00:18:43Z
 - **struck** 0, last 2026-12-02T00:18Z
@@ -65,11 +65,10 @@ reaches that session without waking it for nothing; whether it is core's memory 
 installed on core; what triggers the writing, since the trial's misses were mostly of what nobody
 wrote; what every session pays for the glance.
 
-Next: the align with the person, opened on 2026-12-02 on the necessity gate with three ways — a
-second trial in the pilot, core taking it now, or the work left to the project. The keeper's
-answer to the person's two points proposes the second trial on forms of a few kinds of fact, with
-the glance gathered from homes by them. Waiting on the person: which way, and whether that reading
-of *the form of its existence* is theirs.
+Next: the second trial, by hand in the pilot, on forms of a few kinds of fact *(the user,
+2026-12-02, decision 2)*; sent to the pilot's session the same day. It reports as the first did,
+and names each crossing of a seam that went unseen at the moment. Then the align with the person
+on whether core takes it, and as what. Nothing waits on the person until the report.
 
 ## Decisions
 
@@ -78,5 +77,9 @@ of *the form of its existence* is theirs.
    first, or an align first on whether core takes it at all)*. Not: the align first — put with
    it as the keeper's reason, the pilot holds the inputs and the failures a unit is measured
    against, and this tree holds neither.
+2. **The second trial runs on forms of kinds of fact** *(the user, 2026-12-02: «можно делать
+   вторую пробу», to the way put to them — a few kinds described by hand after the way this tree
+   holds its own records, the glance gathered from the facts' homes, the same judge and
+   failures)*. Core builds nothing before it reports.
 
 Evidence: [q-3onwjn](evidence/q-3onwjn.md)
