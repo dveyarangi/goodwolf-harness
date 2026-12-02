@@ -82,13 +82,28 @@ of its scripts, not by a run.
 
 - Claude Code · claude-opus-5-5 · 2026-11-27T00:05Z — the audit and maintenance's session, as it reported it the same day; the instant is approximate.
 
+**Struck 2026-12-02 — a third time.** The question store's script, changed by a script handed to the
+interpreter through a shell's heredoc, received `[/\]` where a regex's class held an escaped backslash.
+The module no longer imported, and for some minutes every session's store call and the hooks' window
+failed, the half-made edit standing in the working tree all sessions share. Seen at another session's
+store call, told to the session that held the file, and mended there before any commit. What that
+session took up: the store's script is changed with the editor tool alone and imported at once after
+each change.
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-02T11:10Z — the store's session, as it told the keeper the same day; the instant is approximate, and its message names no model.
+
 **What it is.** A slip no rule covers: text that carries a backslash is handed through a shell's
-quoting, or a script's string, into a file, and arrives changed. Two of its four occurrences were loud,
-a file that no longer parsed; two were silent, a control byte where the backslash and its letter stood.
+quoting, or a script's string, into a file, and arrives changed. Three of its five occurrences were loud,
+a file that no longer parsed or imported; two were silent, a control byte where the backslash and its
+letter stood.
 
 **Proposed amendment**, mechanical, as a second strike takes: a check in the verification set that no
 tracked text file holds a control byte other than a tab and its line ends, as a recipient's own guard
-does. It holds the silent kind; the loud kind fails at its first run. Put to the person by the keeper.
+does. It holds the silent kind; the loud kind fails at its first run — which, for a script every session
+imports, is every session's run, as the third strike showed, and no check of a commit stands before
+that. Put to the person by the keeper.
 
 **Disposition:** open — the amendment waits on the person.
 

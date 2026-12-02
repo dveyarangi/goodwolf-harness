@@ -4,6 +4,7 @@
 - **part of** q-veooj7
 - **state** open
 - **rung** development: a feature, self-improvement: a rule
+- **asks** the person, 2026-12-02
 - **opened** 2026-11-29T10:41:51Z
 - **struck** 0, last 2026-11-29T10:41Z
 

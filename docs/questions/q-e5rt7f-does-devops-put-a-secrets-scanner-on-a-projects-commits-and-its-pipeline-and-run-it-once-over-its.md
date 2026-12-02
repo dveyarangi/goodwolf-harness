@@ -4,6 +4,7 @@
 - **part of** q-3cx2m3
 - **state** open
 - **rung** development: a feature, self-improvement: a rule
+- **asks** the person, 2026-12-02
 - **opened** 2026-11-30T10:14:43Z
 - **struck** 0, last 2026-11-30T10:14Z
 
