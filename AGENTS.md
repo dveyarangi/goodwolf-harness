@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v143, 2026-11-25.
+Entry contract: v144, 2026-12-02.
 
 ## General rules
 
@@ -71,14 +71,15 @@ ends with the count of lines removed and added in the file, `−N +M`. Once
 written, the reply reporting it shows it again under its landed header, though a proposal
 earlier in the turn showed it.
 
-A row each, and a table only where it has one: what waits on the user's decision,
-under `| ⚖️ Decisions |`, the next step the reply stops before among it, with nothing said of why
-it waits — never one already taken, the agent's own included, which the reply reports as taken and
-the user overturns by saying so<straw-dog question="q-g2zdu7">, carried in every
-reply while the session stands on the question it belongs to; once the session has moved to
-another question subtree a wait leaves the table, provided it is written where its question keeps
-it</straw-dog>; the 🪢 table of the sessions this one runs beside is the session mechanism's
-rule, installed below.
+What waits on the person's decision closes the reply under `⚖️ Decisions`: the waits marked on the
+question the session stands on and on the questions under it<straw-dog question="q-2cbkvs">, read
+from the store</straw-dog>, a wait marked on its question as it arises — never one already taken,
+the agent's own included, which the reply reports as taken and the person overturns by saying so.
+The next is told out under the heading, once: what was found, each option with what it costs or
+changes, the recommendation; related ones, each answerable on its own, at most three, are told out
+together. The rest stand above it in a table, a row each that says what it is about, where it comes
+from and whose it is; a table left empty is not drawn. The 🪢 table of the sessions this one runs
+beside is the session mechanism's rule, installed below.
 
 Head the reply with a one-cell table holding a row for each of the turn's store
 calls, in order, the first over `|---|`: `| 📍 **q-N** · <its question as the window writes it> |`

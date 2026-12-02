@@ -15,6 +15,21 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v144 — 2026-12-02
+
+**What waits on the person closes the reply, the next told out and the rest as rows that say
+themselves** — in *A paragraph shows what it stands on*, the paragraph of the ⚖️ table written
+anew: the waits are those marked on the session's question and the questions under it, a wait
+marked as it arises; the next is told out once under the heading, with what was found, each
+option's cost and the recommendation, up to three related ones together; the rest stand above it
+as rows saying what each is about, where it comes from and whose it is. Gone with it: the next
+step standing among the rows, *nothing said of why it waits*, and the carry of a wait from reply
+to reply, whose straw dog retires. The words on reading the marks from the store are a straw dog
+until the window shows them. Decided on the voice's question of what a decision put to the
+person must carry, its decisions 1 to 5; the person, to that session, on the text shown whole:
+"Оба да" — read at its source by the keeper before landing. Drafted there through `/skill-up`;
+not tried on a fresh reader.
+
 ## v143 — 2026-11-25
 
 **The decisions table is shown where such a turn changed it** — v142's sentence gains "save the ⚖️
