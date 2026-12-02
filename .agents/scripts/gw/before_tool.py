@@ -5,7 +5,7 @@ project's list closes to agents.
     python .agents/scripts/gw/before_tool.py --hook <host>    (the host's payload on standard input)
     python .agents/scripts/gw/before_tool.py --line <host>    (one line for a session's start, or nothing)
 
-A project that still holds secrets in files lists them in `local.closed.txt`, beside the entry
+A project that still holds secrets in files lists them in `local.secrets.txt`, beside the entry
 file, one path a line from the tree's root. In a tree that keeps the list the installer wires a
 host's call before every tool to this script through the hooks' wrapper; a tree without it has no
 such call. A call that names a listed file is answered with the host's own form of a refusal and
@@ -28,23 +28,29 @@ import sys
 from pathlib import Path
 
 USAGE = "usage: before_tool.py --hook <host> | --line <host>"
-LIST = "local.closed.txt"
+LIST = "local.secrets.txt"
+# The list's name until it was named for what its files hold. No call before a tool reads a list
+# under it: an update carries one it finds there, and a session's start says so of one left behind.
+# TODO q-j2ryiq: looked for by every run until an update can say once what a change asks of a tree.
+FORMER = "local.closed.txt"
 
 
 def main(argv: list[str], root: Path | None = None) -> int:
     """Answers one call: the refusal on standard output, or nothing. A usage it does not know and
     a payload it cannot read are failures, never a silent pass. `--line` prints what a session's
-    start is told of a list the host is not set to hold, and never fails."""
+    start is told of a list the host is not set to hold, and of one left under the list's former
+    name, and never fails."""
     if len(argv) != 2 or argv[0] not in ("--hook", "--line") or argv[1] not in _REFUSALS:
         print(USAGE, file=sys.stderr)
         return 2
     root = root or Path.cwd()
     closed = listed(root)
-    if not closed:
-        return 0
     if argv[0] == "--line":
-        if said := _unheld(root, closed):
-            print(said)
+        for said in (_left_behind(root), _unheld(root, closed) if closed else ""):
+            if said:
+                print(said)
+        return 0
+    if not closed:
         return 0
     try:
         call = json.loads(sys.stdin.read())
@@ -58,11 +64,12 @@ def main(argv: list[str], root: Path | None = None) -> int:
     return 0
 
 
-def listed(root: Path) -> list[str]:
+def listed(root: Path, name: str = LIST) -> list[str]:
     """The files the tree closes to agents, each as its path from the root with `/` between its
-    parts; none where the tree keeps no list."""
+    parts; none where the tree keeps no list. `name` is the list's file, for the one reader that
+    must find it under its former name: the update that carries it."""
     try:
-        text = (root / LIST).read_bytes().decode("utf-8-sig", "replace")
+        text = (root / name).read_bytes().decode("utf-8-sig", "replace")
     except OSError:
         return []
     paths = []
@@ -77,6 +84,32 @@ def deny_rule(path: str) -> str:
     """The host's own rule that closes one listed file, in the form its documentation anchors at
     the folder of the settings that hold it."""
     return f"Read(/{path})"
+
+
+def _left_behind(root: Path) -> str:
+    """One line where a list stands under the former name and the present name does not hold its
+    lines: alone there, or beside a present list of other bytes. `""` where no list stands under
+    the former name, and where both names hold the same bytes — a carry a stopped update left."""
+    former, present = root / FORMER, root / LIST
+    if not former.is_file():
+        return ""
+    if not present.exists():
+        return (
+            f"This tree lists files closed to agents in `{FORMER}`, and no call before a tool reads a list "
+            f"under that name: it is `{LIST}` now. "
+            "Run the harness's update at the ref this tree announces, `harness.py . --update --at <ref>`, "
+            "which renames the file, then start a new session."
+        )
+    try:
+        same = present.read_bytes() == former.read_bytes()
+    except OSError:
+        same = False
+    if same:
+        return ""
+    return (
+        f"This tree holds a list of files closed to agents under two names, `{FORMER}` and `{LIST}`, and "
+        f"only `{LIST}` is read: tell the person, who moves the lines to keep into it and deletes `{FORMER}`."
+    )
 
 
 def _unheld(root: Path, closed: list[str]) -> str:

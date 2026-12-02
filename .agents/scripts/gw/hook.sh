@@ -54,7 +54,7 @@ if [ "$2" = "before-tool" ]; then
     # since nothing else tells which call names a listed file, and the reason names the step the
     # person runs.
     # TODO q-hqk736: the refusal of every call where the check cannot run is on trial.
-    [ -f local.closed.txt ] || exit 0
+    [ -f local.secrets.txt ] || exit 0
     if recorded || python=$(interpreter); then
         if answer=$("$python" .agents/scripts/gw/before_tool.py --hook "$host"); then
             [ -z "$answer" ] || printf '%s\n' "$answer"
@@ -122,9 +122,11 @@ if python=$(interpreter); then
         if [ -f .agents/scripts/gw/inject_rules.py ]; then
             notice=$("$python" .agents/scripts/gw/inject_rules.py --check --line 2>/dev/null)
         fi
-        # A tree that lists files closed to agents, whose host is not set to hold the list: the
-        # harness mechanism's line says so, and which step sets it.
-        if [ -f local.closed.txt ] && [ -f .agents/scripts/gw/before_tool.py ]; then
+        # A tree that lists files closed to agents, whose host is not set to hold the list, or whose
+        # list still stands under its former name: the harness mechanism's line says so, and which
+        # step sets it.
+        # TODO q-j2ryiq: the former name is looked for until an update can say once what it asks.
+        if { [ -f local.secrets.txt ] || [ -f local.closed.txt ]; } && [ -f .agents/scripts/gw/before_tool.py ]; then
             unheld=$("$python" .agents/scripts/gw/before_tool.py --line "$host" 2>/dev/null)
             if [ -n "$unheld" ]; then
                 notice="${notice:+$notice

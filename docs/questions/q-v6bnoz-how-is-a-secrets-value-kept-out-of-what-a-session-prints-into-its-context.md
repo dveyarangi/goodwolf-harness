@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi. 2026-12-02, the user: a scan names the files for the list where the person is asked which hold secrets - decision 6; a secret known to be burned, in the repository or in a session, stays readable and is reminded of at high priority, or muted - decision 7; neither built; the names local.closed.txt and before_tool.py kept - decision 8. The reader and the other two hosts not begun
+- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi. 2026-12-02, the user: a scan names the files for the list - decision 6; a secret known to be burned stays readable and is reminded of, or muted - decision 7; neither built; the list renamed local.secrets.txt, carried by the update, the name guarded at an install and against Git's ignore rules - decisions 9 and 10, built. The reader and the other two hosts not begun
 - **asks** the person, 2026-12-02
 - **opened** 2026-11-25T07:36:53Z
 - **struck** 4, last 2026-12-02T00:34Z
@@ -62,10 +62,14 @@ Decision 7 narrows decision 1's *notices nothing after the fact* to what is not 
 listed file stays the person's, by hand, as the harness skill says.
 
 The list is renamed `local.secrets.txt` *(the user, 2026-12-02, decision 9, over decision 8 of the
-same day)*; `before_tool.py` keeps its name. Not built: every tree that holds the harness reads
-`local.closed.txt` until the rename ships, and a tree that holds a list must be carried across it
-with no moment in which its list is read by nothing (evidence: *The list's rename and what it
-touches, 2026-12-02*).
+same day)*; `before_tool.py` keeps its name. A tree that holds a list is carried by the update,
+its list read throughout, and the name is kept with two guards *(decision 10)*: an install
+refuses, unread, a tree that already holds a file under it, and a list Git ignores fails the
+check. Left open by the guards: a tree that has core and holds, or later keeps, a file of values
+under the list's name where no list was wired — an update and a check read it as the list, print
+its lines, and the update writes them into the host's settings (evidence: *The judge's three
+looks at the list's rename, 2026-12-02*). A refusal at a list's first wiring was tried for it
+and taken out unlanded, the person not having seen it; it waits on them.
 
 Open, for the plan of decisions 6 and 7: which scanner, and who runs it; what counts
 as burned in a repository — any commit, a pushed one, a public one; how a print in a session
@@ -86,8 +90,8 @@ standing word a sidecar uses for a check taken on the host's documentation.
 
 Next: the update notes, with the question of which files hold secrets as the first of them, and
 with it the slice for decisions 6 and 7, its split put to the person before it is minted; then
-the reader. First of all the rename, one ticket, its outcome put to the person on 2026-12-02 before
-it is minted. Waiting on the person: that.
+the reader. Waiting on the person: whether an update that would first wire a list refuses one
+none of whose lines names a file in the tree.
 
 ## Decisions
 
@@ -149,6 +153,20 @@ it is minted. Waiting on the person: that.
    to agents*.
 9. **The list of closed files is named `local.secrets.txt`** *(the user, 2026-12-02:
    «local.closed.txt -> local.secrets.txt»)*, over decision 8 for the list; `before_tool.py`
-   stays. No home until the rename ships.
+   stays. A tree that holds the list under its former name is carried by the update itself *(the
+   user, the same day: «Да, обновлением», of the two put to them — the update moving the file,
+   or the script reading both names)* →
+   [the harness skill](../../.agents/skills/harness/SKILL.md), *Files closed to agents* and
+   *Refusals, and what to do*.
+10. **The name is kept, with two guards** *(the user, 2026-12-02: «secrets с защитой», of the two
+    put to them once the ticket's judge had found that a project may already keep a file of
+    secret values under that name and that common ignore rules hide it from Git — the former
+    name back, or this one guarded)*: an install refuses, unread, a tree that already holds a
+    file under the list's name; every run that finds a list asks Git, and a list it ignores
+    fails the check → [the harness skill](../../.agents/skills/harness/SKILL.md), *Refusals, and
+    what to do*. Not: the former name back. Left open by it, as put: a tree that already has
+    core and later keeps a file of values under the list's name. Wider than put, by the judge's
+    second look: the same holds of a tree that has core and already keeps such a file when a
+    list is first wired there.
 
 Evidence: [q-v6bnoz](evidence/q-v6bnoz.md)

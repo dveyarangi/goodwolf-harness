@@ -58,6 +58,14 @@ class AFileTool(Calls):
         self.assertIn(LISTED, reason)
         self.assertIn(before_tool.LIST, reason)
 
+    def test_the_list_is_named_for_the_secrets_its_files_hold(self) -> None:
+        self.assertEqual("local.secrets.txt", before_tool.LIST)
+
+    def test_a_file_listed_under_the_lists_former_name_alone_refuses_nothing(self) -> None:
+        (self.root / before_tool.LIST).rename(self.root / before_tool.FORMER)
+
+        self.assertPassed("Read", file_path=str(self.root / "config" / "secrets.yml"))
+
     def test_a_change_of_a_listed_file_is_refused_by_every_tool_that_writes(self) -> None:
         path = str(self.root / "config" / "secrets.yml")
 
@@ -241,6 +249,34 @@ class TheStartsLine(Calls):
 
         self.assertEqual("", self.line())
 
+    def test_a_list_left_under_its_former_name_is_said_with_the_step_that_carries_it(self) -> None:
+        (self.root / before_tool.LIST).rename(self.root / before_tool.FORMER)
+        self.wire(f"Read(/{LISTED})")
+
+        said = self.line()
+
+        self.assertIn(before_tool.FORMER, said)
+        self.assertIn(before_tool.LIST, said)
+        self.assertIn("--update", said)
+        self.assertEqual(1, said.count(chr(10)))
+
+    def test_other_lines_under_the_former_name_beside_the_list_are_said_with_which_one_is_read(self) -> None:
+        self.write(before_tool.FORMER, "deploy/keys.json\n")
+        self.wire(f"Read(/{LISTED})")
+
+        said = self.line()
+
+        self.assertIn(before_tool.FORMER, said)
+        self.assertIn(before_tool.LIST, said)
+        self.assertNotIn("--update", said)
+        self.assertEqual(1, said.count(chr(10)))
+
+    def test_the_same_lines_under_both_names_say_nothing(self) -> None:
+        self.write(before_tool.FORMER, f"{LISTED}\n")
+        self.wire(f"Read(/{LISTED})")
+
+        self.assertEqual("", self.line())
+
     def test_a_host_file_it_cannot_read_is_said_as_not_wired(self) -> None:
         self.write(".claude/settings.json", "{not json")
 
@@ -352,3 +388,17 @@ class ThroughTheWrapper(RepositoryCase):
 
         self.assertEqual(0, started.returncode, started.stderr)
         self.assertIn(before_tool.LIST, started.stdout)
+
+    def test_a_sessions_start_is_told_of_a_list_left_under_its_former_name(self) -> None:
+        self.record_the_interpreter()
+        self.write(".agents/scripts/gw/questions.py", NOTICING_STORE)
+        (self.root / before_tool.LIST).rename(self.root / before_tool.FORMER)
+
+        started = subprocess.run(
+            f"{HOOK_COMMAND} claude-code", shell=True, cwd=self.root, input='{"hook_event_name": "SessionStart"}',
+            capture_output=True, encoding="utf-8",
+        )
+
+        self.assertEqual(0, started.returncode, started.stderr)
+        self.assertIn(before_tool.FORMER, started.stdout)
+        self.assertIn("--update", started.stdout)

@@ -17,7 +17,7 @@
 [01-0120.0030 codex-refuses-a-call-that-names-a-listed-file](./01-0120.0030-codex-refuses-a-call-that-names-a-listed-file.md),
 [01-0120.0040 cursor-refuses-a-call-that-names-a-listed-file](./01-0120.0040-cursor-refuses-a-call-that-names-a-listed-file.md) and,
 cut on 2026-12-02,
-[01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](./01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md). The first four's impact is
+[01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](./done/01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md). The first four's impact is
 recorded on the same question, *The draft split and its impact, 2026-11-26*.
 
 ## What to build

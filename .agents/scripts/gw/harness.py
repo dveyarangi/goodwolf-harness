@@ -298,10 +298,15 @@ def run(
         previous = None
     else:
         previous = _refuse_unless_updatable(target, source, shipment, overwrite, report)
+    _refuse_a_list_under_both_names(target)
+    if mode == "--install":
+        _refuse_a_file_under_the_lists_name(target)
     plan = _link_plan(target)
     wiring = _wiring_plan(target, shipment, previous)
     _refuse_unless_injectable(target, shipment, previous)
+    _carry_the_list(target)
     _write(target, shipment, previous, report)
+    _drop_the_former_list(target, report)
     _seed_store(target, report)
     _seed_product_document(target, report)
     _write_wiring(target, wiring, report)
@@ -1140,11 +1145,100 @@ def _seed_product_document(target: Path, report: Report) -> None:
         )
 
 
+def _refuse_a_list_under_both_names(target: Path) -> None:
+    """A tree that holds other lines under the list's former name than under its present one: which
+    stand is the person's to say, so nothing is carried and nothing written. The same bytes under
+    both names is a carry a stopped run left, and the run finishes it."""
+    former, present = target / before_tool.FORMER, target / before_tool.LIST
+    if not former.is_file() or not present.exists():
+        return
+    if _hold_the_same(former, present):
+        return
+    raise Refused(
+        f"list: {target} holds both `{before_tool.FORMER}` and `{before_tool.LIST}`, with other lines; the "
+        f"list is `{before_tool.LIST}` — move the lines to keep into it, delete `{before_tool.FORMER}`, "
+        "then run this again"
+    )
+
+
+def _hold_the_same(former: Path, present: Path) -> bool:
+    """Whether the list stands under both names with the same bytes; a file that cannot be read
+    holds something else."""
+    try:
+        return present.is_file() and present.read_bytes() == former.read_bytes()
+    except OSError:
+        return False
+
+
+def _calls_before_a_tool(target: Path) -> bool:
+    """Whether the host's committed settings hold core's call before a tool; a file that is not
+    there or cannot be read holds none."""
+    try:
+        settings = json.loads(_read(target / before_tool.HOST_FILE))
+        hooks = [hook for entry in settings["hooks"]["PreToolUse"] for hook in entry.get("hooks", [])]
+        return any(str(hook.get("command", "")).endswith(before_tool.ENTRY_ENDS) for hook in hooks)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return False
+
+
+def _refuse_a_file_under_the_lists_name(target: Path) -> None:
+    """A tree core has never been in that already holds a file under the list's name: it may hold
+    secret values and no paths, and reading it as the list would print its lines and write each into
+    the host's committed settings. Refused unread; the person says what the file is."""
+    if (target / before_tool.LIST).exists():
+        raise Refused(
+            f"install: {target} already holds `{before_tool.LIST}`, and core reads a file of that name as "
+            "its list of the files closed to agents, a path a line, printing its lines and writing each into "
+            "the host's settings — if it holds anything else, rename it; if it is that list, move it out of "
+            "the tree, install, put it back and run --update"
+        )
+
+
+def _carry_the_list(target: Path) -> None:
+    """The list of closed files copied from its former name to its present one, its bytes untouched,
+    before any script is written: whichever of the old scripts and the new a host's call meets
+    while the run writes, the name it reads holds the list. The former name goes once the run has
+    written."""
+    former, present = target / before_tool.FORMER, target / before_tool.LIST
+    if not former.is_file() or present.exists():
+        return
+    try:
+        shutil.copyfile(former, present)
+    except OSError as error:
+        present.unlink(missing_ok=True)
+        raise Refused(
+            f"list: `{before_tool.FORMER}` could not be carried to `{before_tool.LIST}` — {error}"
+        ) from error
+
+
+def _drop_the_former_list(target: Path, report: Report) -> None:
+    """The former name removed once the scripts that read the present one stand, and the rename
+    reported. A name the platform will not let go is left, since both hold the same lines; one
+    changed while the run wrote is left too, and the check names it."""
+    former = target / before_tool.FORMER
+    if not former.is_file() or not _hold_the_same(former, target / before_tool.LIST):
+        return
+    try:
+        former.unlink()
+    except OSError as error:
+        report.notes.append(
+            f"{before_tool.FORMER}: its lines stand in `{before_tool.LIST}` now, and it could not be "
+            f"removed — {error}; delete it by hand"
+        )
+        return
+    report.notes.append(
+        f"{before_tool.LIST}: the list of files closed to agents was `{before_tool.FORMER}`; this run "
+        f"renamed the file, its lines untouched — commit the rename with the new file in it, `git add "
+        f"{before_tool.LIST}`: a commit of the deletion alone leaves every other clone with no list"
+    )
+
+
 def _wiring_plan(target: Path, shipment: Shipment, previous: Shipment | None) -> dict[str, str]:
     """Each host file's merged text, planned before anything is written so a host file that cannot
     be merged refuses the run with no file changed. A host whose wiring left core since the
-    previous ref is planned too: its entries are taken out."""
-    closed = before_tool.listed(target)
+    previous ref is planned too: its entries are taken out. A list still under its former name is
+    planned for as it will stand, the one place a run reads that name's lines."""
+    closed = before_tool.listed(target) or before_tool.listed(target, before_tool.FORMER)
     shelves = _shelves(shipment, bool(closed))
     # An entry wired by the list's presence left no ref, so what may stand in the target from
     # before is read with the harness mechanism's shelf whole, the previous ref's and this one's.
@@ -1556,11 +1650,39 @@ def _gate(target: Path, shipment: Shipment, report: Report) -> None:
         "injector": _script_gate(target, "inject_rules.py"),
         "shape": _script_gate(target, "mechanisms.py"),
     }
+    if (target / before_tool.LIST).is_file():
+        gates["list"] = _list_gate(target, report)
     report.gates = gates
     report.links_resolve = _links_resolve(target)
     report.arrived = all(gate["passed"] for gate in gates.values())
     report.notes.append("whether a host reads the loader link is not observable from inside a tree")
     report.notes.extend(_what_the_closed_list_holds(target))
+
+
+def _list_gate(target: Path, report: Report) -> dict:
+    """The list of closed files reaches other clones only where Git does not ignore it: one the
+    tree's own rules ignore closes nothing there, and nobody would be told. Asked of Git at every
+    run that finds a list; a Git that cannot answer fails nothing and is said."""
+    ignored = _ignored_by_git(target, before_tool.LIST)
+    if ignored is None:
+        report.notes.append(
+            f"{before_tool.LIST}: Git could not say whether this tree's rules ignore the list; a list they "
+            "ignore reaches no other clone"
+        )
+    if not ignored:
+        return {"passed": True}
+    report.notes.append(
+        f"{before_tool.LIST}: this tree's Git rules ignore the list, so it reaches no other clone and the "
+        f"files it closes stand open there; `git check-ignore -v {before_tool.LIST}` names the rule to change"
+    )
+    return {"passed": False, "ignored": before_tool.LIST}
+
+
+def _ignored_by_git(target: Path, name: str) -> bool | None:
+    """Git's own answer of a path: ignored, or not — a path it tracks is not — and `None` where
+    it could not answer."""
+    answered = _git_said(target, "check-ignore", "-q", "--", name).returncode
+    return {0: True, 1: False}.get(answered)
 
 
 # Said wherever a tree lists files closed to agents, by every run: the refusal's limits belong
@@ -1577,16 +1699,45 @@ NOT_HELD = (
 _CORE_RULE = re.compile(r"Read\(/(.+)\)")
 
 
+def _what_a_former_list_holds(target: Path) -> list[str]:
+    """The note of a list under the former name that the present name does not hold; and, where
+    neither name stands and the host still calls before a tool, of a list that went — which a
+    rename committed without its new file leaves in every other clone."""
+    former, present = target / before_tool.FORMER, target / before_tool.LIST
+    if not former.is_file():
+        if present.exists() or not _calls_before_a_tool(target):
+            return []
+        return [
+            f"{before_tool.LIST}: the host's file calls before a tool and no list stands here; if the list "
+            f"was not meant to go, restore `{before_tool.LIST}` — a rename committed without the new file "
+            "leaves a clone so — else run `harness.py . --update --at <ref>`, which takes the call out"
+        ]
+    if not present.exists():
+        return [
+            f"{before_tool.FORMER}: no call before a tool reads a list under this name — it is "
+            f"`{before_tool.LIST}` now; run `harness.py . --update --at <ref>`, which renames the file"
+        ]
+    if _hold_the_same(former, present):
+        return []
+    return [
+        f"{before_tool.FORMER}: this tree holds a list under this name too, with other lines, and only "
+        f"`{before_tool.LIST}` is read; move the lines to keep into it and delete `{before_tool.FORMER}`"
+    ]
+
+
 def _what_the_closed_list_holds(target: Path) -> list[str]:
     """The notes of a tree that keeps a list of files closed to agents: where it lists any, what
     the refusal does not hold and each line that is no file on disk; and each rule of core's form
     whose line has left the list, its last line's included — which the installer never removes,
     since it cannot tell it from the project's own. A tree with no list's file is told nothing:
-    there every such rule is the project's."""
+    there every such rule is the project's. A list under the list's former name is told first:
+    alone there, that no call before a tool reads it; beside a present list of other lines, which
+    of the two is read."""
+    notes = _what_a_former_list_holds(target)
     if not (target / before_tool.LIST).is_file():
-        return []
+        return notes
     closed = before_tool.listed(target)
-    notes = [NOT_HELD] if closed else []
+    notes += [NOT_HELD] if closed else []
     notes += [
         f"{before_tool.LIST}: no file at {path}; a line closes one file, and a folder is closed by listing its files"
         for path in closed if not (target / path).is_file()

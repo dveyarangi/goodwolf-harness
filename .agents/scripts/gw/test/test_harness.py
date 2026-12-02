@@ -2435,6 +2435,210 @@ class TheClosedFilesWiring(TwoTrees):
         )
         self.assertTrue(self.run_harness("--check")[1]["gates"]["ref"]["passed"])
 
+    def wired_under_the_former_name(self, lines: bytes = f"{CLOSED}\n".encode()) -> None:
+        """A recipient as one came to be before the list was renamed: its list wired by an update,
+        the file standing under the name it had."""
+        self.run_harness("--install")
+        self.list_closed(CLOSED)
+        self.run_harness("--update")
+        (self.target / before_tool.LIST).unlink()
+        (self.target / before_tool.FORMER).write_bytes(lines)
+
+    def test_a_list_under_its_former_name_is_carried_by_the_update_with_its_wiring(self) -> None:
+        lines = f"{CLOSED}\r\n# a line of the project's own\n".encode()
+        self.wired_under_the_former_name(lines)
+        wiring = self.target_text(".claude/settings.json")
+
+        status, report = self.run_harness("--update")
+
+        self.assertEqual(0, status, report)
+        self.assertFalse((self.target / before_tool.FORMER).exists())
+        self.assertEqual(lines, (self.target / before_tool.LIST).read_bytes())
+        self.assertEqual(wiring, self.target_text(".claude/settings.json"))
+        said = [note for note in report["notes"] if before_tool.FORMER in note]
+        self.assertEqual(1, len(said), report["notes"])
+        self.assertIn(before_tool.LIST, said[0])
+        self.assertTrue(self.run_harness("--check")[1]["gates"]["ref"]["passed"])
+
+    def test_a_write_that_stops_partway_leaves_the_list_read_under_both_names_and_the_next_run_finishes(self) -> None:
+        self.wired_under_the_former_name()
+
+        with mock.patch.object(harness, "_write", side_effect=harness.Refused("copy: a file could not be written")):
+            status, _ = self.run_harness("--update")
+
+        self.assertEqual(1, status)
+        self.assertEqual([CLOSED], before_tool.listed(self.target))
+        self.assertEqual([CLOSED], before_tool.listed(self.target, before_tool.FORMER))
+
+        status, report = self.run_harness("--update")
+
+        self.assertEqual(0, status, report)
+        self.assertFalse((self.target / before_tool.FORMER).exists())
+        self.assertEqual([CLOSED], before_tool.listed(self.target))
+
+    def test_a_list_the_platform_will_not_let_it_carry_is_refused_with_nothing_changed(self) -> None:
+        self.wired_under_the_former_name()
+        before = self.target_snapshot()
+
+        with mock.patch.object(harness.shutil, "copyfile", side_effect=PermissionError("held by another process")):
+            status, report = self.run_harness("--update")
+
+        self.assertEqual(1, status)
+        self.assertEqual(1, len(report["refusals"]), report)
+        self.assertIn(before_tool.FORMER, report["refusals"][0])
+        self.assertEqual(before, self.target_snapshot())
+
+    def other_lines_under_each_name(self) -> dict[str, bytes]:
+        (self.target / before_tool.LIST).write_text(f"{CLOSED}\n", encoding="utf-8")
+        (self.target / before_tool.FORMER).write_text("deploy/keys.json\n", encoding="utf-8")
+        return self.target_snapshot()
+
+    def assertRefusedOverBothNames(self, mode: str, before: dict[str, bytes]) -> None:
+        status, report = self.run_harness(mode)
+
+        self.assertEqual(1, status)
+        self.assertEqual(1, len(report["refusals"]), report)
+        self.assertIn(before_tool.FORMER, report["refusals"][0])
+        self.assertIn(before_tool.LIST, report["refusals"][0])
+        self.assertEqual(before, self.target_snapshot())
+
+    def test_an_update_of_a_tree_holding_other_lines_under_each_name_is_refused_with_nothing_changed(self) -> None:
+        self.run_harness("--install")
+
+        self.assertRefusedOverBothNames("--update", self.other_lines_under_each_name())
+
+    def test_an_install_into_a_tree_holding_other_lines_under_each_name_is_refused_with_nothing_changed(self) -> None:
+        self.assertRefusedOverBothNames("--install", self.other_lines_under_each_name())
+
+    def test_a_check_names_a_list_left_under_its_former_name_and_fails(self) -> None:
+        self.wired_under_the_former_name()
+
+        report = self.run_harness("--check")[1]
+
+        said = [note for note in report["notes"] if before_tool.FORMER in note]
+        self.assertEqual(1, len(said), report["notes"])
+        self.assertIn("--update", said[0])
+        self.assertFalse(report["gates"]["ref"]["passed"])
+
+    def test_a_check_names_a_list_standing_under_both_names_with_other_lines(self) -> None:
+        self.run_harness("--install")
+        self.list_closed(CLOSED)
+        self.run_harness("--update")
+        (self.target / before_tool.FORMER).write_text("deploy/keys.json\n", encoding="utf-8")
+
+        report = self.run_harness("--check")[1]
+
+        said = [note for note in report["notes"] if before_tool.FORMER in note]
+        self.assertEqual(1, len(said), report["notes"])
+        self.assertIn(before_tool.LIST, said[0])
+
+    def test_an_install_into_a_tree_that_already_holds_a_file_under_the_lists_name_is_refused_unread(self) -> None:
+        (self.target / before_tool.LIST).write_text("API_KEY=not-a-path\n", encoding="utf-8")
+        before = self.target_snapshot()
+
+        status, report = self.run_harness("--install")
+
+        self.assertEqual(1, status)
+        self.assertEqual(1, len(report["refusals"]), report)
+        self.assertIn(before_tool.LIST, report["refusals"][0])
+        self.assertNotIn("API_KEY", json.dumps(report))
+        self.assertEqual(before, self.target_snapshot())
+
+    def git_ignoring_the_list(self):
+        """Git as the fixture answers it, save that its rules ignore the list's name."""
+        def said(target: Path, *arguments: str) -> subprocess.CompletedProcess:
+            if arguments == ("check-ignore", "-q", "--", before_tool.LIST):
+                return subprocess.CompletedProcess(arguments, 0, "", "")
+            return plain_target_git(target, *arguments)
+
+        return mock.patch.object(harness, "_git_said", said)
+
+    def test_a_list_the_trees_git_rules_ignore_fails_the_check_and_is_said(self) -> None:
+        self.run_harness("--install")
+        self.list_closed(CLOSED)
+        self.run_harness("--update")
+
+        with self.git_ignoring_the_list():
+            status, report = self.run_harness("--check")
+
+        self.assertEqual(1, status)
+        self.assertFalse(report["gates"]["list"]["passed"])
+        self.assertFalse(report["arrived"])
+        said = [note for note in report["notes"] if "ignore" in note]
+        self.assertEqual(1, len(said), report["notes"])
+        self.assertIn(before_tool.LIST, said[0])
+
+    def test_a_list_git_keeps_passes_its_gate_and_a_tree_with_no_list_has_none(self) -> None:
+        self.run_harness("--install")
+
+        self.assertNotIn("list", self.run_harness("--check")[1]["gates"])
+        self.list_closed(CLOSED)
+        status, report = self.run_harness("--update")
+
+        self.assertEqual(0, status, report)
+        self.assertTrue(report["gates"]["list"]["passed"])
+
+    def test_a_list_carried_to_a_name_git_ignores_is_carried_and_the_run_does_not_arrive(self) -> None:
+        self.wired_under_the_former_name()
+
+        with self.git_ignoring_the_list():
+            status, report = self.run_harness("--update")
+
+        self.assertEqual(1, status)
+        self.assertEqual([CLOSED], before_tool.listed(self.target))
+        self.assertFalse(report["gates"]["list"]["passed"])
+
+    def test_a_check_says_so_where_the_call_is_wired_and_no_list_stands(self) -> None:
+        self.run_harness("--install")
+        self.list_closed(CLOSED)
+        self.run_harness("--update")
+        (self.target / before_tool.LIST).unlink()
+
+        report = self.run_harness("--check")[1]
+
+        said = [note for note in report["notes"] if before_tool.LIST in note]
+        self.assertEqual(1, len(said), report["notes"])
+        self.assertIn("--update", said[0])
+        self.assertFalse(report["gates"]["ref"]["passed"])
+
+    def test_a_git_that_cannot_answer_of_the_list_is_said_and_fails_nothing(self) -> None:
+        self.run_harness("--install")
+        self.list_closed(CLOSED)
+        self.run_harness("--update")
+
+        def said(target: Path, *arguments: str) -> subprocess.CompletedProcess:
+            if arguments[:1] == ("check-ignore",):
+                return subprocess.CompletedProcess(arguments, 128, "", "fatal: index file corrupt")
+            return plain_target_git(target, *arguments)
+
+        with mock.patch.object(harness, "_git_said", said):
+            status, report = self.run_harness("--check")
+
+        self.assertEqual(0, status, report)
+        self.assertTrue(report["gates"]["list"]["passed"])
+        self.assertEqual(1, len([note for note in report["notes"] if "could not say" in note]), report["notes"])
+
+    def test_a_former_list_changed_while_the_run_wrote_is_left_and_named(self) -> None:
+        self.wired_under_the_former_name()
+        writes = harness._write
+
+        def writing(target: Path, *rest: object) -> None:
+            writes(target, *rest)
+            (target / before_tool.FORMER).write_text(f"{CLOSED}\ndeploy/keys.json\n", encoding="utf-8")
+
+        with mock.patch.object(harness, "_write", writing):
+            report = self.run_harness("--update")[1]
+
+        self.assertEqual([CLOSED, "deploy/keys.json"], before_tool.listed(self.target, before_tool.FORMER))
+        self.assertEqual(1, len([note for note in report["notes"] if before_tool.FORMER in note]), report["notes"])
+
+    @proves_a_process
+    def test_git_itself_says_whether_its_rules_ignore_the_list(self) -> None:
+        self.assertFalse(harness._ignored_by_git(self.target, before_tool.LIST))
+        (self.target / ".gitignore").write_text("*secrets*\n", encoding="utf-8")
+
+        self.assertTrue(harness._ignored_by_git(self.target, before_tool.LIST))
+
     def test_the_projects_own_permissions_stay_beside_cores_rules(self) -> None:
         theirs = {"permissions": {"allow": ["Bash(ls)"], "deny": ["Read(~/.ssh/**)"]}}
         (self.target / ".claude").mkdir()

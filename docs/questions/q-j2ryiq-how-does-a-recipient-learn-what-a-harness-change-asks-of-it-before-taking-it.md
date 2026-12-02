@@ -37,8 +37,11 @@ Next in work *(the user, 2026-11-28: «Да, следующими»)*, ahead of
 closed on 2026-11-30. Its first note is owed: a tree that updates across the ref that closed files
 to agents asks its person which files still hold secrets
 ([q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
-decision 5). A note is text read; a script run once at an update is in no slice, and core has none
-(evidence: *As it stood before the form — 2026-11-28*).
+decision 5). A note is text read; a script run once at an update is in no slice, and core had none
+(evidence: *As it stood before the form — 2026-11-28*) until the carry of the closed files' list
+to its new name
+([01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](../tickets/done/01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md)),
+which every run now looks for and nothing retires: its code is bound here by a `TODO`.
 
 Open: the slices' own questions, the first of them decision-bearing.
 

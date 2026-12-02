@@ -37,7 +37,7 @@ removes one that left core, and a check compares core's entries alone, so a proj
 never drift. A host file the merge cannot read in the host's own form — not valid JSON, no hook
 file, a key set otherwise than core's hooks need, `permissions` that hold no list where the merge
 writes a rule — is refused, not rewritten. **One entry is wired
-only where the tree lists files closed to agents**, in `local.closed.txt` beside the entry file:
+only where the tree lists files closed to agents**, in `local.secrets.txt` beside the entry file:
 a host's call before every tool, from the mechanism's own shelf, answered by the mechanism's
 script through the hooks' wrapper. A tree that keeps no list carries no such call, since every
 session would pay for it, and an update takes it out once the list is gone. In the same file the
@@ -67,7 +67,12 @@ likewise a path the new ref adds where the project already holds a file of its o
 and passes one already holding what ships; it never
 touches a file under the core directory the manifest does not name, and reports it as the
 recipient's own; it refuses an entry file still carrying a retired `<project-local>` block, whose
-content is the project's.
+content is the project's. A list of closed files standing under the list's former name,
+`local.closed.txt`, is carried to its present one: copied before the run writes and the former name
+removed after, so a host's call meets the list under whichever name its script reads; a tree that
+holds other lines under each name is refused, at an install as at an update. An install refuses,
+unread, a tree that already holds a file under the list's name: it may hold secret values and no
+paths, and its lines would be printed and written into the host's settings.
 
 **The announce line is the revision.** A recipient's entry file reads
 `Entry contract: <repository>@<ref>, <date>.`; a session there announces it while debugging's D1 stands in its entry file, the check reads
@@ -136,6 +141,8 @@ person recovers from the files as they stand.
 **The gate is the check, and it takes seconds.** Arrival and any later day's question are one
 function: the copy against the ref, the injector's check clean with the local block last, the
 shape check — the target's own scripts, run as subprocesses, so what is checked is what arrived.
+Where the tree keeps a list of closed files, one more: Git does not ignore the list, since one
+the tree's own rules ignore reaches no other clone and closes nothing there.
 The loader links are reported beside the verdict and never decide it: a link the platform refused
 is the person's one remaining step, and its command is already in the report. Whether a host reads
 a link is not observable from inside a tree and is reported as unverified. The shipped suite is not run here —
@@ -192,7 +199,7 @@ its own.
 | merging core's hook wiring into each host's file | `.agents/scripts/gw/harness.py` | |
 | wiring a host's call before a tool, and its own rule for every listed file, where the tree lists files closed to agents | `.agents/scripts/gw/harness.py` | |
 | answering a host's call before a tool: refusing one that names a listed file, with the reason | `.agents/scripts/gw/before_tool.py` | |
-| telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule | `.agents/scripts/gw/before_tool.py` | |
+| telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule; and that a list stands under the list's former name, which no call reads | `.agents/scripts/gw/before_tool.py` | |
 | recording, per clone, the interpreter the hooks run under | `.agents/scripts/gw/harness.py` | |
 | writing the clone's `pre-push` inside the project, or giving the line beside another's hook | `.agents/scripts/gw/harness.py` | |
 | checking a push in a copy of what it sends, and refusing it on a finding | `.agents/scripts/gw/harness.py` | |

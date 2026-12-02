@@ -60,8 +60,9 @@ shared hook file — `.claude/settings.json`, `.codex/hooks.json`, `.cursor/hook
 project's own, an update replacing core's entries alone; makes the loader links; installs every
 mechanism's rules, each under the tree's settings, and then the project's local file last; and
 runs the gate — the copy compared
-against the ref, the injector's check, the shape check, in seconds. The report ends
-`arrived: true` only when all three hold, and says beside it whether each loader link resolves.
+against the ref, the injector's check, the shape check, in seconds, and where the tree lists
+files closed to agents, that Git does not ignore the list. The report ends
+`arrived: true` only when all hold, and says beside it whether each loader link resolves.
 The shipped suite is not run; a project that wants it runs it from its own verification set.
 Whether a host reads the link is not observable from inside a tree; the first session announcing
 the stamped line is the evidence a person reads.
@@ -84,7 +85,7 @@ the same table.
 ## Files closed to agents
 
 <straw-dog question="q-v6bnoz">A project that still keeps secrets in files lists them in
-`local.closed.txt`, beside the entry file: one file a line, its path from the tree's root.</straw-dog>
+`local.secrets.txt`, beside the entry file: one file a line, its path from the tree's root.</straw-dog>
 Where the list stands, a host that can
 refuses an agent's call that names a listed file, and the agent reads the host's own words or
 the reason, by the way of access and the host; a tree with no list pays nothing.
@@ -139,6 +140,16 @@ Every refusal writes nothing and names its step.
   run reads.
 - **A ref whose harness skill carries no such line**: not the harness, in the same sense as an
   entry file with no announce line. Check the ref, or the repository.
+- **The list of closed files under two names with other lines**, `local.secrets.txt` and the name
+  it had, `local.closed.txt`: which lines stand is the person's to say. They move the lines to
+  keep into `local.secrets.txt` and delete the other; then run it again. A list under the former
+  name alone is no refusal: the update renames the file and says so, to be committed.
+- **A file already under the list's name at an install**, `local.secrets.txt`: core would read it
+  as its list of paths, and it may be a file of secret values. Never open it to see. The person
+  says which it is: anything else is renamed; the list itself is moved out, and put back after
+  the install with an update.
+- **A list Git ignores** is no refusal, and the run does not arrive: the list would reach no
+  other clone. The note names the command that shows the rule; the person changes the rule.
 - **The source itself as target**: the origin is never installed into. A clean clone of it standing
   where the project was meant — the person asked for an install there and the host cloned — is
   turned into one from inside it, `harness.py . --install --replace-clone`: the tree is emptied,
@@ -198,7 +209,7 @@ every next one.
 
 Take from the person what the install needs, as `What the person hears` says: each ladder's dial,
 their way of working with git, the files that still hold secrets, and the links the platform
-refused, run by them. A file they name is a line of `local.closed.txt`, as *Files closed to
+refused, run by them. A file they name is a line of `local.secrets.txt`, as *Files closed to
 agents* says; <straw-dog question="q-v6bnoz">never open one to see</straw-dog>.
 
 With the answers, write `local.rules.md` beside the entry file, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the

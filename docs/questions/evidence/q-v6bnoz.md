@@ -223,3 +223,41 @@ the list. The records of what happened under the old name.
 
 Proceed, as one ticket: the update moves a list it finds under the old name to the new one, says
 so in its report, and a tree with both names is refused with the step the person takes.
+
+## The judge's three looks at the list's rename, 2026-12-02
+
+One judge that did not build it, on ticket 01-0120.0050, the keeper mending between its looks.
+
+**First: does not pass.** The rename ran before the scripts were written, so until the write
+ended, and for good where it failed, the call before a tool read no list; a tree holding both
+names was told nothing at a session's start or by the check; an install could overwrite the
+present list; a rename the platform refused fell out as a traceback; the fixtures were not built
+as a recipient came to be. And two hazards of the new name for the person: a project may already
+keep a file of secret values under it, and common ignore rules hide such a name from Git.
+
+**Second, after the mends and the person's two guards: passes with findings.** The carry now
+copies before the write and drops the former name after it, and the four pairings of old and new
+wrapper with old and new script each refuse the call while both names stand. Left: a commit of
+the rename that takes the deletion and not the new file leaves other clones with no list — mended
+by the carry's note naming `git add` and by the check saying so where the call is wired and no
+list stands; a Git that cannot answer of the list — now said; and the accepted hazard is wider
+than it was put: a tree that has core and already keeps a file of values under the name when it
+first updates across this change.
+
+**Third, on a refusal the keeper had added for that at a list's first wiring: not to stand as
+built.** It was in no record the person had seen; it stopped the update while the check still
+printed the same file's lines; one line naming a real file let every other line through; and it
+refused a legitimate first list in a clone where the listed file is not, a worktree or a fresh
+clone, since such files are seldom tracked. Taken out before anything was committed.
+
+**Left open, none of it in the ticket's criteria:**
+
+- a file of values under the list's name in a tree that has core and no list wired: the update
+  and the check print its lines, and the update writes them into the host's settings;
+- a list wired and later replaced by such a file: the same;
+- a list that is a symlink: Git keeps the link and not its target; untried, the platform here
+  refusing to make one;
+- a run stopped while it writes says nothing in its report of the carry it began, and the same
+  bytes under both names are silent at a session's start by design;
+- the refusal over two names tells the person to move lines into the present file even where that
+  file is none of core's.
