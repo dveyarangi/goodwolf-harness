@@ -4,7 +4,7 @@
 - **part of** q-v6bnoz
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-30, the user: a line may leave the tree by .. - да, научи скрипт сворачивать, q-wjv4mi decision 6; built at the hook and held by a test; the host's own rule for such a line unseen, a recipient asked to report it. 2026-11-29, the user: the rest not taken first - the notes an update shows come first, and a tree whose files stand outside it closes them by its own means
+- **lean** 2026-11-30, the user: a line may leave the tree by .. - да, научи скрипт сворачивать, q-wjv4mi decision 6; built at the hook and held by a test; the host's own rule for such a line unseen. 2026-12-02, the user: можешь делать пробу в DriftSense - the trial of that rule on a decoy there, sent to that tree's session; its report awaited. 2026-11-29, the user: the rest not taken first
 - **opened** 2026-11-28T20:52:20Z
 - **struck** 0, last 2026-11-28T20:52Z
 
@@ -42,8 +42,8 @@ a listed file out of a search; the harness skill's sentence, *its path from the 
 the [hosts edge](../edge/hosts.md), [Claude Code's sidecar](../edge/hosts/claude-code.md) and the
 harness mechanism's doc, which say nothing of a line that leaves the tree.
 
-Next: the recipient's session reports what it sees of the host's rule once its person gives the
-word for that trial there, a decoy in a folder beside its tree; it said so on 2026-12-02. Waiting
-on the person: that word.
+Next: the recipient's session runs the trial of the host's rule on a decoy in a folder beside its
+tree and reports what it sees — the person gave the word on 2026-12-02 («можешь делать пробу в
+DriftSense»), sent to that session the same day in their words. Nothing waits on the person.
 
 Evidence: [q-m743ob](evidence/q-m743ob.md)

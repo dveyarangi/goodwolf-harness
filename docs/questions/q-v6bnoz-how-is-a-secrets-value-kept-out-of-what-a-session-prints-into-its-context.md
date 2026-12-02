@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi. 2026-12-02, the user: a scan names the files for the list where the person is asked which hold secrets - decision 6; a secret known to be burned, in the repository or in a session, stays readable and is reminded of at high priority, or muted - decision 7; neither built. The names local.closed.txt and before_tool.py not yet the person's; the reader and the other two hosts not begun
+- **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi. 2026-12-02, the user: a scan names the files for the list where the person is asked which hold secrets - decision 6; a secret known to be burned, in the repository or in a session, stays readable and is reminded of at high priority, or muted - decision 7; neither built; the names local.closed.txt and before_tool.py kept - decision 8. The reader and the other two hosts not begun
 - **opened** 2026-11-25T07:36:53Z
 - **struck** 4, last 2026-12-02T00:34Z
 
@@ -60,8 +60,10 @@ reminded of it at high priority until it is replaced or they mute the reminder. 
 Decision 7 narrows decision 1's *notices nothing after the fact* to what is not known. Opening a
 listed file stays the person's, by hand, as the harness skill says.
 
-Open: the names `local.closed.txt` and `before_tool.py`, and the shelf's place, are shipped and not
-yet the person's. For the plan of decisions 6 and 7: which scanner, and who runs it; what counts
+The names `local.closed.txt` and `before_tool.py` are kept as shipped *(the user, 2026-12-02,
+decision 8)*.
+
+Open, for the plan of decisions 6 and 7: which scanner, and who runs it; what counts
 as burned in a repository — any commit, a pushed one, a public one; how a print in a session
 becomes known, and where the record of the burned stands, no value in it; where the reminder is
 shown and what a session pays for it; how it is muted and where that word is kept; whether the
@@ -76,7 +78,7 @@ standing word a sidecar uses for a check taken on the host's documentation.
 
 Next: the update notes, with the question of which files hold secrets as the first of them, and
 with it the slice for decisions 6 and 7, its split put to the person before it is minted; then
-the reader. Waiting on the person: the names.
+the reader. Nothing waits on the person here until that split.
 
 ## Decisions
 
@@ -132,5 +134,9 @@ the reader. Waiting on the person: the names.
    in a session, the agent goes on reading its file, and the person is reminded of it at high
    priority until it is replaced, or mutes the reminder. It narrows decision 1's *notices
    nothing after the fact* to what is not known.
+8. **The names `local.closed.txt` and `before_tool.py` are kept as shipped** *(the user,
+   2026-12-02: «принимаю имена файлов запрета по твоей рекоммендации», of the two put to them —
+   kept, or renamed)* → [the harness skill](../../.agents/skills/harness/SKILL.md), *Files closed
+   to agents*.
 
 Evidence: [q-v6bnoz](evidence/q-v6bnoz.md)

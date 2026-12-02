@@ -47,7 +47,15 @@ the report, 2026-12-02*): what matters for a unit is not a fact's file but a rec
 its existence, which says how a fact of that kind is gathered from what exists; and with it a way
 to tell what deserves such a form.
 
-Open: the reverse direction — how a fact marked at its home is found in time, the person's
+What this tree already does for its own records, piece by piece, stands as the keeper's map
+(evidence: *The person, 2026-12-02: the seams come first, and the store already does something
+like it*): kinds with their forms, who stands behind a decision, what rests on what, a glance
+read before every message, a mark falling due when its base moved. Not had by any piece: a
+crossing of a seam that has no path, a fact born outside the tree, trust passed to what is
+derived.
+
+Open: where the seams are and how a crossing is seen at the moment, the person's point of the
+same day; the reverse direction — how a fact marked at its home is found in time, the person's
 question; whether core takes it at all — the gate's first customer is one recipient's research work, and
 the person has since named a case of this tree's own, a working decision made in one session
 that bears on another's (evidence: *The person, through the voice's session, 2026-12-02: a case

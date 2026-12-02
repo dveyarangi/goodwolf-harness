@@ -29,5 +29,6 @@ pays for.
 Open: whether it becomes a principle; its home and its wording; what *better* is measured by, so
 that the test is not itself argued without end.
 
-Next: the keeper drafts the line and shows it to the person. Waiting on the person: that it is
-taken, once shown.
+Next: a line for the mechanism skill's *Is it a mechanism* was drafted and shown to the person on
+2026-12-02, after they said the first telling of it was not clear. Waiting on the person: that
+it is taken.

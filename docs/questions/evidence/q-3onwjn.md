@@ -112,3 +112,30 @@ held. Two things the person names as unsolved are the trial's own: what triggers
 a decision bears on another, and how it reaches that session without waking it for nothing — the
 second being a glance a session reads on its own next turn, of what it rests on that moved, in
 place of a message.
+
+## The person, 2026-12-02: the seams come first, and the store already does something like it
+
+> экземпляры пересекают шов - хороший способ, но ставит вопросы детекции в моменте и определения
+> швов на первое место. тот же вопросо пр как заметить что решение задевает. насчет сводки - а
+> разве мы уже не делаем что-то подобное в Хранилище? чувствую что куски пазла начинают
+> сходиться, ты уже видишь всю картину?
+
+The keeper's map, the same day, read from the mechanisms' docs and skills and tried on nothing:
+what a unit was asked to carry, set beside what this tree already does for its own records.
+
+| a unit needs | this tree has, for the method's own records | not had |
+|---|---|---|
+| a kind, with its form | a record opens with what it is a record of; a mechanism declares its kinds of record and a format beside its skill; a script reads the instances where they stand | kinds are declared for the method's records, none for a project's facts |
+| who stands behind it | a decision carries who said it, when, in their words; a relayed word is marked as not read at its source; an edge's sidecar tells what was seen live from what is taken on documentation | no rule for how trust passes to what is derived |
+| what it rests on | a straw dog's binding to its question; one question's `depends on` another; a ticket's `Answers`; an invariant's validator | links run among the method's records only; in the trial the field stayed empty |
+| who depends on it, gathered and never written | the store's tree and frontier; the listing of straw dogs; the check of mechanisms | — |
+| stale when its base moves | a straw dog falls due when its question closes; a mechanism's mark falls due when a file it covers moved; a dependent is marked suspect at a close, by hand | nothing of the kind for a derived figure |
+| a glance read without being woken | the window before every message and the wake at a session's start; the hooks' wrapper runs every mechanism's line into it | it carries questions, sessions and counters, and no fact |
+| a seam, and its crossing seen at the moment | the roles' areas in the local rules; the edges; a session editing a file in another role's path told whose it is, decided and not built ([q-gus5k2](../q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md)); a call before every tool, built for the closed files | a crossing by meaning, with no path to see it by — a decision that bears on another's zone; a fact with no home in the tree, born in a chat or a reply |
+
+The keeper's reading, not decided. The harness already is such a base for one family of facts,
+its own, each piece built apart and under its own name. The person's proposal is then less a new
+record kind than those pieces offered to a project's facts: a project declaring kinds of its own
+on the same machinery, which the product's account already promises as a method's own memory.
+Three things no piece gives: seeing a crossing that has no path; a fact born outside the tree;
+trust passed down to what is derived.
