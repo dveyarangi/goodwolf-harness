@@ -11,11 +11,13 @@
 ## Parent
 
 [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md), whose *Where it stands* the person accepted whole on 2026-11-26; its
-*Decisions* hold those that are theirs. This ticket keeps the end-state; its four slices are
+*Decisions* hold those that are theirs. This ticket keeps the end-state; its slices are
 [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](./done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
 [01-0120.0020 an-agent-reads-a-listed-file-without-its-values](./01-0120.0020-an-agent-reads-a-listed-file-without-its-values.md),
-[01-0120.0030 codex-refuses-a-call-that-names-a-listed-file](./01-0120.0030-codex-refuses-a-call-that-names-a-listed-file.md) and
-[01-0120.0040 cursor-refuses-a-call-that-names-a-listed-file](./01-0120.0040-cursor-refuses-a-call-that-names-a-listed-file.md). The split's impact is
+[01-0120.0030 codex-refuses-a-call-that-names-a-listed-file](./01-0120.0030-codex-refuses-a-call-that-names-a-listed-file.md),
+[01-0120.0040 cursor-refuses-a-call-that-names-a-listed-file](./01-0120.0040-cursor-refuses-a-call-that-names-a-listed-file.md) and,
+cut on 2026-12-02,
+[01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](./01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md). The first four's impact is
 recorded on the same question, *The draft split and its impact, 2026-11-26*.
 
 ## What to build

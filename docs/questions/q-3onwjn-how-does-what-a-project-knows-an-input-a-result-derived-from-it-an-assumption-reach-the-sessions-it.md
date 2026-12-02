@@ -4,7 +4,7 @@
 - **part of** q-m6unv4
 - **state** open
 - **rung** development: the whole product, self-improvement: the method
-- **lean** 2026-12-02, the user: a trial by hand in the recipient's pilot first - decision 1; its first pass: a glance at eight units caught 3 of 20 failures fully, 10 partly, 7 not, and a unit as a file of its own doubled its home; the second trial on forms of kinds of fact - decision 2, можно делать вторую пробу; its report awaited
+- **lean** 2026-12-02, the user: trials by hand in the recipient's pilot first - decisions 1 and 2. Both reported the same day: units as files caught 3 of 20 failures fully, forms with marks at the facts' homes about 1 - no better; who stands behind a value apart from its meaning held; a record made after the fact finds a crossing only once written down, and thirteen crossings had a gate with nothing standing at it. Put to the person: the gate, not a record kind
 - **asks** the person, 2026-12-02
 - **opened** 2026-12-02T00:18:43Z
 - **struck** 0, last 2026-12-02T00:18Z
@@ -20,19 +20,19 @@ otherwise a day later, and what the project already had went unreferenced
 The question store keeps questions and their decisions; one home per fact is a rule for the
 tree's documents; neither gives a session a glance at what is known, from whom, and how firmly.
 
-Agreed: it starts with a trial by hand in the recipient's pilot, and core builds nothing before
-the trial reports *(the user, 2026-12-02, decision 1)*. The first pass ran and reported the same
-day (evidence: *The first trial's report, 2026-12-02*).
+Agreed: it starts with trials by hand in the recipient's pilot, and core builds nothing before
+they report *(the user, 2026-12-02, decisions 1 and 2)*. Both ran and reported the same day
+(evidence: *The first trial's report, 2026-12-02*; *The second trial's report, 2026-12-02*).
 
-What it showed. Eight units, written from sources by a helper and judged by one that did not build
-them against twenty failures from the pilot's traces: a glance at them would have caught three
-fully, ten partly and seven not at all. Held: who stands behind an input and how far it is
-trusted — a weak base and a reversal of who stands behind an input were caught. Not held: a unit
-as a file of its own — every unit restated its fact's home, four facts came to stand in a unit
-alone, three units were wrong on the day they were written, and a link nobody keeps goes stale as
-prose does. Most of what was missed nobody had written at all: an assumption or a derived figure
-made mid-work, a rule, a fact arriving outside the sessions. Eight units cost one helper some 200k
-tokens.
+What they showed. The first: eight units as files of their own, judged against twenty failures
+from the pilot's traces — three caught fully, ten partly, seven not; every unit restated its
+fact's home and three were wrong on the day they were written. The second: four forms of kinds
+of fact, marks at the facts' homes, a glance gathered by script — about one, ten and nine: no
+better. Held across both: who stands behind a value told apart from who stands behind its
+meaning, relays named, dependents gathered and never written. Not held by either: a record made
+after the fact finds a crossing only once someone has written it down. Thirteen crossings were
+seen by nobody at their moment, and each had a gate where it crossed — a file's intake, a message
+between sessions, a write to a database, an edit of a basis — with nothing standing at it.
 
 Proposed only. By the person, as relayed from that tree on 2026-12-02: one record kind for an
 input, a derived result and an assumption alike, with what the thing is, who stands behind it and
@@ -65,10 +65,11 @@ reaches that session without waking it for nothing; whether it is core's memory 
 installed on core; what triggers the writing, since the trial's misses were mostly of what nobody
 wrote; what every session pays for the glance.
 
-Next: the second trial, by hand in the pilot, on forms of a few kinds of fact *(the user,
-2026-12-02, decision 2)*; sent to the pilot's session the same day. It reports as the first did,
-and names each crossing of a seam that went unseen at the moment. Then the align with the person
-on whether core takes it, and as what. Nothing waits on the person until the report.
+Next: the align with the person on whether core takes it, and as what. The keeper's reading put
+to them on 2026-12-02: the record kind is refuted twice, and what both trials point at is the
+gate — where a crossing happens and what stands there — which for this tree is the hooks it
+already has and the two crossings that have none, a message between sessions and a decision
+arising in a reply. Waiting on the person: that reading, and what follows it.
 
 ## Decisions
 

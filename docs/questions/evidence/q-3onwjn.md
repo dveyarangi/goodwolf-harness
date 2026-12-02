@@ -155,3 +155,52 @@ falls in another's subtree is told to it by rule. Questions left the roles' map 
 so the two are read apart; a seam by meaning is the same map read by question instead of by
 path. What neither gives: a decision made inside one subtree that bears on another. Told to the
 session that holds the roles' work.
+
+## The second trial's report, 2026-12-02
+
+From the same session of the recipient's pilot, the same day; the project's own facts left out.
+A fresh judge that built nothing tested it against the first trial's twenty failures and eleven
+new ones. Its material stands in that tree and was not read by the keeper.
+
+**What was run.** Four forms of kinds of fact that cross a seam, each saying where its facts live,
+how one is told, what it is gathered from and who may stand behind it: a client's datum, a finding
+passed from one session into another's work, a basis other figures are read off, a state of the
+system. No file per fact: a mark at the fact's home, holding its kind, who stands behind its value
+apart from who stands behind its meaning, the channel it was relayed by, its trust with the
+reason, and what it rests on. A script gathered the glance from the marks, counted dependents from
+*rests on*, sorted the weakest and most depended-on first, and listed the lines whose attribution
+showed a seam crossed and that carried no mark. Records of their own only for rows of a database.
+Thirty-five facts marked by one helper in some seven minutes and 170k tokens.
+
+**On the twenty old failures:** about one fully, ten partly, nine not — the first trial had three,
+ten and seven. No better.
+
+**What it mended.** Who stands behind a value told apart from who stands behind its meaning cures
+the first trial's worst error; relays are named; dependents are gathered and not written; writing
+a database fact's record forces reading the row, which would have caught one failure a day sooner.
+
+**Why it did no better.** Marks stood only where the marking session could write — its own record
+and an index — while the bases and every derived figure that failed are argued in other sessions'
+records and in scripts; in places the mark became a figure's only home. Nothing says when a mark
+is written, the first trial's main weakness unchanged. And detection reads records: it finds a
+crossing only once some session has written it down, so it measures the debt of marking and never
+a crossing at its moment; in practice it read one file, one mark cleared a whole paragraph, and
+attributions written otherwise than its patterns matched nothing.
+
+**Crossings nobody saw at the moment**, thirteen. Each had a gate where it crossed, and nothing
+stood at that gate: a write to a database, rows entered by an unknown hand and unseen for days; the
+intake of a client's file, with sheets unread and one arriving only in a chat; a change to a basis
+in another session's record; a relay, a wrong term passed between sessions as fact and an answer
+passing through four hands; the state of a client's instrument, which no form covers. What would
+have had to look, by its account: a nightly read-only comparison run with no session; an intake
+that lists every part of a file and marks an origin unknown; dependents re-checked when a home
+others rest on changes; a relay carrying its marks.
+
+**The sending session's read, not decided.** A seam is defined by its gate — intake, message, a
+write to the database, an edit of a basis — and detection belongs at the gate, as the crossing
+happens, not in the records afterwards; the marks then record what the gate saw.
+
+**What the forms lack, by its account:** a rule for when a mark is written; marking by every
+session at its own homes, scripts included; a date, and a field for what a fact supersedes or
+contradicts; forms for third parties and for the system's own code; a state for what is held and
+unread; a glance showing values, named dependents, conflicts, staleness and pending asks.
