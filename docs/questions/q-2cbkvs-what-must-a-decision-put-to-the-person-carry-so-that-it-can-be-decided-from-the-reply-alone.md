@@ -41,7 +41,11 @@ landed text is shown again or only pointed to, which the entry file now asks the
 rule carries all this — the reply's form, the Голос session's, or `/align`, the Практика session's.
 Not yet weighed: the store's session's rows in portions, and DriftSense's L6.
 
-Open, asked by the person: how agents do not forget to mark a wait as it arises.
+Open, asked by the person: how agents do not forget to mark a wait as it arises. Proposed by the
+Голос session: a turn-end hook that marks each question named under ⚖️. It stands on the table being
+written at all, which on Claude Code holds — the person refused a turn-end guard of the reply's form
+on that ground, 2026-10-26, in q-6b6232 — while what the table holds failed in five register entries
+from 2026-10-20 to 2026-12-02 (evidence: *How well the table holds*).
 
 Next: the person decides what holds the mark from being forgotten.
 

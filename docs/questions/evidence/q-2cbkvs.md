@@ -73,3 +73,16 @@ held 225 open questions under it.
 
 The person, to the Голос session: «да, помечаем решение как возникло - хороший способ, но остается
 вопрос как его агенты будут не забывать?»
+
+## How well the table holds — 2026-12-02
+
+Read for the person's question «а насколько сам ⚖️ у нас держится вообще?». The table's presence:
+on 2026-10-26 the person refused a turn-end guard of the reply's form, Claude Code following it
+without one ([q-6b6232](../q-6b6232-what-keeps-the-required-reply-form-from-being-omitted.md)); the
+omissions recorded since are a Codex conversation there, DriftSense's replies with `debug` off
+([q-4kvvec](../q-4kvvec-does-a-tree-with-debug-off-keep-the-replys-frame-the-head-table-and-the-decisions-table-and-does-the.md)),
+and turns another session started, which drop it by rule. What it holds, in the register: *55. A
+decision abandoned twelve days earlier was carried as waiting in six replies running* (2026-10-20);
+*A decision above the dial put to the person without options or a recommendation* (2026-10-26);
+*A waiting decision reached the person without its options* (2026-11-09, struck 2026-11-25); and the
+cases of 2026-11-30 and 2026-12-02 here.
