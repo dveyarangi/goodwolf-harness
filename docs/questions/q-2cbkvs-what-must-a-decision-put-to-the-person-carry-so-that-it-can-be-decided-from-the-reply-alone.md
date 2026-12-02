@@ -66,7 +66,13 @@ its straw dog bound to q-g2zdu7 carries waits by the agent's memory; both are re
 straw dog rebound here, when the rule's text lands, which the Хранитель session lands in the entry
 file.
 
-Next: the rule's text for decisions 1 to 4, drafted through `/skill-up`, is shown to the person; the hook is built with the owner of the hooks.
+The rule's text and the hook are agreed (decision 5; the person, 2026-12-02): the entry file's
+⚖️ paragraph rewritten to decisions 1 to 4, its straw dog bound here; the hook, with a store call
+that takes a mark off, built by the Хранилище session, whose script the store is.
+
+Next: the Хранитель session lands the paragraph and the Хранилище session builds the hook; still
+open, and nothing waits on the person: whether a landed text is shown again or only pointed to,
+which rule carries `/align`'s part, and the kinds of conversation the form breaks for.
 
 ## Decisions
 
@@ -94,5 +100,10 @@ Next: the rule's text for decisions 1 to 4, drafted through `/skill-up`, is show
    answered, returning no reply: the person's "я согласен с хуком в общем" *(the person, 2026-12-02,
    to the Голос session)*. Not: a check at push alone, which misses a wait shown and not written;
    nor the agent's memory, which failed four times.
+
+5. The entry file's ⚖️ paragraph is rewritten to decisions 1 to 4, and the turn-end hook is built
+   as described: it marks each question linked under ⚖️ and takes the mark off a question of the
+   session's branch that carries one and is no longer under ⚖️: the person's "Оба да" *(the person,
+   2026-12-02, to the Голос session)*, to the text and the hook shown that turn.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
