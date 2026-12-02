@@ -19,6 +19,31 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A check that fails the run landed without the whole suite, and another module's tests failed for two days — 2026-11-30
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-11-30T08:15Z — the store's session, commit 5c29a915, as it told the keeper on 2026-12-02; its message names no model.
+
+**Rules in play:** the local rules' L3, installed into `/implement` and `/verify`: the tests too when
+the work changed a file that is not markdown.
+
+**What happened.** The store's check of an entry's form was made to fail the run. The fixture of another
+module's tests held bodies that form refuses, so two of that module's tests failed from the commit on.
+Nobody saw it until a whole run of the suite on 2026-12-02, made by another session for other work; the
+session that had landed the check mended the fixture the same day, f3f86f35.
+
+**Why it did not fire.** By that session's own account the whole suite was not run before the commit.
+The rule names the whole set, and nothing holds a commit to it: the push's hook wakes the checks and not
+the tests, and the suite runs nowhere without a session. This is the keeper's reading.
+
+**Proposed amendment:** mechanical, the rule's wording being plain: the suite run where no session's
+memory is needed. The means is the question of how the harness's checks run without the agent,
+[q-c2qp5n](questions/q-c2qp5n-how-do-the-harnesss-checks-run-without-the-agent-at-push-and-in-the-projects-ci-beside-its-own-gates.md);
+no text is proposed here.
+
+**Disposition:** open — the means is that question's.
+
 ## What a recipient sent up was weighed by whether core's own tree uses it — 2026-11-28
 
 **Source, no case yet:**
