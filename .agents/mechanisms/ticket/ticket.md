@@ -51,7 +51,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | P7 — the ticket is rewritten to what landed | the user, 2026-09-08; narrowed 2026-10-11, the landing the questions mechanism's Q6 |
 | P9 — a ticket is named by a link, or by a slug and its state | the user, 2026-09-21; the slug in the link text, 2026-09-26; each reply on its own, 2026-10-10; every mention a link, 2026-10-12 |
 | P10 — an align opens with what its work is | the user, 2026-09-27; its work, ticket or not, 2026-10-11 |
-| P11 — the question's body and the ticket are swept when the align ends | `/align`'s own text, moved here 2026-09-29; the body, the user, 2026-10-11 |
+| P11 — the question's entry and the ticket are swept when the align ends | `/align`'s own text, moved here 2026-09-29; the body, the user, 2026-10-11; the entry alone, the evidence never rewritten, 2026-12-02 |
 | P12 — the live tickets are read from the list | the user, 2026-10-10; before minting alone, the written queue withdrawn, 2026-10-25 |
 | the record's shape — one header form, `Type` required, `Kind` gone, `Outcome` one sentence | the user, 2026-09-08 |
 | the contract; `Minted` required and the shape read from it; the named sections alone, the stage and the narrative gone | the user, 2026-10-11; `Parent scope addressed` gone, four left, 2026-10-15 |

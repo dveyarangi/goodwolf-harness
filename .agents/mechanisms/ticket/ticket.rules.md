@@ -93,13 +93,14 @@ Open an align by saying what its work is: what it builds and the problem it answ
 terms explained, before the necessity gate or any question.
 </rule>
 
-## P11 — the question's body and the ticket are swept when the align ends
+## P11 — the question's entry and the ticket are swept when the align ends
 
 - **target** `.agents/skills/align/SKILL.md`
-- **authority** `/align`'s own text, moved here 2026-09-29; the body, the user, 2026-10-11
+- **authority** `/align`'s own text, moved here 2026-09-29; the body, the user, 2026-10-11; the
+  entry alone, the evidence never rewritten, the user, 2026-12-02
 
 <rule>
-Sweep the question's body, and the ticket where there is one, for internal consistency at the end:
+Sweep the question's entry, and the ticket where there is one, for internal consistency at the end:
 an early line may still assert what a later resolution changed.
 </rule>
 
