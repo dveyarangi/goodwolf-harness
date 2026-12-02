@@ -102,6 +102,7 @@ yet waits on its purpose question, bound to it in *waits on*.
 | **A6 A question split before it is answered** — a question split into the parts it needs before anyone answers it | C2, C3 | ● | ● |  | |  |  |  |
 | **A7 An outside judge of where a message belongs** — a judge outside the agent for where a message belongs | C3 | ● |  | ● | |  |  |  |
 | **A8 No question left to sink** — a question nobody reaches kept from sinking | C4 |  |  | ● | |  |  |  |
+| **A55 What is known reaches the sessions it concerns** — an input, a result derived from it and an assumption, each with who stands behind it and how far it is trusted, reaching the sessions it concerns | C4, C5, C10 | ● |  | ● | |  |  | <straw-dog question="q-3onwjn">✗</straw-dog> |
 | **Alignment of intent** | | | | | | | | |
 | **A9 Alignment one question at a time** — `/align`: one question at a time, each with a recommended answer; facts looked up, decisions put to the person; opens on the present customer, the observable problem, and why what exists cannot serve | C3, C9, C11 | ● | ● | ● | |  |  |  |
 | **A10 A shared glossary, terms defined before use** — one vocabulary for the person and the agent, defined before a term lands in a record | C3 | ● |  | ● | |  |  |  |
