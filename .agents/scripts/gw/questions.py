@@ -22,7 +22,7 @@ silent, and reads where the work stands; `--tree` draws the live tree for a pers
 opens the roots of a store that holds no entry, as the install does, and is how a person resumes
 an install that stopped there. Each
 event of a turn is its own call — `at`, `open`, `move`, `reword`, `depend`, `undepend`, `close`,
-`suspect`, `clear`, `lean`, `assign`, `realize`, `rung`, `ask` — validated and written whole (parent decision 56); `--help`
+`suspect`, `clear`, `lean`, `assign`, `realize`, `rung`, `ask`, `unask` — validated and written whole (parent decision 56); `--help`
 after any of them says what it takes.
 
 `realizes` answers what a question realizes, for whichever mechanism keeps the answers: the store
@@ -95,7 +95,7 @@ FORMER_IDS = f"{STORE}/former-ids.md"
 _FORMER_ROW = re.compile(r"^\| *(q-\d{4,}(?:\.\d{4})*) *\| *(q-[a-z2-7]{6}) *\|")
 # RFC 4648's base32 alphabet, lowercase, which an id draws from.
 ID_ALPHABET = "abcdefghijklmnopqrstuvwxyz234567"
-# `asks`: an open question waits on the person's decision and every wake shows it until it closes
+# `asks`: an open question waits on the person's decision and every wake shows it until it is answered or closes
 # (q-re6h4k, the user, 2026-10-25).
 PARTS = ("record of", "part of", "depends on", "state", "owner", "answer", "realizes", "rung", "lean", "asks", "opened", "struck")
 _ASKS = re.compile(r"^the person, (\d{4}-\d{2}-\d{2})$")
@@ -127,10 +127,12 @@ NOT_HOMES = (f"{STORE}/", "docs/tickets/", "docs/rfc/")
 _USAGE = (
     "usage: questions.py --check | --window --session <tag> | --wake [--session <tag>] | --path "
     "| --tree [<q-id>] | --seed | <event> ... --session <tag>, the events "
-    "at, open, move, reword, depend, undepend, close, suspect, clear, lean, assign, realize, rung, ask"
+    "at, open, move, reword, depend, undepend, close, suspect, clear, lean, assign, realize, rung, ask, unask"
 )
 # How many times an `open` draws an id again when another session took the one it drew.
 OPEN_ATTEMPTS = 3
+# How many times a turn's end writes its marks again when another writer moved an entry first.
+MARK_ATTEMPTS = 3
 _STOPWORDS = frozenset(
     "a an and are as at be by can do does for from how in is it of on or should the this to we "
     "what when where whether which who why will with".split()
@@ -1474,11 +1476,41 @@ def _drawn(store: Store, held: sessions.Session) -> str:
         + [f"current: {held.current}"]
         + _own_unit_lines(store, held)
         + [""]
+        + _branch_asking_lines(store, held)
         + _path_lines(path)
         + _frontier_lines(store, path)
         + _root_lines(store, path)
         + _elsewhere_lines(store, held)
     )
+
+
+BRANCH_ASKING = "asking the person on this branch, each a row of the decisions table:"
+
+
+def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -> list[Entry]:
+    """Every question of the session's branch — its position and all under it — that asks the
+    person and is in no other running session's work, by its date then in the tree's order: the
+    rows the reply's decisions show (q-2cbkvs decision 3; S9)."""
+    asking = [
+        read
+        for read in store.index.values()
+        if read.open
+        and "asks" in read.parts
+        and _ASKS.match(read.parts["asks"].value)
+        and _within(store.index, read.identity, current)
+        and not _whose(store, read, others)
+    ]
+    asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), _order(read)))
+    return asking
+
+
+def _branch_asking_lines(store: Store, held: sessions.Session) -> list[str]:
+    """The branch's marks under their heading; no heading where none asks."""
+    others = [other for other in store.sessions if other.running and other.tag != held.tag]
+    asking = _branch_asking(store, held.current or "", others)
+    if not asking:
+        return []
+    return _section(BRANCH_ASKING, [f"  {read.identity} {read.question} ({_ASKS.match(read.parts['asks'].value).group(1)})" for read in asking])
 
 
 # --- the wake -----------------------------------------------------------------------------------
@@ -1870,6 +1902,9 @@ class Host:
     quiet: str
     # A message event whose answer reaches no agent: the session is only marked seen.
     signs_of_life: str | None = None
+    # A turn's end, whose payload carries the finished reply or the transcript holding it: the
+    # marks of the reply's decisions table are kept, and nothing is answered.
+    ends: str | None = None
 
 
 def _hook_specific(event: str, context: str, tag: str) -> str:
@@ -1894,7 +1929,8 @@ HOSTS = {
     # rollback 2026-10-09, a reopening 2026-10-10) and keeps its own id for the conversation in
     # every process it starts; the terminal keeps the session id on resume, and sets no such id.
     "claude-code": Host(
-        "session_id", "CLAUDE_CODE_HOST_SESSION_ID", "SessionStart", "UserPromptSubmit", (), _hook_specific, ""
+        "session_id", "CLAUDE_CODE_HOST_SESSION_ID", "SessionStart", "UserPromptSubmit", (), _hook_specific, "",
+        ends="Stop",
     ),
     "codex": Host("session_id", None, "SessionStart", "UserPromptSubmit", ("PostCompact",), _hook_specific, ""),
     # Cursor's prompt hook can only allow or block, so its agent draws the window by the rule, and
@@ -1957,6 +1993,10 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
         if event == host.starts:
             return host.answer(event, _noticed(_started(root, tag, sent.get("source"), now)), tag)
         registered = tag in {held.tag for held in sessions.rows(root)[0]}
+        if event == host.ends:
+            if registered:
+                _keep_marks(root, tag, _reply(sent), now)
+            return ""
         if event == host.messages:
             if not registered:
                 # The start was never seen — the hooks arrived mid-session — so this is the start.
@@ -1977,6 +2017,151 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
         if host is not None and event in (host.messages, host.signs_of_life):
             return host.answer(event, _noticed(notice), "")
         return notice
+
+
+# The reply's decisions open on their heading — a table's header row, a heading or a bold line
+# leading with the scales, outside a fenced block; a question is named under it by a link to its
+# entry (q-2cbkvs decision 4), never to its evidence.
+_DECISIONS_HEADER = re.compile(r"^[ \t]*(?:[|>*+-][ \t]*)*(?:#{1,6}[ \t]+)?(?:\*\*|__)?\u2696")
+_REPLY_LINK = re.compile(r"\]\(<?([^)\s>]+)>?(?:\s[^)]*)?\)")
+_ENTRY_TARGET = re.compile(rf"(?:^|[/\\])({_ID})(?:-[^/\\#]*)?\.md(?:#.*)?$")
+_EVIDENCE_TARGET = re.compile(r"(?:^|[/\\])evidence[/\\]")
+_REPLY_FENCE = re.compile(r"^[ \t]*(```|~~~)")
+_TABLE_RULE = re.compile(r"^[ \t]*\|[\s|:-]*$")
+_FOOTNOTE = re.compile(r"^[ \t]*\[\^")
+
+
+def _reply(sent: dict) -> str:
+    """The finished reply: the payload's own field where the host sends it, else the transcript's
+    assistant text after its last user entry — the person's message or a tool's result — read
+    leniently: what cannot be read is no reply, and keeps every mark as it stands."""
+    said = sent.get("last_assistant_message")
+    if isinstance(said, str):
+        return said
+    path = sent.get("transcript_path")
+    if not isinstance(path, str) or not path:
+        return ""
+    try:
+        lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return ""
+    texts: list[str] = []
+    for line in lines:
+        try:
+            item = json.loads(line)
+        except ValueError:
+            continue
+        if not isinstance(item, dict):
+            continue
+        message = item.get("message")
+        content = message.get("content") if isinstance(message, dict) else None
+        if item.get("type") == "user":
+            texts = []
+        elif item.get("type") == "assistant" and isinstance(content, list):
+            texts += [block["text"] for block in content if isinstance(block, dict) and block.get("type") == "text" and isinstance(block.get("text"), str)]
+    return "\n\n".join(texts)
+
+
+@dataclass
+class _Waits:
+    """What a reply's decisions name: the questions, in order, and whether every row and every
+    decision told out named one — a reply that left one unnamed cannot say which marks it answers."""
+
+    named: list[str]
+    whole: bool
+
+
+def _named_under_the_table(reply: str) -> _Waits | None:
+    """The waits the reply's decisions name, from their first line opening with ⚖️ to the reply's
+    end, outside fenced blocks: the first question linked in each row of a table, and the first
+    linked in the decision told out under a ⚖️ heading, from the heading's own line on, the rows
+    between left out — a row's source, a related question and a footnote name none. None where
+    the reply has no such line."""
+    fenced = False
+    started = False
+    telling: str | None = None  # "owed" under a heading of its own, "may" under a table's header
+    waits = _Waits([], True)
+
+    def first(text: str) -> str | None:
+        for target in _REPLY_LINK.findall(text):
+            entry = _ENTRY_TARGET.search(target)
+            if entry and not _EVIDENCE_TARGET.search(target):
+                return entry.group(1)
+        return None
+
+    def name(identity: str) -> None:
+        if identity not in waits.named:
+            waits.named.append(identity)
+
+    for line in reply.splitlines():
+        if _REPLY_FENCE.match(line):
+            fenced = not fenced
+            continue
+        if fenced:
+            continue
+        heading = bool(_DECISIONS_HEADER.match(line))
+        started = started or heading
+        if not started:
+            continue
+        row = line.lstrip().startswith("|")
+        if heading:
+            if telling == "owed":
+                waits.whole = False
+            telling = "may" if row else "owed"
+            if row:
+                continue
+        elif row:
+            if not _TABLE_RULE.match(line):
+                found = first(line)
+                if found:
+                    name(found)
+                else:
+                    waits.whole = False
+            continue
+        if telling and not _FOOTNOTE.match(line) and (found := first(line)):
+            name(found)
+            telling = None
+    if telling == "owed":
+        waits.whole = False
+    return waits if started else None
+
+
+def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
+    """At a turn's end, the reply's decisions kept on the store (q-2cbkvs decisions 3 to 5): each
+    open question linked under them asks the person; each of the session's branch — its position
+    and all under it — that asks and is linked there no more is answered, since the reply shows
+    every mark of the branch. A mark in another running session's work is that session's to put
+    (S9), and is neither written nor taken off. A reply with no heading changes nothing, and one
+    with a row or a told-out decision that names no question takes no mark off: a mark lost costs
+    a wait, a stale one a line. A write another writer refused is tried again on what it wrote."""
+    waits = _named_under_the_table(reply)
+    if waits is None:
+        return
+    for attempt in range(1, MARK_ATTEMPTS + 1):
+        store = read_store(root)
+        index = store.index
+        current = sessions.held(root, tag).current
+        others = [other for other in store.sessions if other.running and other.tag != tag]
+        clauses = [
+            Clause("asks", identity)
+            for identity in waits.named
+            if identity in index and index[identity].open and "asks" not in index[identity].parts
+            and not _whose(store, index[identity], others)
+        ]
+        if current in index and waits.whole:
+            clauses += [
+                Clause("unasks", read.identity)
+                for read in _branch_asking(store, current, others)
+                if read.identity not in waits.named
+            ]
+        if not clauses:
+            return
+        try:
+            declare(root, tag, clauses, now.date(), now=now)
+            return
+        except Refused:
+            if attempt == MARK_ATTEMPTS:
+                raise
 
 
 def session_of(host_name: str, payload: str) -> tuple[Host, str | None, str]:
@@ -2272,7 +2457,7 @@ class Clause:
 _RECORD_ID = re.compile(r"^\d{2}-\d{4}(?:\.\d{4})*")
 EVENTS = (
     "at", "open", "move", "reword", "depend", "undepend", "close", "suspect", "clear", "lean", "assign", "realize",
-    "rung", "ask",
+    "rung", "ask", "unask",
 )
 
 
@@ -2287,6 +2472,8 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
     written = declare(root, said.session, [_clause(said)], today, now=now)
     if said.event == "ask" and not written.entries:
         print(f"{said.question} already asks the person; nothing written")
+    if said.event == "unask" and not written.entries:
+        print(f"{said.question} asks nobody; nothing written")
     for record in written.entries:
         print(f"wrote {record}")
     for identity in written.opened:
@@ -2324,7 +2511,7 @@ def _clause(said: argparse.Namespace) -> Clause:
         return Clause("closes", said.question, other=said.kind, text=said.pointer)
     if said.event in ("lean", "assign", "reword", "realize", "rung"):
         return Clause(f"{said.event}s", said.question, text=said.text)
-    return Clause({"at": "at", "suspect": "suspects", "clear": "clears", "ask": "asks"}[said.event], said.question)
+    return Clause({"at": "at", "suspect": "suspects", "clear": "clears", "ask": "asks", "unask": "unasks"}[said.event], said.question)
 
 
 def _calls() -> argparse.ArgumentParser:
@@ -2361,7 +2548,8 @@ def _calls() -> argparse.ArgumentParser:
     closing.add_argument("pointer", nargs="?", help="what the questions skill's Closing names for the kind")
     of_question("suspect", "mark a question's answer to be re-read")
     of_question("clear", "lift the mark")
-    of_question("ask", "mark an open question as asking the person, shown by every wake until it closes")
+    of_question("ask", "mark an open question as asking the person, shown by every wake until it is answered or closes")
+    of_question("unask", "take the mark off a question the person has answered")
     of_question("lean", "write a question's lean").add_argument("text")
     of_question("assign", "name the record of the work that answers a question").add_argument("text", metavar="path")
     of_question("realize", 'write the answers a question realizes, `A7 "<name>", ...`, or `derived`').add_argument(
@@ -2699,6 +2887,12 @@ class _Draft:
             raise Refused(f"`ask {read.identity}`: {read.identity} is {state}; only an open question asks the person")
         if "asks" not in read.parts:
             self._put(_with(read, asks=f"the person, {self.now:%Y-%m-%d}"))
+
+    def _unasks(self, clause: Clause) -> None:
+        """The mark taken off a question the person has answered; one asking nobody stays as it is."""
+        read = self._existing(clause.question or "")
+        if "asks" in read.parts:
+            self._put(_with(read, asks=None))
 
     def _clears(self, clause: Clause) -> None:
         read = self._existing(clause.question or "")

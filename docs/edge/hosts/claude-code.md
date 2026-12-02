@@ -5,8 +5,8 @@
 - The entry file through `CLAUDE.md`, which loads `AGENTS.md`.
 - The skills through the loader link `.claude/skills` → `../.agents/skills`.
 - The hooks in `.claude/settings.json`, merged from the shelf
-  `.agents/skills/questions/hooks/.claude/settings.json`: `SessionStart` and `UserPromptSubmit`,
-  each launching `.agents/scripts/gw/hook.sh` as `gw-hook claude-code`.
+  `.agents/skills/questions/hooks/.claude/settings.json`: `SessionStart`, `UserPromptSubmit` and
+  `Stop`, each launching `.agents/scripts/gw/hook.sh` as `gw-hook claude-code`.
 - In a tree that lists files closed to agents, and only there: `PreToolUse` from the shelf
   `.agents/skills/harness/hooks/.claude/settings.json`, launching the wrapper as
   `gw-hook claude-code before-tool`, and in `permissions.deny` a `Read(/<path>)` rule for every
@@ -15,7 +15,12 @@
 - The host's row `claude-code` in `HOSTS`, `.agents/scripts/gw/questions.py`: `session_id`, and
   the desktop app's `CLAUDE_CODE_HOST_SESSION_ID`, read first where it is set, since the app gives
   a resumed conversation a new `session_id` and keeps its own id; the terminal keeps the
-  `session_id` on resume, a new one only under `--fork-session`.
+  `session_id` on resume, a new one only under `--fork-session`. `Stop`, its turn's end, is read
+  for `last_assistant_message`, the transcript at `transcript_path` where it is absent; documented:
+  it runs when the main agent has finished responding, not for a subagent, which has
+  `SubagentStop`, nor at the person's interrupt, and plain stdout on exit 0 does not reach the
+  agent ([hooks](https://code.claude.com/docs/en/hooks), read 2026-12-02, the `Stop` section
+  through a summary, not quoted). Not seen in a live session.
 - Its hook cases in `.agents/scripts/gw/test/test_sessions.py`, its merge in
   `.agents/scripts/gw/test/test_harness.py`.
 - A project `settings.json` written mid-session is read without a restart; nothing to approve.

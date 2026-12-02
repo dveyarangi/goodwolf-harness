@@ -2852,3 +2852,61 @@ class AQuestionAskingThePerson(Declared):
 
     def test_with_none_asking_the_wake_has_no_such_heading(self) -> None:
         self.assertNotIn(self.SECTION, self.wake())
+
+    def test_unask_takes_the_mark_off_and_the_wake_shows_it_no_more(self) -> None:
+        self.called("ask", "q-0007")
+
+        said = self.called("unask", "q-0007")
+
+        self.assertIn("wrote", said)
+        self.assertIsNone(self.asks("Who moves a subtree?"))
+        self.assertNotIn(self.SECTION, self.wake())
+
+    def test_unask_on_a_question_asking_nobody_writes_nothing_and_says_so(self) -> None:
+        written = self.snapshot()
+
+        said = self.called("unask", "q-0007")
+
+        self.assertIn("asks nobody", said)
+        self.assertEqual(written, self.snapshot())
+
+    def test_unask_on_a_closed_question_writes_nothing(self) -> None:
+        written = self.snapshot()
+
+        self.called("unask", "q-0005")
+
+        self.assertEqual(written, self.snapshot())
+
+
+class TheBranchAsking(Declared):
+    """The window shows every mark of the branch the session stands on — its question and all
+    under it — which the reply's decisions table shows (q-2cbkvs decision 3)."""
+
+    HEADING = "asking the person on this branch, each a row of the decisions table:"
+
+    def drawn(self) -> str:
+        return self.said("--window", "--session", "s-alpha", "--full")[1]
+
+    def test_a_mark_under_the_position_is_shown(self) -> None:
+        self.called("at", "q-0002")
+        self.called("ask", "q-0004")
+
+        listed = self.section(self.drawn(), self.HEADING)
+
+        self.assertIn("q-0004 Which parts are optional? (2026-09-29)", listed)
+
+    def test_the_position_itself_is_of_its_branch(self) -> None:
+        self.called("ask", "q-0004")
+
+        self.assertIn("q-0004", self.section(self.drawn(), self.HEADING))
+
+    def test_a_mark_in_another_running_sessions_work_is_not(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0002 q-0001\ns-beta running 2026-09-29T11:00Z q-0004\n")
+        self.called("ask", "q-0004")
+
+        self.assertNotIn(self.HEADING, self.drawn())
+
+    def test_a_mark_outside_the_branch_is_not(self) -> None:
+        self.called("ask", "q-0007")
+
+        self.assertNotIn(self.HEADING, self.drawn())

@@ -1583,3 +1583,238 @@ class TakingOver(Rendered):
 
         self.assertEqual(0, status, said)
         self.assertEqual("s-alpha ended 2026-09-29T11:30Z q-0004 taken q-0004 by s-beta", self.line("s-alpha"))
+
+
+class TheMarksAtATurnsEnd(Hooked):
+    """At a turn's end the store's hook reads the finished reply: a question linked under its ⚖️
+    table is marked as asking the person, and one of the session's branch that carries a mark and
+    is no longer linked there is answered, its mark taken off (q-2cbkvs decisions 3 to 5). It
+    returns nothing to the agent and guards no form."""
+
+    TABLE = "| ⚖️ Decisions |\n|---|\n"
+
+    def ended(self, reply: str | None, **sent: object) -> tuple[int, str]:
+        payload = {"session_id": "s-alpha", "hook_event_name": "Stop", "stop_hook_active": False, **sent}
+        if reply is not None:
+            payload["last_assistant_message"] = reply
+        return self.hook("claude-code", payload)
+
+    def store(self, *argv: str) -> None:
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(0, questions.main([*argv, "--session", "s-alpha"], root=self.root, today=TODAY, now=NOW))
+
+    def asks(self, identity: str) -> bool:
+        return "asks" in questions.read_store(self.root).index[identity].parts
+
+    def link(self, identity: str) -> str:
+        entry = next(read for read in questions.read_store(self.root).index.values() if read.identity == identity)
+        return f"[{identity}](docs/questions/{Path(entry.record).name})"
+
+    def test_a_question_linked_under_the_table_is_marked_and_nothing_is_said(self) -> None:
+        status, said = self.ended(f"Done.\n\n{self.TABLE}| Close {self.link('q-0007')}: yes or no. |\n")
+
+        self.assertEqual((0, ""), (status, said.strip()))
+        self.assertTrue(self.asks("q-0007"))
+
+    def test_a_marked_question_of_the_branch_gone_from_the_table_is_answered(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n")
+
+        self.assertFalse(self.asks("q-0004"))
+        self.assertTrue(self.asks("q-0007"))
+
+    def test_the_branch_reaches_every_question_under_the_position(self) -> None:
+        self.store("at", "q-0002")
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n")
+
+        self.assertFalse(self.asks("q-0004"))
+
+    def test_a_mark_outside_the_branch_stays(self) -> None:
+        self.store("ask", "q-0007")
+
+        self.ended(f"{self.TABLE}| Something else, of {self.link('q-0003')}. |\n")
+
+        self.assertTrue(self.asks("q-0007"))
+
+    def test_a_reply_with_no_table_takes_no_mark_off(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"A reply to another session, naming {self.link('q-0007')} and nothing waiting.")
+
+        self.assertTrue(self.asks("q-0004"))
+        self.assertFalse(self.asks("q-0007"))
+
+    def test_a_link_above_the_table_marks_nothing(self) -> None:
+        self.ended(f"As {self.link('q-0007')} says.\n\n{self.TABLE}| Take up {self.link('q-0003')}. |\n")
+
+        self.assertFalse(self.asks("q-0007"))
+        self.assertTrue(self.asks("q-0003"))
+
+    def test_a_decision_told_out_under_its_own_heading_keeps_its_mark(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0003')}. |\n\n### ⚖️ Which parts are optional\n\n"
+                   f"Of {self.link('q-0004')}, found beside {self.link('q-0007')}: the options.\n")
+
+        self.assertTrue(self.asks("q-0004"))
+        self.assertTrue(self.asks("q-0003"))
+        self.assertFalse(self.asks("q-0007"), "a related question in the told-out decision names no wait")
+
+    def test_the_told_out_decision_may_stand_alone_its_link_on_its_heading(self) -> None:
+        self.ended(f"Done.\n\n### ⚖️ Close {self.link('q-0007')}?\n\nThe options, as {self.link('q-0003')} found.\n")
+
+        self.assertTrue(self.asks("q-0007"))
+        self.assertFalse(self.asks("q-0003"))
+
+    def test_only_a_rows_first_question_link_names_its_wait(self) -> None:
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}, raised in {self.link('q-0003')} |\n")
+
+        self.assertTrue(self.asks("q-0007"))
+        self.assertFalse(self.asks("q-0003"))
+
+    def test_a_footnote_under_the_table_names_no_wait(self) -> None:
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n\n[^1]: The case, {self.link('q-0003')}.\n")
+
+        self.assertTrue(self.asks("q-0007"))
+        self.assertFalse(self.asks("q-0003"))
+
+    def test_a_closed_question_under_the_table_is_left_and_the_rest_written(self) -> None:
+        status, said = self.ended(f"{self.TABLE}| {self.link('q-0005')} |\n| {self.link('q-0007')} |\n")
+
+        self.assertEqual((0, ""), (status, said.strip()))
+        self.assertTrue(self.asks("q-0007"))
+        self.assertFalse(self.asks("q-0005"))
+
+    def test_the_heading_may_be_a_heading_line_with_the_rows_and_the_next_under_it(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"## ⚖️ Decisions\n\n| {self.link('q-0003')} |\n|---|\n\n### ⚖️ Next\n\nOf {self.link('q-0004')}: the options.\n")
+
+        self.assertTrue(self.asks("q-0004"))
+        self.assertTrue(self.asks("q-0003"))
+
+    def test_a_mark_in_another_running_sessions_work_stays(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0002 q-0001\ns-beta running 2026-09-29T11:00Z q-0004\n")
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n")
+
+        self.assertTrue(self.asks("q-0004"))
+
+    def test_a_link_to_a_questions_evidence_marks_nothing(self) -> None:
+        self.ended(f"{self.TABLE}| Its case: [q-0007](docs/questions/evidence/q-0007.md) |\n")
+
+        self.assertFalse(self.asks("q-0007"))
+
+    def test_a_heading_inside_a_fenced_block_is_none(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"An example:\n\n```\n{self.TABLE}| {self.link('q-0007')} |\n```\n")
+
+        self.assertTrue(self.asks("q-0004"))
+        self.assertFalse(self.asks("q-0007"))
+
+    def test_the_transcript_is_read_after_the_last_message_whatever_its_form(self) -> None:
+        lines = [
+            {"type": "assistant", "message": {"role": "assistant", "content": [
+                {"type": "text", "text": f"{self.TABLE}| {self.link('q-0007')} |\n"}]}},
+            {"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "next"}]}},
+            {"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": f"{self.TABLE}| {self.link('q-0003')} |\n"}]}},
+        ]
+        self.write("transcript.jsonl", "".join(json.dumps(line) + "\n" for line in lines))
+
+        self.ended(None, transcript_path=str(self.root / "transcript.jsonl"))
+
+        self.assertFalse(self.asks("q-0007"))
+        self.assertTrue(self.asks("q-0003"))
+
+    def test_an_unregistered_session_writes_nothing(self) -> None:
+        written = self.snapshot()
+
+        status, said = self.hook("claude-code", {"session_id": "s-nobody", "hook_event_name": "Stop",
+                                                 "last_assistant_message": f"{self.TABLE}| {self.link('q-0007')} |\n"})
+
+        self.assertEqual((0, ""), (status, said.strip()))
+        self.assertEqual(written, self.snapshot())
+
+    def test_the_next_told_out_under_the_heading_after_the_rows_keeps_its_mark(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"## ⚖️ Decisions\n\n| Take up {self.link('q-0003')} |\n|---|\n\n"
+                   f"Next, {self.link('q-0004')}: found beside {self.link('q-0007')}, the options.\n")
+
+        self.assertTrue(self.asks("q-0004"))
+        self.assertTrue(self.asks("q-0003"))
+        self.assertFalse(self.asks("q-0007"))
+
+    def test_the_next_told_out_under_the_tables_header_keeps_its_mark(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0003')} |\n\nNext, {self.link('q-0004')}: the options.\n")
+
+        self.assertTrue(self.asks("q-0004"))
+
+    def test_a_row_naming_no_question_takes_no_mark_off(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0003')} |\n| Six questions found answered |\n")
+
+        self.assertTrue(self.asks("q-0004"))
+        self.assertTrue(self.asks("q-0003"))
+
+    def test_a_told_out_decision_naming_no_question_takes_no_mark_off(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0003')} |\n\n### ⚖️ Whether to close six\n\nThe options.\n")
+
+        self.assertTrue(self.asks("q-0004"))
+
+    def test_a_question_in_another_running_sessions_work_is_not_marked(self) -> None:
+        self.ended(f"{self.TABLE}| {self.link('q-0010')} |\n")
+
+        self.assertFalse(self.asks("q-0010"))
+
+    def test_a_bold_header_and_a_quoted_heading_open_the_decisions(self) -> None:
+        self.ended(f"| **⚖️ Decisions** |\n|---|\n| {self.link('q-0007')} |\n")
+        self.ended(f"> ⚖️ Next: {self.link('q-0003')}\n")
+
+        self.assertTrue(self.asks("q-0007"))
+        self.assertTrue(self.asks("q-0003"))
+
+    def test_a_write_refused_every_time_never_fails_the_host(self) -> None:
+        with mock.patch("questions.declare", side_effect=questions.Refused("changed since read")) as declared:
+            status, _ = self.ended(f"{self.TABLE}| {self.link('q-0007')} |\n")
+
+        self.assertEqual(0, status)
+        self.assertEqual(questions.MARK_ATTEMPTS, declared.call_count)
+        self.assertFalse(self.asks("q-0007"))
+
+    def test_a_bare_id_is_no_link(self) -> None:
+        self.ended(f"{self.TABLE}| q-0007, unlinked. |\n")
+
+        self.assertFalse(self.asks("q-0007"))
+
+    def test_without_the_reply_in_the_payload_the_transcript_is_read(self) -> None:
+        lines = [
+            {"type": "user", "message": {"role": "user", "content": "go"}},
+            {"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "Earlier."}]}},
+            {"type": "assistant", "message": {"role": "assistant", "content": [
+                {"type": "text", "text": f"{self.TABLE}| {self.link('q-0007')} |\n"}]}},
+        ]
+        self.write("transcript.jsonl", "".join(json.dumps(line) + "\n" for line in lines))
+
+        status, said = self.ended(None, transcript_path=str(self.root / "transcript.jsonl"))
+
+        self.assertEqual((0, ""), (status, said.strip()))
+        self.assertTrue(self.asks("q-0007"))
+
+    def test_an_unreadable_transcript_never_fails_the_host(self) -> None:
+        self.store("ask", "q-0004")
+
+        status, _ = self.ended(None, transcript_path=str(self.root / "nowhere.jsonl"))
+
+        self.assertEqual(0, status)
+        self.assertTrue(self.asks("q-0004"))

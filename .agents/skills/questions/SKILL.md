@@ -38,7 +38,8 @@ after a call says what it takes.
 | `close q-N <kind> '<pointer>'` | the closure, below |
 | `suspect q-N` · `clear q-N` | the suspect flag |
 | `lean q-N '<line>'` | the lean |
-| `ask q-N` | the open question asks the person: every wake shows it until it closes |
+| `ask q-N` | the open question asks the person: every wake shows it until it is answered or closes |
+| `unask q-N` | the person has answered: the mark comes off, called as the decision is recorded on the question |
 | `assign q-N <path>` | the owner, the record of the work that answers the question |
 | `realize q-N '<link>'` | the trace link, `A7 "<name>", …` or `derived`, replacing the one it carried |
 

@@ -55,7 +55,17 @@ nothing; a question worked for days strikes too, so the count ranks time spent a
 mechanism's registration with it; the rule stays the floor every host reads. Claude Code
 and Codex take context at session start and before every message; Cursor's hooks put none in front
 of its agent, so the agent draws the wake and the window by the rule, and the hooks only register
-the session and mark it seen. A window stays in the conversation once drawn, so the next is drawn
+the session and mark it seen. At a turn's end, where the host has a hook there — Claude Code's
+`Stop` — the store reads the finished reply and keeps the marks of its decisions. From the first line
+opening with ⚖️ on, a wait is named by the first question linked to its entry in a table's row, and
+in the decision told out under a ⚖️ heading, the rows between left out; each such open question asks the person, and
+each of the session's branch, its position and all under it, that asks and is named there no more
+is answered, save one in another running session's work, which is that session's to put and is
+never written. A reply with no such heading changes nothing, nor takes a mark off where a row or a
+told-out decision names no question, since a mark lost costs a wait and a stale one a line; the
+last wait's mark comes off by `unask` as its decision is recorded, or by the question's close.
+Nothing is said back. The window lists the branch's marks, the rows the reply shows.
+A window stays in the conversation once drawn, so the next is drawn
 only when an entry, the session's position or unit, or the unit another running session holds
 moved, and again at a start or after a compaction. It is kept under a host's cap on what a hook
 puts in front of the agent, past which the host shows the beginning alone.
@@ -102,13 +112,14 @@ roles, is an open question of the store.
 | re-parenting, merging or pruning by hand | `.agents/skills/questions/SKILL.md` | |
 | drawing the window | `.agents/scripts/gw/questions.py` | |
 | delivering a session's window through a host's hook | `.agents/scripts/gw/questions.py` | |
+| keeping the marks of a reply's decisions at a turn's end | `.agents/scripts/gw/questions.py` | |
 | writing entries and the position from a call | `.agents/scripts/gw/questions.py` | |
 | writing a question's argument, the body after its parts, by hand | `.agents/skills/questions/QUESTION-FORMAT.md` | |
 | landing a decision an align makes, and holding one with nowhere to land yet | `.agents/skills/align/SKILL.md` | |
 | checking the store | `.agents/scripts/gw/questions.py` | |
 | finding, at a maintenance, an open question a decision in force answers or makes moot, and putting it to the person or marking it as asking them | `.agents/skills/maintain/SKILL.md` | |
 | reading the store at a session's wake: the most struck, what asks the person, the deferred, the straw dogs due | `.agents/scripts/gw/questions.py` | |
-| marking an open question as asking the person, shown by every wake until it closes, closed on the person's word | `.agents/skills/questions/SKILL.md` | |
+| marking an open question as asking the person, shown by every wake until it is answered or closes, closed on the person's word | `.agents/skills/questions/SKILL.md` | |
 | <straw-dog question="q-huss2x">reading the path ahead at the wake and on request: the roadmap's rows, the work in hand, what was touched lately with no ticket, the candidates with their reasons and the running sessions beside each, the roots</straw-dog> | `.agents/scripts/gw/questions.py` | |
 | writing the session's leans | `.agents/skills/conclude/SKILL.md` | |
 | leaving a finished subtree out of the window, where it stands | `.agents/scripts/gw/questions.py` | |
@@ -175,7 +186,7 @@ roles, is an open question of the store.
 - **The window** — *what exists* — read by the agent before every message, from the host's hook or the rule.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names
   the straw dogs due, whose text `/maintain` rewrites, and every open question asking the person, which
-  `/recall` puts to them as a decision until it closes *(the user, 2026-10-25 and 2026-10-26)*.
+  `/recall` puts to them as a decision until it is answered or closes *(the user, 2026-10-25 and 2026-10-26)*.
 - **The fingerprint of each session's last window**, outside the tree — *what exists* — read by the script alone,
   to tell whether anything moved; a start or a compaction clears it.
 - **The hook wiring** — *what must always hold* — read by the installer, which merges each shelf

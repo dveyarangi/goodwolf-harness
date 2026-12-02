@@ -36,11 +36,11 @@ class AMigratedTree(RepositoryCase):
 
     def plant(self, root) -> None:
         self.put(root, f"{STORE}/q-0001-which-store.md", entry("q-0001", "Which store?", {"record of": "what it intends to become", "state": "open"},
-                                                              "See [the closed one](done/q-0002-gone.md) and q-0001.0002.\n"))
+                                                              "## Where it stands\n\nSee [the closed one](done/q-0002-gone.md) and q-0001.0002.\n"))
         self.put(root, f"{STORE}/q-0001.0001-child-one.md", entry("q-0001.0001", "Child one?", {"record of": "what it intends to become", "part of": "q-0001", "state": "open"}))
         self.put(root, f"{STORE}/q-0001.0002-child-two.md", entry("q-0001.0002", "Child two?", {"record of": "what it intends to become", "part of": "q-0001", "depends on": "q-0001.0001", "state": "open"}))
         self.put(root, f"{STORE}/done/q-0002-gone.md", entry("q-0002", "Gone?", {"record of": "what happened", "state": "closed:moot", "answer": "overtaken"},
-                                                            "Was under [the root](../q-0001-which-store.md#decisions).\n"))
+                                                            "## Where it stands\n\nWas under [the root](../q-0001-which-store.md#decisions).\n"))
         self.put(root, "docs/tickets/01-0001-carry.md", "# Carry\n\n- **Answers:** [q-0001.0001](../questions/q-0001.0001-child-one.md#where-it-stands)\n")
         self.put(root, "docs/notes.md", "Read `docs/questions/q-0001.0002-child-two.md` and q-0001.0001.\n\n```\nq-0001 as a sample\n```\n")
         self.put(
@@ -213,7 +213,7 @@ class NamedByWords(RepositoryCase):
     def setUp(self) -> None:
         super().setUp()
         put = lambda name, text: AMigratedTree.put(self, self.root, name, text)
-        put(f"{STORE}/q-7f3k2a.md", entry("q-7f3k2a", "Which store holds them?", {"record of": "what it intends to become", "state": "open"}, "See [the child](q-m4x2pq.md#decisions).\n"))
+        put(f"{STORE}/q-7f3k2a.md", entry("q-7f3k2a", "Which store holds them?", {"record of": "what it intends to become", "state": "open"}, "## Where it stands\n\nSee [the child](q-m4x2pq.md#decisions).\n"))
         put(f"{STORE}/q-m4x2pq.md", entry("q-m4x2pq", "What an entry holds?", {"record of": "what it intends to become", "part of": "q-7f3k2a", "state": "open"}))
         put(f"{STORE}/q-c3vn5h-named-already.md", entry("q-c3vn5h", "Named already?", {"record of": "what it intends to become", "state": "open"}))
         put("docs/tickets/01-0001-carry.md", "# Carry\n\n- **Answers:** [q-7f3k2a](../questions/q-7f3k2a.md)\n")
