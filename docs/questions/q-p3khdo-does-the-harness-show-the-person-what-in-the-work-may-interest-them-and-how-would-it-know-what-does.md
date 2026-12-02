@@ -4,6 +4,7 @@
 - **part of** q-xtv3eb
 - **state** open
 - **rung** development: the whole product
+- **asks** the person, 2026-12-02
 - **opened** 2026-11-26T22:07:54Z
 - **struck** 0, last 2026-11-26T22:07Z
 

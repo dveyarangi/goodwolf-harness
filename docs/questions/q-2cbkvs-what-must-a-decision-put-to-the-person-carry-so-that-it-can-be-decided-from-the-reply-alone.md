@@ -22,18 +22,27 @@ Agreed: of the decisions waiting, the next is told out in full — what was foun
 each costs or changes, the recommendation — and the others stand as short rows, each saying itself
 what it is about, where it comes from and whose it is (decision 1; the person, 2026-12-02).
 
-Proposed by the person, the Голос session agreeing, not decided: the decision told out is taken out
-of the ⚖️ table and told under it, so that it is not said twice, once in the body and again as a
-row; several related decisions, each short to explain, are told out the same way together.
+The decision told out is taken out of the ⚖️ table and told under it, once; several related ones,
+each short to explain and each answerable on its own, at most three, are told out there together; a
+table left empty is not drawn (decision 2; the person, 2026-12-02).
 
-Open: whether the form holds in every kind of conversation, and when it is broken; what a row must
-carry to survive being carried; whether a landed text is shown again or only pointed to, which the
-entry file now asks the former of; which rule carries all this — the reply's form (the ⚖️ table and
-the landed header in the entry file, the questions mechanism's Q2), the Голос session's, or
-`/align`, the Практика session's, which would then run at more moments. Not yet weighed: the store's
-session's rows in portions, and DriftSense's L6, a question after the reasoning that raised it.
+Proposed by the person, not decided: the table shows only the waits of the question the session
+stands on; moving to another, the waits are written into the one left and loaded from the one
+reached; perhaps a parent's open children serve as its decisions, and moving between parent and
+child behaves otherwise. Whatever bounds the list, nothing may be lost. The tree already holds part
+of it: the entry file's straw dog bound to q-g2zdu7 — a wait is carried while the session stands on
+its question and leaves the table once it moves to another subtree, provided it is written where its
+question keeps it; and the store's `ask`, which every wake shows until the question closes, yet
+only three questions carried it on 2026-12-02 while more waited.
 
-Next: the person decides whether the decision told out stands under the ⚖️ table, taken out of it.
+Open: whether the form holds in every kind of conversation, and when it is broken — the Голос
+session's view, that the block stands wherever something waits and every wait is told out when the
+person asks to be brought up to date; what a row must carry to survive being carried; whether a
+landed text is shown again or only pointed to, which the entry file now asks the former of; which
+rule carries all this — the reply's form, the Голос session's, or `/align`, the Практика session's.
+Not yet weighed: the store's session's rows in portions, and DriftSense's L6.
+
+Next: the person decides how the list of waits is chosen and kept from loss.
 
 ## Decisions
 
@@ -42,5 +51,10 @@ Next: the person decides whether the decision told out stands under the ⚖️ t
    "первый вариант - следующее - полностью, остальные коротко и понятно" *(the person, 2026-12-02,
    to the Голос session)*. Not: every decision told out in each reply, a wall of text where one is
    decided; nor the next alone with the rest left to their records, which hides what waits.
+
+2. The decision told out stands under the ⚖️ table, taken out of it; related ones, each answerable
+   on its own, at most three, are told out together: the person's "общая форма раскрытого решения
+   под таблицей кажется верной" *(the person, 2026-12-02, to the Голос session)*. Not: a row kept in
+   the table and the decision told above in the body, which said it twice.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
