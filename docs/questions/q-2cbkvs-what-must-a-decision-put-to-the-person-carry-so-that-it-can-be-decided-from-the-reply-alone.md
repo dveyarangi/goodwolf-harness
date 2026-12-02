@@ -41,13 +41,27 @@ landed text is shown again or only pointed to, which the entry file now asks the
 rule carries all this — the reply's form, the Голос session's, or `/align`, the Практика session's.
 Not yet weighed: the store's session's rows in portions, and DriftSense's L6.
 
+The mark is kept by a turn-end hook: it reads the finished reply, marks each question named under
+⚖️ that carries no mark, and takes the mark off once the person has answered; it returns no reply
+and guards no form, unlike the turn-end guard the person refused on 2026-10-26 in q-6b6232; a
+question named under ⚖️ is named by its link (decision 4; the person, 2026-12-02). Built on hosts
+with a turn-end hook, Claude Code first, with the owner of the harness's hooks; the store has no
+call yet that takes a mark off.
+
+Open: whether the form holds in every kind of conversation, and when it is broken — the Голос
+session's view, that the block stands wherever something waits and every wait is told out when the
+person asks to be brought up to date; what a row must carry to survive being carried; whether a
+landed text is shown again or only pointed to, which the entry file now asks the former of; which
+rule carries all this — the reply's form, the Голос session's, or `/align`, the Практика session's.
+Not yet weighed: the store's session's rows in portions, and DriftSense's L6.
+
 Open, asked by the person: how agents do not forget to mark a wait as it arises. Proposed by the
 Голос session: a turn-end hook that marks each question named under ⚖️. It stands on the table being
 written at all, which on Claude Code holds — the person refused a turn-end guard of the reply's form
 on that ground, 2026-10-26, in q-6b6232 — while what the table holds failed in five register entries
 from 2026-10-20 to 2026-12-02 (evidence: *How well the table holds*).
 
-Next: the person decides what holds the mark from being forgotten.
+Next: the rule's text for decisions 1 to 4, drafted through `/skill-up`, is shown to the person; the hook is built with the owner of the hooks.
 
 ## Decisions
 
@@ -68,5 +82,10 @@ Next: the person decides what holds the mark from being forgotten.
    2026-12-02, to the Голос session)*. Not: the agent writing waits into the question it leaves
    and reading them from the one it reaches, which is the memory that failed four times; nor a
    parent's open children as its decisions, 226 rows at the root.
+
+4. A turn-end hook keeps the mark: it marks each question named under ⚖️ and takes the mark off once
+   answered, returning no reply: the person's "я согласен с хуком в общем" *(the person, 2026-12-02,
+   to the Голос session)*. Not: a check at push alone, which misses a wait shown and not written;
+   nor the agent's memory, which failed four times.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
