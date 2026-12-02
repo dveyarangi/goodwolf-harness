@@ -367,6 +367,10 @@ person's words where they said it, with where it stands.
   [the recipients' lessons](../../research/recipient-lessons-2026-11-24.md), lesson 23. Not yet
   landed: put to the person as a fourth goal. The product side: G3 beside it, A16's footing, and
   pain 3's right point kept as autonomy grows.
+  Landed the same day, on the person's word to the product session's draft: pain 3's right point
+  lists where the person stands, G4 the way to see those points —
+  [q-xtv3eb](../q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
+  decision 1.
 
 **How a complaint is read** *(the user, 2026-11-16)*: "непонятно было бы лучше без харнесс )) я
 считаю что нет, он держит линию хотябы. оптимальность это не только про вес. и не всякая жалоба

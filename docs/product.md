@@ -42,9 +42,21 @@ reaching the agent before every message.
    - **Too much: micromanagement.** The person re-explains, re-checks, approves each step, and
      babysits work the agent could carry.
 
-   The right point puts the person at the decisions that bear load and where models are known to
-   be weak, and nowhere else. There the person can think freely, jumping from topic to topic,
-   and lose nothing.
+   The right point puts the person where the work needs them or where they choose to be, and
+   nowhere else *(the user, 2026-12-02)*:
+
+   - where models are known to be weak;
+   - at the decisions that bear load — to understand them, steer them, and explain what matters;
+   - where they want to learn: the work that grows what they can take on;
+   - where a mistake cannot be undone — a secret, a destruction, what leaves the project;
+   - where what the project is for, and what comes next, is decided;
+   - where the agent persuades — a contradiction no one named, a claim on thin footing, a
+     paraphrase taken for fact;
+   - where the way of working itself changes;
+   - where the agent's picture of the project breaks, the unexpected;
+   - at the seams between sessions and between areas.
+
+   There the person can think freely, jumping from topic to topic, and lose nothing.
 4. **I don't know what works and what doesn't.** Not in my own project — a check I trust may run
    nothing, a rule may never reach its moment, the next step may be written nowhere — and not in
    what I am offered, which I cannot try without letting it in. A comparison of lists stands in
@@ -62,6 +74,11 @@ None may be lost as a goal, though nothing guarantees any of them today.
 - **G3 The agent is the interface.** A person steers the project, its settings included, through
   the agent and never needs to open a file; a hand edit is allowed, rare, and treated as drift
   *(the user, 2026-10-23)*.
+- **G4 Those points stay visible as the agent's autonomy grows.** The agent's understanding moves
+  through intermediate artifacts the person can read — how it moved, version by version, and what
+  moved it each time; what is held, on whose input, and what is still in doubt — so the person can
+  stand at each of those points without re-reading the work *(the user, 2026-12-02: "we should
+  still be sitting at failure points and seams")*.
 
 ## Causes
 
