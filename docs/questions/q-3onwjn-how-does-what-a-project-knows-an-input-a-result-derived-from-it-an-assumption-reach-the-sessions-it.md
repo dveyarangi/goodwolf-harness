@@ -4,7 +4,7 @@
 - **part of** q-m6unv4
 - **state** open
 - **rung** development: the whole product, self-improvement: the method
-- **lean** 2026-12-02, the user, relayed by a recipient's session and not read at its source: one record kind for an input, a derived result and an assumption - a knowledge unit - with who stands behind it and how far it is trusted, glanced at by every session; proposed, nothing decided
+- **lean** 2026-12-02, the user: Да, с пробы - a trial by hand in the recipient's pilot first, core building nothing before it reports; the proposal itself relayed by that tree's session: one record kind for an input, a derived result and an assumption, with who stands behind it and how far it is trusted, glanced at by every session
 - **opened** 2026-12-02T00:18:43Z
 - **struck** 0, last 2026-12-02T00:18Z
 
@@ -19,7 +19,8 @@ otherwise a day later, and what the project already had went unreferenced
 The question store keeps questions and their decisions; one home per fact is a rule for the
 tree's documents; neither gives a session a glance at what is known, from whom, and how firmly.
 
-Agreed: nothing.
+Agreed: it starts with a trial by hand in the recipient's pilot, and core builds nothing before
+the trial reports *(the user, 2026-12-02, decision 1)*.
 
 Proposed only, by the person as relayed from that tree on 2026-12-02: one record kind for an
 input, a derived result and an assumption alike — a fact, a memo, a knowledge unit — with what the
@@ -35,10 +36,22 @@ Proposed by the session that sent it: a sibling record kind on the machinery of
 before any push to the sessions concerned; a unit pointing at where its fact is argued; a trial by
 hand in that pilot before anything is built.
 
-Open, for its align: whether core takes it at all — the gate's customer is one recipient's
-research work, and this tree holds no such inputs of its own; whether it is core's memory or a
-part of a method installed on core; what a unit is beside a question's evidence and a document's
-fact, so that no fact gains a second home; what every session pays for the glance.
+Open, for the align that follows the trial: whether core takes it at all — the gate's customer is
+one recipient's research work, and this tree holds no such inputs of its own; whether it is core's
+memory or a part of a method installed on core; what a unit is beside a question's evidence and a
+document's fact, so that no fact gains a second home; what every session pays for the glance.
 
-Next: an align with the person, opening on the necessity gate. Waiting on the person: when it is
-taken up, and whether a trial by hand in the recipient's pilot runs first.
+Next: the pilot's session runs the trial by hand on the bases it named and reports to core, the
+project's own facts left out: which parts a unit came to hold and which stayed empty; which of the
+failures above a glance at the units would have caught, and which not; what keeping them cost;
+what did not fit one record kind; where a unit doubled a fact that already has a home. Then the
+align with the person, opening on the necessity gate. Nothing waits on the person until the
+report.
+
+## Decisions
+
+1. **It starts with a trial by hand in the recipient's pilot; core builds nothing before the
+   trial reports** *(the user, 2026-12-02: «Да, с пробы», of the two put to them — the trial
+   first, or an align first on whether core takes it at all)*. Not: the align first — put with
+   it as the keeper's reason, the pilot holds the inputs and the failures a unit is measured
+   against, and this tree holds neither.
