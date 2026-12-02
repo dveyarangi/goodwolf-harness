@@ -5,6 +5,7 @@
 - **state** open
 - **rung** development: the whole product, self-improvement: the method
 - **lean** 2026-12-02, the user: Да, с пробы - a trial by hand in the recipient's pilot first. Its first pass reported the same day: a glance at eight units caught 3 of 20 failures fully, 10 partly, 7 not; who stands behind an input held, a unit as a file of its own did not - it doubled its home and went stale the first day. Put to the person: a second trial of the narrower shape, core taking it now, or the work left to the project
+- **asks** the person, 2026-12-02
 - **opened** 2026-12-02T00:18:43Z
 - **struck** 0, last 2026-12-02T00:18Z
 

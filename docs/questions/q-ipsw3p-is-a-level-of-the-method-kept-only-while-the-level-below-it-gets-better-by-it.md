@@ -4,6 +4,7 @@
 - **part of** q-tt733j
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-02
 - **opened** 2026-12-02T00:58:14Z
 - **struck** 0, last 2026-12-02T00:58Z
 
