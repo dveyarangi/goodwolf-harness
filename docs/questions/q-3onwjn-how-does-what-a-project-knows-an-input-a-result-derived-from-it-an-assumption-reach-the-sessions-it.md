@@ -48,8 +48,11 @@ its existence, which says how a fact of that kind is gathered from what exists; 
 to tell what deserves such a form.
 
 Open: the reverse direction — how a fact marked at its home is found in time, the person's
-question; whether core takes it at all — the gate's customer is one recipient's research work, and
-this tree holds no such inputs of its own; whether it is core's memory or a part of a method
+question; whether core takes it at all — the gate's first customer is one recipient's research work, and
+the person has since named a case of this tree's own, a working decision made in one session
+that bears on another's (evidence: *The person, through the voice's session, 2026-12-02: a case
+of core's own*); what triggers the notice that a decision bears on another session, and how it
+reaches that session without waking it for nothing; whether it is core's memory or a part of a method
 installed on core; what triggers the writing, since the trial's misses were mostly of what nobody
 wrote; what every session pays for the glance.
 

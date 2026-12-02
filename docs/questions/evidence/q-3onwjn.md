@@ -86,3 +86,29 @@ The keeper's answer the same day, its own reading and not decided:
   cross a seam — between sessions, between the client and the project, from an input to what is
   derived from it — and are relied on at the far side; it is the entry file's load-bearing test
   read for a fact, and the person's own anchor, a level kept only if the level below gets better.
+
+## The person, through the voice's session, 2026-12-02: a case of core's own
+
+Said to the voice's session and sent to the keeper quoted whole:
+
+> заметь кстати что происходит - мы создаем решения - факты вида единиц знания, над которыми
+> работает чейчас хранитель. это знание уже вероятно релевантно для сессии Пути - ведь по сути
+> предлагаемыер решения это твой способ меня направлять на путь . Пути сейчас ничего писать не
+> надо, хранителю стоит об этом рассказать, что создание факта и его раутинг в сессии имеют
+> прикладное значение - хотя и неясно как это делать - как затриггерить обнаружение что рабочее
+> решение влияет еще на кого-то и как его правильно распространить, не будя агентов зря.
+
+The case they point at: the decisions of that day on
+[q-2cbkvs](../q-2cbkvs-what-must-a-decision-put-to-the-person-carry-so-that-it-can-be-decided-from-the-reply-alone.md),
+on how a waiting decision is told and marked — made in one session's zone and bearing on the
+path's. As that session told it, open there: what keeps a wait's mark from being forgotten, for
+which it recommended a hook at a turn's end that reads the reply; such a hook would also be one
+place where a decision is seen as it arises.
+
+The keeper's reading, not decided. This is a case in this tree, which the gate lacked: a working
+decision is a fact that crosses a seam between sessions. What this tree does for it today is by
+hand and by rule — a session judges whom its work touches and writes to that session, at once or
+held. Two things the person names as unsolved are the trial's own: what triggers the notice that
+a decision bears on another, and how it reaches that session without waking it for nothing — the
+second being a glance a session reads on its own next turn, of what it rests on that moved, in
+place of a message.
