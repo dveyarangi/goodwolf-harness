@@ -61,6 +61,11 @@ written at all, which on Claude Code holds — the person refused a turn-end gua
 on that ground, 2026-10-26, in q-6b6232 — while what the table holds failed in five register entries
 from 2026-10-20 to 2026-12-02 (evidence: *How well the table holds*).
 
+The entry file's ⚖️ passage still says otherwise: the next step stands among the table's rows, and
+its straw dog bound to q-g2zdu7 carries waits by the agent's memory; both are rewritten, and the
+straw dog rebound here, when the rule's text lands, which the Хранитель session lands in the entry
+file.
+
 Next: the rule's text for decisions 1 to 4, drafted through `/skill-up`, is shown to the person; the hook is built with the owner of the hooks.
 
 ## Decisions
@@ -80,7 +85,9 @@ Next: the rule's text for decisions 1 to 4, drafted through `/skill-up`, is show
    branch the session stands on, read by the script; a child counts only when it asks the person
    itself: the person's "да, помечаем решение как возникло - хороший способ" *(the person,
    2026-12-02, to the Голос session)*. Not: the agent writing waits into the question it leaves
-   and reading them from the one it reaches, which is the memory that failed four times; nor a
+   and reading them from the one it reaches — the carry agreed on 2026-10-22 in q-g2zdu7 and
+   standing in the entry file as a straw dog bound there, shown to the person as the rule in force —
+   which is the memory that failed four times; nor a
    parent's open children as its decisions, 226 rows at the root.
 
 4. A turn-end hook keeps the mark: it marks each question named under ⚖️ and takes the mark off once
