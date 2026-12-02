@@ -4,7 +4,7 @@
 - **part of** q-m6unv4
 - **state** open
 - **rung** development: the whole product, self-improvement: the method
-- **lean** 2026-12-02, the user: Да, с пробы - a trial by hand in the recipient's pilot first, core building nothing before it reports; the proposal itself relayed by that tree's session: one record kind for an input, a derived result and an assumption, with who stands behind it and how far it is trusted, glanced at by every session
+- **lean** 2026-12-02, the user: Да, с пробы - a trial by hand in the recipient's pilot first. Its first pass reported the same day: a glance at eight units caught 3 of 20 failures fully, 10 partly, 7 not; who stands behind an input held, a unit as a file of its own did not - it doubled its home and went stale the first day. Put to the person: a second trial of the narrower shape, core taking it now, or the work left to the project
 - **opened** 2026-12-02T00:18:43Z
 - **struck** 0, last 2026-12-02T00:18Z
 
@@ -20,33 +20,38 @@ The question store keeps questions and their decisions; one home per fact is a r
 tree's documents; neither gives a session a glance at what is known, from whom, and how firmly.
 
 Agreed: it starts with a trial by hand in the recipient's pilot, and core builds nothing before
-the trial reports *(the user, 2026-12-02, decision 1)*.
+the trial reports *(the user, 2026-12-02, decision 1)*. The first pass ran and reported the same
+day (evidence: *The first trial's report, 2026-12-02*).
 
-Proposed only, by the person as relayed from that tree on 2026-12-02: one record kind for an
-input, a derived result and an assumption alike — a fact, a memo, a knowledge unit — with what the
-thing is, who stands behind it and how far it is trusted, its evidence and history, and where it
-stands, what is known told from what is assumed; its meta gathered mechanically so a session can
-glance at it; a change to it reaching the sessions it concerns. Of trust: a derived result is as
-firm as the weakest input it is sensitive to and firmer where independent sources agree; an origin
-unknown is kept apart from an assumption taken knowingly; an unclear source is asked about or
-marked unknown.
+What it showed. Eight units, written from sources by a helper and judged by one that did not build
+them against twenty failures from the pilot's traces: a glance at them would have caught three
+fully, ten partly and seven not at all. Held: who stands behind an input and how far it is
+trusted — a weak base and a reversal of who stands behind an input were caught. Not held: a unit
+as a file of its own — every unit restated its fact's home, four facts came to stand in a unit
+alone, three units were wrong on the day they were written, and a link nobody keeps goes stale as
+prose does. Most of what was missed nobody had written at all: an assumption or a derived figure
+made mid-work, a rule, a fact arriving outside the sessions. Eight units cost one helper some 200k
+tokens.
 
-Proposed by the session that sent it: a sibling record kind on the machinery of
-[q-dmvmf2](q-dmvmf2-how-are-the-open-questions-of-this-tree-kept-so-that-none-is-lost.md)'s store, parts by script and body by hand; a glance at a session's start
-before any push to the sessions concerned; a unit pointing at where its fact is argued; a trial by
-hand in that pilot before anything is built.
+Proposed only. By the person, as relayed from that tree on 2026-12-02: one record kind for an
+input, a derived result and an assumption alike, with what the thing is, who stands behind it and
+how far it is trusted, its evidence and history, and where it stands; its meta gathered
+mechanically for a glance; a change to it reaching the sessions it concerns; a derived result as
+firm as the weakest input it is sensitive to, an origin unknown kept apart from an assumption
+taken knowingly. By the pilot's session after the trial: no second file — the parts carried on the
+fact's own home and the glance collected from homes; one line written when a session introduces
+an assumption or a derived figure; who stands behind a value told from who stands behind its
+meaning, and the channel it came by; a glance ordered by weakness and weight, with what a fact
+rests on, pending asks and known absences.
 
-Open, for the align that follows the trial: whether core takes it at all — the gate's customer is
-one recipient's research work, and this tree holds no such inputs of its own; whether it is core's
-memory or a part of a method installed on core; what a unit is beside a question's evidence and a
-document's fact, so that no fact gains a second home; what every session pays for the glance.
+Open: whether core takes it at all — the gate's customer is one recipient's research work, and
+this tree holds no such inputs of its own; whether it is core's memory or a part of a method
+installed on core; what triggers the writing, since the trial's misses were mostly of what nobody
+wrote; what every session pays for the glance.
 
-Next: the pilot's session runs the trial by hand on the bases it named and reports to core, the
-project's own facts left out: which parts a unit came to hold and which stayed empty; which of the
-failures above a glance at the units would have caught, and which not; what keeping them cost;
-what did not fit one record kind; where a unit doubled a fact that already has a home. Then the
-align with the person, opening on the necessity gate. Nothing waits on the person until the
-report.
+Next: the align with the person, opened on 2026-12-02 on the necessity gate with three ways — a
+second trial in the pilot of the narrower shape, core taking it now, or the work left to the
+project. Waiting on the person: which.
 
 ## Decisions
 
@@ -55,3 +60,5 @@ report.
    first, or an align first on whether core takes it at all)*. Not: the align first — put with
    it as the keeper's reason, the pilot holds the inputs and the failures a unit is measured
    against, and this tree holds neither.
+
+Evidence: [q-3onwjn](evidence/q-3onwjn.md)
