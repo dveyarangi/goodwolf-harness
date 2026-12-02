@@ -68,3 +68,8 @@ The person, to the Голос session: «и нам нужно правило к�
 поставили, надо убедиться что ничего не теряется. а так да, общая форма раскрытого решения под
 таблицей кажется верной». On that day `- **asks**` stood on three entries of the store, and q-fjlob4
 held 225 open questions under it.
+
+## The person's answer on choosing the list — 2026-12-02
+
+The person, to the Голос session: «да, помечаем решение как возникло - хороший способ, но остается
+вопрос как его агенты будут не забывать?»
