@@ -6,7 +6,6 @@
 - **realizes** A8 "No question left to sink"
 - **rung** development: a feature, self-improvement: a rule
 - **lean** 2026-11-25: seeing an unreached question is the pathfinder's, handed to Путь; /maintain keeps only the one a decision already answers
-- **asks** the person, 2026-11-25
 - **opened** 2026-10-10T23:45:15Z
 - **struck** 1, last 2026-11-25T07:08Z
 
