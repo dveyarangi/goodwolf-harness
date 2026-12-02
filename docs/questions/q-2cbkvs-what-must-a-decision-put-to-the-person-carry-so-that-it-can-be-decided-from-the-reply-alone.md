@@ -5,7 +5,7 @@
 - **state** open
 - **rung** self-improvement: the method
 - **opened** 2026-11-26T23:36:41Z
-- **struck** 0, last 2026-11-26T23:36Z
+- **struck** 1, last 2026-12-02T00:39Z
 
 ## Where it stands
 
@@ -18,22 +18,29 @@ reply to reply*); in a recipient, where the rule was kept and was itself the fau
 shown again whole, its authority tag included, and the nine decisions left as bare rows (evidence:
 *A landed decision shown twice and nine bare rows, in a recipient*).
 
-Agreed: nothing.
+Agreed: of the decisions waiting, the next is told out in full — what was found, the options, what
+each costs or changes, the recommendation — and the others stand as short rows, each saying itself
+what it is about, where it comes from and whose it is (decision 1; the person, 2026-12-02).
 
-Proposed, not decided: by the store's session, a row says the thing decided, a row a thing, and more
-than fit are brought in portions; by DriftSense's local L6, a question comes after the reasoning that
-raised it, and each option says what it costs or changes beyond its label; by the recipient's
-person, a landing is confirmed by a reference to the changed lines, and the next decision in line is
-told out in full, even again.
+Proposed by the person, the Голос session agreeing, not decided: the decision told out is taken out
+of the ⚖️ table and told under it, so that it is not said twice, once in the body and again as a
+row; several related decisions, each short to explain, are told out the same way together.
 
-Open: what a row must carry to survive being carried — what it is about, where it lives, whose it
-is; whether a landed text is shown again or only pointed to, which the entry file now asks the
-former of; whether core takes these proposals, and which carries them — the reply's form (the ⚖️
-table and the landed header in the entry file, the questions mechanism's Q2) or `/align`, which
-would then run at more moments; the reply's form is the Голос session's, `/align` the Практика
-session's.
+Open: whether the form holds in every kind of conversation, and when it is broken; what a row must
+carry to survive being carried; whether a landed text is shown again or only pointed to, which the
+entry file now asks the former of; which rule carries all this — the reply's form (the ⚖️ table and
+the landed header in the entry file, the questions mechanism's Q2), the Голос session's, or
+`/align`, the Практика session's, which would then run at more moments. Not yet weighed: the store's
+session's rows in portions, and DriftSense's L6, a question after the reasoning that raised it.
 
-Next: the wording, drafted through `/skill-up`, is put to the person after the decision before them
-on where the plan of learning comes from.
+Next: the person decides whether the decision told out stands under the ⚖️ table, taken out of it.
+
+## Decisions
+
+1. Of the decisions waiting, the next is told out in full, and the others stand as short rows that
+   say themselves what they are about, where they come from and whose they are: the person's
+   "первый вариант - следующее - полностью, остальные коротко и понятно" *(the person, 2026-12-02,
+   to the Голос session)*. Not: every decision told out in each reply, a wall of text where one is
+   decided; nor the next alone with the rest left to their records, which hides what waits.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)

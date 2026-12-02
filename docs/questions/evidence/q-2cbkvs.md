@@ -47,3 +47,13 @@ expanding (even if again) on the next decision in line." Where it goes, in their
 to repeat the pattern of align skill, and should be probably its modification, however, this means
 align should appear at additional moments. Unless it is also ok to hold it in meta or speech rules,
 not sure." The keeper registered no failure: the rule was kept, and the fault is the rule's own.
+
+## The person's answer to the first decision, and two more of theirs — 2026-12-02
+
+The person, to the Голос session: «первый вариант - следующее - полностью, остальные коротко и
+понятно. однако надо подумать так же когда мы хотим нарушать эту форму - или же она работает с
+разными видами разговора? и заметь что сейчас произошло - ты описал решение и затем в decisions
+появился его пересказ. не знаю насколько это правильно, и вопрос что было бы елси бы было несколько
+решений после основного - может правильнее было бы так - раскрытое решение уходит под блок решений
+сегодняшний, из которого оно вынимается. если есть несколько связанных и короткообьяснимых решений
+- они все раскрываются таким же образом. что думаешь?»
