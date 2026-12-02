@@ -69,6 +69,10 @@ becomes known, and where the record of the burned stands, no value in it; where 
 shown and what a session pays for it; how it is muted and where that word is kept; whether the
 scan is one step with the scanner asked of `/devops`
 ([q-e5rt7f](q-e5rt7f-does-devops-put-a-secrets-scanner-on-a-projects-commits-and-its-pipeline-and-run-it-once-over-its.md)).
+The plan rewrites three sentences of the harness skill, bound here as straw dogs until then: that
+a project lists the files that hold secrets, which decision 7 narrows to those not burned; and
+twice that no file is read to decide whether it belongs on the list, which decision 6's scan
+meets.
 A recipient's own record of its burned secrets answers three of these from a week's use
 (evidence: *What a recipient's record of burned secrets shows, 2026-12-02*).
 Not seen for Claude Code, and owned by no narrower question now that

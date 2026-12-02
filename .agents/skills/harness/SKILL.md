@@ -83,16 +83,17 @@ the same table.
 
 ## Files closed to agents
 
-A project that still keeps secrets in files lists them in `local.closed.txt`, beside the entry
-file: one file a line, its path from the tree's root. Where the list stands, a host that can
+<straw-dog question="q-v6bnoz">A project that still keeps secrets in files lists them in
+`local.closed.txt`, beside the entry file: one file a line, its path from the tree's root.</straw-dog>
+Where the list stands, a host that can
 refuses an agent's call that names a listed file, and the agent reads the host's own words or
 the reason, by the way of access and the host; a tree with no list pays nothing.
 
 Asked to close a file, add its line and run the update at the ref the tree announces,
 `harness.py . --update --at <ref>`: the list refuses nothing until an update has wired it, and a
 session's start says so while it has not. Then show the person the report's note of what the
-refusal does not hold. Never read a file to decide whether it belongs on the list: the person
-says it does.
+refusal does not hold. <straw-dog question="q-v6bnoz">Never read a file to decide whether it
+belongs on the list: the person says it does.</straw-dog>
 
 Asked to open one, the person removes its line and, in the host's settings, the rule the report
 names: an update takes no rule out.
@@ -198,7 +199,7 @@ every next one.
 Take from the person what the install needs, as `What the person hears` says: each ladder's dial,
 their way of working with git, the files that still hold secrets, and the links the platform
 refused, run by them. A file they name is a line of `local.closed.txt`, as *Files closed to
-agents* says; never open one to see.
+agents* says; <straw-dog question="q-v6bnoz">never open one to see</straw-dog>.
 
 With the answers, write `local.rules.md` beside the entry file, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
 project's facts, its dials, its way of working with git, and its verification set — its typechecker,
