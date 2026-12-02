@@ -70,9 +70,13 @@ The rule's text and the hook are agreed (decision 5; the person, 2026-12-02): th
 ⚖️ paragraph rewritten to decisions 1 to 4, its straw dog bound here; the hook, with a store call
 that takes a mark off, built by the Хранилище session, whose script the store is.
 
-Next: the Хранитель session lands the paragraph and the Хранилище session builds the hook; still
-open, and nothing waits on the person: whether a landed text is shown again or only pointed to,
-which rule carries `/align`'s part, and the kinds of conversation the form breaks for.
+Landed: the paragraph in the entry file, v144, cd3201d2; the hook and the store's `unask`, f3f86f35.
+The hook marks the first question link of each row and of the told-out decision, takes the mark off a
+branch's question named there no more, and changes nothing when a reply has no ⚖️ heading; the last
+answered wait's mark is taken off by the session as it records the decision.
+
+Next: nothing waits on the person; still open: whether a landed text is shown again or only pointed
+to, which rule carries `/align`'s part, and the kinds of conversation the form breaks for.
 
 ## Decisions
 
