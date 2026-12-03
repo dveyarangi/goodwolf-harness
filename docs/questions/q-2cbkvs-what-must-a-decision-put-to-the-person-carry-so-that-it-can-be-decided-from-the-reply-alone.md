@@ -9,74 +9,30 @@
 
 ## Where it stands
 
-A decision put to the person must be decidable from the reply alone. Four times it was not: in
-core, five rows a kind over 47 questions; in DriftSense, options whose difference the reply did not
-state (evidence: *As it stood before the form*); in core again, rows carried through some ten
-replies as one-line labels, until the person could no longer say what each was about, in what
-context and whose, and one of them told one side of a thing with two (evidence: *Rows carried from
-reply to reply*); in a recipient, where the rule was kept and was itself the fault — the landed text
-shown again whole, its authority tag included, and the nine decisions left as bare rows (evidence:
-*A landed decision shown twice and nine bare rows, in a recipient*).
+A decision put to the person must be decidable from the reply alone. Four times it was not: rows a
+kind over 47 questions; options whose difference went unsaid, in DriftSense; rows carried through
+some ten replies until the person could not say what each was about; a landed text shown twice and
+nine decisions as bare rows, in a recipient (evidence: *As it stood before the form*, *Rows carried
+from reply to reply*, *A landed decision shown twice and nine bare rows, in a recipient*).
 
-Agreed: of the decisions waiting, the next is told out in full — what was found, the options, what
-each costs or changes, the recommendation — and the others stand as short rows, each saying itself
-what it is about, where it comes from and whose it is (decision 1; the person, 2026-12-02).
+Agreed and landed (decisions 1 to 5; the person, 2026-12-02): what waits closes the reply under ⚖️;
+the next is told out once under the heading — what was found, each option with its cost, the
+recommendation — related ones, each answerable on its own, at most three, together; the rest stand
+above it as rows that say what each is about, where it comes from and whose it is; a table left
+empty is not drawn. The waits are the `ask` marks of the session's branch, which the window lists;
+a wait is marked as it arises. The entry file says so since v144 (cd3201d2), retiring the carry by
+memory agreed in q-g2zdu7. A turn-end hook (f3f86f35) marks the first question link of each row and
+of the told-out decision, takes the mark off a branch's question named there no more, and changes
+nothing when a reply has no ⚖️ heading; the session takes the last answered wait's mark off with
+`unask` as it records the decision.
 
-The decision told out is taken out of the ⚖️ table and told under it, once; several related ones,
-each short to explain and each answerable on its own, at most three, are told out there together; a
-table left empty is not drawn (decision 2; the person, 2026-12-02).
+Open: whether a landed text is shown again or only pointed to, which the entry file asks the former
+of; which rule carries `/align`'s part; whether the form holds in every kind of conversation — the
+Голос session's view, that the block stands wherever something waits and every wait is told out
+when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
+L6.
 
-A wait is marked on its question as it arises, with the store's `ask`; the table shows the marked
-questions of the branch the session stands on, the question and all under it, narrowing as it steps
-to a child and widening as it steps to a parent; the list is read by the script, not from the
-agent's memory, and every wake shows each mark until its question closes. A parent's open children
-are not its decisions; a child is one only when it asks the person itself (decision 3; the person,
-2026-12-02). The window does not yet show the branch's marks: that is the store's script, the
-Хранилище session's.
-
-Open: whether the form holds in every kind of conversation, and when it is broken — the Голос
-session's view, that the block stands wherever something waits and every wait is told out when the
-person asks to be brought up to date; what a row must carry to survive being carried; whether a
-landed text is shown again or only pointed to, which the entry file now asks the former of; which
-rule carries all this — the reply's form, the Голос session's, or `/align`, the Практика session's.
-Not yet weighed: the store's session's rows in portions, and DriftSense's L6.
-
-The mark is kept by a turn-end hook: it reads the finished reply, marks each question named under
-⚖️ that carries no mark, and takes the mark off once the person has answered; it returns no reply
-and guards no form, unlike the turn-end guard the person refused on 2026-10-26 in q-6b6232; a
-question named under ⚖️ is named by its link (decision 4; the person, 2026-12-02). Built on hosts
-with a turn-end hook, Claude Code first, with the owner of the harness's hooks; the store has no
-call yet that takes a mark off.
-
-Open: whether the form holds in every kind of conversation, and when it is broken — the Голос
-session's view, that the block stands wherever something waits and every wait is told out when the
-person asks to be brought up to date; what a row must carry to survive being carried; whether a
-landed text is shown again or only pointed to, which the entry file now asks the former of; which
-rule carries all this — the reply's form, the Голос session's, or `/align`, the Практика session's.
-Not yet weighed: the store's session's rows in portions, and DriftSense's L6.
-
-Open, asked by the person: how agents do not forget to mark a wait as it arises. Proposed by the
-Голос session: a turn-end hook that marks each question named under ⚖️. It stands on the table being
-written at all, which on Claude Code holds — the person refused a turn-end guard of the reply's form
-on that ground, 2026-10-26, in q-6b6232 — while what the table holds failed in five register entries
-from 2026-10-20 to 2026-12-02 (evidence: *How well the table holds*).
-
-The entry file's ⚖️ passage still says otherwise: the next step stands among the table's rows, and
-its straw dog bound to q-g2zdu7 carries waits by the agent's memory; both are rewritten, and the
-straw dog rebound here, when the rule's text lands, which the Хранитель session lands in the entry
-file.
-
-The rule's text and the hook are agreed (decision 5; the person, 2026-12-02): the entry file's
-⚖️ paragraph rewritten to decisions 1 to 4, its straw dog bound here; the hook, with a store call
-that takes a mark off, built by the Хранилище session, whose script the store is.
-
-Landed: the paragraph in the entry file, v144, cd3201d2; the hook and the store's `unask`, f3f86f35.
-The hook marks the first question link of each row and of the told-out decision, takes the mark off a
-branch's question named there no more, and changes nothing when a reply has no ⚖️ heading; the last
-answered wait's mark is taken off by the session as it records the decision.
-
-Next: nothing waits on the person; still open: whether a landed text is shown again or only pointed
-to, which rule carries `/align`'s part, and the kinds of conversation the form breaks for.
+Next: nothing waits on the person.
 
 ## Decisions
 

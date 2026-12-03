@@ -25,8 +25,8 @@ is Partial.
   question keeps it *(the user, 2026-10-22, v104)* — a straw dog bound here. Superseded by
   [q-2cbkvs](q-2cbkvs-what-must-a-decision-put-to-the-person-carry-so-that-it-can-be-decided-from-the-reply-alone.md)
   decision 3 *(the person, 2026-12-02)*: a wait is marked on its question as it arises and the table
-  is read from the marks of the session's branch; the straw dog is rebound to that question when its
-  rule's text lands.
+  is read from the marks of the session's branch; the entry file's passage was rewritten and its
+  straw dog bound to that question in v144.
 - A decision on another running session's question or unit is that session's to put to the person,
   and enters no table of this session's replies *(the user, 2026-10-25, v129, in S9)*.
 
