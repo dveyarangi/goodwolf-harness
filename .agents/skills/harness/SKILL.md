@@ -140,10 +140,11 @@ Every refusal writes nothing and names its step.
   run reads.
 - **A ref whose harness skill carries no such line**: not the harness, in the same sense as an
   entry file with no announce line. Check the ref, or the repository.
-- **The list of closed files under two names with other lines**, `local.secrets.txt` and the name
-  it had, `local.closed.txt`: which lines stand is the person's to say. They move the lines to
-  keep into `local.secrets.txt` and delete the other; then run it again. A list under the former
-  name alone is no refusal: the update renames the file and says so, to be committed.
+- <straw-dog question="q-j2ryiq">**The list of closed files under two names with other lines**,
+  `local.secrets.txt` and the name it had, `local.closed.txt`: which lines stand is the person's
+  to say. They move the lines to keep into `local.secrets.txt` and delete the other; then run it
+  again. A list under the former name alone is no refusal: the update renames the file and says
+  so, to be committed.</straw-dog>
 - **A file already under the list's name at an install**, `local.secrets.txt`: core would read it
   as its list of paths, and it may be a file of secret values. Never open it to see. The person
   says which it is: anything else is renamed; the list itself is moved out, and put back after

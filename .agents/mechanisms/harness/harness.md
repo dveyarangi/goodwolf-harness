@@ -67,10 +67,11 @@ likewise a path the new ref adds where the project already holds a file of its o
 and passes one already holding what ships; it never
 touches a file under the core directory the manifest does not name, and reports it as the
 recipient's own; it refuses an entry file still carrying a retired `<project-local>` block, whose
-content is the project's. A list of closed files standing under the list's former name,
-`local.closed.txt`, is carried to its present one: copied before the run writes and the former name
-removed after, so a host's call meets the list under whichever name its script reads; a tree that
-holds other lines under each name is refused, at an install as at an update. An install refuses,
+content is the project's. <straw-dog question="q-j2ryiq">A list of closed files standing under the
+list's former name, `local.closed.txt`, is carried to its present one: copied before the run
+writes and the former name removed after, so a host's call meets the list under whichever name
+its script reads; a tree that holds other lines under each name is refused, at an install as at
+an update.</straw-dog> An install refuses,
 unread, a tree that already holds a file under the list's name: it may hold secret values and no
 paths, and its lines would be printed and written into the host's settings.
 
@@ -199,7 +200,7 @@ its own.
 | merging core's hook wiring into each host's file | `.agents/scripts/gw/harness.py` | |
 | wiring a host's call before a tool, and its own rule for every listed file, where the tree lists files closed to agents | `.agents/scripts/gw/harness.py` | |
 | answering a host's call before a tool: refusing one that names a listed file, with the reason | `.agents/scripts/gw/before_tool.py` | |
-| telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule; and that a list stands under the list's former name, which no call reads | `.agents/scripts/gw/before_tool.py` | |
+| telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule<straw-dog question="q-j2ryiq">; and that a list stands under the list's former name, which no call reads</straw-dog> | `.agents/scripts/gw/before_tool.py` | |
 | recording, per clone, the interpreter the hooks run under | `.agents/scripts/gw/harness.py` | |
 | writing the clone's `pre-push` inside the project, or giving the line beside another's hook | `.agents/scripts/gw/harness.py` | |
 | checking a push in a copy of what it sends, and refusing it on a finding | `.agents/scripts/gw/harness.py` | |

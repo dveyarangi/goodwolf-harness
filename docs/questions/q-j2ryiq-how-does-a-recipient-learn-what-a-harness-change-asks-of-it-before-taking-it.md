@@ -41,7 +41,8 @@ decision 5). A note is text read; a script run once at an update is in no slice,
 (evidence: *As it stood before the form — 2026-11-28*) until the carry of the closed files' list
 to its new name
 ([01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](../tickets/done/01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md)),
-which every run now looks for and nothing retires: its code is bound here by a `TODO`.
+which every run now looks for and nothing retires: its code is bound here by a `TODO`, and its
+account in the harness mechanism's doc and the harness skill as straw dogs.
 
 Open: the slices' own questions, the first of them decision-bearing.
 
