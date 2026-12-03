@@ -93,8 +93,9 @@ only when the branch is merged.</straw-dog>
 
 **Three levels**, each usable without the next: the store, where the agent judges and nobody watches
 it; a judge outside the generator, which catches the agent's own descents; the hook, after which
-nothing is left to remember. The window's half of the hook lands with the store; the write after
-the turn waits on the judge. Whether a question is load-bearing, or hides parts, is the judge's to
+nothing is left to remember. The window's half of the hook lands with the store; so does the mark
+of a reply's decisions, written after the turn with no judge, since it reads what the reply names
+and judges nothing; placing the turn after it waits on the judge. Whether a question is load-bearing, or hides parts, is the judge's to
 judge, since the agent fails at both; without a judge the instruction stands where the agent reads
 it, and the agent tries.
 
@@ -143,7 +144,7 @@ roles, is an open question of the store.
 | the shelf of a fresh store's roots | `.agents/skills/questions/STORE-ARRIVAL.md` |
 | its rules file | `.agents/mechanisms/questions/questions.rules.md` |
 | the store's script | `.agents/scripts/gw/questions.py` |
-| its tests | `.agents/scripts/gw/test/test_questions.py` |
+| its tests | `.agents/scripts/gw/test/test_questions.py`; the marks hook's, `TheMarksAtATurnsEnd` in `.agents/scripts/gw/test/test_sessions.py` |
 | the one-time migration | `.agents/scripts/gw/migrate_ids.py` |
 | its tests | `.agents/scripts/gw/test/test_migrate_ids.py` |
 | the shelf of Claude Code's hook wiring | `.agents/skills/questions/hooks/.claude/settings.json` |

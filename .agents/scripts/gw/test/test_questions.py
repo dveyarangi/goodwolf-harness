@@ -2882,7 +2882,7 @@ class TheBranchAsking(Declared):
     """The window shows every mark of the branch the session stands on — its question and all
     under it — which the reply's decisions table shows (q-2cbkvs decision 3)."""
 
-    HEADING = "asking the person on this branch, each a row of the decisions table:"
+    HEADING = "asking the person on this branch, each a wait the reply's decisions name:"
 
     def drawn(self) -> str:
         return self.said("--window", "--session", "s-alpha", "--full")[1]

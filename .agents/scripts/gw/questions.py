@@ -1484,7 +1484,7 @@ def _drawn(store: Store, held: sessions.Session) -> str:
     )
 
 
-BRANCH_ASKING = "asking the person on this branch, each a row of the decisions table:"
+BRANCH_ASKING = "asking the person on this branch, each a wait the reply's decisions name:"
 
 
 def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -> list[Entry]:
