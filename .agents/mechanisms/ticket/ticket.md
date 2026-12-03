@@ -59,6 +59,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | check-only, and nothing retires this | the user, 2026-09-08 |
 | the shelf's *Out of scope* — a criterion the person sets aside leaves the list for it, with who, when and what it leaves unconfirmed | the user, 2026-11-16 |
 | the shelf's *Depends on* — only what the work will use and does not exist yet, named as the thing it brings | the user, 2026-11-16 |
+| the skill's impact of a split and a promoted question's argument go to the question's evidence | q-rslc3e decision 1, the user, 2026-11-25; carried into the skill 2026-12-02 |
 
 ## Moments
 
