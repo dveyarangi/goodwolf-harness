@@ -3,12 +3,12 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0016](../tickets/01-0016-each-skill-owns-its-own-responsibility.md)
+- **owner** [01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md)
 - **realizes** A26 "Each skill owns only its own"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-25: q-l36vii closed — debugging owns what shows the machinery, a pair of rules swapped by the debug setting; the rest of the reply form is the voice's, bound to q-53jkvy
 - **opened** 2026-10-03T11:36:22Z
-- **struck** 3, last 2026-11-16T14:47Z
+- **struck** 4, last 2026-12-03T23:59Z
 
 ## Where it stands
 
@@ -44,9 +44,9 @@ who owns the straw dogs
 ([q-ktwi2e](q-ktwi2e-which-mechanism-is-responsible-for-the-straw-dogs.md)).
 
 Next: 01-0016 is Planned behind
-[01-0014](../tickets/01-0014-scope-reads-the-same-everywhere.md),
-[01-0011.0100](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) and
-[01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md); each
+[01-0014 scope-reads-the-same-everywhere](../tickets/01-0014-scope-reads-the-same-everywhere.md),
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) and
+[01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md); each
 skill's owner is the person's to decide, above both dials.
 
 ## Decisions
