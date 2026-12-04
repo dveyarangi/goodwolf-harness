@@ -29,5 +29,10 @@ Agreed *(the person, 2026-12-04, «б, б, б — согласен со всем
    Prefixes outside L8's closed list are mapped to its steps, the table shown to the person before
    anything is drawn.
 
-Open: which repositories DriftSense's `agents` writes to, asked of its keeper; where the charts live
-and who redraws them; from which day, and with what smoothing.
+DriftSense's `agents` writes to three product repositories, `admin`, `static_frontend_farmer` and
+`wrf_coordinator`, none with an install of its own; `frost_map` is a tree of its own, and
+`forecast_collector` is frost_map's *(its keeper, the 🐺 Harness session, 2026-12-04, asked on the
+person's word; forecast_collector frost_map's by the person, 2026-11-27)*.
+
+Open: whether frost_map, named on 2026-10-11, takes a column; where the charts live and who
+redraws them; from which day, and with what smoothing.
