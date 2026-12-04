@@ -9,7 +9,7 @@
 - **lean** the user, 2026-10-23: Where it stands accepted; 01-0060 minted as its end-state, 01-0060.0010 the first slice, what the path shows at every recall; the weighing and the picture wait on the cap and the cadence being watched
 - **asks** the person, 2026-12-02
 - **opened** 2026-10-19T23:37:39Z
-- **struck** 5, last 2026-12-02T11:05Z
+- **struck** 6, last 2026-12-04T00:11Z
 
 ## Where it stands
 
