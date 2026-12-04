@@ -15,6 +15,14 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v150 — 2026-12-04
+
+**The rows are the ⚖️ table itself** — v149's rows, read as a table of their own, were drawn above
+the ⚖️ heading, where the turn-end hook does not read: it starts at the first line opening with
+⚖️ (`questions.py`, `_named_under_the_table`). The rows now stand in the `| ⚖️ Decisions |` table
+that opens the frame, above the decision told out. The same quote and decision as v149; the
+voice's session's correction, sent after v149 had landed.
+
 ## v149 — 2026-12-04
 
 **A row under ⚖️ is one plain line** — in *A paragraph shows what it stands on*, a row of the
