@@ -42,8 +42,8 @@ Mechanism: pathfinder
 
 `docs/roadmap.md`. A row is one place in the order: `order`, an integer from 1 with no gaps; `what`, a product answer's reference and name
 as the product document writes them, such as `A3 A position kept through compaction and resume`,
-or a pain's, such as `pain 2 The agent is suboptimal`, where no one answer relieves it, narrowed by
-the cause the person meant where they meant part of it, such as `pain 2 The agent is suboptimal,
+or a pain's, such as `pain 2 The agent is costly or slow`, where no one answer relieves it, narrowed by
+the cause the person meant where they meant part of it, such as `pain 2 The agent is costly or slow,
 through C8 The process weighs the same for small and large work` — a hole behind a front-page promise enters by the answer it rests on; `decided`, who and when, and a link
 to the decision that holds the person's words.
 <straw-dog question="q-ojs4jd">What removes a row: not yet.</straw-dog>

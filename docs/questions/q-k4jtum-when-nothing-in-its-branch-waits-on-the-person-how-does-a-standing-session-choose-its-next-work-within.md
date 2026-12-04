@@ -16,7 +16,7 @@ session that day: «если нет решений, наверное надо с
 необязательно одна задача, но желательна та, которой эта сессия может продвинуть роадмап?»
 
 What stands: the path recommends one candidate for the whole project and the person orders the work
-in the roadmap, whose one row on 2026-12-02 is pain 2, the agent is suboptimal, the spend of tokens; the standing sessions'
+in the roadmap, whose one row on 2026-12-02 is pain 2, the agent is costly or slow, the spend of tokens; the standing sessions'
 zones are the local rules' L13. Nothing weighs candidates within one zone.
 
 Open: whether the path shows a candidate per zone, and how a zone's candidates are weighed against
