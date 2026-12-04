@@ -6,9 +6,8 @@
 - **owner** [01-0016.0030](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md)
 - **rung** self-improvement: the method
 - **lean** the user, 2026-10-25: the voice is L9 of the local file, its name and the language of the message, installed in the entry file and under every skill's What the person hears (01-0016.0030, v113); the bench recognised Lem in none of ten replies; whether Lem stays, the person decides by talking with the voice
-- **asks** the person, 2026-12-02
 - **opened** 2026-10-24T10:09:08Z
-- **struck** 3, last 2026-11-25T00:13Z
+- **struck** 4, last 2026-12-02T10:59Z
 
 ## Where it stands
 
@@ -37,24 +36,24 @@ no reply of the October speech bench read in Lem's voice, though L9 stood in eve
 In progress, installed the rule in both places and cleared core of any voice. Its bench criterion is
 not met: Lem was recognised in none of ten replies.
 
-**In doubt.** Decision 11 (the user, 2026-11-25) sends the reply's form out of the entry file to a
-mechanism's rules file of its own, the voice's name staying L9's. It was put to the person without
-[q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)
-decisions 5 and 7, accepted 2026-10-26, which install each part of a reply by the mechanism whose
-occasion it shows and give the common frame to the meta-principles. *A paragraph shows what it
-stands on* in the entry file is wrapped as a straw dog here meanwhile.
+- The reply's form is distributed: each part is installed by the mechanism whose occasion it shows
+  — the 🪢 table by the session mechanism, what shows the machinery by debugging, the question and
+  the ⚖️ decisions by the questions mechanism, the delivery step by the ticket's, the proposed-text
+  frames by the mechanism that keeps rules, the common frame by the meta-principles — as
+  [q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)
+  decisions 5 and 7 settled; decision 11, which sent the form to a mechanism of its own, is
+  withdrawn (the person, 2026-12-04, decision 12). *A paragraph shows what it stands on* stays a
+  straw dog here until its parts move.
 
-**Open.** Whether Lem stays: the person judges by talking with the voice. Where *A reply speaks the
-method* lives is
-[q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md)'s.
-Whether a tree whose local rules give no voice is told so, a recipient's finding of 2026-11-21: the
+**Open.** Whether Lem stays: the person judges by talking with the voice. Whether a tree whose local rules give no voice is told so, a recipient's finding of 2026-11-21: the
 keeper's clause for it was withdrawn after the person asked "а зачем это чинить? кто-то сломался из
 за нехватки голоса?", and nothing is decided; the finding stands as a note, taken up when a reply
 goes wrong for want of a voice (evidence: *A recipient's finding, 2026-11-21: a tree is not told it
 has no voice*).
 
-**Next:** the person decides whether decision 11 or q-nlec4j's 5 and 7 stands; the ticket's bench
-and its `/verify` wait on the person's judgement of the voice.
+**Next:** the parts still hand-written in the entry file move to their mechanisms' rules under the
+tickets that carry them; the ticket's bench and its `/verify` wait on the person's judgement of the
+voice.
 
 ## Decisions
 
@@ -132,5 +131,12 @@ and its `/verify` wait on the person's judgement of the voice.
     the method* and the order of the tables, is the meta-principles', 7 rehoming that 4. The role had read neither,
     told the person that the form had no home, and "начинай" answered that. Found by the pass with no person.
     Which stands is the person's; lines of this question that hold the frame's home open wait on it.)*
+    *(Withdrawn by decision 12.)*
+
+12. The distribution of q-nlec4j decisions 5 and 7 stands, and decision 11 is withdrawn: the
+    person's "хорошо", 2026-12-04, to the parts of a reply shown a row each with the mechanism each
+    goes to, and to that recommendation *(the person, 2026-12-04, to the Голос session)*. Not: a
+    mechanism of the voice's own, which overturns 5 and 7, adds a mechanism and a skill, and gives a
+    project the form only whole.
 
 Evidence: [q-53jkvy](evidence/q-53jkvy.md)
