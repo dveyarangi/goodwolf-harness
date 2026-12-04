@@ -1,19 +1,19 @@
 ---
 name: align
-description: Grilling session that challenges current plan against the existing domain model, sharpens terminology, and updates documentation as decisions crystallise. Use to stress-test a plan against their project's language and documented decisions.
+description: Use whenever the work needs the person's decision — opening the delivery ring, a load-bearing shape aligned on its question before it is ticketed, governing docs that contradict at planning, a decision verification or maintenance surfaces — and to stress-test a plan against the project's language and documented decisions.
 ---
 
 <straw-dog question="q-vui7jm">Mechanism: not yet</straw-dog>
 
 <what-to-do>
 
-Begin every alignment with a **necessity gate**: name the present customer, the observable problem, and why existing behaviour cannot satisfy it. An accepted requirement or ADR passes by citation. Weak evidence means narrow, postpone, or eliminate — settle that before exploring design. The gate fires late too: a mechanism whose name will not settle is evidence it should not exist. [/impact](../impact/SKILL.md) traces consequences once the need holds.
+Once the work is said, pass a **necessity gate** before exploring design: name the present customer, the observable problem, and why existing behaviour cannot satisfy it. An accepted requirement or ADR passes by citation. Weak evidence means narrow, postpone, or eliminate. The gate fires late too: a mechanism whose name will not settle is evidence it should not exist. [/impact](../impact/SKILL.md) traces consequences once the need holds.
 
-Problem before machinery: open with the concrete failures and my own earlier words, read back from the records, the question and every open question under it first, before any design question. A new term is a decision, not a convenience; when I do not follow, go more concrete.
+Problem before machinery: read back the concrete failures and my own earlier words from the records, the question and every open question under it first, before any design question. A new term is a decision, not a convenience; when I do not follow, go more concrete.
 
-Interview me relentlessly about every aspect of current work until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer. If there are alternatives, show pros/cons/tradeoffs between them.
+Interview me relentlessly until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one, each question with your recommended answer.
 
-Ask the questions one at a time, waiting for feedback on each question before continuing. Asking multiple questions at once is bewildering. Do not use platform (Cursor/Claude Code) question format, output plain md.
+Ask the questions one at a time, waiting for my answer before continuing. Do not use the platform's question format; output plain md.
 
 If a *fact* can be found by exploring the doc corpus or codebase, look it up rather than asking me. The *decisions*, though, are mine - put each one to me and wait for my answer.
 
@@ -34,35 +34,7 @@ Do not enact the plan before I confirm we have reached a shared understanding: t
 <straw-dog question="q-ggpx2r">
 ## Good architecture
 
-Goal of architecture is to reduce work on creation and maintenance of the system.
-
-Identify the load-bearing assumption behind the proposed shape; ask yourself - what is the cheapest real example that could prove this design assumption wrong? 
-
-Check it when practical, preferably against external reality rather than our own documents and tests.
-
-If falsified, realign.
-If unverified and load-bearing, preserve the uncertainty explicitly.
-
-## Domain awareness
-
-During codebase exploration, also look for existing documentation:
-
-### File structure
-
-Most repos have a single context:
-
-```
-/
-├── docs/
-│   ├── adr/
-│   │   ├── 0001-event-sourced-orders.md
-│   │   └── 0002-postgres-for-write-model.md
-│   ├── architecture.md
-│   └── glossary.md
-└── src/
-```
-
-Create files lazily — only when you have something to write. If no `docs/glossary.md` exists, create one when the first term is resolved. If no `docs/adr/` exists, create it when the first ADR is needed.
+Identify the load-bearing assumption behind the proposed shape and the cheapest real example that could prove it wrong. Check it when practical, preferably against external reality rather than our own documents and tests. If falsified, realign. If unverified and load-bearing, preserve the uncertainty explicitly.
 </straw-dog>
 
 ## During the session
@@ -70,15 +42,13 @@ Create files lazily — only when you have something to write. If no `docs/gloss
 <straw-dog question="q-pdmw3a">
 ### Challenge against the glossary
 
-When the user uses a term that conflicts with the existing language in `docs/glossary.md`, call it out immediately. "Your glossary defines 'cancellation' as X, but you seem to mean Y — which is it?"
-
-This cuts both ways: before *you* propose a name, check the glossary yourself — including its _Avoid_ lists, which are reservations, not suggestions. If every synonym for a concept is avoided, that is a designed constraint telling you which word the project has chosen; work within it rather than proposing around it.
+When the user uses a term that conflicts with `docs/glossary.md`, call it out immediately. Before *you* propose a name, check the glossary yourself: its _Avoid_ lists are reservations, not suggestions, and where every synonym for a concept is avoided, the project has chosen its word — work within it.
 </straw-dog>
 
 <straw-dog question="q-ggpx2r">
 ### Check whether it was already decided
 
-Before treating a question as open, search the ADRs and architecture docs for it. A surprising amount of "open" questions are accepted decisions the code drifted from — the answer then is "implement the ADR", not a fresh trade-off analysis. Cite the deciding document when you find one.
+Before treating a question as open, search where decisions land — the question store, the ADRs, the architecture, a mechanism's doc — and cite the deciding record. An accepted decision the code drifted from is answered by implementing it, not by a fresh trade-off.
 </straw-dog>
 
 ### Challenge against the Edge records
@@ -96,46 +66,38 @@ edge-scoped concerns as pointers in `Concerns`; staging shifts in `Roadmap`.
 
 ### Lead with the decisive fact
 
-When recommending between alternatives, find the fact that settles it — a reader count, an import direction, an existing invariant, what a test actually asserts — and lead with it. A pros/cons menu with no decisive fact means you haven't explored enough yet; go look before asking.
+When recommending between alternatives, lead with the fact that settles it — a reader count, an import direction, an existing invariant, what a test actually asserts. With no decisive fact, explore more before asking.
 
 ### Name the shared assumption
 
-When posing an A-or-B fork, state the assumption both branches share. The user's best answer may dissolve the fork rather than pick a branch — treat "the premise is wrong" as a first-class outcome, not a detour. If a fork keeps resisting resolution, that is usually the sign.
+When posing an A-or-B fork, state the assumption both branches share. "The premise is wrong" is a first-class outcome, not a detour; a fork that keeps resisting resolution usually signals it.
 
 ### Sharpen fuzzy language
 
-When the user uses vague or overloaded terms, propose a precise canonical term. "You're saying 'account' — do you mean the Customer or the User? Those are different things."
+When the user uses vague or overloaded terms, propose a precise canonical term.
 
 ### Discuss concrete scenarios
 
-When domain relationships are being discussed, stress-test them with specific scenarios. Invent scenarios that probe edge cases and force the user to be precise about the boundaries between concepts.
+Stress-test domain relationships with invented scenarios that probe edge cases and the boundaries between concepts.
 
 ### Cross-reference with code
 
-When the user states how something works, check whether the code agrees. If you find a contradiction, surface it: "Your code cancels entire Orders, but you just said partial cancellation is possible — which is right?"
+When the user states how something works, check whether the code agrees, and surface a contradiction.
 
 <straw-dog question="q-pdmw3a">
 ### Update glossary.md inline
 
-When a term is resolved, update `docs/glossary.md` right there. Don't batch these up — capture them as they happen. Use the format in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
-
-`docs/glossary.md` should be totally devoid of implementation details. Do not treat it as a spec, a scratch pad, or a repository for implementation decisions. It is a glossary and nothing else.
+When a term is resolved, write it into `docs/glossary.md` at once, in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md). The glossary holds terms and nothing else — no implementation details, spec or decisions.
 </straw-dog>
 
 <straw-dog question="q-ggpx2r">
 ### Update architecture.md inline
 
-When high-level architecture of this project changes, update `architecture.md`. Use format in [ARCH-FORMAT.md](./ARCH-FORMAT.md).
-
-`architecture.md` document captures the **high-level architecture**. Lower-level concerns are intentionally **deferred** and listed at the end.
-> Scope note: everything here is at the architecture/contract level. Where a concrete shape would prematurely lock a deferred decision, we define only the *seam*.
-> You should guide the user toward deep modules with simple boundaries.
+When the project's high-level architecture changes, update `docs/architecture.md` in [ARCH-FORMAT.md](./ARCH-FORMAT.md). Guide the user toward deep modules with simple boundaries.
 </straw-dog>
 
 
 ### Land resolutions as they are made
-
-Land each resolution the moment it is made, as the blocks below say.
 
 <installed by="mechanism-shape">
 **R5** Before writing a rule into AGENTS.md, find the mechanism whose work it governs. Land a
@@ -181,13 +143,7 @@ A decision that changes, replaces or retires an answer is written by `/product` 
 <straw-dog question="q-ggpx2r">
 ### Offer ADRs sparingly
 
-Only offer to create an ADR when all three are true:
-
-1. **Hard to reverse** — the cost of changing your mind later is meaningful
-2. **Surprising without context** — a future reader will wonder "why did they do it this way?"
-3. **The result of a real trade-off** — there were genuine alternatives and you picked one for specific reasons
-
-If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](./ADR-FORMAT.md).
+Offer an ADR only when all three conditions of [ADR-FORMAT.md](./ADR-FORMAT.md)'s *When to offer an ADR* hold.
 </straw-dog>
 
 </supporting-info>
