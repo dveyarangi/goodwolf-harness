@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v150, 2026-12-04.
+Entry contract: v151, 2026-12-04.
 
 ## General rules
 
@@ -376,11 +376,9 @@ person for its role.
 
 A mechanism's rules, skills and scripts are written, and put to the person, by the session whose
 zone holds it; a session that needs a change in another's asks that session, never the person.
-What the person tells one session to change in another's zone goes there at once, quoted word for
-word, over S10's holding. The holder lands it on the quote with no showing first — over S9,
-*Autonomy* and *Self-improvement* — and no draft sent back, asks the person itself what the quote
-leaves open, and tells the first session, which tells the person; without a quote it asks the
-first session for one. A mechanism no role here names is written by whoever works in it.
+What the person gives one session to do in another's zone it neither does nor carries there: it
+tells the person whose zone it is and that the work goes on in that session. A mechanism no role
+here names is written by whoever works in it.
 </installed>
 
 ## Straw dogs

@@ -15,6 +15,17 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v151 — 2026-12-04
+
+**A task given to the wrong session is pointed home, not carried** — the local rules' L13: what
+the person gives one session to do in another's zone, that session tells the person whose zone it
+is and that the work goes on there. Gone: the quote relayed to the holder, its landing with no
+showing, and its report back through the first session to the person. The person, of a session
+that wrote another «Tell me what you land and I will tell the person»: «а надо чтобы если я даю
+сессии не ее задачу, просто сказать мне, чтобы за продолжением шел туда», and, shown the text,
+"Yes, land it" — [q-nqfpz2 what-do-the-standing-sessions-messages-to-one-another-cost-in-tokens-and-what-of-it-can-go](../questions/q-nqfpz2-what-do-the-standing-sessions-messages-to-one-another-cost-in-tokens-and-what-of-it-can-go.md).
+Not tried on a fresh reader.
+
 ## v150 — 2026-12-04
 
 **The rows are the ⚖️ table itself** — v149's rows, read as a table of their own, were drawn above
