@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v154, 2026-12-04.
+Entry contract: v155, 2026-12-04.
 
 ## General rules
 
@@ -37,9 +37,9 @@ nothing about being load-bearing — an implementation method is a shape too. �
 
 - **Never an id alone.** Nothing is named by its number or its id alone — in a skill, a rule, a
   record, a reply, a message to another session, anywhere: at least its slug stands with it,
-  every time. A rule has no slug: it is named by its id and its name, the heading of its section
-  in its rules file; a decision or an answer, by its number and the words that open it. A rule
-  that lets an id stand alone yields to this one.
+  every time, save where a rule names an exception. A rule has no slug: it is named by its id and
+  its name, the heading of its section in its rules file; a decision or an answer, by its number
+  and the words that open it.
 
 <straw-dog question="q-oi4qsx">
 - **A rule closes its loop.** Where a rule has one party produce what another relies on — a record and its reader, a hand-off and its taker, a question and its answer — it says what each does, or names the rule that tells the other.

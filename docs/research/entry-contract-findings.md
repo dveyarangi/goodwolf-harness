@@ -15,6 +15,15 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v155 — 2026-12-04
+
+**Never an id alone admits the exceptions another rule names** — it read "A rule that lets an id
+stand alone yields to this one"; it now reads "save where a rule names an exception", the
+exception said at the rule that makes it, as v154's decisions-table row does. The person, the
+same day, to the Голос session: «Never an id alone за исключением исключений. так и напиши, а не
+указывай в общем правиле конкретное исключение», then «понял, вноси»; landed by the
+Хранитель session, the entry file's.
+
 ## v154 — 2026-12-04
 
 **A row of the decisions table opens with its question's id** — the turn-end hook reads which
