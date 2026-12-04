@@ -49,8 +49,9 @@ Mechanism: pathfinder
 `docs/roadmap.md`, one file, written when the person first orders the work. A row is one place in
 the order: `order`, an integer from 1 with no gaps; `what`, a product answer's reference and name
 as the product document writes them, such as `A3 A position kept through compaction and resume`,
-or a pain's, such as `pain 2 The agent is suboptimal`, where no one answer relieves it — a hole
-behind a front-page promise enters by the answer it rests on; the person's words; the date. Tier 2: read when a candidate is recommended or the work is ordered.
+or a pain's, such as `pain 2 The agent is suboptimal`, where no one answer relieves it, narrowed by
+the cause the person meant where they meant part of it, such as `pain 2 The agent is suboptimal,
+through C8 The process weighs the same for small and large work` — a hole behind a front-page promise enters by the answer it rests on; the person's words; the date. Tier 2: read when a candidate is recommended or the work is ordered.
 <straw-dog question="q-ojs4jd">What removes a row: not yet.</straw-dog>
 
 ## What the person hears

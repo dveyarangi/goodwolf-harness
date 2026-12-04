@@ -44,6 +44,8 @@ person first orders the work; a tree with none has no order yet.
 | the strip of hazards only on the board of the session that took them | the user, 2026-11-25; the text the agent's |
 | the board's cards derived, no list of them kept | the user, 2026-11-25; the text the agent's, accepted |
 | the work drawn as a board, its rules | the user asked for the drawing and took it for now, 2026-11-25; the text the agent's, accepted |
+| a roadmap row narrows a pain by the cause the person meant | the user, 2026-12-04; the text the agent's |
+| the path at a wake shows under each roadmap row its open questions, free and waiting | the agent's proposal, agreed by the user, 2026-12-04 |
 
 ## Moments
 

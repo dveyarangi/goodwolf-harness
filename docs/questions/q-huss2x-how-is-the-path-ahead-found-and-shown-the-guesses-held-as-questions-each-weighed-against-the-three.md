@@ -7,7 +7,6 @@
 - **realizes** A33 "The path read from the records"
 - **rung** self-improvement: the method, development: a product slice
 - **lean** the user, 2026-10-23: Where it stands accepted; 01-0060 minted as its end-state, 01-0060.0010 the first slice, what the path shows at every recall; the weighing and the picture wait on the cap and the cadence being watched
-- **asks** the person, 2026-12-02
 - **opened** 2026-10-19T23:37:39Z
 - **struck** 6, last 2026-12-04T00:11Z
 
@@ -26,18 +25,19 @@ asks the person and stands before the candidates (decision 8). The question stor
 every wake, the roadmap's rows first. An open question nobody has reached stays open, and seeing it is the
 path's (the user, 2026-11-25, on [q-242vqe how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen](q-242vqe-how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen.md)).
 
-**Proposed, not agreed.** The path prints under each roadmap row its open questions by name, free or waiting
-and on what, and the rest counted under their answer, in place of the ready work in id order and the most
-struck; a ticket with no status is counted apart, never as not ready. Tried on the one row: the path prints 4
-of the 93 open questions that lead to pain 2, the agent is suboptimal, and 3 of the 15 that lead to it through cause C8, the process
-weighing the same for small and large work (evidence: *The
-open questions read under the roadmap's row*). Proposed with it: the row read as that pain with that cause.
+**Agreed, to be built.** At a wake the path prints under each roadmap row its open questions by name, free or
+waiting and on what; a question linked to an answer only through an ancestor is marked so; the rest are counted
+by question under the answer each builds; a ticket with no status is counted apart, never as not ready. This
+takes the place of the ready work in id order and of the most struck (the user, 2026-12-04, decision 9). The
+roadmap's first row is token spend, pain 2 through cause C8, the process weighing the same for small and large
+work (decision 10). Under it the window drawn before every message comes first: redrawn whole at any write to
+any entry, some 2,000 tokens in 78 of 141 messages since 2026-12-01 (decision 11; evidence: *The window drawn
+whole, counted*).
 
 **Open.** The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 
-**Next.** Waiting on the person: the path's proposed form, and the reading of the row; on a yes, what the path needs goes to
-the question store's keeper.
+**Next.** The question store's keeper builds the window's change, then the path's; nothing waits on the person.
 
 
 ## Decisions
@@ -104,5 +104,14 @@ the question store's keeper.
    → [the pathfinder skill](../../.agents/skills/pathfinder/SKILL.md). Not: a unit of work with no
    question, the user's earlier of that day — it asked a field, a check and a way of holding of its own;
    nor a question with no mark — lost among the open ones.
+9. At a wake the path prints under each roadmap row its open questions by name, free or waiting and on what; a
+   question linked to an answer only through an ancestor is marked so; the rest are counted by question under
+   the answer each builds; a ticket with no status is counted apart; in place of the ready work in id order and
+   the most struck — the agent's proposal, agreed by the user, 2026-12-04: "вид пути печатаем как ты предложил".
+10. The roadmap's first row is token spend: pain 2 through cause C8 — the user, 2026-12-04: "расход это расход
+   токенов. для внимания и неэффективости у нас же другие боли, не так?"
+   → [the roadmap](../roadmap.md). Not: pain 2 whole, 93 open questions, which orders nothing.
+11. Under that row the window drawn before every message is taken first, by the question store's keeper — the
+   agent's recommendation, the user, 2026-12-04: "да, окно первым, передай хранилищу".
 
 Evidence: [q-huss2x](evidence/q-huss2x.md)

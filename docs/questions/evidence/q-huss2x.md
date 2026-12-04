@@ -780,3 +780,13 @@ methods, a seam marked in the ticket mechanism's doc until a second method manif
 whether the roadmap's rows, printed first by the path since 2026-11-25 (bf2ef7ce), are enough for a
 waking session to recommend by them; and whether the path is read under those rows, every open question
 placed, as *The open questions read under the roadmap's row* below tries it, put to the person.
+
+## The window drawn whole, counted — 2026-12-04
+
+The window's fingerprint holds the session's position, the holds of the others, and the bytes of every entry in
+the store, so any write by any session to any entry redraws it whole for every session at its next message.
+Counted from the host's transcripts on this machine since 2026-12-01: of 141 messages a hook answered, 78 carried
+the whole window, some 7,000 characters, about 2,000 tokens; 63 the one line saying it had not changed. Of what
+the whole window holds, the path's session used in a turn its position, what asks the person, the other sessions'
+holds and the counters; the frontier under the root, the suspects, the other roots and the recently attached, in
+no turn.
