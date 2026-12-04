@@ -5,7 +5,7 @@
 - **state** open
 - **rung** self-improvement: the method
 - **opened** 2026-11-26T23:36:41Z
-- **struck** 1, last 2026-12-02T00:39Z
+- **struck** 2, last 2026-12-04T01:25Z
 
 ## Where it stands
 
@@ -18,8 +18,8 @@ from reply to reply*, *A landed decision shown twice and nine bare rows, in a re
 Agreed and landed (decisions 1 to 5; the person, 2026-12-02): what waits closes the reply under ⚖️;
 the next is told out once under the heading — what was found, each option with its cost, the
 recommendation — related ones, each answerable on its own, at most three, together; the rest stand
-above it as rows that say what each is about, where it comes from and whose it is; a table left
-empty is not drawn. The waits are the `ask` marks of the session's branch, which the window lists;
+above it as rows, each one plain line saying what is to be decided — not what each is about, where
+it comes from and whose it is, which decision 6 withdrew; a table left empty is not drawn. The waits are the `ask` marks of the session's branch, which the window lists;
 a wait is marked as it arises. The entry file says so since v144 (cd3201d2), retiring the carry by
 memory agreed in q-g2zdu7. A turn-end hook (f3f86f35) marks the first question link of each row and
 of the told-out decision, takes the mark off a branch's question named there no more, and changes
@@ -32,7 +32,7 @@ of; which rule carries `/align`'s part; whether the form holds in every kind of 
 when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
 L6.
 
-Next: nothing waits on the person.
+Next: the Хранитель session lands decision 6's wording in the entry file; nothing waits on the person.
 
 ## Decisions
 
@@ -65,5 +65,12 @@ Next: nothing waits on the person.
    as described: it marks each question linked under ⚖️ and takes the mark off a question of the
    session's branch that carries one and is no longer under ⚖️: the person's "Оба да" *(the person,
    2026-12-02, to the Голос session)*, to the text and the hook shown that turn.
+
+6. The rows under ⚖️ are plain lines, each saying what is to be decided, a little clearer than a
+   label; the triad "what it is about, where it comes from and whose it is" of decision 1 is
+   withdrawn, having been drawn as a three-column table: the person's «бля, Голос все
+   переусложнил. идея была - главное - раскрывать следующее решение, второе - чуть понятнее
+   расписывать те что есть. а эта таблица вообще ломает рамку решений и вероятно и ее хук»
+   *(the person, 2026-12-04, to the Аудит и обслуживание session, sent on to the Голос session)*.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
