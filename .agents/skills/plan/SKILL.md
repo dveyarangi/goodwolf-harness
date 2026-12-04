@@ -22,8 +22,8 @@ Mechanism: delivery
   yield a single unambiguous RFC, stop planning and decompose it through
   `/ticket`; then plan the first child.
 
-- Run [/impact](../impact/SKILL.md) on the planned change. Record its output on
-  the RFC.
+- Run [/impact](../impact/SKILL.md) on the planned change. Record it in
+  the question's evidence.
 
 - The main goal of planning is to find inconsistencies between the work and
   the pre-planned architecture. Do not stick to an architectural decision
