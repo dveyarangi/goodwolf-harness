@@ -49,14 +49,15 @@ it mends. Commit with the pass each row a wake ended or removed in another sessi
 
 - **target** `AGENTS.md`
 - **when** debug=on
-- **authority** the user, 2026-10-14 to 2026-10-20, in the reply's layout; the session's since 2026-10-22
+- **authority** the user, 2026-10-14 to 2026-10-20, in the reply's layout; the session's since 2026-10-22; never an id alone, the user, 2026-12-04
 
 <rule>
 One party's work or claim colliding with another's — another session standing
 where this one works — met and not resolved, is a row under `| 🪢 Tangle |`, even where a record's
 disagreement is what shows it. The 🪢 table's header lists every running session's question, this
-one's included, on one line, each by its id alone, linked to its entry, `—` for a session with no
-position; each collision is a row under it, naming the sessions it involves. The table stands
+one's included, on one line, each by its id linked to its entry and its slug beside it, `—` for a
+session with no position; each collision is a row under it, naming the sessions it involves by
+their names. The table stands
 whenever another session runs: its header is enough, with no collision under it, and it opens the
 reply.
 </rule>
