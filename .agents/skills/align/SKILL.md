@@ -13,7 +13,7 @@ Problem before machinery: read back the concrete failures and my own earlier wor
 
 Interview me relentlessly until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one, each question with your recommended answer.
 
-Ask the questions one at a time, waiting for my answer before continuing. Do not use the platform's question format; output plain md.
+Wait for my answer before continuing. Do not use the platform's question format; output plain md.
 
 If a *fact* can be found by exploring the doc corpus or codebase, look it up rather than asking me. The *decisions*, though, are mine - put each one to me and wait for my answer.
 
