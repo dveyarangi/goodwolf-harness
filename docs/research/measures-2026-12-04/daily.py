@@ -1,0 +1,218 @@
+"""What each day cost in tokens and what it produced, per tree: daily.py <out dir> [--since YYYY-MM-DD]
+
+Reads Claude Code's transcripts under ~/.claude/projects and each tree's git history, and writes
+<out dir>/daily.json, which chart.py draws. Agreed at q-vb4cfy daily-cost-and-output-charts.
+
+Tokens are units at the API's price ratios, as the measure of 2026-11-25 counts them: fresh input
+1, a cache read 0.1, a five-minute cache write 1.25, a one-hour one 2, an output token 5. A request
+is charged to what last woke its session; a subagent's own requests are counted apart. Days are
+local dates.
+"""
+
+from __future__ import annotations
+
+import collections
+import datetime as dt
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+PROJECTS = Path.home() / ".claude" / "projects"
+
+# Each tree: the host's transcript folders it owns (a folder's worktrees share its prefix), the
+# repositories whose commits are its work, and the words its commits are named in.
+TREES = {
+    "goodwolf harness": (["D--Dev-AI-agents"], [r"D:\Dev\AI\agents"], "steps"),
+    "fimonitor": (["D--Dev-AI-fimonitor"], [r"D:\Dev\AI\fimonitor"], "conventional"),
+    "DriftSense agents": (
+        ["D--Dev-DriftSense-workspace-agents"],
+        [r"D:\Dev\DriftSense\workspace\agents", r"D:\Dev\DriftSense\workspace\admin",
+         r"D:\Dev\DriftSense\workspace\static_frontend_farmer", r"D:\Dev\DriftSense\workspace\wrf_coordinator"],
+        "steps",
+    ),
+    "frost_map": (
+        ["D--Dev-DriftSense-workspace-frost-map"],
+        [r"D:\Dev\DriftSense\workspace\frost_map", r"D:\Dev\DriftSense\workspace\forecast_collector"],
+        "steps",
+    ),
+    "meteoscape": (["D--Dev-AI-meteoscape"], [r"D:\Dev\AI\meteoscape"], "steps"),
+    "game-delta": (["D--Dev-workspaces-games-workspace-game-delta"],
+                   [r"D:\Dev\workspaces\games_workspace\game-delta"], "conventional"),
+}
+
+STEPS = ("ALIGN", "TICKET", "PLAN", "IMPLEMENT", "VERIFY", "MAINTAIN", "DISCOVER", "RECALL",
+         "CONCLUDE", "FIX", "EQUIP", "DREAM")
+STORE = "store's own writes"
+# Prefixes outside L8's list, mapped as the person agreed, 2026-12-04.
+MAPPED = {
+    **dict.fromkeys(("RULE", "RULE-FAILURE", "RULE-FAILURES", "REGISTER", "ENTRY", "LOCAL", "MECHANISM",
+                     "SKILL", "HARNESS", "PRODUCT"), "ALIGN"),
+    **dict.fromkeys(("RFC", "SPEC", "IMPACT"), "PLAN"),
+    "TICKETS": "TICKET",
+    **dict.fromkeys(("CODE", "CI", "CICD", "SCRIPTS"), "IMPLEMENT"),
+    **dict.fromkeys(("RESEARCH", "EVIDENCE", "AUDIT", "ACP"), "DISCOVER"),
+    **dict.fromkeys(("DOCS", "README", "GLOSSARY", "ARCHITECTURE", "EDGE", "SCRUB", "CHORE"), "MAINTAIN"),
+    **dict.fromkeys(("QUESTIONS", "QUEUE", "SESSION", "SESSIONS", "CLOSE", "ORDER"), STORE),
+}
+CONVENTIONAL = ("feat", "fix", "docs", "refactor", "perf", "test", "chore", "revert")
+WAKES = ("person", "another session", "subagents", "own subagent back", "compaction")
+_PREFIX = re.compile(r"^([A-Za-z][A-Za-z_-]*)(?:\([^)]*\))?!?:")
+
+
+def _local_day(stamp: str) -> str:
+    return dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone().date().isoformat()
+
+
+def _wake(entry: dict) -> str | None:
+    """What a user entry in a session's transcript is: the same reading as cost.py's."""
+    content = entry.get("message", {}).get("content")
+    if isinstance(content, list):
+        if any(isinstance(b, dict) and b.get("type") == "tool_result" for b in content):
+            return None
+        text = " ".join(b.get("text", "") for b in content if isinstance(b, dict) and b.get("type") == "text")
+    else:
+        text = content if isinstance(content, str) else ""
+    if not text.strip():
+        return None
+    if entry.get("isMeta") and "cross-session" not in text:
+        return None
+    if "session is being continued" in text[:300] or entry.get("isCompactSummary"):
+        return "compaction"
+    if "cross-session-message" in text or "side-sessions-event" in text:
+        return "another session"
+    if "<task-notification" in text:
+        return "own subagent back"
+    if text.lstrip().startswith("<local-command"):
+        return None
+    return "person"
+
+
+def tokens(folders: list[str], since: str) -> dict[str, dict[str, float]]:
+    days: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    seen: set[str] = set()
+    files = [f for folder in PROJECTS.iterdir() if any(folder.name.startswith(p) for p in folders)
+             for f in folder.rglob("*.jsonl")]
+    for path in files:
+        sub = "subagents" in path.parts
+        wake = "subagents" if sub else "person"
+        with open(path, encoding="utf-8", errors="replace") as lines:
+            for line in lines:
+                if '"usage"' not in line and '"type":"user"' not in line:
+                    continue
+                try:
+                    entry = json.loads(line)
+                except ValueError:
+                    continue
+                stamp = entry.get("timestamp") or ""
+                if entry.get("type") == "user" and not sub:
+                    woke = _wake(entry)
+                    if woke:
+                        wake = woke
+                    continue
+                if entry.get("type") != "assistant" or not stamp:
+                    continue
+                message = entry.get("message") or {}
+                usage = message.get("usage")
+                key = message.get("id")
+                if not usage or key in seen:
+                    continue
+                seen.add(key)
+                day = _local_day(stamp)
+                if day < since:
+                    continue
+                written = usage.get("cache_creation") or {}
+                hour = written.get("ephemeral_1h_input_tokens", 0) or 0
+                five = written.get("ephemeral_5m_input_tokens", 0) or 0
+                if hour + five == 0:
+                    five = usage.get("cache_creation_input_tokens", 0) or 0
+                units = ((usage.get("input_tokens", 0) or 0) + 0.1 * (usage.get("cache_read_input_tokens", 0) or 0)
+                         + 2 * hour + 1.25 * five + 5 * (usage.get("output_tokens", 0) or 0))
+                days[day][wake] += units
+    return {day: dict(kinds) for day, kinds in days.items()}
+
+
+def _git(repo: str, *args: str) -> str:
+    done = subprocess.run(["git", "-C", repo, "-c", "core.quotepath=off", *args], capture_output=True,
+                          encoding="utf-8", errors="replace")
+    return done.stdout if done.returncode == 0 else ""
+
+
+def kind_of(subject: str, words: str) -> str:
+    match = _PREFIX.match(subject)
+    if not match:
+        return "other"
+    prefix = match.group(1)
+    if words == "conventional":
+        prefix = prefix.lower()
+        return prefix if prefix in CONVENTIONAL else "other"
+    prefix = prefix.upper()
+    if prefix in STEPS:
+        return prefix
+    return MAPPED.get(prefix, "other")
+
+
+def commits(repos: list[str], words: str, since: str) -> dict[str, dict[str, int]]:
+    days: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    for repo in repos:
+        for line in _git(repo, "log", "--no-merges", f"--since={since}", "--date=format-local:%Y-%m-%d",
+                         "--format=%ad\x1f%s").splitlines():
+            day, _, subject = line.partition("\x1f")
+            if day >= since:
+                days[day][kind_of(subject, words)] += 1
+    return {day: dict(kinds) for day, kinds in days.items()}
+
+
+RECORDS = {
+    "questions opened": re.compile(r"^\+- \*\*opened\*\*"),
+    "questions closed": re.compile(r"^\+- \*\*state\*\* closed"),
+    "tickets minted": re.compile(r"^\+- \*\*Minted:\*\*"),
+    "tickets done": re.compile(r"^\+- \*\*Status:\*\* Done"),
+    "entry-contract versions": re.compile(r"^\+Entry contract: v\d+"),
+}
+
+
+def records(repos: list[str], since: str) -> dict[str, dict[str, int]]:
+    """Lines each day's commits added that open or close a question, mint or finish a ticket, or
+    bump the entry contract; a record moved whole is a rename, and adds none of them."""
+    days: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    for repo in repos:
+        day = ""
+        for line in _git(repo, "log", "--no-merges", f"--since={since}", "-M", "-p", "--unified=0",
+                         "--date=format-local:%Y-%m-%d", "--format=\x1e%ad", "--", "docs/questions",
+                         "docs/tickets", "AGENTS.md").split("\n"):  # splitlines() would split at \x1e
+            if line.startswith("\x1e"):
+                day = line[1:]
+                continue
+            if not line.startswith("+") or day < since:
+                continue
+            for name, pattern in RECORDS.items():
+                if pattern.match(line):
+                    days[day][name] += 1
+    return {day: dict(kinds) for day, kinds in days.items()}
+
+
+def main(argv: list[str]) -> int:
+    if not argv:
+        print(__doc__.splitlines()[0], file=sys.stderr)
+        return 2
+    out = Path(argv[0])
+    since = argv[argv.index("--since") + 1] if "--since" in argv else "2026-09-05"
+    out.mkdir(parents=True, exist_ok=True)
+    data = {"since": since, "until": dt.date.today().isoformat(), "wakes": WAKES, "trees": {}}
+    for name, (folders, repos, words) in TREES.items():
+        print(f"reading {name}", file=sys.stderr)
+        data["trees"][name] = {
+            "words": words,
+            "tokens": tokens(folders, since),
+            "commits": commits(repos, words, since),
+            "records": records(repos, since),
+        }
+    (out / "daily.json").write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
+    print(out / "daily.json")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
