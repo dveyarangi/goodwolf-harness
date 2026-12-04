@@ -33,7 +33,7 @@ reaching the agent before every message.
 
 1. **The agent is ineffective.** It does not reach the intended result: work called done that does
    not work, or is not what was meant.
-2. **The agent is suboptimal.** It reaches the result at too high a cost in tokens and time, rework
+2. **The agent is costly or slow.** It reaches the result at too high a cost in tokens and time, rework
    among what spends them *(the user, 2026-12-04)*.
 3. **The person's agency is off its point.** Agency is a scale, and it fails at both ends.
    - **Too little: loss of control.** Decisions that matter are taken without the person, and the
@@ -186,7 +186,7 @@ yet waits on its purpose question, bound to it in *waits on*.
 Read by column:
 
 - **1 Ineffective** has the most answers, and most of them are in place.
-- **2 Suboptimal** has no session overwriting another's write; it waits most on a lighter path for
+- **2 Costly or slow** has no session overwriting another's write; it waits most on a lighter path for
   small work, and on its cost counted.
 - **3 Agency** rests on the load-bearing test, HITL and the dial, visible footing and the exploration
   space. The dial lets the person move the point on the scale; its absent row is a record of where
