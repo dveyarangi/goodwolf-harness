@@ -15,6 +15,14 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v154 — 2026-12-04
+
+**A row of the decisions table opens with its question's id** — the turn-end hook reads which
+question waits from the id a row names; a row that named none let its wait be taken off. The
+row's line beside the id says what it is, standing for the slug. The person, the same day, to the
+Голос session: «строкак может называть вопрос, но без слага»; «понял, вноси». Recorded in
+q-2cbkvs what-must-a-decision-put-to-the-person-carry, decision 7.
+
 ## v153 — 2026-12-04
 
 **D3 named by its heading** — the sentence on a reply in a turn another session's message started

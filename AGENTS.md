@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v153, 2026-12-04.
+Entry contract: v154, 2026-12-04.
 
 ## General rules
 
@@ -84,8 +84,8 @@ the agent's own included, which the reply reports as taken and the person overtu
 The next is told out under the heading, once: what was found, each option with what it costs or
 changes, the recommendation; related ones, each answerable on its own, at most three, are told out
 together. The rest are rows of the `| ⚖️ Decisions |` table that opens the frame, above the
-decision told out, one plain line each saying what is to be decided; a table left empty is not
-drawn.
+decision told out, one plain line each, after its question's id, saying what is to be decided; a
+table left empty is not drawn.
 
 A reply in a turn another session's message started carries no table and no frame, over D3 — a
 reply shows its machinery, save the ⚖️ table where the turn changed what waits on the user; text
