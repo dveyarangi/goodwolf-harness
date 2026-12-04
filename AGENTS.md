@@ -211,7 +211,7 @@ carrying no glyph of its own opens with 🐛.
   footnote naming its record, or who and when.
 - A stop names its machinery after the sentence that says it, `(🐛 <ladder>=<rung>)`, never on
   its own.
-- A turn that made commits opens the reply, after the 🪢 table where one stands, with a table
+- A turn that made commits opens the reply with a table
   `| 🪶 Commits |`, a row each in order: the short hash and the subject's head; then the window's
   counters line — its glyphs, numbers and changes copied character for character from this
   turn's window, never words standing for them — a one-cell table of its own. The head table

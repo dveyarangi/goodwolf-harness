@@ -17,8 +17,7 @@ holds both readings behind a switch a session reads, because a reader who must e
 switch pays for both readings and can take the wrong one *(the user, 2026-10-18)*.
 
 The setting is this mechanism's to declare — its name, its values, its default, who may set it —
-and any installed mechanism's rule may use it: the session mechanism's 🪢 table is conditioned on
-it and does not own it. Switching is the agent's, through `/harness`, at the rung the declaration
+and any installed mechanism's rule may use it without owning it. Switching is the agent's, through `/harness`, at the rung the declaration
 names.
 
 It is **installed**. A tree without it shows nothing of its working and reads no `debug`; the
