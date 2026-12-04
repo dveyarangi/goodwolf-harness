@@ -12,10 +12,10 @@ the column and says nothing else.
 - A pull is a written dependency between units or questions, never read from prose. The card that
   waits names what it waits on, in part where only some of its units do; the card that holds says
   how many units wait on it, through others too.
-- What the person put first is framed and said in a word.
+- What the person put first is framed and said in a word. Hazards stand above the rows only on the
+  board of the session that took them.
 - Names are the person's words, with no id. Above the board stands what a number, a frame and
   *holds* mean; below it, what the records could not say.
-- Read the records anew for each drawing.
 - The maker looks at it rendered, in the form to be shown, and mends it; then a fresh reader says
   from the picture alone what it shows, and what they cannot say is mended, before the person sees.
 </straw-dog>
