@@ -32,7 +32,13 @@ of; which rule carries `/align`'s part; whether the form holds in every kind of 
 when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
 L6.
 
-Next: the Хранитель session lands decision 6's wording in the entry file; nothing waits on the person.
+Decision 6's wording landed in the entry file as v149 and v150 (dabc673c, 6b16b27c): the rest are
+rows of the `| ⚖️ Decisions |` table that opens the frame, above the decision told out, one plain
+line each saying what is to be decided.
+
+Next: a row must name its question for the turn-end hook, which reads the first question id or
+entry link in each row (`_named_under_the_table` in `questions.py`), while the entry file's "one
+plain line each" does not say so; that waits on the person.
 
 ## Decisions
 
@@ -40,7 +46,9 @@ Next: the Хранитель session lands decision 6's wording in the entry fil
    say themselves what they are about, where they come from and whose they are: the person's
    "первый вариант - следующее - полностью, остальные коротко и понятно" *(the person, 2026-12-02,
    to the Голос session)*. Not: every decision told out in each reply, a wall of text where one is
-   decided; nor the next alone with the rest left to their records, which hides what waits.
+   decided; nor the next alone with the rest left to their records, which hides what waits. — the
+   triad withdrawn by decision 6, "The rows under ⚖️ are plain lines, each saying what is to be
+   decided", 2026-12-04
 
 2. The decision told out stands under the ⚖️ table, taken out of it; related ones, each answerable
    on its own, at most three, are told out together: the person's "общая форма раскрытого решения

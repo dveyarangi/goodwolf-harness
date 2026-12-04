@@ -28,7 +28,9 @@ Agreed so far:
   2026-11-25)* (evidence: *Carried from q-p4nr6l — 2026-11-25*).
 
 Set by [01-0017.0020.0030](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)'s
-scope, not decided here: the 🔁 row of the head table moves with delivery's text; the example of
+scope, not decided here: the 🔁 row of the head table moves with delivery's text — moot since
+[q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+decision 4, 2026-12-04, which removed the head table with its rows; the example of
 good architecture documentation and the architecture and ADR shelves go to the practice's rules
 file; the unit's verifying box is installed into the ticket format, which then names no step of
 delivery itself. The human checkpoints and autonomy are

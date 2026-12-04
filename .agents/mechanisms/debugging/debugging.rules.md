@@ -39,8 +39,11 @@ name or record's internals.
 - **target** `AGENTS.md`
 - **when** debug=on
 - **authority** the user, the entry file's reply form under `debug=on` until v121 — the 🐛 marker
-  2026-10-20 (v102); the 🪶 table's place, rule failure 72, and here as the debug reading of a
-  pair, 2026-10-25
+  2026-10-20 (v102); the 🪶 table's place, the rule failure «The commits table and the counters
+  line were put at the reply's end», and here as the debug reading of a pair, 2026-10-25; the 🪶
+  table opening the reply, no 🪢 table before it (v146), and the ⚙️ skills row gone with the head
+  table (v147), the person, 2026-12-04, q-u3466q how-many-tokens-does-the-replys-form-cost
+  decisions 2 and 4
 
 <rule>
 A reply shows the machinery behind it beside the method; an item shown for that alone and

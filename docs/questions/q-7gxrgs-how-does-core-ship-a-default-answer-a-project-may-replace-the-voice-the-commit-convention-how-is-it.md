@@ -11,7 +11,9 @@
 
 Some of what core says is a default a project may replace: the voice a reply speaks in, the commit
 convention, and the shape of a reply — the head table, the decisions table, the frames of proposed
-text. Nothing says how such a default ships, how it is installed, or what holds when the project's
+text — the head table an example moot since
+[q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+decision 4, 2026-12-04, which removed it. Nothing says how such a default ships, how it is installed, or what holds when the project's
 own answer conflicts with it.
 
 Agreed: core needs defaults, a way to install them, and a description of how they behave in a

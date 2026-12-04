@@ -17,11 +17,12 @@ the form*).
 Agreed: D2 says nothing of the tables. The sentence that said the question table and the decisions
 table stand was taken out the day it landed: a trial showed the tables kept without it (evidence:
 *A trial under debug off*), and it overturned unsaid the decision of 2026-09-29 that the question
-line hides with `debug` off (decision 2; the person, 2026-12-02). The 🪢 and 🪶 tables are
-debugging's and go with it. The question table stands in both modes for now: hiding it takes a
-condition only an installed rule can carry, while its passage is still hand-written in the entry
-file; it takes `when debug=on` when the passage moves into its mechanism's rules, where the
-condition shortens what a tree with `debug` off reads (decision 3; the person, 2026-12-02).
+line hides with `debug` off (decision 2; the person, 2026-12-02). The 🪶 table is debugging's and
+goes with it. The 🪢 table is gone from every reply,
+[q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+decision 2; the question table is gone with the head table and all its rows, q-u3466q
+how-many-tokens-does-the-replys-form-cost decision 4 (the person, 2026-12-04), which leaves
+decision 3's condition nothing to hide. The decisions table stands in both modes.
 
 Open: what made DriftSense drop the tables.
 
@@ -43,6 +44,8 @@ Next: nothing waits on the person.
    "насчет вопроса в шапке- только если это сократит правила а не увеличит" *(the person,
    2026-12-02, to the Голос session)*; it stands in both modes until its passage moves into its
    mechanism's rules file, and is conditioned there. Not: a condition added to the entry file's
-   hand-written passage, which no installer can carry.
+   hand-written passage, which no installer can carry. — overturned by
+   [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+   decision 4, 2026-12-04: the head table went with its rows, the question table among them
 
 Evidence: [q-4kvvec](evidence/q-4kvvec.md)

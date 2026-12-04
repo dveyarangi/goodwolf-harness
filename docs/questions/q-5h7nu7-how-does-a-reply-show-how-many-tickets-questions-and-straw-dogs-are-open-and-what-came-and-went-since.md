@@ -18,6 +18,9 @@
   1.2–1.6 s of work on a loaded machine, the store and the tickets almost nothing. → [the questions mechanism](../../.agents/mechanisms/questions/questions.md)
 - The window's hook counts, not the agent *(the user, 2026-10-12)*. → [the questions mechanism](../../.agents/mechanisms/questions/questions.md)
 - The row stands above the head table, after the commits *(the user, 2026-10-12)*. → [the entry file](../../AGENTS.md)
+  — overturned by [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+  decision 4, 2026-12-04, as to the head table: it went with its rows; the row still follows the
+  commits, as debugging's D3 · a reply shows its machinery gives it
 - The hook counts at the turn's start: the row shows what moved since this session's previous
   window, the previous turn's own work and its neighbours' included; this turn's own moves show
   in the next reply *(the user, 2026-10-12, over a call at the turn's end costing 1–2 s)*. → [the questions mechanism](../../.agents/mechanisms/questions/questions.md)

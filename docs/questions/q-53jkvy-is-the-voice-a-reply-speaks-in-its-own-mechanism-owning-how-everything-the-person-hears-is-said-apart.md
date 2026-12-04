@@ -37,13 +37,16 @@ In progress, installed the rule in both places and cleared core of any voice. It
 not met: Lem was recognised in none of ten replies.
 
 - The reply's form is distributed: each part is installed by the mechanism whose occasion it shows
-  — the 🪢 table by the session mechanism, what shows the machinery by debugging, the question and
-  the ⚖️ decisions by the questions mechanism, the delivery step by the ticket's, the proposed-text
-  frames by the mechanism that keeps rules, the common frame by the meta-principles — as
-  [q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)
+  — what shows the machinery by debugging, the ⚖️ decisions by the questions mechanism, the
+  proposed-text frames by the mechanism that keeps rules, the common frame by the meta-principles
+  — as
+  [q-nlec4j does-every-rule-of-the-entry-file-belong-to-a-mechanism](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)
   decisions 5 and 7 settled; decision 11, which sent the form to a mechanism of its own, is
-  withdrawn (the person, 2026-12-04, decision 12). *A paragraph shows what it stands on* stays a
-  straw dog here until its parts move.
+  withdrawn (the person, 2026-12-04, decision 12). The 🪢 table and the head table, with its
+  question row and delivery step, are gone from the form,
+  [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+  decisions 2 and 4 (the person, 2026-12-04). *A paragraph shows what it stands on* stays a straw
+  dog here until its parts move.
 
 **Open.** Whether Lem stays: the person judges by talking with the voice. Whether a tree whose local rules give no voice is told so, a recipient's finding of 2026-11-21: the
 keeper's clause for it was withdrawn after the person asked "а зачем это чинить? кто-то сломался из
@@ -137,6 +140,8 @@ voice.
     person's "хорошо", 2026-12-04, to the parts of a reply shown a row each with the mechanism each
     goes to, and to that recommendation *(the person, 2026-12-04, to the Голос session)*. Not: a
     mechanism of the voice's own, which overturns 5 and 7, adds a mechanism and a skill, and gives a
-    project the form only whole.
+    project the form only whole. — the 🪢 table, shown among the parts as the session mechanism's,
+    removed since by q-u3466q how-many-tokens-does-the-replys-form-cost decision 2, 2026-12-04, and
+    the question row and the delivery step with the head table by its decision 4
 
 Evidence: [q-53jkvy](evidence/q-53jkvy.md)

@@ -35,7 +35,8 @@ name (decision 6); whether the store runs without the session is deferred,
 the seam through which an installed method's records reach the path and the counters,
 [q-2zouxq](q-2zouxq-how-does-an-installed-method-put-its-own-records-into-the-path-and-the-counters-so-that-the-store-and.md);
 where a reply's form lands while the voice is one local rule,
-[q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md).
+[q-53jkvy is-the-voice-a-reply-speaks-in-its-own-mechanism](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md)
+— moot since its decision 12, 2026-12-04: the distribution of decisions 5 and 7 stands.
 
 **What follows.** A session already learns the entry file moved
 ([01-0018.0010](../tickets/done/01-0018.0010-a-session-learns-the-entry-file-moved.md), done). Next is
@@ -79,7 +80,9 @@ xuanxue-cabinet its first case and live-spec a second check. Nothing here waits 
    recipients that deliver by a method of their own.
 5. **A reply's form (40–88) moves with its straw dogs**, each part installed by the mechanism whose
    occasion it shows *(the user, 2026-10-25)*; where it lands while no voice mechanism stands is
-   open, q-53jkvy decision 8 having made the voice one local rule.
+   open, q-53jkvy decision 8 having made the voice one local rule. — moot since
+   [q-53jkvy is-the-voice-a-reply-speaks-in-its-own-mechanism](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md)
+   decision 12, 2026-12-04: this distribution stands, no voice mechanism to wait on
 6. **The store, the session and maintain read a unit of work through a seam, never tickets by
    name** *(the user, 2026-10-25)*: perhaps one local rule installed into all three, saying which
    records are the tree's units of work; an install must not forget it. Today the path in the

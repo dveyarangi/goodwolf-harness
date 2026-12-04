@@ -9,14 +9,17 @@
 
 ## Where it stands
 
-The roadmap's one row is pain 2, the spend of tokens ("расход первым", the person, 2026-11-25). In
-the Голос session's zone it is the reply's form: the rules every session reads — on 2026-12-04 the
+The roadmap's first milestone is that a session spends at least 20% fewer tokens on the harness's
+own text per turn, serving pain 2 ([the roadmap](../roadmap.md); the person, 2026-11-25 and
+2026-12-04,
+[q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md)
+decisions 3 and 4). In the Голос session's zone it is the reply's form: the rules every session reads — on 2026-12-04 the
 entry file's reply-form passages and debugging's block were about 750 and 270 of its 4976 words —
 and what each reply prints: in this session's replies of 2026-12-02 to 12-04 the frame (the 🪢
 header with a linked entry per running session, the head table, the commits and counters tables,
 the footnotes and marks) ran to roughly a third of a reply. Both counts are the session's own
 rough reading, not a measure. Taken up on Путь's interim advice: with nothing waiting in its branch,
-a session takes a free question in its zone that leads to the roadmap's row (q-k4jtum).
+a session takes a free question in its zone that leads to the roadmap's row (q-k4jtum when-nothing-in-its-branch-waits-on-the-person).
 
 Agreed (the person, 2026-12-04): the frame is measured element by element (decision 1); the 🪢
 table goes with the rules tied to it, sent to the Хранилище session for the session mechanism's rule

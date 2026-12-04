@@ -22,9 +22,9 @@ names.
 It is **installed**. A tree without it shows nothing of its working and reads no `debug`; the
 parts table below is what an installer adds and an uninstaller removes.
 
-**What is here** is the declaration and three rules: the announce line, D1, and a pair, one of
-which a tree carries at a time — D2 at `off`, a reply keeping its machinery out; D3 at `on`, a
-reply showing it. What a reply shows debug or not is not this mechanism's.
+**What is here** is the declaration and three rules: the announce line, D1 · a session announces
+the contract it read, and a pair, one of which a tree carries at a time — D2 · a reply keeps its
+machinery out, at `off`; D3 · a reply shows its machinery, at `on`. What a reply shows debug or not is not this mechanism's.
 
 ## Moments
 
