@@ -15,6 +15,13 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v153 — 2026-12-04
+
+**D3 named by its heading** — the sentence on a reply in a turn another session's message started
+cited D3 by its id alone; it now reads "over D3 — a reply shows its machinery", as the entry file's
+Never an id alone asks. The maintenance pass with no person found it, the Хранитель session
+relayed it.
+
 ## v152 — 2026-12-04
 
 **The wrong session may still send it on** — L13 of v151 corrected: the session given another

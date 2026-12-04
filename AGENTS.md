@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v152, 2026-12-04.
+Entry contract: v153, 2026-12-04.
 
 ## General rules
 
@@ -87,9 +87,9 @@ together. The rest are rows of the `| ⚖️ Decisions |` table that opens the f
 decision told out, one plain line each saying what is to be decided; a table left empty is not
 drawn.
 
-A reply in a turn another session's message started carries no table and no frame, over D3,
-save the ⚖️ table where the turn changed what waits on the user; text the turn wrote stands
-under its header in the next reply to the person.
+A reply in a turn another session's message started carries no table and no frame, over D3 — a
+reply shows its machinery, save the ⚖️ table where the turn changed what waits on the user; text
+the turn wrote stands under its header in the next reply to the person.
 </straw-dog>
 
 <installed by="ticket">
