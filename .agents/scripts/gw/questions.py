@@ -435,6 +435,7 @@ def _former_ids_named(root: Path, entries: list[Entry]) -> list[Finding]:
     if not table:
         return []
     findings: list[Finding] = []
+    index = {read.identity: read for read in entries if read.identity}
     for name in [read.record for read in entries] + sessions.records(root):
         inside = False
         for number, line in enumerate((root / name).read_text(encoding="utf-8").splitlines(), 1):
@@ -443,10 +444,10 @@ def _former_ids_named(root: Path, entries: list[Entry]) -> list[Finding]:
                 continue
             for found in [] if inside else _BARE_ID.findall(line):
                 if found in table:
-                    findings.append(Finding(name, number, f"names {found}, which is now {table[found]}"))
+                    findings.append(Finding(name, number, f"names {found}, which is now {_named(index, table[found])}"))
     for name, number, identity in question_bindings(root):
         if identity in table:
-            findings.append(Finding(name, number, f"binds {identity}, which is now {table[identity]}"))
+            findings.append(Finding(name, number, f"binds {identity}, which is now {_named(index, table[identity])}"))
     return findings
 
 
@@ -545,10 +546,18 @@ def former_ids(root: Path) -> dict[str, str]:
     return {row.group(1): row.group(2) for row in rows if row}
 
 
-def now_called(root: Path, identity: str) -> str:
-    """What to tell one who names an id the migration replaced: the id it gave, or nothing."""
+def now_called(root: Path, identity: str, index: dict[str, Entry] | None = None) -> str:
+    """What to tell one who names an id the migration replaced: the id it gave, with its words
+    where the index holds it, or nothing."""
     given = former_ids(root).get(identity)
-    return f"; {identity} is now {given}" if given else ""
+    return f"; {identity} is now {_named(index or {}, given)}" if given else ""
+
+
+def _named(index: dict[str, Entry], identity: str) -> str:
+    """A question by its id and its words, as the window writes them, where the index holds it:
+    never an id alone (the user, 2026-12-04)."""
+    entry = index.get(identity)
+    return f"{identity} {entry.question}" if entry is not None else identity
 
 
 # --- reading an entry ---------------------------------------------------------------------------
@@ -1005,7 +1014,7 @@ def _unmarked_suspects(entries: list[Entry], index: dict[str, Entry]) -> list[Di
                 Diagnostic(
                     read.record,
                     read.parts["part of"].line,
-                    f"is closed under {parent.identity}, which was superseded, and is not suspect",
+                    f"is closed under {parent.identity} {parent.question}, which was superseded, and is not suspect",
                 )
             )
         for identity in read.dependencies:
@@ -1014,7 +1023,7 @@ def _unmarked_suspects(entries: list[Entry], index: dict[str, Entry]) -> list[Di
                     Diagnostic(
                         read.record,
                         read.parts["depends on"].line,
-                        f"is closed, depends on {identity}, which is open, and is not suspect",
+                        f"is closed, depends on {_named(index, identity)}, which is open, and is not suspect",
                     )
                 )
     return notes
@@ -1043,7 +1052,7 @@ def _likely_twins(entries: list[Entry]) -> list[Finding]:
                     Finding(
                         other.record,
                         1,
-                        f"{one.identity} and {other.identity} may be one question: both ask about "
+                        f"{one.identity} {one.question} and {other.identity} may be one question: both ask about "
                         + ", ".join(sorted(shared)),
                     )
                 )
@@ -1329,7 +1338,7 @@ def window(root: Path, tag: str, full: bool = False) -> str:
         # to do and the turn's `at` went unmade (rule failure 16). It names the choice and fills in
         # no id: the stored one, offered as the call, read as the placement (rule failure 18).
         return (
-            f"window unchanged since your last one: {held.tag} at {held.current or 'no position yet'}; "
+            f"window unchanged since your last one: {_session_named(store, held.tag)} at {_position(store, held.current)}; "
             f"say what this turn is — on a question, `questions.py at q-N --session {held.tag}` on the "
             f"one that contains the message; a process, no call — "
             f"or `--window --session {held.tag} --full` to draw it again\n{counters}"
@@ -2321,7 +2330,7 @@ def _root_lines(store: Store, path: list[Entry]) -> list[str]:
     shown = path + [child for read in path for child in store.children.get(read.identity or "", [])]
     opened = sum(1 for read in below if read.open)
     return (
-        [f"open under this root ({root.identity}): {opened}; `--tree q-N` draws what stands under one", ""]
+        [f"open under this root ({root.identity} {root.question}): {opened}; `--tree q-N` draws what stands under one", ""]
         + _section(
             "suspect under this root:",
             [f"  {_line(read)}" for read in below if read.suspect and read not in shown],
@@ -2485,10 +2494,11 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
         print(f"{said.question} asks nobody; nothing written")
     for record in written.entries:
         print(f"wrote {record}")
+    index = read_store(root).index if written.opened or written.reworded else {}
     for identity in written.opened:
-        print(f"opened {identity}")
+        print(f"opened {_named(index, identity)}")
     for identity in written.reworded:
-        print(f"reworded {identity} {read_store(root).index[identity].question}")
+        print(f"reworded {identity} {index[identity].question}")
     if written.session is not None:
         print(_landed(root, written.session.current, left))
     return 0
@@ -2739,7 +2749,7 @@ class _Draft:
         read = self._existing(identity)
         if not read.open:
             state = read.parts["state"].value
-            raise Refused(f"`at {identity}`: {identity} is {state}; a position is an open question")
+            raise Refused(f"`at {identity}`: {_named(self.index, identity)} is {state}; a position is an open question")
         self._reach(read)
 
     def _reach(self, read: Entry) -> None:
@@ -2771,7 +2781,10 @@ class _Draft:
         if clause.lower:
             lower = self._existing(clause.lower)
             if lower.parent != clause.other:
-                raise Refused(f"`open --between {clause.other} {clause.lower}`: {clause.lower} is not part of {clause.other}")
+                raise Refused(
+                    f"`open --between {clause.other} {clause.lower}`: {_named(self.index, clause.lower)} is not part of "
+                    f"{_named(self.index, clause.other or '')}"
+                )
             self._seat(lower, identity)
 
     def _free_id(self) -> str:
@@ -2810,7 +2823,7 @@ class _Draft:
             raise Refused(f"`reword {identity}` gives no words")
         if not read.open:
             state = read.parts["state"].value
-            raise Refused(f"`reword {identity}`: {identity} is {state}; it keeps the words it was answered under")
+            raise Refused(f"`reword {identity}`: {_named(self.index, identity)} is {state}; it keeps the words it was answered under")
         if words == read.question:
             raise Refused(f"`reword {identity}`: it already reads so")
         self.reworded.append(identity)
@@ -2834,7 +2847,10 @@ class _Draft:
         """One dependency lifted; the part goes with the last."""
         waiting, awaited = self._existing(clause.question or ""), clause.other or ""
         if awaited not in waiting.dependencies:
-            raise Refused(f"`undepend {waiting.identity} --on {awaited}`: {waiting.identity} does not depend on {awaited}")
+            raise Refused(
+                f"`undepend {waiting.identity} --on {awaited}`: {waiting.identity} {waiting.question} does not depend on "
+                f"{_named(self.index, awaited)}"
+            )
         left = [each for each in waiting.dependencies if each != awaited]
         self._put(_with(waiting, **{"depends on": ", ".join(left) or None}))
 
@@ -2849,7 +2865,7 @@ class _Draft:
             ]
             if left:
                 raise Refused(
-                    f"`close {closing.identity} pruned` leaves {', '.join(left)} open under it; move out "
+                    f"`close {closing.identity} pruned` leaves {'; '.join(_named(self.index, each or '') for each in left)} open under it; move out "
                     "the ones that stand alone and close the rest first"
                 )
         waiting = waiting_decisions(self.root, closing)
@@ -2877,7 +2893,8 @@ class _Draft:
         target = self._existing(target_id)
         if not target.open:
             raise Refused(
-                f"`close {closing.identity} {kind}`: {closing.identity} asks the person, and {target_id} is "
+                f"`close {closing.identity} {kind}`: {closing.identity} {closing.question} asks the person, and "
+                f"{target_id} {target.question} is "
                 "closed; a decision waiting on the person goes on only in an open question"
             )
         dates = [said.value for said in (closing.parts["asks"], target.parts.get("asks")) if said is not None]
@@ -2893,7 +2910,7 @@ class _Draft:
         read = self._existing(clause.question or "")
         if not read.open:
             state = read.parts["state"].value
-            raise Refused(f"`ask {read.identity}`: {read.identity} is {state}; only an open question asks the person")
+            raise Refused(f"`ask {read.identity}`: {read.identity} {read.question} is {state}; only an open question asks the person")
         if "asks" not in read.parts:
             self._put(_with(read, asks=f"the person, {self.now:%Y-%m-%d}"))
 
@@ -2957,7 +2974,7 @@ class _Draft:
         read = self.index.get(identity)
         if read is None:
             raise Refused(
-                f"no entry holds {identity}{now_called(self.root, identity)} — draw the window again, "
+                f"no entry holds {identity}{now_called(self.root, identity, self.index)} — draw the window again, "
                 "`--window --session <tag> --full`"
             )
         return read
@@ -2973,7 +2990,7 @@ class _Draft:
         own words."""
         for identity in self.changed:
             if identity in self.new and _files_holding(self.root, identity):
-                raise Taken(f"{identity} was written by another session since this call read the store")
+                raise Taken(f"{_named(self.index, identity)} was written by another session since this call read the store")
             if identity in self.new:
                 continue
             record = self.index[identity].record

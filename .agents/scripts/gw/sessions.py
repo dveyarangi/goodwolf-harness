@@ -108,18 +108,21 @@ def main(argv: list[str], root: Path, now: datetime | None = None) -> int:
     try:
         if len(argv) == 3 and argv[:2] == ["--end", "--session"]:
             ended = end(root, argv[2], now)
-            print(f"ended {ended.tag} at {ended.current or 'no position'}")
+            print(f"ended {ended.tag} at {question_named(_index(root), ended.current) if ended.current else 'no position'}")
             return 0
         if len(argv) == 4 and argv[0] == "--hold" and argv[2] == "--session":
             index = _index(root)
             holding, let_go = hold(root, argv[3], argv[1], index, now)
-            print(f"{holding.tag} holds {holding.holds} ({owner_of(index, holding.holds)})")
+            print(f"{session_named(holding)} holds {question_named(index, holding.holds)} ({owner_of(index, holding.holds)})")
             _say_let_go(index, let_go)
             return 0
         if len(argv) == 4 and argv[0] == "--take" and argv[2] == "--session":
             index = _index(root)
             holding, holder, let_go = take(root, argv[3], argv[1], index, now)
-            print(f"{holding.tag} holds {holding.holds} ({owner_of(index, holding.holds)}), taken from {holder}")
+            print(
+                f"{session_named(holding)} holds {question_named(index, holding.holds)} ({owner_of(index, holding.holds)}),"
+                f" taken from {session_named(holder)}"
+            )
             _say_let_go(index, let_go)
             return 0
         if len(argv) == 4 and argv[0] == "--name" and argv[2] == "--session":
@@ -527,13 +530,13 @@ def hold(root: Path, tag: str, unit: str, index: dict, now: datetime) -> tuple[S
     others = [each for each in rows(root)[0] if each.holds == unit and each.tag != tag]
     holder = next((each for each in others if each.running), None)
     if holder is not None:
-        _refuse(f"{unit} is held by {holder.tag}, a running session; `--take` takes it over, by the person's word")
+        _refuse(f"{question_named(index, unit)} is held by {session_named(holder)}, a running session; `--take` takes it over, by the person's word")
     for ended in others:
         _mark_taken(root, ended, tag)
     return _take_into(root, held_row, unit, now), let_go
 
 
-def take(root: Path, tag: str, unit: str, index: dict, now: datetime) -> tuple[Session, str, str | None]:
+def take(root: Path, tag: str, unit: str, index: dict, now: datetime) -> tuple[Session, Session, str | None]:
     """The session takes over a unit another running session holds, by the person's word: the
     unit enters this session's row, and the holder's keeps the mark of who took it in its place,
     so a holder still alive learns its unit is gone. The same word lets go the unit this session
@@ -544,15 +547,15 @@ def take(root: Path, tag: str, unit: str, index: dict, now: datetime) -> tuple[S
     held_row = held(root, tag)
     _refuse_unless_a_unit(root, index, unit)
     if held_row.holds == unit:
-        _refuse(f"{tag} holds {unit} already")
+        _refuse(f"{session_named(held_row)} holds {question_named(index, unit)} already")
     others = [each for each in rows(root)[0] if each.holds == unit and each.tag != tag]
     holder = next((each for each in others if each.running), None)
     if holder is None:
-        _refuse(f"no running session holds {unit}; `--hold` takes it")
+        _refuse(f"no running session holds {question_named(index, unit)}; `--hold` takes it")
     let_go = held_row.holds
     for other in others:
         _mark_taken(root, other, tag)
-    return _take_into(root, held_row, unit, now), holder.tag, let_go
+    return _take_into(root, held_row, unit, now), holder, let_go
 
 
 def release(root: Path, tag: str, now: datetime) -> Session:
@@ -617,7 +620,7 @@ def _mark_taken(root: Path, holder: Session, taker: str) -> None:
 
 def _say_let_go(index: dict, let_go: str | None) -> None:
     if let_go:
-        print(f"let go {let_go} ({owner_of(index, let_go)}), now nobody's")
+        print(f"let go {question_named(index, let_go)} ({owner_of(index, let_go)}), now nobody's")
 
 
 def owner_of(index: dict, unit: str | None) -> str:
@@ -636,16 +639,28 @@ def owner_of(index: dict, unit: str | None) -> str:
     return f"{text} {slug.group(1)}" if slug else text
 
 
+def question_named(index: dict, identity: str | None) -> str:
+    """A question by its id and its words, as the window writes them, where the index holds it:
+    never an id alone (the user, 2026-12-04)."""
+    entry = index.get(identity or "")
+    return f"{identity} {entry.question}" if entry is not None else str(identity)
+
+
+def session_named(held_row: Session) -> str:
+    """A session by its name beside its tag, where it bears one."""
+    return f"{held_row.name} {held_row.tag}" if held_row.name else held_row.tag
+
+
 def _refuse_unless_a_unit(root: Path, index: dict, unit: str) -> None:
     entry = index.get(unit)
     if entry is None:
         from questions import now_called  # noqa: PLC0415  (it imports this module)
 
-        _refuse(f"no entry holds {unit}{now_called(root, unit)}")
+        _refuse(f"no entry holds {unit}{now_called(root, unit, index)}")
     if not entry.open:
-        _refuse(f"{unit} is closed, and a closed question is no unit")
+        _refuse(f"{question_named(index, unit)} is closed, and a closed question is no unit")
     if "owner" not in entry.parts:
-        _refuse(f"{unit} has no owner, so it is no unit: a unit is an open question the record of its work answers")
+        _refuse(f"{question_named(index, unit)} has no owner, so it is no unit: a unit is an open question the record of its work answers")
 
 
 def _refuse(reason: str) -> None:
@@ -739,7 +754,7 @@ def check(root: Path, index: dict) -> tuple[list, list, list]:
         if held_row.name and (others := [other.tag for other in sessions if other.name == held_row.name and other.tag != held_row.tag])
     ]
     findings = [
-        Finding(held_row.record, held_row.line, f"{held_row.tag} stands at {held_row.current}, which is closed")
+        Finding(held_row.record, held_row.line, f"{held_row.tag} stands at {question_named(index, held_row.current)}, which is closed")
         for held_row in sessions
         if held_row.running and (standing := index.get(held_row.current or "")) is not None and not standing.open
     ]
@@ -752,20 +767,21 @@ def _held_findings(holding: list[Session], index: dict, finding: type) -> list:
     unit held by two running sessions. Each writes its own row and nothing locks a hold, so the
     check is what shows two sessions that took one unit at once."""
     closed = [
-        finding(held_row.record, held_row.line, f"{held_row.tag} holds {held_row.holds}, which is closed")
+        finding(held_row.record, held_row.line, f"{held_row.tag} holds {question_named(index, held_row.holds)}, which is closed")
         for held_row in holding
         if (unit := index.get(held_row.holds)) is not None and not unit.open
     ]
     twice = [
-        finding(held_row.record, held_row.line, f"{held_row.tag} holds {held_row.holds}, which {', '.join(others)} holds too")
+        finding(held_row.record, held_row.line, f"{held_row.tag} holds {question_named(index, held_row.holds)}, which {', '.join(others)} holds too")
         for held_row in holding
-        if (others := [other.tag for other in holding if other.holds == held_row.holds and other.tag != held_row.tag])
+        if (others := [session_named(other) for other in holding if other.holds == held_row.holds and other.tag != held_row.tag])
     ]
     return closed + twice
 
 
 def _index(root: Path) -> dict:
-    """The store's entry index, for the check alone; a tree with no store has an empty one."""
+    """The store's entry index, for the check and for the questions a call names; a tree with no
+    store has an empty one."""
     from questions import STORE, read_store  # noqa: PLC0415
 
     return read_store(root).index if (root / STORE).is_dir() else {}

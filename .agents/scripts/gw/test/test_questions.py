@@ -1178,7 +1178,7 @@ class TheWindow(Rendered):
 
         self.assertIn("under q-0001: q-0003 [open] Who writes it?\n", text)
         self.assertNotIn("q-0007", text)
-        self.assertIn("open under this root (q-0001): 6; `--tree q-N` draws what stands under one", text)
+        self.assertIn("open under this root (q-0001 Which store holds the questions?): 6; `--tree q-N` draws what stands under one", text)
         self.assertIn("q-0007", under)
 
     def test_a_root_of_hundreds_of_open_questions_leaves_a_window_a_host_shows_whole(self) -> None:
@@ -1379,7 +1379,7 @@ class TheCount(Rendered):
 
     def test_the_wake_and_a_start_after_a_compaction_carry_the_short_window(self) -> None:
         for text in (self.said("--wake", "--session", "s-alpha")[1], questions._started(self.root, "s-alpha", "compact", NOW)):
-            self.assertIn("open under this root (q-0001):", text)
+            self.assertIn("open under this root (q-0001 Which store holds the questions?):", text)
 
 
 class TheTree(Rendered):
@@ -2432,7 +2432,7 @@ class Refusals(Declared):
         self.assertRefused("no entry holds q-0099", "lean", "q-0099", "a lean")
 
     def test_a_between_whose_lower_is_not_part_of_the_upper(self) -> None:
-        self.assertRefused("q-0004 is not part of q-0003", "open", "Misplaced?", "--between", "q-0003", "q-0004")
+        self.assertRefused("q-0004 Which parts are optional? is not part of q-0003 How is a subtree archived?", "open", "Misplaced?", "--between", "q-0003", "q-0004")
 
     def test_a_move_that_makes_a_cycle(self) -> None:
         self.assertRefused("cycle", "move", "q-0002", "--under", "q-0004")
@@ -2443,7 +2443,7 @@ class Refusals(Declared):
         self.assertRefused("cycle", "depend", "q-0003", "--on", "q-0004")
 
     def test_a_prune_that_leaves_an_open_child(self) -> None:
-        self.assertRefused("leaves q-0007 open", "close", "q-0003", "pruned", "not worth holding")
+        self.assertRefused("leaves q-0007 Who moves a subtree? open", "close", "q-0003", "pruned", "not worth holding")
 
     def test_a_kind_without_its_pointer(self) -> None:
         self.assertRefused("no answer", "close", "q-0004", "decided")

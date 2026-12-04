@@ -339,7 +339,7 @@ class TheHook(Hooked):
         self.assertIn("current: q-0004", self.context(first))
         self.assertEqual("UserPromptSubmit", json.loads(first)["hookSpecificOutput"]["hookEventName"])
         self.assertIn("window unchanged since your last one", self.context(second))
-        self.assertIn("s-alpha at q-0004; say what this turn is", self.context(second))
+        self.assertIn("s-alpha at q-0004 Which parts are optional?; say what this turn is", self.context(second))
         self.assertIn("`questions.py at q-N --session s-alpha` on the one that contains the message", self.context(second))
         self.assertIn("a process, no call", self.context(second))
         self.assertNotIn("questions.py at q-0004", self.context(second))
@@ -796,7 +796,7 @@ class TheSessionsOwnCommands(Rendered):
     def test_end_is_the_sessions_own_and_prints_where_it_stopped(self) -> None:
         status, said = self.said_to_sessions("--end", "--session", "s-alpha")
 
-        self.assertEqual((0, "ended s-alpha at q-0004\n"), (status, said))
+        self.assertEqual((0, "ended s-alpha at q-0004 Which parts are optional?\n"), (status, said))
         self.assertIn("s-alpha ended 2026-09-29T12:00Z q-0004 q-0002,q-0001", session_lines(self.root))
 
     def test_end_of_a_session_nobody_registered_is_refused(self) -> None:

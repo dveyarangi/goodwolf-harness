@@ -203,7 +203,7 @@ class AMigratedTree(RepositoryCase):
 
         findings = [note.finding for note in questions.check(self.root).findings]
 
-        self.assertIn(f"names q-0001.0001, which is now {self.new('q-0001.0001')}", findings)
+        self.assertIn(f"names q-0001.0001, which is now {self.new('q-0001.0001')} Child one?", findings)
 
 
 class NamedByWords(RepositoryCase):
