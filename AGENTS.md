@@ -156,15 +156,6 @@ written out, never named after the ticket it will belong to.
 </installed>
 
 <installed by="session">
-**S4** One party's work or claim colliding with another's — another session standing
-where this one works — met and not resolved, is a row under `| 🪢 Tangle |`, even where a record's
-disagreement is what shows it. The 🪢 table's header lists every running session's question, this
-one's included, on one line, each by its id linked to its entry and its slug beside it, `—` for a
-session with no position; each collision is a row under it, naming the sessions it involves by
-their names. The table stands
-whenever another session runs: its header is enough, with no collision under it, and it opens the
-reply.
-
 **S6** Run `/recall` first in every conversation, whatever the first message says. A conversation the host
 resumes under a new id is the same conversation: its context holds the recall it ran.
 

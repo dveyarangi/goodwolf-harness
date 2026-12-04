@@ -108,7 +108,6 @@ for this mechanism.
 | a row bearing no name, ended for seven days, is removed | `.agents/scripts/gw/sessions.py` | |
 | a session that holds a role names its row, and the name passes with the row | `.agents/scripts/gw/sessions.py` | |
 | rows a wake changed in other sessions' files are committed | `.agents/skills/maintain/SKILL.md` | |
-| a reply shows the sessions it runs beside, under debug | `AGENTS.md` | |
 | a recall re-ranks nothing another running session is on | `.agents/skills/recall/SKILL.md` | |
 | a commit holds one session's work alone | `.agents/skills/commit/SKILL.md` | |
 | an agent's commit that names no paths is stopped by Git, in a clone whose `pre-commit` calls the script | `.agents/scripts/gw/pre_commit.sh` | |
@@ -166,7 +165,7 @@ for this mechanism.
 - **The check's report** — *what exists* — read by `/maintain` at its pass, by `/verify` through
   the verification set and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method.
 - **The rules file** — *what must always hold* — read by the installer alone. Its blocks sit in
-  `/recall` (S1, S11), `/conclude` (S2), `/maintain` (S3), the entry file's general rules (S4, S6, S9, S10),
+  `/recall` (S1, S11), `/conclude` (S2), `/maintain` (S3), the entry file's general rules (S6, S9, S10),
   `/commit` (S5), and `/plan` and `/implement` (S7).
 - **The refusal of a bare commit**, `pre_commit.sh` — *what must always hold* — read by the agent,
   from Git, at a commit that names no paths: S5 held where the commit is made, which a rule in
