@@ -55,8 +55,4 @@ remaining children; nothing waits on the person until it is opened.
    may inject into them** — the user, 2026-11-16: "align maintain impact - это не практика ... и
    используются не только кольцом. но могут населяться практикой".
 
-**The ticket record assumes one maintainer.** Both adoption panels of 2026-09-26
-([record](../research/adoption-panel-2026-09-26.md)) found it: global ticket positions in one
-queue table collide across branches when several developers mint at once, and a team with its
-own tracker would run two. Evidence for the ticket record being practice — the part that yields
-to a project's own tracker — not a decision about how.
+Evidence: [q-qmq6ty](evidence/q-qmq6ty.md)
