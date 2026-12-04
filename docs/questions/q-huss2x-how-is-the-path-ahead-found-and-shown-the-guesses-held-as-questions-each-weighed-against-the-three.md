@@ -37,7 +37,7 @@ whole, counted*).
 **Open.** The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 
-**Next.** The question store's keeper builds the window's change, then the path's; nothing waits on the person.
+**Next.** The window is drawn again only when what it shows moved, landed 2026-12-04; what more of it goes waits on the person at the question store's keeper, Хранилище. Then Хранилище builds the path's view; nothing of it waits on the person.
 
 
 ## Decisions

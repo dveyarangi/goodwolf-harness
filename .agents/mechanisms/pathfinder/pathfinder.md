@@ -47,7 +47,7 @@ person first orders the work; a tree with none has no order yet.
 | a roadmap row narrows a pain by the cause the person meant | the user, 2026-12-04; the text the agent's |
 | a roadmap row says who decided it and links the decision, no quotes | the agent's proposal, agreed by the user, 2026-12-04 |
 | a roadmap row is a milestone with its measure, leaving when reached | the agent's proposal, agreed by the user, 2026-12-04 |
-| the path at a wake shows under each roadmap row its open questions, free and waiting; to be built in the question store's script | the agent's proposal, agreed by the user, 2026-12-04 |
+| the path at a wake shows under each roadmap row its open questions, free and waiting<straw-dog question="q-huss2x">; to be built in the question store's script</straw-dog> | the agent's proposal, agreed by the user, 2026-12-04 |
 
 ## Moments
 
@@ -84,7 +84,7 @@ person first orders the work; a tree with none has no order yet.
 
 ## What it produces, and who reads it
 
-- **The roadmap** — *what it intends to become* — read by whoever recommends what comes next,
+- **The roadmap**, `docs/roadmap.md` — *what it intends to become* — read by whoever recommends what comes next,
   and by the person ordering the work.
 - <straw-dog question="q-p7qw6i">**The board** — *what exists* — drawn for the person who asks to see
   the work or after an order changed, read by them; kept nowhere, drawn anew from the records each
