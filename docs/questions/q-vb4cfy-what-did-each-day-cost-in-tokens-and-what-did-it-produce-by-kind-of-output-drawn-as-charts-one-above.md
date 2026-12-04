@@ -12,36 +12,33 @@
 
 Two rows of charts by day on one time axis: above, the tokens each day spent; below, what it
 produced, by kind of output *(the person, 2026-12-04: «давай сделаем графики, по дням, сколько
-токенов мы расходовали, а под ним графики сколько мы создали, по типам аутпутов»)*. History
-reaches back to 2026-09-05 in the host's transcripts and in git alike.
+токенов мы расходовали, а под ним графики сколько мы создали, по типам аутпутов»)*. Agreed with
+the person, 2026-12-04, in three answers — «б, б, б», «Both as recommended», «All as
+recommended» — and «а, и game-delta»:
 
-Agreed *(the person, 2026-12-04, «б, б, б — согласен со всеми тремя»)*:
-
-1. **The trees**: this tree and the product trees, each a column of its own — fimonitor,
-   DriftSense's `agents` with the product repositories it writes to, meteoscape, and game-delta
-   *(«а, и game-delta»)*. The 2026-10-11 decision that cost is measured on product work stands; this
-   tree is drawn beside it.
+1. **The trees**, a column each: this one; fimonitor; DriftSense's `agents` with the three product
+   repositories it writes to, `admin`, `static_frontend_farmer` and `wrf_coordinator` *(its keeper,
+   the 🐺 Harness session)*; frost_map with `forecast_collector`, which is frost_map's *(the person,
+   2026-11-27)*; meteoscape; game-delta. A repository's worktrees count to it. The 2026-10-11
+   decision that cost is measured on product work stands, this tree drawn beside it.
 2. **The token**: units at the API's price ratios, as the measure of 2026-11-25 counts them — a
    cache read 0.1, a cache write 1.25 or 2, an output token 5 — each day's bar split by what woke the
    turn: the person, another session, subagents, a subagent returning, a compaction.
-3. **The kinds of output**: commits by the loop step their prefix names, stacked; beside them, thin
-   lines for questions opened and closed, tickets minted and done, and entry-contract versions.
-   Prefixes outside L8's closed list are mapped to its steps, the table shown to the person before
-   anything is drawn.
-
-DriftSense's `agents` writes to three product repositories, `admin`, `static_frontend_farmer` and
-`wrf_coordinator`, none with an install of its own; `frost_map` is a tree of its own, and
-`forecast_collector` is frost_map's *(its keeper, the 🐺 Harness session, 2026-12-04, asked on the
-person's word; forecast_collector frost_map's by the person, 2026-11-27)*.
-
-Agreed *(the person, 2026-12-04, «Both as recommended»)*:
-
-4. **Where they live**: a script beside the measure of 2026-11-25 under `docs/research/` draws an
+3. **The output**: commits stacked by kind, each column in its own tree's words — the loop step
+   where the tree names its commits so, the Conventional Commits type in fimonitor and game-delta;
+   beside them thin lines, where a tree keeps them, for questions opened and closed, tickets minted
+   and done, and entry-contract versions.
+4. **Prefixes outside L8's list**, mapped to its steps: RULE, RULE-FAILURE(S), REGISTER, ENTRY,
+   LOCAL, MECHANISM, SKILL, HARNESS, PRODUCT to ALIGN; RFC, SPEC, IMPACT to PLAN; TICKETS to TICKET;
+   CODE, CI, CICD, SCRIPTS to IMPLEMENT; RESEARCH, EVIDENCE, AUDIT, ACP to DISCOVER; DOCS, README,
+   GLOSSARY, ARCHITECTURE, EDGE, SCRUB, CHORE to MAINTAIN; QUESTIONS, QUEUE, SESSION(S), CLOSE,
+   ORDER to a grey band of the store's own writes, no step.
+5. **Where they live**: a script beside the measure of 2026-11-25 under `docs/research/` draws an
    HTML page outside the repository, shown to the person and redrawn on their asking; the
    repository holds the script and no project's figures. A tool the harness ships waits on
    [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s
    own align.
-5. **The span**: from 2026-09-05, a bar per day and a seven-day moving average over it.
+6. **The span**: from 2026-09-05, the first day of both the transcripts and git, a bar per day and
+   a seven-day moving average over it.
 
-Open: whether frost_map, named on 2026-10-11, takes a column; the table mapping commit prefixes
-outside L8's list to its steps, shown before anything is drawn.
+Next: the person accepts this, then the script is written and the first page shown.
