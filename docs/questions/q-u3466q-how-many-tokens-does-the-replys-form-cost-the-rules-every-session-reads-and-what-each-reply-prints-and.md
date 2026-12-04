@@ -4,6 +4,7 @@
 - **part of** q-53jkvy
 - **state** open
 - **rung** self-improvement: the method, development: a product slice
+- **asks** the person, 2026-12-04
 - **opened** 2026-12-04T00:05:12Z
 - **struck** 0, last 2026-12-04T00:05Z
 
@@ -23,10 +24,17 @@ table goes with the rules tied to it, sent to the Хранилище session for
 and to the Хранитель session for the entry file's mentions; debugging's D3 no longer names it,
 5233cc86 (decision 2).
 
-Open: which other parts go, shrink or move behind `debug`, once measured.
+Measured (evidence: *The frame measured by element*): in the 356 replies of 2026-11-25 to 12-04
+the frame took about half the characters; the 🪢 table, now gone, was the largest part, 13.9%; then
+the decisions table 8.0%, the head table 4.7%, the commits and counters 2.3%, footnotes 1.7%, marks
+under 1% each. Link targets, mostly paths to question entries, took 20.3% of all characters, across
+every element. The rules every session reads: the reply's form and debugging's block, 940 of the
+entry file's 4,840 words at v146.
 
-Next: a subagent measures the frame by element over the transcripts since 2026-11-25; its numbers
-come to the person.
+Open: which parts go, shrink or move behind `debug`; whether a question in a reply is linked at
+every mention.
+
+Next: the person decides what to cut first.
 
 ## Decisions
 
@@ -35,3 +43,5 @@ come to the person.
 2. The 🪢 table goes, with the rules tied to it: the person's "шапку 🪢 можно думаю убрать уже, как и
    связанное с ней правила. агенты вроде работают нормально, не путаются. шапка была нужна чтобы
    агенты видели друг друга, а я их" *(the person, 2026-12-04, to the Голос session)*.
+
+Evidence: [q-u3466q](evidence/q-u3466q.md)
