@@ -345,17 +345,28 @@ class TheHook(Hooked):
         self.assertNotIn("questions.py at q-0004", self.context(second))
         self.assertNotIn("path (root to current):", self.context(second))
 
-    def test_a_moved_position_or_a_changed_entry_draws_the_window_again(self) -> None:
+    def test_a_moved_position_or_a_changed_entry_it_shows_draws_the_window_again(self) -> None:
         submit = {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit", "prompt": "next"}
         self.hook("claude-code", submit)
         self.said("at", "q-0002", "--session", "s-alpha")
 
         _, moved = self.hook("claude-code", submit)
-        self.said("lean", "q-0007", "by hand", "--session", "s-beta")
+        self.said("lean", "q-0002", "by hand", "--session", "s-beta")
         _, changed = self.hook("claude-code", submit)
 
         self.assertIn("current: q-0002", self.context(moved))
         self.assertIn("path (root to current):", self.context(changed))
+
+    def test_a_changed_entry_it_does_not_show_leaves_the_window_unchanged(self) -> None:
+        """The window is drawn again only when what it shows moved: a write a turn does not read
+        costs no window (the path's order, the person, 2026-12-04)."""
+        submit = {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit", "prompt": "next"}
+        self.hook("claude-code", submit)
+
+        self.said("lean", "q-0007", "by hand", "--session", "s-beta")
+        _, after = self.hook("claude-code", submit)
+
+        self.assertIn("window unchanged", self.context(after))
 
     def test_another_sessions_move_alone_does_not_redraw_it(self) -> None:
         """q-0007 is stamped first, since the first reach of an entry older than the count writes

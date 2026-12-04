@@ -66,8 +66,8 @@ told-out decision names no question, since a mark lost costs a wait and a stale 
 last wait's mark comes off by `unask` as its decision is recorded, or by the question's close.
 Nothing is said back. The window lists the branch's marks, the rows the reply shows.
 A window stays in the conversation once drawn, so the next is drawn
-only when an entry, the session's position or unit, or the unit another running session holds
-moved, and again at a start or after a compaction. It is kept under a host's cap on what a hook
+only when what it shows moved — another running session read for the unit it holds, never its
+position — and again at a start or after a compaction. It is kept under a host's cap on what a hook
 puts in front of the agent, past which the host shows the beginning alone.
 Either form ends with the counters — the tree's open tickets, open questions and straw dogs, each
 with what came and went since the session's previous window, matched by name — since a ticket or

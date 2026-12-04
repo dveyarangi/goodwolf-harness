@@ -1331,7 +1331,8 @@ def window(root: Path, tag: str, full: bool = False) -> str:
     store = read_store(root, seen)
     held = sessions.held(root, tag)
     counters = _counters(root, store, tag)
-    fingerprint = _fingerprint(held, seen, store.sessions)
+    drawn = _drawn(store, held) + _own_copy(root)
+    fingerprint = _fingerprint(drawn)
     memory = sessions.memory(root, tag)
     if not full and memory.is_file() and memory.read_text(encoding="utf-8") == fingerprint:
         # The one line in front of most turns names the act, since "nothing moved" read as nothing
@@ -1343,7 +1344,6 @@ def window(root: Path, tag: str, full: bool = False) -> str:
             f"one that contains the message; a process, no call — "
             f"or `--window --session {held.tag} --full` to draw it again\n{counters}"
         )
-    drawn = _drawn(store, held) + _own_copy(root)
     memory.parent.mkdir(parents=True, exist_ok=True)
     memory.write_text(fingerprint, encoding="utf-8")
     return f"{drawn}\n\n{counters}"
@@ -2289,17 +2289,28 @@ def tree(root: Path, identity: str | None = None) -> str:
     return "\n".join(lines)
 
 
-def _fingerprint(held: sessions.Session, seen: dict[str, bytes], others: list[sessions.Session]) -> str:
-    """What a window was drawn from: this session's position, the unit it holds or the mark of one
-    taken from it, every other running session's held unit, and every entry's bytes. Another
-    session's position alone is not a change; a hold or a takeover is, since a session reads the
-    holds off its window before it acts on a unit."""
-    holds = sorted(f"{other.tag}={other.holds}" for other in others if other.running and other.holds and other.tag != held.tag)
-    own = f"{held.current}\n{held.holds}\n{held.taken}\n{held.taken_by}\n{','.join(holds)}\n"
-    digest = hashlib.sha256(own.encode())
-    for name in sorted(seen):
-        digest.update(name.encode() + b"\0" + seen[name] + b"\0")
-    return digest.hexdigest()
+ELSEWHERE = "other running sessions:"
+
+
+def _fingerprint(drawn: str) -> str:
+    """What a window shows, every other running session read for the unit it holds alone: it is
+    drawn again only when what a turn reads in it moved, never at a write it does not show (the
+    path's order, the person, 2026-12-04, «окно первым»). Another session's position alone is not a
+    change; a hold or a takeover is, since a session reads the holds off its window before it acts
+    on a unit."""
+    kept: list[str] = []
+    others = False
+    for line in drawn.splitlines():
+        if line == ELSEWHERE:
+            others = True
+        elif others and not line.startswith("  "):
+            others = False
+        if others and line.startswith("  "):
+            name = line.split(" at ", 1)[0]
+            held = line.find(", holding ")
+            line = name + (line[held:] if held >= 0 else "")
+        kept.append(line)
+    return hashlib.sha256("\n".join(kept).encode()).hexdigest()
 
 
 def _path_lines(path: list[Entry]) -> list[str]:
@@ -2389,7 +2400,7 @@ def _elsewhere_lines(store: Store, held: sessions.Session) -> list[str]:
         for other in store.sessions
         if other.running and other.tag != held.tag
     ]
-    return _section("other running sessions:", others) + [
+    return _section(ELSEWHERE, others) + [
         f"recently attached: {'; '.join(_position(store, each) for each in held.recent) or 'none'}",
     ]
 
