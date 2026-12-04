@@ -10,11 +10,13 @@
 
 ## Where it stands
 
-Two rules disagree on what the store takes. The entry file's Q1, which every session reads, opens
-whatever the docs and the code do not answer. The questions skill, *Who settles what is not found*,
-lets the dial settle it first: below the dial it is settled in the turn, and only what stays the
-person's and unsettled is opened. Under an unset dial every small choice stands above it, so the
-store fills with details of one feature — at least 8 of DriftSense's 25 entries were
+What the store takes was read two ways. The entry file's Q1, which every session reads, opens
+whatever the docs and the code do not answer. The questions skill's passage *Who settles what is
+not found* let the dial settle it first: below the dial it was settled in the turn, and only what
+stayed the person's and unsettled was opened. That clash is gone: the passage was cut from the
+skill with its shortening (bf3c85f1, the person's word to the keeper, 2026-12-04), and Q1 alone
+says what is opened. What Q1 leaves stands: under an unset dial it opens every small choice, so
+the store fills with details of one feature — at least 8 of DriftSense's 25 entries were
 ([lesson 1](../research/recipient-lessons-2026-11-24.md)). The person there: the store holds
 load-bearing questions and investigations, "not questions about how to draw a button".
 
@@ -24,12 +26,10 @@ alignment and written in its ticket or in the aligned question's body. There, th
 at the rung of a feature or of code fell from 15 of 25 before L7 to 2 of 37 after
 ([the audit](../research/harness-in-driftsense-audit.md), *Round 3*).
 
-Open:
-- Q1 to be brought to the skill, or the skill to Q1.
-- Whether the store takes a question by the weight of its answer, as L7 does, or by who decides
-  it, as the skill does.
+Open: whether the store takes a question by the weight of its answer, as L7 does, or by who
+decides it, as the cut passage did.
 
-Next: the second is the person's to decide, above the dial; amending Q1 on it is a rule's change,
-shown to the person before it lands.
+Next: that is the person's to decide, above the dial; amending Q1 on it is a rule's change, shown
+to the person before it lands.
 
 Evidence: [q-sa75ul](evidence/q-sa75ul.md)

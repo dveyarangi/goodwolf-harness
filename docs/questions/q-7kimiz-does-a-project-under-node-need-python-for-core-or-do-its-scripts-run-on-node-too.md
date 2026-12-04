@@ -26,7 +26,9 @@ tests calling them in-process and so testing no copy (evidence: *As it stood bef
 
 Open: which way, and on what recipient evidence; no recipient is recorded as refusing Python.
 
-Next: it waits on the walk of [q-yyr5br](q-yyr5br-what-turned-the-evaluating-agent-against-installing-and-what-answers-each-objection.md) reaching objection 20, or on a Node recipient that
-will not have Python; the choice is the person's, at a product slice.
+Next: it waits on which runtime the recipients have — a Node recipient that will not have Python
+— as the person's lean says; objection 20 in the walk of
+[q-yyr5br](q-yyr5br-what-turned-the-evaluating-agent-against-installing-and-what-answers-each-objection.md)
+waits on this answer, not this on it. The choice is the person's, at a product slice.
 
 Evidence: [q-7kimiz](evidence/q-7kimiz.md)

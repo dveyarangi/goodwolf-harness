@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0010.0250](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** the user, 2026-11-09: sixteen decisions derived from what the store rests on — one server, the questions on a branch of their own linked read-only at docs/q, random ids, a write committed before its answer; one machine built first, the other machines at q-56s4ar; next /impact and the re-cut of 01-0010.0250
+- **lean** the user, 2026-11-09 to 2026-11-20: nineteen decisions derived from what the store rests on — one server, the questions on a branch of their own linked read-only at docs/q, random ids, a write committed before its answer; one machine built first, the other machines at q-56s4ar; the /impact and the re-cut of 01-0010.0250 done 2026-11-09; next .0110, the questions on a branch of their own, built after /pack as the person ordered
 - **opened** 2026-10-25T20:22:01Z
 - **struck** 3, last 2026-11-15T17:36Z
 

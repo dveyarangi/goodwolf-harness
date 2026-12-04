@@ -143,3 +143,35 @@ Each subagent flagged, per batch, an entry a decision in force answers, one that
 - asks q-f6r3xb: approve the entry file's section order before 01-0017.0040 lands it.
 - asks q-m3pldh: via q-x6g4cx - mirror history or one commit per release.
 - drift (Практика's): 01-0010.0150.0030 flow says rules go into the local file (replaced 2026-10-26); makes q-6ezmbo's optional point its verification.
+
+## The flags sorted against what stands — 2026-12-04
+
+Decision 6's sort: two subagents that wrote none of the entries checked each of the 95 flagged
+questions against its entry, the docs, the code and git as they stood on 2026-12-04. None was
+answered outright by a home: q-2zouxq and q-pl3fwk are answered by their own or q-7ebz2f's
+decisions and wait on a build — q-pl3fwk on its ticket 01-0010.0250.0090 the-rows-live-in-a-database,
+q-2zouxq on none; q-3hjxcn is answered by q-nlec4j decision 2 (the keeper's to close, its entry-file
+straw dog rebound first). Stale flags: q-7f4anv (mended in 869d0442), q-4kvvec (closed 2026-12-02),
+q-ubd6uz (both trees migrated, stage 6 unblocked), q-xk6nkk (at the dial, the agent's). Duplicates in
+part: q-3o5xai into q-g63szs; q-dddzn4's /devops half into q-3cx2m3; q-jz3mlm's "how the cut changes"
+into q-ziw66h. Only q-m72w36 and q-dvsn25 carry the asks mark; the other "asks" flags wait on an align
+not yet held.
+
+By zone, as the running sessions and L13 read on that day:
+- Хранилище: q-4fj72c, q-7ebz2f, q-cn7gef, q-mvd4pi, q-jz3mlm, q-ja5mp4, q-psa5ha, q-gus5k2, q-3ztq63,
+  q-hz2br4, q-qlox7i with q-hl5hs3, q-v4b76u and q-r32l6o, q-2gw24v, q-2zouxq, q-pl3fwk, q-xbp22o,
+  q-p4sdnv, q-ubd6uz, q-crvu5f, q-sa75ul, q-mro2st.
+- Хранитель: q-kfoy62, q-n2fnvg, q-4xfqcb, q-xmk75m, q-t5vmk3, q-esfr23, q-s6ngtr, q-dvsn25, q-43dten,
+  q-a2mmjn, q-f7p2oh, q-oi4qsx, q-3hjxcn, q-veooj7, q-xk6nkk, q-o3ps2o, q-4xda6k, q-ko7fj4, q-qclm3z,
+  q-dddzn4, q-3cx2m3, q-da7ghj, q-f6r3xb, q-m3pldh.
+- Голос: q-4xhel7, q-53jkvy, q-6kx3m2, q-4kvvec.
+- Практика: q-kjd6ej, q-4a4iit, q-capo3s, q-hih5yp, q-tcnf74.
+- Продукт and Путь: q-ojs4jd, q-p7qw6i, q-t2eady, q-osjub2, q-xtv3eb, q-2xcunj, q-ac5jru, q-3o5xai.
+- Аудит и обслуживание: q-m2dquq, q-tug2bm, q-2iboch, q-2rio5w, q-3n54ky.
+- No zone, each waiting on its align or its ticket: q-c5x3mh, q-x6g4cx, q-g63szs, q-672pxw, q-5jy2c3,
+  q-j5s7gp, q-d73veg, q-awqz6b, q-yyr5br, q-n3pc22, q-7ld3wt, q-b6pwxy, q-z6agzf, q-kgpu6x, q-7kimiz,
+  q-kecvv7, q-pkpo3l, q-xktbb6, q-bsd3ga, q-m72w36, q-of6uro, q-7f4anv.
+
+Drift met: q-7kimiz and q-yyr5br each name the other as what objection 20 waits on; q-sa75ul's body
+quotes the questions skill's passage that bf3c85f1 cut; q-7ebz2f's lean still names the /impact and
+re-cut done 2026-11-09; the RFC of 01-0090.0020 links q-ja5mp4's old sections now in its evidence.
