@@ -85,7 +85,7 @@ the dial sets it, recording the cause in the evidence.
 | C3 | the install RFC of 2026-09-06 |
 | G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29 |
 | E1–E3 | `/denoise` as selected, 2026-09-05 |
-| E4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift |
+| E4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
 | the mechanism shape's block, R1–R4 | the user, 2026-09-07, in the shape's rules file; installed here |
 | the ticket mechanism's block, P1, P2, P3, P5 | in the ticket mechanism's rules file, where each rule carries its own authority; installed here |
 ## Moments
