@@ -15,6 +15,21 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v156 — 2026-12-04
+
+**A question's Where it stands is rewritten where the work on it moved** — Q7, installed from the
+questions rules file (55d0eab0): rewritten whole as the session leaves a question by an `at`,
+before it clears its own context, and after a compaction. q-rslc3e
+how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows decision 7; the
+person, the same day: «вноси Q7 и напоминание после сжатия».
+
+**Q5 names a decisions-table row's question by its id alone** — Q5 a question is named by a link
+and its words takes the exception v154 made, its first linked mention counted outside that table
+(a61743c5). q-2cbkvs what-must-a-decision-put-to-the-person-carry decision 7; the person, to the
+Голос session: «строкак может называть вопрос, но без слага».
+
+Both landed by the Хранилище session; the bump is the Хранитель session's, the entry file's.
+
 ## v155 — 2026-12-04
 
 **Never an id alone admits the exceptions another rule names** — it read "A rule that lets an id

@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v155, 2026-12-04.
+Entry contract: v156, 2026-12-04.
 
 ## General rules
 
