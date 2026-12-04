@@ -148,11 +148,12 @@ The store's other calls are made whenever the turn's own work settles, opens or 
 Only the working agent calls, never a helper. For any other call, a closure, a branching or a
 drop, read the questions skill.
 
-**Q5** Every time a reply names a question — a table's cell included — its whole id is a link to its
-entry, and its question follows as the window writes it; where a table's form is short, at least
-its slug, the entry's file name after the id. No word stands in for a question a reader has not
-been shown — *as before*, *the same* — it is named. A question the store does not hold yet is
-written out, never named after the ticket it will belong to.
+**Q5** A reply names a question by its whole id and its slug, the entry's file name after the id, every
+time. At its first mention in the reply, and again at its first under `⚖️ Decisions`, the id is a
+link to its entry and its question follows as the window writes it; every other mention is
+unlinked. No word stands in for a question a reader has not been shown — *as before*, *the
+same* — it is named. A question the store does not hold yet is written out, never named after the
+ticket it will belong to.
 </installed>
 
 <installed by="session">
