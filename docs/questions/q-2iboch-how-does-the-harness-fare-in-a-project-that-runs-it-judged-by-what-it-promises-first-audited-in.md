@@ -30,11 +30,17 @@ of writing a legacy project's corpus, and the work, where research written into 
 records counts as work. The cost is judged by trend from one audit to the next (the decision on cost, below). The
 next round on cost needs its counter to make that split.
 
-Open: three standards no written thing sets, so no round could judge them — the person's load,
-how a record's citation of code should hold, and what reading of secrets is acceptable. Where the method lives so that the next audit runs it is
+Set: the standard for the person's load. It is judged per decision, never by how many wait: a
+decision is told out once, and shown again only with new evidence; the words read per decision
+taken and the time it waited are compared between audits; the number of waits is recorded as the
+project's stage (the decision on the person's load, below). The next round on load needs to read
+each decision shown again for whether new evidence brought it back.
+
+Open: two standards no written thing sets, so no round could judge them — how a record's
+citation of code should hold, and what reading of secrets is acceptable. Where the method lives so that the next audit runs it is
 [q-2xrz7u](q-2xrz7u-where-does-the-method-of-cores-audit-of-the-harness-in-a-project-live-so-that-the-next-audit-in.md)'s.
 
-Next: the person sets the three standards, and the next audit judges against them; it waits on the
+Next: the person sets the two standards, and the next audit judges against them; it waits on the
 person.
 
 ## Decisions
@@ -57,5 +63,19 @@ person.
   person's own account of DriftSense: «легаси проект, он не поднимался харнессом и его кодекс
   документов не полный, строится по ходу дела. и занимаюсь я там в основном сейчас исследованиями
   а не кодом»)*
+- **The person's load is judged per decision, never by how many wait.**
+  - **Told out once:** a decision is told out in full once, and shown again only with new
+    evidence; one shown again without it is a failure. Whether evidence is new is judged by
+    reading, not by a count.
+  - **Measured and compared between audits:** the words the person reads per decision taken, and
+    the time a decision waits.
+  - **Recorded, not judged:** the number of decisions waiting, which is the project's stage — it
+    rises while the corpus and the research open new ground, and falls once the project settles.
+
+  It rests on the entry file's *Do not reopen an accepted decision without new evidence* and on its
+  frame, where the next decision is told out once. Not chosen: a trend in the number of waits, which
+  punishes growth and praises standstill; a trend the person declares the stage for at each audit,
+  where a stage named wrong turns the verdict. *(the user, 2026-12-04: «согласен», after «ну на
+  разных стадиях проекта тренд же разный?»)*
 
 Evidence: [q-2iboch](evidence/q-2iboch.md)

@@ -126,7 +126,13 @@ it takes reading, not a count.
 
 **For the person to set:** how many decisions a reply may put at once, how long one may wait, and
 how many questions may wait on them in the store; the next round on the person's load judges
-against it.
+against it. Set on 2026-12-04 — the decision on the person's load in
+[q-2iboch](../questions/q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)
+how-does-the-harness-fare-in-a-project-that-runs-it. Load is judged per decision: a decision is
+told out once and shown again only with new evidence, the words read per decision taken and the
+time it waited are compared between audits, and the number waiting is recorded as the project's
+stage. This round's 93 decisions shown again were not read for whether new evidence brought them
+back, so none of them is yet a failure or a pass.
 
 **What it taught about auditing a project's harness:** a session's transcript is not what its
 person saw: in a tree of sessions that write to each other, nearly half of what an agent writes
@@ -301,4 +307,5 @@ finding read twice. The findings went to the questions that own their causes and
 sessions; DriftSense's own, through rounds 0–3, to its Harness session. What none of the rounds
 could judge, because nothing written says what working means, waits on the person: the cost a
 method's steps may take, the person's load, how a citation of code should hold, and what reading of
-secrets is acceptable. The next audit judges against what the person sets.
+secrets is acceptable. The next audit judges against what the person sets. Set since, on
+2026-12-04: the cost and the person's load, each under its round's *For the person to set*.
