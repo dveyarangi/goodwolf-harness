@@ -128,4 +128,15 @@ Asked next, 2026-12-04: Cursor's logs, which hold DriftSense's work and forecast
 collector»); and the count of reworks, leaving out what straw dogs and TODOs mark («еще важная
 метрика - количество переделок (не включая помеченные псами и TODO»).
 
+Cursor as the work without the harness *(the person, 2026-12-04: «по курсору можно проверить или
+сравнить работу без харнеса»)*. Read: Cursor keeps 1,173 chats, each with its folder, and the
+person's turns and the agent's steps by day; it counted tokens only to 2026-01. The same
+repositories were worked there before the harness reached them and here after:
+`static_frontend_farmer` December 2025 to April 2026, `wrf_coordinator` February to July,
+`forecast_collector` June to September, meteoscape June to August, `admin` October and November —
+the harness reaching frost_map 2026-09-09, meteoscape 2026-10-14, DriftSense's `agents`
+2026-11-24.
+
+Open: how the two are compared; whether Cursor's turns join the cards; what a rework is.
+
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)
