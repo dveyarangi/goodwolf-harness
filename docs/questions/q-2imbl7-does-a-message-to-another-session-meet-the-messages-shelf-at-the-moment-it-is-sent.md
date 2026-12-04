@@ -24,12 +24,14 @@ input, a refusal printed in the host's form with exit 0, an unreadable payload e
 fits the person's scheme held at q-nqfpz2, which reads a forgotten wait where no hook holds it
 (evidence, *The keeper's answer, 2026-12-04*).
 
-Open: the `before-send` branch in `hook.sh` and the wiring in the host's settings, which the
-Хранитель session writes, and what the wrapper does when the script fails; whether the other
-hosts have a call before a tool that sees a send.
+The `before-send` branch in `hook.sh` stands, the Хранитель session's (dcfdccdb): it passes on
+what the script prints, and lets the send pass where the script fails or no interpreter is
+recorded.
 
-Next: the Хранитель session wires it; then a live send without the line, refused in the desktop
-app, closes the question.
+Open: the wiring in the host's settings, which the Хранитель session has put to the person in its
+own session; whether the other hosts have a call before a tool that sees a send.
+
+Next: once wired, a live send without the line, refused in the desktop app, closes the question.
 
 ## Decisions
 
