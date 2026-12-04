@@ -97,8 +97,7 @@ uv run --offline --no-project python -m unittest discover -s .agents/scripts/gw/
 
 Discrepancies:
 
-- Below the dial of what it mends, make the repair, verify it, and report in the owning work
-  item the violated rule, what changed, the verification result and any remaining uncertainty.
+- Below the dial of what it mends, make the repair and verify it.
 - Otherwise take it to `/align`, and do not amend until that returns.
 - Do not rewrite a governing rule, weaken a validator or relax acceptance
   criteria to make a violation disappear.
