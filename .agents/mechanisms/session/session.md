@@ -100,6 +100,7 @@ for this mechanism.
 | a session takes over a unit another holds, and leaves its mark | `.agents/scripts/gw/sessions.py` | |
 | a step stops before a unit another running session holds | `AGENTS.md` | |
 | a session writes to another what it must act on, and nothing it need not | `AGENTS.md` | |
+| a message to another session is refused without its wait line, at the host's call before a send | `.agents/scripts/gw/before_send.py` | |
 | a session concludes: its record written, its leans, its row ended | `.agents/skills/conclude/SKILL.md` | |
 | a session that holds a role is not concluded; on the person's word to drop its role, its name is wiped from its row | `.agents/skills/conclude/SKILL.md` | |
 | a session wakes and reads where the work stands | `.agents/skills/recall/SKILL.md` | |
@@ -128,6 +129,8 @@ for this mechanism.
 | its rules file | `.agents/mechanisms/session/session.rules.md` |
 | the rows' script | `.agents/scripts/gw/sessions.py` |
 | its tests | `.agents/scripts/gw/test/test_sessions.py` |
+| the refusal of a message without its wait line | `.agents/scripts/gw/before_send.py` |
+| its tests | `.agents/scripts/gw/test/test_before_send.py` |
 | the commit that names no paths, stopped by Git | `.agents/scripts/gw/pre_commit.sh` |
 | its tests | `.agents/scripts/gw/test/test_pre_commit.py` |
 
@@ -177,6 +180,11 @@ for this mechanism.
   work in progress*, 2026-10-20). Only a clone whose `pre-commit` calls it is held; no install
   writes that hook. The script lets by itself every commit it does not stop, so the hook may be the
   file alone or call it after a guard of its own; the script's tests run both.
+- **The refusal of a message without its wait line**, `before_send.py` — *what must always hold* —
+  read by the agent, from the host, at a send to another session whose message does not end with
+  the shelf's wait line: the reason carries the line's form and the shelf whole, so the shelf
+  reaches the moment of sending, which S10 alone did not reach (a probe on Claude Code,
+  2026-12-04). Only a host whose call before a send is wired through the hooks' wrapper is held.
 
 ## Not yet at the shape
 

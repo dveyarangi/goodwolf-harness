@@ -1,0 +1,90 @@
+# Mechanism: session
+"""What a host's call before a send to another session is answered with: a refusal, where the
+message does not end with its wait line.
+
+    python .agents/scripts/gw/before_send.py --hook <host>    (the host's payload on standard input)
+
+A message to another session ends with the line that says what its sender waits for, in the form
+the messages shelf gives, `.agents/skills/recall/MESSAGES.md`. A send whose message lacks it is
+answered with the host's own form of a refusal, its reason the line's form and the shelf whole,
+so the shelf reaches the agent at the moment of sending; any other call is answered with nothing.
+A send that carries no message, a subscription alone, passes.
+
+The script exits clean whenever it has decided. A payload it cannot read fails, and a usage it does
+not know is an error; what the wrapper does with either is its own.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+USAGE = "usage: before_send.py --hook <host>"
+SHELF = ".agents/skills/recall/MESSAGES.md"
+WAITS = ("an answer", "the result of work", "nothing")
+# The tools that send to another session, by the names Claude Code gives them; a send through the
+# first to a session runs the second inside it, and both are answered alike.
+SENDS = ("SendMessage", "mcp__ccd_session_mgmt__send_message")
+_LINE = re.compile(r"^Waits: (" + "|".join(re.escape(wait) for wait in WAITS) + r")\.?$")
+
+
+def main(argv: list[str], root: Path | None = None) -> int:
+    """Answers one call: the refusal on standard output, or nothing."""
+    if len(argv) != 2 or argv[0] != "--hook" or argv[1] not in _REFUSALS:
+        print(USAGE, file=sys.stderr)
+        return 2
+    try:
+        call = json.loads(_payload())
+        tool, tool_input = call["tool_name"], call.get("tool_input") or {}
+    except (ValueError, KeyError, TypeError, AttributeError):
+        print("before_send: the host's payload could not be read", file=sys.stderr)
+        return 1
+    if tool not in SENDS or not isinstance(tool_input, dict):
+        return 0
+    message = tool_input.get("message")
+    if not isinstance(message, str) or not message.strip() or waits(message):
+        return 0
+    print(_REFUSALS[argv[1]](_reason(root or Path.cwd())))
+    return 0
+
+
+def _payload() -> str:
+    """The host's payload, read as UTF-8 whatever the console's code page: a message in another
+    script would not decode under it."""
+    buffer = getattr(sys.stdin, "buffer", None)
+    return buffer.read().decode("utf-8", "replace") if buffer else sys.stdin.read()
+
+
+def waits(message: str) -> bool:
+    """Whether the message's last line that holds anything is its wait line."""
+    lines = [line.strip() for line in message.replace("\r", "").split("\n") if line.strip()]
+    return bool(lines) and bool(_LINE.match(lines[-1]))
+
+
+def _reason(root: Path) -> str:
+    form = ", ".join(f"`Waits: {wait}`" for wait in WAITS)
+    said = (
+        "Not sent: a message to another session ends with the line that says what you wait for, "
+        f"one of {form}. Read the messages shelf, {SHELF}, then write the message again."
+    )
+    try:
+        shelf = (root / SHELF).read_bytes().decode("utf-8", "replace").replace("\r", "")
+    except OSError:
+        return said
+    return said + "\n\n" + shelf.strip()
+
+
+def _claude_code(reason: str) -> str:
+    return json.dumps(
+        {"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny",
+                                "permissionDecisionReason": reason}},
+    )
+
+
+_REFUSALS = {"claude-code": _claude_code}
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
