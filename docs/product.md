@@ -47,42 +47,35 @@ persuades; where the way of working changes; where the agent's picture breaks; a
 
 ## Goals with no guarantee yet
 
-None may be lost as a goal, though nothing guarantees any of them today.
+None may be lost, though nothing guarantees any of them yet.
 
-- **G1 Better over time, not worse.** Decisions do not erode, contradictions do not accumulate,
-  and a lesson learned in one session holds in the next.
-- **G2 No harm.** The agent does not destroy work, leak secrets, or act beyond what it was
-  allowed.
-- **G3 The agent is the interface.** A person steers the project, its settings included, through
-  the agent and never needs to open a file; a hand edit is allowed, rare, and treated as drift
-  *(the user, 2026-10-23)*.
-- **G4 Those points stay visible as the agent's autonomy grows.** The agent's understanding moves
-  through intermediate artifacts the person can read — how it moved, version by version, and what
-  moved it each time; what is held, on whose input, and what is still in doubt — so the person can
-  stand at each of those points without re-reading the work *(the user, 2026-12-02: "we should
-  still be sitting at failure points and seams")*.
+- **G1 Better over time, not worse.** Decisions do not erode, contradictions do not pile up, and a
+  lesson learned holds in the next session.
+- **G2 No harm.** The agent does not destroy work, leak secrets, or act beyond what it was allowed.
+- **G3 The agent is the interface.** The person steers the project, settings included, through the
+  agent and never needs to open a file; a hand edit is rare and treated as drift *(the user,
+  2026-10-23)*.
+- **G4 The person's places stay visible as autonomy grows.** Through artifacts they can read: how
+  the agent's understanding moved and what moved it; what is held, on whose input, and what is in
+  doubt *(the user, 2026-12-02)*.
 
 ## Causes
 
-- **C1** Instructions don't reach the agent, or are wrong: scattered, contradictory, unchecked.
-- **C2** The model decides where models are known to be weak.
-- **C3** The person's space of ideas and the exploration space diverge. A task set wrong is one
-  case.
-- **C4** The exploration space is lost, between sessions, at a compaction, or when the host resumes
-  a conversation under a new identity — or it is written and costs a search to reach, a price paid
-  by every newcomer and every session.
-- **C5** Agents are out of sync with each other.
+- **C1** Instructions don't reach the agent, or are scattered, contradictory or unchecked.
+- **C2** The model decides where models are weak.
+- **C3** The person's ideas and the exploration space diverge; a task set wrong is one case.
+- **C4** The exploration space is lost — between sessions, at a compaction, at a resume — or costs
+  a search to reach.
+- **C5** Agents are out of sync.
 - **C6** What was decided and what was built drift apart.
-- **C7** Failures go undetected or unattributed, so nothing is learned.
-- **C8** The process weighs the same for small and large work, and the method's own instructions
-  cost context in every session.
-- **C9** Where the person is placed is left to the agent's mood rather than to the weight of the
-  decision.
-- **C10** What the agent's work stands on is invisible. The person can neither check it cheaply
-  nor trust it.
-- **C11** The agent over-builds: it adds what no demonstrated problem asks for.
-- **C12** The agent can act beyond what it was allowed. Nothing bounds its permissions, it may
-  take a document's text for an instruction, and its writes may overwrite another's.
+- **C7** Failures go unseen or unattributed, so nothing is learned.
+- **C8** The process weighs the same for small and large work, and the method's instructions cost
+  context every session.
+- **C9** Where the person is placed depends on the agent's mood, not on the decision's weight.
+- **C10** What the work stands on is invisible: the person cannot cheaply check it or trust it.
+- **C11** The agent builds what no problem asks for.
+- **C12** The agent can act beyond what it was allowed: nothing bounds its permissions, it may take
+  a document's text for an instruction, and its writes may overwrite another's.
 
 ## Answers
 
