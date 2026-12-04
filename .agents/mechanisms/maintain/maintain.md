@@ -14,7 +14,7 @@ hold*, a record of *what exists* regenerated from the thing; live records are de
 their declared format; **every fact has one home**.
 Its occasion is **drift** — a governing side that moved with no landing behind it, a sum of clean
 landings that no longer agrees, or a record silent on which side wins. Drift is met two ways: by a
-pass over a declared scope, and by any session in passing, which repairs it by M2 *(the user,
+pass over a declared scope, and by any session in passing, which repairs it by M2 *drift is repaired where met* *(the user,
 2026-10-25)*. Agreement over a landed slice is verification's, at `/verify`, and this mechanism
 does not repeat it.
 
@@ -84,8 +84,8 @@ the dial sets it, recording the cause in the evidence.
 | C2 | the user, 2026-10-04 — whether a straw dog is due is the store's to say; out of the body since the person's word of 2026-12-04, the entry file's *Straw dogs* saying it |
 | C3 | the install RFC of 2026-09-06 |
 | G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29 |
-| E1–E3 | `/denoise` as selected, 2026-09-05 |
-| E4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
+| H1–H3 | `/denoise` as selected, 2026-09-05; E1–E3 until 2026-12-04, renumbered beside the edge mechanism's installed E1 *the records are checked by their maintainer* and E2 *a record is held to what it names* |
+| H4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
 | the mechanism shape's block, R1–R4 | the user, 2026-09-07, in the shape's rules file; installed here |
 | the ticket mechanism's block, P1, P2, P3, P5 | in the ticket mechanism's rules file, where each rule carries its own authority; installed here |
 ## Moments
@@ -93,7 +93,7 @@ the dial sets it, recording the cause in the evidence.
 | moment | instructed by | kind, and why |
 |---|---|---|
 | declaring a scope and running a pass over it | `.agents/skills/maintain/SKILL.md` | |
-| repairing drift met in passing, any session at any step | M2, installed in `AGENTS.md`, which every session reads | |
+| repairing drift met in passing, any session at any step | M2 *drift is repaired where met*, installed in `AGENTS.md`, which every session reads | |
 | re-checking derived work when what governs it moved — a doc against the meta-rules, an implementation against its doc, records against their format | `.agents/skills/maintain/SKILL.md` | |
 | holding a landed slice to its governing docs, both ways | — | elsewhere — landing-time agreement is verification, `.agents/skills/verify/SKILL.md` |
 | knowing a re-check is due | `.agents/skills/maintain/SKILL.md` | |
@@ -159,7 +159,7 @@ the dial sets it, recording the cause in the evidence.
 - **The listing script's guesses** — *what exists* — read by the maintainer at T3 over a declared scope, and by
   `/verify` over the files a slice touched; never by a check, since a guess is judged and never
   fails a run.
-- **The rules file** — *what must always hold* — two rules, M1, targeting `/mechanism`'s *Incept*, and M2,
+- **The rules file** — *what must always hold* — two rules, M1 *what an inceptor hands /maintain*, targeting `/mechanism`'s *Incept*, and M2 *drift is repaired where met*,
   targeting the entry file's general rules; read by the installer alone and installed
   there as this mechanism's blocks.
 - **The marks**, `docs/mechanisms/maintenance.md` — *what exists* — read by the clock at every pass, the

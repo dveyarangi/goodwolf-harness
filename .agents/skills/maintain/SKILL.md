@@ -57,10 +57,10 @@ Mechanism: maintain
 
 ## One home per fact
 
-- **E1** Replace a restatement with a pointer. A summary that points deeper is not a duplicate.
-- **E2** Let live records carry duplicate context.
-- **E3** Do not cite a record for architecture in a core document.
-- **E4** Once in a pass, have one reader who did not write them read together, each whole, the
+- **H1** Replace a restatement with a pointer. A summary that points deeper is not a duplicate.
+- **H2** Let live records carry duplicate context.
+- **H3** Do not cite a record for architecture in a core document.
+- **H4** Once in a pass, have one reader who did not write them read together, each whole, the
   skills whose mechanism is due at `parts`, against the entry file's *Two readers*: what another
   home already tells the agent at that occasion, what a script prints at that moment, and story
   go; what keeps an agent from a harm stays.
