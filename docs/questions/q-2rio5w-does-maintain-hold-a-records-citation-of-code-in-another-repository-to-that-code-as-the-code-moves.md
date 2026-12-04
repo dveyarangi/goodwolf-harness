@@ -19,6 +19,13 @@ committed (evidence: *As it stood before the form — 2026-11-27*).
 
 Agreed: nothing yet.
 
+Gathered, 2026-12-04: the audit of the harness in DriftSense judges a citation by its outcome — in
+a live record it leads to the code it speaks of and its claim holds — and leaves the means here; it
+leaves a record of what happened out, by the entry file's M2 *drift is repaired where met*, which
+bears on whether a done record is held at all
+([q-2iboch](q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)
+how-does-the-harness-fare-in-a-project-that-runs-it, the decision on citations).
+
 Proposed, as ways seen, none chosen: a citation pins a commit; it names a symbol instead of a line;
 or it is re-read when its file changes. DriftSense's own audit method plans the lapse by file and
 commit, not built.

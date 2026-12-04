@@ -36,12 +36,17 @@ taken and the time it waited are compared between audits; the number of waits is
 project's stage (the decision on the person's load, below). The next round on load needs to read
 each decision shown again for whether new evidence brought it back.
 
-Open: two standards no written thing sets, so no round could judge them — how a record's
-citation of code should hold, and what reading of secrets is acceptable. Where the method lives so that the next audit runs it is
+Set: the standard for a record's citation of code. It is judged by its outcome: a citation in a
+live record leads to the code it speaks of, and its claim still holds; a record of what happened is
+left out. By that standard round 4 fails: 8 of 15 citations read led elsewhere (the decision on
+citations, below).
+
+Open: one standard no written thing sets, so no round could judge it — what reading of secrets is
+acceptable. Where the method lives so that the next audit runs it is
 [q-2xrz7u](q-2xrz7u-where-does-the-method-of-cores-audit-of-the-harness-in-a-project-live-so-that-the-next-audit-in.md)'s.
 
-Next: the person sets the two standards, and the next audit judges against them; it waits on the
-person.
+Next: the person sets the standard for secrets, and the next audit judges against all four; it
+waits on the person.
 
 ## Decisions
 
@@ -77,5 +82,18 @@ person.
   punishes growth and praises standstill; a trend the person declares the stage for at each audit,
   where a stage named wrong turns the verdict. *(the user, 2026-12-04: «согласен», after «ну на
   разных стадиях проекта тренд же разный?»)*
+- **A record's citation of code is judged by its outcome, never by the means that holds it.**
+  - **The outcome:** a citation in a live record leads its reader to the code it speaks of, and
+    its claim about that code still holds.
+  - **Left out:** a record of what happened — by the entry file's M2 *drift is repaired where met*,
+    such a record does not drift.
+  - **Measured:** each audit, two readers apart read a sample of citations, as round 4 did, and
+    record the share that leads to the right code and the share whose claim holds.
+
+  The means — a pinned commit, a symbol in place of a line, a re-read when the file changes — is
+  [q-2rio5w](q-2rio5w-does-maintain-hold-a-records-citation-of-code-in-another-repository-to-that-code-as-the-code-moves.md)
+  does-maintain-hold-a-records-citation-of-code-in-another-repository's. Not chosen: setting a
+  means now, which would answer that question before its own align and measure the means kept
+  rather than the code reached. *(the user, 2026-12-04: «Судить по исходу»)*
 
 Evidence: [q-2iboch](evidence/q-2iboch.md)

@@ -223,6 +223,12 @@ DriftSense's own audit method plans the lapse by file and commit (its q-vxes7i),
 
 **For the person to set:** whether a record's citation of code is to pin a commit, name a symbol
 instead of a line, or be re-read when its file changes; the next round on records judges against it.
+Set on 2026-12-04 — the decision on citations in
+[q-2iboch](../questions/q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)
+how-does-the-harness-fare-in-a-project-that-runs-it. A citation is judged by its outcome: in a live
+record it leads to the code it speaks of and its claim holds; a record of what happened is left
+out. The means stays with q-2rio5w does-maintain-hold-a-records-citation-of-code-in-another-repository.
+By that standard this round fails: 8 of the 15 read led elsewhere.
 
 **What it taught about auditing a project's harness:** line numbers age faster than claims: of 15
 read, 8 pointed at the wrong line and 1 claim had lapsed. A lapse rule by file and commit flags the
@@ -308,4 +314,5 @@ sessions; DriftSense's own, through rounds 0–3, to its Harness session. What n
 could judge, because nothing written says what working means, waits on the person: the cost a
 method's steps may take, the person's load, how a citation of code should hold, and what reading of
 secrets is acceptable. The next audit judges against what the person sets. Set since, on
-2026-12-04: the cost and the person's load, each under its round's *For the person to set*.
+2026-12-04: the cost, the person's load and the citation of code, each under its round's *For the
+person to set*.
