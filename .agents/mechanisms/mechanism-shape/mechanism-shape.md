@@ -154,7 +154,9 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   finding is a file, a line and a count, never what was met. Read by whoever runs it; a tree
   whose repository others read names it in its verification set. With `--all` it reads every
   file the repository speaks for, which core runs nowhere unasked: it is run when the list gains
-  a line, and by a pass with no person, where a tree's own rules have it run.
+  a line, and by a pass with no person, where a tree's own rules have it run. The push reads
+  the same in every commit it sends, each file as that commit wrote it, and is refused on a
+  finding: a check of the tree alone passes a commit whose path a later one took out.
 - **`--index`'s render** — *what exists* — read on request by someone asking what is declared. **Nothing runs it
   unasked**, and nothing consumes its output: it exists so the register never becomes a file, and
   a register nobody asks for is a register nobody needed.

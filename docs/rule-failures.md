@@ -19,6 +19,35 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A path under the person's home folder reached the public repository in a commit a later one mended — 2026-12-04
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-04T01:21Z — the store's session, commits 57ab7a19 and e7ffcfcd, as it told the keeper the same day; its message names no model.
+
+**Rules in play:** `personal.py --check`, run by hand from `/implement`, `/verify` and `/maintain`;
+the local rules' L2, push each commit as it lands.
+
+**What happened.** The store's session copied a path under the person's home folder from a
+subagent's report into the evidence of
+[q-dhrg3r](questions/q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md),
+57ab7a19. By its own account the personal check found it and the push failed, which it did not
+notice. The product's session committed on top and told it; it mended the path in e7ffcfcd and
+pushed the range, which passed. 57ab7a19 stands on the public origin with the path in it.
+
+**Why it did not fire.** The push runs no personal check at all: the pre-push's checks are the
+method's records', each run in a copy of a pushed ref's last commit, and `personal.py` is not
+among them. Where it is run, by hand, it reads the tree against the upstream, so a commit whose
+path a later commit took out passes too. The unnoticed failed push is a slip of its own, no rule
+naming what a session does when its push fails. This is the keeper's reading.
+
+**Amendment, landed:** mechanical — the pre-push reads every commit the push sends for the
+person's own, each file as that commit wrote it, and refuses the push on a finding:
+`personal.in_commits` and `harness._personal_refusals`, tested in `test_personal.py`.
+
+**Disposition:** closed on the amendment's landing. The commit already on origin is not mended by
+it: rewriting the public history is the person's to decide.
+
 ## A reply named the product document's pains, causes and answers by their numbers alone — 2026-12-04
 
 **Source, no case yet:**

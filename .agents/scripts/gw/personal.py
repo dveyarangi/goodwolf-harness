@@ -26,6 +26,9 @@ looked for, since a short one is an ordinary word: it goes on the list where it 
 letter is matched in either of its cases, in a file of UTF-8 and in one of UTF-16 that opens
 with its byte-order mark.
 
+The push reads it too, through `harness.py --pre-push`: each commit the push sends, each file as
+that commit wrote it.
+
 Exit 0 when no file holds either, 1 when one does, 2 on usage.
 """
 
@@ -93,13 +96,37 @@ def check(root: Path, home: PurePath, listed: tuple[str, ...], names: list[str] 
     checked = Checked(listed=len(listed))
     for name in corpus(root) if names is None else names:
         checked.files += 1
-        for where, data in _with_members(name, (root / name).read_bytes()):
-            held = _folded(data)
-            for problem, places in ((HOME_PATH, _paths_in(held, path)), (LISTED, _lines_in(held, lines))):
-                if places:
-                    first = held.count(b"\n", 0, min(places)) + 1
-                    checked.diagnostics.append(Note(f"{where}:{first}", problem, len(places)))
+        _note(checked, name, (root / name).read_bytes(), path, lines)
     return checked
+
+
+def in_commits(root: Path, home: PurePath, listed: tuple[str, ...], commits: list[str]) -> Checked:
+    """Each file each commit wrote, as that commit wrote it, a finding named `<commit>:<file>:<line>`.
+    A push publishes every commit it carries, so a later commit that takes the path out takes
+    nothing back from the one that put it in."""
+    path = _home_as_written(home)
+    lines = tuple(re.compile(_as_met(line)) for line in listed)
+    checked = Checked(listed=len(listed))
+    for commit in commits:
+        for name in _listed_by_git(root, "log", "-1", "--format=", "--name-only", "-z", "--no-renames",
+                                   "--diff-filter=d", "--diff-merges=first-parent", commit) or []:
+            blob = subprocess.run(["git", "cat-file", "blob", f"{commit}:{name}"], cwd=root, capture_output=True)
+            if blob.returncode == 0:
+                checked.files += 1
+                _note(checked, f"{commit[:12]}:{name}", blob.stdout, path, lines)
+    return checked
+
+
+def _note(checked: Checked, name: str, data: bytes, path: re.Pattern[bytes] | None,
+          lines: tuple[re.Pattern[bytes], ...]) -> None:
+    """One note for a file holding the home path, one for a file holding a listed line, each at
+    the first line that holds it, with the places counted."""
+    for where, member in _with_members(name, data):
+        held = _folded(member)
+        for problem, places in ((HOME_PATH, _paths_in(held, path)), (LISTED, _lines_in(held, lines))):
+            if places:
+                first = held.count(b"\n", 0, min(places)) + 1
+                checked.diagnostics.append(Note(f"{where}:{first}", problem, len(places)))
 
 
 def _with_members(name: str, data: bytes) -> Iterator[tuple[str, bytes]]:

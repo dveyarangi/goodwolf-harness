@@ -282,6 +282,40 @@ class WhatIsRead(RepositoryCase):
         status, named = self.run_check()
         self.assertEqual((status, sorted(named)), (1, ["changed.md:1", "committed.md:1", "written-this-session.md:1"]))
 
+    def test_each_commit_a_push_sends_is_read_as_it_wrote_its_files(self) -> None:
+        self.write("clean.md", "nothing of the person's\n")
+        self.commit()
+        self.publish()
+        self.write("evidence.md", "a path C:\\Users\\somebody\\x\n")
+        self.commit("carries the path")
+        carried = self.git("rev-parse", "HEAD").strip()
+        self.write("evidence.md", "the path taken out\n")
+        self.commit("takes it out")
+        sent = self.git("rev-list", "HEAD", "--not", "--remotes").split()
+        self.assertEqual(self.run_check(), (0, []), "the tip holds nothing, so the tree's check passes")
+        notes = personal.in_commits(self.root, HOME, (), sent).diagnostics
+        self.assertEqual([(note.where, note.problem) for note in notes],
+                         [(f"{carried[:12]}:evidence.md:1", personal.HOME_PATH)])
+
+    def test_the_push_refuses_a_range_whose_later_commit_took_the_path_out(self) -> None:
+        import harness
+
+        self.write("clean.md", "nothing of the person's\n")
+        self.commit()
+        self.publish()
+        published = self.git("rev-parse", "HEAD").strip()
+        self.write("evidence.md", "C:\\Users\\somebody\n")
+        self.commit("carries the path")
+        self.write("evidence.md", "taken out\n")
+        self.commit("takes it out")
+        tip = self.git("rev-parse", "HEAD").strip()
+        line = f"refs/heads/main {tip} refs/heads/main {published}\n"
+        refusals = harness._personal_refusals(self.root, "origin", line, Path(str(HOME)))
+        self.assertEqual(len(refusals), 1)
+        self.assertIn("evidence.md:1", refusals[0])
+        nothing_sent = f"refs/heads/main {published} refs/heads/main {published}\n"
+        self.assertEqual(harness._personal_refusals(self.root, "origin", nothing_sent, Path(str(HOME))), [])
+
 
 class Usage(RepositoryCase):
     def test_anything_but_the_check_is_shown_the_usage(self) -> None:

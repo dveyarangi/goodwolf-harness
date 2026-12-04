@@ -45,6 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import before_tool  # noqa: E402  (path set just above)
 import inject_rules  # noqa: E402
+import personal  # noqa: E402
 import product  # noqa: E402
 import questions  # noqa: E402
 from docs_corpus import (  # noqa: E402
@@ -1880,19 +1881,46 @@ def pre_push(target: Path, remote: str, ref_lines: str) -> int:
     """A push is checked in a copy of what it sends: each commit it sends that carries a path under
     the method's roots is checked out on its own, the checks its core has run there side by side,
     and any finding refuses the push. What is checked is what is sent, and no other session's
-    unfinished write is in it."""
+    unfinished write is in it. What is the person's own is read in every commit sent, not in the
+    last alone."""
     _speak_utf8()
     target = _work_tree_root(target, source=None)
     if not (target / SCRIPTS).is_dir():
         print(f"pre-push: {target} holds no {SCRIPTS}; nothing to check")
         return 0
     _sweep_abandoned_copies(target)
-    refusals: list[str] = []
+    refusals = _personal_refusals(target, remote, ref_lines, Path.home())
     for commit in _woken_commits(target, remote, ref_lines):
         refusals += _refusals_in_a_copy(target, commit)
     for refusal in refusals:
         print(f"refused: {refusal}")
     return 1 if refusals else 0
+
+
+def _personal_refusals(target: Path, remote: str, ref_lines: str, home: Path) -> list[str]:
+    """What is the person's own, in every commit the push sends, whatever its paths: the copies
+    check each ref's last commit alone, and a commit that carries the home path is published by the
+    push though a later one takes the path out. What cannot be listed refuses the push."""
+    commits: list[str] = []
+    for line in ref_lines.splitlines():
+        fields = line.split()
+        if len(fields) != 4 or _is_zero(fields[1]):
+            continue
+        held = not _is_zero(fields[3]) and _git_in(target, "cat-file", "-e", f"{fields[3]}^{{commit}}") is not None
+        bound = [f"^{fields[3]}"] if held else ["--not", f"--remotes={remote}" if remote else "--remotes"]
+        listing = _git_said(target, "rev-list", fields[1], *bound)
+        if listing.returncode != 0:
+            return [f"the commits {fields[2]} sends could not be listed for what is the person's own"]
+        commits += [commit for commit in listing.stdout.split() if commit not in commits]
+    if not commits:
+        return []
+    try:
+        kept = personal.listed(target)
+    except personal.Unreadable:
+        return [personal.UNREADABLE]
+    checked = personal.in_commits(target, home, kept, commits)
+    return [f"{note.where} {note.problem}, {note.places} place{'' if note.places == 1 else 's'}"
+            for note in checked.diagnostics]
 
 
 def _woken_commits(target: Path, remote: str, ref_lines: str) -> list[str]:
