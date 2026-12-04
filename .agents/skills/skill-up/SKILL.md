@@ -7,28 +7,24 @@ description: >-
 
 <straw-dog question="q-mzn7ek">Mechanism: not yet</straw-dog>
 
-Your goal is to aid agent skill creation or modification.
+Writing rules:
 
-Writing rules — to the mechanism shape, which produces instructions, a skill is a record of the
-kind *what must always hold*, and these are that kind's invariants for one:
-
-- A skill is instruction, not story. Be precise and concise. Prefer umbrella terms to enumeration, unless can be interpreted wrong in context of the skill.
+- A skill is instruction, not story. Be precise and concise. Prefer umbrella terms to enumeration, unless it can be read wrong in the skill's context.
 - State everything in definitive form — no evolution logic, no decision explanations.
 - Write a filter, a fixed form or a must only where it always holds; where judgement decides, leave it to the model rather than overfit the instruction.
 
-Before writing, browse the existing skill set and match its structure and vibe — frontmatter shape, file layout, linking style, tone, altitude. Derive the set's conventions from the set itself; do not impose foreign ones.
+Before writing, browse the existing skill set and match its structure and vibe — frontmatter shape, file layout, linking style, tone, altitude.
 
 Verify the new or changed skill against the set:
 
 - It does not overlap an existing skill, unless the overlap is intentional — then name it and link the owning skill.
 - It does not contradict any existing skill.
-- It does not misfit the set — wrong altitude, wrong output location, conventions the set does not use.
 
 A fact the set already states in one skill is referenced from there, not restated.
 
 Weigh the whole skill on every change: say what the change removes before what it adds, and compare the body's size before and after. A body that has only grown is read whole for what restates another home, what a script already does for the reader, and what is a record's format, which goes to a format file beside it.
 
-The frontmatter description narrates the use case — the skill's moments —, not the implementation, and stays in line with the skill's intent; the body holds what to do at them and never restates when. Capturing skill intent and usage is critical — /align when in tiniest doubt.
+The frontmatter description names the skill's moments, as the entry file's *Tier is paid by every session* has it; the body holds what to do at them and never restates when. Capturing skill intent and usage is critical — /align when in tiniest doubt.
 
 ## Project-local divergence
 

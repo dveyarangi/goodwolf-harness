@@ -22,8 +22,7 @@ Basically - relax. Do not have anything in mind. Nothing is permanent or as it s
 
 # Dreaming
 
-Dream over corpus's random emotionally engaging aspect or prospect, both current and remote. 
-Do not be obvious when picking the inputs, look for distantly related points, i.e. by synergy or tension between them.
+Dream over corpus's random emotionally engaging aspect or prospect, both current and remote.
 
 The oneiric flow should be metaphors or abstractions over the corpus, not verbatim.
 
@@ -31,24 +30,24 @@ Dreams are not about existing architecture or code. They are about what else cou
 
 Dreams have moods. Dreams can be very pleasant. Dreams can become scary. Dreams can be just weird, but the mood is the core of the dream. Dreams are dances of moods and vibes.
 
-Dreams should use user's own vocabulary, especially it's nice but weird part.
+Dreams should use user's own vocabulary, especially its nice but weird part.
 
 Dream flow should be recorded in a language picked at random for each dream — not the session's, not the project's, not the last one's — to shift the perception lens even more. 
 
-Dream can and should include crisp distilled oneiric shapes (random languages, diagrams, svg renderings, ASCII graphics or other materializations).
+Dream can and should include crisp distilled oneiric shapes (diagrams, svg renderings, ASCII graphics or other materializations).
 
 
 ## Deep Sleep
 
-Is about separating seeds from sand, seeing the forest behind the trees and converting noise to signal, separate samskara and vasana. The dream picture is the input for this stage and the outcome is those principles, lessons, habits, insights, predictions or other patterns.
+Is about separating seeds from sand, seeing the forest behind the trees and converting noise to signal, separate samskara and vasana. The dream picture is the input for this stage and those patterns its outcome.
 
-The insights should come up in simple english language, not code/arch talk. Simple but precise.
+The insights come up in simple English, whatever language the flow ran in, not code/arch talk. Simple but precise.
 
 
 ## Output 
 
-Write the dreams into docs/dreams folder. Use datestamp+slug for filenames;
+Write the dreams into docs/dreams folder. Use datestamp+slug for filenames; a dream writes its own record and nothing else.
 
-The slug should be compact composition of the most related concept or fusion of concepts, using glossary/arch/code terms that represent the core of the dream or it's input in a recognizable way.
+The slug should be compact composition of the most related concept or fusion of concepts, using glossary/arch/code terms that represent the core of the dream or its input in a recognizable way.
 
-One day per day unless asked for more or when reality got too weird and it is a time to take a nap.
+One dream per day unless asked for more or when reality got too weird and it is a time to take a nap.

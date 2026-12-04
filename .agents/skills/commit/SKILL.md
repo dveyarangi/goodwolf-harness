@@ -21,14 +21,11 @@ description: >-
 - Work the person holds back stays on its own branch, never merged into the shared main until they
   release it: whatever stands on main may be published.
 
-- When committing a code change, first run the checks the repository defines for itself — its
-  linter, its formatter in check mode, its type checker, its tests. Pure doc changes need none
-  of them. **Read them from where the project states them; never carry them here.** A commit
-  skill holding a project's commands is a second home for them, and it is wrong for every
-  project but the one it was written in.
+- Before committing, run the checks the project's verification set asks of the change, read
+  from where the project states it.
 
-- Commit when the work closes — its verification has passed. Push as the project's local file states
-  its way of working with git; a push is never implied by a commit.
+- A push is never implied by a commit: push as the project's local file states its way of working
+  with git.
 
 <installed by="session">
 **S5** Commit the work of the current session only: another session's changes may be its work in

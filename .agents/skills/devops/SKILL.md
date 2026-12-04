@@ -19,7 +19,7 @@ Look up for best stable option on web
 For backend app, wrap with docker compose
 
 ## CICD pipeline
-Setup initial GitHub/chosen provider repository if missing; Set up provider CICD script/configuration for build; do not attach deployment configuration — it is out of scope
+Set up the provider's CICD script/configuration for build; a repository at the provider, where missing, is created on the person's word alone, they saying whether it is public; do not attach deployment configuration — it is out of scope
 
 ## Dependencies
 Prepare the roster for the selected package manager; only populate it if there is dependency data in project sources/docs
