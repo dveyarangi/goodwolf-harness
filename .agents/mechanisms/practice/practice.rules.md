@@ -145,7 +145,7 @@ the question, per the entry file's straw-dog rule, and say so in the docstring.
 ## T13 — code names the architecture rule it follows
 
 - **target** `.agents/skills/implement/SKILL.md`
-- **authority** the user, 2026-10-12, at q-rlms4p; `/implement`'s own text, moved here on the user's word, 2026-11-16
+- **authority** the user, 2026-10-12, at q-rlms4p (how a project's code names the section of its architecture or the ADR that governs it); `/implement`'s own text, moved here on the user's word, 2026-11-16
 
 <rule>
 Where the code you write follows a rule that a load-bearing record of the project states — its
@@ -193,7 +193,7 @@ that TODO tags still describe something pending.
 ## T17 — a code pointer resolves
 
 - **target** `.agents/skills/verify/SKILL.md`
-- **authority** the user, 2026-10-12, at q-rlms4p; `/verify`'s own text, moved here on the user's word, 2026-11-16
+- **authority** the user, 2026-10-12, at q-rlms4p (how a project's code names the section of its architecture or the ADR that governs it); `/verify`'s own text, moved here on the user's word, 2026-11-16
 
 <rule>
 Read the pointers in the slice's code: each names, word for word, a heading or a bold lead that

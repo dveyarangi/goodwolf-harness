@@ -57,7 +57,8 @@ diagnostic is a finding; repair it at the rung of what it mends.
 
 - **target** `.agents/skills/recall/SKILL.md`
 - **target** `.agents/skills/ticket/SKILL.md`
-- **authority** the user, 2026-10-10; before minting alone, 2026-10-25, q-huss2x decision 7
+- **authority** the user, 2026-10-10; before minting alone, 2026-10-25, q-huss2x (how the path ahead is found and shown)
+  decision 7 (the path is not read from a written queue)
 
 <rule>
 Read the live tickets with `tickets.py --list` before minting a ticket.
@@ -77,7 +78,7 @@ moves to `docs/rfc/done/` with the ticket.
 
 - **target** `.agents/skills/align/SKILL.md`
 - **authority** the user, 2026-09-08; narrowed 2026-10-11, the landing moved to the questions
-  mechanism's Q6
+  mechanism's Q6 (a decision lands as it is made)
 
 <rule>
 Rewrite the ticket in place to what the align's landed decisions make true.

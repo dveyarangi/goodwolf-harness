@@ -46,9 +46,9 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 |---|---|
 | P1 — finished is every box checked, the verification box included | the user, 2026-09-06 |
 | P2, P3 — the pair closes in one invocation; the header is the maintainer's | the install RFC of 2026-09-06, which specified the mover |
-| P5 — the records are checked by `tickets.py` | the user, 2026-09-08, owed to `/maintain`'s M1 |
+| P5 — the records are checked by `tickets.py` | the user, 2026-09-08, owed to `/maintain`'s M1 (what an inceptor hands /maintain) |
 | P6 — an RFC is named by its ticket | the user, 2026-09-08 |
-| P7 — the ticket is rewritten to what landed | the user, 2026-09-08; narrowed 2026-10-11, the landing the questions mechanism's Q6 |
+| P7 — the ticket is rewritten to what landed | the user, 2026-09-08; narrowed 2026-10-11, the landing the questions mechanism's Q6 (a decision lands as it is made) |
 | P9 — a ticket is named by a link carrying its slug, or by a slug and its state | the user, 2026-09-21; the slug in the link text, 2026-09-26; each reply on its own, 2026-10-10; every mention a link, 2026-10-12; the slug in every mention, 2026-12-04 |
 | P10 — an align opens with what its work is | the user, 2026-09-27; its work, ticket or not, 2026-10-11 |
 | P11 — the question's entry and the ticket are swept when the align ends | `/align`'s own text, moved here 2026-09-29; the body, the user, 2026-10-11; the entry alone, the evidence never rewritten, 2026-12-02 |
@@ -59,7 +59,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | check-only, and nothing retires this | the user, 2026-09-08 |
 | the shelf's *Out of scope* — a criterion the person sets aside leaves the list for it, with who, when and what it leaves unconfirmed | the user, 2026-11-16 |
 | the shelf's *Depends on* — only what the work will use and does not exist yet, named as the thing it brings | the user, 2026-11-16 |
-| the skill's impact of a split and a promoted question's argument go to the question's evidence | q-rslc3e decision 1, the user, 2026-11-25; carried into the skill 2026-12-02 |
+| the skill's impact of a split and a promoted question's argument go to the question's evidence | q-rslc3e (how a question's body keeps serving whoever takes it up) decision 1 (its evidence stands in a file beside its entry), the user, 2026-11-25; carried into the skill 2026-12-02 |
 
 ## Moments
 
@@ -119,10 +119,10 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
   window, which counts the live ones through `tickets.live_tickets`, by its path, which reads every
   live record through `tickets.check`, and through citations from every record that cites work by
   its slug.
-- **The list** — *what exists* — read under P12 by whoever is about to mint a ticket, and by whoever
+- **The list** — *what exists* — read under P12 (the live tickets are read from the list) by whoever is about to mint a ticket, and by whoever
   orders the work; rendered from the headers on request by `tickets.py --list` and never committed.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set, by `/maintain`
-  under P5 and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person reading a
+  under P5 (the records are checked by their maintainer) and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person reading a
   failure. It writes nothing.
 - **The mover's report** — *what happened* — read by the maintainer who ran it: what moved, what was repaired, what
   it could not rewrite, and a source edited after the move was derived, which stops the close as
