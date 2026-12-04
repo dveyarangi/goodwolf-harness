@@ -7,7 +7,6 @@ install it with overwrite; the block in a target is never the place.
 |---|---|
 | `.agents/skills/mechanism/SKILL.md` | `## Incept` |
 | `AGENTS.md` | `## General rules` |
-| `.agents/skills/recall/SKILL.md` | `## Installed from other mechanisms` |
 
 ## M1 — what an inceptor hands /maintain
 
@@ -23,7 +22,6 @@ written into `/maintain` by hand.
 ## M2 — drift is repaired where met
 
 - **target** `AGENTS.md`
-- **target** `.agents/skills/recall/SKILL.md`
 - **authority** the user, 2026-10-25, q-scwwz3; its subagent's bounds, the user, 2026-10-29
 
 <rule>

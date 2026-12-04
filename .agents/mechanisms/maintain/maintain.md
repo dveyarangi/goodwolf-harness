@@ -93,7 +93,7 @@ the dial sets it, recording the cause in the evidence.
 | moment | instructed by | kind, and why |
 |---|---|---|
 | declaring a scope and running a pass over it | `.agents/skills/maintain/SKILL.md` | |
-| repairing drift met in passing, any session at any step | M2, installed in `AGENTS.md` and `.agents/skills/recall/SKILL.md` | |
+| repairing drift met in passing, any session at any step | M2, installed in `AGENTS.md`, which every session reads | |
 | re-checking derived work when what governs it moved — a doc against the meta-rules, an implementation against its doc, records against their format | `.agents/skills/maintain/SKILL.md` | |
 | holding a landed slice to its governing docs, both ways | — | elsewhere — landing-time agreement is verification, `.agents/skills/verify/SKILL.md` |
 | knowing a re-check is due | `.agents/skills/maintain/SKILL.md` | |
@@ -160,7 +160,7 @@ the dial sets it, recording the cause in the evidence.
   `/verify` over the files a slice touched; never by a check, since a guess is judged and never
   fails a run.
 - **The rules file** — *what must always hold* — two rules, M1, targeting `/mechanism`'s *Incept*, and M2,
-  targeting the entry file's general rules and `/recall`; read by the installer alone and installed
+  targeting the entry file's general rules; read by the installer alone and installed
   there as this mechanism's blocks.
 - **The marks**, `docs/mechanisms/maintenance.md` — *what exists* — read by the clock at every pass, the
   tree's row by the listing. The instance's record: a recipient keeps its own, and the origin's

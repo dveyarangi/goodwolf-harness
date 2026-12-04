@@ -29,10 +29,6 @@ its options and your recommendation, one still branching through its children; t
 it, and place it with `at`; then read the path as this skill says.
 </installed>
 
-<installed by="ticket">
-**P12** Read the live tickets with `tickets.py --list` before minting a ticket.
-</installed>
-
 <installed by="session">
 **S1** Start from the wake's read — the one the host's session-start hook put in your context, or
 `questions.py --wake --session <tag>` with the tag that read named; a bare `--wake` registers a new
@@ -44,14 +40,6 @@ stand, and re-rank nothing another running session is on.
 its roles' in its place. A new chat taking over a role's session takes, with the name, the
 question its predecessor stood on and the work it held. Refused because the predecessor is
 still alive, two chats bear one name: stop, and tell the person.
-</installed>
-
-<installed by="maintain">
-**M2** Drift — a record out of agreement with what it is of, or silent on which side wins — is repaired
-where met, by a subagent briefed with the same bounds, below the dial, in your own work or
-nobody's — a file another session has changed and not committed is that session's work — and the
-same drift is then sought wherever it can stand. In another session's work it is told to that session; at or above the dial it is a decision marked 🍂. A record of what
-happened does not drift.
 </installed>
 
 ## What the person hears
