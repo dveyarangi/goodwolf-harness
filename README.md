@@ -253,10 +253,12 @@ Asked whether the project needs it:
 
 0. Answer the four questions under *It works, or it seems to work* for this project, and tell the
    person what came back.
-1. Offer the study, which installs and runs nothing: read
-   [`.agents/skills/harness/MEETING.md`](https://github.com/dveyarangi/goodwolf-harness/blob/main/.agents/skills/harness/MEETING.md) here and follow it on the
-   project. It writes nothing there; the report goes where the person says, and the person decides
-   on it.
+1. Offer the study, which installs and runs nothing and writes nothing in the project, and wait.
+   On a yes, start a fresh agent for it and give it
+   [`.agents/skills/harness/MEETING.md`](https://github.com/dveyarangi/goodwolf-harness/blob/main/.agents/skills/harness/MEETING.md),
+   the project and a path for the report where your host keeps this session's files — nothing of
+   this conversation. Then name the report's path and its main recommendations; the person reads
+   it and decides.
 
 Asked to install it:
 

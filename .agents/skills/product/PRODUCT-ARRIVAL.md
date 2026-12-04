@@ -1,13 +1,7 @@
 # What the product document says before anything is decided
 
-Machine input for the install, read by nobody at session time: a tree that has the product
-mechanism keeps a product document, and one that has just received core has decided nothing to
-put in it. The words are this mechanism's, because the document is; `product.py` writes them and
-the install only calls it.
-
-Written only where no file is at the document's path, on an install or an update. From its first
-line the document is the project's — nothing merges it, nothing overwrites it, and one already
-there in another form is left as it stands.
+Machine input for `product.py`'s seed, read by nobody at session time: the document an install or
+an update writes where no file is at `docs/product.md`, and nowhere else.
 
 ```product-document
 # What this project is for

@@ -1,17 +1,15 @@
 # Product document format
 
-One document per project, a living record at `docs/product.md`, the home of the decisions taken
-under the purpose root. Tier 2: read by a person deciding what the project is for, by the agent
-landing an answer, and by `product.py`. Nothing removes an answer: it is retired in place, its id
-never given again. Its history is git's.
+One document per project, at `docs/product.md`, read by `product.py`. Its history is git's.
 
 ## Sections
 
-- **Pains** — what hurts, numbered. A pain has no closed state: answers are added to it, and none
-  of them closes it.
+- **Pains** — what hurts, a numbered list, each `<n>. **<words>**`. A pain has no closed state:
+  answers are added to it, and none of them closes it.
 - **Goals** — what must not be lost, each `G<n>` in its bold lead.
 - **Causes** — why the pains happen, each `C<n>` in its bold lead.
-- **Answers** — a table, one row per answer, under the heading `## Answers`.
+- **Answers** — a table, one row per answer: the first table under `## Answers`, the one heading
+  the check requires.
 
 ## The answers table
 
@@ -25,15 +23,15 @@ what the answer is:
 | **A1 The question store** — open questions as a tree, each with its lean | C3, C4 | ● | ● | | |
 ```
 
-- **The id** is `A` and a number, never renumbered and never given twice. A replaced answer keeps
-  its id; a new answer takes the next.
-- **The name** is what a trace link quotes, word for word. Renaming an answer means re-quoting
+- **The id** is `A` and a number, never renumbered and never given twice. Nothing removes an
+  answer: a retired or replaced one keeps its row and its id; a new answer takes the next.
+- **The name** is what a trace link quotes, word for word: renaming an answer means re-quoting
   every link that names it.
 - **A group heading** is a row whose first cell alone is filled; it is no answer.
-- **The pain and goal columns** mark with `●` what the answer serves; **causes** names the causes
-  it acts on.
-- **Waits on** is empty for a decided answer, which points nowhere: its coverage is read from the
-  questions that realize it. An answer not chosen yet holds a straw dog bound to the purpose
-  question it waits on.
+- **The pain and goal columns**, each headed by a pain's number or a goal's `G<n>`, mark with `●`
+  what the answer serves; a goal an answer serves that has no column yet gets one, before *waits
+  on*, with a cell in every row. **Causes** names the causes it acts on.
+- **Waits on**, the last column, is empty once the answer is decided; until then it holds a straw
+  dog bound to the purpose question it waits on.
 
 No column holds a status: coverage is rendered by `product.py --coverage`, never written.
