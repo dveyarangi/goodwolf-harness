@@ -2237,7 +2237,7 @@ def _started(root: Path, tag: str, source: str | None, now: datetime) -> str:
         sessions.tend(root, now, tag)
         return _wake_read(root, held, f"session: {tag}, registered now", now)
     if source == "compact":
-        return window(root, tag, full=True)
+        return _compacted(root, held.current) + window(root, tag, full=True)
     sessions.tend(root, now, tag)
     return _wake_read(root, held, f"session: {tag}, already registered", now)
 
@@ -2495,6 +2495,16 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
     if written.session is not None:
         print(_landed(root, written.session.current, left))
     return 0
+
+
+def _compacted(root: Path, current: str | None) -> str:
+    """The line that opens the window after a compaction, on an open question the session stands
+    on: the reminder to rewrite its `Where it stands` where the work on it moved, which the summary
+    still holds (q-rslc3e decision 7, the user, 2026-12-04, a compaction in place of a clearing)."""
+    standing = read_store(root).index.get(current or "")
+    if standing is None or not standing.open:
+        return ""
+    return f"after a compaction, on {current}: if the work on it moved, rewrite its `{WHERE_IT_STANDS[3:]}` now\n\n"
 
 
 def _landed(root: Path, current: str | None, left: str | None) -> str:

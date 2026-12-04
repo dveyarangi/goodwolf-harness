@@ -394,6 +394,19 @@ class TheHook(Hooked):
         self.assertEqual("", codex_compacts.strip())
         self.assertIn("path (root to current):", self.context(after))
 
+    def test_a_compaction_reminds_the_session_of_the_question_it_stands_on(self) -> None:
+        compact = {"session_id": "s-alpha", "hook_event_name": "SessionStart", "source": "compact"}
+        self.said("at", "q-0007", "--session", "s-alpha")
+
+        _, placed = self.hook("claude-code", compact)
+
+        self.assertEqual("", questions._compacted(self.root, "q-0008"), "a closed question is not rewritten")
+        self.assertEqual("", questions._compacted(self.root, None), "a session on no question")
+        self.assertIn(
+            "after a compaction, on q-0007: if the work on it moved, rewrite its `Where it stands`",
+            self.context(placed),
+        )
+
     def test_cursor_registers_under_its_conversation_id_and_answers_in_its_own_form(self) -> None:
         _, said = self.hook(
             "cursor", {"conversation_id": "conv-9", "session_id": "other", "hook_event_name": "sessionStart"}

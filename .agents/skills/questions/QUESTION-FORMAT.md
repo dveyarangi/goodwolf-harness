@@ -54,8 +54,8 @@ in this order, and nothing else:
 
 - `## Where it stands` — the question as it stands, for a reader arriving cold: the problem, the
   shape agreed so far, told from what is only proposed, what is open, and last the next step and
-  what waits on the person. Rewritten whole whenever a decision lands or the work on it stops; it
-  holds no history. A question a ticket answers carries it.
+  what waits on the person. Rewritten whole whenever a decision lands, and as a session leaves it
+  where the work on it moved; it holds no history. A question a ticket answers carries it.
 - `## Decisions` — a decision with nowhere to land yet is an item, `- ` or `N. `, and takes
   `→ <link>` to its home when it lands. A decision that refused an alternative names it and why,
   after `Not:`. The script reads the list at `close` and in the check; prose between the items and

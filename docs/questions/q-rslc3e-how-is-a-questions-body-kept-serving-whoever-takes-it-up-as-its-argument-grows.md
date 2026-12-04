@@ -31,13 +31,14 @@ again (evidence: *What the rewrite flagged for the person — 2026-11-30*).
 The flags the rewrite raised were sorted by this session, not the person *(decision 6)*: none answered
 outright by a home, the answered and stale handed to the sessions whose zones hold them (evidence: *The
 flags sorted against what stands — 2026-12-04*). A session rewrites a question's `Where it stands` as it
-leaves it *(decision 7)*; the `at` that moves a session off an open question reminds it, and the rule's
-text was shown to the person, 2026-12-04, not yet landed.
+leaves it — by an `at`, before it clears its own context, and after a compaction *(decision 7)* — landed
+as Q7 in the entry file (55d0eab0, v156); the `at` off an open question and the window after a compaction
+on Claude Code remind it. A person's own `/clear` leaves nobody to rewrite, so a standing session is
+compacted, never cleared.
 
 Open: whether an open question with no body must have one — about 45 have none; the agent's lean, not.
 
-Next: the rule of decision 7 lands on the person's word, with the format shelf's line on when the whole
-is rewritten; then the bodiless questions are put to the person, and this question closes.
+Next: the bodiless questions are put to the person, and this question closes.
 
 ## Decisions
 
@@ -71,6 +72,9 @@ is rewritten; then the bodiless questions are put to the person, and this questi
    or clearing its context — where the work on it stopped** — the user, 2026-12-04: "при переходе и при
    очищении сессии", to the agent's option of the leaving session, the `at` call reminding it. Not:
    `/conclude`, which a standing session never runs, the agent's first proposal, withdrawn; nor the pass
-   with no person alone, which sees contradiction and never age.
+   with no person alone, which sees contradiction and never age. A compaction stands in for a clearing — the person,
+   the same day, «вноси Q7 и напоминание после сжатия», the reminder a line in the window after it,
+   «A line in the window». Not: a whole `/recall` after a compaction, whose summary still holds the work.
+   → [AGENTS.md](../../AGENTS.md)
 
 Evidence: [q-rslc3e](evidence/q-rslc3e.md)

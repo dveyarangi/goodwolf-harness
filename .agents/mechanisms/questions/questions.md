@@ -185,7 +185,10 @@ roles, is an open question of the store.
   heading in them, the line last and naming its own file — and every file of evidence to its entry,
   and reads no evidence's text.
 - **The window** — *what exists* — read by the agent at a start, after a compaction and before every
-  message where what it shows moved, from the host's hook or the rule.
+  message where what it shows moved, from the host's hook or the rule. After a compaction on Claude
+  Code it opens with the reminder to rewrite the `Where it stands` of the open question the session
+  stands on, the summary still holding what moved; an `at` off an open question prints the same
+  reminder for the one it leaves.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names
   the straw dogs due, whose text `/maintain` rewrites, and every open question asking the person, which
   `/recall` puts to them as a decision until it is answered or closes *(the user, 2026-10-25 and 2026-10-26)*.
