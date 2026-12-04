@@ -114,4 +114,18 @@ tickets to the method's own rules and records — ALIGN and MAINTAIN from 27 % o
 to a third of the units. The fall measures what the tree worked on more than what a piece of work
 costs. Not measured yet: the units spent on ticketed work alone.
 
+Bound, on the person's «и давай делать привязку ходов к тикетам или вопросам», by
+[bound.py](../research/measures-2026-12-04/bound.py): each request to the question its session
+stood on — the hook's position line, or a `questions.py at` the session ran — and through the
+question's owner to a ticket; a subagent's to where its session stood, a scheduled pass apart.
+Positions stand in the transcripts from November in this tree, DriftSense's `agents` and fimonitor;
+frost_map's and game-delta's mostly go unplaced. Read first: since November this tree's scheduled
+passes with no person took 11 % of its units, as much as its largest question; in December, fimonitor's
+7 million units were the person's own three sessions on other matters, its scheduled passes 5 %.
+
+Asked next, 2026-12-04: Cursor's logs, which hold DriftSense's work and forecast_collector's
+(«а, еще же куча работы над driftsense-проектами лежит в логак курсора», «как и forecast
+collector»); and the count of reworks, leaving out what straw dogs and TODOs mark («еще важная
+метрика - количество переделок (не включая помеченные псами и TODO»).
+
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)
