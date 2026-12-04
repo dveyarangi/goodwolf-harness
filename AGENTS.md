@@ -104,8 +104,8 @@ under its header in the next reply to the person.
 
 <installed by="ticket">
 **P9** In every reply and every record, every mention of a ticket — a table's cell included — is a link
-to its record: the first one's text carries its slug, its whole id leading it if at all; a later
-one's may be the whole id alone. Name one that has no record yet by a slug and its state word.
+to its record whose text carries its slug, its whole id leading it if at all. Name one that has no
+record yet by a slug and its state word.
 </installed>
 
 <installed by="questions">
@@ -150,18 +150,19 @@ Only the working agent calls, never a helper. For any other call, a closure, a b
 drop, read the questions skill.
 
 **Q5** Every time a reply names a question — a table's cell included — its whole id is a link to its
-entry; the first time, its question follows as the window writes it, save where a table's form
-names it by its id alone. No word stands in for a question a reader has not been shown — *as
-before*, *the same* — it is named. A question the store does not hold yet is written out, never
-named after the ticket it will belong to.
+entry, and its question follows as the window writes it; where a table's form is short, at least
+its slug, the entry's file name after the id. No word stands in for a question a reader has not
+been shown — *as before*, *the same* — it is named. A question the store does not hold yet is
+written out, never named after the ticket it will belong to.
 </installed>
 
 <installed by="session">
 **S4** One party's work or claim colliding with another's — another session standing
 where this one works — met and not resolved, is a row under `| 🪢 Tangle |`, even where a record's
 disagreement is what shows it. The 🪢 table's header lists every running session's question, this
-one's included, on one line, each by its id alone, linked to its entry, `—` for a session with no
-position; each collision is a row under it, naming the sessions it involves. The table stands
+one's included, on one line, each by its id linked to its entry and its slug beside it, `—` for a
+session with no position; each collision is a row under it, naming the sessions it involves by
+their names. The table stands
 whenever another session runs: its header is enough, with no collision under it, and it opens the
 reply.
 
