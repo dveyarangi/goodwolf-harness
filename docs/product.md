@@ -120,7 +120,7 @@ yet waits on its purpose question, bound to it in *waits on*.
 | **A8 No question left to sink** — a question nobody reaches kept from sinking | C4 |  |  | ● | |  |  |  |
 | **A55 What is known reaches the sessions it concerns** — an input, a result derived from it and an assumption, each with who stands behind it and how far it is trusted, reaching the sessions it concerns | C4, C5, C10 | ● |  | ● | |  |  | <straw-dog question="q-3onwjn">✗</straw-dog> |
 | **Alignment of intent** | | | | | | | | |
-| **A9 Alignment one question at a time** — `/align`: one question at a time, each with a recommended answer; facts looked up, decisions put to the person; opens on the present customer, the observable problem, and why what exists cannot serve | C3, C9, C11 | ● | ● | ● | |  |  |  |
+| **A9 Alignment by question** — `/align`: a question at a time, or up to three related ones, each with a recommended answer (the user, 2026-12-04); facts looked up, decisions put to the person; opens on the present customer, the observable problem, and why what exists cannot serve | C3, C9, C11 | ● | ● | ● | |  |  |  |
 | **A10 A shared glossary, terms defined before use** — one vocabulary for the person and the agent, defined before a term lands in a record | C3 | ● |  | ● | |  |  |  |
 | **A11 A task takes its form before its ticket** — a task takes its form in its question before a ticket is minted from it; a decision lands as it is made, provisional ones bound to the question that will change them | C3 | ● | ● |  | |  |  |  |
 | **Decisions placed by their weight** | | | | | | | | |
