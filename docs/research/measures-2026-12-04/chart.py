@@ -60,7 +60,7 @@ const DATA = __DATA__;
 const WAKES = {"person":"вы","another session":"другая сессия","subagents":"подагенты","own subagent back":"возврат подагента","compaction":"сжатие","codex":"Codex"};
 const STEPS = ["ALIGN","TICKET","PLAN","IMPLEMENT","VERIFY","MAINTAIN","DISCOVER","FIX"];
 const CONV = ["feat","fix","docs","refactor","perf","test","chore","revert"];
-const RECORDS = {"questions opened":"вопросов открыто","questions closed":"вопросов закрыто","tickets minted":"тикетов создано","tickets done":"тикетов сделано","entry-contract versions":"версий договора входа"};
+const RECORDS = {"questions opened":"вопросов открыто","questions closed":"вопросов закрыто","tickets minted":"тикетов создано","tickets done":"тикетов сделано","entry-contract versions":"версий договора входа","criteria met":"критериев отмечено"};
 const MONTHS = ["янв","фев","мар","апр","май","июн","июл","авг","сен","окт","ноя","дек"];
 const BANDS = ["method","records","code"], BAND_NAMES = {"method":"текст метода","records":"записи","code":"код"};
 const FLOOR = 1e6, kb = v => Math.round(v/1000)+" КБ";
@@ -101,6 +101,15 @@ function lines(series, valFmt, gaps, colorOf){ const val=(d,k)=>{ const v=(DATAR
       else out+=`<polyline points="${r.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${(colorOf||SLOT)(j)}" stroke-width="2" stroke-linejoin="round"/>`; } });
   days.forEach((d,i)=>{ hits+=`<rect data-d="${d}" x="${L+i*bw}" y="0" width="${bw}" height="${H-B}" fill="transparent"/>`; });
   return `<svg viewBox="0 0 ${W} ${H}">${g}${out}${hits}</svg>`; }
+function curve(points){ if(points.length<2) return `<svg viewBox="0 0 ${W} ${H}"></svg>`;
+  const xmax=points[points.length-1][0]||1, ymax=Math.max(1,...points.map(p=>p[1]));
+  const ty=ticks(ymax), ytop=ty[ty.length-1], tx=ticks(xmax), xtop=tx[tx.length-1];
+  const X=v=>L+(W-L)*v/xtop, Y=v=>H-B-(H-B-6)*v/ytop; let g="";
+  for(const v of ty) g+=`<line x1="${L}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L-4}" y="${Y(v)+3}" text-anchor="end">${v}</text>`;
+  for(const v of tx) g+=`<text x="${X(v)}" y="${H-2}" text-anchor="${v?"middle":"start"}">${fmt(v)}</text>`;
+  g+=`<line x1="${L}" x2="${W}" y1="${H-B}" y2="${H-B}" stroke="var(--axis)"/>`;
+  let hits=""; points.forEach(([x,y,d])=>{ hits+=`<circle data-d="${d}" cx="${X(x)}" cy="${Y(y)}" r="5" fill="transparent"/>`; });
+  return `<svg viewBox="0 0 ${W} ${H}">${g}<polyline points="${points.map(([x,y])=>X(x)+","+Y(y)).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>${hits}</svg>`; }
 let DATAROW;
 const grid=document.getElementById("grid");
 for(const [name, tree] of Object.entries(DATA.trees)){
@@ -117,6 +126,14 @@ for(const [name, tree] of Object.entries(DATA.trees)){
   html+=`<div class="ch" data-kind="churn"><h3>Изменённых строк за день, добавленных и удалённых</h3>${legend(BANDS.map((b,i)=>[BAND_NAMES[b],SLOT(i)]))}${stacked(BANDS,b=>SLOT(BANDS.indexOf(b)),b=>BAND_NAMES[b],fmt,false)}</div>`;
   DATAROW=tree.ratio;
   html+=`<div class="ch" data-kind="ratio"><h3>Изменённых строк на миллион единиц, по дням</h3>${stacked(["per M"],()=>"var(--ink-2)",()=>"",fmt,false)}</div>`;
+  const met=d=>(tree.records[d]||{})["criteria met"]||0;
+  if(days.some(d=>met(d))){ let su=0, sc=0; tree.cumulative={}; const pts=[];
+    days.forEach(d=>{ su+=spent(d); sc+=met(d); tree.cumulative[d]={"units":su,"criteria":sc}; if(spent(d)||met(d)) pts.push([su,sc,d]); });
+    html+=`<div class="ch" data-kind="cumulative"><h3>Критериев отмечено нарастающим итогом — по единицам, потраченным с начала</h3>${curve(pts)}</div>`;
+    tree.window={}; days.forEach((d,i)=>{ if(i<29) return; const w=days.slice(i-29,i+1), u=w.reduce((s,x)=>s+spent(x),0), k=w.reduce((s,x)=>s+met(x),0);
+      if(u>=FLOOR) tree.window[d]={"per 100M":k/(u/1e8),"criteria":k,"units":u}; });
+    DATAROW=tree.window;
+    html+=`<div class="ch" data-kind="window"><h3>Критериев на сто миллионов единиц, окно 30 дней</h3>${lines(["per 100M"],v=>String(Math.round(v*10)/10),true,()=>"var(--ink)")}</div>`; }
   const kinds = tree.words==="steps" ? [...STEPS,"other","store's own writes"] : [...CONV,"other"];
   const kcolor = k => k==="other" ? "var(--other)" : k==="store's own writes" ? "var(--store)" : SLOT((tree.words==="steps"?STEPS:CONV).indexOf(k));
   const klabel = k => k==="other" ? (tree.words==="steps"?"прочие шаги":"прочие") : k==="store's own writes" ? "записи хранилища" : k;
@@ -127,9 +144,11 @@ for(const [name, tree] of Object.entries(DATA.trees)){
     html+=`<div class="ch" data-kind="records"><h3>Записи в день</h3>${legend(recs.map((k,i)=>[RECORDS[k],SLOT(i),true]))}${lines(recs,v=>String(v))}</div>`; }
   card.innerHTML=html; grid.appendChild(card);
   card.querySelectorAll(".ch").forEach(ch=>{ const kind=ch.dataset.kind; const src=tree[kind];
-    ch.querySelectorAll("rect[data-d]").forEach(r=>{ r.addEventListener("mousemove",e=>{ const d=r.dataset.d, row=src[d]||{};
+    ch.querySelectorAll("[data-d]").forEach(r=>{ r.addEventListener("mousemove",e=>{ const d=r.dataset.d, row=src[d]||{};
       let rows; if(kind==="tokens"){ rows=wakes.filter(w=>row[w]).map(w=>[WAKES[w],fmt(row[w])]); rows.push(["всего",fmt(Object.values(row).reduce((a,b)=>a+b,0))]); }
       else if(kind==="commits"){ rows=used.filter(k=>row[k]).map(k=>[klabel(k),row[k]]); }
+      else if(kind==="cumulative"){ const c=tree.cumulative[d]||{}; rows=[["единиц с начала",fmt(c.units||0)],["критериев с начала",c.criteria||0]]; }
+      else if(kind==="window"){ rows=row.units?[["критериев на 100 М",(Math.round(row["per 100M"]*10)/10)],["критериев за 30 дней",row.criteria],["единиц за 30 дней",fmt(row.units)]]:[]; }
       else if(kind==="churn"){ rows=BANDS.filter(b=>row[b]).map(b=>[BAND_NAMES[b],row[b]+" строк"]); }
       else if(kind==="ratio"){ rows=row.units?[["строк на миллион единиц",Math.round(row["per M"])],["изменено строк",row.changed],["единиц",fmt(row.units)]]:[]; }
       else rows=recs.filter(k=>row[k]).map(k=>[RECORDS[k],row[k]]);

@@ -99,4 +99,10 @@ criteria, a `- [x]` a commit adds under `docs/tickets`, stand in every tree sinc
 tree 602, frost_map 195, game-delta 177, DriftSense's `agents` 152, fimonitor 90 — while tickets
 marked Done are 106, 18, 31, 0 and 14: DriftSense keeps delivery on its Notion board.
 
-Open: what a feature is counted as, and over what window.
+Agreed *(the person, 2026-12-04, «Yes, as recommended»)* and built: a feature is counted as a
+ticked acceptance criterion; drawn as a curve of criteria met so far against units spent so far,
+whose slope is the yield, and as criteria a hundred million units over a thirty-day window. Read
+first, a month at a time: this tree met 208 criteria in September at 70 a hundred million units,
+315 in October at 30, 68 in November at 14, 11 in December's first four days at 9.5; game-delta
+18.8 in November, fimonitor 28.5, DriftSense's `agents` 24.2. A criterion is not a fixed size of
+work, and this tree's September tickets were its smallest; the fall is read, not yet explained.

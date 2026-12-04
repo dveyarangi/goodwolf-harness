@@ -216,6 +216,7 @@ RECORDS = {
     "tickets minted": re.compile(r"^\+- \*\*Minted:\*\*"),
     "tickets done": re.compile(r"^\+- \*\*Status:\*\* Done"),
     "entry-contract versions": re.compile(r"^\+Entry contract: v\d+"),
+    "criteria met": re.compile(r"^\+\s*- \[[xX]\]"),
 }
 
 
