@@ -124,6 +124,10 @@ The store is shared by every session working in the tree; a position is one sess
 parts are written only by the script's calls, one per event; its body, the question's argument,
 is written by hand, and every call keeps it as it found it
 ([decision 3](tickets/done/01-0011.0100.0020-open-issues-are-entries-of-the-store.md#decisions-landed-at-this-tickets-align)).
+The body stands in two files: the entry holds where the question stands and its decisions, and
+its dated evidence stands beside it in `evidence/<id>.md`, appended to and never rewritten
+([decision 1](questions/q-rslc3e-how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows.md#decisions);
+[the format shelf](../.agents/skills/questions/QUESTION-FORMAT.md#the-body)).
 A write re-reads every entry it changes and refuses one that moved since it was read — a hand edit
 included; detected interference is a failure, as in
 [interruption and recovery](#interruption-and-recovery). A new question's id is six random characters

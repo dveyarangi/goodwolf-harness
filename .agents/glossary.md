@@ -62,7 +62,7 @@ Said of a mechanism at a level when what governs it has moved since its mark, or
 _Avoid_: stale, dirty, pending.
 
 **Evidence**:
-The record of why a doc is what it is: what was tried, what was refuted, what it cost, what it used to be. One per mechanism. Evolution belongs here; provenance does not. Of the kind *what happened*.
+The record of why a doc or a question is what it is: what was tried, what was refuted, what it cost, what it used to be. One per mechanism, and one per question beside its entry, dated, appended to and never rewritten. Evolution belongs here; provenance does not. Of the kind *what happened*.
 _Avoid_: sidecar, notes, history, appendix. *Sidecar* describes a file's position, never its contents.
 
 **Provenance**:
