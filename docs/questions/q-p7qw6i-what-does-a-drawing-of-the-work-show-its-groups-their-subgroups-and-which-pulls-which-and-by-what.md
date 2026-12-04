@@ -30,8 +30,8 @@ Open: the drawing for good — whether the board stays or another form takes its
 instructions update the roadmap and serve the server's map; a script of the store that prints the
 cards, the store session's to build and not yet asked for.
 
-Next: the board is drawn when the person asks to see the work; whether it stays waits on the
-person.
+Next: the board is drawn when the person asks to see the work, and whether it stays is asked then; nothing waits on
+them now.
 
 ## Decisions
 

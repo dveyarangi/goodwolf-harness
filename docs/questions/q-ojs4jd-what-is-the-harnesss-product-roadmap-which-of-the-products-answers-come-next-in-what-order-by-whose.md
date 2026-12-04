@@ -33,7 +33,7 @@ Open: what follows the first row, and what removes a row. The person's wish to s
 is carried by
 [q-p7qw6i](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
 
-Next: the Путь session puts the next rows to the person; the order after pain 2 waits on the person.
+Next: the rows after the first are put to the person when the open questions under the first thin out, or when they ask; nothing waits on them now.
 
 ## Decisions
 
