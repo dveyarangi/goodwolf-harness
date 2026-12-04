@@ -82,6 +82,7 @@ absence is honestly classified, are judgements it records and never makes.
 | running the harness mechanism's hook line before the store's hook, and handing the store's hook what it prints | `.agents/scripts/gw/hook.sh` | |
 | telling a session, where the clone has no interpreter recorded for its hooks, which step records one | `.agents/scripts/gw/hook.sh` | |
 | running the harness mechanism's answer to a host's call before a tool, <straw-dog question="q-hqk736">and refusing the call where it cannot answer</straw-dog> | `.agents/scripts/gw/hook.sh` | |
+| running the session mechanism's answer to a host's call before a message to another session, and letting the send pass where it cannot answer | `.agents/scripts/gw/hook.sh` | |
 | deciding at a push whether what it sends wakes the method's checks | `.agents/scripts/gw/hook.sh` | |
 | reporting a retired tag left in core | `.agents/scripts/gw/mechanisms.py` | |
 | writing a mechanism's rule where a session reads it, the entry file included, at `/align` or here | `.agents/skills/mechanism/SKILL.md` | |
@@ -105,6 +106,7 @@ absence is honestly classified, are judgements it records and never makes.
 | the installer | `.agents/scripts/gw/inject_rules.py` |
 | the installer's tests | `.agents/scripts/gw/test/test_inject_rules.py` |
 | the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — running every mechanism's hook line | `.agents/scripts/gw/hook.sh` |
+| the wrapper's tests of its call before a send | `.agents/scripts/gw/test/test_hook.py` |
 | the test harness's tests | `.agents/scripts/gw/test/test_repository.py` |
 | one-case instruction experiment | `.agents/scripts/gw/amendment.py` |
 | the experiment's tests | `.agents/scripts/gw/test/test_amendment.py` |

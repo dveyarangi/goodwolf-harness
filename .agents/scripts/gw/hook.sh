@@ -5,6 +5,7 @@
 #
 #     git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook <host>
 #     git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook <host> before-tool
+#     git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook <host> before-send
 #
 # Git is on the path of every shell the hosts were seen to use — Git Bash, Windows PowerShell,
 # cmd — and runs an alias under its own sh from the repository's top level, so one command serves
@@ -13,9 +14,10 @@
 # the same top level. The interpreter is the one the link step recorded in this clone's common Git
 # directory, a worktree's own record read first: a bare `python` may be the Windows Store stub, and `uv` is one machine's habit.
 #
-# The host branches never fail the host, and a refusal is not a failure. Two branches refuse by
+# The host branches never fail the host, and a refusal is not a failure. Three branches refuse by
 # design: `before-tool`, a call that names a file the tree closes to agents, through the harness
-# mechanism's script; `pre-push`, a push that carries a broken record of the method, which is
+# mechanism's script; `before-send`, a message to another session that does not say what its
+# sender waits for, through the session mechanism's script; `pre-push`, a push that carries a broken record of the method, which is
 # stopped, and the checks say why.
 
 host="$1"
@@ -68,6 +70,19 @@ if [ "$2" = "before-tool" ]; then
         claude-code) printf '{"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny", "permissionDecisionReason": "%s"}}\n' "$why" ;;
         *) printf '%s\n' "$why" >&2; exit 2 ;;
     esac
+    exit 0
+fi
+
+if [ "$2" = "before-send" ]; then
+    # A host calls this before a message to another session. The session mechanism's script reads
+    # the host's payload and decides, and what it prints is the host's own form of a refusal.
+    # Where it cannot answer, the send passes: a message holds no secret, and a check that cannot
+    # run would otherwise silence every session.
+    if recorded || python=$(interpreter); then
+        if answer=$("$python" .agents/scripts/gw/before_send.py --hook "$host"); then
+            [ -z "$answer" ] || printf '%s\n' "$answer"
+        fi
+    fi
     exit 0
 fi
 
