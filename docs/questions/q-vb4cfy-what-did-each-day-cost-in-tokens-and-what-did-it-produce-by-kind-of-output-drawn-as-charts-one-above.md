@@ -147,4 +147,15 @@ join each tree's card as a chart of their own, never turned into units. A rework
 removed or replaced that a commit had written in the thirty days before, outside a straw dog and a
 TODO line, outside question bodies and session rows, in no commit of the store's own writes.
 
+The rework so counted is not what the person meant *(the person, 2026-12-04: «переделки это не
+меняющийся код - это вторично и не разделить - а изменившиеся архитектурные решения», then «нам
+надо смотреть переделки или изменения в отдаче проекта - исследования, код и правила и скиллы (в
+харнессе)»)*: a rework is a change to what the project already delivered — a research finding, the
+code, a rule or a skill — not a line removed. Read for it: no tree records a changed decision as
+such — four questions closed superseded in this tree, none elsewhere, no ADR superseded anywhere;
+the architecture documents, edited every month before the harness, stand almost still after it,
+the decisions having moved into question bodies; the product repositories of DriftSense kept no
+architecture before it. Cursor keeps the person's own messages, 14.5 thousand, 350 characters on
+average, in which a decision overturned can be read on both sides alike.
+
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)
