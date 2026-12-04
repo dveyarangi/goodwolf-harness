@@ -60,6 +60,10 @@ Mechanism: maintain
 - **E1** Replace a restatement with a pointer. A summary that points deeper is not a duplicate.
 - **E2** Let live records carry duplicate context.
 - **E3** Do not cite a record for architecture in a core document.
+- **E4** When a skill's mechanism is due at `parts`, have a reader who did not write the skill
+  read it whole against the entry file's *Two readers*: what another home already tells the agent
+  at that occasion, what a script prints at that moment, and story go; what keeps an agent from a
+  harm stays.
 
 ## Straw dogs
 
