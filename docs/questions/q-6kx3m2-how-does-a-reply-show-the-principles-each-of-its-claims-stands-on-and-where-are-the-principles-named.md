@@ -7,7 +7,6 @@
 - **realizes** A16 "Each reply shows its footing"
 - **rung** self-improvement: a rule
 - **lean** 2026-10-19: a proposed or landed text names the file it goes into, linked, and its section (v97)
-- **asks** the person, 2026-12-04
 - **opened** 2026-10-07T11:46:46Z
 - **struck** 8, last 2026-10-19T19:06Z
 
@@ -34,12 +33,17 @@ is not what stands: the user overturned it on 2026-10-08 and 2026-10-10 into the
 (evidence: *The marks leave the text, 2026-10-08*; *The piece marks a candidate, 2026-10-08*; *The
 frame names the statement, 2026-10-10*).
 
-**Open.** Only the owner ticket's grading:
-[01-0011.0110.0020](../tickets/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md) is Partial,
-two criteria waiting on a week of the user's reading — that a named principle is the one the
-paragraph reasons by, and that a missing principle was caught at least once, or that none was.
+**Graded.** The person read the marks and keeps them for now: "Пометки 💡 в ответах оценил,
+оставляем пока" (decision 1; the person, 2026-12-04, to the Голос session). The owner ticket's two
+criteria that waited on that reading —
+[01-0011.0110.0020](../tickets/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md) — are the
+Практика session's to tick.
 
-Next: the user grades the marks over a week of replies, or drops those criteria; it waits on the
-person.
+Next: nothing waits on the person; the question closes with its ticket.
+
+## Decisions
+
+1. The 💡 marks are graded and kept for now: the person's "Пометки 💡 в ответах оценил, оставляем
+   пока" *(the person, 2026-12-04, to the Голос session)*. Not: the criteria dropped.
 
 Evidence: [q-6kx3m2](evidence/q-6kx3m2.md)
