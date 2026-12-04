@@ -107,14 +107,56 @@ def in_commits(root: Path, home: PurePath, listed: tuple[str, ...], commits: lis
     path = _home_as_written(home)
     lines = tuple(re.compile(_as_met(line)) for line in listed)
     checked = Checked(listed=len(listed))
-    for commit in commits:
-        for name in _listed_by_git(root, "log", "-1", "--format=", "--name-only", "-z", "--no-renames",
-                                   "--diff-filter=d", "--diff-merges=first-parent", commit) or []:
+    for where, data in _written(root, commits):
+        checked.files += 1
+        _note(checked, where, data, path, lines)
+    return checked
+
+
+def _written(root: Path, commits: list[str]) -> Iterator[tuple[str, bytes]]:
+    """Each file each commit wrote, `<commit>:<file>` and its bytes, read by one `git log` and one
+    `git cat-file --batch`, since a process per file costs a push seconds on a commit of hundreds."""
+    if not commits:
+        return
+    listing = subprocess.run(
+        ["git", "-c", "core.quotepath=off", "log", "--stdin", "--no-walk=unsorted", "--format=%x01%H",
+         "--name-only", "-z", "--no-renames", "--diff-filter=d", "--diff-merges=first-parent"],
+        cwd=root, input="\n".join(commits) + "\n", capture_output=True, encoding="utf-8",
+    )
+    if listing.returncode != 0:
+        return
+    wanted: list[tuple[str, str]] = []
+    commit = ""
+    for token in listing.stdout.split("\0"):
+        token = token.lstrip("\n")
+        if token.startswith("\x01"):
+            commit = token[1:]
+        elif token:
+            wanted.append((commit, token))
+    batched = [(commit, name) for commit, name in wanted if "\n" not in name]
+    for commit, name in wanted:
+        if "\n" in name:  # a name the batch's lines cannot carry is read alone
             blob = subprocess.run(["git", "cat-file", "blob", f"{commit}:{name}"], cwd=root, capture_output=True)
             if blob.returncode == 0:
-                checked.files += 1
-                _note(checked, f"{commit[:12]}:{name}", blob.stdout, path, lines)
-    return checked
+                yield f"{commit[:12]}:{name}", blob.stdout
+    if not batched:
+        return
+    out = subprocess.run(
+        ["git", "cat-file", "--batch"], cwd=root, capture_output=True,
+        input="".join(f"{commit}:{name}\n" for commit, name in batched).encode("utf-8"),
+    ).stdout
+    at = 0
+    for commit, name in batched:
+        end = out.find(b"\n", at)
+        if end < 0:
+            return
+        header = out[at:end].split()
+        at = end + 1
+        if len(header) == 3 and header[2].isdigit():
+            size = int(header[2])
+            if header[1] == b"blob":
+                yield f"{commit[:12]}:{name}", out[at:at + size]
+            at += size + 1
 
 
 def _note(checked: Checked, name: str, data: bytes, path: re.Pattern[bytes] | None,
