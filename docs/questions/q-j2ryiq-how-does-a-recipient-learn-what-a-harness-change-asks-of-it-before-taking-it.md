@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-t5vmk3
 - **state** open
-- **owner** [01-0010.0160](../tickets/01-0010.0160-harness-edge-changes-reach-an-update.md)
+- **owner** [01-0010.0160 harness-edge-changes-reach-an-update](../tickets/01-0010.0160-harness-edge-changes-reach-an-update.md)
 - **rung** development: load-bearing, self-improvement: a rule
 - **lean** 2026-11-28, the user: taken into work next - Да, следующими; the live check it followed ran 2026-11-29 and 01-0120.0010 closed 2026-11-30; its first note asks a tree at an upgrade which files still hold secrets, q-v6bnoz decision 5; a script run once at an update is in no slice
 - **opened** 2026-10-03T10:07:56Z

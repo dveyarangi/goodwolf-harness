@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-2gw24v
 - **state** open
-- **owner** [01-0010.0250.0090](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md)
+- **owner** [01-0010.0250.0090 the-rows-live-in-a-database](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the discover pass, 2026-10-26: a session position is ephemeral and wants a lease, no merge or history; the session record /conclude writes is what is kept
 - **opened** 2026-10-26T09:36:09Z
@@ -33,7 +33,7 @@ question's counters as a question of their own.
 
 Next: [01-0010.0250.0090 the-rows-live-in-a-database](../tickets/01-0010.0250.0090-the-rows-live-in-a-database.md)
 builds it once the server stands
-([01-0010.0250.0030](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md));
+([01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md));
 nothing waits on the person.
 
 ## Decisions

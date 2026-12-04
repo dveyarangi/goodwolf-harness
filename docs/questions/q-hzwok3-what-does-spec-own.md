@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-gbt7cy
 - **state** closed:decided
-- **owner** [01-0016.0010](../tickets/done/01-0016.0010-a-question-is-its-works-working-document.md)
+- **owner** [01-0016.0010 a-question-is-its-works-working-document](../tickets/done/01-0016.0010-a-question-is-its-works-working-document.md)
 - **answer** [the entry file, The loop](../../AGENTS.md#the-loop) — the user, 2026-10-15
 - **lean** 2026-10-15, the user: a spec is no separate document — the question is the working document, its Where it stands the whole picture; the body runs Where it stands, Decisions, dated evidence; open: the work retiring /spec and the check
 - **opened** 2026-10-24T22:59:08Z

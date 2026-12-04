@@ -3,9 +3,9 @@
 - **record of** what happened
 - **part of** q-5wbvz6
 - **state** closed:decided
-- **owner** [01-0040.0020](../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md)
-- **answer** [the product mechanism](../../.agents/mechanisms/product/product.md) and [product.py](../../.agents/scripts/gw/product.py), built by [01-0040.0020](../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md) — the user, 2026-10-13
-- **lean** minted as [01-0040.0020](../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md), 2026-10-13; answered by its RFC
+- **owner** [01-0040.0020 drift-between-the-document-and-the-work-is-found](../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md)
+- **answer** [the product mechanism](../../.agents/mechanisms/product/product.md) and [product.py](../../.agents/scripts/gw/product.py), built by [01-0040.0020 drift-between-the-document-and-the-work-is-found](../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md) — the user, 2026-10-13
+- **lean** minted as [01-0040.0020 drift-between-the-document-and-the-work-is-found](../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md), 2026-10-13; answered by its RFC
 - **opened** 2026-10-13T12:44:50Z
 - **struck** 1, last 2026-10-13T13:02Z
 

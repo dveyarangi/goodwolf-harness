@@ -3,8 +3,8 @@
 - **record of** what happened
 - **part of** q-7ld3wt
 - **state** closed:decided
-- **owner** [01-0011.0110.0050](../tickets/done/01-0011.0110.0050-an-agentic-thing-carries-its-mark-back.md)
-- **answer** [A part's claim](../../.agents/skills/mechanism/MECHANISM-FORMAT.md#a-parts-claim) for core, by [01-0011.0110.0050](../tickets/done/01-0011.0110.0050-an-agentic-thing-carries-its-mark-back.md); [/implement](../../.agents/skills/implement/SKILL.md) for a project's code, by [01-0011.0110.0055](../tickets/done/01-0011.0110.0055-a-projects-code-names-what-governs-it.md) — the user, 2026-10-12/13
+- **owner** [01-0011.0110.0050 an-agentic-thing-carries-its-mark-back](../tickets/done/01-0011.0110.0050-an-agentic-thing-carries-its-mark-back.md)
+- **answer** [A part's claim](../../.agents/skills/mechanism/MECHANISM-FORMAT.md#a-parts-claim) for core, by [01-0011.0110.0050 an-agentic-thing-carries-its-mark-back](../tickets/done/01-0011.0110.0050-an-agentic-thing-carries-its-mark-back.md); [/implement](../../.agents/skills/implement/SKILL.md) for a project's code, by [01-0011.0110.0055 a-projects-code-names-what-governs-it](../tickets/done/01-0011.0110.0055-a-projects-code-names-what-governs-it.md) — the user, 2026-10-12/13
 - **realizes** A32 "An edited thing carries its mark back"
 - **lean** 2026-10-12: the core half landed by 01-0011.0110.0050 — every skill, script, test and hook a mechanism owns names it, held both ways; the project-code half is q-rlms4p, 01-0011.0110.0055's, its align next
 - **opened** 2026-10-08T05:36:36Z

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0011.0100](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
+- **owner** [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
 - **realizes** A1 "The question store"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-25: a question's home is read from what it asks, not the mechanism named to carry it out, and its words are kept short — Q1 amended so (v106), rule failure 59 striking 57; the case q-b55e5r, moved and reworded, since decided
@@ -16,7 +16,7 @@ A discussion opens a question, splits it, dives into one branch and moves on, an
 open above was carried in nobody's record. The answer is a mechanism: every open question of the
 tree written in one store with its relations and its state, and every skill that opens, splits or
 closes one working from it
-([01-0011.0100](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md), Partial,
+([01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md), Partial,
 HITL).
 
 Agreed at the ticket's align (the user, 2026-09-28 to 2026-09-29, its decisions in the ticket): a

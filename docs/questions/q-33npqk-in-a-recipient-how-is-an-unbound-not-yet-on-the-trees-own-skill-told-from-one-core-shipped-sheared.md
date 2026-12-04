@@ -16,7 +16,7 @@ same line, and the check cannot tell the two.
 
 Settled: what the shear cannot have left — words after the kind, a wrapper binding nothing, a
 longer word beginning `not yet` — is the tree's own writing and is refused by form since
-[01-0010.0260](../tickets/done/01-0010.0260-a-projects-own-mechanism-is-told-from-a-shipped-one.md)
+[01-0010.0260 a-projects-own-mechanism-is-told-from-a-shipped-one](../tickets/done/01-0010.0260-a-projects-own-mechanism-is-told-from-a-shipped-one.md)
 (evidence: *What was found — 2026-11-16*). Every skill has a mechanism, with its doc at the least
 *(the user, 2026-11-16, [q-gbt7cy](q-gbt7cy-does-each-skill-state-only-what-it-owns.md) decision 1)*,
 so a skill's `not yet` is a state on its way out.

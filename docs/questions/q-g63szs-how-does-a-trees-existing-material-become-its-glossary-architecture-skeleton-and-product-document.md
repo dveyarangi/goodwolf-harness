@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)
+- **owner** [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** 2026-10-14: reworded to take the product document; 01-0010.0175 re-cut and pulled forward behind 01-0010.0170
 - **opened** 2026-10-03T10:08:01Z
@@ -16,7 +16,7 @@ architecture skeleton and a product document drawn from what is there, not with 
 undescribed. The product document lists it as a gap: an install does not draft an architecture and
 glossary from the project's code.
 
-Agreed so far, in [01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md):
+Agreed so far, in [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md):
 - One fixed recipe, the same in every tree; what varies is how much comes back ungrounded. Project
   size was rejected as a dial at the arrival align of 2026-09-23.
 - A section nobody read is stamped **unread**, distinct from *deferred* and from a risk, and is the

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017.0050](../tickets/01-0017.0050-the-store-takes-its-text-from-the-entry-file.md)
+- **owner** [01-0017.0050 the-store-takes-its-text-from-the-entry-file](../tickets/01-0017.0050-the-store-takes-its-text-from-the-entry-file.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:56Z
 - **struck** 0, last 2026-10-25T22:48Z
@@ -27,12 +27,12 @@ turned to words, a straw dog keeping its wrapper where the rule is authored; eac
 person before it lands, *a rule* being this tree's dial; a fresh agent reading the entry file before
 and after names no rule lost or changed.
 
-Open: the head-table rows stand inside a straw dog of the voice,
-[q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md),
-and their move is to be agreed with
-[01-0016.0030](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md), In progress. The
-ticket's line numbers no longer match the entry file. Nothing has moved yet.
+The head table is gone with its rows
+([q-u3466q](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+how-many-tokens-does-the-replys-form-cost, decision 4, the person, 2026-12-04), so half of this
+question is moot: what is left to move is the *Straw dogs* section. The ticket still plans the rows'
+move, and its line numbers no longer match the entry file. Nothing has moved yet.
 
 Next: the ticket waits on
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the section per
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the section per
 owner, Ready; after it, each move waits on the person's look before it lands.

@@ -3,9 +3,9 @@
 - **record of** what happened
 - **part of** q-5wbvz6
 - **state** closed:decided
-- **owner** [01-0040.0010](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md)
-- **answer** [the product mechanism](../../.agents/mechanisms/product/product.md), the trace link in [the questions skill](../../.agents/skills/questions/SKILL.md), built by [01-0040.0010](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md) — the user, 2026-10-13
-- **lean** minted as [01-0040.0010](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md), 2026-10-13; answered by its RFC
+- **owner** [01-0040.0010 an-answers-coverage-is-read-from-the-questions-that-realize-it](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md)
+- **answer** [the product mechanism](../../.agents/mechanisms/product/product.md), the trace link in [the questions skill](../../.agents/skills/questions/SKILL.md), built by [01-0040.0010 an-answers-coverage-is-read-from-the-questions-that-realize-it](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md) — the user, 2026-10-13
+- **lean** minted as [01-0040.0010 an-answers-coverage-is-read-from-the-questions-that-realize-it](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md), 2026-10-13; answered by its RFC
 - **opened** 2026-10-13T12:44:49Z
 - **struck** 0, last 2026-10-12T23:58Z
 

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
+- **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-03T11:36:21Z
 - **struck** 0, last 2026-10-03T10:15Z
@@ -31,7 +31,7 @@ architecture and ADR shelves moving to the practice with delivery's text, 01-001
 ticket record as practice that yields to a project's own tracker — the adoption panels found it
 assumes one maintainer — which is the ticket mechanism's align.
 
-Next: [01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)'s own align, before its
+Next: [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)'s own align, before its
 remaining children; nothing waits on the person until it is opened.
 
 ## Decisions

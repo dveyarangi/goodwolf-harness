@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-zxnc6y
 - **state** open
-- **owner** [01-0090](../tickets/01-0090-standing-sessions-each-answer-for-an-area.md)
+- **owner** [01-0090 standing-sessions-each-answer-for-an-area](../tickets/01-0090-standing-sessions-each-answer-for-an-area.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-15T00:05:13Z
 - **struck** 2, last 2026-11-24T19:23Z

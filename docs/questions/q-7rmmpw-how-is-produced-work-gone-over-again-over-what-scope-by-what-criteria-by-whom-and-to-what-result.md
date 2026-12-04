@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0030](../tickets/01-0030-a-second-look-is-a-pass.md)
+- **owner** [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md)
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1, no mechanism yet makes a judge happen
@@ -31,7 +31,7 @@ principle, how a judge is made to happen, and settings such as the check before 
 thing cannot be done *(the person, 2026-11-21)*.
 
 Open: whether going over work has one shape — the pass
-[01-0030](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
+[01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
 whether the review of the front page by outside agents, kept at the user's word, becomes a skill or
 a case of the pass; when a judge must happen; whether judging is a mechanism, and whose.
 
@@ -61,7 +61,7 @@ parameters, in this question's terms:
 
 The 2026-09-26 adoption panel was an earlier case of the same shape. The user asked that this one
 be saved for future use *(the user, 2026-10-08)*. Whether it becomes a skill of its own, or a
-pass of the shape [01-0030](../tickets/01-0030-a-second-look-is-a-pass.md) formalizes, is this
+pass of the shape [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) formalizes, is this
 question's to decide.
 
 Evidence: [q-7rmmpw](evidence/q-7rmmpw.md)

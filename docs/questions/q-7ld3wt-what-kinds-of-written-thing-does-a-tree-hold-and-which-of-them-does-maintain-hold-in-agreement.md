@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0011.0110](../tickets/01-0011.0110-every-written-thing-has-a-source-of-truth.md)
+- **owner** [01-0011.0110 every-written-thing-has-a-source-of-truth](../tickets/01-0011.0110-every-written-thing-has-a-source-of-truth.md)
 - **realizes** A30 "Every record says which side wins"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-11: the four kinds stand, a mechanism's doc what must always hold; the mark says how a record is treated, drift goes to declared pairs with a detector, q-bgak4p
@@ -36,7 +36,7 @@ Agreed, by the user on 2026-10-07 unless marked:
   [q-bgak4p](q-bgak4p-how-is-a-record-paired-with-the-thing-it-is-of-so-that-drift-between-them-is-noticed.md),
   landed).
 
-Built through [01-0011.0110](../tickets/01-0011.0110-every-written-thing-has-a-source-of-truth.md).
+Built through [01-0011.0110 every-written-thing-has-a-source-of-truth](../tickets/01-0011.0110-every-written-thing-has-a-source-of-truth.md).
 Its slices `.0010`, `.0030`, `.0050` and `.0055` to `.0090` are done; `.0020`, the marks on a reply,
 waits on the user grading a week of replies; `.0040` stays open on its first criterion until
 [q-oehis2](q-oehis2-what-does-plan-own.md) declares the plan's record whole; `.0100`, the pass

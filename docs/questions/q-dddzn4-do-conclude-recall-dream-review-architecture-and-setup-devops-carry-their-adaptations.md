@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010.0105](../tickets/01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md)
+- **owner** [01-0010.0105 the-backlog-five-arrive-with-their-adaptations](../tickets/01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md)
 - **rung** development: a feature, self-improvement: a rule
 - **opened** 2026-10-03T10:07:57Z
 - **struck** 0, last 2026-10-03T09:53Z
@@ -13,7 +13,7 @@
 Five skills of the bootstrap selection — `/conclude`, `/recall`, `/dream`, `/review-architecture`
 and `/devops` — were installed as copies, three by the user on 2026-09-09 ahead of their
 adaptations, so what each selection row asks of them is owed rather than assumed
-([01-0010.0105](../tickets/01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md),
+([01-0010.0105 the-backlog-five-arrive-with-their-adaptations](../tickets/01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md),
 Partial, HITL).
 
 Agreed: `/review-architecture` stays a skill beside `/impact` and `/tdd`
@@ -34,5 +34,5 @@ the web* are global practice; both are asked again at q-3cx2m3, which waits on
 Each of the five is still to be used once on real work here.
 
 Next: the ticket's pass over the five, behind
-[01-0016](../tickets/01-0016-each-skill-owns-its-own-responsibility.md), Planned; nothing waits on
+[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md), Planned; nothing waits on
 the person until it is taken up.

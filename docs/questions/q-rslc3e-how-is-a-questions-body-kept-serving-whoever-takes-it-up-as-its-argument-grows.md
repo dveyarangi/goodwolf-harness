@@ -4,7 +4,7 @@
 - **part of** q-dmvmf2
 - **state** open
 - **rung** development: load-bearing, self-improvement: a rule
-- **lean** 2026-12-01: the form landed and the store cleaned; what waits is the person's reading of the rewrite's flags
+- **lean** 2026-12-04: the flags sorted and handed on (decision 6); what waits is the person's word on the rule of decision 7, then the bodiless questions
 - **asks** the person, 2026-12-04
 - **opened** 2026-11-25T06:04:50Z
 - **struck** 2, last 2026-11-30T07:01Z
@@ -28,10 +28,16 @@ whose subtrees hold them. A fresh judge read twelve and found six flawed, most o
 doubted whole told three ways and overturn marks left in the evidence; 22 entries were mended on it, not judged
 again (evidence: *What the rewrite flagged for the person — 2026-11-30*).
 
-Open: nothing of this question's own.
+The flags the rewrite raised were sorted by this session, not the person *(decision 6)*: none answered
+outright by a home, the answered and stale handed to the sessions whose zones hold them (evidence: *The
+flags sorted against what stands — 2026-12-04*). A session rewrites a question's `Where it stands` as it
+leaves it *(decision 7)*; the `at` that moves a session off an open question reminds it, and the rule's
+text was shown to the person, 2026-12-04, not yet landed.
 
-Next: the person reads the flags the rewrite raised — questions a decision already answers, near-duplicates,
-and decisions waiting on them — and says which to close or take up; then this question closes.
+Open: whether an open question with no body must have one — about 45 have none; the agent's lean, not.
+
+Next: the rule of decision 7 lands on the person's word, with the format shelf's line on when the whole
+is rewritten; then the bodiless questions are put to the person, and this question closes.
 
 ## Decisions
 

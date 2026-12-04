@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-t5vmk3
 - **state** open
-- **owner** [01-0010.0150](../tickets/01-0010.0150-harness-meets-a-tree-with-a-method.md)
+- **owner** [01-0010.0150 harness-meets-a-tree-with-a-method](../tickets/01-0010.0150-harness-meets-a-tree-with-a-method.md)
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** the user, 2026-10-23: MEETING.md ran twice on xuanxue-cabinet and produced the report it describes — methodology first, eight readings counted, no comparison, the project's language; eighteen unclear places amended over the two runs; whether two stops are needed is open as q-fw6ac4; the name and the readings wait on q-3oz6vg; next the /plan pass on 01-0010.0150
 - **opened** 2026-10-03T10:07:55Z
@@ -26,11 +26,11 @@ Agreed:
   harness skill and its shelf.
 - **Three slices** (the user, 2026-10-23; evidence: *Impact — 2026-10-23, the split of 01-0010.0150
   at `/plan`*): the report,
-  [01-0010.0150.0010](../tickets/01-0010.0150.0010-the-harness-reads-a-tree-with-a-method-and-reports.md);
+  [01-0010.0150.0010 the-harness-reads-a-tree-with-a-method-and-reports](../tickets/01-0010.0150.0010-the-harness-reads-a-tree-with-a-method-and-reports.md);
   taking the method in,
-  [01-0010.0150.0020](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md);
+  [01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md);
   the migration as open work,
-  [01-0010.0150.0030](../tickets/01-0010.0150.0030-the-migration-as-open-work.md).
+  [01-0010.0150.0030 the-migration-as-open-work](../tickets/01-0010.0150.0030-the-migration-as-open-work.md).
 - **The method taken in a mechanism at a time** (the user, 2026-10-26, at
   [q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md)'s
   align): each mechanism added as its own section once its overlap with the project's method is

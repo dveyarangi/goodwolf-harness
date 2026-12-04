@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-tt733j
 - **state** closed:decided
-- **owner** [01-0019.0080](../tickets/done/01-0019.0080-unfinished-self-correction-is-caught-in-replay.md)
+- **owner** [01-0019.0080 unfinished-self-correction-is-caught-in-replay](../tickets/done/01-0019.0080-unfinished-self-correction-is-caught-in-replay.md)
 - **answer** [the seven-case replay and its limits](../research/repair-replay/README.md) — independent readers and verifier, 2026-10-26
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-26T13:28:08Z

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010.0205](../tickets/01-0010.0205-a-recipient-reports-a-harness-failure-upstream.md)
+- **owner** [01-0010.0205 a-recipient-reports-a-harness-failure-upstream](../tickets/01-0010.0205-a-recipient-reports-a-harness-failure-upstream.md)
 - **rung** development: a feature, self-improvement: the method
 - **opened** 2026-10-03T10:08:04Z
 - **struck** 1, last 2026-10-14T00:06Z
@@ -34,6 +34,6 @@ pointing at the filed report; how a repeat finds the report already filed; the w
 recipient learns a failure is fixed and in which release, near
 [q-66jqtu](q-66jqtu-how-does-a-recipient-learn-which-releases-stand-between-it-and-the-latest.md);
 and the *Self-improvement* rule's wording, which
-[01-0019](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md) changes too.
+[01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md) changes too.
 
 Next: the ticket's align, failures of core rules met in ordinary work first; it waits on the person.

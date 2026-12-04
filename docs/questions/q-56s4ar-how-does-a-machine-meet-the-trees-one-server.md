@@ -31,7 +31,7 @@ network; sessions behind a temporary server unseen by the others.
 Open: all of these.
 
 Next: nothing until the one-machine server of
-[01-0010.0250](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md)
+[01-0010.0250 every-session-shares-one-store-through-the-coordinator](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md)
 stands and a second machine is to share the store; nothing waits on the person.
 
 Evidence: [q-56s4ar](evidence/q-56s4ar.md)

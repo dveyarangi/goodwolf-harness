@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-p4mcme
 - **state** open
-- **owner** [01-0020.0010](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md)
+- **owner** [01-0020.0010 the-agent-asks-at-its-dial](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-27, the user: the autonomy dial remains; local plausibility or usefulness does not authorize bypassing an applicable harness directive, landed verbatim in AGENTS.md v131. No stop at every ring phase and no new enforcement mechanism were agreed; the earlier ladder ownership decision remains.
 - **opened** 2026-10-22T00:32:49Z
@@ -25,7 +25,7 @@ above the dial; repair is no rung; commit and push are no decisions on a ladder;
 nothing of any one method, each ladder's rungs being its method's mechanism's; an unset dial is at
 the lowest rung, and the agent never writes its dial *(the user, 2026-10-14 and 2026-10-15)*. It
 stands in the entry file's *Autonomy*, landed by
-[01-0020.0010](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md), done; the rung read
+[01-0020.0010 the-agent-asks-at-its-dial](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md), done; the rung read
 blind on five past decisions matched the person five times of five (evidence: *The dial read blind,
 2026-10-15*; *The criteria read, 2026-10-20*). Development's ladder there is a straw dog bound to
 [q-ggpx2r](q-ggpx2r-what-does-the-practice-mechanism-own.md), self-improvement's to
@@ -35,7 +35,7 @@ locally plausible or useful act does not authorize bypassing an applicable harne
 
 **Agreed, not built.** An act off the ladder — `reset --hard`, a force-push, an edit to the dial —
 is a security setting held by a mechanical check, never a rule *(the user, 2026-10-14 and
-2026-10-15)*: [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md),
+2026-10-15)*: [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md),
 Blocked, answering
 [q-bsd3ga](q-bsd3ga-which-forbidden-actions-does-the-host-refuse-instead-of-trusting-the-agent.md).
 The other slices answer questions of their own: a reply reports by its dial,

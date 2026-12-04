@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-dmvmf2
 - **state** open
-- **owner** [01-0011.0100.0050](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md)
+- **owner** [01-0011.0100.0050 a-question-branches-before-it-is-answered](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md)
 - **realizes** A6 "A question split before it is answered"
 - **rung** self-improvement: the method, development: a feature
 - **opened** 2026-10-10T23:45:17Z
@@ -16,7 +16,7 @@ answer — and nothing decides that a shape needs `/impact` or `/discover`: a qu
 the store only when the agent happens to think of it.
 
 Agreed in
-[01-0011.0100](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md#decisions-landed-at-this-tickets-align)
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md#decisions-landed-at-this-tickets-align)
 *(the user, 2026-09-28 and 29, decisions 17, 18 and 36)*: branching — a question acquiring children —
 is the store's moment, and how a kind of question branches is an instrument: a goal branches by the
 ticketing method's slicing, with `/impact` on the split; the routing answer of `.0080` folds in

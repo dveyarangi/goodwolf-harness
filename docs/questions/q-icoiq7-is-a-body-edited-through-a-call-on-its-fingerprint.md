@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7ebz2f
 - **state** open
-- **owner** [01-0010.0250.0070](../tickets/01-0010.0250.0070-a-body-is-edited-on-its-fingerprint.md)
+- **owner** [01-0010.0250.0070 a-body-is-edited-on-its-fingerprint](../tickets/01-0010.0250.0070-a-body-is-edited-on-its-fingerprint.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-09T07:51:19Z
 - **struck** 0, last 2026-10-29T22:04Z
@@ -15,7 +15,7 @@ overwrite the first unseen. This question asks whether a body is changed only th
 the fingerprint of the version it began from.
 
 Agreed, as the slice
-[01-0010.0250.0070](../tickets/01-0010.0250.0070-a-body-is-edited-on-its-fingerprint.md)
+[01-0010.0250.0070 a-body-is-edited-on-its-fingerprint](../tickets/01-0010.0250.0070-a-body-is-edited-on-its-fingerprint.md)
 carries of
 [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)'s
 shape, accepted by the user 2026-11-09 (decision 5):
@@ -34,5 +34,5 @@ Out of it: other machines,
 Open: nothing of its own; the ticket's criteria are the answer, checked when it closes.
 
 Next: waits on the server,
-[01-0010.0250.0030](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md);
+[01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md);
 nothing waits on the person before then.

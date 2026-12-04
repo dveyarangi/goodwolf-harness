@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-tt733j
 - **state** open
-- **owner** [01-0019.0010](../tickets/01-0019.0010-self-improvement-follows-its-dial.md)
+- **owner** [01-0019.0010 self-improvement-follows-its-dial](../tickets/01-0019.0010-self-improvement-follows-its-dial.md)
 - **rung** development: a feature, self-improvement: the method
 - **lean** minted as 01-0019.0010; self-improvement's ladder decided at q-xmk75m (decision 4): a wording, a mechanism's script, a rule, the method, its dial at a rule
 - **opened** 2026-10-14T22:13:46Z
@@ -14,7 +14,7 @@
 Self-improvement has a ladder and a dial, yet the entry file's *Self-improvement* still lands every
 amendment one way — in the same pass, its text shown first. The question is how an amendment
 follows the dial instead: landed alone below it, shown at it, proposed above it
-([01-0019.0010](../tickets/01-0019.0010-self-improvement-follows-its-dial.md), Ready 2026-11-20,
+([01-0019.0010 self-improvement-follows-its-dial](../tickets/01-0019.0010-self-improvement-follows-its-dial.md), Ready 2026-11-20,
 HITL).
 
 Agreed: the ladder — a wording, a mechanism's script, a rule, the method — with its dial at *a

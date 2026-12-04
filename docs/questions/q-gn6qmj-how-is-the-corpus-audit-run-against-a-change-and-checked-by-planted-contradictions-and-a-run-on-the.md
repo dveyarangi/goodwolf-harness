@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7f4anv
 - **state** open
-- **owner** [01-0019.0030](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
+- **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: minted as its slice of 01-0019, Planned
 - **opened** 2026-10-26T15:07:45Z
@@ -14,7 +14,7 @@
 An amendment to an instruction can contradict another rule of the corpus. The audit layer reads
 the amended text against the corpus for the conflicts it brings, and is itself checked so that its
 reach and its noise are known
-([01-0019.0030](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
+([01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
 Ready 2026-11-20, AFK).
 
 Agreed, within
@@ -25,7 +25,7 @@ text give its sensitivity, a run on the unchanged text its background, and a fin
 above the background; the plants kept as cases in `docs/` and run again when the model or the
 audit's text changes (the user, 2026-10-21). It runs through the staging and the host adapter the
 tracer built,
-[01-0019.0020](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md), done 2026-10-26.
+[01-0019.0020 one-amendment-is-tested-end-to-end](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md), done 2026-10-26.
 
 Proposed in the ticket: the auditor reads the amended text with the files it shares terms with and
 lists the conflicts; run on the doc-rule bench's first compression, it must report the conflicts

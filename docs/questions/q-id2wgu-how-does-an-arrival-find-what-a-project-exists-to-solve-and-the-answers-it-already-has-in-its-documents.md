@@ -28,7 +28,7 @@ Whether a found answer stops for the person is now read from the autonomy dial
 Open: whether a thing found in code answers a cause the person recognized or exists by accident,
 which only the person can say; the person's ruling on the audit's list, the test's oracle.
 
-Next: [01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)'s plan under
+Next: [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)'s plan under
 [q-g63szs](q-g63szs-how-does-a-trees-existing-material-become-its-glossary-architecture-skeleton-and-product-document.md); its shape is a product slice, above the dial, and waits on the person.
 
 Evidence: [q-id2wgu](evidence/q-id2wgu.md)

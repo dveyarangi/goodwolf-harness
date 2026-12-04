@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md)
+- **owner** [01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md)
 - **rung** development: a feature, self-improvement: a rule
 - **opened** 2026-10-03T11:36:22Z
 - **struck** 0, last 2026-10-03T10:17Z
@@ -31,7 +31,7 @@ Proposed: the duty stands in the mechanism shape's rules file, installed into `/
 Open: what notices — `/skill-up` as a skill is written, a `/maintain` pass, or group targets
 replacing file lists wherever a rule means a kind — and its words.
 
-Next: carried by [01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
+Next: carried by [01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
 Planned; the rung is a rule, at the self-improvement dial, so a draft is shown to the person before
 it lands, and until one is drafted nothing waits on them.
 

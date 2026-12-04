@@ -3,8 +3,8 @@
 - **record of** what happened
 - **part of** q-jz3mlm
 - **state** closed:decided
-- **owner** [01-0100](../tickets/done/01-0100-a-standing-session-keeps-its-row-while-it-sleeps.md)
-- **answer** [01-0100](../tickets/done/01-0100-a-standing-session-keeps-its-row-while-it-sleeps.md) — the user, 2026-11-16
+- **owner** [01-0100 a-standing-session-keeps-its-row-while-it-sleeps](../tickets/done/01-0100-a-standing-session-keeps-its-row-while-it-sleeps.md)
+- **answer** [01-0100 a-standing-session-keeps-its-row-while-it-sleeps](../tickets/done/01-0100-a-standing-session-keeps-its-row-while-it-sleeps.md) — the user, 2026-11-16
 - **opened** 2026-11-16T20:26:47Z
 - **struck** 0, last 2026-11-16T20:26Z
 

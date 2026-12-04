@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-fjlob4
 - **state** closed:decided
-- **owner** [01-0080](../tickets/done/01-0080-a-rule-reaches-every-file-of-a-group.md)
+- **owner** [01-0080 a-rule-reaches-every-file-of-a-group](../tickets/done/01-0080-a-rule-reaches-every-file-of-a-group.md)
 - **answer** [architecture, Installed blocks](../architecture.md#installed-blocks) — a target is a file or a group, landed by 01-0080; the user, 2026-10-25
 - **realizes** A24 "Each rule written once, installed where it is read"
 - **rung** development: a feature, self-improvement: a script

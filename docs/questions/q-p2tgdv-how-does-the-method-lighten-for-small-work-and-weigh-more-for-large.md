@@ -26,12 +26,12 @@ decision 8)*; that path is delivery's.
 Proposed, not decided: the user's grading of 2026-09-26 — minor amendments inline with no ceremony,
 simple ones a ticket and not the loop, bigger ones the loop at an intensity matched to their weight,
 counted in `/plan` and `/verify` passes — read where `/impact` routes work,
-[01-0010.0080](../tickets/01-0010.0080-impact-recommends-the-works-shape.md), Planned; and the
+[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md), Planned; and the
 user's three forms of a switch of 2026-09-21: a level-of-ceremony setting, local steps, or the steps
 themselves configurable, with what a project's local file says deserves a ticket, a spec or nothing.
 
 Open: what weighs a change, if the principle alone proves too loose; which form the switch takes,
-which [01-0010.0150](../rfc/01-0010.0150-harness-meets-a-tree-with-a-method.md)'s flow defers here,
+which [01-0010.0150 harness-meets-a-tree-with-a-method](../rfc/01-0010.0150-harness-meets-a-tree-with-a-method.md)'s flow defers here,
 the loop meanwhile suggested and enforced; which levels of record a project at a given stage may
 omit; subagents by the work's weight, a saving weighed under
 [q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md).

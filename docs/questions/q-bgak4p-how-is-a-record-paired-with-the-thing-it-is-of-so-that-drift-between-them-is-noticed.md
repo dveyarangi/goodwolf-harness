@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-7ld3wt
 - **state** closed:decided
-- **owner** [01-0011.0110.0080](../tickets/done/01-0011.0110.0080-a-doc-is-due-when-its-parts-move.md)
+- **owner** [01-0011.0110.0080 a-doc-is-due-when-its-parts-move](../tickets/done/01-0011.0110.0080-a-doc-is-due-when-its-parts-move.md)
 - **answer** [the maintain mechanism](../../.agents/mechanisms/maintain/maintain.md), [the marks format](../../.agents/skills/maintain/MARKS-FORMAT.md) — a mechanism doc is paired with the parts it owns and read against the shape, both under the clock; the user, 2026-10-11, landed by 01-0011.0110.0080
 - **lean** 2026-10-11: .0070 and .0060 done — the clock names what moved, the shape holds its meta-rules in its own skill; .0080 next, a doc due when its parts move, which owns this question
 - **opened** 2026-10-10T20:45:02Z

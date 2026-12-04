@@ -3,14 +3,14 @@
 - **record of** what it intends to become
 - **part of** q-g63szs
 - **state** open
-- **owner** [01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)
+- **owner** [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)
 - **rung** development: a feature, self-improvement: a rule
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:16Z
 
 ## Where it stands
 
-[01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)'s recipe reads what a
+[01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md)'s recipe reads what a
 tree already holds into its glossary, an architecture skeleton and its product document. This
 question asks which places it reads, and in what order.
 

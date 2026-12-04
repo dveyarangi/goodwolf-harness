@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-6kx3m2
 - **state** closed:decided
-- **owner** [01-0011.0110.0020.0010](../tickets/done/01-0011.0110.0020.0010-a-reply-counts-what-is-open.md)
+- **owner** [01-0011.0110.0020.0010 a-reply-counts-what-is-open](../tickets/done/01-0011.0110.0020.0010-a-reply-counts-what-is-open.md)
 - **answer** [the questions mechanism](../../.agents/mechanisms/questions/questions.md) — the window ends with the counters, the reply copies them after the commits; the user, 2026-10-12
 - **opened** 2026-10-12T06:12:01Z
 - **struck** 0, last 2026-10-12T06:11Z

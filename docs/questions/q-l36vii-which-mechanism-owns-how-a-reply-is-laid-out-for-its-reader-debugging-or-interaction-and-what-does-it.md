@@ -17,7 +17,7 @@
    physically installing/uninstalling - or swapping - debug blocks")*: what debug shows reaches a
    tree as the debugging mechanism's installed blocks, put in, taken out or swapped for their
    plain counterparts, never as one text holding both readings behind a `debug=on` a session
-   reads. Built by [01-0016.0020](../tickets/done/01-0016.0020-what-debug-shows-is-installed-not-read.md):
+   reads. Built by [01-0016.0020 what-debug-shows-is-installed-not-read](../tickets/done/01-0016.0020-what-debug-shows-is-installed-not-read.md):
    debugging's D1, and its pair D2 and D3 swapped by the `debug` setting.
    → [debugging.md](../../.agents/mechanisms/debugging/debugging.md)
 3. **What shows under debugging, named** *(the user, 2026-10-25, at q-fl3tq4)*: the

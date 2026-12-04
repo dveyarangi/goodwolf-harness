@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-ggpx2r
 - **state** open
-- **owner** [01-0017.0020.0030](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)
+- **owner** [01-0017.0020.0030 delivery-takes-its-text-from-the-entry-file](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-16T20:26:16Z
 - **struck** 0, last 2026-11-16T20:26Z
@@ -27,7 +27,7 @@ Agreed so far:
   [q-p4nr6l](q-p4nr6l-does-the-entry-files-domain-example-ship-to-recipients.md) *(the user,
   2026-11-25)* (evidence: *Carried from q-p4nr6l — 2026-11-25*).
 
-Set by [01-0017.0020.0030](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)'s
+Set by [01-0017.0020.0030 delivery-takes-its-text-from-the-entry-file](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)'s
 scope, not decided here: the 🔁 row of the head table moves with delivery's text — moot since
 [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
 decision 4, 2026-12-04, which removed the head table with its rows; the example of
@@ -40,7 +40,7 @@ Open: the rules file's text itself, and that with delivery removed no rule left 
 names its steps or ladder unanswered.
 
 Next: the ticket's `/plan`, Planned behind
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; the cut
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; the cut
 is already the person's, so nothing waits on them before the plan.
 
 Evidence: [q-hrfk7l](evidence/q-hrfk7l.md)

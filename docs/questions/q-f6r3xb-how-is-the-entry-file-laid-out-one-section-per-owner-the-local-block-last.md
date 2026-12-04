@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md)
+- **owner** [01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:55Z
 - **struck** 0, last 2026-10-25T22:48Z
@@ -14,7 +14,7 @@ The entry file mixes its owners: today the installed blocks of the ticket, store
 debugging and maintain mechanisms all stand under *General rules*, and *Straw dogs* follows
 *Project-local*. The question is the layout every later move lands in — one section per owner, the
 local block last
-([01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready
+([01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready
 2026-11-25, HITL).
 
 Agreed: who owns each passage of the entry file — the meta-principles, the mechanism shape, the

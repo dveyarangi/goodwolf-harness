@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-p4mcme
 - **state** closed:decided
-- **owner** [01-0020](../tickets/done/01-0020-each-turn-knows-its-next-step.md)
+- **owner** [01-0020 each-turn-knows-its-next-step](../tickets/done/01-0020-each-turn-knows-its-next-step.md)
 - **answer** [q-zxnc6y, decision 2](q-zxnc6y-what-is-a-session-to-the-harness-and-which-mechanism-keeps-its-lifecycle.md#decisions) — the user, 2026-10-22
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-22T00:32:45Z

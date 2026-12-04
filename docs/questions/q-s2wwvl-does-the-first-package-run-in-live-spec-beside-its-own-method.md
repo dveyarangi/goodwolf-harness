@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-nlec4j
 - **state** open
-- **owner** [01-0010.0150.0020.0040](../tickets/01-0010.0150.0020.0040-the-first-package-runs-in-live-spec.md)
+- **owner** [01-0010.0150.0020.0040 the-first-package-runs-in-live-spec](../tickets/01-0010.0150.0020.0040-the-first-package-runs-in-live-spec.md)
 - **rung** development: a product slice, self-improvement: the method
 - **opened** 2026-10-25T22:52:54Z
 - **struck** 0, last 2026-10-25T22:48Z
@@ -34,7 +34,7 @@ Open: the run itself. Sessions across worktrees are
 out of this one.
 
 Next: the first case,
-[01-0010.0150.0020.0030](../tickets/01-0010.0150.0020.0030-the-first-package-runs-in-xuanxue-cabinet.md),
+[01-0010.0150.0020.0030 the-first-package-runs-in-xuanxue-cabinet](../tickets/01-0010.0150.0020.0030-the-first-package-runs-in-xuanxue-cabinet.md),
 Planned and waiting on
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; nothing
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; nothing
 waits on the person until the run in live-spec, which the person grades.

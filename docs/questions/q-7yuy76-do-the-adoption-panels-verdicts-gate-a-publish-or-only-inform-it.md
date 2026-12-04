@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-m3pldh
 - **state** open
-- **owner** [01-0010.0190](../tickets/01-0010.0190-core-is-published-as-a-release.md)
+- **owner** [01-0010.0190 core-is-published-as-a-release](../tickets/01-0010.0190-core-is-published-as-a-release.md)
 - **rung** development: a feature, self-improvement: a rule
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:17Z
@@ -11,7 +11,7 @@
 ## Where it stands
 
 Core is to be published as releases,
-[01-0010.0190](../tickets/01-0010.0190-core-is-published-as-a-release.md), Planned, and an adoption
+[01-0010.0190 core-is-published-as-a-release](../tickets/01-0010.0190-core-is-published-as-a-release.md), Planned, and an adoption
 panel runs at every release: independent agents, each given a different project and needs, read
 what the release publishes and say whether they would install it over the alternatives they know,
 their answers recorded at the origin beside the release. Whether a panel's verdict can stop a

@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-j5s7gp
 - **state** closed:decided
-- **owner** [01-0019.0090](../tickets/done/01-0019.0090-historical-failures-carry-source-grounded-cases.md)
+- **owner** [01-0019.0090 historical-failures-carry-source-grounded-cases](../tickets/done/01-0019.0090-historical-failures-carry-source-grounded-cases.md)
 - **answer** [independent extraction review](../cases/historical-extraction/validation.md) — accepted scope completed, 2026-10-27
 - **rung** self-improvement: the method
 - **opened** 2026-11-10T08:19:06Z

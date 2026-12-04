@@ -22,11 +22,14 @@ silent, and reads where the work stands; `--tree` draws the live tree for a pers
 opens the roots of a store that holds no entry, as the install does, and is how a person resumes
 an install that stopped there. Each
 event of a turn is its own call — `at`, `open`, `move`, `reword`, `depend`, `undepend`, `close`,
-`suspect`, `clear`, `lean`, `assign`, `realize`, `rung`, `ask`, `unask` — validated and written whole (parent decision 56); `--help`
+`suspect`, `clear`, `lean`, `assign`, `realize`, `rung`, `ask`, `unask` — validated and written whole (decision 56, the agent calls a subcommand per event); `--help`
 after any of them says what it takes.
 
 `realizes` answers what a question realizes, for whichever mechanism keeps the answers: the store
 keeps the trace link as written and never resolves it (the user, 2026-10-13).
+
+A decision cited below by its number alone is one of the ticket that built the store,
+01-0011.0100 the-open-questions-are-kept-by-a-mechanism.
 """
 
 from __future__ import annotations
@@ -74,9 +77,9 @@ STORE_ARRIVAL = ".agents/skills/questions/STORE-ARRIVAL.md"
 # directory; the installer merges each into the host file it names and holds no path of its own.
 HOOKS = ".agents/skills/questions/hooks/"
 # A held question reached again at least this long after it was opened or last struck is struck
-# (parent decision 53); a constant until a project wants another.
+# (decision 53, a strike is a delayed reach); a constant until a project wants another.
 STRIKE_AFTER = timedelta(hours=12)
-# How many of the most-struck open questions the wake's read lists first (parent decision 54).
+# How many of the most-struck open questions the wake's read lists first (decision 54, the rank shows where a session starts).
 WAKE_STRUCK_LINES = 5
 # A twin shares at least this many content words, and at least half of the shorter title's.
 TWIN_SHARED_WORDS = 3
@@ -779,7 +782,7 @@ def _words(text: str) -> list[str]:
 
 
 def _answer_problems(root: Path, read: Entry) -> list[Diagnostic]:
-    """A closed question points to its answer and never holds it (parent decision 43).
+    """A closed question points to its answer and never holds it (decision 43, a closed entry points to its answer).
 
     What it points to depends on how it closed: the doc, ADR or code that decided it; the
     question it was merged into or superseded by; for a deferral, the condition and the default
@@ -1036,7 +1039,7 @@ def _likely_twins(entries: list[Entry]) -> list[Finding]:
     """Live title pairs sharing enough content words to be one question asked twice.
 
     Only live entries are paired: they track the open count, while finished ones grow without bound
-    and are searched by title when a question looks asked before (parent decision 43). Merging is a
+    and are searched by title when a question looks asked before (decision 43, a closed entry points to its answer). Merging is a
     person's call, so a pair is a finding and never a failure.
     """
     live = [
@@ -1320,7 +1323,7 @@ def window(root: Path, tag: str, full: bool = False) -> str:
 
     Every window drawn stays in the conversation, so one is drawn only when something moved: when
     neither this session's position nor any entry changed since the last one, a single line says
-    so (parent decision 44). Another session's position alone is not a change; a unit held, or
+    so (decision 44, each host's hook delivers the window). Another session's position alone is not a change; a unit held, or
     taken from this session, is. `full` draws it all the same.
 
     Either form ends with the counters, since a ticket or a straw dog moves while no entry does.
@@ -1609,7 +1612,7 @@ def _straw_dogs_due(root: Path, store: Store) -> list[str]:
 
 def _most_struck(live: list[Entry]) -> list[Entry]:
     """The open questions that came back most, highest count first and then by id, a few at most,
-    so a session sees them before anything else and the read stays bounded (parent decision 54)."""
+    so a session sees them before anything else and the read stays bounded (decision 54, the rank shows where a session starts)."""
     struck = [read for read in live if read.open and read.strike and read.strike.count]
     return sorted(struck, key=lambda read: (-read.strike.count, _order(read)))[:WAKE_STRUCK_LINES]
 
@@ -1896,7 +1899,7 @@ def _title_of(ticket) -> str:
 class Host:
     """What one host's hooks send and expect: everything host-specific about delivery is here.
 
-    Read from each host's hook documentation (parent decision 44); a row is documented, not
+    Read from each host's hook documentation (decision 44, each host's hook delivers the window); a row is documented, not
     observed, until a live session in that host shows it.
     """
 
@@ -2030,11 +2033,14 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
 
 # The reply's decisions open on their heading — a table's header row, a heading or a bold line
 # leading with the scales, outside a fenced block; a question is named under it by a link to its
-# entry (q-2cbkvs decision 4), never to its evidence.
+# entry, never to its evidence, or, unlinked, by its id as written (q-2cbkvs
+# what-must-a-decision-put-to-the-person-carry decisions 4 and 6).
 _DECISIONS_HEADER = re.compile(r"^[ \t]*(?:[|>*+-][ \t]*)*(?:#{1,6}[ \t]+)?(?:\*\*|__)?\u2696")
 _REPLY_LINK = re.compile(r"\]\(<?([^)\s>]+)>?(?:\s[^)]*)?\)")
 _ENTRY_TARGET = re.compile(rf"(?:^|[/\\])({_ID})(?:-[^/\\#]*)?\.md(?:#.*)?$")
 _EVIDENCE_TARGET = re.compile(r"(?:^|[/\\])evidence[/\\]")
+_REPLY_WHOLE_LINK = re.compile(r"\[[^\]]*\]\([^)]*\)")
+_REPLY_BARE_ID = re.compile(rf"(?<![\w/.-])({_ID})(?![\w.])")
 _REPLY_FENCE = re.compile(r"^[ \t]*(```|~~~)")
 _TABLE_RULE = re.compile(r"^[ \t]*\|[\s|:-]*$")
 _FOOTNOTE = re.compile(r"^[ \t]*\[\^")
@@ -2082,9 +2088,9 @@ class _Waits:
 
 def _named_under_the_table(reply: str) -> _Waits | None:
     """The waits the reply's decisions name, from their first line opening with ⚖️ to the reply's
-    end, outside fenced blocks: the first question linked in each row of a table, and the first
-    linked in the decision told out under a ⚖️ heading, from the heading's own line on, the rows
-    between left out — a row's source, a related question and a footnote name none. None where
+    end, outside fenced blocks: the first question named in each row of a table, and the first
+    named in the decision told out under a ⚖️ heading, from the heading's own line on, the rows
+    between left out — a link to its entry first, else its id as written; a footnote names none. None where
     the reply has no such line."""
     fenced = False
     started = False
@@ -2096,7 +2102,8 @@ def _named_under_the_table(reply: str) -> _Waits | None:
             entry = _ENTRY_TARGET.search(target)
             if entry and not _EVIDENCE_TARGET.search(target):
                 return entry.group(1)
-        return None
+        bare = _REPLY_BARE_ID.search(_REPLY_WHOLE_LINK.sub("", text))
+        return bare.group(1) if bare else None
 
     def name(identity: str) -> None:
         if identity not in waits.named:
@@ -2136,11 +2143,13 @@ def _named_under_the_table(reply: str) -> _Waits | None:
 
 
 def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
-    """At a turn's end, the reply's decisions kept on the store (q-2cbkvs decisions 3 to 5): each
-    open question linked under them asks the person; each of the session's branch — its position
-    and all under it — that asks and is linked there no more is answered, since the reply shows
+    """At a turn's end, the reply's decisions kept on the store (q-2cbkvs
+    what-must-a-decision-put-to-the-person-carry decisions 3 to 5): each open question named under
+    them asks the person; each of the session's branch — its position and all under it — that asks
+    and is named there no more is answered, since the reply shows
     every mark of the branch. A mark in another running session's work is that session's to put
-    (S9), and is neither written nor taken off. A reply with no heading changes nothing, and one
+    (S9 a unit another session holds is not worked without the person's word), and is
+    neither written nor taken off. A reply with no heading changes nothing, and one
     with a row or a told-out decision that names no question takes no mark off: a mark lost costs
     a wait, a stale one a line. A write another writer refused is tried again on what it wrote."""
     waits = _named_under_the_table(reply)
@@ -2266,7 +2275,7 @@ def _started(root: Path, tag: str, source: str | None, now: datetime) -> str:
 
 def tree(root: Path, identity: str | None = None) -> str:
     """The live tree, whole or under one question: the index derived from the parent lines, for a
-    person, rendered at every call and never committed (parent decision 34)."""
+    person, rendered at every call and never committed (decision 34, the store, physically)."""
     if not (root / STORE).is_dir():
         return f"no store at {STORE}/"
     store = read_store(root)
@@ -2427,7 +2436,7 @@ def _short_line(read: Entry) -> str:
 
 
 def _count(read: Entry) -> str:
-    """How often the question came back, when it has (parent decision 54)."""
+    """How often the question came back, when it has (decision 54, the rank shows where a session starts)."""
     strike = read.strike
     return f" (struck {strike.count})" if strike and strike.count else ""
 
@@ -2471,7 +2480,7 @@ class Clause:
     """One event, as the writer applies it.
 
     A call makes one from its arguments; a judge's typed value will be turned into the same list
-    without parsing (parent decision 39), so the writer has one front door for both. An `opens`
+    without parsing (decision 39, the position is written by a script from the declared line), so the writer has one front door for both. An `opens`
     carries no id: the writer draws one.
     """
 
@@ -2482,8 +2491,9 @@ class Clause:
     text: str | None = None
 
 
-# A record named by its id, `01-0090.0030` of a ticket's file name, is labelled by that id alone.
-_RECORD_ID = re.compile(r"^\d{2}-\d{4}(?:\.\d{4})*")
+# A record named by its id, `01-0090.0030` of a ticket's file name, is labelled by that id and its
+# slug, never the id alone (P9 a ticket is named by a link carrying its slug, or by a slug and its state).
+_RECORD_ID = re.compile(r"^(\d{2}-\d{4}(?:\.\d{4})*)-(.+)$")
 EVENTS = (
     "at", "open", "move", "reword", "depend", "undepend", "close", "suspect", "clear", "lean", "assign", "realize",
     "rung", "ask", "unask",
@@ -2491,7 +2501,7 @@ EVENTS = (
 
 
 def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
-    """One event of a turn, as its call says it (parent decision 56): written whole and reported,
+    """One event of a turn, as its call says it (decision 56, the agent calls a subcommand per event): written whole and reported,
     or refused with its usage and nothing written."""
     try:
         said = _calls().parse_args(argv)
@@ -2517,7 +2527,7 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
 
 def _landed(root: Path, current: str | None, left: str | None) -> str:
     """Where an `at` placed the session: the question, and the one it left when it moved (the user,
-    2026-10-03, amending parent decision 25); leaving an open question, the reminder to rewrite its
+    2026-10-03, amending decision 25, the attach moment's outputs); leaving an open question, the reminder to rewrite its
     `Where it stands` where the work on it stopped (q-rslc3e decision 7, the user, 2026-12-04)."""
     index = read_store(root).index
 
@@ -2629,7 +2639,7 @@ def declare(
 ) -> Written:
     """Apply clauses in order to the store, validate the result whole, then write the entries they
     changed and the session's line last. `now`, the clock's UTC time unless a caller injects one,
-    stamps what opens and strikes what is reached again (parent decision 53).
+    stamps what opens and strikes what is reached again (decision 53, a strike is a delayed reach).
 
     Nothing is written unless everything validates. Just before writing, every entry file the
     clauses change is read again, and one that moved since it was read refuses them: detected
@@ -2872,7 +2882,7 @@ class _Draft:
         self._put(_with(waiting, **{"depends on": ", ".join(left) or None}))
 
     def _closes(self, clause: Clause) -> None:
-        """A question closes only by a recorded kind with its pointer (parent decision 35); a prune
+        """A question closes only by a recorded kind with its pointer (decision 35, rule: close); a prune
         leaves no open question under it, so the ones that stand alone are moved out first."""
         closing = self._existing(clause.question or "")
         kind = clause.other or ""
@@ -2956,7 +2966,7 @@ class _Draft:
         name = posixpath.splitext(posixpath.basename(owner))[0]
         label = _RECORD_ID.match(name)
         link = posixpath.relpath(owner, posixpath.dirname(read.record))
-        self._put(_with(read, owner=f"[{label.group(0) if label else name}]({link})"))
+        self._put(_with(read, owner=f"[{label.group(1) + ' ' + label.group(2) if label else name}]({link})"))
 
     def _realizes(self, clause: Clause) -> None:
         """The trace link replaces whatever the question carried, on any entry the store holds,

@@ -17,7 +17,7 @@ it takes, and how it follows the project's environment once tools are set up.
 
 Agreed:
 - The set lives in the project's local rules file and in no document, installed into the skills
-  that run it *(the align of 2026-10-07 on [q-t3p7na](q-t3p7na-is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does.md); built by [01-0010.0170](../tickets/done/01-0010.0170-arrival-becomes-a-sequence.md))*; in this
+  that run it *(the align of 2026-10-07 on [q-t3p7na](q-t3p7na-is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does.md); built by [01-0010.0170 arrival-becomes-a-sequence](../tickets/done/01-0010.0170-arrival-becomes-a-sequence.md))*; in this
   tree it is L3, wrapped as a straw dog on this question.
 - The verification-set rule names the file that holds the checks, never the checks *(the user,
   2026-10-14, decision 1)*; `/verify`'s *The verification set* names the local rules file.

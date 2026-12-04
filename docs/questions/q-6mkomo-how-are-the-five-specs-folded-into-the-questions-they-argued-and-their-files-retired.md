@@ -27,8 +27,8 @@ and its file leaves once nothing cites it, the citing records repointed to the q
 
 Open: none of the five is folded yet. The records that cite one, outside history: `docs/README.md`,
 `docs/architecture.md`, `docs/mechanisms/harness.evidence.md`, the RFCs of
-[01-0010.0150](../rfc/01-0010.0150-harness-meets-a-tree-with-a-method.md) and
-[01-0011.0110.0020](../rfc/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md), ten live
+[01-0010.0150 harness-meets-a-tree-with-a-method](../rfc/01-0010.0150-harness-meets-a-tree-with-a-method.md) and
+[01-0011.0110.0020 a-paragraph-shows-what-it-stands-on](../rfc/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md), ten live
 tickets, and three questions —
 [q-5hrj7z](q-5hrj7z-must-a-rules-file-section-name-its-moment-and-outcome-or-be-refused.md), owned by
 the mechanism-shape spec and taking a new owner when it folds;

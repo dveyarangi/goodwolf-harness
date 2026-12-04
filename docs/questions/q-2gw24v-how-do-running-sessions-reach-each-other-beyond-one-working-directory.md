@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-zxnc6y
 - **state** open
-- **owner** [01-0010](../tickets/01-0010-a-shared-harness-improves-without-losing-project-conventions.md)
+- **owner** [01-0010 a-shared-harness-improves-without-losing-project-conventions](../tickets/01-0010-a-shared-harness-improves-without-losing-project-conventions.md)
 - **realizes** A41 "Sessions collaborate"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-25: only ways that carry over to a network; one shared place every session reads each step by a fast script, for its messages and the others positions; 2026-10-30: messages between sessions to be thought over — a table in the coordinator database proposed

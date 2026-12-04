@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0019](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)
+- **owner** [01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)
 - **realizes** A36 "The rule-failure register"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** The decision of 2026-10-25 remains: self-improvement belongs to mechanism-shape, with its move under [01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md). This session left the offline replay result landed, authorized no further live guard, and concluded with the exact no-bypass meta-principle supplied by the user in AGENTS.md v131 on 2026-10-27.
@@ -15,7 +15,7 @@
 The harness amends its own rules, and should do it by stated meta-rules — how a failure is
 registered, when a rule is reworded, what counts as evidence that it did not work — rather than
 by a judgement made afresh each time
-([01-0019](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)).
+([01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)).
 
 Agreed:
 - Self-improvement is the mechanism shape's, not a mechanism of its own: the rule-failure

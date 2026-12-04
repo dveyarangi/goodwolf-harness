@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-j2ryiq
 - **state** open
-- **owner** [01-0010.0195](../tickets/01-0010.0195-a-recipient-reads-before-it-takes.md)
+- **owner** [01-0010.0195 a-recipient-reads-before-it-takes](../tickets/01-0010.0195-a-recipient-reads-before-it-takes.md)
 - **rung** development: a feature, self-improvement: a script
 - **opened** 2026-10-03T10:07:57Z
 - **struck** 0, last 2026-10-03T09:54Z
@@ -37,5 +37,5 @@ Next: the parent
 is next in work *(the user, 2026-11-28)*, now that
 [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 is closed, its first slice's align first; this ticket's `/plan` follows
-[01-0010.0190](../tickets/01-0010.0190-core-is-published-as-a-release.md), and nothing waits on the
+[01-0010.0190 core-is-published-as-a-release](../tickets/01-0010.0190-core-is-published-as-a-release.md), and nothing waits on the
 person here before then.

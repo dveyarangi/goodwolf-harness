@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-c5x3mh
 - **state** open
-- **owner** [01-0018](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)
+- **owner** [01-0018 rules-reach-the-occasion-they-are-for](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:17Z
@@ -31,7 +31,7 @@ Open: the question itself, beside its siblings under
 ([q-3hjxcn](q-3hjxcn-which-mechanism-owns-tiering.md)) and what tier 1 may cost.
 
 Next: 01-0018's align, Planned behind
-[01-0016](../tickets/01-0016-each-skill-owns-its-own-responsibility.md); its decisions are above both
+[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md); its decisions are above both
 dials and wait on the person.
 
 Evidence: [q-ko7fj4](evidence/q-ko7fj4.md)

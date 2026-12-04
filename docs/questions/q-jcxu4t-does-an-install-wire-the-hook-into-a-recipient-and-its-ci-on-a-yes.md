@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-c2qp5n
 - **state** open
-- **owner** [01-0010.0240.0030](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md)
+- **owner** [01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-29T18:04:50Z
 - **struck** 0, last 2026-10-26T08:49Z
@@ -12,7 +12,7 @@
 
 The harness's checks of the method's records are to run with no agent, at push and in the
 project's CI. This question is the recipient's side: what an install wires into the tree it lands
-in ([01-0010.0240.0030](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md), Planned,
+in ([01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md), Planned,
 HITL).
 
 Agreed
@@ -26,10 +26,10 @@ person's terms, CI beside the project's own checks proposed first and the file w
 that answer; a CI not GitHub's gets the step as a line in the report.
 
 Built: the hook and its launcher,
-[01-0010.0240.0010](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md),
+[01-0010.0240.0010 a-push-with-a-broken-record-stops](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md),
 done 2026-10-29; `harness.py --links` writes it. Not built: the install's sentence, the fourth ask,
 and the workflow file — this tree's own comes first,
-[01-0010.0240.0020](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready.
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready.
 
 Open, for the ticket's plan: whether a recipient's verification set names the launcher in place of
 its own list of checks; the lowest Python core states.

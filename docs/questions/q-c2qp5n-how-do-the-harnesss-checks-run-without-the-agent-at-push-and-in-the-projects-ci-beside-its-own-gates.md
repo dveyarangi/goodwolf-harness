@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-t3p7na
 - **state** open
-- **owner** [01-0010.0240](../tickets/01-0010.0240-the-checks-run-without-the-agent.md)
+- **owner** [01-0010.0240 the-checks-run-without-the-agent](../tickets/01-0010.0240-the-checks-run-without-the-agent.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-29: Where it stands accepted 2026-10-26; the hook at pre-push (7), the push checked in a copy of what it sends, all eight on a push of the method's files (8), the hook written only inside the project (9); all nine in CI, a workflow file of core's own, the hook told and the file asked at install; narrowed 2026-11-22 by q-7ebz2f decision 19, the agent's wording agreed to by the person: from 01-0010.0250.0110 on no code push carries the store and the code's push reads only its own references into it
 - **opened** 2026-10-25T21:00:48Z
@@ -38,7 +38,7 @@ gates and never in their place, over the method's records and never the project'
 - **At install** the hook is written unasked and told in one sentence; the workflow file is the
   fourth ask (6).
 - **Once the store leaves the code's branches** with
-  [01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md),
+  [01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md),
   no code push carries it: the store's push needs no check, the code's push reads only its own
   references into the store against the committed `gw/questions` branch, and CI reads the questions
   from the fetched store branch — 1 and 8 as narrowed by
@@ -46,7 +46,7 @@ gates and never in their place, over the method's records and never the project'
   decision 19, the agent's wording agreed to by the person, 2026-11-22.
 
 **Built.** The hook and its launcher,
-[01-0010.0240.0010](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md); this
+[01-0010.0240.0010 a-push-with-a-broken-record-stops](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md); this
 clone pushes through it. Beside it, apart from this question's checks, a `pre-commit` on trial in
 this clone alone stops an agent's commit that names no paths (the person, 2026-11-24, noted under 7).
 
@@ -57,8 +57,8 @@ the hook and the workflow file in the report made before anything is written,
 work.
 
 **Next:** this tree's CI,
-[01-0010.0240.0020](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready, then the
-install's wiring, [01-0010.0240.0030](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md),
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready, then the
+install's wiring, [01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md),
 Planned and HITL; nothing waits on the person now.
 
 ## Decisions

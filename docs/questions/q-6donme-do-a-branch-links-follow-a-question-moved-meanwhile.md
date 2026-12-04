@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-7ebz2f
 - **state** closed:moot
-- **owner** [01-0010.0250.0080](../tickets/done/01-0010.0250.0080-a-branchs-links-follow-a-move.md)
+- **owner** [01-0010.0250.0080 a-branchs-links-follow-a-move](../tickets/done/01-0010.0250.0080-a-branchs-links-follow-a-move.md)
 - **answer** no move rewrites an id, by decision 6 of q-7ebz2f; its ticket withdrawn
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-09T07:51:20Z
@@ -12,5 +12,5 @@
 ## Where it stands
 
 The slice of [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md#where-it-stands)'s Where it stands,
-accepted 2026-10-30 and reopened by decision 29, that [01-0010.0250.0080](../tickets/done/01-0010.0250.0080-a-branchs-links-follow-a-move.md) carries; its criteria are
+accepted 2026-10-30 and reopened by decision 29, that [01-0010.0250.0080 a-branchs-links-follow-a-move](../tickets/done/01-0010.0250.0080-a-branchs-links-follow-a-move.md) carries; its criteria are
 the answer, checked when the ticket closes.

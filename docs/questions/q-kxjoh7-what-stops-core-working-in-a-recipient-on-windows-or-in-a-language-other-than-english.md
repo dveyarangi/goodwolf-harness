@@ -3,8 +3,8 @@
 - **record of** what happened
 - **part of** q-t5vmk3
 - **state** closed:decided
-- **owner** [01-0010.0230](../tickets/done/01-0010.0230-core-works-on-windows-and-in-any-script.md)
-- **answer** [01-0010.0230](../tickets/done/01-0010.0230-core-works-on-windows-and-in-any-script.md) — the user, 2026-10-25
+- **owner** [01-0010.0230 core-works-on-windows-and-in-any-script](../tickets/done/01-0010.0230-core-works-on-windows-and-in-any-script.md)
+- **answer** [01-0010.0230 core-works-on-windows-and-in-any-script](../tickets/done/01-0010.0230-core-works-on-windows-and-in-any-script.md) — the user, 2026-10-25
 - **opened** 2026-10-25T17:05:44Z
 - **struck** 0, last 2026-10-25T16:31Z
 

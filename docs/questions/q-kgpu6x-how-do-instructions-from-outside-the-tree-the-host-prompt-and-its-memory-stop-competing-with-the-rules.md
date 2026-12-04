@@ -26,7 +26,7 @@ outside the tree.
 Open: which wins where a host's instruction and a tree's rule meet, and where that is said for every
 tree; whether L7's ground belongs in core.
 
-Next: what each host puts in front of an agent is mapped first, by [01-0010.0120](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md), Ready, the
+Next: what each host puts in front of an agent is mapped first, by [01-0010.0120 what-each-host-says-without-being-asked](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md), Ready, the
 ticket of [q-of6uro](q-of6uro-what-does-each-host-put-in-front-of-an-agent-without-being-asked.md); then an align, at load-bearing and the method — the decision waits on the
 person.
 

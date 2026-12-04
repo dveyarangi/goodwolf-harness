@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0018](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)
+- **owner** [01-0018 rules-reach-the-occasion-they-are-for](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)
 - **realizes** A27 "Rules observed reaching their occasion"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-14: U3 recorded as a case — a plain open does not read the questions skill; the orphan finding catches it
@@ -23,11 +23,11 @@ Agreed so far:
   2026-09-21)*, a straw dog on [q-3hjxcn](q-3hjxcn-which-mechanism-owns-tiering.md), which asks
   which mechanism owns it.
 - A running session is shown the entry file's lines that moved under it: built and closed as
-  [01-0018.0010](../tickets/done/01-0018.0010-a-session-learns-the-entry-file-moved.md), 2026-11-25.
+  [01-0018.0010 a-session-learns-the-entry-file-moved](../tickets/done/01-0018.0010-a-session-learns-the-entry-file-moved.md), 2026-11-25.
 - The method's glossary defines *Tier* as reachability and *Delivery evidence* as an observation
   that content reached the agent, distinct from a file existing.
 
-Open, as [01-0018](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)'s align owns them:
+Open, as [01-0018 rules-reach-the-occasion-they-are-for](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)'s align owns them:
 whether reachability is held by a check that every named chain is pointed at from its calling site,
 or stays a maintained convention; what tier 1 may cost; whether the hosts' discovery evidence is one
 mechanism here. Its build list stays unmet: the inventory of skill-to-skill chains, the
@@ -37,7 +37,7 @@ owners. Under it stay open [q-3hjxcn](q-3hjxcn-which-mechanism-owns-tiering.md),
 and [q-ko7fj4](q-ko7fj4-are-a-tier-1-line-and-the-injected-block-it-summarises-one-fact-in-two-homes.md).
 
 Next: 01-0018's align, Planned behind
-[01-0016](../tickets/01-0016-each-skill-owns-its-own-responsibility.md); its decisions are
+[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md); its decisions are
 load-bearing, above the development dial, and wait on the person.
 
 Evidence: [q-c5x3mh](evidence/q-c5x3mh.md)

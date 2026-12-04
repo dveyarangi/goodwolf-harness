@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-v6bnoz
 - **state** open
-- **owner** [01-0120.0020](../tickets/01-0120.0020-an-agent-reads-a-listed-file-without-its-values.md)
+- **owner** [01-0120.0020 an-agent-reads-a-listed-file-without-its-values](../tickets/01-0120.0020-an-agent-reads-a-listed-file-without-its-values.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-26T22:00:53Z
 - **struck** 0, last 2026-11-26T22:00Z
@@ -43,6 +43,6 @@ decision 5; [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusa
 the reader's command, naming a listed file, passes Claude Code's own deny rule.
 
 Next: the refusal whose text its command joins is closed
-([01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
+([01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),
 2026-11-30); the reader comes after the update notes, by the parent's order. Nothing waits on the
 person here.

@@ -29,7 +29,7 @@ part.
 
 **When it is built** (the user, 2026-11-25): the guard is a reinforcement, taken up only if the
 roles and the short sessions leave skills unread (evidence: *The person on when the guard is
-built, 2026-11-25*). [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
+built, 2026-11-25*). [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
 is Blocked on that trigger — the second reading of
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
 taken once the roles are built — and its four slices wait with it.

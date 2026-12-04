@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md)
+- **owner** [01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md)
 - **realizes** A26 "Each skill owns only its own"
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-03T11:36:23Z
@@ -14,8 +14,8 @@
 A skill or document nothing names is where an injected rule goes unread, and a recipient receives
 skills written against documents it may not have. The harness is to know, of every skill and
 durable document, which mechanism writes it and which read it
-([01-0017](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
-Planned, HITL, behind [01-0014](../tickets/01-0014-scope-reads-the-same-everywhere.md)).
+([01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
+Planned, HITL, behind [01-0014 scope-reads-the-same-everywhere](../tickets/01-0014-scope-reads-the-same-everywhere.md)).
 
 Agreed: removing `docs/concerns.md` and `docs/adr/` is off the table, since the trees the harness
 goes into run on both (recorded in the ticket, 2026-09-09); the entry file's rules divided by owner
@@ -48,5 +48,5 @@ practice swapped in one edit
 terms ([q-da7ghj](q-da7ghj-how-is-a-term-kept-out-of-a-record-until-the-glossary-defines-it.md)).
 
 Next: the entry file's layout,
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; the
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; the
 parent's own align waits on 01-0014's, and on the person when it is taken up.

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-xmk75m
 - **state** open
-- **owner** [01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
+- **owner** [01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-26, the user: Where it stands accepted whole - the host refuses every call of an agent that names a file on the project list of holders, a reader that hides every value alone let through; no rule in the entry file. 2026-11-30: the refusal for Claude Code built, seen live, judged and closed - q-wjv4mi. 2026-12-02, the user: a scan names the files for the list - decision 6; a secret known to be burned stays readable and is reminded of, or muted - decision 7; neither built; the list renamed local.secrets.txt, carried by the update, the name guarded at an install and against Git's ignore rules - decisions 9 and 10, built. The reader and the other two hosts not begun
 - **asks** the person, 2026-12-02
@@ -15,7 +15,7 @@
 Nothing stood between a session and a file whose values are secrets, and a value once printed stays
 in the host's transcript. The shape below was accepted whole by the person on 2026-11-26
 ("Принимаю") and is built through
-[01-0120](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md) and its four slices.
+[01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md) and its four slices.
 
 Decided by the person, decisions 1 to 4 (2026-11-26 and 2026-11-27), with decision 5 below them: core stops a known holder from
 being printed and looks for nothing printed after the fact; the stop is the host's refusal before
@@ -44,7 +44,7 @@ value already printed.
 
 Where the work is: Claude Code's refusal is built, seen live in a recipient's tree on 2026-11-29,
 passed by a judge that did not build it, and closed on 2026-11-30 —
-[01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) under
+[01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) under
 [q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
 whose decisions it keeps: the host's deny rule and the hook both hold it, the agent reads the host's
 own words or the reason by the way of access and the host, and a line may leave the tree by `..`.

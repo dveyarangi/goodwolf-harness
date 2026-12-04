@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
+- **owner** [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
 - **realizes** A48 "The host refuses forbidden actions"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-14, the user: an act off the agent's autonomy ladder is a security setting held by a mechanical check, never a rule; the dial's own line among them
@@ -21,7 +21,7 @@ the dial itself, whose edit the host is to refuse (a straw dog bound here). Comm
 work closes with its commit, and a push follows the project's way of working with git
 ([q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)). The guard on the files a mechanism controls is aligned under [q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md), its
 `Where it stands` accepted 2026-10-25, and cut into four slices *(the user, 2026-10-26)*;
-[01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md) is Blocked on its
+[01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md) is Blocked on its
 trigger, taken only if the second reading of [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md), once the new system of roles is built,
 shows sessions still acting without their skill *(the user, 2026-11-25)*.
 

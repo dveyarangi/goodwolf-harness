@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017.0060](../tickets/01-0017.0060-the-session-takes-its-text-from-the-entry-file.md)
+- **owner** [01-0017.0060 the-session-takes-its-text-from-the-entry-file](../tickets/01-0017.0060-the-session-takes-its-text-from-the-entry-file.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:57Z
 - **struck** 0, last 2026-10-25T22:48Z
@@ -32,5 +32,5 @@ leave a tree without `/align` a ring that works. The ticket's line numbers no lo
 entry file. Nothing has moved yet.
 
 Next: the ticket waits on
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the section per
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the section per
 owner, Ready; after it, each move waits on the person's look before it lands.

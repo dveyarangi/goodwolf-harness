@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-qmq6ty
 - **state** open
-- **owner** [01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
+- **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-03T11:36:23Z
 - **struck** 0, last 2026-10-03T10:17Z
@@ -11,7 +11,7 @@
 ## Where it stands
 
 A project changes how it builds by changing its practice alone
-([01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)). How tests are written and
+([01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)). How tests are written and
 how architecture is documented can each be swapped without the other, so: one practice mechanism
 holding several corpora, or a mechanism for each?
 

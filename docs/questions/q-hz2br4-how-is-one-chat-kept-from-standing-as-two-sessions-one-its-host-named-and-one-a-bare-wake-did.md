@@ -20,7 +20,7 @@ sidecar](../edge/hosts/cursor.md) records under *Registration*.
 
 Proposed, neither decided: a bare `--wake` adopts the line the hook registered for the same chat; or
 Cursor's hook registers nothing, the agent's own wake the one line. Both are named in
-[01-0010.0120](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md) and left
+[01-0010.0120 what-each-host-says-without-being-asked](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md) and left
 undecided there.
 
 Open: which of the two, or another way; and how a line nobody works under stops reading running.

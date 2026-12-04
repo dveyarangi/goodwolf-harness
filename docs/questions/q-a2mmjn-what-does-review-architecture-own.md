@@ -24,7 +24,7 @@ flows; tell load-bearing from local; lift a decision found only in code into the
 ADR; find where documents and code disagree; name each hole as an open question; draw terms into
 the glossary; find the seams tests can stand on; offer deepening as refactor tickets; run again as
 the project grows. It meets the install at
-[01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md), Planned, which draws an
+[01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md), Planned, which draws an
 architecture skeleton from a tree's code.
 
 Open: which of the list it owns, and so which mechanism owns it; and its own text names `/plan` and
@@ -49,7 +49,7 @@ the code disagree; name each hole as an open question rather than guessing it; d
 terms from the code's names into the glossary; find the seams tests can stand on and what the
 verification set leaves unchecked; offer deepening as refactor tickets; run again as the project
 grows. Where it meets the install is
-[01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md), whose outcome draws an
+[01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md), whose outcome draws an
 architecture skeleton from a tree's code.
 
 Evidence: [q-a2mmjn](evidence/q-a2mmjn.md)

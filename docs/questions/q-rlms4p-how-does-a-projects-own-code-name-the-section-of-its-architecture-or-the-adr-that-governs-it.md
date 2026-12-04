@@ -3,8 +3,8 @@
 - **record of** what happened
 - **part of** q-c7t3i3
 - **state** closed:decided
-- **owner** [01-0011.0110.0055](../tickets/done/01-0011.0110.0055-a-projects-code-names-what-governs-it.md)
-- **answer** [/implement](../../.agents/skills/implement/SKILL.md) and [/verify](../../.agents/skills/verify/SKILL.md), tried in frost_map by [01-0011.0110.0055](../tickets/done/01-0011.0110.0055-a-projects-code-names-what-governs-it.md) — the user, 2026-10-13
+- **owner** [01-0011.0110.0055 a-projects-code-names-what-governs-it](../tickets/done/01-0011.0110.0055-a-projects-code-names-what-governs-it.md)
+- **answer** [/implement](../../.agents/skills/implement/SKILL.md) and [/verify](../../.agents/skills/verify/SKILL.md), tried in frost_map by [01-0011.0110.0055 a-projects-code-names-what-governs-it](../tickets/done/01-0011.0110.0055-a-projects-code-names-what-governs-it.md) — the user, 2026-10-13
 - **lean** 2026-10-13: the trial ran — every pointer frost_map's code carries resolves, and the rule left eight guesses, its wording's amendment the user's; then /verify
 - **opened** 2026-10-11T20:50:50Z
 - **struck** 1, last 2026-10-13T07:50Z

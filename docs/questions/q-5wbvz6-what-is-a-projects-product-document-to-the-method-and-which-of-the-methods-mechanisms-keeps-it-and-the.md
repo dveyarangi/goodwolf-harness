@@ -3,10 +3,10 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0040](../tickets/01-0040-a-projects-account-stays-in-agreement-with-its-work.md)
+- **owner** [01-0040 a-projects-account-stays-in-agreement-with-its-work](../tickets/01-0040-a-projects-account-stays-in-agreement-with-its-work.md)
 - **realizes** A50 "The product document kept in step with the work"
 - **rung** development: a product slice, self-improvement: the method
-- **lean** 2026-10-14: [01-0040.0030](../tickets/done/01-0040.0030-a-decided-purpose-question-opens-its-building.md), [01-0040.0035](../tickets/done/01-0040.0035-an-existing-project-gets-a-product-document-the-check-can-read.md) and [01-0040.0050](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md) done — allocation as U2 and U3, the document written when absent, the queue rendering; [01-0040.0060](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) and [01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left; q-3o5xai open on 01-0010.0175
+- **lean** 2026-10-14: [01-0040.0030 a-decided-purpose-question-opens-its-building](../tickets/done/01-0040.0030-a-decided-purpose-question-opens-its-building.md), [01-0040.0035 an-existing-project-gets-a-product-document-the-check-can-read](../tickets/done/01-0040.0035-an-existing-project-gets-a-product-document-the-check-can-read.md) and [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md) done — allocation as U2 and U3, the document written when absent, the queue rendering; [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) and [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left; q-3o5xai open on 01-0010.0175
 - **opened** 2026-10-12T16:04:11Z
 - **struck** 3, last 2026-10-24T23:27Z
 
@@ -30,18 +30,18 @@ ships in core, and, installed, creates the document.
 
 **Built**: the trace link and coverage, drift found, allocation, a document for a project that has
 none, this tree's account on the mechanism and the queue's rendering —
-[01-0040.0010](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md)
-to [01-0040.0050](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md).
+[01-0040.0010 an-answers-coverage-is-read-from-the-questions-that-realize-it](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md)
+to [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md).
 
 **Open.** Roots seeded from their mechanisms,
-[01-0040.0060](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), Ready, on
+[01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), Ready, on
 [q-52itgx](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md); the
 root README told from the document,
-[01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), its
+[01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), its
 align on [q-kkw47n](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md)
 underway; an existing account brought into the format,
 [q-3o5xai](q-3o5xai-how-does-a-project-that-already-exists-come-to-a-product-document-in-its-format-when-it-has-none-or-has.md),
-waiting on [01-0010.0175](../tickets/01-0010.0175-arrival-describes-what-it-finds.md); how a
+waiting on [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md); how a
 pain is measured, [q-ac5jru](q-ac5jru-how-is-a-pain-in-a-projects-product-document-measured-what-is-counted-from-which-record-and-who-takes.md),
 parked by the user on 2026-10-13; the mechanism taken apart from core,
 [q-o3ps2o](q-o3ps2o-how-does-a-project-take-one-of-the-methods-mechanisms-or-go-without-it-instead-of-taking-core-whole.md).

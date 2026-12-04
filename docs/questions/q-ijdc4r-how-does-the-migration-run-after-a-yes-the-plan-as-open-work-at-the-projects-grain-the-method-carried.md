@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-n3pc22
 - **state** open
-- **owner** [01-0010.0150.0030](../tickets/01-0010.0150.0030-the-migration-as-open-work.md)
+- **owner** [01-0010.0150.0030 the-migration-as-open-work](../tickets/01-0010.0150.0030-the-migration-as-open-work.md)
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** the user, 2026-10-23: minted as 01-0010.0150.0030 — the plan's items at the project's own grain, a ticket each or one; the second reading on the same sample is the migration's verification and q-6ezmbo's second point
 - **opened** 2026-10-23T00:20:39Z
@@ -14,7 +14,7 @@
 Once the person says yes to the report an install into a tree with a method writes, the report's
 migration plan has to become that tree's own open work, the project's method has to be carried in
 with nothing of it lost, and the migration has to be verified
-([01-0010.0150.0030](../tickets/01-0010.0150.0030-the-migration-as-open-work.md), Planned, HITL).
+([01-0010.0150.0030 the-migration-as-open-work](../tickets/01-0010.0150.0030-the-migration-as-open-work.md), Planned, HITL).
 
 Agreed: the plan's items stand as open work at the project's own grain, a ticket each or one, and
 a second reading of the tree on the same sample and key is the migration's verification and

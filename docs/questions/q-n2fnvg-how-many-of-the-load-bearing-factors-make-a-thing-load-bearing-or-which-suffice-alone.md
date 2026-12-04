@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-qmq6ty
 - **state** open
-- **owner** [01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
+- **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** self-improvement: a rule
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:17Z
@@ -30,7 +30,7 @@ counter-test deciding.
 
 Next: an agent drafts the threshold at an align; the rung is a rule, at the self-improvement dial,
 so the person sees it before it lands. The owner ticket,
-[01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
+[01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
 section is now the meta-principles' — where this is aligned is the person's to say.
 
 Evidence: [q-n2fnvg](evidence/q-n2fnvg.md)

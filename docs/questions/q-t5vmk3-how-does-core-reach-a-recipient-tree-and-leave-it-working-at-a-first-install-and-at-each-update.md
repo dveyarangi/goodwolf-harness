@@ -16,7 +16,7 @@ person's lost, nothing of the origin's left behind.
 
 **What stands.** The hook wiring held through seven first installs in a day — the user,
 2026-10-11. Core works on Windows with long paths off and in any script
-([01-0010.0230](../tickets/done/01-0010.0230-core-works-on-windows-and-in-any-script.md), done
+([01-0010.0230 core-works-on-windows-and-in-any-script](../tickets/done/01-0010.0230-core-works-on-windows-and-in-any-script.md), done
 2026-10-25). A clean clone of the origin standing where the project was meant is turned into an
 install on an explicit flag, and a clone holding anything of the person's is refused (evidence:
 *The clean clone's guard, repaired 2026-10-12*). An update takes core only from the repository,

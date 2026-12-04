@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-fjlob4
 - **state** closed:decided
-- **owner** [01-0020](../tickets/done/01-0020-each-turn-knows-its-next-step.md)
+- **owner** [01-0020 each-turn-knows-its-next-step](../tickets/done/01-0020-each-turn-knows-its-next-step.md)
 - **answer** [the method's glossary, *Turn*](../../.agents/glossary.md), [the entry file](../../AGENTS.md) — the user, 2026-11-25
 - **realizes** A44 "A turn runs to the person's next decision"
 - **rung** development: load-bearing, self-improvement: the method

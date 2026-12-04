@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7ebz2f
 - **state** open
-- **owner** [01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)
+- **owner** [01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-09T07:51:30Z
 - **struck** 1, last 2026-11-16T21:09Z
@@ -15,7 +15,7 @@ questions are files on `main` beside the code, every branch carries a copy that 
 question asks whether they live on a branch of their own, read in every worktree at `docs/q/`.
 
 Agreed, as the slice
-[01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)
+[01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)
 carries of
 [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)'s
 shape, accepted by the user 2026-11-09:
@@ -39,5 +39,5 @@ Open: nothing of its own; the ticket's criteria are the answer, checked when it 
 migration of the person's other trees among them.
 
 Next: the ticket's implementation on its plan, validated again 2026-11-24, after
-[01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md) by the person's order;
+[01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md) by the person's order;
 nothing waits on the person.

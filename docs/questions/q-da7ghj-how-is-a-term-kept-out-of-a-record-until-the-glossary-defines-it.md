@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017.0010](../tickets/01-0017.0010-terms-defined-before-they-land.md)
+- **owner** [01-0017.0010 terms-defined-before-they-land](../tickets/01-0017.0010-terms-defined-before-they-land.md)
 - **realizes** A10 "A shared glossary, terms defined before use"
 - **rung** development: a feature, self-improvement: a rule
 - **opened** 2026-10-03T11:36:20Z
@@ -15,7 +15,7 @@ A term used as if it were shared vocabulary can reach a record without being in 
 `/align`'s glossary rule fires on a conflict with a term already there, never on its absence, and
 no rule fires at the moment a word is used. The specimen is *facet*, carried through an align on
 2026-09-10 off a ticket's title
-([01-0017.0010](../tickets/01-0017.0010-terms-defined-before-they-land.md), Planned, HITL).
+([01-0017.0010 terms-defined-before-they-land](../tickets/01-0017.0010-terms-defined-before-they-land.md), Planned, HITL).
 
 Agreed (the user, 2026-09-10, in the ticket): the rule's trigger stands at tier 1 and its longer
 form reaches the point of use by injection; a wording inconsistency is a decision put to the
@@ -36,7 +36,7 @@ Nothing is built: no glossary mechanism is declared, and `GLOSSARY-FORMAT.md` st
 Open: what the mechanism owns,
 [q-pdmw3a](q-pdmw3a-what-does-the-glossary-mechanism-own.md); whether a shared fact may be
 restated at tier 1, which is
-[01-0018](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)'s.
+[01-0018 rules-reach-the-occasion-they-are-for](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md)'s.
 
 Next: the ticket's own align, with no session on it since 2026-10-15; it waits on the person to
 take it up.

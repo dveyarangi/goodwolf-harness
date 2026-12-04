@@ -3,9 +3,9 @@
 - **record of** what it intends to become
 - **part of** q-j2ryiq
 - **state** open
-- **owner** [01-0010.0185](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)
+- **owner** [01-0010.0185 an-edge-change-writes-its-line](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)
 - **rung** development: a feature, self-improvement: a rule
-- **lean** its body holds the first edge change waiting for its line, [01-0011.0110.0030](../tickets/done/01-0011.0110.0030-an-output-declares-its-kind.md)'s kind bullets, 2026-10-08; the record itself is [01-0010.0185](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)'s
+- **lean** its body holds the first edge change waiting for its line, [01-0011.0110.0030 an-output-declares-its-kind](../tickets/done/01-0011.0110.0030-an-output-declares-its-kind.md)'s kind bullets, 2026-10-08; the record itself is [01-0010.0185 an-edge-change-writes-its-line](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)'s
 - **opened** 2026-10-03T10:07:55Z
 - **struck** 0, last 2026-10-03T09:54Z
 
@@ -18,7 +18,7 @@ Nothing writes it today: the edge mechanism's row for it reads *not yet*, and th
 
 Agreed: the line is written at the occasion, never derived from the commit log or the record's
 diff (the align of 2026-09-21, on
-[01-0010.0185](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)); no releases mechanism
+[01-0010.0185 an-edge-change-writes-its-line](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)); no releases mechanism
 is declared, so the occasion rule is the edge mechanism's, in its rules file *(the user,
 2026-10-13, [q-5wbvz6](q-5wbvz6-what-is-a-projects-product-document-to-the-method-and-which-of-the-methods-mechanisms-keeps-it-and-the.md) decision 10)*; [q-b7kiy7](q-b7kiy7-are-the-edge-records-rows-written-by-hand-or-appended-by-a-script.md), merged here, settled only that a row is
 written at the occasion, not whether by hand or by a script (evidence: *Carried from q-b7kiy7 —

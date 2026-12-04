@@ -3,6 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
+- **realizes** A41 "Sessions collaborate"
 - **rung** development: a feature, self-improvement: a rule
 - **asks** the person, 2026-12-04
 - **opened** 2026-12-04T00:16:02Z

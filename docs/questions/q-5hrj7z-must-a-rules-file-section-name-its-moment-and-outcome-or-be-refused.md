@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
-- **owner** [01-0011](../spec/01-0011-mechanism-shape.md)
+- **owner** [01-0011 mechanism-shape](../spec/01-0011-mechanism-shape.md)
 - **realizes** A25 "Rules in a followable form"
 - **rung** development: a feature, self-improvement: the method
 - **opened** 2026-10-03T11:36:27Z
@@ -17,7 +17,7 @@ rule — what the mechanism-shape spec counts as rule failures 3 and 4 — and t
 section holds both kinds unmarked.
 
 **Agreed.** The two definitions (the user, 2026-09-28, at
-[01-0011.0100](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)'s align;
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)'s align;
 recorded in [the mechanism-shape spec](../spec/01-0011-mechanism-shape.md#further-notes)). The
 method glossary holds them, and gives a principle its homes — the entry file's general section, a
 mechanism's doc, the glossary — with an instruction file holding only a pointer to one.
@@ -28,7 +28,7 @@ today. And whether the entry file's general section is split by the same line. N
 proposed.
 
 **Next:** it waits on
-[01-0017.0080](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md), Planned, which moves
+[01-0017.0080 the-meta-principles-are-a-mechanism](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md), Planned, which moves
 the principles that bear on everything into a mechanism of their own and so draws the second line in
 practice, and on
 [q-6mkomo](q-6mkomo-how-are-the-five-specs-folded-into-the-questions-they-argued-and-their-files-retired.md),

@@ -40,7 +40,7 @@ Agreed — the whole shape accepted by the user, 2026-10-21, each point decided 
 - **The author** is the session that noticed the failure and never sees the keep cases (the user,
   2026-10-21).
 
-Built: the tracer, [01-0019.0020](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md),
+Built: the tracer, [01-0019.0020 one-amendment-is-tested-end-to-end](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md),
 done 2026-10-26 — rule failure 53's case run on Codex in all three modes, verdict *helped*.
 
 Proposed only: cutting cases by failure types grouped from the register, as the error-analysis
@@ -49,7 +49,7 @@ school does. Open:
 (those types),
 [q-vux6nw](q-vux6nw-does-an-amendment-written-by-a-fresh-agent-from-the-failures-account-fare-better-on-the-bench-than-one.md)
 (whether a fresh author fares better), and the remaining slices of
-[01-0019](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md) (evidence: *Impact of
+[01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md) (evidence: *Impact of
 the split, 2026-10-21*): the audit
 ([q-gn6qmj](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md)),
 a noticed failure's case

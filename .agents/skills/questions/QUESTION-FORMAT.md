@@ -18,7 +18,7 @@ of them, it is finished, and the window leaves it out.
 - **part of** q-m4x2pq
 - **depends on** q-c3vn5h, q-r2zt6k
 - **state** closed:decided, suspect
-- **owner** [01-0090.0030](../tickets/01-0090.0030-the-outcome-it-names.md)
+- **owner** [01-0090.0030 the-outcome-it-names](../tickets/01-0090.0030-the-outcome-it-names.md)
 - **answer** [the ADR](../adr/0009-the-decision-it-records.md) — the user, 2026-09-28
 - **realizes** A7 "The question store"
 - **rung** development: load-bearing

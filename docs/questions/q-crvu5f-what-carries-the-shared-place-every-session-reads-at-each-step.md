@@ -23,13 +23,13 @@ those *(the person, 2026-11-22, [q-4jh6qr](q-4jh6qr-what-do-the-store-decisions-
 (evidence: *What bounds it, 2026-10-25*).
 
 Not built: the server, the rows' database and the questions' branch are open slices of
-[01-0010.0250](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md);
+[01-0010.0250 every-session-shares-one-store-through-the-coordinator](../tickets/01-0010.0250-every-session-shares-one-store-through-the-coordinator.md);
 the rows stand as files under `docs/sessions/rows/` meanwhile.
 
 Nothing is open here; what remains is [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)'s.
 
 Next: this entry closes superseded once those decisions land in the architecture with
-[01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)'s
+[01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)'s
 stage 0; nothing waits on the person.
 
 ## Decisions

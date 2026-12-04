@@ -29,7 +29,7 @@ Proposed: `/devops` is the environment mechanism's instruction file (q-t3p7na's 
 
 Open: that; whether a core skill may name its own output document; whether Sentry, the MIT licence
 and *look up the best option on the web* are global practice, as
-[01-0010.0105](../tickets/01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md) asks; how a
+[01-0010.0105 the-backlog-five-arrive-with-their-adaptations](../tickets/01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md) asks; how a
 skill this tree never runs is verified.
 
 Next: it waits on q-t3p7na, whose open parts — the set's shape, the rule on changing it, `/devops`

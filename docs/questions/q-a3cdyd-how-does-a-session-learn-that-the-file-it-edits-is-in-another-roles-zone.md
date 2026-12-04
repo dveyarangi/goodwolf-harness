@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-ja5mp4
 - **state** open
-- **owner** [01-0090.0030](../tickets/01-0090.0030-a-session-crossing-into-anothers-zone-is-told-whose-it-is.md)
+- **owner** [01-0090.0030 a-session-crossing-into-anothers-zone-is-told-whose-it-is](../tickets/01-0090.0030-a-session-crossing-into-anothers-zone-is-told-whose-it-is.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-11-18T06:07:29Z
 - **struck** 0, last 2026-11-18T06:07Z
@@ -36,7 +36,7 @@ Blocked), built by whichever lands first.
 Open: the table's form; this tree's host settings carry no hook on a file edit, so here it would
 be said at the commit.
 
-Next: [01-0090.0020](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Ready, and
+Next: [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Ready, and
 [01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
 land first, then this ticket is rewritten; its rungs, load-bearing and the method, put each rule's
 text to the person before it lands, and nothing waits on the person before then.

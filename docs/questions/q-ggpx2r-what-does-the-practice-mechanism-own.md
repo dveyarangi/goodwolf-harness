@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-qmq6ty
 - **state** open
-- **owner** [01-0017.0020.0030](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)
+- **owner** [01-0017.0020.0030 delivery-takes-its-text-from-the-entry-file](../tickets/01-0017.0020.0030-delivery-takes-its-text-from-the-entry-file.md)
 - **realizes** A31 "Load-bearing written, the rest in code"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-10-15: development's autonomy ladder and its change path are this mechanism's, held as straw dogs bound here until it is declared (q-xmk75m)
@@ -14,7 +14,7 @@
 
 Delivery — the ring a unit of work goes through, planned, done and verified, whatever the work is —
 is declared a mechanism with its three steps, `/plan`, `/implement` and `/verify`
-([01-0017.0020.0010](../tickets/done/01-0017.0020.0010-delivery-is-a-mechanism-its-steps-name.md),
+([01-0017.0020.0010 delivery-is-a-mechanism-its-steps-name](../tickets/done/01-0017.0020.0010-delivery-is-a-mechanism-its-steps-name.md),
 done 2026-11-16), and the practice that fills them is a mechanism of its own (01-0017.0020.0020,
 done the same day). What delivery owns beyond its steps is not yet all its own: its text — the
 ring's order and where it returns for a decision, development's ladder, the homes of load-bearing
@@ -41,7 +41,7 @@ the text's move into a rules file,
 which 01-0017.0020.0030 answers.
 
 Next: that ticket's `/plan`, Planned behind
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; nothing
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), Ready; nothing
 waits on the person before it.
 
 Evidence: [q-ggpx2r](evidence/q-ggpx2r.md)

@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-v6bnoz
 - **state** closed:decided
-- **owner** [01-0120.0010](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
+- **owner** [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)
 - **answer** [01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md) - the user's decisions 1 to 6, 2026-11-27 to 2026-11-30; passed by a judge that did not build it, 2026-11-30
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-30, the user: at a refusal the agent reads the host's own words or the reason, by the way of access and the host - decision 5; a line may name a file beside the tree through .. - decision 6; a helper's own call taken on the host's documentation - decision 4. Closed 2026-11-30 on a judge's pass; the names are kept at q-v6bnoz, and the same question at an upgrade is its decision 5

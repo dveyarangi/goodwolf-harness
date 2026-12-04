@@ -57,8 +57,9 @@ and Codex take context at session start and before every message; Cursor's hooks
 of its agent, so the agent draws the wake and the window by the rule, and the hooks only register
 the session and mark it seen. At a turn's end, where the host has a hook there — Claude Code's
 `Stop` — the store reads the finished reply and keeps the marks of its decisions. From the first line
-opening with ⚖️ on, a wait is named by the first question linked to its entry in a table's row, and
-in the decision told out under a ⚖️ heading, the rows between left out; each such open question asks the person, and
+opening with ⚖️ on, a wait is named by the first question in a table's row, and in the decision
+told out under a ⚖️ heading, the rows between left out — linked to its entry, else by its id as
+written; each such open question asks the person, and
 each of the session's branch, its position and all under it, that asks and is named there no more
 is answered, save one in another running session's work, which is that session's to put and is
 never written. A reply with no such heading changes nothing, nor takes a mark off where a row or a
@@ -69,8 +70,8 @@ A window stays in the conversation once drawn, so the next is drawn
 only when what it shows moved — another running session read for the unit it holds, never its
 position — and again at a start or after a compaction. It is kept under a host's cap on what a hook
 puts in front of the agent, past which the host shows the beginning alone.
-Either form ends with the counters — the tree's open tickets, open questions and straw dogs, each
-with what came and went since the session's previous window, matched by name — since a ticket or
+Either form ends with the counters — <straw-dog question="q-2zouxq">the tree's open tickets,</straw-dog> open questions and straw dogs, each
+with what came and went since the session's previous window, matched by name — since <straw-dog question="q-2zouxq">a ticket or</straw-dog>
 a straw dog moves while no entry does; the names are remembered outside the tree beside the
 window's own memory, which a compaction empties and they outlive.
 <straw-dog question="q-4seese">In a linked git worktree a drawn window adds a line saying the
@@ -163,7 +164,7 @@ roles, is an open question of the store.
 | the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — which runs the store's hook and hands it what the other mechanisms' hook lines print: the installer's, the harness mechanism's | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
 | the interpreter record the wrapper reads, made by the link step | `.agents/scripts/gw/harness.py` | `harness` |
 | the rows' script, for each session's row | `.agents/scripts/gw/sessions.py` | `session` |
-| the ticket maintainer, for the live tickets the counters count and the path reads | `.agents/scripts/gw/tickets.py` | `ticket` |
+| <straw-dog question="q-2zouxq">the ticket maintainer, for the live tickets the counters count and the path reads</straw-dog> | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the product document's reader, for how much of each answer is built, which the path shows | `.agents/scripts/gw/product.py` | `product` |
 | the roadmap's keeper — its rows the path prints first, once the person has ordered the work | `.agents/skills/pathfinder/SKILL.md` | `pathfinder` |
 | the mover, which the migration moves the entries with | `.agents/scripts/gw/move_doc.py` | `ticket` |
@@ -184,7 +185,8 @@ roles, is an open question of the store.
   entry to the shelf's form — `Where it stands` and `Decisions`, once each and in order, no dated
   heading in them, the line last and naming its own file — and every file of evidence to its entry,
   and reads no evidence's text.
-- **The window** — *what exists* — read by the agent before every message, from the host's hook or the rule.
+- **The window** — *what exists* — read by the agent at a start, after a compaction and before every
+  message where what it shows moved, from the host's hook or the rule.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names
   the straw dogs due, whose text `/maintain` rewrites, and every open question asking the person, which
   `/recall` puts to them as a decision until it is answered or closes *(the user, 2026-10-25 and 2026-10-26)*.

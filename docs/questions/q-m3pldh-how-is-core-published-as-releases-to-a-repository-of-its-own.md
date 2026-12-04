@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-j2ryiq
 - **state** open
-- **owner** [01-0010.0190](../tickets/01-0010.0190-core-is-published-as-a-release.md)
+- **owner** [01-0010.0190 core-is-published-as-a-release](../tickets/01-0010.0190-core-is-published-as-a-release.md)
 - **rung** development: a product slice, self-improvement: a rule
 - **opened** 2026-10-03T10:07:56Z
 - **struck** 0, last 2026-10-03T09:54Z
@@ -13,7 +13,7 @@
 A recipient installs today from this working tree. Core is to be published to a repository of its
 own, each publish a release carrying a note in two halves — for an instance, what to amend; for a
 person, which causes the release moved
-([01-0010.0190](../tickets/01-0010.0190-core-is-published-as-a-release.md), Planned, HITL).
+([01-0010.0190 core-is-published-as-a-release](../tickets/01-0010.0190-core-is-published-as-a-release.md), Planned, HITL).
 
 Agreed: the note is the product mechanism's record, composed by `/product` in its note format, and
 no releases mechanism is declared
@@ -35,6 +35,6 @@ the core repository mirrors this tree's history,
 [q-x6g4cx](q-x6g4cx-does-the-core-repository-mirror-this-trees-history-or-is-each-release-one-commit.md),
 load-bearing.
 
-Next: [01-0010.0185](../tickets/01-0010.0185-an-edge-change-writes-its-line.md), Planned with
+Next: [01-0010.0185 an-edge-change-writes-its-line](../tickets/01-0010.0185-an-edge-change-writes-its-line.md), Planned with
 its own align, comes first; this ticket's `/plan` then settles both, the history's choice put to
 the person.

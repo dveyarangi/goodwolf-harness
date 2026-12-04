@@ -40,7 +40,7 @@ what a pass reads and tells the next —
 Open here alone: whether the server ever starts `/maintain` (evidence: *As it stood before the form*).
 
 Next: a night run judged, then `/verify` and the close of
-[01-0011.0110.0100](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md).
+[01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md).
 Nothing here waits on the person; what does for the sweep stands in q-hh7trc.
 
 ## Decisions

@@ -23,7 +23,7 @@ closed over a window read the stage a project is at, never a verdict on its work
 2026-10-11; evidence: *As it stood before the form*).
 
 Nothing weighs the roots today.
-[01-0060](../tickets/01-0060-the-path-ahead-is-shown-from-what-the-project-is-for.md) is to show
+[01-0060 the-path-ahead-is-shown-from-what-the-project-is-for](../tickets/01-0060-the-path-ahead-is-shown-from-what-the-project-is-for.md) is to show
 how the three roots balance and name a thin purpose root; the weighing is among its parts not yet
 built.
 

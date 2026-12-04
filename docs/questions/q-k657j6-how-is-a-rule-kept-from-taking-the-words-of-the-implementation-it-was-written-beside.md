@@ -21,8 +21,8 @@ rule and its pointer, leaving out what a script already does for the reader.
 Open: what keeps a rule's words its own — a step when it is written, a reading by someone who did
 not write the implementation, or a check.
 
-Next: it waits under [q-c5x3mh](q-c5x3mh-does-each-rule-reach-the-occasion-it-is-for.md) for the align of [01-0018](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md), Planned behind
-[01-0016](../tickets/01-0016-each-skill-owns-its-own-responsibility.md), or for a next strike of one of its register entries; nothing waits on the person
+Next: it waits under [q-c5x3mh](q-c5x3mh-does-each-rule-reach-the-occasion-it-is-for.md) for the align of [01-0018 rules-reach-the-occasion-they-are-for](../tickets/01-0018-rules-reach-the-occasion-they-are-for.md), Planned behind
+[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md), or for a next strike of one of its register entries; nothing waits on the person
 until then.
 
 Evidence: [q-k657j6](evidence/q-k657j6.md)

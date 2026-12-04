@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-n3pc22
 - **state** open
-- **owner** [01-0010.0150.0010](../tickets/01-0010.0150.0010-the-harness-reads-a-tree-with-a-method-and-reports.md)
+- **owner** [01-0010.0150.0010 the-harness-reads-a-tree-with-a-method-and-reports](../tickets/01-0010.0150.0010-the-harness-reads-a-tree-with-a-method-and-reports.md)
 - **realizes** A54 "The study"
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** 2026-10-26: live case 5 on our own tree, docs/research/meeting-run5-self.md — 11 of 11 plain, 2 of 3 contradictions, 1 of 3 hidden, thirteen parted pairs, nine repaired; the install now writes a pre-commit line and a workflow, for the report to name
@@ -30,8 +30,8 @@ names the pre-commit line and the workflow the install now writes (the user, 202
 
 The live cases show a fresh agent's report coming back in form, and the meeting reaching the
 person's yes on live-spec, where taking the method in stops it
-([01-0010.0150.0020](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
-[01-0010.0150.0030](../tickets/01-0010.0150.0030-the-migration-as-open-work.md)); two faults
+([01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
+[01-0010.0150.0030 the-migration-as-open-work](../tickets/01-0010.0150.0030-the-migration-as-open-work.md)); two faults
 repeated — the second stop closing on a verdict, and a clone on Windows failing without
 `core.longpaths` (evidence: *As it stood before the form — 2026-11-11*). On this tree the blind run
 scored 11 of 11 plain, 2 of 3 contradictions, 1 of 3 hidden

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7f4anv
 - **state** open
-- **owner** [01-0019.0070](../tickets/01-0019.0070-every-amendment-is-tested-before-it-lands.md)
+- **owner** [01-0019.0070 every-amendment-is-tested-before-it-lands](../tickets/01-0019.0070-every-amendment-is-tested-before-it-lands.md)
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: minted as its slice of 01-0019, Planned
 - **opened** 2026-10-26T15:07:48Z
@@ -21,7 +21,7 @@ decision 1)*; what the test is — its two layers, its cases, modes, runs, verdi
 accepted whole in
 [q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md)
 *(the user, 2026-10-21)*. Built: the tracer,
-[01-0019.0020](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md), done 2026-10-26.
+[01-0019.0020 one-amendment-is-tested-end-to-end](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md), done 2026-10-26.
 
 Proposed only, by
 [01-0019.0070 every-amendment-is-tested-before-it-lands](../tickets/01-0019.0070-every-amendment-is-tested-before-it-lands.md),
@@ -34,6 +34,6 @@ decision 1 that declaration is the mechanism shape's.
 Open: the plan, with no RFC yet.
 
 Next: the ticket waits on
-[01-0019.0040](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md) and
-[01-0019.0050](../tickets/01-0019.0050-an-amendment-runs-on-the-skills-it-touches.md), both Ready
+[01-0019.0040 a-noticed-failure-leaves-a-case](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md) and
+[01-0019.0050 an-amendment-runs-on-the-skills-it-touches](../tickets/01-0019.0050-an-amendment-runs-on-the-skills-it-touches.md), both Ready
 since 2026-11-20; nothing waits on the person until its rule is shown before it lands.

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-o3ps2o
 - **state** open
-- **owner** [01-0010.0150.0020](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md)
+- **owner** [01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md)
 - **rung** development: a product slice, self-improvement: the method
 - **lean** the user, 2026-10-26: Where it stands accepted, decisions 1-8; split minted after two impact passes — under 01-0017 the entry file's slices, 01-0017.0030 done; under 01-0010.0150.0020 the install by mechanism; next 01-0018.0010, then 01-0017.0040
 - **opened** 2026-10-25T21:34:08Z
@@ -39,12 +39,12 @@ where a reply's form lands while the voice is one local rule,
 — moot since its decision 12, 2026-12-04: the distribution of decisions 5 and 7 stands.
 
 **What follows.** A session already learns the entry file moved
-([01-0018.0010](../tickets/done/01-0018.0010-a-session-learns-the-entry-file-moved.md), done). Next is
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), a section per
+([01-0018.0010 a-session-learns-the-entry-file-moved](../tickets/done/01-0018.0010-a-session-learns-the-entry-file-moved.md), done). Next is
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), a section per
 owner, Ready; then the store's, the session's and the mechanism shape's text moved into their rules
 files (01-0017.0050 to 0070) and the meta-principles declared (01-0017.0080); then the install by
 mechanism,
-[01-0010.0150.0020](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
+[01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
 xuanxue-cabinet its first case and live-spec a second check. Nothing here waits on the person;
 01-0017.0040 waits to be taken into work.
 
@@ -76,7 +76,7 @@ xuanxue-cabinet its first case and live-spec a second check. Nothing here waits 
 4. **The development method is one mechanism, its loop and its practice together**, a default an
    instance replaces whole *(the user, 2026-10-25)*; how the practice is cut from the loop is
    later work. Revises the user's 2026-09-10 *the process loop is not part of this corpus* in
-   [01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), on the evidence of two
+   [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), on the evidence of two
    recipients that deliver by a method of their own.
 5. **A reply's form (40–88) moves with its straw dogs**, each part installed by the mechanism whose
    occasion it shows *(the user, 2026-10-25)*; where it lands while no voice mechanism stands is

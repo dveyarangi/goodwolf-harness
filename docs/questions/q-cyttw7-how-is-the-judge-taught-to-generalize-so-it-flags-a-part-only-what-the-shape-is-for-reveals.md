@@ -24,6 +24,6 @@ Open: how the judge is taught — what it is given of a shape's purpose, and whe
 from the tree at all.
 
 Next: nothing until a judge is put to work on drafts — the branch judge of
-[01-0011.0100.0050](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md), Planned; nothing waits on the person until then.
+[01-0011.0100.0050 a-question-branches-before-it-is-answered](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md), Planned; nothing waits on the person until then.
 
 Evidence: [q-cyttw7](evidence/q-cyttw7.md)

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-5wbvz6
 - **state** open
-- **owner** [01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md)
+- **owner** [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md)
 - **rung** development: a feature, self-improvement: a rule
 - **lean** the user, 2026-10-25: one front page, the README, the mechanical copy of a hand-written marked source; claims marked with answers, explanations, experiments with their question; checked both ways; 2026-11-09: the page principles are the re-reader brief, decision 5; open: the marks after q-t2eady
 - **opened** 2026-10-12T23:49:52Z
@@ -34,7 +34,7 @@ Open: how an experiment's mark names its question, which waits on [q-t2eady](q-t
 and the marks' syntax, which are the plan's.
 
 Next: decisions 1 to 4 landed in their homes and
-[01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), In
+[01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), In
 progress, rewritten to the feature and planned; the marks of an experiment wait on the person
 through [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md).
 
@@ -79,6 +79,6 @@ through [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-pa
    re-read of decision 3 is made by a fresh reader holding them as its brief, so every re-read
    applies them, and they stay q-osjub2's to change. The ticket builds the mechanism and closes
    without a judgement of the page's content.
-   → [01-0040.0070](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md)
+   → [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md)
 
 Evidence: [q-kkw47n](evidence/q-kkw47n.md)

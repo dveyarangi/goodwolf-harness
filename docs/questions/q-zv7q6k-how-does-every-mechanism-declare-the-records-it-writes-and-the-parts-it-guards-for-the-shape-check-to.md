@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-5jcptm
 - **state** open
-- **owner** [01-0010.0125.0020](../tickets/01-0010.0125.0020-every-mechanism-declares-what-it-keeps.md)
+- **owner** [01-0010.0125.0020 every-mechanism-declares-what-it-keeps](../tickets/01-0010.0125.0020-every-mechanism-declares-what-it-keeps.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-26T08:44:46Z
 - **struck** 0, last 2026-10-26T08:43Z
@@ -12,7 +12,7 @@
 
 The host's guard needs to know, for every file a mechanism keeps, the skill an edit of it needs;
 the shape check today reads where records live from a list held by hand.
-[01-0010.0125.0020](../tickets/01-0010.0125.0020-every-mechanism-declares-what-it-keeps.md) has
+[01-0010.0125.0020 every-mechanism-declares-what-it-keeps](../tickets/01-0010.0125.0020-every-mechanism-declares-what-it-keeps.md) has
 every mechanism declare both at once.
 
 Agreed
@@ -25,9 +25,9 @@ user, 2026-10-25). The ticket has a record a script alone writes declared with n
 commit staging it asks for none.
 
 No mechanism's doc carries the table yet. Its form is
-[01-0010.0125.0010](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)'s,
+[01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)'s,
 and the guard is built only if the roles and the short sessions leave skills unread *(the user,
-2026-11-25)*: the parent [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
+2026-11-25)*: the parent [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
 is Blocked on the second reading of
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
 and this slice with it.

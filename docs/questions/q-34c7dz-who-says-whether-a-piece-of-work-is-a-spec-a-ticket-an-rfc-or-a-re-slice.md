@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010.0080](../tickets/01-0010.0080-impact-recommends-the-works-shape.md)
+- **owner** [01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md)
 - **rung** self-improvement: the method
 - **opened** 2026-10-03T10:07:55Z
 - **struck** 0, last 2026-10-03T09:53Z
@@ -28,11 +28,11 @@ this question's words and the ticket's criterion that a load-bearing shape is re
 spec*. The entry file now routes load-bearing work to an align on its question and mechanical work
 to tickets, a straw dog bound to
 [q-ggpx2r](q-ggpx2r-what-does-the-practice-mechanism-own.md); the rewording belongs to
-[01-0010.0080](../tickets/01-0010.0080-impact-recommends-the-works-shape.md) at its next touch.
+[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md) at its next touch.
 
 Open: the shapes `/impact` chooses among, once *spec* is gone, and how its verdict reaches
 `/ticket` and `/plan`.
 
 Next: the ticket's `/plan`, inside
-[01-0011.0100.0050](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md)'s;
+[01-0011.0100.0050 a-question-branches-before-it-is-answered](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md)'s;
 its rung, the method, stops it for the person there, and nothing waits on the person before then.

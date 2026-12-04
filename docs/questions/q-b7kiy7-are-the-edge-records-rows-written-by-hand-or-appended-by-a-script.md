@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-xk6nkk
 - **state** closed:merged
-- **owner** [01-0010.0185](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)
+- **owner** [01-0010.0185 an-edge-change-writes-its-line](../tickets/01-0010.0185-an-edge-change-writes-its-line.md)
 - **answer** q-xk6nkk
 - **rung** development: a feature, self-improvement: a script
 - **opened** 2026-10-03T11:36:21Z

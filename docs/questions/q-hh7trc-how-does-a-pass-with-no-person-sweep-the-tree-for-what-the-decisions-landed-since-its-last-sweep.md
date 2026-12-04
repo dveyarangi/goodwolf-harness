@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-3n54ky
 - **state** open
-- **owner** [01-0011.0110.0100](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md)
+- **owner** [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-17: the first night run stopped on G2 — another session's work told only when running; G2 amended on the user's word, a finding told to its session counts as swept; waits on the next night run read by a judge, then /verify and the close of 01-0011.0110.0100
 - **opened** 2026-10-25T20:00:44Z

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7ebz2f
 - **state** open
-- **owner** [01-0010.0250.0030](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md)
+- **owner** [01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-22, the agent's wording agreed to by the person, after q-7ebz2f decision 2: the questions live on a branch of their own and the scripts commit in the store's own checkout, never in the main one, so a detached head there does not stop them; before it the user, 2026-10-30: no commit for now on a detached head and the window says so
 - **opened** 2026-10-30T00:06:59Z
@@ -16,7 +16,7 @@ the same tree at every step. This question asks whether every write goes through
 by the first call that finds none.
 
 Agreed, as the slice
-[01-0010.0250.0030](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md)
+[01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md)
 carries of
 [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)'s
 shape, accepted by the user 2026-11-09, on one machine (decisions 5, 9, 11, 12):
@@ -39,6 +39,6 @@ Open: nothing of its own; the ticket's criteria are the answer, checked when it 
 architecture's *it locks nothing*, a straw dog on this question, is rewritten then.
 
 Next: waits on
-[01-0010.0250.0110](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md);
+[01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md);
 the ticket's RFC predates the re-cut and is amended at its next `/plan`. Nothing waits on the
 person before then.

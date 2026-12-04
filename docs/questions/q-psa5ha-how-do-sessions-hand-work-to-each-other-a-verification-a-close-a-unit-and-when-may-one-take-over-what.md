@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-zxnc6y
 - **state** open
-- **owner** [01-0070](../tickets/done/01-0070-sessions-hand-work-over.md)
+- **owner** [01-0070 sessions-hand-work-over](../tickets/done/01-0070-sessions-hand-work-over.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-25: sixteen decisions landed, S7 S9 S5 and two tier-1 principles; 01-0070 and its slices closed; open while its child, the live takeover, is
 - **opened** 2026-10-23T16:20:38Z
@@ -18,7 +18,7 @@ agent's standing bias, to do as much as it can itself (evidence: *The case and w
 question opened — 2026-10-23*; *Second pass — 2026-10-24, the case taken apart and the shape the
 person wants*).
 
-**Agreed, and landed.** [01-0070](../tickets/done/01-0070-sessions-hand-work-over.md) and its
+**Agreed, and landed.** [01-0070 sessions-hand-work-over](../tickets/done/01-0070-sessions-hand-work-over.md) and its
 slices are done.
 
 - Who holds a unit is one fact, kept in the session's row and never in the ticket *(the user,

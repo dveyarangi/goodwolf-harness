@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7ebz2f
 - **state** open
-- **owner** [01-0010.0250.0040](../tickets/01-0010.0250.0040-a-question-closes-against-work-not-yet-on-main.md)
+- **owner** [01-0010.0250.0040 a-question-closes-against-work-not-yet-on-main](../tickets/01-0010.0250.0040-a-question-closes-against-work-not-yet-on-main.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-30T00:07:00Z
 - **struck** 0, last 2026-10-29T22:04Z
@@ -15,7 +15,7 @@ nowhere on `main` until that branch merges, and nowhere for good if the branch i
 question asks whether such a link names the branch.
 
 Agreed, as the slice
-[01-0010.0250.0040](../tickets/01-0010.0250.0040-a-question-closes-against-work-not-yet-on-main.md)
+[01-0010.0250.0040 a-question-closes-against-work-not-yet-on-main](../tickets/01-0010.0250.0040-a-question-closes-against-work-not-yet-on-main.md)
 carries of
 [q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)'s
 shape, accepted by the user 2026-11-09 (decision 13):
@@ -30,5 +30,5 @@ Out of it: when a branch counts as abandoned, and who tells the person,
 Open: nothing of its own; the ticket's criteria are the answer, checked when it closes.
 
 Next: waits on the server's check,
-[01-0010.0250.0030](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md);
+[01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md);
 nothing waits on the person before then.

@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-7f4anv
 - **state** closed:decided
-- **owner** [01-0019.0020](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md)
+- **owner** [01-0019.0020 one-amendment-is-tested-end-to-end](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md)
 - **answer** [runner](../../.agents/scripts/gw/amendment.py), [case](../cases/discover-material/case.json), [report](../research/case-runs/discover-material/report.json) — implemented under the user-selected scope, 2026-10-26
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: minted as its slice of 01-0019, Planned

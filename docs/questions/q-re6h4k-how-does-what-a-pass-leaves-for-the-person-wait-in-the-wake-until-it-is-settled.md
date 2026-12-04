@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-3n54ky
 - **state** closed:decided
-- **owner** [01-0011.0110.0090](../tickets/done/01-0011.0110.0090-what-a-pass-leaves-waits-until-settled.md)
+- **owner** [01-0011.0110.0090 what-a-pass-leaves-waits-until-settled](../tickets/done/01-0011.0110.0090-what-a-pass-leaves-waits-until-settled.md)
 - **answer** [the questions mechanism](../../.agents/mechanisms/questions/questions.md) — a question asking the person, shown by every wake until it closes; the user, 2026-10-26
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T20:00:43Z

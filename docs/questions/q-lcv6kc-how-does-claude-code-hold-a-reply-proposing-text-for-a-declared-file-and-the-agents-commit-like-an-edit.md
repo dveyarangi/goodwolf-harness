@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-5jcptm
 - **state** open
-- **owner** [01-0010.0125.0030](../tickets/01-0010.0125.0030-a-proposed-text-and-a-commit-wait-like-an-edit.md)
+- **owner** [01-0010.0125.0030 a-proposed-text-and-a-commit-wait-like-an-edit](../tickets/01-0010.0125.0030-a-proposed-text-and-a-commit-wait-like-an-edit.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-26T08:44:47Z
 - **struck** 0, last 2026-10-26T08:43Z
@@ -11,7 +11,7 @@
 ## Where it stands
 
 An edit to a declared file is to be refused while the skill that keeps it is not loaded
-([01-0010.0125.0010](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)).
+([01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)).
 Two acts escape an edit hook: a reply proposing text for such a file — both strikes of the
 register's entry 50 were that — and a write through the shell, which reaches git at the agent's
 `git commit`. This question asks how Claude Code holds those two like an edit.
@@ -25,7 +25,7 @@ command while a staged declared file's skill is not loaded. Not parsing every sh
 
 When it is built: the guard is a reinforcement, taken up only if the roles and the short sessions
 leave skills unread *(the user, 2026-11-25)*; this slice waits with its parent
-[01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md), Blocked on the second
+[01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md), Blocked on the second
 reading of
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
 and on 0010.

@@ -26,7 +26,7 @@ Nothing is proposed beyond that, and nothing of the shape is open. It is not bui
 bound here stand in `questions.py` and `product.py`. The same seam is met by
 [q-hpwq4t](q-hpwq4t-can-the-store-run-without-the-session-mechanism-the-session-sitting-on-the-store.md),
 the store calling out to a session mechanism it does not import, and stands in for the ticket
-imports in [01-0010.0150.0020.0010](../tickets/01-0010.0150.0020.0010-a-package-ships-and-is-checked-on-its-own.md),
+imports in [01-0010.0150.0020.0010 a-package-ships-and-is-checked-on-its-own](../tickets/01-0010.0150.0020.0010-a-package-ships-and-is-checked-on-its-own.md),
 a package shipping on its own.
 
 Next: building it, when the store, session and maintain package is cut or before it on its own; no

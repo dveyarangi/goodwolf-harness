@@ -3,8 +3,8 @@
 - **record of** what happened
 - **part of** q-b2jdqv
 - **state** closed:decided
-- **owner** [01-0040.0015](../tickets/done/01-0040.0015-this-trees-store-takes-the-three-seeded-roots.md)
-- **answer** [the spec](../spec/01-0040-a-projects-account-stays-in-agreement-with-its-work.md), the store moved by [01-0040.0015](../tickets/done/01-0040.0015-this-trees-store-takes-the-three-seeded-roots.md) — the user, 2026-10-13
+- **owner** [01-0040.0015 this-trees-store-takes-the-three-seeded-roots](../tickets/done/01-0040.0015-this-trees-store-takes-the-three-seeded-roots.md)
+- **answer** [the spec](../spec/01-0040-a-projects-account-stays-in-agreement-with-its-work.md), the store moved by [01-0040.0015 this-trees-store-takes-the-three-seeded-roots](../tickets/done/01-0040.0015-this-trees-store-takes-the-three-seeded-roots.md) — the user, 2026-10-13
 - **opened** 2026-10-13T14:10:51Z
 - **struck** 0, last 2026-10-13T14:09Z
 

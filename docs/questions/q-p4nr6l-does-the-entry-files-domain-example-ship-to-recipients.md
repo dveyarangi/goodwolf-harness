@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-qmq6ty
 - **state** closed:merged
-- **owner** [01-0017.0020](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
+- **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **answer** q-hrfk7l
 - **rung** self-improvement: a wording
 - **opened** 2026-10-03T11:36:21Z

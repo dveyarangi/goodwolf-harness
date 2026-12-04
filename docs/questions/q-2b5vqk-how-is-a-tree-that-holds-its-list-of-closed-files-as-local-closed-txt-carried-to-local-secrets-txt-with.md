@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-v6bnoz
 - **state** closed:decided
-- **owner** [01-0120.0050](../tickets/done/01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md)
+- **owner** [01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](../tickets/done/01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md)
 - **answer** [01-0120.0050 the-list-of-closed-files-is-named-local-secrets-txt](../tickets/done/01-0120.0050-the-list-of-closed-files-is-named-local-secrets-txt.md) - the user's decisions of 2026-12-02; passed by a judge that did not build it, 2026-12-02
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-12-02T11:13:01Z

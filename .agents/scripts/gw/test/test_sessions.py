@@ -1597,9 +1597,9 @@ class TakingOver(Rendered):
 
 
 class TheMarksAtATurnsEnd(Hooked):
-    """At a turn's end the store's hook reads the finished reply: a question linked under its ⚖️
+    """At a turn's end the store's hook reads the finished reply: a question named under its ⚖️
     table is marked as asking the person, and one of the session's branch that carries a mark and
-    is no longer linked there is answered, its mark taken off (q-2cbkvs decisions 3 to 5). It
+    is no longer named there is answered, its mark taken off (q-2cbkvs what-must-a-decision-put-to-the-person-carry decisions 3 to 6). It
     returns nothing to the agent and guards no form."""
 
     TABLE = "| ⚖️ Decisions |\n|---|\n"
@@ -1720,6 +1720,20 @@ class TheMarksAtATurnsEnd(Hooked):
 
         self.assertFalse(self.asks("q-0007"))
 
+    def test_a_row_names_its_wait_by_its_id_unlinked(self) -> None:
+        self.store("ask", "q-0004")
+
+        self.ended(f"{self.TABLE}| q-0007 who-moves-a-subtree: take it up. |\n\n### ⚖️ Next\n\nOf q-0004, the options.\n")
+
+        self.assertTrue(self.asks("q-0007"))
+        self.assertTrue(self.asks("q-0004"))
+
+    def test_a_link_comes_before_an_unlinked_id_in_its_row(self) -> None:
+        self.ended(f"{self.TABLE}| Raised in q-0003, take up {self.link('q-0007')}. |\n")
+
+        self.assertTrue(self.asks("q-0007"))
+        self.assertFalse(self.asks("q-0003"))
+
     def test_a_heading_inside_a_fenced_block_is_none(self) -> None:
         self.store("ask", "q-0004")
 
@@ -1801,11 +1815,6 @@ class TheMarksAtATurnsEnd(Hooked):
 
         self.assertEqual(0, status)
         self.assertEqual(questions.MARK_ATTEMPTS, declared.call_count)
-        self.assertFalse(self.asks("q-0007"))
-
-    def test_a_bare_id_is_no_link(self) -> None:
-        self.ended(f"{self.TABLE}| q-0007, unlinked. |\n")
-
         self.assertFalse(self.asks("q-0007"))
 
     def test_without_the_reply_in_the_payload_the_transcript_is_read(self) -> None:

@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-l36vii
 - **state** open
-- **owner** [01-0016.0030](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md)
+- **owner** [01-0016.0030 the-voice-speaks-every-skill-that-speaks](../tickets/01-0016.0030-the-voice-speaks-every-skill-that-speaks.md)
 - **rung** self-improvement: the method
 - **lean** the user, 2026-10-25: the voice is L9 of the local file, its name and the language of the message, installed in the entry file and under every skill's What the person hears (01-0016.0030, v113); the bench recognised Lem in none of ten replies; whether Lem stays, the person decides by talking with the voice
 - **opened** 2026-10-24T10:09:08Z

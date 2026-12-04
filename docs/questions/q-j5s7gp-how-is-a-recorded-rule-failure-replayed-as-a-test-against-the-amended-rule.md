@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7f4anv
 - **state** open
-- **owner** [01-0019.0040](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md)
+- **owner** [01-0019.0040 a-noticed-failure-leaves-a-case](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md)
 - **realizes** A37 "Failures replayed as tests"
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: minted as its slice of 01-0019, Planned

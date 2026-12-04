@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010.0100](../tickets/01-0010.0100-the-remaining-named-corpus-arrives.md)
+- **owner** [01-0010.0100 the-remaining-named-corpus-arrives](../tickets/01-0010.0100-the-remaining-named-corpus-arrives.md)
 - **realizes** A40 "A free reading of the record"
 - **rung** development: a feature, self-improvement: a rule
 - **lean** /skill-up gained a third use case 2026-10-07, agent instructions written in a reply, from issue 3; the rest of what the five owe is unexamined
@@ -14,7 +14,7 @@
 
 Five skills — `/advise`, `/celebrate`, `/commit`, `/skill-up` and `/edge` — were installed directly,
 ahead of their ticket's align, the first four 2026-09-07 and `/edge` 2026-09-09, without the
-adaptations [01-0010.0100](../tickets/01-0010.0100-the-remaining-named-corpus-arrives.md) exists to
+adaptations [01-0010.0100 the-remaining-named-corpus-arrives](../tickets/01-0010.0100-the-remaining-named-corpus-arrives.md) exists to
 apply. The question asks whether each is in use and carries the core changes it owes.
 
 Agreed so far, each *(the user, 2026-09-07)*: a commit's prefix is the loop step that produced the

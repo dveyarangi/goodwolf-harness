@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-5jcptm
 - **state** open
-- **owner** [01-0010.0125.0040](../tickets/01-0010.0125.0040-codex-and-cursor-hold-the-guard-as-far-as-they-reach.md)
+- **owner** [01-0010.0125.0040 codex-and-cursor-hold-the-guard-as-far-as-they-reach](../tickets/01-0010.0125.0040-codex-and-cursor-hold-the-guard-as-far-as-they-reach.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-26T08:44:48Z
 - **struck** 0, last 2026-10-26T08:43Z
@@ -26,8 +26,8 @@ hosts edge carries each host's **Edit refusal**, **Skill load** and **Skill life
 by someone who did not build them.
 
 Next: the build is
-[01-0010.0125.0040](../tickets/01-0010.0125.0040-codex-and-cursor-hold-the-guard-as-far-as-they-reach.md),
+[01-0010.0125.0040 codex-and-cursor-hold-the-guard-as-far-as-they-reach](../tickets/01-0010.0125.0040-codex-and-cursor-hold-the-guard-as-far-as-they-reach.md),
 Planned behind 01-0010.0125.0030, the three acts in one host; the parent guard,
-[01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md), is Blocked on its
+[01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md), is Blocked on its
 trigger, a second reading showing sessions still acting without their skill. Nothing waits on the
 person.

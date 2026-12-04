@@ -3,8 +3,8 @@
 - **record of** what happened
 - **part of** q-huss2x
 - **state** closed:decided
-- **owner** [01-0060.0020](../tickets/done/01-0060.0020-the-written-queue-gives-way-to-the-path.md)
-- **answer** [01-0060.0020](../tickets/done/01-0060.0020-the-written-queue-gives-way-to-the-path.md) — no strikes and no written queue: the path stands its work by the product roadmap, made under q-ojs4jd; the user, 2026-10-25
+- **owner** [01-0060.0020 the-written-queue-gives-way-to-the-path](../tickets/done/01-0060.0020-the-written-queue-gives-way-to-the-path.md)
+- **answer** [01-0060.0020 the-written-queue-gives-way-to-the-path](../tickets/done/01-0060.0020-the-written-queue-gives-way-to-the-path.md) — no strikes and no written queue: the path stands its work by the product roadmap, made under q-ojs4jd; the user, 2026-10-25
 - **rung** self-improvement: the method, development: a product slice
 - **lean** the user, 2026-10-25: the path stands its work by the product roadmap (q-ojs4jd), made here; until it exists, unordered with the open work shown and one recommended
 - **opened** 2026-10-25T00:10:20Z

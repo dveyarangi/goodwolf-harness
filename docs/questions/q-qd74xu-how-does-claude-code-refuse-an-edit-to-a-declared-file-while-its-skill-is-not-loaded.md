@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-5jcptm
 - **state** open
-- **owner** [01-0010.0125.0010](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)
+- **owner** [01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-26T08:44:45Z
 - **struck** 0, last 2026-10-26T08:43Z

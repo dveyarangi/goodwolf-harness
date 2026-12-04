@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-g6624x
 - **state** open
-- **owner** [01-0017.0080](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md)
+- **owner** [01-0017.0080 the-meta-principles-are-a-mechanism](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:59Z
 - **struck** 0, last 2026-10-25T22:48Z

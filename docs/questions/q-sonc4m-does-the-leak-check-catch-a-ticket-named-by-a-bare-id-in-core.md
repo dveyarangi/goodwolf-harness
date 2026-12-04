@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-veooj7
 - **state** open
-- **owner** [01-0010](../tickets/01-0010-a-shared-harness-improves-without-losing-project-conventions.md)
+- **owner** [01-0010 a-shared-harness-improves-without-losing-project-conventions](../tickets/01-0010-a-shared-harness-improves-without-losing-project-conventions.md)
 - **rung** development: a feature, self-improvement: a rule
 - **lean** 2026-10-19: a test holds it as an expected failure — the check reads paths, not ticket ids; L10 says it meanwhile
 - **opened** 2026-10-03T11:36:20Z
@@ -28,7 +28,7 @@ carry one, and the only ids left are the specimens of the ticket and question fo
 Open: whether the check learns to read a bare id, and how it then tells a format's specimen from a
 ticket named.
 
-Next: the check's change, inside [01-0010](../tickets/01-0010-a-shared-harness-improves-without-losing-project-conventions.md), sits at a feature and at a rule, both at their dials —
+Next: the check's change, inside [01-0010 a-shared-harness-improves-without-losing-project-conventions](../tickets/01-0010-a-shared-harness-improves-without-losing-project-conventions.md), sits at a feature and at a rule, both at their dials —
 the agent settles it and shows the person before it lands; nothing waits on the person until then.
 
 Evidence: [q-sonc4m](evidence/q-sonc4m.md)

@@ -1704,6 +1704,15 @@ class TheCalls(Declared):
 
         self.assertEqual("[record](../record.md)", self.part("q-0007-who-moves-a-subtree", "owner"))
 
+    def test_a_ticket_owner_is_labelled_by_its_id_and_its_slug(self) -> None:
+        self.write("docs/tickets/01-0090.0030-the-outcome-it-names.md", "# a ticket\n")
+        self.called("assign", "q-0007", "docs/tickets/01-0090.0030-the-outcome-it-names.md")
+
+        self.assertEqual(
+            "[01-0090.0030 the-outcome-it-names](../tickets/01-0090.0030-the-outcome-it-names.md)",
+            self.part("q-0007-who-moves-a-subtree", "owner"),
+        )
+
     def test_a_call_without_its_session_is_refused_with_its_usage(self) -> None:
         self.assertRefused("--session", "at", "q-0010", session=None)
 
@@ -2139,7 +2148,7 @@ class ClosingInPlace(Declared):
 
 class Strikes(Declared):
     """A held question reached again twelve hours or more after its last stamp is struck; any
-    other reach writes nothing to it (parent decisions 53 and 54)."""
+    other reach writes nothing to it (decisions 53 and 54, a strike is a delayed reach and the rank shows where a session starts)."""
 
     def at(self, identity: str, hours: float = 0, session: str = "s-alpha") -> None:
         status, said = self.call("at", identity, session=session, now=NOW + timedelta(hours=hours))

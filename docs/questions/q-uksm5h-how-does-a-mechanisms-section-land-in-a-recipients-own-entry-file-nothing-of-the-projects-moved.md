@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-nlec4j
 - **state** open
-- **owner** [01-0010.0150.0020.0020](../tickets/01-0010.0150.0020.0020-a-mechanisms-section-lands-in-a-recipients-entry-file.md)
+- **owner** [01-0010.0150.0020.0020 a-mechanisms-section-lands-in-a-recipients-entry-file](../tickets/01-0010.0150.0020.0020-a-mechanisms-section-lands-in-a-recipients-entry-file.md)
 - **rung** development: a product slice, self-improvement: the method
 - **opened** 2026-10-25T22:52:52Z
 - **struck** 0, last 2026-10-25T22:48Z
@@ -33,5 +33,5 @@ project's stays, and that a removal leaves the file as it was.
 Open, the plan's: where a section is anchored in a file the harness did not write.
 
 Next: the ticket waits on
-[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the sections in
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), the sections in
 core's own entry file, Ready; nothing waits on the person here.
