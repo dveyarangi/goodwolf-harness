@@ -6,4 +6,4 @@ The order the person gives the product's answers and pains; its form is the path
 
 | order | what | the person's words | date |
 |---|---|---|---|
-| 1 | pain 2 | "сейчас проблема для меня это перерасход токенов )"; "расход первым" | 2026-11-25 |
+| 1 | pain 2 The agent is suboptimal | "сейчас проблема для меня это перерасход токенов )"; "расход первым" | 2026-11-25 |

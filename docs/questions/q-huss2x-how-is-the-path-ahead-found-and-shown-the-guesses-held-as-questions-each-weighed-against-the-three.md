@@ -24,13 +24,14 @@ Before any weighing stand the cap, eight questions in work (decision 4), and the
 boundaries (decision 6); every open question carries its rung (decisions 1, 2, 5). A hazard is a question that
 asks the person and stands before the candidates (decision 8). The question store's script prints the path at
 every wake, the roadmap's rows first. An open question nobody has reached stays open, and seeing it is the
-path's (the user, 2026-11-25, on [q-242vqe](q-242vqe-how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen.md)).
+path's (the user, 2026-11-25, on [q-242vqe how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen](q-242vqe-how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen.md)).
 
 **Proposed, not agreed.** The path prints under each roadmap row its open questions by name, free or waiting
 and on what, and the rest counted under their answer, in place of the ready work in id order and the most
 struck; a ticket with no status is counted apart, never as not ready. Tried on the one row: the path prints 4
-of the 93 open questions that lead to pain 2, and 3 of the 15 that lead to it through cause C8 (evidence: *The
-open questions read under the roadmap's row*). Proposed with it: the row read as pain 2 with C8.
+of the 93 open questions that lead to pain 2, the agent is suboptimal, and 3 of the 15 that lead to it through cause C8, the process
+weighing the same for small and large work (evidence: *The
+open questions read under the roadmap's row*). Proposed with it: the row read as that pain with that cause.
 
 **Open.** The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
