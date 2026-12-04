@@ -20,16 +20,28 @@ read more than the person's own turns did — on the last day, 97 million cached
 session's context, not the message: the keeper's own stood at 917 thousand tokens, so one line
 sent to it cost a read of nine tenths of a million.
 
-Agreed: nothing.
+Agreed: nothing yet. The person would mend all three proposals *(the user, 2026-12-04: «я бы
+чинил все три»)*, and corrected two of them: a role's session is cleared, not concluded, and
+nothing tells a woken session where to read what was not sent to it — «мы оставляем письма
+опять?».
 
-Proposed by the keeper: a session whose context has grown is concluded and begun afresh before it
-is woken further; what one session owes another to know and need not act on is read by that
-session from the record at its own next turn, not sent; a word sent to every zone is sent once,
-with no report asked back.
+Proposed by the keeper, corrected:
 
-Open: which of these is a rule and whose — writing between sessions is the session mechanism's;
-how a session's context size is seen by whoever is about to write to it.
+- A role's session clears itself before it goes quiet over a bound, so whoever writes to it later
+  wakes a short context. The clearing is the host's call, tried once in
+  [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s
+  first trial; the bound is that question's decision 10, about 120 thousand tokens, agreed and not
+  built. The writer then need not see the receiver's size.
+- What another session need not act on is not sent: withdrawn as proposed. The window shows a
+  woken session no commit or decision landed in its area since its last turn, and the letters that
+  would carry it are what q-mvd4pi proposes to drop. What S10 holds stays held and goes with the
+  next message; to a cleared session that message costs little.
+- A word to every zone, no report asked back: S10 and the messages shelf already forbid the
+  acknowledgement. Where a report was asked back, a rule failed to fire.
 
-Next: the person's word; then the session mechanism's keeper for what becomes a rule.
+Open: whether the self-clearing is this question's rule or q-mvd4pi's decision 10 built; which
+messages of the three days asked a report back.
+
+Next: the person's word on the corrected three.
 
 Evidence: [q-nqfpz2](evidence/q-nqfpz2.md)
