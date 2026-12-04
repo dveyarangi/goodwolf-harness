@@ -134,9 +134,17 @@ person's turns and the agent's steps by day; it counted tokens only to 2026-01. 
 repositories were worked there before the harness reached them and here after:
 `static_frontend_farmer` December 2025 to April 2026, `wrf_coordinator` February to July,
 `forecast_collector` June to September, meteoscape June to August, `admin` October and November —
-the harness reaching frost_map 2026-09-09, meteoscape 2026-10-14, DriftSense's `agents`
-2026-11-24.
+the harness reaching DriftSense's `agents` 2026-09-27, frost_map 2026-09-09, meteoscape 2026-10-14;
+Claude Code's transcripts of DriftSense's `agents` begin 2026-11-24, and its `admin` was worked in
+Cursor in October and November with the harness already installed beside it.
 
-Open: how the two are compared; whether Cursor's turns join the cards; what a rework is.
+Agreed *(the person, 2026-12-04, «All as recommended»)*: with and without the harness are compared
+on the person's turn — a message of theirs in Cursor or Codex, a turn they woke here — by the
+commits, the changed lines and the reworks a turn of theirs yields in the same repositories before
+the harness reached them and after; tokens only beside it, for `static_frontend_farmer`, the one
+place both sides counted them. The comparison stands under the cards, and Cursor's turns and steps
+join each tree's card as a chart of their own, never turned into units. A rework is a line a commit
+removed or replaced that a commit had written in the thirty days before, outside a straw dog and a
+TODO line, outside question bodies and session rows, in no commit of the store's own writes.
 
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)

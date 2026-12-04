@@ -47,3 +47,31 @@ record's repair meets none.
 
 Not measured: the units spent on ticketed work alone, apart from the method's — which would need
 each session's turns tied to the ticket or question it was on.
+
+## With the harness and without it, per turn of the person's, 2026-12-04
+
+Read by the keeper from Cursor's chat store, Codex's sessions, Claude Code's transcripts and git,
+with [daily.py](../../research/measures-2026-12-04/daily.py) and
+[turns.py](../../research/measures-2026-12-04/turns.py). A turn of the person's is a message of
+theirs in Cursor, a task Codex started, or a turn they woke in Claude Code. Replaying each
+repository's history line by line gave back HEAD exactly in 180 files sampled across three
+repositories.
+
+| tree | period | person's turns | of them Cursor | commits a turn | changed lines a turn | of them code | reworks a turn | rework share |
+|---|---|---|---|---|---|---|---|---|
+| DriftSense's `agents` with `admin`, `static_frontend_farmer`, `wrf_coordinator` | without, 2025-12-01 – 2026-09-26 | 6,614 | 6,614 | 0.07 | 19 | 17 | 0.9 | 5 % |
+| the same | with, 2026-09-27 – 2026-12-04 | 1,767 | 619 | 0.49 | 53 | 34 | 2.4 | 5 % |
+| frost_map with `forecast_collector` | without, to 2026-09-08 | 1,347 | 1,311 | 0.12 | 51 | 30 | 3.7 | 7 % |
+| the same | with, 2026-09-09 – 2026-12-04 | 2,495 | 51 | 0.10 | 39 | 24 | 3.8 | 10 % |
+| meteoscape | with, from 2026-10-14 | 19 | 0 | — | — | — | — | — |
+
+Tokens on both sides only for DriftSense: Cursor's counts to 2026-01 come to about 32 thousand a
+turn, as Cursor counted them; Claude Code's units after come to 549 thousand a turn. The two hosts
+count differently — Cursor's input is not split into cache reads and writes — and are not set side
+by side as a ratio.
+
+Read: in DriftSense a turn of the person's yields twice the code it did without the harness, and as
+much rework in share; in frost_map a turn yields a fifth less code and its rework share rose from
+7 % to 10 %. A harness commits each step, so commits a turn are no measure across the two. The
+periods differ in the project's stage, the host and the model, which the table does not separate.
+meteoscape after the harness holds nineteen turns, too few to read.

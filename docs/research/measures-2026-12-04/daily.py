@@ -292,6 +292,33 @@ def churn(repos: list[str], words: str, since: str) -> dict[str, dict[str, int]]
     return {day: dict(bands) for day, bands in days.items()}
 
 
+EARLIEST = "2025-12-01"
+# The day the harness reached a tree that was worked before it, in Cursor, Codex or Claude Code.
+HARNESS_SINCE = {"DriftSense agents": "2026-09-27", "frost_map": "2026-09-09", "meteoscape": "2026-10-14"}
+
+
+def _compare(name: str, tree: dict, cut: str, until: str) -> list[dict]:
+    """A tree's work before the harness reached it and after, per turn of the person's."""
+    rows = []
+    for period, first, last in (("before", EARLIEST, (dt.date.fromisoformat(cut) - dt.timedelta(days=1)).isoformat()),
+                                ("after", cut, until)):
+        inside = lambda days: [v for d, v in days.items() if first <= d <= last]
+        turns_by = collections.Counter()
+        for counts in inside(tree["turns"]):
+            turns_by.update(counts)
+        person = turns_by["claude"] + turns_by["codex"] + turns_by["cursor"]
+        commits_n = sum(sum(c.values()) for c in inside(tree["commits"]))
+        changed = sum(sum(c.values()) for c in inside(tree["churn"]))
+        reworked = sum(inside(tree["rework"]))
+        units = sum(sum(c.values()) for c in inside(tree["tokens"]))
+        rows.append({"tree": name, "period": period, "from": first, "to": last, "turns": person,
+                     "claude": turns_by["claude"], "codex": turns_by["codex"], "cursor": turns_by["cursor"],
+                     "cursor steps": turns_by["cursor steps"], "cursor tokens in": turns_by["cursor tokens in"],
+                     "cursor tokens out": turns_by["cursor tokens out"], "commits": commits_n,
+                     "changed": changed, "reworked": reworked, "units": units})
+    return rows
+
+
 def main(argv: list[str]) -> int:
     if not argv:
         print(__doc__.splitlines()[0], file=sys.stderr)
@@ -299,23 +326,34 @@ def main(argv: list[str]) -> int:
     out = Path(argv[0])
     since = argv[argv.index("--since") + 1] if "--since" in argv else "2026-09-05"
     out.mkdir(parents=True, exist_ok=True)
-    data = {"since": since, "until": dt.date.today().isoformat(), "wakes": WAKES, "trees": {}}
+    data = {"since": since, "until": dt.date.today().isoformat(), "wakes": WAKES, "trees": {}, "compare": []}
+    import turns  # the person's turns and the reworks; it reads this module, so it is loaded here
     print("reading Codex", file=sys.stderr)
-    by_folder = codex(since)
+    by_folder = codex(EARLIEST)
+    codex_turns = turns.codex_turns(EARLIEST)
+    print("reading Cursor", file=sys.stderr)
+    cursor_turns = turns.cursor_turns(EARLIEST)
     for name, (folders, repos, words) in TREES.items():
         print(f"reading {name}", file=sys.stderr)
-        spent = tokens(folders, since)
+        spent = tokens(folders, EARLIEST)
         for folder, days in by_folder.items():
             if any(folder == r.lower() or folder.startswith(r.lower() + "\\") for r in repos):
                 for day, units in days.items():
                     spent.setdefault(day, {})["codex"] = spent.get(day, {}).get("codex", 0) + units
-        data["trees"][name] = {
+        reworked: collections.Counter = collections.Counter()
+        for repo in repos:
+            reworked.update(turns.rework(repo, words, EARLIEST))
+        tree = data["trees"][name] = {
             "words": words,
             "tokens": spent,
-            "commits": commits(repos, words, since),
-            "records": records(repos, since),
-            "churn": churn(repos, words, since),
+            "commits": commits(repos, words, EARLIEST),
+            "records": records(repos, EARLIEST),
+            "churn": churn(repos, words, EARLIEST),
+            "rework": dict(reworked),
+            "turns": turns.host_turns(name, EARLIEST, codex_turns, cursor_turns),
         }
+        if name in HARNESS_SINCE:
+            data["compare"] += _compare(name, tree, HARNESS_SINCE[name], data["until"])
     (out / "daily.json").write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
     print(out / "daily.json")
     return 0
