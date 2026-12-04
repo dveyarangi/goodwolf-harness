@@ -5,7 +5,6 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is pain 2, cost, the user, 2026-11-25: "расход первым"; what follows it, open
-- **asks** the person, 2026-12-04
 - **opened** 2026-10-25T19:34:35Z
 - **struck** 4, last 2026-12-04T00:51Z
 
@@ -15,10 +14,10 @@ The work needs an order the person gives, so that the path stands its candidates
 each session recommending from nothing.
 
 Agreed: the roadmap is a record of its own, [docs/roadmap.md](../roadmap.md), kept by the Путь
-session — the person's order of the product's answers, of the holes behind the front page's
-promises, and of pains no one answer relieves, each row in their words and dated (the user,
-2026-11-21 and 2026-11-25). Its first row is pain 2, cost: "расход первым" (the user, 2026-11-25;
-evidence: *The problem now is cost — 2026-11-25*). A candidate is weighed by the product as the
+session — milestones in the person's order, each an outcome they can observe, its measure with a baseline,
+the product answers or the pain it serves, and who decided it; a milestone leaves when its measure shows it
+reached (the user, 2026-11-21 and 2026-12-04, decisions 1 and 3). The first: at least 20% fewer tokens a turn on
+the harness's own text, serving pain 2 through cause C8 (decision 4). A candidate is weighed by the product as the
 bearing: a stopgap where the harness already moves toward a fuller answer only well justified and
 wrapped as a straw dog; otherwise work that is a bottleneck, moves many at once, readies the next
 stage, or closes something of the product on its own (the user, 2026-11-22).
@@ -30,11 +29,12 @@ work ([q-p2tgdv](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-m
 after; and seven directions grouping the open work, the agent's grouping (evidence: *The open work
 by direction, 2026-11-24*).
 
-Open: what follows the first row, and what removes a row. The person's wish to see the work better
+Open: what follows the first milestone. The person's wish to see the work better
 is carried by
 [q-p7qw6i](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
 
-Next: the rows after the first are put to the person when the open questions under the first thin out, or when they ask; nothing waits on them now.
+Next: the work under the first milestone, the window first; its measure taken again when that work lands.
+Nothing waits on the person.
 
 ## Decisions
 
@@ -49,5 +49,13 @@ Next: the rows after the first are put to the person when the open questions und
 2. **A row may name a pain, where no one answer relieves it** *(the user, 2026-11-25: "дорожная карта
    конечно может называть боль")* — decision 1's *answers and holes* with a third thing beside them
    → [the roadmap](../roadmap.md).
+3. A roadmap row is a milestone: an outcome the person can observe, what measures it with its baseline,
+   the product answers or the pain it serves, and who decided it; it leaves the roadmap when its measure
+   shows it reached, or on the person's word — the agent's proposal, the user, 2026-12-04: "да, вехами",
+   after "то что у нас сейчас это не роад мап. если каждая строка в нем это боль, то у нас будут три строки
+   повторяющие документ продукта". → [the pathfinder skill](../../.agents/skills/pathfinder/SKILL.md). Not:
+   a row that names a pain alone — the product document's pains reordered, no road.
+4. The first milestone: at least 20% fewer tokens a turn on the harness's own text, measured again after —
+   the user, 2026-12-04: "цель хотябы на 20% меньше, потом перемер". → [the roadmap](../roadmap.md).
 
 Evidence: [q-ojs4jd](evidence/q-ojs4jd.md)

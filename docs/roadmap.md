@@ -2,8 +2,8 @@
 
 - **record of** what it intends to become
 
-The order the person gives the product's answers and pains; its form is the pathfinder skill's.
+The milestones in the order the person gives them; the form is the pathfinder skill's.
 
-| order | what | decided |
-|---|---|---|
-| 1 | pain 2 The agent is costly or slow, through C8 The process weighs the same for small and large work | the user, 2026-11-25, 2026-12-04 → [q-huss2x how-is-the-path-ahead-found-and-shown, decision 10](questions/q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md#decisions) |
+| order | milestone | measured by | serves | decided |
+|---|---|---|---|---|
+| 1 | A session spends at least 20% fewer tokens on the harness's own text per turn | the entry file, the window and the skill descriptions a session reads each turn, in characters, counted from the host's transcripts; baseline 2026-12-04 about 37,900 (entry file 27,344, window 4,360 a message on average, skill descriptions about 6,200); then measured again | pain 2 The agent is costly or slow, through C8 The process weighs the same for small and large work | the user, 2026-11-25, 2026-12-04 → [q-ojs4jd what-is-the-harnesss-product-roadmap, decision 3](questions/q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md#decisions) |

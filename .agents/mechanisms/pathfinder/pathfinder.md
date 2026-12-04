@@ -8,9 +8,9 @@
 ## How it works
 
 What comes next is derived, never written as a list of work. The candidates are the question
-store's reading of the path; their order is the **roadmap**'s — the order the person gives the
-product document's answers and pains, each row saying who decided it and when. A piece of work takes the place of
-the answer or the pain it serves. A proxy such as how much stays unfinished orders nothing *(the user,
+store's reading of the path; their order is the **roadmap**'s — milestones in the person's order, each
+an outcome they can observe, its measure, and the product answers or the pain it serves. A piece of work
+takes the place of the milestone whose answers it serves. A proxy such as how much stays unfinished orders nothing *(the user,
 2026-10-25)*.
 
 The mechanism weighs questions, never the method's records: a unit of work is whatever the
@@ -46,6 +46,7 @@ person first orders the work; a tree with none has no order yet.
 | the work drawn as a board, its rules | the user asked for the drawing and took it for now, 2026-11-25; the text the agent's, accepted |
 | a roadmap row narrows a pain by the cause the person meant | the user, 2026-12-04; the text the agent's |
 | a roadmap row says who decided it and links the decision, no quotes | the agent's proposal, agreed by the user, 2026-12-04 |
+| a roadmap row is a milestone with its measure, leaving when reached | the agent's proposal, agreed by the user, 2026-12-04 |
 | the path at a wake shows under each roadmap row its open questions, free and waiting; to be built in the question store's script | the agent's proposal, agreed by the user, 2026-12-04 |
 
 ## Moments
