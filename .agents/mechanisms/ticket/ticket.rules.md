@@ -9,7 +9,6 @@ install it with overwrite; the block in a target is never the place.
 | `.agents/skills/plan/SKILL.md` | `## Installed from other mechanisms` |
 | `.agents/skills/align/SKILL.md` | `### Land resolutions as they are made` |
 | `AGENTS.md` | `## General rules` |
-| `.agents/skills/recall/SKILL.md` | `## Installed from other mechanisms` |
 | `.agents/skills/ticket/SKILL.md` | `### 1. Locate the parent` |
 
 ## P1 — finished is every box checked
@@ -55,7 +54,6 @@ diagnostic is a finding; repair it at the rung of what it mends.
 
 ## P12 — the live tickets are read from the list
 
-- **target** `.agents/skills/recall/SKILL.md`
 - **target** `.agents/skills/ticket/SKILL.md`
 - **authority** the user, 2026-10-10; before minting alone, 2026-10-25, q-huss2x (how the path ahead is found and shown)
   decision 7 (the path is not read from a written queue)

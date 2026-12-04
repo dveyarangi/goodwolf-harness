@@ -17,10 +17,10 @@ what finishes it and what removes it; the mover closes a finished ticket with it
 **Paired close is a behavior of this mechanism and `/maintain` is its actor.** The duty that a
 finished ticket moves is written once, in this mechanism's rules file, and reaches `/maintain` as
 an installed block; `/maintain` is not a part of this mechanism, it is the target the duty is
-installed into. Four other skills act on a ticket rule in their own work and receive it the same
+installed into. Three other skills act on a ticket rule in their own work and receive it the same
 way: `/plan` names an RFC by its ticket, `/align` rewrites the ticket in place to what its landed
-decisions make true, and `/recall` and `/ticket` read the live tickets from the list before a
-ticket is minted.
+decisions make true, and `/ticket` reads the live tickets from the list before a ticket is
+minted.
 
 **A ticket holds what is actual for the work** *(the user, 2026-09-08; 2026-10-11)*. It is minted
 from the body of the question it answers once the work's form is seen and its `Where it stands` accepted, and keeps the work and its
@@ -128,7 +128,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
   it could not rewrite, and a source edited after the move was derived, which stops the close as
   interference.
 - **The rules file** — *what must always hold* — read by the installer alone, and by whoever amends a rule of this mechanism
-  that another skill reads. Its blocks sit in `/maintain`, `/plan`, `/align`, `/recall`, `/ticket`
+  that another skill reads. Its blocks sit in `/maintain`, `/plan`, `/align`, `/ticket`
   and the entry file's general rules.
 
 Nothing else. The register of tickets is the folder, which the list renders; nothing commits an
