@@ -8,53 +8,40 @@ description: >-
 
 Mechanism: delivery
 
-- Explore documentation in depth, follow links in it to find all decisions
-  relevant to current task. Find out which documented boundaries are involved,
-  and whether implementation challenges them.
+- Read the governing documentation in depth — architecture.md, ADRs and the
+  question store — following its links to every decision relevant to the task.
+  Name the documented boundaries, contracts and ownership involved, and whether
+  the implementation challenges them.
 
 - Before the plan removes a check, a test or a rule that names the decision it
   keeps, read that decision: the plan says what the decision was for and what
   serves that after the removal, or the removal goes to `/align`.
 
-- If the ticket at hand is too coarse to yield a single unambiguous RFC, stop
-  planning and decompose it into sub-tickets via
-  [/ticket](../ticket/SKILL.md) first; then plan the first child.
-
-- An RFC implements a ticket — no ticketless RFCs. If the task at hand has no
-  ticket, create it first per `/ticket`; its behavior-altitude rule governs
-  the criteria (shape stays in the RFC).
-
-- When incepting, ask yourself - what is the cheapest real example that could
-  prove this design assumption wrong?
+- An RFC implements a ticket. If the task at hand has no ticket, mint it
+  through [/ticket](../ticket/SKILL.md) first. If the ticket is too coarse to
+  yield a single unambiguous RFC, stop planning and decompose it through
+  `/ticket`; then plan the first child.
 
 - Run [/impact](../impact/SKILL.md) on the planned change. Record its output on
   the RFC.
 
-- Establish implementation scope, pinpoint and mention affected boundaries,
-  contracts, ownership.
+- The main goal of planning is to find inconsistencies between the work and
+  the pre-planned architecture. Do not stick to an architectural decision
+  blindly, nor work around it: take each inconsistency, and any implementation
+  challenge, to [/align](../align/SKILL.md) to resolve with the user — in code
+  or in the architecture docs. <straw-dog question="q-ggpx2r">Architecture must
+  lead code shape even if code disagrees.</straw-dog>
 
-- Detect implementation challenges and use [/align](../align/SKILL.md) to
-  resolve them with the user.
-
-- Do not select implementation shapes just because "that how it is usually
-  done" or based on first idea. Promote simplicity, look for elegant solutions,
-  prefer removing over expanding, prefer conciseness over verbosity.
+- Do not select an implementation shape because that is how it is usually
+  done, or because it came first.
 
 - A hidden edge the plan names — a race, a migration step, a special case — that a
   choice of name, place or form brings with it reopens that choice before anything
   is built around it.
 
-- Do not invent impl nouns or verbs that are not discussed or approved by
-  user. Use existing vocabulary.
-
-- If you see a concern, first check deeper how the existing architecture
-  documentation describes it - it most probably already does. Read
-  architecture.md, ADRs and the question store for this.
-
-- Major goal of this planning is to find inconsistencies in the pre-planned
-  architecture. Do this diligently. If such inconsistency found, do not stick
-  blindly for architectural decision - instead raise concern with user to
-  resolve it - either in code or in arch docs.
+- Use existing vocabulary: reuse and reduce its nouns, verbs and adjectives,
+  and invent none the user has not discussed or approved. Adding shape the
+  documentation does not support goes to `/align`.
 
 - Make the RFC determinate where a choice shapes observable behavior, a
   boundary or interface, ownership, failure semantics, compatibility,
@@ -71,18 +58,8 @@ Mechanism: delivery
   landed there as its invariant and its pointer: the reasons stay with the
   decision that holds them, and what a mechanism or a script owns stays there.
 
-- Describe the implementation stages.
-
-- Map out scope-specific limitations, follow-ups and related out-of-scope
-  concerns.
-
-- Prefer reuse and reduction of existing nouns, verbs and adjectives; when
-  adding shape - make sure documentation supports it, if in any doubt - `/align`
-  with user.
-
-- Any wrinkle against architecture should be resolved; when solution is not
-  found or following first-principles makes the code weird - align with user.
-  Architecture must lead code shape even if code disagrees.
+- Describe the implementation stages. Map out scope-specific limitations,
+  follow-ups and related out-of-scope concerns.
 
 - Each choice the RFC takes names the line of the governing question's accepted
   `Where it stands` it keeps; a choice that keeps none, or crosses one, goes to
@@ -90,12 +67,10 @@ Mechanism: delivery
 
 - Repeated invocations are validation passes over the same RFC. Re-read
   the ticket, RFC, durable docs, and relevant code; challenge the plan against
-  new evidence and amend it in place. Do not create a replacement RFC merely
-  because the plan changed before implementation.
+  new evidence and amend it in place.
 
-- As an additional pass, try to explain things to yourself simply, as if you
-  are teaching the architecture, and being asked reasonable question and look
-  for areas that evade simple or common-sense explanation.
+- On each pass, explain the architecture to yourself simply, as if teaching
+  it, and look for what evades a simple explanation.
 
 - Validate the RFC adversarially on every pass:
   - Probe each boundary and stage with counterexamples, including empty, partial,
@@ -108,23 +83,18 @@ Mechanism: delivery
   - Check that every new promise names how it will be validated, and that
     the stages collectively prove the ticket's acceptance criteria.
 
-- Repeat validation using this skill until no load-bearing ambiguity,
-  contradiction, or unverified assumption remains. The RFC may permit multiple
-  equivalent local implementations when they preserve the same documented shape
-  and proof.
-
-- If repeated validation keep bringing up gaps, take a step back and look
-  at what causes this oscillation. The architecture, ADRs, tickets are not
-  carved in stone, they can have real contradictions or inconsistencies that cause
-  it. Look into the core reasons and `/align` on them again if needed.
+- Repeat validation until no load-bearing ambiguity, contradiction, or
+  unverified assumption remains. The RFC may permit multiple equivalent local
+  implementations when they preserve the same documented shape and proof. If
+  passes keep bringing up gaps, find the contradiction in the architecture,
+  ADRs or tickets that causes the oscillation, and `/align` on it.
 
 - Record the plan as an RFC; its name and home are installed below.
 
 - RFC header: H1 is the ticket's title plus ` — implementation plan`; then
-  `- **record of** what it intends to become`, which the mover turns to
-  `what happened` at close; then `**Authored:** YYYY-MM-DD`, and `**Last amended:** YYYY-MM-DD` once a later
-  pass changes the plan; then one line stating what it implements, linking the
-  ticket.
+  `- **record of** what it intends to become`; then `**Authored:** YYYY-MM-DD`,
+  and `**Last amended:** YYYY-MM-DD` once a later pass changes the plan; then
+  one line stating what it implements, linking the ticket.
 
 ## Installed from other mechanisms
 
