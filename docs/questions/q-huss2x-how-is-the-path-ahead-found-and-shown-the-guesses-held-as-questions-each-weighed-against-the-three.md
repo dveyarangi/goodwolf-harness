@@ -36,8 +36,7 @@ open questions read under the roadmap's row*). Proposed with it: the row read as
 **Open.** The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 
-**Next.** Waiting on the person: the path's proposed form, the reading of the row, and whether a waking
-session's advice that did not put cost first is a miss of the roadmap; on a yes, what the path needs goes to
+**Next.** Waiting on the person: the path's proposed form, and the reading of the row; on a yes, what the path needs goes to
 the question store's keeper.
 
 

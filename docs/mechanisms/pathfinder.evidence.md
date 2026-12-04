@@ -50,7 +50,7 @@ The row `pain 2` stands from 2026-11-24T23:11Z. Read from the transcripts on 202
 person speaks with woke after it. Голос, new, 00:11Z: it recommended its first work within its zone,
 three options and one advised, without opening the roadmap or `/pathfinder`. Хранилище, cleared,
 00:19Z: it stood on work already taken, the cost's, and recommended nothing new. `/pathfinder` was
-loaded by no session but the path's. Whether Голос's is a miss is the person's to grade, not graded.
+loaded by no session but the path's. Whether Голос's is a miss is the person's to grade: not a miss yet, the person, 2026-12-04 — "это не промах пока, там мы еще ничего особо не знали о порядке пути".
 
 ## The roadmap's row read cold, 2026-12-02
 
