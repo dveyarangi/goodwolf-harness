@@ -371,6 +371,10 @@ person's words where they said it, with where it stands.
   lists where the person stands, G4 the way to see those points —
   [q-xtv3eb](../q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
   decision 1.
+- *Spending is tokens*, 2026-12-04, said to the path's session of its roadmap's first row: «расход
+  это расход токенов. для внимания и неэффективости у нас же другие боли, не так?» Against pain 2,
+  whose costs name tokens, time, rework and the person's attention: rework is pain 1's, attention
+  pain 3's. Put to the person as a rewording of pain 2.
 
 **How a complaint is read** *(the user, 2026-11-16)*: "непонятно было бы лучше без харнесс )) я
 считаю что нет, он держит линию хотябы. оптимальность это не только про вес. и не всякая жалоба
