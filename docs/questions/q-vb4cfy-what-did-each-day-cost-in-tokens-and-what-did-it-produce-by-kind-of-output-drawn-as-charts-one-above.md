@@ -52,4 +52,8 @@ Found in the first drawing: Claude Code's transcripts of fimonitor begin 2026-11
 game-delta 7, none of DriftSense's `agents` — read with their working folder and token counts. A
 record's line counts a store's migration as a day's openings: a spike there is a move, not work.
 
-Open: whether Codex's sessions join the token charts, and how a Codex token is weighed.
+Codex joins the token charts, a band of its own weighed at OpenAI's ratios — uncached input 1,
+cached 0.1, output 8 *(the person, 2026-12-04, «Add Codex»)*. It adds 105 million units to this
+tree, 81 to frost_map, 5.5 to fimonitor, 2.2 to game-delta. fimonitor's and game-delta's commits
+begin in November and DriftSense's `agents`'s on 2026-11-24, so their charts now start where their
+work does.

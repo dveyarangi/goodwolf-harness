@@ -1,12 +1,14 @@
 """What each day cost in tokens and what it produced, per tree: daily.py <out dir> [--since YYYY-MM-DD]
 
-Reads Claude Code's transcripts under ~/.claude/projects and each tree's git history, and writes
+Reads Claude Code's transcripts under ~/.claude/projects, Codex's sessions under ~/.codex/sessions,
+and each tree's git history, and writes
 <out dir>/daily.json, which chart.py draws. Agreed at q-vb4cfy daily-cost-and-output-charts.
 
 Tokens are units at the API's price ratios, as the measure of 2026-11-25 counts them: fresh input
 1, a cache read 0.1, a five-minute cache write 1.25, a one-hour one 2, an output token 5. A request
-is charged to what last woke its session; a subagent's own requests are counted apart. Days are
-local dates.
+is charged to what last woke its session; a subagent's own requests are counted apart. A Codex
+session, a band of its own, is weighed at OpenAI's ratios: uncached input 1, cached 0.1, output 8;
+it is placed by its working folder. Days are local dates.
 """
 
 from __future__ import annotations
@@ -17,9 +19,11 @@ import json
 import re
 import subprocess
 import sys
+from compression import zstd
 from pathlib import Path
 
 PROJECTS = Path.home() / ".claude" / "projects"
+CODEX = Path.home() / ".codex" / "sessions"
 
 # Each tree: the host's transcript folders it owns (a folder's worktrees share its prefix), the
 # repositories whose commits are its work, and the words its commits are named in.
@@ -57,7 +61,7 @@ MAPPED = {
     **dict.fromkeys(("QUESTIONS", "QUEUE", "SESSION", "SESSIONS", "CLOSE", "ORDER"), STORE),
 }
 CONVENTIONAL = ("feat", "fix", "docs", "refactor", "perf", "test", "chore", "revert")
-WAKES = ("person", "another session", "subagents", "own subagent back", "compaction")
+WAKES = ("person", "another session", "subagents", "own subagent back", "compaction", "codex")
 _PREFIX = re.compile(r"^([A-Za-z][A-Za-z_-]*)(?:\([^)]*\))?!?:")
 
 
@@ -133,6 +137,48 @@ def tokens(folders: list[str], since: str) -> dict[str, dict[str, float]]:
     return {day: dict(kinds) for day, kinds in days.items()}
 
 
+def codex(since: str) -> dict[str, dict[str, float]]:
+    """Each Codex session's spend by day, keyed by the working folder it names: the rise of its
+    running total between token counts, or the last request's own where the total starts again."""
+    folders: dict[str, dict[str, float]] = {}
+    for path in CODEX.rglob("*.jsonl*"):
+        raw = path.read_bytes()
+        if path.suffix == ".zst":
+            raw = zstd.decompress(raw)
+        cwd, before = "", None
+        days = folders
+        for line in raw.decode("utf-8", errors="replace").split("\n"):
+            if '"session_meta"' in line and not cwd:
+                try:
+                    cwd = json.loads(line)["payload"].get("cwd", "")
+                except (ValueError, KeyError, AttributeError):
+                    pass
+                continue
+            if '"token_count"' not in line:
+                continue
+            try:
+                entry = json.loads(line)
+                info = entry["payload"]["info"] or {}
+            except (ValueError, KeyError, TypeError):
+                continue
+            total, last = info.get("total_token_usage"), info.get("last_token_usage")
+            if not total:
+                continue
+            if before and total.get("input_tokens", 0) >= before.get("input_tokens", 0):
+                spent = {k: total.get(k, 0) - before.get(k, 0) for k in total}
+            else:
+                spent = last or total
+            before = total
+            day = _local_day(entry.get("timestamp") or "")
+            if day < since:
+                continue
+            cached = spent.get("cached_input_tokens", 0)
+            units = spent.get("input_tokens", 0) - cached + 0.1 * cached + 8 * spent.get("output_tokens", 0)
+            if units > 0:
+                days.setdefault(cwd.lower().rstrip("\\"), collections.Counter())[day] += units
+    return folders
+
+
 def _git(repo: str, *args: str) -> str:
     done = subprocess.run(["git", "-C", repo, "-c", "core.quotepath=off", *args], capture_output=True,
                           encoding="utf-8", errors="replace")
@@ -201,11 +247,18 @@ def main(argv: list[str]) -> int:
     since = argv[argv.index("--since") + 1] if "--since" in argv else "2026-09-05"
     out.mkdir(parents=True, exist_ok=True)
     data = {"since": since, "until": dt.date.today().isoformat(), "wakes": WAKES, "trees": {}}
+    print("reading Codex", file=sys.stderr)
+    by_folder = codex(since)
     for name, (folders, repos, words) in TREES.items():
         print(f"reading {name}", file=sys.stderr)
+        spent = tokens(folders, since)
+        for folder, days in by_folder.items():
+            if any(folder == r.lower() or folder.startswith(r.lower() + "\\") for r in repos):
+                for day, units in days.items():
+                    spent.setdefault(day, {})["codex"] = spent.get(day, {}).get("codex", 0) + units
         data["trees"][name] = {
             "words": words,
-            "tokens": tokens(folders, since),
+            "tokens": spent,
             "commits": commits(repos, words, since),
             "records": records(repos, since),
         }

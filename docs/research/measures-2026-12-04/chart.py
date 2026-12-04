@@ -46,7 +46,7 @@ td,th{padding:3px 8px;border-bottom:1px solid var(--grid);text-align:right} th:f
 </style></head><body><div class="viz-root">
 <h1>Что стоил и что произвёл каждый день</h1>
 <p class="lede">С __SINCE__ по __UNTIL__. Токены — в единицах по ценам API: чтение кэша 0.1, запись в кэш 1.25–2,
-выход 5, свежий вход 1. Столбик — день, линия — среднее за 7 дней. Шкала у каждого дерева своя.
+выход 5, свежий вход 1; у Codex — кэш 0.1, выход 8. Столбик — день, линия — среднее за 7 дней. Шкала у каждого дерева своя.
 Коммиты без слияний, по шагу цикла или по типу Conventional Commits. Вопрос q-vb4cfy daily-cost-and-output-charts.</p>
 <div class="grid" id="grid"></div>
 <details><summary>Таблица по неделям</summary><div id="table"></div></details>
@@ -54,7 +54,7 @@ td,th{padding:3px 8px;border-bottom:1px solid var(--grid);text-align:right} th:f
 </div>
 <script>
 const DATA = __DATA__;
-const WAKES = {"person":"вы","another session":"другая сессия","subagents":"подагенты","own subagent back":"возврат подагента","compaction":"сжатие"};
+const WAKES = {"person":"вы","another session":"другая сессия","subagents":"подагенты","own subagent back":"возврат подагента","compaction":"сжатие","codex":"Codex"};
 const STEPS = ["ALIGN","TICKET","PLAN","IMPLEMENT","VERIFY","MAINTAIN","DISCOVER","FIX"];
 const CONV = ["feat","fix","docs","refactor","perf","test","chore","revert"];
 const RECORDS = {"questions opened":"вопросов открыто","questions closed":"вопросов закрыто","tickets minted":"тикетов создано","tickets done":"тикетов сделано","entry-contract versions":"версий договора входа"};
