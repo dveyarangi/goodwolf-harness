@@ -13,6 +13,6 @@ on the `debug` its local file sets — at `on` the block shows the working, at `
 plain reading that keeps it out. A session reads no switch to know which; read the installed block
 where it lands, never a switch.
 
-Asked what a mark, a table or a line is, answer from the rule that installs it, by its id in the
+Asked what a mark, a table or a line is, answer from the rule that installs it, by its id and its heading in the
 block; asked where it is authored, name the mechanism's rules file beside its doc. Switching it is not
 this skill's occasion.
