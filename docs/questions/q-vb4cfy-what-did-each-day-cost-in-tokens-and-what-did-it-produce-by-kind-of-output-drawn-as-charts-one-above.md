@@ -7,3 +7,27 @@
 - **asks** the person, 2026-12-04
 - **opened** 2026-12-04T17:15:09Z
 - **struck** 0, last 2026-12-04T17:15Z
+
+## Where it stands
+
+Two rows of charts by day on one time axis: above, the tokens each day spent; below, what it
+produced, by kind of output *(the person, 2026-12-04: «давай сделаем графики, по дням, сколько
+токенов мы расходовали, а под ним графики сколько мы создали, по типам аутпутов»)*. History
+reaches back to 2026-09-05 in the host's transcripts and in git alike.
+
+Agreed *(the person, 2026-12-04, «б, б, б — согласен со всеми тремя»)*:
+
+1. **The trees**: this tree and the product trees, each a column of its own — fimonitor,
+   DriftSense's `agents` with the product repositories it writes to, meteoscape, and game-delta
+   *(«а, и game-delta»)*. The 2026-10-11 decision that cost is measured on product work stands; this
+   tree is drawn beside it.
+2. **The token**: units at the API's price ratios, as the measure of 2026-11-25 counts them — a
+   cache read 0.1, a cache write 1.25 or 2, an output token 5 — each day's bar split by what woke the
+   turn: the person, another session, subagents, a subagent returning, a compaction.
+3. **The kinds of output**: commits by the loop step their prefix names, stacked; beside them, thin
+   lines for questions opened and closed, tickets minted and done, and entry-contract versions.
+   Prefixes outside L8's closed list are mapped to its steps, the table shown to the person before
+   anything is drawn.
+
+Open: which repositories DriftSense's `agents` writes to, asked of its keeper; where the charts live
+and who redraws them; from which day, and with what smoothing.
