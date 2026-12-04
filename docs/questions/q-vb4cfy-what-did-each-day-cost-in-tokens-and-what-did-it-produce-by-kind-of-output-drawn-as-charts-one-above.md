@@ -77,7 +77,12 @@ day, units per kilobyte, the size, the commits, the records.
 Built the same day. Not counted as written, beyond the agreed: code taken from elsewhere — a
 minified or bundled file, a source map, a vendored folder, any one file over 400 KB — and data
 formats (csv, dbf, geojson and kin); DriftSense's `admin` still carries vendored scripts under
-400 KB, so its size starts high, which the per-kilobyte line, built on growth, does not feel. The
-per-kilobyte line is drawn on a log scale: one thin week otherwise flattens the rest. Read first:
-this tree's monthly median rose from 133 thousand units a kilobyte in September and 141 in October
-to 280 in November.
+400 KB, which only its first day's size carries.
+
+Redrawn as the person asked, 2026-12-04: «нужна дельта размера, и отношение этой дельты к токенам,
+а не абсолютный размер», then «на каждый день, а не неделю». The absolute size and the seven-day
+price leave the card; in their place each day's growth of the written content, by band, below zero
+where it shrank, and that growth in kilobytes over the same day's units in millions, no bar on a
+day under a million units. Read first: this tree's monthly median of the daily ratio fell from 8.0
+kilobytes a million units in September to 5.5 in October, 3.4 in November and 1.7 in December's
+first four days.
