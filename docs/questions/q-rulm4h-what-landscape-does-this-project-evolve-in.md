@@ -25,7 +25,9 @@ families, finding no fair ranking possible from those sources (evidence: *2026-1
 CharmOS and GoodWolf, a cold comparison*); five candidate transfers from BMAD, lossless review
 triage, executable skill evaluations, a light path with a return to planning, a research evidence
 boundary and mining repeated corrections, each pointed at the open question it bears on (evidence:
-*2026-10-26 — mechanisms to learn from BMAD*).
+*2026-10-26 — mechanisms to learn from BMAD*); an outside review's comparison with eight peers by
+class, which found the single mechanisms common and only their combination uncommon (evidence:
+*2026-12-04 — an outside review's peers by class*).
 
 The path ahead reads the guesses from the three roots
 ([q-huss2x](q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md),

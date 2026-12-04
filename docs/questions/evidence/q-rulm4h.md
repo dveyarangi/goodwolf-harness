@@ -160,3 +160,28 @@ candidate improves this harness.
 > ## Nothing to take
 >
 > Заимствовать нечего, если не удаётся назвать собственную неудовлетворённую потребность, соответствующий ей механизм чужой практики и условия, при которых он перестаёт помогать. Тогда остаётся материал для вопросов. Общее присутствие ИИ, Markdown, ролей и нескольких сессий структурного соответствия не устанавливает.
+
+## 2026-12-04 — an outside review's peers by class
+
+An outside model's comparison, which the user brought on 2026-12-04, kept word for word as
+[external-review-2026-12-04](../../research/external-review-2026-12-04.md). It read only the peers'
+published documents and tried none of them.
+- **Harness²** improves a harness by comparing the results of its configurations on benchmarks. It
+  is ahead in evidence.
+- **Gas Town and Gas City** are further ahead in orchestration: roles, tasks and state that outlive a
+  session.
+- **Beads** keeps a persistent graph of work.
+- **Superpowers and Spec Kit** cover most of the delivery ring.
+- **Hermes Agent, ACE and Graphiti** keep memory and learning.
+- **Doyle's Truth Maintenance System (1979)** is a forerunner of the straw dogs. A straw dog is bound
+  to an open question's answer, not only to a fact that may change.
+
+The reviewer found the single mechanisms moderately original and their combination notably so. It
+narrowed what sets this harness apart to four things:
+- context drawn from a position among open questions;
+- what a document's kind says must change when it contradicts something;
+- the lifecycle of an instruction;
+- the person's place as what is optimised.
+
+It called superiority over the peers unestablished, and the whole system's economics an open
+question.

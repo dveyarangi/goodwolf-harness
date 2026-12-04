@@ -116,3 +116,23 @@ records before the run, and corrected only where the reader proves it wrong.
 stands as open work in the recipient's own records, and a re-check taken while it is unfinished says
 which of the plan has landed and which has not; its ledger is read against that, never as the
 harness's measure. A point 2 with the migration unfinished is a reading of the arrival alone.
+
+## 2026-12-04 — an outside review's baseline and measures
+
+An outside model's review, which the user brought on 2026-12-04, kept word for word as
+[external-review-2026-12-04](../../research/external-review-2026-12-04.md). Its sharpest question:
+how much of the harness's value does a lighter stack give at far less complexity — 40 %, 80 % or
+95 %? The stack it named is Beads, Superpowers, a few ADRs and a learning loop like Hermes Agent's.
+
+It would measure seven things:
+- tokens per accepted unit of work;
+- time to a verified result;
+- how often a corrected error repeats;
+- the cost of picking work back up;
+- how often the person must step in;
+- the decisions and intents lost;
+- the share of resources spent keeping the harness itself.
+
+It would measure them over several weeks of one project's development, never over separate tasks,
+or the harness's supposed advantage does not enter the experiment. The design already holds weeks
+in the twins. The assembled stack as a second baseline, and the seven measures, are not yet in it.

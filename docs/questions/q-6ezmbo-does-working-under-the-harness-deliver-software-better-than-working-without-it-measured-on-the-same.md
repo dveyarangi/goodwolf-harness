@@ -35,7 +35,9 @@ since samples all five groups, 17 of 17 on that tree
 Read for the design, not yet in it: from Harness², a judge blind to which twin is harnessed, a
 column for where the unharnessed twin stood equal or better, a judge failure excluded rather than
 scored, and a rule counted only where the transcript shows it fired (evidence: *As it stood before
-the form — 2026-11-11*).
+the form — 2026-11-11*); from an outside review, a lighter stack assembled from peers as the
+baseline beside the unharnessed twin, and seven measures (evidence: *2026-12-04 — an outside
+review's baseline and measures*).
 
 Open: points 2 and 3, which wait on a migration in a tree with a method; and the twins' design —
 one person carrying decisions between them, and the twins drifting apart so that tasks stop
