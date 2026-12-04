@@ -88,3 +88,81 @@ public without the person's word first.
 
 Not checked: no live run of any mode; no test under Python 3.11; the skill as a recipient receives
 it, sheared and stamped.
+
+## The harness skill cut and tried on a fresh agent, 2026-12-04
+
+Cut by the keeper on the person's word, 3,101 words to 1,876, commit 404eb7cb: the refusals kept
+only where the message lacks whose act it is or a never-open-it; the account of a run replaced by
+what to do when it does not arrive; the settings' definition, the story of the repository line
+and of the links gone; twelve of the thirteen stale places mended, the thirteenth and one more
+being the front page's, told to the product's session. The first-install speech stays inline: the
+front page it restates is three thousand words, dearer to read than the hundred and sixty kept.
+
+Tried on a subagent that read the cut skill and nothing else, in fourteen situations — an install
+on Windows, seven refusals and failed gates with the installer's own messages, closing and opening
+a file, a setting, a tree with a method, a first install, a crash. In each it did what the skill
+means: it ran no `git init` and no `safe.directory` for the person, opened no file under the
+list's name, left the opening of a closed file to the person, carried an edit of core into the
+local file before overwriting, made the offer and waited, and asked before filing an issue. Where
+it was left unsure, mended the same day: an update "from a clone" where the command read as the
+tree's own copy; who opens and changes the two lists; who renames a file under the list's name;
+an issue filed on the person's word. Left as it stands: what `--replace-clone` is for, which the
+refusal that needs it says; the kept speech of a first install, where it could not parse one
+clause on a remote and asked whether it commits and pushes unasked.
+
+Found by the first read and not mended, since it is code or another's: an install writes no
+`pre-push` in the clone it runs in — only the links step does; the front page words the meeting
+with a tree's own method otherwise than the skill.
+
+## A fresh read of the keeper's other eleven skills, 2026-12-04
+
+Two subagents that wrote none of them, each skill set beside its shelf, its mechanism's doc and
+rules file, the glossary and the entry file.
+
+| skill | words | kept | what decides it |
+|---|---|---|---|
+| mechanism | 1,930 (357 installed) | ~1,120 | half the authored text restates the glossary, its own shelf, the blocks installed in it, or itself — "edit the rules file, never the block" five times |
+| discover | 1,140 | ~600 | story its evidence shelf already holds; the returned form said twice |
+| review-architecture | 622 | ~450 | lightly padded; its last step goes round the dial |
+| edge | 557 | ~305 | the opening, the derivation rule said three times and both boundaries restate the format shelf |
+| skill-up | 702 (239 installed) | ~570 | not overgrown |
+| dream | 495 | ~375 | three things said twice; the register is the instruction |
+| commit | 482 (214 installed) | ~420 | one bullet written for the skill's writer, one restating the entry file |
+| impact | 249 | ~225 | fine |
+| devops | 175 | 175 | fine |
+| advise | 78 | 78 | fine |
+| celebrate | 36 | 36 | fine |
+
+**Wrong or stale, by skill.**
+
+- *mechanism*: says `--overwrite` takes a dropped target's block out, where any install does;
+  names the maintenance skill in its own text against the installed rule that no skill names a
+  skill of another installed mechanism; "archived records are not exempt" beside the installed
+  "live rows only"; names neither `mechanisms.py --check` nor `amendment.py`, though its own rule
+  puts a script's name in the skill; "the only home of the shape" is untrue. Its headings
+  `## Records`, `## Incept` and `## Siblings` are installers' anchors.
+- *discover*: the separate pass it promises is not separate on this host — a subagent started in
+  the working directory is handed the entry file, the memory index and git's status, as its own
+  evidence recorded on 2026-09-26 and as the reading subagent saw of itself; its tasking form asks
+  for "families" and a "ladder" against its own rule of no house terms; it files the material
+  "into the body of the question", where the question's format puts it in the evidence file; two
+  words collide with the glossary's; two sections bear one name.
+- *review-architecture*: "Do NOT ask the user to review before writing" a ticket and a plan,
+  against the ticket skill's approval and the entry file's dial — a module's boundary is the
+  load-bearing rung's own example; nothing in the tree calls the skill.
+- *edge*: "a check nobody watched is `unobserved`" against the format's `documented`, which ten
+  live results carry; it knows two of the format's three statuses.
+- *skill-up*: "name it and link the owning skill" against the same installed rule; a section on
+  merging a corpus for an occasion its description does not name; nothing of choosing the
+  strongest means, which the entry file says it holds.
+- *dream*: "One day per day"; the flow in a random language and the insights "in simple english",
+  with one record's insights in Finnish; nothing calls it and nothing reads a dream; no line says
+  it writes its record and nothing else.
+- *commit*: "Pure doc changes need none of them" against the verification set, which runs the
+  checks always; "separate implementation and documentation commits" is not this tree's practice;
+  the installed prefix rule says "one of these and no other" beside two `RULE:` and one
+  `PRODUCT:` among the last twelve subjects.
+- *impact*: the entry file says it determines load-bearingness and the ticketing shape, and the
+  skill has no word for either.
+- *devops*: creates a remote repository and attaches a third-party service with no stop for the
+  person; fixes the licence badge as MIT whatever the project's licence.
