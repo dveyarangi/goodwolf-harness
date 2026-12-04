@@ -2077,25 +2077,16 @@ def _reply(sent: dict) -> str:
     return "\n\n".join(texts)
 
 
-@dataclass
-class _Waits:
-    """What a reply's decisions name: the questions, in order, and whether every row and every
-    decision told out named one — a reply that left one unnamed cannot say which marks it answers."""
-
-    named: list[str]
-    whole: bool
-
-
-def _named_under_the_table(reply: str) -> _Waits | None:
-    """The waits the reply's decisions name, from their first line opening with ⚖️ to the reply's
-    end, outside fenced blocks: the first question named in each row of a table, and the first
-    named in the decision told out under a ⚖️ heading, from the heading's own line on, the rows
-    between left out — a link to its entry first, else its id as written; a footnote names none. None where
-    the reply has no such line."""
+def _named_under_the_table(reply: str) -> list[str]:
+    """The waits the reply's decisions name, in order, from their first line opening with ⚖️ to
+    the reply's end, outside fenced blocks: the first question named in each row of a table, and
+    the first named in the decision told out under a ⚖️ heading, from the heading's own line on,
+    the rows between left out — a link to its entry first, else its id as written; a footnote
+    names none."""
     fenced = False
     started = False
-    telling: str | None = None  # "owed" under a heading of its own, "may" under a table's header
-    waits = _Waits([], True)
+    telling = False
+    named: list[str] = []
 
     def first(text: str) -> str | None:
         for target in _REPLY_LINK.findall(text):
@@ -2106,8 +2097,8 @@ def _named_under_the_table(reply: str) -> _Waits | None:
         return bare.group(1) if bare else None
 
     def name(identity: str) -> None:
-        if identity not in waits.named:
-            waits.named.append(identity)
+        if identity not in named:
+            named.append(identity)
 
     for line in reply.splitlines():
         if _REPLY_FENCE.match(line):
@@ -2121,57 +2112,38 @@ def _named_under_the_table(reply: str) -> _Waits | None:
             continue
         row = line.lstrip().startswith("|")
         if heading:
-            if telling == "owed":
-                waits.whole = False
-            telling = "may" if row else "owed"
+            telling = True
             if row:
                 continue
         elif row:
-            if not _TABLE_RULE.match(line):
-                found = first(line)
-                if found:
-                    name(found)
-                else:
-                    waits.whole = False
+            if not _TABLE_RULE.match(line) and (found := first(line)):
+                name(found)
             continue
         if telling and not _FOOTNOTE.match(line) and (found := first(line)):
             name(found)
-            telling = None
-    if telling == "owed":
-        waits.whole = False
-    return waits if started else None
+            telling = False
+    return named
 
 
 def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
     """At a turn's end, the reply's decisions kept on the store (q-2cbkvs
-    what-must-a-decision-put-to-the-person-carry decisions 3 to 5): each open question named under
-    them asks the person; each of the session's branch — its position and all under it — that asks
-    and is named there no more is answered, since the reply shows
-    every mark of the branch. A mark in another running session's work is that session's to put
-    (S9 a unit another session holds is not worked without the person's word), and is
-    neither written nor taken off. A reply with no heading changes nothing, and one
-    with a row or a told-out decision that names no question takes no mark off: a mark lost costs
-    a wait, a stale one a line. A write another writer refused is tried again on what it wrote."""
+    what-must-a-decision-put-to-the-person-carry decisions 3, 4, 7 and 8): each open question named
+    under them asks the person. No reply takes a mark off: the person's answer does, by the `unask`
+    that records it, or the question's close — a mark lost costs a wait, a stale one a line. A mark
+    in another running session's work is that session's to put (S9 a unit another session holds
+    is not worked without the person's word), and is not written. A write another writer refused
+    is tried again on what it wrote."""
     waits = _named_under_the_table(reply)
-    if waits is None:
-        return
     for attempt in range(1, MARK_ATTEMPTS + 1):
         store = read_store(root)
         index = store.index
-        current = sessions.held(root, tag).current
         others = [other for other in store.sessions if other.running and other.tag != tag]
         clauses = [
             Clause("asks", identity)
-            for identity in waits.named
+            for identity in waits
             if identity in index and index[identity].open and "asks" not in index[identity].parts
             and not _whose(store, index[identity], others)
         ]
-        if current in index and waits.whole:
-            clauses += [
-                Clause("unasks", read.identity)
-                for read in _branch_asking(store, current, others)
-                if read.identity not in waits.named
-            ]
         if not clauses:
             return
         try:

@@ -59,12 +59,11 @@ the session and mark it seen. At a turn's end, where the host has a hook there �
 `Stop` — the store reads the finished reply and keeps the marks of its decisions. From the first line
 opening with ⚖️ on, a wait is named by the first question in a table's row, and in the decision
 told out under a ⚖️ heading, the rows between left out — linked to its entry, else by its id as
-written; each such open question asks the person, and
-each of the session's branch, its position and all under it, that asks and is named there no more
-is answered, save one in another running session's work, which is that session's to put and is
-never written. A reply with no such heading changes nothing, nor takes a mark off where a row or a
-told-out decision names no question, since a mark lost costs a wait and a stale one a line; the
-last wait's mark comes off by `unask` as its decision is recorded, or by the question's close.
+written; each such open question asks the person, save one in another running session's work,
+which is that session's to put and is never written. No reply takes a mark off: only the person's
+answer does, by the `unask` that records it, or the question's close — a mark lost costs a wait, a
+stale one a line, and a wait answered and left marked is brought again until the person says it
+is decided *(q-2cbkvs what-must-a-decision-put-to-the-person-carry decision 8)*.
 Nothing is said back. The window lists the branch's marks, the rows the reply shows.
 A window stays in the conversation once drawn, so the next is drawn
 only when what it shows moved — another running session read for the unit it holds, never its

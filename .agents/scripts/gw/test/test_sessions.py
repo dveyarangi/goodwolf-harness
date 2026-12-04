@@ -1598,9 +1598,9 @@ class TakingOver(Rendered):
 
 class TheMarksAtATurnsEnd(Hooked):
     """At a turn's end the store's hook reads the finished reply: a question named under its ⚖️
-    table is marked as asking the person, and one of the session's branch that carries a mark and
-    is no longer named there is answered, its mark taken off (q-2cbkvs what-must-a-decision-put-to-the-person-carry decisions 3 to 6). It
-    returns nothing to the agent and guards no form."""
+    table is marked as asking the person, and no mark is taken off: only the person's answer does
+    that (q-2cbkvs what-must-a-decision-put-to-the-person-carry decisions 3, 4, 7 and 8). It returns
+    nothing to the agent and guards no form."""
 
     TABLE = "| ⚖️ Decisions |\n|---|\n"
 
@@ -1627,21 +1627,13 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertEqual((0, ""), (status, said.strip()))
         self.assertTrue(self.asks("q-0007"))
 
-    def test_a_marked_question_of_the_branch_gone_from_the_table_is_answered(self) -> None:
+    def test_a_marked_question_of_the_branch_gone_from_the_table_keeps_its_mark(self) -> None:
         self.store("ask", "q-0004")
 
         self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n")
 
-        self.assertFalse(self.asks("q-0004"))
+        self.assertTrue(self.asks("q-0004"), "only the person's answer takes a mark off")
         self.assertTrue(self.asks("q-0007"))
-
-    def test_the_branch_reaches_every_question_under_the_position(self) -> None:
-        self.store("at", "q-0002")
-        self.store("ask", "q-0004")
-
-        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n")
-
-        self.assertFalse(self.asks("q-0004"))
 
     def test_a_mark_outside_the_branch_stays(self) -> None:
         self.store("ask", "q-0007")
