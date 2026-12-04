@@ -68,4 +68,16 @@ The size is of the content the sessions wrote, not of the whole *(the person, 20
 сгенерированного контента, не всего»)*: the method's text, the records and the code, and not the
 recorded API inputs, archives, images or data files.
 
-Open: the output a token is divided by; where the two charts stand in a card.
+Agreed *(the person, 2026-12-04, «All as recommended»)*: a token is divided by the growth of that
+content — a seven-day window's units over the kilobytes it added, no point where the window added
+under a kilobyte; the size drawn in three bands, the method's markdown (`.agents/`, the entry file,
+the local rules), the other markdown as records, the other text as code. A card reads down: tokens a
+day, units per kilobyte, the size, the commits, the records.
+
+Built the same day. Not counted as written, beyond the agreed: code taken from elsewhere — a
+minified or bundled file, a source map, a vendored folder, any one file over 400 KB — and data
+formats (csv, dbf, geojson and kin); DriftSense's `admin` still carries vendored scripts under
+400 KB, so its size starts high, which the per-kilobyte line, built on growth, does not feel. The
+per-kilobyte line is drawn on a log scale: one thin week otherwise flattens the rest. Read first:
+this tree's monthly median rose from 133 thousand units a kilobyte in September and 141 in October
+to 280 in November.

@@ -46,7 +46,9 @@ td,th{padding:3px 8px;border-bottom:1px solid var(--grid);text-align:right} th:f
 </style></head><body><div class="viz-root">
 <h1>Что стоил и что произвёл каждый день</h1>
 <p class="lede">С __SINCE__ по __UNTIL__. Токены — в единицах по ценам API: чтение кэша 0.1, запись в кэш 1.25–2,
-выход 5, свежий вход 1; у Codex — кэш 0.1, выход 8. Столбик — день, линия — среднее за 7 дней. Шкала у каждого дерева своя.
+выход 5, свежий вход 1; у Codex — кэш 0.1, выход 8. Написанное — текст, который писали сессии,
+без записанных входов API, архивов, картинок и данных; цена килобайта — единицы за 7 дней на прирост за те же 7 дней,
+точки нет, где прирост меньше килобайта. Столбик — день, линия — среднее за 7 дней. Шкала у каждого дерева своя.
 Коммиты без слияний, по шагу цикла или по типу Conventional Commits. Вопрос q-vb4cfy daily-cost-and-output-charts.</p>
 <div class="grid" id="grid"></div>
 <details><summary>Таблица по неделям</summary><div id="table"></div></details>
@@ -59,6 +61,8 @@ const STEPS = ["ALIGN","TICKET","PLAN","IMPLEMENT","VERIFY","MAINTAIN","DISCOVER
 const CONV = ["feat","fix","docs","refactor","perf","test","chore","revert"];
 const RECORDS = {"questions opened":"вопросов открыто","questions closed":"вопросов закрыто","tickets minted":"тикетов создано","tickets done":"тикетов сделано","entry-contract versions":"версий договора входа"};
 const MONTHS = ["янв","фев","мар","апр","май","июн","июл","авг","сен","окт","ноя","дек"];
+const BANDS = ["method","records","code"], BAND_NAMES = {"method":"текст метода","records":"записи","code":"код"};
+const mb = v => (v/1e6).toFixed(v>=1e7?0:1)+" МБ";
 const SLOT = i => `var(--s${i+1})`;
 const days = []; for (let d = new Date(DATA.since+"T12:00"); d.toISOString().slice(0,10) <= DATA.until; d.setDate(d.getDate()+1)) days.push(d.toISOString().slice(0,10));
 const fmt = v => v >= 1e6 ? (v/1e6).toFixed(1)+" M" : v >= 1e3 ? Math.round(v/1e3)+" k" : String(Math.round(v));
@@ -86,11 +90,28 @@ function stacked(series, colorOf, labelOf, valFmt, withAverage){
   if(withAverage){ const pts=totals.map((_,i)=>{ const w=totals.slice(Math.max(0,i-6),i+1); return [L+(i+.5)*bw, H-B-(H-B-6)*(w.reduce((a,b)=>a+b,0)/w.length)/top]; });
     avg=`<polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>`; }
   return `<svg viewBox="0 0 ${W} ${H}">${g}${bars}${avg}${hits}</svg>`; }
-function lines(series, valFmt){ const max=Math.max(1,...days.flatMap(d=>series.map(k=>(DATAROW[d]||{})[k]||0)));
+function lines(series, valFmt, gaps, colorOf){ const val=(d,k)=>{ const v=(DATAROW[d]||{})[k]; return v==null ? (gaps?null:0) : v; };
+  const max=Math.max(1e-9,...days.flatMap(d=>series.map(k=>val(d,k)||0)));
   const [g, top]=axes(max, valFmt); const bw=(W-L)/days.length; let out=""; let hits="";
-  series.forEach((k,j)=>{ const pts=days.map((d,i)=>[L+(i+.5)*bw, H-B-(H-B-6)*((DATAROW[d]||{})[k]||0)/top]);
-    out+=`<polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${SLOT(j)}" stroke-width="2" stroke-linejoin="round"/>`; });
+  series.forEach((k,j)=>{ let run=[]; const runs=[run];
+    days.forEach((d,i)=>{ const v=val(d,k); if(v==null){ if(run.length){ run=[]; runs.push(run); } return; } run.push([L+(i+.5)*bw, H-B-(H-B-6)*v/top]); });
+    for(const r of runs){ if(!r.length) continue; if(r.length===1) out+=`<circle cx="${r[0][0]}" cy="${r[0][1]}" r="2" fill="${(colorOf||SLOT)(j)}"/>`;
+      else out+=`<polyline points="${r.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${(colorOf||SLOT)(j)}" stroke-width="2" stroke-linejoin="round"/>`; } });
   days.forEach((d,i)=>{ hits+=`<rect data-d="${d}" x="${L+i*bw}" y="0" width="${bw}" height="${H-B}" fill="transparent"/>`; });
+  return `<svg viewBox="0 0 ${W} ${H}">${g}${out}${hits}</svg>`; }
+function logLine(key, valFmt){ const vs=days.map(d=>(DATAROW[d]||{})[key]).filter(v=>v>0);
+  if(!vs.length) return `<svg viewBox="0 0 ${W} ${H}"></svg>`;
+  const lo=Math.floor(Math.log10(Math.min(...vs))), hi=Math.ceil(Math.log10(Math.max(...vs)))||lo+1, span=Math.max(hi-lo,1);
+  const y=v=>H-B-(H-B-6)*(Math.log10(v)-lo)/span; let g="";
+  for(let e=lo; e<=lo+span; e++){ const yy=y(Math.pow(10,e)); g+=`<line x1="${L}" x2="${W}" y1="${yy}" y2="${yy}" stroke="var(--grid)"/><text x="${L-4}" y="${yy+3}" text-anchor="end">${valFmt(Math.pow(10,e))}</text>`; }
+  const months=days.map((d,i)=>[d,i]).filter(([d],i)=>i===0||d.endsWith("-01")); const bw=(W-L)/days.length;
+  for(const [d,i] of months){ g+=`<text x="${L+bw*(i+.5)}" y="${H-2}" text-anchor="${i?"middle":"start"}">${MONTHS[+d.slice(5,7)-1]}${i?"":" "+(+d.slice(8))}</text>`; }
+  g+=`<line x1="${L}" x2="${W}" y1="${H-B}" y2="${H-B}" stroke="var(--axis)"/>`;
+  let run=[], runs=[run], out="", hits="";
+  days.forEach((d,i)=>{ const v=(DATAROW[d]||{})[key]; if(!(v>0)){ if(run.length){ run=[]; runs.push(run); } } else run.push([L+(i+.5)*bw, y(v)]);
+    hits+=`<rect data-d="${d}" x="${L+i*bw}" y="0" width="${bw}" height="${H-B}" fill="transparent"/>`; });
+  for(const r of runs){ if(r.length===1) out+=`<circle cx="${r[0][0]}" cy="${r[0][1]}" r="2" fill="var(--ink)"/>`;
+    else if(r.length) out+=`<polyline points="${r.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>`; }
   return `<svg viewBox="0 0 ${W} ${H}">${g}${out}${hits}</svg>`; }
 let DATAROW;
 const grid=document.getElementById("grid");
@@ -101,6 +122,13 @@ for(const [name, tree] of Object.entries(DATA.trees)){
   let html=`<h2>${name}</h2><div class="total">${fmt(tokenSum)} единиц · ${commitSum} коммитов</div>`;
   DATAROW=tree.tokens; const wakes=DATA.wakes;
   html+=`<div class="ch" data-kind="tokens"><h3>Токены в день</h3>${legend([...wakes.map((w,i)=>[WAKES[w],SLOT(i)]),["среднее за 7 дней","var(--ink)",true]])}${stacked(wakes, w=>SLOT(wakes.indexOf(w)), w=>WAKES[w], fmt, true)}</div>`;
+  const total=d=>Object.values(tree.sizes[d]||{}).reduce((a,b)=>a+b,0), spent=d=>Object.values(tree.tokens[d]||{}).reduce((a,b)=>a+b,0);
+  tree.perkb={}; days.forEach((d,i)=>{ if(i<7) return; const grown=total(d)-total(days[i-7]); if(grown<1000) return;
+    const units=days.slice(i-6,i+1).reduce((s,x)=>s+spent(x),0); tree.perkb[d]={"per KB":units/(grown/1000),"grown":grown,"units":units}; });
+  DATAROW=tree.perkb;
+  html+=`<div class="ch" data-kind="perkb"><h3>Единиц на килобайт написанного, окно 7 дней, шкала логарифмическая</h3>${logLine("per KB",fmt)}</div>`;
+  DATAROW=tree.sizes;
+  html+=`<div class="ch" data-kind="sizes"><h3>Размер написанного</h3>${legend(BANDS.map((b,i)=>[BAND_NAMES[b],SLOT(i)]))}${stacked(BANDS,b=>SLOT(BANDS.indexOf(b)),b=>BAND_NAMES[b],mb,false)}</div>`;
   const kinds = tree.words==="steps" ? [...STEPS,"other","store's own writes"] : [...CONV,"other"];
   const kcolor = k => k==="other" ? "var(--other)" : k==="store's own writes" ? "var(--store)" : SLOT((tree.words==="steps"?STEPS:CONV).indexOf(k));
   const klabel = k => k==="other" ? (tree.words==="steps"?"прочие шаги":"прочие") : k==="store's own writes" ? "записи хранилища" : k;
@@ -114,6 +142,8 @@ for(const [name, tree] of Object.entries(DATA.trees)){
     ch.querySelectorAll("rect[data-d]").forEach(r=>{ r.addEventListener("mousemove",e=>{ const d=r.dataset.d, row=src[d]||{};
       let rows; if(kind==="tokens"){ rows=wakes.filter(w=>row[w]).map(w=>[WAKES[w],fmt(row[w])]); rows.push(["всего",fmt(Object.values(row).reduce((a,b)=>a+b,0))]); }
       else if(kind==="commits"){ rows=used.filter(k=>row[k]).map(k=>[klabel(k),row[k]]); }
+      else if(kind==="sizes"){ rows=BANDS.filter(b=>row[b]).map(b=>[BAND_NAMES[b],mb(row[b])]); }
+      else if(kind==="perkb"){ rows=row["per KB"]?[["единиц на КБ",fmt(row["per KB"])],["единиц за 7 дней",fmt(row.units)],["прирост за 7 дней",Math.round(row.grown/1000)+" КБ"]]:[]; }
       else rows=recs.filter(k=>row[k]).map(k=>[RECORDS[k],row[k]]);
       showTip(e, `${name} · ${d}`, rows.length?rows:[["ничего",""]]); }); r.addEventListener("mouseleave",hideTip); }); });
 }

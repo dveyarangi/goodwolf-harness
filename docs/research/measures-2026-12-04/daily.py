@@ -239,6 +239,51 @@ def records(repos: list[str], since: str) -> dict[str, dict[str, int]]:
     return {day: dict(kinds) for day, kinds in days.items()}
 
 
+# What the sessions did not write: recorded API inputs, archives, images, data, and code taken from
+# elsewhere - a minified or bundled file, a source map, a vendored folder, or any one file over
+# 400 KB, which no session writes by hand.
+_NOT_WRITTEN = re.compile(
+    r"^docs/cases/|(^|/)(node_modules|vendor|third_party|dist|build)/|\.min\.(js|css)$|bundle[^/]*\.js$|"
+    r"\.(json|jsonl|zip|zst|gz|png|jpe?g|gif|webp|ico|svg|pdf|lock|ttf|otf|woff2?|mp3|wav|ogg|glb|gltf|bin|exe|"
+    r"dll|map|csv|tsv|dbf|shp|shx|prj|cpg|qgz|eml|geojson|parquet|nc|grib2?)$", re.IGNORECASE)
+LARGEST_WRITTEN = 400_000
+_METHOD = re.compile(r"^(\.agents/.*\.md|AGENTS\.md|CLAUDE\.md|local\.rules\.md)$")
+BANDS = ("method", "records", "code")
+
+
+def _band(path: str) -> str | None:
+    if _NOT_WRITTEN.search(path):
+        return None
+    if _METHOD.match(path):
+        return "method"
+    return "records" if path.endswith(".md") else "code"
+
+
+def sizes(repos: list[str], since: str, until: str) -> dict[str, dict[str, int]]:
+    """The bytes of written content at each day's last commit on each repository's HEAD, by band."""
+    days: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    first, last = dt.date.fromisoformat(since), dt.date.fromisoformat(until)
+    for repo in repos:
+        measured: dict[str, collections.Counter] = {}
+        day = first
+        while day <= last:
+            sha = _git(repo, "rev-list", "-1", f"--before={day.isoformat()} 23:59:59", "HEAD").strip()
+            if sha:
+                if sha not in measured:
+                    bands: collections.Counter = collections.Counter()
+                    for line in _git(repo, "ls-tree", "-r", "-l", sha).split("\n"):
+                        meta, _, path = line.partition("\t")
+                        parts = meta.split()
+                        if len(parts) == 4 and parts[1] == "blob" and parts[3].isdigit():
+                            band = _band(path) if int(parts[3]) <= LARGEST_WRITTEN else None
+                            if band:
+                                bands[band] += int(parts[3])
+                    measured[sha] = bands
+                days[day.isoformat()].update(measured[sha])
+            day += dt.timedelta(days=1)
+    return {day: dict(bands) for day, bands in days.items()}
+
+
 def main(argv: list[str]) -> int:
     if not argv:
         print(__doc__.splitlines()[0], file=sys.stderr)
@@ -261,6 +306,7 @@ def main(argv: list[str]) -> int:
             "tokens": spent,
             "commits": commits(repos, words, since),
             "records": records(repos, since),
+            "sizes": sizes(repos, since, data["until"]),
         }
     (out / "daily.json").write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
     print(out / "daily.json")
