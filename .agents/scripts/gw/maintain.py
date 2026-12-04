@@ -339,7 +339,8 @@ def _owned_parts(root: Path, mechanism: Declaration) -> list[str]:
 def _skill_files(root: Path, mechanism: Declaration) -> list[str]:
     """Every file beside each instruction file — its format shelf among them, where a record's
     format is declared. Evidence is story and governs nothing, so an `EVIDENCE.md` a skill still
-    carries from before its mechanism was declared is left out, as R2 leaves out evidence."""
+    carries from before its mechanism was declared is left out, as R2 *a mechanism is compared
+    against what governs it* leaves out evidence."""
     if not mechanism.instructions:
         raise Unreadable(f"{mechanism.slug} declares no instruction file")
     files = []
@@ -386,10 +387,10 @@ def _text(root: Path, name: str) -> str:
 def _authored(name: str, text: str) -> str:
     """A file as its own author wrote it: LF line endings, and every installed block taken back out
     by the installer's own inverse, so installing or retracting a rule moves nothing. A block is
-    policed as injection drift, not as content (R2); one the inverse refuses was edited by hand,
-    and `inject_rules.py --check` reports the same block as drift. The installer writes into
-    markdown alone, so a script or a test among a mechanism's parts is read as written: the tag in
-    its text is its own words."""
+    policed as injection drift, not as content (R2 *a mechanism is compared against what governs
+    it*); one the inverse refuses was edited by hand, and `inject_rules.py --check` reports the
+    same block as drift. The installer writes into markdown alone, so a script or a test among a
+    mechanism's parts is read as written: the tag in its text is its own words."""
     text = text.replace("\r\n", "\n")
     if not name.endswith(".md"):
         return text
