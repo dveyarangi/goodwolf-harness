@@ -15,6 +15,17 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v146 — 2026-12-04
+
+**The sessions' table leaves the reply's form** — in *A paragraph shows what it stands on*, the
+sentence that named the 🪢 table as the session mechanism's rule is gone, and a reply in a turn
+another session's message started stands over the debugging mechanism's rule alone. The person,
+to the voice's session, while the cost of the reply's form was being counted: "шапку 🪢 можно
+думаю убрать уже, как и связанное с ней правила. агенты вроде работают нормально, не путаются.
+шапка была нужна чтобы агенты видели друг друга, а я их" — read at its source by the keeper and
+landed on the quote. The table's own rule is the session mechanism's, taken out by the store's
+session; until that lands the entry file still carries it as an installed block.
+
 ## v145 — 2026-12-04
 
 **Never an id alone** — a general rule, after *Two readers*: nothing is named by its number or

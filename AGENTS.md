@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v145, 2026-12-04.
+Entry contract: v146, 2026-12-04.
 
 ## General rules
 
@@ -82,8 +82,7 @@ the agent's own included, which the reply reports as taken and the person overtu
 The next is told out under the heading, once: what was found, each option with what it costs or
 changes, the recommendation; related ones, each answerable on its own, at most three, are told out
 together. The rest stand above it in a table, a row each that says what it is about, where it comes
-from and whose it is; a table left empty is not drawn. The 🪢 table of the sessions this one runs
-beside is the session mechanism's rule, installed below.
+from and whose it is; a table left empty is not drawn.
 
 Head the reply with a one-cell table holding a row for each of the turn's store
 calls, in order, the first over `|---|`: `| 📍 **q-N** · <its question as the window writes it> |`
@@ -97,8 +96,8 @@ is goodwolf-harness's own.
 A turn that completes a step of the delivery ring adds a row to the head table:
 `| 🔁 <the ticket, linked with its slug> · ✅ <each step this turn completed> |`.
 
-A reply in a turn another session's message started carries no table and no frame, over S4 and
-D3, save the ⚖️ table where the turn changed what waits on the user; text the turn wrote stands
+A reply in a turn another session's message started carries no table and no frame, over D3,
+save the ⚖️ table where the turn changed what waits on the user; text the turn wrote stands
 under its header in the next reply to the person.
 </straw-dog>
 
