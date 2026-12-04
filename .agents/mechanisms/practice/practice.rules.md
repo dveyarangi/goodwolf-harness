@@ -165,7 +165,7 @@ pointer.
 Make sure the errors follow error rules.
 
 Make sure to read and follow `/improve-comments` rules. Mark other pending actions — hotpaths that
-may need optimization, work with no named successor — as `TODO` too; without a ticket they are
+may need optimization, work with no named successor — as `TODO` too; naming no question they are
 notes, and the listing script reports them as guesses.
 </rule>
 
