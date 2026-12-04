@@ -338,3 +338,20 @@ What the first installs into `research-harness` showed, 2026-10-11:
   earlier person-side phrases came from the README it had read before installing.
 - A lead: the person meeting the harness is a consumer at an edge, and what is said to them may be a
   text derived from the product account and shipped in core.
+
+## An outside review counts what sets the harness apart — 2026-12-04
+
+The outside review kept in [external-review-2026-12-04.md](../../research/external-review-2026-12-04.md)
+(60364e1c) compared the harness with eight peers. It found the single mechanisms moderately original
+and their combination notably so. It narrowed what sets the harness apart to four things:
+
+- context drawn from a position among open questions;
+- what a document's kind says must change when it contradicts something;
+- the lifecycle of an instruction;
+- the person's place as what is optimised, the joint work of the person and the agents rather than
+  the agent.
+
+Its first pass also called the harness a persistent inquiry environment, and later withdrew its scores
+as flattering. These are the reviewer's words, not the person's. The lean asks for the strengths first,
+as outside reviews count them, so this review is one count for the front page's order of strengths,
+taken by a cold reader. Brought by the session Аудит и обслуживание.
