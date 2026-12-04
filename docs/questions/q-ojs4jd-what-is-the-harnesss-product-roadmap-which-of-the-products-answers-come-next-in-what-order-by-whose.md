@@ -5,8 +5,9 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is pain 2, cost, the user, 2026-11-25: "расход первым"; what follows it, open
+- **asks** the person, 2026-12-04
 - **opened** 2026-10-25T19:34:35Z
-- **struck** 3, last 2026-11-24T22:08Z
+- **struck** 4, last 2026-12-04T00:51Z
 
 ## Where it stands
 
