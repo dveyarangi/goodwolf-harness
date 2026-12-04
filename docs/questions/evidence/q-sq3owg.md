@@ -227,3 +227,18 @@ reads it whole against *Two readers*.
   practice, and the installed list of prefixes says "no other" beside `RULE:` and `PRODUCT:` in
   use;
 - nothing calls `/dream` or `/review-architecture`, and nothing reads a dream.
+
+## The other cut skills tried on a fresh agent, 2026-12-04
+
+One subagent, each situation answered from the one skill named for it: thirteen situations over
+mechanism, discover, edge, review-architecture, commit, devops and skill-up as cut. In each it did
+what the skill means: it carried a hand-edited block's sentence to the rules file before
+overwriting; wrote a rule two skills read into the rules file; retracted before removing a
+mechanism and asked of its records; sent a tasking with no house term and filed what came back
+unsummarised; kept three disagreeing accounts apart and marked the fourth refused; wrote
+`documented` for a check it had only read of; named a changed promise breaking and fixed neither
+side; took a picked interface to an align before any ticket; left another session's file out of
+its commit; created no repository without the person's word. Where it was left unsure and nothing
+was mended: how a pass is started outside the tree on a given host; which question a deepening is
+aligned on; that a commit by named paths with nothing staged cannot take a new file, which is the
+session mechanism's rule.
