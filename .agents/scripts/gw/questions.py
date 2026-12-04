@@ -2517,15 +2517,21 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
 
 def _landed(root: Path, current: str | None, left: str | None) -> str:
     """Where an `at` placed the session: the question, and the one it left when it moved (the user,
-    2026-10-03, amending parent decision 25)."""
+    2026-10-03, amending parent decision 25); leaving an open question, the reminder to rewrite its
+    `Where it stands` where the work on it stopped (q-rslc3e decision 7, the user, 2026-12-04)."""
     index = read_store(root).index
 
     def titled(identity: str) -> str:
         read = index.get(identity)
         return f"{identity} {read.question}" if read else identity
 
-    moved = f" (from {titled(left)})" if left and left != current else ""
-    return f"at {titled(current or '')}{moved}"
+    if not left or left == current:
+        return f"at {titled(current or '')}"
+    landed = f"at {titled(current or '')} (from {titled(left)})"
+    gone = index.get(left)
+    if gone is not None and gone.open:
+        landed += f"\nleaving {left}: if the work on it stopped, rewrite its `{WHERE_IT_STANDS[3:]}` before going on"
+    return landed
 
 
 def _clause(said: argparse.Namespace) -> Clause:

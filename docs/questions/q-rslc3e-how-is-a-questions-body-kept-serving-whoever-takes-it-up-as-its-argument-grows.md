@@ -61,5 +61,10 @@ and decisions waiting on them — and says which to close or take up; then this 
    only what is the person's is brought to them — the user, 2026-12-04: "А", to the agent's option A.
    Not: the person reading the raw list (B); nor closing this question with each flag left in its
    entry (C), where a flag sinks.
+7. **A session rewrites a question's `Where it stands` when it leaves it — moving to another question,
+   or clearing its context — where the work on it stopped** — the user, 2026-12-04: "при переходе и при
+   очищении сессии", to the agent's option of the leaving session, the `at` call reminding it. Not:
+   `/conclude`, which a standing session never runs, the agent's first proposal, withdrawn; nor the pass
+   with no person alone, which sees contradiction and never age.
 
 Evidence: [q-rslc3e](evidence/q-rslc3e.md)
