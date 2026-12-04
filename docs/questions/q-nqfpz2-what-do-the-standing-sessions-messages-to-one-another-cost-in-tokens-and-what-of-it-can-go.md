@@ -41,9 +41,12 @@ Proposed by the keeper, corrected:
   correcting the keeper's reading of it as a matter of cleared sessions: the sender always says
   whether it waits for an answer; one that forgot is read as waiting for an action, never for a
   report. The receiver then writes nothing; or, what matters to the sender's context, in the
-  message of its next turn; or, an action, to it at once. The shelf's *Before sending* already asks
-  the wait said and *Receiving* the silence; the receiver's held answer and the reading of a
-  forgotten wait are new, and no hook holds the sending.
+  message of its next turn; or, an action, to it at once. The sending is held since 2026-12-04: a
+  message without its `Waits:` line is refused at the host's call before a send, wired in
+  aa87350e — [q-2imbl7](q-2imbl7-does-a-message-to-another-session-meet-the-messages-shelf-at-the-moment-it-is-sent.md)
+  does-a-message-to-another-session-meet-the-messages-shelf, the person's «Missing Waits line» and
+  «Wire it». The receiver's held answer, and the forgotten wait read on a host with no such
+  call, are not yet written as a rule.
 - A word to every zone, no report asked back: S10 and the messages shelf already forbid the
   acknowledgement. Where a report was asked back, a rule failed to fire.
 
