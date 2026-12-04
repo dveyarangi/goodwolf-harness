@@ -37,8 +37,9 @@ rows of the `| ⚖️ Decisions |` table that opens the frame, above the decisio
 line each saying what is to be decided.
 
 Next: a row names its question by its id alone (decision 7), which the entry file's ⚖️
-paragraph, its Never an id alone and Q5 · a question is named by a link and its words are to
-say; their text waits on the person's word.
+paragraph, its Never an id alone — an exception a rule names, not this one — and Q5 · a question
+is named by a link and its words are to say; their text waits on the person's word. The turn-end
+hook stops taking a mark off by absence (decision 8), the store's change, the Хранилище session's.
 
 ## Decisions
 
@@ -72,7 +73,8 @@ say; their text waits on the person's word.
 5. The entry file's ⚖️ paragraph is rewritten to decisions 1 to 4, and the turn-end hook is built
    as described: it marks each question linked under ⚖️ and takes the mark off a question of the
    session's branch that carries one and is no longer under ⚖️: the person's "Оба да" *(the person,
-   2026-12-02, to the Голос session)*, to the text and the hook shown that turn.
+   2026-12-02, to the Голос session)*, to the text and the hook shown that turn. — the mark taken
+   off by absence overturned by decision 8, "Only the person's answer takes a mark off", 2026-12-04
 
 6. The rows under ⚖️ are plain lines, each saying what is to be decided, a little clearer than a
    label; the triad "what it is about, where it comes from and whose it is" of decision 1 is
@@ -87,5 +89,13 @@ say; their text waits on the person's word.
    the hook leaving a mark on a question no row names, which keeps rows free of ids but keeps a
    wait the person has answered until the agent takes it off; nor the id and its slug, the entry
    file's Never an id alone as it stood, which adds a slug to every row.
+
+8. Only the person's answer takes a mark off: the turn-end hook marks the questions named under ⚖️
+   and leaves on the mark of one no longer named, so that a session that leaves a wait out of its
+   table loses nothing; a wait answered and left marked is brought again, and the person says it
+   is decided. The id in a row keeps a wait that arises in a row from going unmarked; this keeps
+   a marked wait from dropping: the person's «и вообще да, метку должен снимать ответ» *(the
+   person, 2026-12-04, to the Голос session)*. Not: the mark taken off a question no longer under
+   ⚖️, decision 5's, which turns a row forgotten into a wait lost.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
