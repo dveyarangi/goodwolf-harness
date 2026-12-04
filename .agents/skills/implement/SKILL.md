@@ -50,9 +50,7 @@ it, never inside it — the name being the rule's heading or the bold lead of it
 word. A rule with no such name gets one in its record first. Code no such rule governs carries no
 pointer.
 
-**T14** Make sure the errors follow error rules.
-
-Make sure to read and follow `/improve-comments` rules. Mark other pending actions — hotpaths that
+**T14** Make sure to read and follow `/improve-comments` rules. Mark other pending actions — hotpaths that
 may need optimization, work with no named successor — as `TODO` too; naming no question they are
 notes, and the listing script reports them as guesses.
 </installed>

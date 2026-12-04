@@ -156,14 +156,12 @@ word. A rule with no such name gets one in its record first. Code no such rule g
 pointer.
 </rule>
 
-## T14 — errors and comments follow their rules
+## T14 — comments follow their rules
 
 - **target** `.agents/skills/implement/SKILL.md`
 - **authority** `/implement`'s own text, moved here on the user's word, 2026-11-16
 
 <rule>
-Make sure the errors follow error rules.
-
 Make sure to read and follow `/improve-comments` rules. Mark other pending actions — hotpaths that
 may need optimization, work with no named successor — as `TODO` too; naming no question they are
 notes, and the listing script reports them as guesses.
