@@ -154,18 +154,22 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   finding is a file, a line and a count, never what was met. Read by whoever runs it; a tree
   whose repository others read names it in its verification set. With `--all` it reads every
   file the repository speaks for, which core runs nowhere unasked: it is run when the list gains
-  a line, and by a pass with no person, where a tree's own rules have it run. The push reads
-  the same in every commit it sends, each file as that commit wrote it, and is refused on a
-  finding: a check of the tree alone passes a commit whose path a later one took out.
+  a line, and by a pass with no person, where a tree's own rules have it run. A push that
+  carries a file of the method reads the same in every commit it sends, each file as that
+  commit wrote it, and is refused on a finding: a check of the tree alone passes a commit whose
+  path a later one took out. A push of code alone starts no interpreter, and is not read.
 - **`--index`'s render** — *what exists* — read on request by someone asking what is declared. **Nothing runs it
   unasked**, and nothing consumes its output: it exists so the register never becomes a file, and
   a register nobody asks for is a register nobody needed.
 
 - **Its rules file** — *what must always hold* — `mechanism-shape.rules.md`, read by the installer alone, and by whoever
   amends a rule of the shape that other skills read. Its block is installed in `/maintain`, in
-  `/align`, in this mechanism's own skill, which reads R1 and R4 at incept, R5 when a rule
-  is written and R6 and R8 when a skill is, in `/skill-up`, which reads R5, R6 and R8 when a skill or a rule is written, and —
-  R7, the local file — in the entry file, where every session reads where a
+  `/align`, in this mechanism's own skill, which reads R1 *records are checked by their
+  maintainer script* and R4 *an index is derived* at incept, R5 *a mechanism's rule reaches the
+  entry file installed* when a rule is written and R6 *a part names its mechanism* and R8 *an
+  installed mechanism is reached by its rules, not by name* when a skill is, in `/skill-up`,
+  which reads R5, R6 and R8, so named, when a skill or a rule is written, and — R7 *a project's
+  answers live in its local file* — in the entry file, where every session reads where a
   project's answers live, and in `/verify`, where the check that holds a local block to its
   source is run and a drifted one is routed to the file rather than edited in place. **A rule two occasions read is installed everywhere it is read, the owner's own
   skill included** *(the user, 2026-09-20)*: the rules file is read by nobody at session time and
@@ -182,7 +186,7 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   mechanism* — the `Mechanism:` line a file an agent edits opens
   with: a skill a declaration names, and every script, test and hook a mechanism owns, under
   the scripts' folder or outside the core directory, naming its slug, so the agent meets the doc that governs the file where it works; a skill none names, `not
-  yet` as a straw dog at its authored home. Written by whoever adds the file, through R6; read by
+  yet` as a straw dog at its authored home. Written by whoever adds the file, through R6 *a part names its mechanism*; read by
   `--check` on every `/verify`, held to the parts tables both ways. Not a record of this
   mechanism: it is the file's own line, and no file lists them *(the user, 2026-09-20; every part
   that names its mechanism, 2026-10-11)*.
@@ -204,7 +208,8 @@ because nobody started it is indistinguishable from one that passed.
 
 **Absence is not clearance.** A clean run means nothing was caught. It never means the tree obeys.
 
-**Nothing refuses to retract the shape's own block from its own skill.** R1 and R4 are installed
+**Nothing refuses to retract the shape's own block from its own skill.** R1 *records are checked
+by their maintainer script* and R4 *an index is derived* are installed
 into this mechanism's instruction file by the same tool that retracts them, and an always-on
 mechanism cannot be retired. The shape's block absent from `/mechanism` under `--check` is the
 signal that the always-on mechanism has lost what it installed into itself, and the check is

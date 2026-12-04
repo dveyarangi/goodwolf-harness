@@ -164,8 +164,12 @@ straw dog's binding or a `TODO q-N`; a ticket never.
   Практика, written here until the cut's own record holds it, 2026-11-20 and 2026-11-21; a
   sixth session, Путь, written here the same way, 2026-11-21; Путь weighs and hands on, builds
   nothing and starts no work, 2026-11-22; what the person tells one session of another's zone
-  lands there on their words, with no draft sent back and no second asking, 2026-11-22; at once
-  and on a quote word for word, 2026-11-24, in the store's session: "(а) по цитате"; a session
+  lands there on their words, with no draft sent back and no second asking, 2026-11-22, and on a
+  quote word for word, 2026-11-24, in the store's session: "(а) по цитате" — the relay withdrawn
+  2026-12-04 for the session that may send the task on, the person's words quoted, waiting on
+  nothing, and points the person there: «просто сказать мне, чтобы за продолжением шел туда»,
+  then «"не та" сессия может отправить сообщение, это нормально, но заодно и перенаправить
+  пользователя и не ждать ответа»; a session
   for the voice and the look, cut from the keeper's, 2026-11-25: "это возможно новая сессия или
   роль по голосу и виду", then "Да, открывай"; core's own audit of the harness in another tree
   is the audit session's, 2026-11-27: "pass it to her", and written here 2026-11-28: "допиши

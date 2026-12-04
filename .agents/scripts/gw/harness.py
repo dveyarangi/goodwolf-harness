@@ -1898,7 +1898,8 @@ def pre_push(target: Path, remote: str, ref_lines: str) -> int:
 
 
 def _personal_refusals(target: Path, remote: str, ref_lines: str, home: Path) -> list[str]:
-    """What is the person's own, in every commit the push sends, whatever its paths: the copies
+    """What is the person's own, in every commit a push the hook hands over sends, whatever its
+    paths: the copies
     check each ref's last commit alone, and a commit that carries the home path is published by the
     push though a later one takes the path out. What cannot be listed refuses the push."""
     commits: list[str] = []

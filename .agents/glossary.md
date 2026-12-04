@@ -216,7 +216,7 @@ The body of the question a task stands on, where everything bearing on the task 
 _Avoid_: draft as a record type, scratch, notes.
 
 **Kind of turn**:
-What a turn is, said before its reply is drafted: on a question, a new question, a process, uncharted, or banter. The classification is Q1's, in the questions mechanism's rules file.
+What a turn is, said before its reply is drafted: on a question, a new question, a process, uncharted, or banter. The classification is Q1 *every message is placed before it is answered*, in the questions mechanism's rules file.
 
 **Kind of moment**:
 What a mechanism's moment carries: instructed by another mechanism, instructed from the wrong home, unowned by design, or not yet. The classification is the mechanism format's.

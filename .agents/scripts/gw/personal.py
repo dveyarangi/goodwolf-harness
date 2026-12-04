@@ -26,8 +26,8 @@ looked for, since a short one is an ordinary word: it goes on the list where it 
 letter is matched in either of its cases, in a file of UTF-8 and in one of UTF-16 that opens
 with its byte-order mark.
 
-The push reads it too, through `harness.py --pre-push`: each commit the push sends, each file as
-that commit wrote it.
+A push that carries a file of the method reads it too, through `harness.py --pre-push`: each
+commit the push sends, each file as that commit wrote it.
 
 Exit 0 when no file holds either, 1 when one does, 2 on usage.
 """

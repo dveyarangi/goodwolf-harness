@@ -3,6 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-pkpo3l
 - **state** open
+- **rung** development: a product slice, self-improvement: a rule
 - **asks** the person, 2026-12-04
 - **opened** 2026-12-04T00:52:41Z
 - **struck** 0, last 2026-12-04T00:52Z

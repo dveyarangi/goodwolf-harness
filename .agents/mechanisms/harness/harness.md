@@ -1,6 +1,6 @@
 # harness — a project that is not the origin holds core whole, at the ref it announces, and can take a later one
 
-- **instruction** `.agents/skills/harness/SKILL.md` — the four commands, install, update, check and the per-clone links, closing a file to agents on the person's word and opening one again, each refusal and what the person does, the first install's last step
+- **instruction** `.agents/skills/harness/SKILL.md` — the four commands, install, update, check and the per-clone links, closing a file to agents on the person's word and opening one again, what a refusal's message leaves unsaid, the first install's last step
 - **state** installed
 - **record of** what must always hold
 - **owner** core
@@ -186,7 +186,7 @@ its own.
 | reading a refusal and resuming | `.agents/skills/harness/SKILL.md` | |
 | offering to read a tree that has a method, and stopping for the person | `.agents/skills/harness/SKILL.md` | |
 | studying a tree that has a method and writing the report | `.agents/skills/harness/MEETING.md` | |
-| reading the tree again after a migration, as its verification | `.agents/skills/harness/MEETING.md` | |
+| reading the tree again after a migration, as its verification | <straw-dog question="q-n3pc22">`.agents/skills/harness/MEETING.md`</straw-dog> | |
 | populating the local file after the first install | `.agents/skills/harness/SKILL.md` | |
 | changing one of the tree's settings by the agent's call, or showing how the harness is set up here | `.agents/skills/harness/SKILL.md` | |
 | closing a file to agents on the person's word, and opening one again | `.agents/skills/harness/SKILL.md` | |
@@ -203,7 +203,7 @@ its own.
 | telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule<straw-dog question="q-j2ryiq">; and that a list stands under the list's former name, which no call reads</straw-dog> | `.agents/scripts/gw/before_tool.py` | |
 | recording, per clone, the interpreter the hooks run under | `.agents/scripts/gw/harness.py` | |
 | writing the clone's `pre-push` inside the project, or giving the line beside another's hook | `.agents/scripts/gw/harness.py` | |
-| checking a push in a copy of what it sends, and refusing it on a finding | `.agents/scripts/gw/harness.py` | |
+| checking a push in a copy of what it sends, and each commit it sends for what is the person's own, and refusing it on a finding | `.agents/scripts/gw/harness.py` | |
 | showing a running session, with its next message, what changed in the entry file since its context took it in | `.agents/scripts/gw/entry_notice.py` | |
 | removing one mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
 | turning a clean clone of the origin, standing where the project was meant, into an install | `.agents/scripts/gw/harness.py` | |
@@ -248,6 +248,7 @@ would otherwise fail the shape check for the same absence the report already nam
 | a check the push runs | `.agents/scripts/gw/tickets.py` | `ticket` |
 | a check the push runs | `.agents/scripts/gw/edges.py` | `edge` |
 | a check the push runs | `.agents/scripts/gw/maintain.py` | `maintain` |
+| the reading of each commit the push sends for what is the person's own | `.agents/scripts/gw/personal.py` | `mechanism-shape` |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the listing script | `.agents/scripts/gw/straw_dogs.py` | `maintain` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
