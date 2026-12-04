@@ -1,21 +1,24 @@
 ---
 name: recall
-description: Determine where the project stands and what to work on next, with the decisions already taken surfaced alongside the questions genuinely still open. Use when asked what is next, where things stand, or to continue or pick up work.
+description: Determine where the project stands and what to work on next. Use at the start of every conversation, and when asked what is next, where things stand, or to continue or pick up work.
 ---
 
 Mechanism: session
 
+Find where the work actually stands and what comes next, reopening nothing settled. Read what
+bears on the item in flight, following its references until they converge; survey more widely
+only when nothing is in flight.
 
-Your goal is to find out the actual state of the project and the current and/or next things to focus on, without re-opening anything already settled. Start from the path and the last session, and read what bears on the item in flight; survey more widely only when nothing is in flight or the trace meets a gap.
-
-- Investigate last sessions and actual tickets against the roadmap/version plan and find out where are we standing. Sessions, `tickets/done` and `rfc/done` are dated snapshots — read them for *why*, never for *whether* something is still open. Check `git status` and recent log too: uncommitted work is part of the actual state.
-- An open ticket or RFC whose work has landed in the tree, but whose acceptance criteria are not all checked, is the next session's first item. The still-open ticket is the evidence the work is unfinished; a session record is not. Live verification that could not complete in the shipping session is the usual remainder.
-- Read the architecture and the open questions for the decisions and items that bear on it; look up a question's resolution or state wherever it lives — most pending items are at least referenced in existing documentation. Be thorough about the item in flight: follow its references until they converge, rather than reading each doc in isolation.
-- Every question you surface as open must cite where it is *still* open — in a maintained doc (the question store, architecture, ADRs, glossary, edge records) or in the working tree. Otherwise it is settled: cite the deciding artifact instead, including the code where the code settled it. A question with no home at all is a documentation gap, so report it as one.
-- Build a compact summary of current state of the project and bring up all relevant items for current or next task, including the decisions already taken that bear on it, each with its reference.
-
-- In case of ambiguity, present it to the user. In case when continuation requires decision making, invoke /align skill.
-- The candidates for what is next are the path's; recommend one and say why. A last session's handoff is a list of candidates, not an order.
+- Session records, `tickets/done` and `rfc/done` are dated snapshots: read them for *why*, never
+  for *whether* something is still open. `git status` and the recent log are part of the state:
+  uncommitted work is some session's.
+- An open ticket whose work has landed but whose criteria are not all checked is unfinished: the
+  still-open ticket is the evidence, never a session record. It is a candidate like any other.
+- Every question you surface as open cites its entry in the store; one with no entry is opened
+  there. Otherwise it is settled: cite the record that settled it, the code included where the
+  code did.
+- The candidates for what is next are the path's; recommend one and say why. A last session's
+  handoff is a list of candidates, not an order.
 
 ## Installed from other mechanisms
 
