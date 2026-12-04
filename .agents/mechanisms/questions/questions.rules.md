@@ -107,6 +107,17 @@ same* — it is named. A question the store does not hold yet is written out, ne
 ticket it will belong to.
 </rule>
 
+## Q7 — a question's standing is rewritten as the session leaves it
+
+- **target** `AGENTS.md`
+- **authority** the user, 2026-12-04, "при переходе и при очищении сессии", q-rslc3e how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows decision 7; a compaction in place of a clearing, the user, the same day, «вноси Q7 и напоминание после сжатия»
+
+<rule>
+Rewrite a question's `Where it stands` whole where the work on it moved since it was last written:
+as you leave it by an `at` on another, before you clear your own context, and after a compaction,
+on the question you stand on.
+</rule>
+
 ## Q6 — a decision lands as it is made
 
 - **target** `.agents/skills/align/SKILL.md`

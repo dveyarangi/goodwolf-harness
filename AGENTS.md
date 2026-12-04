@@ -146,6 +146,10 @@ link to its entry and its question follows as the window writes it; every other 
 unlinked. No word stands in for a question a reader has not been shown — *as before*, *the
 same* — it is named. A question the store does not hold yet is written out, never named after the
 ticket it will belong to.
+
+**Q7** Rewrite a question's `Where it stands` whole where the work on it moved since it was last written:
+as you leave it by an `at` on another, before you clear your own context, and after a compaction,
+on the question you stand on.
 </installed>
 
 <installed by="session">
