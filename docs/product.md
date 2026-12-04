@@ -34,33 +34,16 @@ reaching the agent before every message.
 1. **The agent is ineffective.** It does not reach the intended result: work called done that does
    not work, or is not what was meant.
 2. **The agent is costly or slow.** *(the user, 2026-12-04)*
-3. **The person's agency is off its point.** Agency is a scale, and it fails at both ends.
-   - **Too little: loss of control.** Decisions that matter are taken without the person, and the
-     shared picture drifts from theirs. They narrow their own thinking to what the agent can hold,
-     because whatever is not the task in hand evaporates. The project stops being theirs to steer.
-   - **Too much: micromanagement.** The person re-explains, re-checks, approves each step, and
-     babysits work the agent could carry.
+3. **The person is in the wrong place.** Left out of what matters, or pulled into every step.
+4. **The person can't tell what works.** Neither in their own project nor in what they are
+   offered.
 
-   The right point puts the person where the work needs them or where they choose to be, and
-   nowhere else *(the user, 2026-12-02)*:
+## Where the person stands
 
-   - where models are known to be weak;
-   - at the decisions that bear load — to understand them, steer them, and explain what matters;
-   - where they want to learn: the work that grows what they can take on;
-   - where a mistake cannot be undone — a secret, a destruction, what leaves the project;
-   - where what the project is for, and what comes next, is decided;
-   - where the agent persuades — a contradiction no one named, a claim on thin footing, a
-     paraphrase taken for fact;
-   - where the way of working itself changes;
-   - where the agent's picture of the project breaks, the unexpected;
-   - at the seams between sessions and between areas.
-
-   There the person can think freely, jumping from topic to topic, and lose nothing.
-4. **I don't know what works and what doesn't.** Not in my own project — a check I trust may run
-   nothing, a rule may never reach its moment, the next step may be written nowhere — and not in
-   what I am offered, which I cannot try without letting it in. A comparison of lists stands in
-   for an answer, and I decide on how a thing describes itself rather than on what it does in my
-   work.
+Where the work needs them or where they choose to be, and nowhere else *(the user, 2026-12-02)*:
+where models are weak; at the decisions that bear load; where they want to learn; where a mistake
+cannot be undone; where what the project is for and what comes next is decided; where the agent
+persuades; where the way of working changes; where the agent's picture breaks; at the seams.
 
 ## Goals with no guarantee yet
 
@@ -187,10 +170,10 @@ Read by column:
 - **1 Ineffective** has the most answers, and most of them are in place.
 - **2 Costly or slow** has no session overwriting another's write; it waits most on a lighter path for
   small work, and on its cost counted.
-- **3 Agency** rests on the load-bearing test, HITL and the dial, visible footing and the exploration
-  space. The dial lets the person move the point on the scale; its absent row is a record of where
-  models are weak.
-- **4 Not knowing what works** rests on the checks the front page puts to the reader and the
+- **3 Wrong place** rests on the load-bearing test, HITL and the dial, visible footing and the
+  exploration space. The dial lets the person move where they stand; its absent row is a record of
+  where models are weak.
+- **4 Can't tell what works** rests on the checks the front page puts to the reader and the
   study: the page carries the checks and the study's text ships; whether either shows a reader
   what works is not graded yet.
 - **G1** rests on one source of truth, maintenance — now with a pass that sweeps the tree with no

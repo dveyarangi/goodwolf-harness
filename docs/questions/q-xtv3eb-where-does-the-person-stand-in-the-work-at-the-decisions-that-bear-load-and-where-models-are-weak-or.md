@@ -44,6 +44,6 @@ Next: q-p3khdo's step, the person deciding where their plan of learning comes fr
    of the project breaks; at the seams between sessions and areas. Those points stay visible as the
    agent's autonomy grows, through intermediate artifacts the person can read *(the user,
    2026-12-02, on the product session's draft)*. Not: a fourth goal standing apart — it is the way
-   to see these points. → [the product document](../product.md), pain 3 and G4
+   to see these points. → [the product document](../product.md), *Where the person stands* and G4
 
 Evidence: [q-xtv3eb](evidence/q-xtv3eb.md)
