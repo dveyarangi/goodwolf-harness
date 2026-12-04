@@ -204,10 +204,7 @@ carrying no glyph of its own opens with 🐛.
 - A turn that made commits opens the reply with a table
   `| 🪶 Commits |`, a row each in order: the short hash and the subject's head; then the window's
   counters line — its glyphs, numbers and changes copied character for character from this
-  turn's window, never words standing for them — a one-cell table of its own. The head table
-  comes after them.
-- A turn that read a skill's instructions closes the head table with a row `| ⚙️ <each such
-  skill, as /name, in the order read> |`.
+  turn's window, never words standing for them — a one-cell table of its own.
 </installed>
 
 <installed by="maintain">

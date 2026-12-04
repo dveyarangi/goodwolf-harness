@@ -4,7 +4,6 @@
 - **part of** q-53jkvy
 - **state** open
 - **rung** self-improvement: the method, development: a product slice
-- **asks** the person, 2026-12-04
 - **opened** 2026-12-04T00:05:12Z
 - **struck** 0, last 2026-12-04T00:05Z
 
@@ -31,10 +30,14 @@ under 1% each. Link targets, mostly paths to question entries, took 20.3% of all
 every element. The rules every session reads: the reply's form and debugging's block, 940 of the
 entry file's 4,840 words at v146.
 
-Open: which parts go, shrink or move behind `debug`; whether a question in a reply is linked at
-every mention.
+Agreed (the person, 2026-12-04, decisions 3 and 4): a question is linked at its first mention in a
+reply only, sent to the Хранилище session for the questions mechanism's rule; the head table goes
+with its rows, sent to the Хранитель session for the entry file, the skills row going from
+debugging's D3 with it.
 
-Next: the person decides what to cut first.
+Open: what else goes, shrinks or moves behind `debug`.
+
+Next: the two cuts land with their holders; nothing waits on the person.
 
 ## Decisions
 
@@ -43,5 +46,12 @@ Next: the person decides what to cut first.
 2. The 🪢 table goes, with the rules tied to it: the person's "шапку 🪢 можно думаю убрать уже, как и
    связанное с ней правила. агенты вроде работают нормально, не путаются. шапка была нужна чтобы
    агенты видели друг друга, а я их" *(the person, 2026-12-04, to the Голос session)*.
+
+3. A question is linked at its first mention in a reply only, later named by its id and slug: the
+   person's "Оба", to that cut and the next, put together *(the person, 2026-12-04, to the Голос
+   session)*.
+4. The head table goes, with its rows — the question, those opened and closed, the delivery step,
+   the skills read: the same "Оба" *(the person, 2026-12-04, to the Голос session)*. Not kept for
+   the 🌱 and ✅ rows: the reply says in words what it opened and closed.
 
 Evidence: [q-u3466q](evidence/q-u3466q.md)

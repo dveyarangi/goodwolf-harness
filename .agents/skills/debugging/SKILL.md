@@ -2,8 +2,7 @@
 name: debugging
 description: >-
   Use when asked what a tree shows of its own working — the announce line, the marks a paragraph
-  carries, the commits and counters tables that open a reply and the skills row that closes its head
-  table — where that text comes from, or whether a tree shows it at all.
+  carries, the commits and counters tables that open a reply — where that text comes from, or whether a tree shows it at all.
 ---
 
 Mechanism: debugging

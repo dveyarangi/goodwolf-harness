@@ -8,8 +8,7 @@
 ## How it works
 
 What a reply shows of the machinery behind it — a session's announce line, the marks a paragraph
-carries, the commits and counters tables that open a reply and the skills row that closes its head
-table — is this mechanism's text. It reaches a tree as installed
+carries, the commits and counters tables that open a reply — is this mechanism's text. It reaches a tree as installed
 blocks, each rule conditioned on `debug`, which the project sets in its local file: at `on` the
 block shows the working, at `off` it holds the plain reading that keeps it out, and a session
 reads no switch to know which. One text never
