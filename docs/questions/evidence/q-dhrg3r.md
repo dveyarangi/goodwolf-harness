@@ -51,4 +51,4 @@ that turn for 26 (34%); the rest came from an earlier turn (8), a file read or g
 own `open` (5), `--tree` (4). The wake is mostly saved to a file by the host, which shows the agent
 its first 2 KB: its path ahead, asking and sessions sections were seen at no move. Caveats: an id in
 the window is matched as text, not shown to have led the agent; 115 moves is a small sample. The
-script and its tables: `C:\Users\fimar\AppData\Local\Temp\winmeasure\` on the person's machine.
+script and its tables stay on the person's machine, outside the tree.
