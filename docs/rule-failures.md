@@ -2488,6 +2488,32 @@ the trial above: a commit of another session's lines that the hook let by.
 
 **Disposition:** open with the trial.
 
+**Struck 2026-12-04 — a fifth time, by a file the installer derives.**
+
+**Source**
+
+- Claude desktop app · unknown · 2026-12-04T00:07Z — the practice's session, no case yet; commit ea8968ce, as the store's session, whose lines it took, told the keeper the same day.
+
+**Rule in play:** the same, S5, in `/commit`: the paths named, each one this session wrote.
+
+**What happened.** Two sessions amended rules of their own mechanisms on one word of the person's, in
+the same minutes. The practice's session reinstalled its rule and committed the entry file by its
+path. The entry file is derived: the installer writes into it every mechanism's rules as their files
+stand in the working tree, and the store's two rules files stood there changed and uncommitted. So
+the entry file went out carrying the store's installed blocks twenty seconds before the store's own
+commit of their source, cc3657f3. Nothing was lost; the lines were the ones meant.
+
+**Why it did not fire.** The path was named, and the session had written the file — by running the
+installer. No reading of S5 catches it: a derived file is every session's whose source it is derived
+from, and a path names all of it. This is the keeper's reading.
+
+**Proposed amendment:** none of wording. It is a second shape of the same want, a commit held to
+its own session's lines, and for a derived file a narrower one could hold it: the installer run for
+one mechanism writing that mechanism's blocks alone. Neither is built; both are
+[q-hl5hs3](questions/q-hl5hs3-how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote.md)'s to weigh.
+
+**Disposition:** open with the trial.
+
 ## 55. A decision abandoned twelve days earlier was carried as waiting in six replies running — 2026-10-20
 
 **Source cases, retrospective extraction:**
