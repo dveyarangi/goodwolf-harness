@@ -7,6 +7,7 @@
 - **realizes** A16 "Each reply shows its footing"
 - **rung** self-improvement: a rule
 - **lean** 2026-10-19: a proposed or landed text names the file it goes into, linked, and its section (v97)
+- **asks** the person, 2026-12-04
 - **opened** 2026-10-07T11:46:46Z
 - **struck** 8, last 2026-10-19T19:06Z
 

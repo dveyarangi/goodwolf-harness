@@ -5,6 +5,7 @@
 - **state** open
 - **rung** development: a feature, self-improvement: the method
 - **lean** 2026-10-20: speech marked in a skill's What the person hears, work untold; /recall, /harness, /maintain and the entry file (v94, v95) speak from it, graded on the speech bench; Q2 takes, never reports; waits on a case for the reply after /recall's reads and on /maintain's store words
+- **asks** the person, 2026-12-04
 - **opened** 2026-10-18T14:12:05Z
 - **struck** 2, last 2026-10-26T09:41Z
 
