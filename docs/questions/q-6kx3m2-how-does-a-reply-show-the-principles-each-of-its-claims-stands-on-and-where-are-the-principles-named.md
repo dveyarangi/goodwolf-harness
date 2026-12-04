@@ -34,12 +34,14 @@ is not what stands: the user overturned it on 2026-10-08 and 2026-10-10 into the
 frame names the statement, 2026-10-10*).
 
 **Graded.** The person read the marks and keeps them for now: "Пометки 💡 в ответах оценил,
-оставляем пока" (decision 1; the person, 2026-12-04, to the Голос session). The owner ticket's two
-criteria that waited on that reading —
-[01-0011.0110.0020](../tickets/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md) — are the
-Практика session's to tick.
+оставляем пока" (decision 1; the person, 2026-12-04, to the Голос session). It ticks the owner
+ticket's grading criterion, dbd657de, in
+[01-0011.0110.0020](../tickets/01-0011.0110.0020-a-paragraph-shows-what-it-stands-on.md).
 
-Next: nothing waits on the person; the question closes with its ticket.
+**Open.** The ticket's last criterion — that at least one 無 mark named a principle the list lacked,
+or that the person recorded none did — which the Практика session has put to the person.
+
+Next: the question closes with its ticket, once that criterion is answered or set aside.
 
 ## Decisions
 
