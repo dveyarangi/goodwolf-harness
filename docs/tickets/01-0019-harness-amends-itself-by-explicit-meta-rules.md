@@ -6,7 +6,7 @@
 - **Minted:** 2026-09-14
 - **Related:** [`/mechanism`](../../.agents/skills/mechanism/SKILL.md) holds this responsibility
   today and [`/skill-up`](../../.agents/skills/skill-up/SKILL.md) is its neighbour;
-  [01-0017.0010](./01-0017.0010-terms-defined-before-they-land.md) — the first registered failure
+  [01-0017.0010 terms-defined-before-they-land](./01-0017.0010-terms-defined-before-they-land.md) — the first registered failure
   proposes an amendment to `/align` that should land with that ticket's rewrites, not ahead of them
 - **Answers:** [q-tt733j how-does-the-harness-amend-its-own-rules-by-stated-meta-rules](../questions/q-tt733j-how-does-the-harness-amend-its-own-rules-by-stated-meta-rules.md)
 - **Outcome:** Amending the harness's own rules follows stated meta-rules — how a failure is
@@ -91,5 +91,5 @@ decision 1, the user, 2026-10-25. What is known to be in scope:
 ## Out of scope
 
 Deleting a rule on accumulated failures, refused at minting. The glossary mechanism and the
-dev-method mechanism, which are [01-0017](./01-0017-every-skill-and-document-has-named-producers-and-consumers.md)'s children. Group install
+dev-method mechanism, which are [01-0017 every-skill-and-document-has-named-producers-and-consumers](./01-0017-every-skill-and-document-has-named-producers-and-consumers.md)'s children. Group install
 targets — [q-2bhjm6](../questions/q-2bhjm6-how-does-a-group-install-target-resolve-to-a-file-and-an-anchor-in-each-member.md).

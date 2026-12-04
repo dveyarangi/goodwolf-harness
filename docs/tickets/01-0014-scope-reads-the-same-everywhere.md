@@ -6,7 +6,7 @@
 - **Minted:** 2026-09-06
 - **Depends on:** [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
   (the structure scope is a subtree of, if its align confirms that; height, half of what scope
-  was stated against, is depth in it — [01-0012](./done/01-0012-hierarchy-coherent.md), closed)
+  was stated against, is depth in it — [01-0012 hierarchy-coherent](./done/01-0012-hierarchy-coherent.md), closed)
 - **Answers:** [q-frdx34 what-is-scope-in-one-account-the-whole-harness-points-at](../questions/q-frdx34-what-is-scope-in-one-account-the-whole-harness-points-at.md)
 - **Outcome:** Scope — the extent of what a pass, a ticket or a document covers — has one account,
   and every scope statement across the harness either is that account or points at it.
@@ -15,14 +15,14 @@
 
 [AGENTS.md](../../AGENTS.md) and the process, its page removed 2026-11-22, the home of
 each of its parts named in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md). Sibling of
-[01-0012](./done/01-0012-hierarchy-coherent.md), on the same argument for staying out of
-[01-0010](./01-0010-a-shared-harness-improves-without-losing-project-conventions.md).
+[01-0012 hierarchy-coherent](./done/01-0012-hierarchy-coherent.md), on the same argument for staying out of
+[01-0010 a-shared-harness-improves-without-losing-project-conventions](./01-0010-a-shared-harness-improves-without-losing-project-conventions.md).
 
 ## Impact
 
 **2026-09-06.** 37 scope statements across 12 files; heaviest in `maintain/SKILL.md` (11),
 `docs/process.md` (5), `TICKET-FORMAT.md` (4). Eight files overlap
-[01-0012](./done/01-0012-hierarchy-coherent.md)'s set. Verdict: proceed, strictly after 01-0012.
+[01-0012 hierarchy-coherent](./done/01-0012-hierarchy-coherent.md)'s set. Verdict: proceed, strictly after 01-0012.
 Amending 01-0012's prose at a shared site is this ticket's completion, not a reopened decision.
 
 ## Why this exists
@@ -44,8 +44,8 @@ coverage honestly.
 - Every existing scope statement reconciled against it, dispositioned as pointer, correction, or
   deliberate keep with a reason.
 - The relationship to height stated. Height became depth in a structure of open questions at
-  [01-0012](./done/01-0012-hierarchy-coherent.md)'s close, 2026-09-28, kept by
-  [01-0011.0100](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md); the candidate this
+  [01-0012 hierarchy-coherent](./done/01-0012-hierarchy-coherent.md)'s close, 2026-09-28, kept by
+  [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md); the candidate this
   ticket's align tests first is that a pass's scope is a subtree of that structure, which would
   reduce this account to it.
 
@@ -56,7 +56,7 @@ coverage honestly.
 - What a scope must name to be declarable — `/maintain` already asserts "the work and its
   dependencies", which is a rule with no home.
 - Hosting of the operational rules is deferred to
-  [responsibility](./01-0016-each-skill-owns-its-own-responsibility.md), as in 01-0012.
+  [01-0016 each-skill-owns-its-own-responsibility](./01-0016-each-skill-owns-its-own-responsibility.md), as in 01-0012.
 
 ## Acceptance criteria
 

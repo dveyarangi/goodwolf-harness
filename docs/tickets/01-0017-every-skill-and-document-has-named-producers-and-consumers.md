@@ -4,7 +4,7 @@
 - **Status:** Planned (scope precedes)
 - **Type:** HITL
 - **Minted:** 2026-09-06
-- **Depends on:** [The shape is checked mechanically](./done/01-0011.0050-shape-checked.md) (a proven
+- **Depends on:** [01-0011.0050 shape-checked](./done/01-0011.0050-shape-checked.md) (a proven
   shape and a working check, so applying it to the rest is application rather than design);
   [01-0011.0060 mechanism-rechecked-when-governing-moves](./done/01-0011.0060-mechanism-rechecked-when-governing-moves.md);
   [01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md) (where a mechanism's boundary falls is a
@@ -28,7 +28,7 @@ the work survives whole. What changed is its vocabulary and its place in the ord
 
 ## A recipient receives skills written in a vocabulary they do not receive
 
-**Surfaced 2026-09-07** during [01-0011.0010](./done/01-0011.0010-mechanism-declared.md)'s fifth
+**Surfaced 2026-09-07** during [01-0011.0010 mechanism-declared](./done/01-0011.0010-mechanism-declared.md)'s fifth
 planning pass, and it belongs here by subject rather than by where it was found.
 
 `/mechanism` will use **Mechanism**, **Moment**, **Doc**, **Evidence**, **Part** and **Tier**
@@ -42,7 +42,7 @@ written in a vocabulary their glossary does not contain. The naming-a-convention
 cover it: what is exempt is naming the path; what is missing is the content behind it.
 
 **Resolved for the glossary, and only for the glossary** *(the user, 2026-09-07)*, in
-[01-0011.0010](./done/01-0011.0010-mechanism-declared.md) — because that slice adds **Part**, and a new
+[01-0011.0010 mechanism-declared](./done/01-0011.0010-mechanism-declared.md) — because that slice adds **Part**, and a new
 core term landing in the instance half would be the same defect committed while describing it.
 `.agents/glossary.md` takes the method's vocabulary and travels; `docs/glossary.md` keeps the
 project's domain. The corpus already assumed that split: `/align`, `/tdd`, `/implement` and
@@ -71,7 +71,7 @@ wanted is a mechanism doc; the composing rule is the shape check; the enforcemen
 
 **2026-09-10, on carving out the first conversion.** Assessed inline during the align that produced
 it rather than through an `/impact` pass, and no split was drafted: one ticket,
-[01-0017.0010](./01-0017.0010-terms-defined-before-they-land.md).
+[01-0017.0010 terms-defined-before-they-land](./01-0017.0010-terms-defined-before-they-land.md).
 
 *Blast radius.* Six current homes for glossary rules — `/align`'s two sections, `GLOSSARY-FORMAT.md`
 on `/align`'s shelf, the two glossaries' preambles, one-liners in `/implement`, `/tdd`, `/dream`,
@@ -80,11 +80,11 @@ docs. Plus `AGENTS.md`, which would take **the first installed block any mechani
 tier 1**; every rules file today targets a `SKILL.md`.
 
 *Hidden edges.* The tier-1 line and the injected block may be one fact in two homes, which is
-[01-0018](./01-0018-rules-reach-the-occasion-they-are-for.md)'s unsettled rule and must not be settled here. Group
+[01-0018 rules-reach-the-occasion-they-are-for](./01-0018-rules-reach-the-occasion-they-are-for.md)'s unsettled rule and must not be settled here. Group
 targets now have three shapes wanting them and cannot resolve while nineteen skills belong to no
 mechanism, so the interim is explicit targets plus a new maintenance duty when a target skill
 appears. `AGENTS.md` has no installer, which makes
-[01-0010.0130](./done/01-0010.0130-harness-installs-into-another-tree.md) a dependency rather than a
+[01-0010.0130 harness-installs-into-another-tree](./done/01-0010.0130-harness-installs-into-another-tree.md) a dependency rather than a
 neighbour.
 
 *Leave alone.* The glossary records, their format, and the method-versus-project collision rule —
@@ -136,7 +136,7 @@ The other direction is unwatched too: `docs/pacer.md` and two of the three
 ## What to build
 
 - Every remaining mechanism in this tree declared to the shape
-  [paired close](./done/01-0011.0010-mechanism-declared.md) proved: its parts named with their owners,
+  [01-0011.0010 mechanism-declared](./done/01-0011.0010-mechanism-declared.md) proved: its parts named with their owners,
   its three property states stated, each absence carrying its kind and, where it is a gap, a ticket.
 - Every installed skill named by a mechanism or placed in the allowlist with its reason. ~~Eleven
   are installed~~ — **twenty-two, as of 2026-09-09**, when `/recall`, `/edge`,
@@ -150,7 +150,7 @@ The other direction is unwatched too: `docs/pacer.md` and two of the three
   references removed from `/align`, `/plan`, `/ticket` and `/maintain`. The check surfaces these on
   its first run over a tree that declares more than one mechanism. **`concerns.md`'s owner is
   decided, 2026-09-28**: the `questions` mechanism,
-  [01-0011.0100](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md), whose store the
+  [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md), whose store the
   file becomes an entry set or a view of; `docs/adr/` stays open here.
 
 ## Routed here at `01-0011.0022`'s align, 2026-09-07
@@ -183,7 +183,7 @@ held anywhere.
   about what core may lean on. Two declarations carry such rows today.
 - **The map of missing instructions has homes here** *(the user, 2026-09-07)*. Every `not yet`
   and `embedded` row a declaration carries is maintenance owed to a skill not yet through
-  `/mechanism`'s inception. [.0050](./done/01-0011.0050-shape-checked.md)'s report is the map; this
+  `/mechanism`'s inception. [01-0011.0050 shape-checked](./done/01-0011.0050-shape-checked.md)'s report is the map; this
   ticket gives each row a home — an inception ticket for the mechanism that owns the missing
   rule, or an injection into a target once its owner is declared. An absence should say which fix
   it wants: **a rule injected from a mechanism not yet declared**, **a rule that cannot be
@@ -231,10 +231,10 @@ with it: record files changed since the last maintenance, due at N.
 
 ## Out of scope
 
-`/edge` and `docs/edge/` — [01-0010.0100](./01-0010.0100-the-remaining-named-corpus-arrives.md) owns the Edge
+`/edge` and `docs/edge/` — [01-0010.0100 the-remaining-named-corpus-arrives](./01-0010.0100-the-remaining-named-corpus-arrives.md) owns the Edge
 half, down to whether `/maintain`'s Edge-record check has records to check. What each skill *owns*
-is [01-0016](./01-0016-each-skill-owns-its-own-responsibility.md)'s; this is what each mechanism is made of.
-Whether a rule *arrives* at its occasion is [01-0018](./01-0018-rules-reach-the-occasion-they-are-for.md)'s.
+is [01-0016 each-skill-owns-its-own-responsibility](./01-0016-each-skill-owns-its-own-responsibility.md)'s; this is what each mechanism is made of.
+Whether a rule *arrives* at its occasion is [01-0018 rules-reach-the-occasion-they-are-for](./01-0018-rules-reach-the-occasion-they-are-for.md)'s.
 Building the shape and proving it on one mechanism is
 [01-0011](../spec/01-0011-mechanism-shape.md)'s children; this applies what they proved.
 Relocating `docs/architecture.md`'s script contracts, which moves for a different reason.

@@ -11,7 +11,7 @@ Once the work is said, pass a **necessity gate** before exploring design: name t
 
 Problem before machinery: read back the concrete failures and my own earlier words from the records, the question and every open question under it first, before any design question. A new term is a decision, not a convenience; when I do not follow, go more concrete.
 
-Interview me relentlessly until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one, each question with your recommended answer.
+Interview me relentlessly until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions, each question with your recommended answer.
 
 Wait for my answer before continuing. Do not use the platform's question format; output plain md.
 

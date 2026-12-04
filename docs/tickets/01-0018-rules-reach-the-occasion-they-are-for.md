@@ -4,9 +4,9 @@
 - **Status:** Planned (responsibility precedes)
 - **Type:** HITL
 - **Minted:** 2026-09-06
-- **Depends on:** [Each skill owns its own responsibility](./01-0016-each-skill-owns-its-own-responsibility.md)
+- **Depends on:** [01-0016 each-skill-owns-its-own-responsibility](./01-0016-each-skill-owns-its-own-responsibility.md)
   (a rule must be correctly owned before its arrival can be checked)
-- **Related:** [01-0010.0120](./01-0010.0120-what-each-host-says-without-being-asked.md) — **surfaced 2026-09-07:**
+- **Related:** [01-0010.0120 what-each-host-says-without-being-asked](./01-0010.0120-what-each-host-says-without-being-asked.md) — **surfaced 2026-09-07:**
   this ticket's *where it cannot be, the gap is named* assumes an answer about what the hosts can
   deliver that nobody has established. That ticket establishes it; this one decides what to do
   with the gaps that remain.
@@ -16,8 +16,8 @@
 
 ## Parent
 
-[AGENTS.md](../../AGENTS.md). Sibling of [01-0012](./done/01-0012-hierarchy-coherent.md),
-[01-0014](./01-0014-scope-reads-the-same-everywhere.md) and [01-0016](./01-0016-each-skill-owns-its-own-responsibility.md), the
+[AGENTS.md](../../AGENTS.md). Sibling of [01-0012 hierarchy-coherent](./done/01-0012-hierarchy-coherent.md),
+[01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md) and [01-0016 each-skill-owns-its-own-responsibility](./01-0016-each-skill-owns-its-own-responsibility.md), the
 fourth rule refactor. All four now run after
 [the mechanism shape](../spec/01-0011-mechanism-shape.md).
 
@@ -47,7 +47,7 @@ opening, beside *Begin every alignment with a necessity gate*. The installer pla
 mechanism per target, so moving it means moving P7 with it. Rule failures 3 and 4 were both
 rules sitting in the wrong place; if P10 fails to fire, its placement is the first suspect, and
 this ticket owns the answer. **Observed 2026-10-02:** it fired — an align on
-[01-0011.0100](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) opened with what the
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) opened with what the
 ticket is, before the necessity gate. P11, installed beside it the same day, governs the end of an
 align, where the block sits.
 
@@ -56,7 +56,7 @@ session removed the queue's path from tier 1: `/recall`'s pointer block went, be
 named is shared rather than local, and the entry file's opening block lost the same pointer for the
 same reason. Both edits were right by the rule they applied. The queue is still declared in core —
 in [`TICKET-FORMAT`](../../.agents/skills/ticket/TICKET-FORMAT.md)'s queue section, which is itself
-inside a straw dog bound to q-cao36l, the question [01-0011.0040](./done/01-0011.0040-the-ticket-list-is-rendered-never-copied.md)
+inside a straw dog bound to q-cao36l, the question [01-0011.0040 the-ticket-list-is-rendered-never-copied](./done/01-0011.0040-the-ticket-list-is-rendered-never-copied.md)
 answers — but a waking
 session now meets it nowhere, and wake still lands on `/align` by the pacer's straw dog rather than
 on the `/recall` installed the same day.

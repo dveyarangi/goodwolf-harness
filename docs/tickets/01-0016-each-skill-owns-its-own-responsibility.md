@@ -4,14 +4,14 @@
 - **Status:** Planned (hierarchy, scope and the mechanisms' declaration precede)
 - **Type:** HITL
 - **Minted:** 2026-09-06
-- **Depends on:** [Scope reads the same everywhere](./01-0014-scope-reads-the-same-everywhere.md) (settled
+- **Depends on:** [01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md) (settled
   vocabulary for what a responsibility covers),
   [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
   (the store the coherence refactors onto, and the branch slice that carries `/impact`'s routing
   answer, which `.0080` folded into on 2026-09-28),
   [01-0017 every-skill-and-document-has-named-producers-and-consumers](./01-0017-every-skill-and-document-has-named-producers-and-consumers.md) (the mechanisms declared, so what one
   asks of a skill can arrive installed) *(the user, 2026-09-27)*
-- **Blocks:** [Rules reach the occasion they are for](./01-0018-rules-reach-the-occasion-they-are-for.md)
+- **Blocks:** [01-0018 rules-reach-the-occasion-they-are-for](./01-0018-rules-reach-the-occasion-they-are-for.md)
 - **Answers:** [q-gbt7cy does-each-skill-state-only-what-it-owns](../questions/q-gbt7cy-does-each-skill-state-only-what-it-owns.md)
 - **Outcome:** Every skill states only what it owns; what an installed mechanism asks of it arrives
   installed, and it names another skill only while that skill is on its way to a mechanism; a rule
@@ -39,7 +39,7 @@ runs after the vocabulary tickets and before reachability.
 directly it should link to the skills that cover those responsibilities, and the responsibilities
 should be well defined. `/impact` can host the whole section about investigating what exists.
 
-**Measured 2026-09-07, during [01-0011.0010](./done/01-0011.0010-mechanism-declared.md)'s align.**
+**Measured 2026-09-07, during [01-0011.0010 mechanism-declared](./done/01-0011.0010-mechanism-declared.md)'s align.**
 The stall assumed an election between several appliers. There are **three skills touching
 repair-and-report and only two restating it**: `/verify` (which states and links it) and `/maintain`
 (the same), while `/implement` names only the `repair` switch and points at `AGENTS.md`, which is
@@ -63,7 +63,7 @@ and pointing at the owner; the resume instruction keeps its function without nam
 is the class of defect this ticket exists for, caught in a record rather than a skill.
 
 This ticket also hosts the canonical accounts that
-[01-0012](./done/01-0012-hierarchy-coherent.md) and [01-0014](./01-0014-scope-reads-the-same-everywhere.md) deliberately
+[01-0012 hierarchy-coherent](./done/01-0012-hierarchy-coherent.md) and [01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md) deliberately
 left unhosted.
 
 ## What to build
@@ -92,17 +92,17 @@ left unhosted.
   defines a mechanism as spanning several skills, so "one skill owns one rule" may not hold.~~
   **The premise died 2026-09-07.** [The glossary](../glossary.md) now says a mechanism has
   **exactly one instruction file**, and the `process.md` sentence this rested on is deleted by
-  [01-0011.0010](./done/01-0011.0010-mechanism-declared.md). Responsibility is owned **per mechanism**,
+  [01-0011.0010 mechanism-declared](./done/01-0011.0010-mechanism-declared.md). Responsibility is owned **per mechanism**,
   and a mechanism's one instruction file is where its rules are read; rules it needs in skills it
-  does not own arrive by injection, which is [.0020](./done/01-0011.0020-rules-one-home.md)'s. The
+  does not own arrive by injection, which is [01-0011.0020 rules-one-home](./done/01-0011.0020-rules-one-home.md)'s. The
   question that remains is not the unit but the elected owner in each contested case.
 - ~~Whether `docs/process.md` survives this pass as a rule home or becomes policy-only — its
-  `<temporary>` block already promises the sequence to [the pacer](./done/01-0020-each-turn-knows-its-next-step.md).~~
+  `<temporary>` block already promises the sequence to [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md).~~
   **Settled 2026-11-22:** the page is removed ([q-p4mcme, decision 2](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md#decisions)),
   and the order of work is `/pathfinder`'s.
 - Whether "update the glossary/architecture inline" is `/align`'s or `/maintain`'s.
 - **Which mechanism is responsible for straw dogs** *(raised 2026-09-08 at
-  [01-0011.0070](./done/01-0011.0070-straw-dogs-marked-and-found.md)'s align, the user)*. The duty to
+  [01-0011.0070 straw-dogs-marked-and-found](./done/01-0011.0070-straw-dogs-marked-and-found.md)'s align, the user)*. The duty to
   wrap one is the entry file's, a meta-rule; the enumerator that lists and retires them is the
   maintenance mechanism's part; the review that marks them at landing is `/verify`'s own
   sentence, written as a straw dog bound to q-ktwi2e "Which mechanism is responsible for the
@@ -134,7 +134,7 @@ cited either bullet, so the move elected an owner without leaving callers. Repai
 the opposite case and is still open: three skills touch it, two restate it, and moving it needs
 either duplication or an elected owner with the others as callers. That is the consequence this
 ticket still owes, and one hand-move does not discharge it. Once
-[.0020](./done/01-0011.0020-rules-one-home.md)'s injector exists, a move like this one is an install
+[01-0011.0020 rules-one-home](./done/01-0011.0020-rules-one-home.md)'s injector exists, a move like this one is an install
 rather than an edit, and the drift a hand-move can introduce stops being possible.
 
 ## Acceptance criteria
@@ -149,5 +149,5 @@ rather than an edit, and the drift a hand-move can introduce stops being possibl
 
 ## Out of scope
 
-Whether a rule *arrives* where it is needed — [reachability](./01-0018-rules-reach-the-occasion-they-are-for.md).
+Whether a rule *arrives* where it is needed — [01-0018 rules-reach-the-occasion-they-are-for](./01-0018-rules-reach-the-occasion-they-are-for.md).
 Installing any skill.

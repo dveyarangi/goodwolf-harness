@@ -15,7 +15,7 @@ Consolidate the existing dev skill family into the requested canonical home, aft
 
 - [Harness spec — draft](../spec/01-0010-a-shared-harness-improves-without-losing-project-conventions.md): agreed requirements and unresolved acceptance scenarios, under alignment before implementation decomposition.
 - [Initial comparison](../research/audit-2026-09-05/REPORT.md): independent physical copies, local loader aliases, divergent bodies, appendices and script dependencies.
-- [Life investigation](done/01-0010.0010-life-informs-dev-harness.md): completed research on rule delivery, mechanisms, maintenance and their applicability to the dev harness.
+- [01-0010.0010 life-informs-dev-harness](done/01-0010.0010-life-informs-dev-harness.md): completed research on rule delivery, mechanisms, maintenance and their applicability to the dev harness.
 
 ## Resolutions and constraints
 
@@ -32,22 +32,22 @@ Consolidate the existing dev skill family into the requested canonical home, aft
 - **2026-09-05, user:** spec first; review the existing skills before proceeding. This reaffirms the earlier spec decision and makes spec development the next step, ahead of further queue design. Source review: Meteoscape and Forecast Collector `/to-spec` explicitly cover substantial inception before ticket decomposition and do not queue the spec itself; `/to-tickets` also accepts bounded discussed work without a spec; `/plan-impl` requires an owning ticket for an RFC. The current workspace's older `/to-tickets` assumes a spec, while its `/to-spec` has conflicting output paths. The existing research/alignment tickets remain valid; implementation decomposition follows the harness spec.
 - **2026-09-05, user:** accepted the first bootstrap slice as proposed and decided the root: the harness is the git repository `D:\Dev\AI\agents`, with the installed corpus under `.agents/skills`. `/align` and `/impact` are installed from Meteoscape with the accepted deltas; nothing else is installed or renamed yet.
 - **2026-09-06, user:** mint Install `/spec`. Spec-first and loop completion do not contradict: install `/spec`, use it to develop the spec for completing the delivery ring on this harness, then take the natural course. `/plan` is planned by reading `/plan`. A ticket whose criteria are met moves to `done/` as part of that close. Ring-skill tickets are not pre-minted.
-- **2026-09-06, user:** the pacer is not a child of this ticket. It is [01-0020](./done/01-0020-each-turn-knows-its-next-step.md), parented on the pacer's page, removed 2026-11-22, what it held carried in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md).
+- **2026-09-06, user:** the pacer is not a child of this ticket. It is [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md), parented on the pacer's page, removed 2026-11-22, what it held carried in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md).
 - **2026-09-06, user:** do not close a ticket until `/verify` has been run on it; reviewing is an acceptance criterion. 0020, 0030 and 0035 were reopened; they stay `Partial` until that box is checked.
 - **2026-09-06, user:** 0050 installs the implementation mechanism — `/implement`, `/tdd` (with its files), `/improve-comments` — not the `/implement` skill alone. `/verify` and `/maintain` stay later ring mechanisms.
 - **2026-09-06, user:** `/verify` is the verification of landed work, not only documentation or shape review. `/implement`'s typecheck/suite line is generalized and links the verification set (removed 2026-11-22, eadd0b64); commands are not inlined in the skill.
 - **2026-09-09, user, binding on the install script:** the host loader link **is a symlink, or the install stops and escalates**. No junction, no copy, no substitute of any kind when the platform refuses — a refusal is a human decision (Developer Mode, an elevated prompt, or a host that reads `.agents/skills` natively). Decided after I hit a privilege error during [the frost_map probe](../research/separation-probe-frost-map.md) and quietly substituted a junction, which is the move the repair policy (removed 2026-11-22, eadd0b64) forbids. The mechanism is in [ADR-0003](../adr/0003-one-physical-home-for-skills-reached-by-link.md): nothing sees through a junction — `is_symlink()` is false, `rglob` walks in, and `git ls-files` lists everything beneath it twice, so the corpus every script shares double-counts. This holds whether or not the link is tracked.
 - **2026-09-09, user: the tests move into `.agents/scripts/gw/test/` and ship with core.** Moving them off the root makes core a directory — `.agents/` plus two line-level parts in `AGENTS.md` — so a content hash over `.agents/` is very nearly the core revision the install script needs, which was impossible while half the declared parts lived at the root. They ship because they are declared parts, because a recipient cannot contribute a script change it cannot verify, and because [the probe](../research/separation-probe-frost-map.md) supplied the decisive case: 216 tests passing in frost_map is the only reason anyone knows the scripts survived the trip, so a recipient's first run of them is its arrival check. Whether they stay in a recipient's default verification set, given ~70s per `/verify`, is not settled here.
 - **2026-09-09, the install script owns the loader links, and verifies what the host will load** — not only what it wrote. Evidence: [the probe](../research/separation-probe-frost-map.md).
-- **2026-09-09, the probe's constraints on the install script**, from [the findings](../research/separation-probe-frost-map.md): core is not a directory (declared parts span `.agents/`, the tests, and two lines inside `AGENTS.md`); a parts-derived manifest would ship 3 skills of 22, so [.0050](./done/01-0011.0050-shape-checked.md)'s allowlist gates it; a commit tag cannot be the core revision because one commit touches both halves, so the identity is a content hash over the manifest and a tag is a label for it; a recipient needs a recorded pointer back to canonical source, because a script maintains only the tree it lives in; and the installer must localise `<project-local>` blocks, which today protect nothing because nothing replaces them.
-- **2026-09-09, user:** install `/recall`, `/edge`, `/review-architecture` and `/setup-devops` now — "just copy them into skills for now" — mint tickets for their mechanism work, and delete `legacy/`. With this the selection's twenty working commands are all installed and **this ticket's install backlog is empty**; the five it had held are [01-0010.0105](./01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md)'s, and `/edge` closed [01-0010.0100](./01-0010.0100-the-remaining-named-corpus-arrives.md)'s first criterion. The rule that a `<project-local>` block is carried only for a fact that would differ elsewhere — decided below on 2026-09-06 and living only here since — reached Tier 1 in the same pass, at entry contract v7, because applying it to `/recall` meant reading it out of this ticket.
+- **2026-09-09, the probe's constraints on the install script**, from [the findings](../research/separation-probe-frost-map.md): core is not a directory (declared parts span `.agents/`, the tests, and two lines inside `AGENTS.md`); a parts-derived manifest would ship 3 skills of 22, so [01-0011.0050 shape-checked](./done/01-0011.0050-shape-checked.md)'s allowlist gates it; a commit tag cannot be the core revision because one commit touches both halves, so the identity is a content hash over the manifest and a tag is a label for it; a recipient needs a recorded pointer back to canonical source, because a script maintains only the tree it lives in; and the installer must localise `<project-local>` blocks, which today protect nothing because nothing replaces them.
+- **2026-09-09, user:** install `/recall`, `/edge`, `/review-architecture` and `/setup-devops` now — "just copy them into skills for now" — mint tickets for their mechanism work, and delete `legacy/`. With this the selection's twenty working commands are all installed and **this ticket's install backlog is empty**; the five it had held are [01-0010.0105 the-backlog-five-arrive-with-their-adaptations](./01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md)'s, and `/edge` closed [01-0010.0100 the-remaining-named-corpus-arrives](./01-0010.0100-the-remaining-named-corpus-arrives.md)'s first criterion. The rule that a `<project-local>` block is carried only for a fact that would differ elsewhere — decided below on 2026-09-06 and living only here since — reached Tier 1 in the same pass, at entry contract v7, because applying it to `/recall` meant reading it out of this ticket.
 - **2026-09-09, user:** `legacy/skills` is deleted, reversing the 2026-09-05 decision below that kept the July corpus as evidence. New evidence for the reversal: its only two capabilities the harness had not installed were both superseded variants — including the `setup-project` metadata the selection explicitly rejects — [`file-matrix.csv`](../research/audit-2026-09-05/file-matrix.csv) retains all 22 files' hashes as corpus `H`, and the bytes remain in this repository's history. Its original source `D:\Dev\AI\.agents\skills` no longer exists, so that folder was the last working-tree copy; the three estates the selection actually drew from are all still on disk.
 - **2026-09-06, user:** a skill carries `<project-local>` only when it has a fact that would differ in another project using this harness. Harness layout (`docs/tickets/`, `docs/rfc/`, `docs/spec/`, `docs/glossary.md`, the queue, naming) is shared; how to read an autonomy switch from `AGENTS.md` is shared. `/ticket`, `/spec`, `/plan`, `/verify`, and `/align` had none of those local facts; their blocks are removed. The `Pass` line was Forecast Collector's, not imported.
 
 ## Decisions this ticket's align owns
 
 - Spec lifecycle: enduring decisions move to maintained governing documents, specs eventually become history. ~~Who owns maintenance and archiving?~~ **2026-09-05, user: `/maintain` owns all tree maintenance, all `/denoise` and `/sync-arch` responsibilities, and archiving.** It checks all mechanisms against their actual rules and can run at whole-tree, project or RFC scope. Current policy: [tree maintenance](../../.agents/mechanisms/maintain/maintain.md). Exact lifecycle state and implementation design remain open.
-- Issue capture, routing, decomposition and pace: define Tier 1 natural-language triggers, an owner for initially unowned issues, and feedback to earlier stages. The user's `/step` and `/decompose` examples are alternatives to assess, not selected new skills. **2026-09-06, user:** the loop's sequence and the scoping of work are the pacer's concern; `docs/process.md` (removed 2026-11-22, eadd0b64) is marked preliminary and the pacer is expected to own it; each step's rules move into the step's skill as it is installed. The pacer's core rules are Tier 1: they say what the agent does after `/recall` and what one turn's reply is scoped to. Their content was under alignment on the pacer's page, removed 2026-11-22, what it held carried in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md); the ticket is [01-0020](./done/01-0020-each-turn-knows-its-next-step.md).
+- Issue capture, routing, decomposition and pace: define Tier 1 natural-language triggers, an owner for initially unowned issues, and feedback to earlier stages. The user's `/step` and `/decompose` examples are alternatives to assess, not selected new skills. **2026-09-06, user:** the loop's sequence and the scoping of work are the pacer's concern; `docs/process.md` (removed 2026-11-22, eadd0b64) is marked preliminary and the pacer is expected to own it; each step's rules move into the step's skill as it is installed. The pacer's core rules are Tier 1: they say what the agent does after `/recall` and what one turn's reply is scoped to. Their content was under alignment on the pacer's page, removed 2026-11-22, what it held carried in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md); the ticket is [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md).
 - Governing principles for the harness and its use in software development; operational definitions and a robust load-bearing-seam test are now the alignment priority. [Draft principles](../spec/01-0010-a-shared-harness-improves-without-losing-project-conventions.md#governing-principles--for-alignment).
 - Observable selection and delivery of rule slices: the user directs Tier 1 strict/meta rules and skill descriptions, Tier 2 routed detail, and occasion-specific generated context supplied by hooks. Cross-host delivery and evidence contracts remain to be defined.
 - ~~Bootstrap suite membership and source variants.~~ **2026-09-05, user: accepted the [bootstrap source selection](#bootstrap-corpus-selection).** Exact instruction adaptations and installation remain to be planned.
@@ -111,7 +111,7 @@ This retains all 21 source capabilities while consolidating `denoise` and `sync-
 
 ### Core changes owed by later installs
 
-Decided in [01-0010.0020](./done/01-0010.0020-live-alignment-across-hosts.md) on 2026-09-05; each lands with the skill it names.
+Decided in [01-0010.0020 live-alignment-across-hosts](./done/01-0010.0020-live-alignment-across-hosts.md) on 2026-09-05; each lands with the skill it names.
 
 - `/impact` gains a shape recommendation in its output: spec, ticket or RFC, or re-slice. The root entry file already states this intent.
 - `/commit`, and any skill that gates on permission, reads the autonomy switches from the entry file's local block instead of carrying its own absolute rule.
@@ -122,7 +122,7 @@ Decided in [01-0010.0020](./done/01-0010.0020-live-alignment-across-hosts.md) on
 
 ## First bootstrap delivery ticket — proposed breakdown
 
-**Status:** ~~Proposed for the user's granularity review.~~ **Accepted and minted 2026-09-05 as [01-0010.0020](./done/01-0010.0020-live-alignment-across-hosts.md); its root decision is resolved there.** This is the output of the requested `/ticket` pass, using M's selected ticket skill and format plus F's impact step.
+**Status:** ~~Proposed for the user's granularity review.~~ **Accepted and minted 2026-09-05 as [01-0010.0020 live-alignment-across-hosts](./done/01-0010.0020-live-alignment-across-hosts.md); its root decision is resolved there.** This is the output of the requested `/ticket` pass, using M's selected ticket skill and format plus F's impact step.
 
 1. **Title:** Align on harness work in Codex, Cursor and Claude Code.
    **Interaction:** HITL — initial project entry/delivery boundaries still require agreement.
@@ -154,13 +154,13 @@ Decided in [01-0010.0020](./done/01-0010.0020-live-alignment-across-hosts.md) on
 
 ## Second bootstrap delivery — 2026-09-06
 
-**Status:** ~~Five-slice ring-then-spec, awaiting approval.~~ **Minted as [01-0010.0035](./done/01-0010.0035-install-spec.md).** Spec-first and loop completion are one path; `/plan` is planned by reading `/plan`.
+**Status:** ~~Five-slice ring-then-spec, awaiting approval.~~ **Minted as [01-0010.0035 install-spec](./done/01-0010.0035-install-spec.md).** Spec-first and loop completion are one path; `/plan` is planned by reading `/plan`.
 
 ### Impact
 
 **Main blast radius.** One child: install `/spec` and use it once on the existing harness spec so that spec requires completing the delivery ring here. Catalog, `AGENTS.md` installed-list, and `.agents/README.md` change when that ticket is implemented. `/ticket` → `/plan` → `/implement` → `/verify` → `/maintain` for the ring skills are sliced from that spec, not from this pass.
 
-**Hidden edges.** The draft at `docs/spec/01-0010-a-shared-harness-improves-without-losing-project-conventions.md` already exists; first use develops it, it does not start a second spec. Source `to-spec` still says `/to-tickets` and `docs/` — those names are this install's adaptations. [01-0020](./done/01-0020-each-turn-knows-its-next-step.md) stays Planned.
+**Hidden edges.** The draft at `docs/spec/01-0010-a-shared-harness-improves-without-losing-project-conventions.md` already exists; first use develops it, it does not start a second spec. Source `to-spec` still says `/to-tickets` and `docs/` — those names are this install's adaptations. [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md) stays Planned.
 
 **Leave alone.** `/plan`, `/implement`, `/verify`, `/maintain` files; pacer runtime; `/edge`; local-override mechanism; `/impact`'s still-owed shape recommendation; source projects.
 
@@ -168,7 +168,7 @@ Decided in [01-0010.0020](./done/01-0010.0020-live-alignment-across-hosts.md) on
 
 1. **Title:** Install `/spec`.
    **Interaction:** HITL.
-   **Depends on:** [01-0010.0030](./done/01-0010.0030-install-ticket.md) minting this breakdown; [01-0010.0020](./done/01-0010.0020-live-alignment-across-hosts.md) for the entry path.
+   **Depends on:** [01-0010.0030 install-ticket](./done/01-0010.0030-install-ticket.md) minting this breakdown; [01-0010.0020 live-alignment-across-hosts](./done/01-0010.0020-live-alignment-across-hosts.md) for the entry path.
    **Parent scope covered:** `/spec` from the selection table; spec-first; loop completion as spec content.
    **Basename:** `01-0010.0035-install-spec.md`.
 
@@ -184,7 +184,7 @@ minted at root, outside this ticket, and are not its children.
 (`0100`). The four rule refactors — hierarchy, scope, responsibility, reachability — consolidate
 statements that live inside this ticket's corpus but answer to a different contract: coherence of
 the method's own concepts, not distribution of a canonical harness across projects. They sit at
-root on [the pacer's](./done/01-0020-each-turn-knows-its-next-step.md) precedent.
+root on [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md) precedent.
 
 **Hidden edges.** `/discover` was installed and named in the entry file while sitting outside this
 ticket's accepted 21-capability selection, and that inconsistency was live from the moment it
@@ -199,8 +199,8 @@ Correct ownership does not produce arrival: the `/ticket`→`/impact` chain was 
 still failed to reach an in-progress `/align` on 2026-09-06, which is why responsibility and
 reachability are separate refactors rather than one.
 
-**Leave alone.** [01-0020](./done/01-0020-each-turn-knows-its-next-step.md) and its `<temporary>` block. The
-[01-0010.0070](./done/01-0010.0070-install-maintain.md) close, which needs only its fresh-session
+**Leave alone.** [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md) and its `<temporary>` block. The
+[01-0010.0070 install-maintain](./done/01-0010.0070-install-maintain.md) close, which needs only its fresh-session
 observation. The audit corpus and `legacy/skills`. The five selected commands nobody named —
 `/conclude`, `/recall`, `/dream`, `/review-architecture`, `/setup-devops` — which stay in this
 ticket's backlog. The selection's 21 rows; `0090` questions membership, not their contents.
@@ -223,8 +223,8 @@ Re-ordered from the draft: `0080` first; hierarchy then scope, strictly sequenti
 ## Separation delivery — 2026-09-09
 
 **Status:** Approved by the user and minted as
-[01-0010.0130](./done/01-0010.0130-harness-installs-into-another-tree.md). One decision-bearing child,
-aligned together with [01-0010.0110](./done/01-0010.0110-project-facets-injected.md) on the user's
+[01-0010.0130 harness-installs-into-another-tree](./done/01-0010.0130-harness-installs-into-another-tree.md). One decision-bearing child,
+aligned together with [01-0010.0110 project-facets-injected](./done/01-0010.0110-project-facets-injected.md) on the user's
 direction.
 
 ### Impact — 2026-09-09
@@ -242,7 +242,7 @@ bare `docs/` reference in a core skill — `/verify` ×3, `/implement` ×1, `/al
 
 **Hidden edges.** `docs/concerns.md` does not exist in this tree, yet `/align` calls it "this
 skill's artifact" and `/edge` points into it — core referencing a missing instance document *at
-home*, not only in a recipient. [01-0010.0120](./01-0010.0120-what-each-host-says-without-being-asked.md) is the
+home*, not only in a recipient. [01-0010.0120 what-each-host-says-without-being-asked](./01-0010.0120-what-each-host-says-without-being-asked.md) is the
 loader seam from the other side and blocks three tickets, so link and surface must be cut apart or
 two tickets decide one thing. The `.0050` dependency is partial: the allowlist gates *what ships*
 and nothing else, so it constrains one question rather than the ticket. The entry contract has no
@@ -569,7 +569,7 @@ accordingly.
 
 ## Hermetic core delivery — 2026-09-10
 
-**Status:** Minted as [01-0010.0140](./done/01-0010.0140-core-stands-alone.md) on the user's direction,
+**Status:** Minted as [01-0010.0140 core-stands-alone](./done/01-0010.0140-core-stands-alone.md) on the user's direction,
 after `/advise` recommended the check and the probe below showed it is not a simple addition. One
 decision-bearing child.
 
@@ -599,7 +599,7 @@ two core documents in direct contradiction, which is the finding, not a side eff
 [verification set](../../local.rules.md#l3--the-verification-set), which the check joins.
 
 **Hidden edges.** The green half and the reporting half are separable and only the reporting half
-is workable today: 13 findings wait on [01-0011.0050](./done/01-0011.0050-shape-checked.md)'s align,
+is workable today: 13 findings wait on [01-0011.0050 shape-checked](./done/01-0011.0050-shape-checked.md)'s align,
 which owns the referent's form, and the 5 grading links are candidates for `/maintain`'s R3 rather
 than for this check. A naive rule — *nothing under `.agents/` may name a document under `docs/`* —
 would fail a rule the mechanism format states on purpose: **evidence is instance-side by design**,
@@ -609,8 +609,8 @@ Running the scripts themselves in an `.agents`-only tree has the same shape: `me
 pass there, and its failure would be reporting the intended design.
 
 **Leave alone.** The 47 path conventions. The `<project-local>` and `<straw-dog>` exemptions
-themselves, which are [01-0010.0110](./done/01-0010.0110-project-facets-injected.md)'s and
-[01-0010.0130](./done/01-0010.0130-harness-installs-into-another-tree.md)'s. The four
+themselves, which are [01-0010.0110 project-facets-injected](./done/01-0010.0110-project-facets-injected.md)'s and
+[01-0010.0130 harness-installs-into-another-tree](./done/01-0010.0130-harness-installs-into-another-tree.md)'s. The four
 `docs/process.md` links are repairable today by `/maintain`'s own precedent — it wraps its three in
 a `<project-local>` block — but they are left for this ticket so the check and its repairs land
 together and the check is what proves the repair.
@@ -628,8 +628,8 @@ ticket exists to end.
 
 ## Existing-tree delivery — 2026-09-21
 
-**Status:** Minted as [01-0010.0150](./01-0010.0150-harness-meets-a-tree-with-a-method.md) on the
-user's direction, the evening [01-0010.0130](./done/01-0010.0130-harness-installs-into-another-tree.md)
+**Status:** Minted as [01-0010.0150 harness-meets-a-tree-with-a-method](./01-0010.0150-harness-meets-a-tree-with-a-method.md) on the
+user's direction, the evening [01-0010.0130 harness-installs-into-another-tree](./done/01-0010.0130-harness-installs-into-another-tree.md)
 closed on its frost_map grade. One slice.
 
 ### Impact — 2026-09-21
@@ -652,24 +652,24 @@ same refusal with more in the inventory.
 ### Impact on the split — 2026-09-21, at `.0150`'s `/plan`
 
 Run by `/ticket` on the three-slice split the user directed the same day: **proceed, and narrow
-`.0150` by one seam.** [01-0010.0145](./done/01-0010.0145-core-scripts-under-one-directory.md) (AFK):
+`.0150` by one seam.** [01-0010.0145 core-scripts-under-one-directory](./done/01-0010.0145-core-scripts-under-one-directory.md) (AFK):
 core's scripts under one directory of their own — five root computations one level deeper, the
 gate's path, the parts tables, every live command and citation; archived records keep the old
 path. Hidden edge: it is the first edge change with a real recipient behind it — frost_map's
 local verification set names the old paths, and its `--update` will delete them and say nothing
 about the set — which is the first strike for
-[01-0010.0160](./01-0010.0160-harness-edge-changes-reach-an-update.md) (HITL, decision-bearing):
+[01-0010.0160 harness-edge-changes-reach-an-update](./01-0010.0160-harness-edge-changes-reach-an-update.md) (HITL, decision-bearing):
 a mechanism owning what the product is, what its installation edge is and how a change to it is
 extracted, whose collected changes an update reads as a migration; its first question is where
 a change lives so that it ships, since `docs/edge/` is the instance half's and a painted door
-nobody declares. [01-0010.0155](./done/01-0010.0155-a-tree-names-the-repository-its-core-comes-from.md)
+nobody declares. [01-0010.0155 a-tree-names-the-repository-its-core-comes-from](./done/01-0010.0155-a-tree-names-the-repository-its-core-comes-from.md)
 (AFK) carved out of `.0150`: the repository line has its own comparison rule, its own subprocess
 proof, and the stranger-tree grade does not exercise it. `.0150` keeps the inventory, the flow
 and the README, one HITL slice with one grade. Order: `.0145` → `.0150` → `.0155` any time after
 `.0145` → `.0160`, its align fed by `.0145`'s update into frost_map. Leave alone: the manifest,
 the shear, the stamp, the gate; the architecture's refusal sentence; the ticket mechanism's
-meet-block (its own align, on [01-0017.0020](./01-0017.0020-practice-swaps-in-one-edit.md)); the
-loop's switchability ([01-0020](./done/01-0020-each-turn-knows-its-next-step.md)).
+meet-block (its own align, on [01-0017.0020 practice-swaps-in-one-edit](./01-0017.0020-practice-swaps-in-one-edit.md)); the
+loop's switchability ([01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md)).
 
 ## Arrival-to-ready — 2026-09-23
 
@@ -701,15 +701,15 @@ the repair maintain would attempt is the quicklook itself. Narrowed for one shap
 quicklook's read-the-codebase recipe has **zero** cases — frost_map arrived already described and
 ai-game-1 has no code — so `.0175` takes only the prose-sourced half, which also defers the
 maintain collision. Leave alone: `setup-devops`'s declaration status, since pulling it in imports
-[01-0017](./01-0017-every-skill-and-document-has-named-producers-and-consumers.md); collisions with a tree's existing `docs/`, which are
-[01-0010.0150](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s.
+[01-0017 every-skill-and-document-has-named-producers-and-consumers](./01-0017-every-skill-and-document-has-named-producers-and-consumers.md); collisions with a tree's existing `docs/`, which are
+[01-0010.0150 harness-meets-a-tree-with-a-method](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s.
 
 ## Front page — 2026-09-26
 
 **Status:** Minted as three slices at the front-page align of 2026-09-26, on the user's approval:
-[`.0125`](./01-0010.0125-the-host-blocks-what-a-rule-forbids.md) (hooks),
-[`.0200`](./01-0010.0200-a-project-can-remove-the-harness.md) (uninstall) and
-[`.0167`](./done/01-0010.0167-the-front-page-says-what-the-harness-is.md) (the front page), whose
+[01-0010.0125 the-host-blocks-what-a-rule-forbids](./01-0010.0125-the-host-blocks-what-a-rule-forbids.md) (hooks),
+[01-0010.0200 a-project-can-remove-the-harness](./01-0010.0200-a-project-can-remove-the-harness.md) (uninstall) and
+[01-0010.0167 the-front-page-says-what-the-harness-is](./done/01-0010.0167-the-front-page-says-what-the-harness-is.md) (the front page), whose
 license has one home at the repository root and is copied into every install *(the user)*. The page's content was settled there — title, the two opening
 paragraphs, *How it works*, *What holds it together*, *Where it stands* with its not-yet list
 wrapped as straw dogs, *Use it* — and tested on cold readers; the evidence is the
@@ -722,11 +722,11 @@ the harness from a project.
 
 Run by `/ticket` on the three-slice draft: **proceed on all three, minted hooks → uninstall →
 front page**, because the page's straw dogs bind to the other two. Blast radius of the front page:
-the root README and a root LICENSE; [01-0010.0150](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s
+the root README and a root LICENSE; [01-0010.0150 harness-meets-a-tree-with-a-method](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s
 README bullet and its criterion, which this slice now owns; and `/maintain`'s **T1**, whose
 straw-dog listing names `docs AGENTS.md local.rules.md .agents` and not the root README — so the
 page's own claim that *a script lists every one* would be false of its own examples. Of hooks:
-[01-0010.0120](./01-0010.0120-what-each-host-says-without-being-asked.md) decides whether the harness takes a
+[01-0010.0120 what-each-host-says-without-being-asked](./01-0010.0120-what-each-host-says-without-being-asked.md) decides whether the harness takes a
 dynamic host surface at all, and a hook is one, so it depends on that decision; the hook's
 configuration lives in a file a project often already owns, the collision class `.0150` handles;
 and each host hooks differently. Of uninstall: a new `harness.py` mode whose removal set is what
@@ -742,9 +742,9 @@ README is not a part*; `.0190`'s published front page; the manifest, which no ro
 ## Reports from recipients — 2026-09-26
 
 **Status:** Minted as two slices on the user's request:
-[`.0172`](./done/01-0010.0172-a-first-install-says-what-stopped-it.md), the Windows first-run
+[01-0010.0172 a-first-install-says-what-stopped-it](./done/01-0010.0172-a-first-install-says-what-stopped-it.md), the Windows first-run
 failures of [issue #1](https://github.com/dveyarangi/goodwolf-harness/issues/1) that no ticket
-held, and [`.0205`](./01-0010.0205-a-recipient-reports-a-harness-failure-upstream.md), a core rule's
+held, and [01-0010.0205 a-recipient-reports-a-harness-failure-upstream](./01-0010.0205-a-recipient-reports-a-harness-failure-upstream.md), a core rule's
 failure found in a recipient reported to the harness's own board.
 
 ### Impact — 2026-09-26
@@ -754,9 +754,9 @@ Run by `/ticket` on the two-slice request: **proceed on both.** `.0172`'s blast 
 report's ending, the harness skill's refusal list, and possibly the harness doc's *arrived is the
 three gates alone* — which the issue is evidence against, so its align decides whether that
 reopens. The empty non-Git folder in the same issue is
-[`.0170`](./done/01-0010.0170-arrival-becomes-a-sequence.md)'s already. `.0205`'s is the entry file's
+[01-0010.0170 arrival-becomes-a-sequence](./done/01-0010.0170-arrival-becomes-a-sequence.md)'s already. `.0205`'s is the entry file's
 *Self-improvement* rule, core and already a straw dog on
-[01-0019](./01-0019-harness-amends-itself-by-explicit-meta-rules.md), the harness skill's
+[01-0019 harness-amends-itself-by-explicit-meta-rules](./01-0019-harness-amends-itself-by-explicit-meta-rules.md), the harness skill's
 `Repository:` line as the address, and an outward-facing act the person must approve. Hidden edges:
 a recipient may be private, so a report must carry the rule and never the project's content; which
 register a failure belongs to is decidable from an installed block's owner, `local` or a
@@ -767,7 +767,7 @@ install spec.
 ## Measuring what it costs — 2026-09-26
 
 **Status:** Minted as one slice on the user's request,
-[`.0168`](./01-0010.0168-the-harness-measures-what-it-costs-and-saves.md): tokens and human turns
+[01-0010.0168 the-harness-measures-what-it-costs-and-saves](./01-0010.0168-the-harness-measures-what-it-costs-and-saves.md): tokens and human turns
 per unit of work, and what they buy, read from the hosts' own session records as a trend from the
 harness's first session forward.
 
@@ -780,7 +780,7 @@ outside every tree, and are private, so only aggregates may leave; tool results 
 type with what the person typed and must be told apart; each host keeps its own format; and a
 trend read back from the first session measures sessions that ran under earlier versions of the
 rules, which is the point, provided each point names the version it ran. Leave alone: the process
-itself — lowering the numbers is [01-0020](./done/01-0020-each-turn-knows-its-next-step.md)'s.
+itself — lowering the numbers is [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md)'s.
 
 ## Outside review, second pass — 2026-09-27
 
@@ -797,15 +797,15 @@ no record yet (team-memory, unminted).
 what `commit=auto` allows; an unset switch reads `ask` (entry contract v17); `/dream` left tier 1;
 `--update` reports only the files it changed; two tests that only passed on Windows or as a plain
 user; the front page's claim that arrival reads a project's existing instructions, which nothing
-does until [`.0150`](./01-0010.0150-harness-meets-a-tree-with-a-method.md) lands; the skill
+does until [01-0010.0150 harness-meets-a-tree-with-a-method](./01-0010.0150-harness-meets-a-tree-with-a-method.md) lands; the skill
 descriptions of `/implement`, `/improve-comments`, `/celebrate` and `/conclude`, cut to their use
 case.
 
-**Folded:** the recipient's loader links ignored by Git → [`.0172`](./done/01-0010.0172-a-first-install-says-what-stopped-it.md);
+**Folded:** the recipient's loader links ignored by Git → [01-0010.0172 a-first-install-says-what-stopped-it](./done/01-0010.0172-a-first-install-says-what-stopped-it.md);
 a suite run on Linux and CI → [01-0011.0090 a-test-catches-what-its-name-promises](./01-0011.0090-a-test-catches-what-its-name-promises.md);
-what the method may cost and what it is for → [`.0168`](./01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s
-align; a Claude Code hook ahead of the host survey → [`.0125`](./01-0010.0125-the-host-blocks-what-a-rule-forbids.md)'s
-align. The light path for small work is [01-0020](./done/01-0020-each-turn-knows-its-next-step.md)'s already *(carried
+what the method may cost and what it is for → [01-0010.0168 the-harness-measures-what-it-costs-and-saves](./01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s
+align; a Claude Code hook ahead of the host survey → [01-0010.0125 the-host-blocks-what-a-rule-forbids](./01-0010.0125-the-host-blocks-what-a-rule-forbids.md)'s
+align. The light path for small work is [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md)'s already *(carried
 to [q-p2tgdv](../questions/q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md), 2026-11-24)*; every panel run
 and both review passes named it.
 
@@ -820,14 +820,14 @@ with a record yet, each awaiting `/ticket`:
 - **A recipient amends its records for what an update brings in** (recipient-amends-after-update,
   unminted) — an update that changes a record's format leaves the recipient's own records to
   re-check. The releases chain tells the recipient what it amends
-  ([`.0195`](./01-0010.0195-a-recipient-reads-before-it-takes.md)); nothing yet does or schedules
+  ([01-0010.0195 a-recipient-reads-before-it-takes](./01-0010.0195-a-recipient-reads-before-it-takes.md)); nothing yet does or schedules
   the amending once the update is taken.
 - **Where a recipient's own mechanisms live, and how its clock reads them**
   (recipient-own-mechanisms, unminted) — `.agents/` is core and every update replaces it, so a
   recipient's own mechanism has no home; until it has one, a recipient's clock reads an empty set.
 - **An install aligns on wrapping a recipient's existing skills into mechanisms**
   (existing-skills-become-mechanisms, unminted) — skills a tree already had join maintenance as
-  mechanisms of its own, beyond [`.0150`](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s
+  mechanisms of its own, beyond [01-0010.0150 harness-meets-a-tree-with-a-method](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s
   carrying them into the local file or a claimed skill; it needs the second thread's home.
 
 ## Hook wiring reaches a recipient — 2026-10-09
@@ -859,11 +859,11 @@ own way — Claude Code by `${CLAUDE_PROJECT_DIR}`, Cursor from the project root
 session's working directory, which may be a subfolder. Claude Code on Windows falls back to
 PowerShell without Git Bash; Codex has `commandWindows`; Cursor's Windows shell is undocumented.
 A recipient's host file that is not valid JSON is refused, not rewritten. Rewriting the file
-re-formats it. Removing the harness ([`.0200`](./01-0010.0200-a-project-can-remove-the-harness.md))
+re-formats it. Removing the harness ([01-0010.0200 a-project-can-remove-the-harness](./01-0010.0200-a-project-can-remove-the-harness.md))
 must take core's entries out again.
 
-**Leave alone.** [`.0150`](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s entry-file
-modes; [`.0120`](./01-0010.0120-what-each-host-says-without-being-asked.md)'s capability matrix beyond the shell each
+**Leave alone.** [01-0010.0150 harness-meets-a-tree-with-a-method](./01-0010.0150-harness-meets-a-tree-with-a-method.md)'s entry-file
+modes; [01-0010.0120 what-each-host-says-without-being-asked](./01-0010.0120-what-each-host-says-without-being-asked.md)'s capability matrix beyond the shell each
 hook runs in; the delivery-status write; the loader links' own plan; `questions.py --hook` itself.
 
 **Recommendation: narrow** — three slices rather than two. Merging the files is what makes an
@@ -891,17 +891,17 @@ retain it for deliberate use with its daily scheduling trigger treated as a sour
 review. It is not installed. Nothing has decided whether "experimental" is this project's position,
 whether an uninstalled skill belongs in the entry file at all, or which ticket installs it. It stays
 here with `/conclude`, `/recall`, `/review-architecture` and `/setup-devops` — the selected commands
-[01-0010.0100](./01-0010.0100-the-remaining-named-corpus-arrives.md) does not cover.
+[01-0010.0100 the-remaining-named-corpus-arrives](./01-0010.0100-the-remaining-named-corpus-arrives.md) does not cover.
 
 **2026-11-25:** `/dream` was installed 2026-09-07 (530f6a44), and its adaptation is with
-[01-0010.0105, the backlog five arrive with their adaptations](./01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md).
+[01-0010.0105 the-backlog-five-arrive-with-their-adaptations, the backlog five arrive with their adaptations](./01-0010.0105-the-backlog-five-arrive-with-their-adaptations.md).
 The entry file has not named it since v17, 2026-09-27 (ad5649b9).
 
 The autonomy/repair policy, mechanism concept, current/history separation and mechanical maintenance principle are agreed. Queue design (items 4–5) and the concrete maintenance design remain open. The spec as a whole and any implementation RFC remain unapproved; accepted decisions and command names are recorded above.
 
 ## Idea — pacer
 
-→ the pacer's page. Moved to its own document at the user's request, 2026-09-05; that page removed 2026-11-22, what it held carried in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md). The delivery ticket is [01-0020](./done/01-0020-each-turn-knows-its-next-step.md), not a child of this one.
+→ the pacer's page. Moved to its own document at the user's request, 2026-09-05; that page removed 2026-11-22, what it held carried in [q-p4mcme](../questions/q-p4mcme-how-does-each-turn-know-its-next-step-and-each-session-where-to-resume.md). The delivery ticket is [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md), not a child of this one.
 
 ## Derived work — Life basis and scope decision
 

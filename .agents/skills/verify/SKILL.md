@@ -78,7 +78,7 @@ uv run --offline --no-project python -m unittest discover -s .agents/scripts/gw/
 
 ## Check and repair
 
-- Cross-check documents against each other and against code, in both directions.
+- <straw-dog question="q-ggpx2r">Cross-check documents against each other and against code, in both directions.</straw-dog>
   Ask whether the implementation contract could be reconstructed from the architecture
   alone; a load-bearing decision visible only in code is a documentation finding.
 - Code that contradicts an accepted decision is a code finding.

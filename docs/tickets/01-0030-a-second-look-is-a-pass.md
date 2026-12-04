@@ -112,5 +112,5 @@ instance does not make a kind.
   waits on this ticket's question only for its owner.
 - A judge inside the turn, for placing a message: q-epk7c6.
 - Rewording a question: q-5vcrui.
-- What scope is, in one account: [01-0014](./01-0014-scope-reads-the-same-everywhere.md), a neighbour this
+- What scope is, in one account: [01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md), a neighbour this
   ticket's align reads.

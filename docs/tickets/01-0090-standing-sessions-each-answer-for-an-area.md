@@ -42,7 +42,7 @@ by hand, so `/pack` stands before any cut is written
 Outcome and the criterion on a shift: a role is the mechanisms a session holds, so no mechanism
 is written for a role, and who holds which is one table in the local rules —
 [the plan](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person) of
-[01-0090.0020](./01-0090.0020-the-cut-is-read-against-the-work.md), "Decided by the person". This
+[01-0090.0020 the-cut-is-read-against-the-work](./01-0090.0020-the-cut-is-read-against-the-work.md), "Decided by the person". This
 ticket and its second slice are rewritten once the table's form stands in that plan.)*
 
 Kept here, and cut as a slice once its question is aligned: an install offers the default session

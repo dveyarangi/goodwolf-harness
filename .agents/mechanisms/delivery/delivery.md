@@ -96,8 +96,8 @@ settled.</straw-dog>
 <straw-dog question="q-hrfk7l">**Its text is in the entry file**, authored by hand; it has no rules
 file yet.</straw-dog>
 
-<straw-dog question="q-oehis2">**The plan's record is declared in part**: its name and header in
-planning's own text, its close in the ticket mechanism's, its tier nowhere.</straw-dog>
+<straw-dog question="q-oehis2">**The plan's record is declared in part**: its header in planning's
+own text, its name and close in the ticket mechanism's, its tier nowhere.</straw-dog>
 
 ## What retires this
 

@@ -109,8 +109,8 @@ one-off field anywhere before `Outcome`, `Outcome` last:
 - **Type:** HITL | AFK
 - **Minted:** YYYY-MM-DD
 - **Plan:** [{title} RFC](../rfc/{basename}.md) — what it selected
-- **Depends on:** [{title}](./RR-NNNN-slug.md) ({the thing it brings that this work uses})
-- **Blocks:** [{title}](./RR-NNNN-slug.md) — {why}
+- **Depends on:** [RR-NNNN {slug}](./RR-NNNN-{slug}.md) ({the thing it brings that this work uses})
+- **Blocks:** [RR-NNNN {slug}](./RR-NNNN-{slug}.md) — {why}
 - **Answers:** [q-{id} {slug}](../questions/q-{id}-{slug}.md)
 - **Outcome:** {the delivered change, one sentence}
 ```
