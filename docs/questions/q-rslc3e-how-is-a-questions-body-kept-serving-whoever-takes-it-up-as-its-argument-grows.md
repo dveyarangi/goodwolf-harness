@@ -55,5 +55,11 @@ and decisions waiting on them — and says which to close or take up; then this 
 5. **The shelf's text as shown, and the cleanup at about four million tokens** — the user, 2026-11-30:
    "принимаю остальное".
    → [the format shelf](../../.agents/skills/questions/QUESTION-FORMAT.md), [the messages shelf](../../.agents/skills/recall/MESSAGES.md)
+6. **What the cleanup left is sorted by this session** — the rewrite's flags, the three rule wordings
+   shown 2026-12-01 and the seven places the decisions left unsaid: what a decision in force answers is
+   closed and shown, what another zone holds is handed to its session, the rule wordings are landed, and
+   only what is the person's is brought to them — the user, 2026-12-04: "А", to the agent's option A.
+   Not: the person reading the raw list (B); nor closing this question with each flag left in its
+   entry (C), where a flag sinks.
 
 Evidence: [q-rslc3e](evidence/q-rslc3e.md)

@@ -87,7 +87,7 @@ with its kind and pointer:
 | `decided` | a link to what decided it — a doc, an ADR, the code, or the `## Decisions` list it still waits in — then who and when |
 | `deferred` | `until <condition>, meanwhile <default>` |
 | `merged` · `superseded` | the id it points to |
-| `pruned` · `moot` | a one-line reason; a longer one goes to the entry's body |
+| `pruned` · `moot` | a one-line reason; a longer one goes to its evidence, under its date |
 
 A question asking the person is closed on the person's word alone, whatever its kind.
 
