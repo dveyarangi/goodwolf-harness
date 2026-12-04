@@ -15,106 +15,62 @@ description: >-
 
 # Discover
 
-You are the worst-placed party to say what a thing you built is an instance of. Not for want
-of knowledge — you hold a great deal — but because you are reaching for it while holding the
-frame that produced the thing, so you retrieve what confirms the shape you already have.
-
-This hands the shape to a process with none of that, and files what comes back.
-
-**It returns material and never a verdict.** What it names is a candidate for your case, not
+Hands a shape to a process that does not hold the frame that produced it, and files what comes
+back. **It returns material and never a verdict**: what it names is a candidate for your case, not
 a finding about it. Why any of this: [EVIDENCE.md](./EVIDENCE.md).
 
-## What it is for, and what it is not
+**Not for** plain naming: naming a thing correctly is no error. **Never the reason to change
+something**: a pass always returns room for improvement, so its output informs a change that
+already has a reason.
 
-**For:** you hold one account of something and it is the only one you have. You are about to
-say what a thing *is*. You have one instance and are about to speak about the class.
-
-**Not for:** ordinary recognition. Naming a thing correctly is not an error, and this does not
-fire on plain naming. It fires where the existence you are ascribing has quietly become one
-**exhausted by your way of grasping it** — where your handle on the thing has replaced it.
-
-**Never the reason to change something.** A ladder always has a higher rung, so a pass will
-always return room for improvement; that is the shape of the question rather than
-information. Its output informs a change that already has a reason. A pass that motivates
-work has inverted, and the honest name for that is worthening.
-
-## Run it
+## The tasking
 
 **Ask the question the shape answers, not the shape:** what it is for, the situation it serves,
-without how this tree meets it — a shape described, in anyone's words, sends its frame along. No
-local file names, no local rule numbers, no local record names, no house terms. If the pass can only answer in your
-words, it never left — and this is the whole of the method, so it is worth more care than the
-rest of the tasking put together.
+without how this tree meets it. No local file names, rule numbers, record names or house terms —
+this skill's own among them. If the pass can only answer in your words, it never left.
 
-**Transmit the frame as little as the subject allows, and say what you transmitted.** The
-capture that matters is not the vocabulary of your files; it is the framing you cannot help
-sending, and a fresh process does not fix that by itself. A pass told what to look for will
-find it and the finding will be worth nothing.
+**Send the frame as little as the subject allows, and say what you sent.** Do not tell the pass
+what to look for: it will find it, and the finding is worth nothing.
 
-**Give it the rules it works under**, written into the tasking — they are the pass's own
-instructions, not yours. Ask it for several families rather than one, each with where this sits on
-that family's own ladder, what the family already knows about how this goes wrong, and its
-confidence per claim.
+Ask it, in plain words, for:
 
-**Ask it to name what your tasking smuggled in.** A first-class answer, and the one most
-likely to be the useful part.
+- several alternative accounts of the thing, each a whole approach to it and not a slice — for
+  each, how far along this case is by that field's own measure, what that field already knows of
+  how it goes wrong, and its confidence per claim;
+- what the question itself assumed;
+- which accounts it refused for want of a statable mapping, and whether it found nothing usable —
+  a result, not a failed run.
+
+## The pass
+
+<straw-dog question="q-uj5v4t">**A separate process that does not read this repository** —
+reading it re-contaminates. A subagent a host starts inside the tree is handed the entry file and
+more, whatever its tasking says: start the pass outside the tree where the host can, and say in
+what you file what the pass was handed.</straw-dog> Where the shape is the repository itself, the
+repository is the subject: the pass reads it cold, from a fresh clone, and gets only the question.
+
+**Never feed one pass into the next**: given an earlier pass's output, it retrieves what it
+already said.
 
 ## Sort what comes back
 
-**Recency for evidence, longevity for principles.** A claim that something *works* is
-evidence and must come from the same substrate, recent enough to be about it. A claim about
-how things of this shape behave in general is a principle, and there **longevity** qualifies —
-which is continued life, not elapsed time: still cited, still taught, still used to decide
-things. A dead old idea has age and no longevity. **The same source flips value depending on
-which you asked it for**, and nothing about the source changes.
+**Recency for evidence, longevity for principles.** A claim that something *works* is evidence:
+it must come from the same substrate, recent enough to be about it. A claim about how things of
+this shape behave in general is a principle, and there longevity qualifies — continued life, not
+elapsed time: still cited, still taught, still used to decide things.
 
-**Several doors, not one.** A family is a full alternative approach to the thing, not a slice
-of it. So a disagreement between families is not a defect to resolve into one account — an
-answer that harmonises them has probably lost both.
+**Several doors, not one.** Each account is a family, a full alternative approach. A disagreement
+between families is not a defect to resolve: an answer that harmonises them has probably lost
+both.
 
-**Structural fit, not topical.** Retrieval is cued by surface features, so an unconstrained
-*what is this like* returns subject-matter neighbours sharing no structure. Refuse a family
-whose mapping cannot be stated.
+**Structural fit, not topical.** Refuse a family whose mapping onto the case cannot be stated.
 
-**Stop where no further grounds appear.** Depth is a consequence of that, never a parameter.
+## File it
 
-## How to run it
+**As it came back.** A summary written before you use it is your reading of the pass. The
+material goes into the evidence of the question that prompted it, and to the person in the same
+turn — each family in a sentence of its own words, what it would mean here, and what the question
+was found to assume — before any decision that stands on it is put to them.
 
-**Spawn a separate process** — a general-purpose subagent — and tell it not to read this
-repository. Reading it re-contaminates, which is the one thing the separate process buys.
-Unless the shape is the repository itself: then the repository is the subject, and your
-description of it is the frame. The pass reads it cold, from a fresh clone, and gets only the
-question.
-
-**Never feed one pass into the next.** A pass given an earlier pass's output retrieves what it
-already said, and the second isolation buys nothing.
-
-**Put the material into the work as it came back.** A summary written before you use it is your
-reading of the pass, which is the contamination the pass exists to escape. It goes into the body of
-the question that prompted it, the way `/impact`'s does, and to the person in the same turn: each
-family in a sentence of their words, what it would mean here, and what the tasking was found to
-smuggle — before any decision that stands on it is put to them.
-
-## Neighbours
-
-The two passes are a pair, and the overlap is intentional. [/impact](../impact/SKILL.md) is
-the first pass: what a shape is made of here, and what depends on it — it needs the corpus.
-This is the second: what the shape is an instance of elsewhere — it must not read the corpus.
-Running both means two processes with opposite permissions, which is the point of having two.
-
-[/align](../align/SKILL.md) stress-tests a shape with a person in the room; this runs without
-one. A third pass, where a shape wants to go, is not built.
-
-Output only:
-
-## Families
-Each an alternative account of the shape — not a slice of one. For each: where this sits on that
-family's own ladder, what the family already knows about how this goes wrong, and confidence per
-claim.
-
-## What the tasking smuggled in
-The framing the pass could see in how it was asked.
-
-## Nothing to take
-Families refused for want of a statable mapping, and — when it applies — that the pass returned no
-usable material. That is a result, not a failed run.
+[/impact](../impact/SKILL.md) is its pair, and the overlap is intentional: what a shape is made of
+here and what depends on it, which needs the corpus this pass must not read.

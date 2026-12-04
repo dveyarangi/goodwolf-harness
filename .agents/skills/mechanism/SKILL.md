@@ -11,29 +11,19 @@ Mechanism: mechanism-shape
 
 # Build and amend mechanisms
 
-The only home of the shape. A rule carrying a name and date is that person's to amend.
+A rule carrying a name and date is that person's to amend.
 
 ## Is it a mechanism
 
-A mechanism is part of **how the work gets done**. What the project produces is not one,
+Test: does other work rely on this as a source of instruction or behavior *about how
+to work*? Then it is a mechanism and owes a declaration. What the project produces is not one,
 however much depends on it.
 
 **A level is kept by the level below** *(the user, 2026-12-02)*. A mechanism serves the work
 beneath it — the project's work, or another mechanism's — and is kept only while that work gets
 better by it. Name at inception what would show that; when nothing does, retire it.
 
-Test: does other work rely on this as a source of instruction or behavior *about how
-to work*? Then it is a mechanism and owes a declaration.
-
-- A system, never a file. One spans skills, scripts, records, and rules injected into
-  skills it did not write.
-- **A skill has one mechanism** *(the user, 2026-09-06)*. A mechanism may own several,
-  each the act at one of its moments over a record it declares; a skill that acts on no
-  record of the mechanism is not its own *(loosened, the user, 2026-10-10)*. Rules it
-  needs in a skill it does not own are installed as text from its rules file, and no body
-  restates one *(the user, 2026-09-07)*.
-- Writing an entry into a record is not mechanism work. It belongs to the skill that
-  owns the entry.
+A skill that acts on no record of the mechanism is not its own *(the user, 2026-10-10)*.
 
 ## Three homes, and the chain
 
@@ -43,71 +33,42 @@ to work*? Then it is a mechanism and owes a declaration.
 | `.agents/skills/<name>/` | the act, and every rule read *in the work it governs* | when the skill is invoked |
 | `.agents/mechanisms/<slug>/` | why the instruction is what it is: parts, moments, and the mechanism's rules in their single home | when installing, amending or debugging |
 
-The cut is **when is this read**. There is no fourth home. What a skill's act needs — a call, a
-refusal and what to do at it, a script's name — is instruction and stays in the skill; the doc
-takes only what informs.
+What a skill's act needs — a call, a refusal and what to do at it, a script's name — is
+instruction and stays in the skill; the doc takes only what informs.
 
 > The doc is the instruction's *why*. The evidence is the doc's *why*.
 > *(the user, 2026-09-06)*
 
-- Doc and instruction file are never the same file.
-- One evidence per mechanism, belonging to its doc. It lives **outside `.agents/`**, under
-  `docs/mechanisms/`, named by the slug *(the user, 2026-09-06)* — it cites records that
-  cannot travel, so the doc never names it; the shelf declares the record.
-- A skill's `EVIDENCE.md` predating its declaration is an unsorted mixture: doc
-  material to the doc, the doc's own why to the evidence.
+A skill's `EVIDENCE.md` predating its declaration is an unsorted mixture: doc material to the
+doc, the doc's own why to the evidence.
 
-Working parts stay where the harness needs them — skills, scripts, tests. Directory,
-doc sections and what a script parses are
-[MECHANISM-FORMAT.md](./MECHANISM-FORMAT.md)'s; restate none of it here.
+The directory, the doc's sections, the kinds of a moment's absent instruction, a mechanism's
+outputs and what a script parses are [MECHANISM-FORMAT.md](./MECHANISM-FORMAT.md)'s; restate none
+of it here.
 
 ## Moments
 
-A moment is an occasion at which a person acts on the mechanism. Every one carries an
-instruction or a stated kind of absence, and either way a clause saying why.
-
-| kind | means | carries |
-|---|---|---|
-| `elsewhere` | instructed, by another mechanism | the instruction file that does it |
-| `embedded` | instructed, from the wrong home | where the instruction sits |
-| `unowned by design` | no rule warranted | its reason, nothing else |
-| `not yet` | a genuine gap | the open question it waits on, as a straw dog's binding |
-
-There is no *none needed*: if nobody acts, it is not a moment. The verdict is per moment,
-never per mechanism.
+Every moment carries an instruction or a stated kind of absence, with a clause saying why. The
+verdict is per moment, never per mechanism.
 
 ## Rules, injection and retraction
 
-A rule lives in one file — `<slug>.rules.md`, in the mechanism's own directory. Nothing
-reads it at session time: a generic core installer, never a per-mechanism one, writes
-its rules into the targets as delimited and visibly owned blocks, and that is the only
-form in which they reach anyone. A copy in a target is **installed, never authored**.
-
-Author a rule in the skill's body when only that skill's act reads it. Put a rule that two
-occasions read in the rules file and install it everywhere it is read, the owner's own skill
-included *(the user, 2026-09-20)*.
-
-- Removable as written: retraction leaves the target byte-identical.
-- **No default mode.** A bare invocation refuses.
-- **Refuse rather than guess** — missing target, missing anchor, block present and differing.
-  A hand-edited block is drift, not a second opinion: its change is routed to the rules file.
-- A rules file's block is installed in every target it names, each member of a group included, or
-  the check fails.
+A rule lives in one file, `<slug>.rules.md` in the mechanism's own directory, and reaches anyone
+only as a block the core installer writes into its targets — one generic installer, never a
+per-mechanism one. Author a rule in the skill's body when only that skill's act reads it. Put a
+rule that two occasions read in the rules file and install it everywhere it is read, the owner's
+own skill included *(the user, 2026-09-20)*.
 
 The installer is `inject_rules.py`: `<slug> --install`, with `--overwrite` when the source has
-moved, which also takes the source's block out of a file it no longer names; `<slug> --retract`; `--check` over the tree, in the verification set. Grammar and block
-form: [MECHANISM-FORMAT.md](./MECHANISM-FORMAT.md#the-rules-file).
+moved; `<slug> --retract`; `--check` over the tree, in the verification set. An install also takes
+the source's block out of a file it no longer names. A block that differs from its rules file is
+refused: a hand-edited block is drift, never a second opinion — carry its change to the rules file
+before `--overwrite` replaces it. Grammar and block form:
+[MECHANISM-FORMAT.md](./MECHANISM-FORMAT.md#the-rules-file).
 
-A mechanism that injects nothing has no rules file. A project's own rules file, beside the
-entry file, is the installer's other source, read through the same grammar and placed after
-every mechanism's block; what it is and what it may override is R7's, installed at tier 1.
-
-**A sentence about another mechanism is that mechanism's** *(the user, 2026-09-07)*. What
-shapes how mechanisms are built around it — what `/maintain` must be handed at inception, for
-one — is a rule in its rules file, installed here, never authored here. Its core function
-reaches a session through its own description, strengthened at tier 1 where warranted; a
-principle that resonates through the whole harness may land in `AGENTS.md` — that mechanism's
-decision, rare, and investigated first.
+**A sentence about another mechanism is that mechanism's** *(the user, 2026-09-07)*: what shapes
+how mechanisms are built around it is a rule in its rules file, installed here, never authored
+here.
 
 ## Mechanical by construction
 
@@ -120,20 +81,12 @@ script is written as part of the repair; archived records are not exempt *(the u
 ## What it produces
 
 **Everything a mechanism produces is read by someone, or the doc says why nobody does**
-*(the user, 2026-09-07)*. Name each artifact and its reader: a person at a stated moment, another
-mechanism, a script, a check. An output with no reader is either dead weight or a missing reader,
-and which of the two it is only becomes answerable once it is written down.
-
-This covers what the mechanism emits as well as what it ships — a report nobody opens, a record
-nothing indexes, a file dropped where nothing looks.
+*(the user, 2026-09-07)* — what it emits as well as what it ships.
 
 ## Records
 
-A mechanism with records declares what a record is — its fields, what a row means, its
-tier, when a finished entry is gone: the condition, never the actor or the moment, which are the
-doc's and the script's — in a format file beside its instruction file, referenced from its doc
-and its skill, or in the skill itself where the format is small; never in the doc *(the user,
-2026-09-07; where, 2026-09-27; the condition, 2026-10-23)*.
+A mechanism with records declares what a record is in a format file beside its instruction file,
+or in the skill itself where the format is small; never in the doc *(the user, 2026-09-07)*.
 
 <installed by="mechanism-shape">
 **R1** Check a record-bearing mechanism's records with its maintainer script — format never
@@ -165,13 +118,12 @@ of that skill reaches it as an installed block from its rules file.
    authority, its record shape, its index, the tier of each part, what retires it.
 2. Write the doc to [MECHANISM-FORMAT.md](./MECHANISM-FORMAT.md), naming the parts it
    owns and the parts it relies on with their owners, and its own owner — `local` unless it
-   is core's to ship; and its rules file, installed before the doc is checked.
+   is core's to ship; and its rules file, installed before `mechanisms.py --check` reads the doc.
 3. **Write the check before the thing it checks**, watching every diagnostic fail in
    both polarities.
 4. **Run it over what already exists** and record the count of prior violations — or
    state that there was no prior corpus, rather than a manufactured zero.
-5. Name what retires it.
-6. **Name what would show it working, graded by someone who did not build it.**
+5. **Name what would show it working, graded by someone who did not build it.**
    Pre-register it so a later session can answer without asking what was meant.
 
 **Absence is not clearance**: a clean run means nothing was caught, never that the tree
@@ -187,9 +139,7 @@ written into `/maintain` by hand.
 
 Editing a skill that is an instruction file is amending its mechanism — run the steps
 still live, aligning again when the shape itself moves. Amend a rule in its rules file, then
-install it with overwrite; the block in a target is never the place. A mechanism is re-checked
-when what governs it has moved; which skill does that is its doc's row, not this body's
-sentence.
+install it with overwrite; the block in a target is never the place.
 
 Retiring runs `--retract` first, then removes the mechanism's parts and its directory, its
 own trigger among them. An always-on mechanism cannot be retired.
@@ -198,11 +148,6 @@ own trigger among them. An always-on mechanism cannot be retired.
 
 - [`/skill-up`](../skill-up/SKILL.md) writes a skill's text; this governs the system it
   belongs to. Both apply when a skill is an instruction file.
-- [`/impact`](../impact/SKILL.md) traces a change's consequences; this asks whether a
-  mechanism is sound at both ends.
-- [`/maintain`](../maintain/SKILL.md) applies the shape's rules and owns none of them; what it
-  asks of an inceptor is its own rule, installed above.
-- [`/align`](../align/SKILL.md) is called by incept, before anything is built.
 
 <installed by="local">
 **L10** What the harness ships names under `docs/` only where a mechanism keeps a kind of record — the
