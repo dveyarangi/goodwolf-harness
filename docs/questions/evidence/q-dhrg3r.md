@@ -23,3 +23,32 @@ a search failure". Decision 28 refused a candidate search over the glossary's te
 The path; the children of each question on it, a line each without its lean; what must be acted on
 now, first; the rest on request. No search. Why one root holds over two hundred open
 questions is the steering the signal asks for, apart from the window's form.
+
+## Which sections of the window lead a move, measured — 2026-12-04
+
+Asked by the person, 2026-12-04: «надо отследить как и почему мы переходили с вопроса на вопрос в
+истории чатов и какая видимость для этого была нужна». A subagent that wrote none of the window read
+all 324 transcripts of this tree, duplicates removed by tool-call id, and matched each `at` and each
+`open --under` / `--between` against the last full window the agent was shown before it. From
+2026-11-25, when the window took its short form: 457 full windows (35 of them wakes), 3,274
+"unchanged" lines, 115 moves in 13 transcripts.
+
+| section | moves led | windows holding it | avg chars |
+|---|---|---|---|
+| current (staying, or opening under it) | 45 | 457 | 45 |
+| path | 13 | 416 | 868 |
+| frontier under the root | 9 | 411 | 2,019 |
+| recently attached | 9 | 416 | 128 |
+| frontier deeper on the path | 5 | 365 | 1,180 |
+| other running sessions | 3 | 416 | 1,453 |
+| other roots | 2 | 411 | 252 |
+| the wake's most struck | 1 | 35 | 1,479 |
+| suspect under the root, asking on the branch, open under the root, holding | 0 | | 486 / 198 / 82 / 45 |
+| not in the window | 28 | | |
+
+Of the 76 moves off the current question, the window held 48, and was the only place the id stood in
+that turn for 26 (34%); the rest came from an earlier turn (8), a file read or grep (7), the agent's
+own `open` (5), `--tree` (4). The wake is mostly saved to a file by the host, which shows the agent
+its first 2 KB: its path ahead, asking and sessions sections were seen at no move. Caveats: an id in
+the window is matched as text, not shown to have led the agent; 115 moves is a small sample. The
+script and its tables: `C:\Users\fimar\AppData\Local\Temp\winmeasure\` on the person's machine.
