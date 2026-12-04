@@ -37,7 +37,10 @@ debugging's D3 with it.
 
 Open: what else goes, shrinks or moves behind `debug`.
 
-Next: the two cuts land with their holders; nothing waits on the person.
+Landed: the questions mechanism's link rule, 4ad68fac; the head table's removal, entry contract
+v147, c6cfbe6c; the 🪢 table's, 4775d7ed and v146.
+
+Next: a second count once replies in the new form have gathered; nothing waits on the person.
 
 ## Decisions
 
