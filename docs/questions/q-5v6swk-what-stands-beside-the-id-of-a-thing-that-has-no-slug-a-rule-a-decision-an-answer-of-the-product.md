@@ -1,10 +1,10 @@
 # q-5v6swk What stands beside the id of a thing that has no slug - a rule, a decision, an answer of the product document - wherever it is named?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-tt733j
-- **state** open
+- **state** closed:decided
+- **answer** [the entry file](../../AGENTS.md), Never an id alone - the user, 2026-12-04
 - **rung** self-improvement: the method
-- **asks** the person, 2026-12-04
 - **opened** 2026-12-04T00:43:57Z
 - **struck** 0, last 2026-12-04T00:43Z
 
@@ -22,15 +22,17 @@ product document's answers, pains and causes carry names beside their numbers. A
 only its number and its first words. Two skills' own rule ids collide with installed ones inside
 one file, as the audit and maintenance's session found.
 
-Agreed: nothing.
+Agreed and landed *(the user, 2026-12-04, decision 1)*: the blocks stay as the installer writes
+them, and whoever cites a rule names it by its id and its name, read from its rules file; a
+decision or an answer by its number and the words that open it.
 
-Proposed by the keeper, two ways for a rule: the installer writes the name beside the id in every
-block, so that whoever cites a rule reads its name where they read the rule — some six words a
-rule, in the entry file about a hundred and thirty in all; or the blocks stay as they are and
-whoever cites a rule looks its name up in its rules file. For a decision and an answer: the
-number with the few words that open it.
+Left to each zone's session: the sweep of what is already written, and whether a rule's id that
+collides with another inside one file is renumbered.
 
-Open: which of the two; who sweeps the text already written, each zone its own; whether a check
-reads tracked text for an id standing alone.
+## Decisions
 
-Next: the person's word on the two ways. Waiting on the person: that.
+1. **A rule is named by its id and its name only where it is cited** *(the user, 2026-12-04:
+   «Только при ссылке», of the two put to them — the installer writing the name into every
+   block, or the name given where a rule is cited)* → [the entry file](../../AGENTS.md), *Never
+   an id alone*. Not: the name in every block — some hundred and thirty words more in the entry
+   file, which every session pays for.

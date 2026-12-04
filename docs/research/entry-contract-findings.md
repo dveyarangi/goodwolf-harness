@@ -15,6 +15,15 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v148 — 2026-12-04
+
+**A rule is named by its id and its name where it is cited** — *Never an id alone* gains a
+sentence for what has no slug: a rule by its id and the heading of its section in its rules
+file, a decision or an answer by its number and the words that open it. The person, of the two
+ways put to them — the installer writing the name into every block, some hundred and thirty
+words more in the entry file, or the name given only where a rule is cited: "Только при ссылке".
+The installed blocks stand as they are. Not tried on a fresh reader.
+
 ## v147 — 2026-12-04
 
 **The head table leaves the reply's form** — in *A paragraph shows what it stands on*, two
