@@ -34,5 +34,14 @@ DriftSense's `agents` writes to three product repositories, `admin`, `static_fro
 `forecast_collector` is frost_map's *(its keeper, the 🐺 Harness session, 2026-12-04, asked on the
 person's word; forecast_collector frost_map's by the person, 2026-11-27)*.
 
-Open: whether frost_map, named on 2026-10-11, takes a column; where the charts live and who
-redraws them; from which day, and with what smoothing.
+Agreed *(the person, 2026-12-04, «Both as recommended»)*:
+
+4. **Where they live**: a script beside the measure of 2026-11-25 under `docs/research/` draws an
+   HTML page outside the repository, shown to the person and redrawn on their asking; the
+   repository holds the script and no project's figures. A tool the harness ships waits on
+   [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s
+   own align.
+5. **The span**: from 2026-09-05, a bar per day and a seven-day moving average over it.
+
+Open: whether frost_map, named on 2026-10-11, takes a column; the table mapping commit prefixes
+outside L8's list to its steps, shown before anything is drawn.
