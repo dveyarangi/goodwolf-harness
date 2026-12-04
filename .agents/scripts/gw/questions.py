@@ -1473,7 +1473,7 @@ def _drawn(store: Store, held: sessions.Session) -> str:
     return "\n".join(
         [f"session: {held.tag}"]
         + _name_lines(held)
-        + [f"current: {held.current}"]
+        + [f"current: {_position(store, held.current)}"]
         + _own_unit_lines(store, held)
         + [""]
         + _branch_asking_lines(store, held)
@@ -1553,7 +1553,7 @@ def _wake_read(root: Path, held: sessions.Session, header: str, now: datetime) -
         + [""]
         + _section("most struck, open:", [f"  {_line(read)}" for read in _most_struck(live)])
         + _asking_section(store, live, others)
-        + _section("sessions:", [f"  {sessions.state(other)}{_holding(store, other)}" for other in others])
+        + _section("sessions:", [f"  {sessions.state(other, lambda at: _position(store, at))}{_holding(store, other)}" for other in others])
         + _section(
             "deferred, to re-check whether each condition is met:",
             [f"  {_line(read)} — {read.parts['answer'].value}" for read in deferred],
@@ -1585,7 +1585,7 @@ def _whose(store: Store, read: Entry, others: list[sessions.Session]) -> str:
     above = {each.identity for each in _ancestry(store.index, read.identity or "")}
     for other in others:
         if other.current in above or (other.holds in above and store.index[other.holds].open):
-            return f" — in {other.tag}'s work"
+            return f" — in {_session_named(store, other.tag)}'s work"
     return ""
 
 
@@ -2355,24 +2355,33 @@ def _own_unit_lines(store: Store, held: sessions.Session) -> list[str]:
     unit = _held_unit(store, held)
     if unit:
         return [f"holding: {unit}"]
-    return [f"taken: {held.taken} by {held.taken_by}"] if held.taken else []
+    if not held.taken:
+        return []
+    return [f"taken: {_position(store, held.taken)} by {_session_named(store, held.taken_by)}"]
 
 
 def _held_unit(store: Store, held: sessions.Session) -> str | None:
     entry = store.index.get(held.holds or "")
     if entry is None or not entry.open:
         return None
-    return f"{held.holds} ({sessions.owner_of(store.index, held.holds)})"
+    return f"{_position(store, held.holds)} ({sessions.owner_of(store.index, held.holds)})"
+
+
+def _session_named(store: Store, tag: str | None) -> str:
+    """A session by its name beside its tag, where it bears one: never a tag alone where a name
+    stands (the user, 2026-12-04)."""
+    other = next((each for each in store.sessions if each.tag == tag), None)
+    return f"{other.name} {tag}" if other is not None and other.name else str(tag)
 
 
 def _elsewhere_lines(store: Store, held: sessions.Session) -> list[str]:
     others = [
-        f"  {other.tag} at {_position(store, other.current)} (last seen {sessions.stamp(sessions.last_seen(store.root, other))}){_holding(store, other)}"
+        f"  {_session_named(store, other.tag)} at {_position(store, other.current)} (last seen {sessions.stamp(sessions.last_seen(store.root, other))}){_holding(store, other)}"
         for other in store.sessions
         if other.running and other.tag != held.tag
     ]
     return _section("other running sessions:", others) + [
-        f"recently attached: {', '.join(held.recent) or 'none'}",
+        f"recently attached: {'; '.join(_position(store, each) for each in held.recent) or 'none'}",
     ]
 
 

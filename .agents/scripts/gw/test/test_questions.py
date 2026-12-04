@@ -1206,7 +1206,7 @@ class TheWindow(Rendered):
     def test_names_the_recent_positions_and_the_other_running_sessions(self) -> None:
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("recently attached: q-0002, q-0001", text)
+        self.assertIn("recently attached: q-0002 What an entry holds?; q-0001 Which store holds the questions?", text)
         others = self.section(text, "other running sessions:")
         self.assertIn("s-beta at q-0010 How do sessions reach each other? (last seen 2026-09-29T11:00Z)", others)
         self.assertNotIn("s-gamma", others)

@@ -1405,17 +1405,17 @@ class TheHolderShown(Rendered):
     def test_the_wake_names_another_sessions_unit_and_its_owner(self) -> None:
         _, text = self.said("--wake", "--session", "s-beta")
 
-        self.assertIn("at q-0004 (recent q-0002, q-0001), holding q-0004 (01-0001 the-work)", self.section(text, "sessions:"))
+        self.assertIn("at q-0004 Which parts are optional?, holding q-0004 Which parts are optional? (01-0001 the-work)", self.section(text, "sessions:"))
 
     def test_the_window_names_another_sessions_unit_and_its_owner(self) -> None:
         _, text = self.said("--window", "--session", "s-beta")
 
-        self.assertIn("holding q-0004 (01-0001 the-work)", self.section(text, "other running sessions:"))
+        self.assertIn("holding q-0004 Which parts are optional? (01-0001 the-work)", self.section(text, "other running sessions:"))
 
     def test_a_sessions_own_window_names_the_unit_it_holds(self) -> None:
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("holding: q-0004 (01-0001 the-work)", text)
+        self.assertIn("holding: q-0004 Which parts are optional? (01-0001 the-work)", text)
 
     def test_a_session_holding_nothing_is_shown_holding_nothing(self) -> None:
         _, text = self.said("--window", "--session", "s-beta")
@@ -1492,7 +1492,7 @@ class TakingOver(Rendered):
 
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("taken: q-0004 by s-beta", text)
+        self.assertIn("taken: q-0004 Which parts are optional? by s-beta", text)
         self.assertNotIn("holding:", text)
 
     def test_a_takeover_after_the_holders_last_window_draws_its_next_one_whole(self) -> None:
@@ -1501,7 +1501,7 @@ class TakingOver(Rendered):
 
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("taken: q-0004 by s-beta", text)
+        self.assertIn("taken: q-0004 Which parts are optional? by s-beta", text)
 
     def test_another_sessions_hold_after_a_window_draws_the_next_one_whole(self) -> None:
         self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 holds q-0004\ns-beta running 2026-09-29T11:00Z q-0010\n")

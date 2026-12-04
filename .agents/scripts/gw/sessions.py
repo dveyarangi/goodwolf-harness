@@ -42,6 +42,7 @@ import re
 import secrets
 import sys
 import tempfile
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -303,12 +304,14 @@ def minute(now: datetime) -> datetime:
     return now.astimezone(timezone.utc).replace(second=0, microsecond=0)
 
 
-def state(held_row: Session) -> str:
-    """One session as the wake's read lists it."""
+def state(held_row: Session, position: Callable[[str | None], str] | None = None) -> str:
+    """One session as the wake's read lists it, its position named by `position` — the question's
+    words beside its id where the caller reads the store (never an id alone, the user,
+    2026-12-04); the positions it held before are the window's own, not the wake's."""
     running = "running" if held_row.running else "ended"
     name = f" ({held_row.name})" if held_row.name else ""
-    recent = f" (recent {', '.join(held_row.recent)})" if held_row.recent else ""
-    return f"{held_row.tag}{name} {running}, last wrote {stamp(held_row.wrote)}, at {held_row.current or 'no position yet'}{recent}"
+    at = position(held_row.current) if position else (held_row.current or "no position yet")
+    return f"{held_row.tag}{name} {running}, last wrote {stamp(held_row.wrote)}, at {at}"
 
 
 # --- writing a row ------------------------------------------------------------------------------
@@ -619,13 +622,18 @@ def _say_let_go(index: dict, let_go: str | None) -> None:
 
 def owner_of(index: dict, unit: str | None) -> str:
     """The record of the work a unit's question names as its owner, as the store holds it: a
-    link's text, or the part as written."""
+    link's text, its slug added from the link's file where the text is the record's id alone
+    (never an id alone, the user, 2026-12-04), or the part as written."""
     entry = index.get(unit or "")
     owner = entry.parts.get("owner") if entry is not None else None
     if owner is None:
         return "no owner"
-    linked = re.match(r"\[([^\]]+)\]", owner.value)
-    return linked.group(1) if linked else owner.value
+    linked = re.match(r"\[([^\]]+)\]\(([^)\s]+)\)", owner.value)
+    if not linked:
+        return owner.value
+    text, target = linked.groups()
+    slug = re.search(rf"(?:^|/){re.escape(text)}-([^/]+?)\.md$", target)
+    return f"{text} {slug.group(1)}" if slug else text
 
 
 def _refuse_unless_a_unit(root: Path, index: dict, unit: str) -> None:
