@@ -84,7 +84,12 @@ by the measure above. Skills called: `/recall` 19, `/commit` 11, `/verify` 9, `/
 `/plan`, `/impact` and `/skill-up` 4 each, others 1–2.
 
 **For the person to set:** what share the method's own steps may take of a session, and what a
-wake may cost; the next round on cost judges against it.
+wake may cost; the next round on cost judges against it. Set on 2026-12-04 — the decision on
+cost in [q-2iboch](../questions/q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)
+how-does-the-harness-fare-in-a-project-that-runs-it. The tokens are split into the method's
+upkeep, the investment in the corpus and the work, and the cost is judged by trend. This round's
+split by what a tool worked on files the person's research as the method's records, so its 14.5%
+is not upkeep.
 
 **What it taught about auditing a project's harness:** a measuring script needs a reader of its own
 as much as a finding does: the first count was 5.6% high, and the person's messages off both ways.

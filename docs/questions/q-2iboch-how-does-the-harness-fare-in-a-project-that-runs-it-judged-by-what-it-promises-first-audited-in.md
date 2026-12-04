@@ -4,8 +4,9 @@
 - **part of** q-veooj7
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
+- **asks** the person, 2026-12-04
 - **opened** 2026-11-26T23:12:43Z
-- **struck** 0, last 2026-11-26T23:12Z
+- **struck** 1, last 2026-12-04T09:41Z
 
 ## Where it stands
 
@@ -24,12 +25,16 @@ record stands in [the audit](../research/harness-in-driftsense-audit.md), each f
 question that owns its cause, and DriftSense's own to its Harness session (evidence: *Rounds —
 2026-11-26*).
 
-Open: four standards no written thing sets, so no round could judge them — the share of the work a
-method's own steps may take, the person's load, how a record's citation of code should hold, and
-what reading of secrets is acceptable. Where the method lives so that the next audit runs it is
+Set: the standard for cost. The tokens are split three ways: the method's upkeep, the investment
+of writing a legacy project's corpus, and the work, where research written into the method's
+records counts as work. The cost is judged by trend from one audit to the next (the decision on cost, below). The
+next round on cost needs its counter to make that split.
+
+Open: three standards no written thing sets, so no round could judge them — the person's load,
+how a record's citation of code should hold, and what reading of secrets is acceptable. Where the method lives so that the next audit runs it is
 [q-2xrz7u](q-2xrz7u-where-does-the-method-of-cores-audit-of-the-harness-in-a-project-live-so-that-the-next-audit-in.md)'s.
 
-Next: the person sets the four standards, and the next audit judges against them; it waits on the
+Next: the person sets the three standards, and the next audit judges against them; it waits on the
 person.
 
 ## Decisions
@@ -37,5 +42,20 @@ person.
 - The method below is taken. *(the user, 2026-11-27)*
 - The audit is the audit and maintenance session's, handed to it with the method: "ah. I forgot we already have
   audis session. pass it to her, tell that I approved the method". *(the user, 2026-11-27)*
+- **Cost is judged by trend, against the work split three ways.**
+  - **The method's upkeep:** a wake and `/recall`, the window, the session rows, the messages
+    between sessions, the task list and wrap-up, the maintenance passes and the form checks.
+  - **The investment:** writing a legacy project's corpus of records — ALIGN, decisions,
+    architecture.
+  - **The work:** research and code. Research written into the method's records is work, not upkeep.
+
+  The standard: upkeep's share does not grow from one audit to the next, and the investment's share
+  falls. Not chosen: the method measured against product code, which in DriftSense counted the
+  person's research as overhead; a ceiling no figure grounds yet; waiting on
+  [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md)
+  what-does-the-harness-cost-and-save. *(the user, 2026-12-04: «принимаю». The ground was the
+  person's own account of DriftSense: «легаси проект, он не поднимался харнессом и его кодекс
+  документов не полный, строится по ходу дела. и занимаюсь я там в основном сейчас исследованиями
+  а не кодом»)*
 
 Evidence: [q-2iboch](evidence/q-2iboch.md)
