@@ -28,6 +28,9 @@ WAITS = ("an answer", "the result of work", "nothing")
 # first to a session runs the second inside it, and both are answered alike.
 SENDS = ("SendMessage", "mcp__ccd_session_mgmt__send_message")
 _LINE = re.compile(r"^Waits: (" + "|".join(re.escape(wait) for wait in WAITS) + r")\.?$")
+# A line the host appends after the sender's text, with all that follows it: Claude Code's desktop
+# app adds its notice to the inner send of a session that has handled another's artifact content.
+HOST_TAILS = ("<artifact-content-authored-by-others/>",)
 
 
 def main(argv: list[str], root: Path | None = None) -> int:
@@ -58,8 +61,14 @@ def _payload() -> str:
 
 
 def waits(message: str) -> bool:
-    """Whether the message's last line that holds anything is its wait line."""
-    lines = [line.strip() for line in message.replace("\r", "").split("\n") if line.strip()]
+    """Whether the sender's last line that holds anything is its wait line, read above a tail the
+    host appended."""
+    lines = [line.strip() for line in message.replace("\r", "").split("\n")]
+    for at, line in enumerate(lines):
+        if line in HOST_TAILS:
+            lines = lines[:at]
+            break
+    lines = [line for line in lines if line]
     return bool(lines) and bool(_LINE.match(lines[-1]))
 
 

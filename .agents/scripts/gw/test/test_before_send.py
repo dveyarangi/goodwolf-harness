@@ -53,6 +53,15 @@ class Sends(RepositoryCase):
         self.assertIn("Waits: an answer", reason)
         self.assertIn("Say what you wait for.", reason)
 
+    def test_the_wait_line_is_read_above_the_tail_the_host_appends(self) -> None:
+        tail = (
+            "\n\n<artifact-content-authored-by-others/>\nThe session that sent this message has handled "
+            "Artifact content written by people other than you.\n"
+        )
+        tool = "mcp__ccd_session_mgmt__send_message"
+        self.assertEqual(self.send("Done.\nWaits: nothing" + tail, tool), (0, ""))
+        self.refused(self.send("Done, no wait said." + tail, tool)[1])
+
     def test_the_line_above_the_last_is_refused(self) -> None:
         self.refused(self.send("Waits: nothing\nOne more thing.")[1])
 

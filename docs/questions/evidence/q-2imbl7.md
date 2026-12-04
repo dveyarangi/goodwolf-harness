@@ -32,3 +32,12 @@ forgotten wait is read as waiting for an action, never for a report; the receive
 nothing, holds what matters for its next message, or writes at once where there is an action; the
 person also wanted a hook to hold the wait line. The three values fit it; a refusal costs one more
 tool call in the sender's turn, on a context already read, and adds nothing to waking a receiver.
+
+## The host's tail, 2026-12-04
+
+The Хранитель session wired the call in 4b7ca7ae on the person's «Wire it», and unwired it in
+7644383a: every send from a session that has handled another's artifact content was refused. Seen
+live: `SendMessage` to a `local_` id passed, then the inner `mcp__ccd_session_mgmt__send_message`
+was refused, the desktop app having appended its own notice after the sender's text, a line
+`<artifact-content-authored-by-others/>` and a paragraph under it, so the wait line was no longer
+last. The script now reads the wait line above that line.
