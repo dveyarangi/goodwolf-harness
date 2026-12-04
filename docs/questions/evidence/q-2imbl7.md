@@ -41,3 +41,11 @@ live: `SendMessage` to a `local_` id passed, then the inner `mcp__ccd_session_mg
 was refused, the desktop app having appended its own notice after the sender's text, a line
 `<artifact-content-authored-by-others/>` and a paragraph under it, so the wait line was no longer
 last. The script now reads the wait line above that line.
+
+## The live check, 2026-12-04
+
+Wired again by the Хранитель session in aa87350e. The Хранилище session, Claude Code in the
+desktop app, sent through `SendMessage` to `local_00000000-0000-0000-0000-000000000000`, a session
+that does not exist: a message without the wait line was refused, the reason the line's form and
+the shelf whole; the same message ending `Waits: nothing` went through to the host, which answered
+that the session was not found.
