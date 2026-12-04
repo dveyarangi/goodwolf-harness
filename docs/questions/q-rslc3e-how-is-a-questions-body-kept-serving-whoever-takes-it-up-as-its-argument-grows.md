@@ -7,7 +7,7 @@
 - **lean** 2026-12-04: the flags sorted and handed on (decision 6); what waits is the person's word on the rule of decision 7, then the bodiless questions
 - **asks** the person, 2026-12-04
 - **opened** 2026-11-25T06:04:50Z
-- **struck** 2, last 2026-11-30T07:01Z
+- **struck** 3, last 2026-12-04T15:36Z
 
 ## Where it stands
 
