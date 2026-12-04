@@ -4,7 +4,7 @@
 - **Status:** Ready (split 2026-11-18, its slices re-ordered 2026-11-20)
 - **Type:** HITL
 - **Minted:** 2026-11-15
-- **Answers:** [q-ja5mp4](../questions/q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md)
+- **Answers:** [q-ja5mp4 does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it](../questions/q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md)
 - **Outcome:** In a tree with several standing sessions each role's zone and brief stand in a
   mechanism of the role's own, a table says which session holds which role, a session that writes
   in another's zone is told whose it is, and `/pack` proposes how the cut should change when

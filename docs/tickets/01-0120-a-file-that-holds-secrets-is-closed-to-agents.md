@@ -4,7 +4,7 @@
 - **Status:** Ready (aligned 2026-11-26)
 - **Type:** HITL
 - **Minted:** 2026-11-27
-- **Answers:** [q-v6bnoz](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
+- **Answers:** [q-v6bnoz how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
 - **Outcome:** In a tree that keeps a list of the files that hold secrets, the host refuses every
   call of an agent's that names one, and the agent reads such a file only with its values hidden.
 

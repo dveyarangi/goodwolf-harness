@@ -111,7 +111,7 @@ one-off field anywhere before `Outcome`, `Outcome` last:
 - **Plan:** [{title} RFC](../rfc/{basename}.md) — what it selected
 - **Depends on:** [{title}](./RR-NNNN-slug.md) ({the thing it brings that this work uses})
 - **Blocks:** [{title}](./RR-NNNN-slug.md) — {why}
-- **Answers:** [q-{id}](../questions/q-{id}-{slug}.md)
+- **Answers:** [q-{id} {slug}](../questions/q-{id}-{slug}.md)
 - **Outcome:** {the delivered change, one sentence}
 ```
 

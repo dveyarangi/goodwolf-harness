@@ -8,7 +8,7 @@
   today and [`/skill-up`](../../.agents/skills/skill-up/SKILL.md) is its neighbour;
   [01-0017.0010](./01-0017.0010-terms-defined-before-they-land.md) — the first registered failure
   proposes an amendment to `/align` that should land with that ticket's rewrites, not ahead of them
-- **Answers:** [q-tt733j](../questions/q-tt733j-how-does-the-harness-amend-its-own-rules-by-stated-meta-rules.md)
+- **Answers:** [q-tt733j how-does-the-harness-amend-its-own-rules-by-stated-meta-rules](../questions/q-tt733j-how-does-the-harness-amend-its-own-rules-by-stated-meta-rules.md)
 - **Outcome:** Amending the harness's own rules follows stated meta-rules — how a failure is
   registered, when a rule is reworded, what counts as evidence that it did not work — instead of a
   judgement made afresh each time, owned by the mechanism shape under
