@@ -15,6 +15,19 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v147 — 2026-12-04
+
+**The head table leaves the reply's form** — in *A paragraph shows what it stands on*, two
+paragraphs gone whole: the one-cell table of the turn's store calls, with its rows for the
+question the turn ends on, one opened, one closed, a process, an ask and banter; and the row a
+step of the delivery ring added to it. *A reply speaks the method* already has the reply say in
+words which question the work is on and the method's step. Measured by the voice's session at
+4.7% of recent replies, in its question of what the reply's form costs. The person, to that
+session, of the two cuts put to them — a question linked at its first mention only, and the head
+table gone with its rule: "Оба" — read at its source by the keeper and landed on the quote.
+The link's half is the questions mechanism's, landed by the store's session; the head table's
+rows in the debugging mechanism's rule were taken out by the voice's.
+
 ## v146 — 2026-12-04
 
 **The sessions' table leaves the reply's form** — in *A paragraph shows what it stands on*, the

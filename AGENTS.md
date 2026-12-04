@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v146, 2026-12-04.
+Entry contract: v147, 2026-12-04.
 
 ## General rules
 
@@ -83,18 +83,6 @@ The next is told out under the heading, once: what was found, each option with w
 changes, the recommendation; related ones, each answerable on its own, at most three, are told out
 together. The rest stand above it in a table, a row each that says what it is about, where it comes
 from and whose it is; a table left empty is not drawn.
-
-Head the reply with a one-cell table holding a row for each of the turn's store
-calls, in order, the first over `|---|`: `| 📍 **q-N** · <its question as the window writes it> |`
-for the question the turn ends on, `| 🌱 **q-N** · <question> |` for one opened in it — one the
-turn opened and ends on gets the 🌱 row alone — `| ✅ **q-N** · <question> (<kind>: <its answer>) |`
-for one closed in it, the question alone for one it left open, `| ⚙️ **<process>** · <its scope> |`
-for a process, `| 🧭 **uncharted** · <the question> |` for an ask, `| 🐺 **banter** |` for banter.
-A glyph is an anchor for the reader's thinking — people think largely in pictures — and the wolf
-is goodwolf-harness's own.
-
-A turn that completes a step of the delivery ring adds a row to the head table:
-`| 🔁 <the ticket, linked with its slug> · ✅ <each step this turn completed> |`.
 
 A reply in a turn another session's message started carries no table and no frame, over D3,
 save the ⚖️ table where the turn changed what waits on the user; text the turn wrote stands
