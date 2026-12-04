@@ -374,7 +374,10 @@ person's words where they said it, with where it stands.
 - *Spending is tokens*, 2026-12-04, said to the path's session of its roadmap's first row: «расход
   это расход токенов. для внимания и неэффективости у нас же другие боли, не так?» Against pain 2,
   whose costs name tokens, time, rework and the person's attention: rework is pain 1's, attention
-  pain 3's. Put to the person as a rewording of pain 2.
+  pain 3's. Put to the person as a rewording of pain 2. The same day, on the draft: rework is time
+  and tokens, and what to split by is told by who reads it; then «да, но если боль 3 уже упоминает
+  persons attention, зачем отрицательная форма в теле боли 2?» — landed as tokens and time, rework
+  among what spends them, with no word of what belongs elsewhere.
 
 **How a complaint is read** *(the user, 2026-11-16)*: "непонятно было бы лучше без харнесс )) я
 считаю что нет, он держит линию хотябы. оптимальность это не только про вес. и не всякая жалоба

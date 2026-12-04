@@ -27,8 +27,8 @@ a few files, after months the whole project. This is the other wolf — the one 
 The cost comes in three ways:
 
 - **The agent is ineffective.** It calls work done that isn't, or isn't what you meant.
-- **The agent is expensive.** Tokens, time and rework go on rediscovering what it already knew,
-  and your attention goes on re-explaining it.
+- **The agent is expensive.** Tokens and time go on rediscovering what it already knew, and on
+  redoing what it got wrong.
 - **You are in the wrong place.** Either decisions that matter get made without you, or you end up
   approving every step and babysitting work the agent could carry.
 

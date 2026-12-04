@@ -33,8 +33,8 @@ reaching the agent before every message.
 
 1. **The agent is ineffective.** It does not reach the intended result: work called done that does
    not work, or is not what was meant.
-2. **The agent is suboptimal.** It reaches the result at too high a cost: tokens, time, rework, and
-   the person's attention.
+2. **The agent is suboptimal.** It reaches the result at too high a cost in tokens and time, rework
+   among what spends them *(the user, 2026-12-04)*.
 3. **The person's agency is off its point.** Agency is a scale, and it fails at both ends.
    - **Too little: loss of control.** Decisions that matter are taken without the person, and the
      shared picture drifts from theirs. They narrow their own thinking to what the agent can hold,
