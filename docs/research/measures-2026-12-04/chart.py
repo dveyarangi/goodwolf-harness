@@ -47,7 +47,8 @@ td,th{padding:3px 8px;border-bottom:1px solid var(--grid);text-align:right} th:f
 <h1>Что стоил и что произвёл каждый день</h1>
 <p class="lede">С __SINCE__ по __UNTIL__. Токены — в единицах по ценам API: чтение кэша 0.1, запись в кэш 1.25–2,
 выход 5, свежий вход 1; у Codex — кэш 0.1, выход 8. Написанное — текст, который писали сессии,
-без записанных входов API, архивов, картинок и данных; прирост за день — разница с предыдущим днём, отношение — этот прирост на миллион единиц того же дня,
+без записанных входов API, архивов, картинок, данных и чужого кода; изменение за день — строки, добавленные и удалённые
+коммитами дня, без записей хранилища, которые пишет скрипт; отношение — эти строки на миллион единиц того же дня,
 дня нет, где единиц меньше миллиона. Столбик — день, линия — среднее за 7 дней. Шкала у каждого дерева своя.
 Коммиты без слияний, по шагу цикла или по типу Conventional Commits. Вопрос q-vb4cfy daily-cost-and-output-charts.</p>
 <div class="grid" id="grid"></div>
@@ -100,21 +101,6 @@ function lines(series, valFmt, gaps, colorOf){ const val=(d,k)=>{ const v=(DATAR
       else out+=`<polyline points="${r.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${(colorOf||SLOT)(j)}" stroke-width="2" stroke-linejoin="round"/>`; } });
   days.forEach((d,i)=>{ hits+=`<rect data-d="${d}" x="${L+i*bw}" y="0" width="${bw}" height="${H-B}" fill="transparent"/>`; });
   return `<svg viewBox="0 0 ${W} ${H}">${g}${out}${hits}</svg>`; }
-function signed(series, colorOf, valFmt){
-  const up=d=>series.reduce((s,k)=>s+Math.max(0,(DATAROW[d]||{})[k]||0),0), down=d=>series.reduce((s,k)=>s+Math.min(0,(DATAROW[d]||{})[k]||0),0);
-  const hi=Math.max(1e-9,...days.map(up)), lo=Math.min(0,...days.map(down));
-  const tk=ticks(Math.max(hi,-lo)), step=tk[1]||1, top=Math.ceil(hi/step)*step||step, bot=Math.floor(lo/step)*step;
-  const y=v=>6+(H-B-6)*(top-v)/(top-bot); let g="";
-  for(let v=bot; v<=top+1e-9; v+=step){ g+=`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="${Math.abs(v)<1e-9?"var(--axis)":"var(--grid)"}"/><text x="${L-4}" y="${y(v)+3}" text-anchor="end">${valFmt(v)}</text>`; }
-  const months=days.map((d,i)=>[d,i]).filter(([d],i)=>i===0||d.endsWith("-01")); const bw=(W-L)/days.length, gap=bw>3?1:0;
-  for(const [d,i] of months){ g+=`<text x="${L+bw*(i+.5)}" y="${H-2}" text-anchor="${i?"middle":"start"}">${MONTHS[+d.slice(5,7)-1]}${i?"":" "+(+d.slice(8))}</text>`; }
-  let bars="", hits="";
-  days.forEach((d,i)=>{ let pos=0, neg=0; const row=DATAROW[d]||{};
-    for(const k of series){ const v=row[k]||0; if(!v) continue; const a=v>0?pos:neg, b=a+v; if(v>0) pos=b; else neg=b;
-      const y1=Math.min(y(a),y(b)), h=Math.abs(y(a)-y(b));
-      bars+=`<rect x="${L+i*bw+gap/2}" y="${y1}" width="${Math.max(bw-gap,.6)}" height="${Math.max(h,.5)}" fill="${colorOf(k)}"/>`; }
-    hits+=`<rect data-d="${d}" x="${L+i*bw}" y="0" width="${bw}" height="${H-B}" fill="transparent"/>`; });
-  return `<svg viewBox="0 0 ${W} ${H}">${g}${bars}${hits}</svg>`; }
 let DATAROW;
 const grid=document.getElementById("grid");
 for(const [name, tree] of Object.entries(DATA.trees)){
@@ -124,16 +110,13 @@ for(const [name, tree] of Object.entries(DATA.trees)){
   let html=`<h2>${name}</h2><div class="total">${fmt(tokenSum)} единиц · ${commitSum} коммитов</div>`;
   DATAROW=tree.tokens; const wakes=DATA.wakes;
   html+=`<div class="ch" data-kind="tokens"><h3>Токены в день</h3>${legend([...wakes.map((w,i)=>[WAKES[w],SLOT(i)]),["среднее за 7 дней","var(--ink)",true]])}${stacked(wakes, w=>SLOT(wakes.indexOf(w)), w=>WAKES[w], fmt, true)}</div>`;
-  const total=d=>Object.values(tree.sizes[d]||{}).reduce((a,b)=>a+b,0), spent=d=>Object.values(tree.tokens[d]||{}).reduce((a,b)=>a+b,0);
-  tree.delta={}; tree.ratio={};
-  days.forEach((d,i)=>{ if(!i||!tree.sizes[days[i-1]]) return; const row={};
-    for(const b of BANDS) row[b]=((tree.sizes[d]||{})[b]||0)-((tree.sizes[days[i-1]]||{})[b]||0);
-    tree.delta[d]=row; const grown=BANDS.reduce((s,b)=>s+row[b],0), units=spent(d);
-    if(units>=FLOOR) tree.ratio[d]={"KB per M":(grown/1000)/(units/1e6),"grown":grown,"units":units}; });
-  DATAROW=tree.delta;
-  html+=`<div class="ch" data-kind="delta"><h3>Прирост написанного за день</h3>${legend(BANDS.map((b,i)=>[BAND_NAMES[b],SLOT(i)]))}${signed(BANDS,b=>SLOT(BANDS.indexOf(b)),kb)}</div>`;
+  const spent=d=>Object.values(tree.tokens[d]||{}).reduce((a,b)=>a+b,0);
+  tree.ratio={}; days.forEach(d=>{ const changed=BANDS.reduce((s,b)=>s+((tree.churn[d]||{})[b]||0),0), units=spent(d);
+    if(units>=FLOOR) tree.ratio[d]={"per M":changed/(units/1e6),"changed":changed,"units":units}; });
+  DATAROW=tree.churn;
+  html+=`<div class="ch" data-kind="churn"><h3>Изменённых строк за день, добавленных и удалённых</h3>${legend(BANDS.map((b,i)=>[BAND_NAMES[b],SLOT(i)]))}${stacked(BANDS,b=>SLOT(BANDS.indexOf(b)),b=>BAND_NAMES[b],fmt,false)}</div>`;
   DATAROW=tree.ratio;
-  html+=`<div class="ch" data-kind="ratio"><h3>Прирост на миллион единиц, КБ, по дням</h3>${signed(["KB per M"],()=>"var(--ink-2)",v=>String(Math.round(v)))}</div>`;
+  html+=`<div class="ch" data-kind="ratio"><h3>Изменённых строк на миллион единиц, по дням</h3>${stacked(["per M"],()=>"var(--ink-2)",()=>"",fmt,false)}</div>`;
   const kinds = tree.words==="steps" ? [...STEPS,"other","store's own writes"] : [...CONV,"other"];
   const kcolor = k => k==="other" ? "var(--other)" : k==="store's own writes" ? "var(--store)" : SLOT((tree.words==="steps"?STEPS:CONV).indexOf(k));
   const klabel = k => k==="other" ? (tree.words==="steps"?"прочие шаги":"прочие") : k==="store's own writes" ? "записи хранилища" : k;
@@ -147,8 +130,8 @@ for(const [name, tree] of Object.entries(DATA.trees)){
     ch.querySelectorAll("rect[data-d]").forEach(r=>{ r.addEventListener("mousemove",e=>{ const d=r.dataset.d, row=src[d]||{};
       let rows; if(kind==="tokens"){ rows=wakes.filter(w=>row[w]).map(w=>[WAKES[w],fmt(row[w])]); rows.push(["всего",fmt(Object.values(row).reduce((a,b)=>a+b,0))]); }
       else if(kind==="commits"){ rows=used.filter(k=>row[k]).map(k=>[klabel(k),row[k]]); }
-      else if(kind==="delta"){ rows=BANDS.filter(b=>row[b]).map(b=>[BAND_NAMES[b],kb(row[b])]); }
-      else if(kind==="ratio"){ rows=row.units?[["КБ на миллион единиц",row["KB per M"].toFixed(1)],["прирост",kb(row.grown)],["единиц",fmt(row.units)]]:[]; }
+      else if(kind==="churn"){ rows=BANDS.filter(b=>row[b]).map(b=>[BAND_NAMES[b],row[b]+" строк"]); }
+      else if(kind==="ratio"){ rows=row.units?[["строк на миллион единиц",Math.round(row["per M"])],["изменено строк",row.changed],["единиц",fmt(row.units)]]:[]; }
       else rows=recs.filter(k=>row[k]).map(k=>[RECORDS[k],row[k]]);
       showTip(e, `${name} · ${d}`, rows.length?rows:[["ничего",""]]); }); r.addEventListener("mouseleave",hideTip); }); });
 }

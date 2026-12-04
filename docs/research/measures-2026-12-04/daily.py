@@ -240,13 +240,13 @@ def records(repos: list[str], since: str) -> dict[str, dict[str, int]]:
 
 
 # What the sessions did not write: recorded API inputs, archives, images, data, and code taken from
-# elsewhere - a minified or bundled file, a source map, a vendored folder, or any one file over
-# 400 KB, which no session writes by hand.
+# elsewhere - a minified or bundled file, a source map, a vendored folder, or a file one commit
+# changed by more than 5,000 lines, which no session writes by hand.
 _NOT_WRITTEN = re.compile(
     r"^docs/cases/|(^|/)(node_modules|vendor|third_party|dist|build)/|\.min\.(js|css)$|bundle[^/]*\.js$|"
     r"\.(json|jsonl|zip|zst|gz|png|jpe?g|gif|webp|ico|svg|pdf|lock|ttf|otf|woff2?|mp3|wav|ogg|glb|gltf|bin|exe|"
     r"dll|map|csv|tsv|dbf|shp|shx|prj|cpg|qgz|eml|geojson|parquet|nc|grib2?)$", re.IGNORECASE)
-LARGEST_WRITTEN = 400_000
+LARGEST_CHANGE = 5_000
 _METHOD = re.compile(r"^(\.agents/.*\.md|AGENTS\.md|CLAUDE\.md|local\.rules\.md)$")
 BANDS = ("method", "records", "code")
 
@@ -259,28 +259,35 @@ def _band(path: str) -> str | None:
     return "records" if path.endswith(".md") else "code"
 
 
-def sizes(repos: list[str], since: str, until: str) -> dict[str, dict[str, int]]:
-    """The bytes of written content at each day's last commit on each repository's HEAD, by band."""
+_RENAMED = re.compile(r"\{[^{}]* => ([^{}]*)\}")
+
+
+def _new_path(path: str) -> str:
+    """The path a renamed file has after the commit, from git's `a/{b => c}/d` or `b => c`."""
+    path = _RENAMED.sub(lambda m: m.group(1), path)
+    return path.split(" => ")[-1].replace("//", "/")
+
+
+def churn(repos: list[str], words: str, since: str) -> dict[str, dict[str, int]]:
+    """The lines each day's commits added and removed in what the sessions wrote, by band: a
+    rewrite counts as much as a new line. A rename counts only what changed in it, and a commit of
+    the store's own writes, a script's, counts nothing."""
     days: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
-    first, last = dt.date.fromisoformat(since), dt.date.fromisoformat(until)
     for repo in repos:
-        measured: dict[str, collections.Counter] = {}
-        day = first
-        while day <= last:
-            sha = _git(repo, "rev-list", "-1", f"--before={day.isoformat()} 23:59:59", "HEAD").strip()
-            if sha:
-                if sha not in measured:
-                    bands: collections.Counter = collections.Counter()
-                    for line in _git(repo, "ls-tree", "-r", "-l", sha).split("\n"):
-                        meta, _, path = line.partition("\t")
-                        parts = meta.split()
-                        if len(parts) == 4 and parts[1] == "blob" and parts[3].isdigit():
-                            band = _band(path) if int(parts[3]) <= LARGEST_WRITTEN else None
-                            if band:
-                                bands[band] += int(parts[3])
-                    measured[sha] = bands
-                days[day.isoformat()].update(measured[sha])
-            day += dt.timedelta(days=1)
+        day, counted = "", False
+        out = _git(repo, "log", "--no-merges", f"--since={since}", "-M", "--numstat",
+                   "--date=format-local:%Y-%m-%d", "--format=\x1e%ad\x1f%s")
+        for line in out.split("\n"):
+            if line.startswith("\x1e"):
+                day, _, subject = line[1:].partition("\x1f")
+                counted = day >= since and kind_of(subject, words) != STORE
+                continue
+            parts = line.split("\t")
+            if not counted or len(parts) != 3 or not parts[0].isdigit() or not parts[1].isdigit():
+                continue
+            band = _band(_new_path(parts[2]))
+            if band and int(parts[0]) + int(parts[1]) <= LARGEST_CHANGE:
+                days[day][band] += int(parts[0]) + int(parts[1])
     return {day: dict(bands) for day, bands in days.items()}
 
 
@@ -306,7 +313,7 @@ def main(argv: list[str]) -> int:
             "tokens": spent,
             "commits": commits(repos, words, since),
             "records": records(repos, since),
-            "sizes": sizes(repos, since, data["until"]),
+            "churn": churn(repos, words, since),
         }
     (out / "daily.json").write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
     print(out / "daily.json")
