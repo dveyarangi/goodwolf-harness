@@ -16,9 +16,7 @@ This shelf owns the format of the marks, the maintain mechanism's one record:
   a time in that mechanism's row. `fingerprint` is 64 lowercase hex, of everything the level was
   checked against, and alone decides whether the level is current; `date` is `YYYY-MM-DD`;
   `outcome` is `amended` — the record, to a landed decision — `repaired` — the thing, to the
-  record — or `nothing to change`. `rules` was a level until 2026-10-11, the doc against the
-  meta-rules; its rows left the marks by hand at the landing that retired it, the one write not
-  `--mark`'s.
+  record — or `nothing to change`.
 - One row of the first table is the tree's, not a mechanism's: `*` at the level `decisions`, its
   `fingerprint` the full lowercase hex of the commit a pass with no person last swept the decisions
   through, written only by `--mark '*' decisions <outcome> <commit>`. It is kept by every mark,

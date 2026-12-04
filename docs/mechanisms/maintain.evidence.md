@@ -162,3 +162,17 @@ close on 2026-09-09 and over all three declared mechanisms on 2026-09-20, twice.
 story by then, and the fact it carried — that the first declaration named `/maintain` as
 instructing re-checks while the body held one sentence — is *nine responsibilities, three
 instructed* above.
+
+## The skill weighed for what restates another home — 2026-12-04
+
+On the person's word to the keeper, 2026-12-04, for every skill: whether it says what a capable
+model finds by itself. A reader who did not write the skill classed each passage against the
+scripts, this doc, the format file, the glossary and the entry file. Out of the body: the opening
+line, which the rules run past the declared scope contradict; A2, which the description and F3
+say and which narrowed drift by leaving out a record silent on which side wins; C2, the entry
+file's *Straw dogs*; what `straw_dogs.py` and `maintain.py --landed` print at the moment they
+refuse; the index half of E2, R4's. Mended: G2's `questions.py ask` without its id and session,
+G3's row ended without its command, G4's *that night* on a schedule that need not be nightly,
+*expired* in the description for the store's *due*. Out of the marks' format: `rules` was a level
+until 2026-10-11, the doc against the meta-rules; its rows left the marks by hand at the landing
+that retired it, the one write not `--mark`'s.

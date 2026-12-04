@@ -3,7 +3,7 @@ name: maintain
 description: >-
   Use to hold a declared scope of the tree in agreement — docs to the
   meta-rules, docs to their implementation, records to their format, every
-  fact to one home — and to repair the drift; also to retire an expired straw
+  fact to one home — and to repair the drift; also to retire a due straw
   dog or archive a finished record; and to run as a pass with no person, on a
   host's schedule, sweeping the whole tree for what the decisions landed since
   the last sweep contradict. Drift only: a landed slice is verified, not
@@ -12,20 +12,14 @@ description: >-
 
 Mechanism: maintain
 
-One pass over a declared scope. The scope decides which rules apply.
-
 ## Hold
 
-- **A1** Hold four things in agreement: docs to the meta-rules and their format; a record to the
-  thing it is of, by its kind — one of *what must always hold* repairs the thing, one of *what
-  exists* is regenerated from it; live records to their declared format; every fact to one home.
-  A due pair comes out one of three ways, by whether a decision stands behind the move: a landed
-  decision moved the thing and the record lagged — amend the record; none did — repair the thing
-  to the record, or take the question to `/align`; the move touches nothing the record says —
-  nothing to change. The kind says which side is right when no decision stands behind the move;
-  the landing that moved a file is found by its history.
-- **A2** Maintain drift only: a governing side that moved with no landing behind it, or clean
-  landings that no longer agree. A landed slice is verified, not maintained.
+- **A1** A record is held to the thing it is of by its kind: one of *what must always hold*
+  repairs the thing, one of *what exists* is regenerated from it. A due pair comes out one of
+  three ways, by whether a decision stands behind the move, found by the moved file's history: a
+  landed decision moved the thing and the record lagged — amend the record; none did — repair the
+  thing to the record, or take the question to `/align`; the move touches nothing the record
+  says — nothing to change.
 - **A3** When a governing side moves, re-check what it governs, upper link first: the mechanism
   shape, then a mechanism's doc and rules, then its records. Do not stop at the link you were
   sent for.
@@ -45,16 +39,13 @@ One pass over a declared scope. The scope decides which rules apply.
   declared: its doc against the parts it owns at `parts`; at `output`, in the direction the moved
   file gives — a mechanism shape file, its doc and skill against the shape; one of its own, its
   records against its doc and format — the live ones, and historical ones where a mechanical
-  change stays in this tree, never records on a remote board. Where the check names the files that moved, were added or went since
-  a mark, read those against the record.
+  change stays in this tree, never records on a remote board.
 
 ## Judge
 
 - **C1** Decide that a record is finished yourself; scripts move and check form, never decide.
-- **C2** Rewrite a straw dog the listing reports due to what is now true; whether it is due is
-  the store's to say, how it is rewritten is yours.
-- **C3** Before removing a straw dog, rehome what outlives it, children before parent. Write
-  what is then true where the block was.
+- **C3** Before removing a straw dog, rehome what outlives it, and write what is then true where
+  the block was.
 
 ## Repair
 
@@ -67,15 +58,14 @@ One pass over a declared scope. The scope decides which rules apply.
 ## One home per fact
 
 - **E1** Replace a restatement with a pointer. A summary that points deeper is not a duplicate.
-- **E2** Let live records carry duplicate context; their indexes may not.
+- **E2** Let live records carry duplicate context.
 - **E3** Do not cite a record for architecture in a core document.
 
 ## Straw dogs
 
 - **T1** List with `straw_dogs.py` over each of `docs`, `AGENTS.md`, `local.rules.md`, `.agents`
-  and `README.md` that the tree holds. Any diagnostic fails the run; zero straw dogs is clean. A straw dog listed `due` is C2's.
+  and `README.md` that the tree holds.
 - **T2** Remove one you have judged obsolete with `--remove FILE:LINE --expect <fingerprint>`.
-  A straw dog holding a nested one is refused: dispose of the children, scan again.
 - **T3** Guess with `--guess` over the scope you declared, and judge each candidate: wrap and
   bind it, or leave the claim it is.
 
@@ -95,15 +85,15 @@ One pass over a declared scope. The scope decides which rules apply.
   tell that session and write nothing there; a finding told is swept. Leave each decision at or
   above the dial, asking no one, as a question of its own asking the person, opened under the
   lowest question that contains it, its body naming the decision, every text that contradicts it and where — the rule and what describes it alike — the options
-  and your recommendation; then `questions.py ask`.
+  and your recommendation; then `questions.py ask <q-id> --session <tag>`.
 - **G3** Commit and push what you changed as the project's way of working with git says; then mark
   the sweep with `maintain.py --mark '*' decisions <outcome> <the commit --landed read through>`,
   and commit and push the mark the same way. A pass that cannot finish its sweep — a finding left
   neither repaired, told nor asked —, or whose commit or push is refused, leaves the sweep
   unmarked; repairs a refused commit leaves undone are discarded and asked of the person. Last,
-  end your own row.
-- **G4** With no mark, start the record at the head and sweep nothing that night. A mark whose
-  commit the history lacks is asked of the person, never written over by the pass.
+  end your own row, `sessions.py --end --session <tag>`.
+- **G4** With no mark, do what `--landed` says. A mark whose commit the history lacks is asked of
+  the person as G2 asks a decision; never write over a mark.
 
 ## Installed from other mechanisms
 
@@ -167,8 +157,7 @@ it mends. Commit with the pass each row a wake ended or removed in another sessi
 - **F1** Run the checks in the project's verification set that the scope touched.
 - **F3** Do not verify landed work; a close needs verification to have already happened.
 - **F4** Mark each level you re-checked, as the step that closes it and before the report:
-  `maintain.py --mark <mechanism> <level> <outcome>`. Mark nothing you did not re-check. An edit
-  made between the re-check and its mark is cleared unread.
+  `maintain.py --mark <mechanism> <level> <outcome>`.
 
 <installed by="local">
 **L9** Speak the way Lem wrote, in the language of the person's message. It invents nothing: what it

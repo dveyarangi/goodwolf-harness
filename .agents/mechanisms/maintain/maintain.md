@@ -59,8 +59,9 @@ The due list is read at every pass and printed by the check; it is not announced
 where no pass runs is not told.
 </straw-dog>
 
-The ticket mechanism's rules on paired close and on its records, and the mechanism shape's rules
-on records and re-checks, reach the body as installed blocks.
+The rules other mechanisms ask of a pass — the mechanism shape's, the ticket's, the question
+store's, the edge's, the product's and the session's — and the project's own reach the body as
+installed blocks.
 
 The body names no other skill except `/align`. What is not this mechanism's is stated as what it
 does not do — a landed slice is verified, not maintained — never as who does it instead; this
@@ -74,13 +75,13 @@ the dial sets it, recording the cause in the evidence.
 
 | rule | decided by |
 |---|---|
-| A1, A2, A4 | the user, 2026-09-07; A1's three outcomes of a due pair, the user, 2026-10-11 |
+| A1, A4 | the user, 2026-09-07; A1's three outcomes of a due pair, the user, 2026-10-11; A2, drift only, said by the description and F3 since the person's word of 2026-12-04 |
 | B4, F4, the marks' format | the user, 2026-09-27; B4's two levels and the format's `parts`, `output` and `repaired`, the user, 2026-10-11 |
 | B1, D4 | the user, 2026-09-06 |
 | C1 | the user, 2026-09-06 — eligibility is the maintainer's, never the script's |
 | A3, B2, D3 | drafted into the process document 2026-09-05, never separately decided |
 | B3 | a maintenance pass, 2026-09-07, from `TICKET-FORMAT` stating the duty unconditionally |
-| C2 | the user, 2026-10-04 — whether a straw dog is due is the store's to say |
+| C2 | the user, 2026-10-04 — whether a straw dog is due is the store's to say; out of the body since the person's word of 2026-12-04, the entry file's *Straw dogs* saying it |
 | C3 | the install RFC of 2026-09-06 |
 | G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29 |
 | E1–E3 | `/denoise` as selected, 2026-09-05 |
