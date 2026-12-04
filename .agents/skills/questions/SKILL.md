@@ -72,7 +72,7 @@ one you would choose. Once they answer, open it where they said.
 <installed by="product">
 **U3** A question opened right under *How is this project built?* gets its trace link at once: the
 answers it realizes — `questions.py realize q-N 'A7 "<name>"' --session <tag>` — or
-`realize q-N derived` for none.
+`realize q-N derived --session <tag>` for none.
 </installed>
 
 ## Closing

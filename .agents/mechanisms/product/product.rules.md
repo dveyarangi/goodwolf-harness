@@ -46,5 +46,5 @@ A decision that changes, replaces or retires an answer is written by `/product` 
 <rule>
 A question opened right under *How is this project built?* gets its trace link at once: the
 answers it realizes — `questions.py realize q-N 'A7 "<name>"' --session <tag>` — or
-`realize q-N derived` for none.
+`realize q-N derived --session <tag>` for none.
 </rule>

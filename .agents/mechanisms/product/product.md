@@ -1,6 +1,6 @@
 # product — keeps one account of what the project is for, and reads from the work how much of it is built
 
-- **instruction** `.agents/skills/product/SKILL.md` — the act: keeping the product document, seeing each answer's coverage and the tickets beside it
+- **instruction** `.agents/skills/product/SKILL.md` — the act: keeping the product document, seeing each answer's coverage<straw-dog question="q-2zouxq"> and the tickets beside it</straw-dog>
 - **state** installed
 - **record of** what must always hold
 - **owner** core
@@ -65,7 +65,7 @@ check fails.
 | keeping the product document | `.agents/skills/product/SKILL.md` | |
 | writing the document to its shape | `.agents/skills/product/PRODUCT-FORMAT.md` | |
 | seeing each answer's coverage | `.agents/skills/product/SKILL.md` | |
-| seeing, beside the tickets, what each realizes and which answers are left out | `.agents/skills/product/SKILL.md` | |
+| <straw-dog question="q-2zouxq">seeing, beside the tickets, what each realizes and which answers are left out</straw-dog> | `.agents/skills/product/SKILL.md` | |
 | saying what the project is, or what sets it apart, by its own account | `.agents/skills/product/SKILL.md` | |
 | checking the document's form | `.agents/scripts/gw/product.py` | |
 | checking the document in a maintenance pass | `.agents/skills/maintain/SKILL.md` | |
@@ -110,9 +110,12 @@ check fails.
   project is for, and by whoever opens a building question for an answer.
 - **The coverage rendering** — *what exists* — read by the person ordering the work, on request;
   never committed.
+<straw-dog question="q-2zouxq">
 - **The tickets rendering** — *what exists* — what each live ticket realizes, read through the
   store's owner part and the trace link, and the answers left out under each pain and goal; read
   by the person choosing the work, on request, written nowhere.
+</straw-dog>
+
 - **The maintainer's report** — *what exists* — read by `/maintain` under U1 and by
   the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is
   the verdict; its JSON is for the person reading a failure. It writes nothing.
