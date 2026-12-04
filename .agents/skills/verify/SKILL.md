@@ -9,15 +9,9 @@ description: >-
 Mechanism: delivery
 
 Compare the work to its ticket, RFC if any, governing docs, and every check
-in the project's [verification set](#the-verification-set).
-Find out:
-
-- How well the work matches and represents the documentation
-- Where the work went wrong or weird because of underspecification or
-  contradiction in the docs
-- Whether the verification set's checks hold
-
-Look for architectural or responsibility leakage.
+in the project's [verification set](#the-verification-set). Find where the work
+went wrong or weird because the docs underspecify or contradict, and look for
+architectural or responsibility leakage.
 
 ## Installed from other mechanisms
 
@@ -46,11 +40,10 @@ the record it points into holds. One that does not is a finding.
 ## The verification set
 
 The project's verification set is its typechecker, its tests and every other command required
-of landed work, named in the project's local rules file and installed here as the local block. A
-failed check is unfinished work.
+of landed work, named in the local block below. A failed check is unfinished work.
 Discovery reporting success with zero tests is not verification; the run must show a positive
-count. A clean run means nothing was caught, never that the tree obeys. `/implement` may run
-named checks during the work; that run is not this pass.
+count. A clean run means nothing was caught, never that the tree obeys. A run during
+`/implement` is not this pass.
 
 <installed by="mechanism-shape">
 **R7** A project's own answers and overrides are authored in one file beside the entry file,
@@ -83,43 +76,32 @@ uv run --offline --no-project python -m unittest discover -s .agents/scripts/gw/
 ```
 </installed>
 
-
 ## Check and repair
 
 - Cross-check documents against each other and against code, in both directions.
   Ask whether the implementation contract could be reconstructed from the architecture
   alone; a load-bearing decision visible only in code is a documentation finding.
-- Code that contradicts an accepted decision is a code finding. Do not settle a
-  contradiction by weakening the rule.
+- Code that contradicts an accepted decision is a code finding.
 - Check named validators still exist and still assert the promise they were named for.
   A missing or drifted validator is a finding, as is an unguarded normative promise.
-- Sweep the question store, `docs/questions/`, for entries in scope: a question the
-  implementation has since answered closes with a pointer to its owning record, and a dead
-  trigger retires.
-- A discrepancy is mended or taken to [/align](../align/SKILL.md), as *Discrepancies* says. A
-  missing, ambiguous or contradictory rule, a new foundational decision, or work beyond the
-  authorization goes to `/align` too. Pause that change; independently authorized work continues.
+- Sweep the question store, `docs/questions/`, for entries in scope: close each the landed work
+  answered or made moot, per the questions skill's [*Closing*](../questions/SKILL.md#closing).
+- A missing, ambiguous or contradictory rule, a new foundational decision, or work beyond the
+  authorization goes to [/align](../align/SKILL.md). Pause that change; independently authorized
+  work continues.
 
 <straw-dog question="q-ktwi2e">
-- Read the landed work against the open questions. What one's answer will change is a straw
-  dog: wrap it and bind it to that question, per the entry file, and leave what no open question
-  would change alone. Run `straw_dogs.py --guess` over the files the slice touched and judge its
-  candidates.
+- Read the landed work against the open questions, per the entry file's *Straw dogs*: run
+  `straw_dogs.py --guess` over the files the slice touched and judge its candidates.
 </straw-dog>
 
 Discrepancies:
 
 - Below the dial of what it mends, make the repair, verify it, and report in the owning work
-  item. Cite the violated rule, what changed, the verification result and any remaining
-  uncertainty.
-- Otherwise `/align`: present the discrepancy, affected constraints,
-  recommended resolution and the decision needed. Do not amend until that
-  returns.
+  item the violated rule, what changed, the verification result and any remaining uncertainty.
+- Otherwise take it to `/align`, and do not amend until that returns.
 - Do not rewrite a governing rule, weaken a validator or relax acceptance
   criteria to make a violation disappear.
-
-A missing RFC is not a defect of this skill when the ticket has none.
-
 
 Apply `/plan` rules that help this review. Do not start a whole-tree
 maintenance pass; `/maintain` owns that.
