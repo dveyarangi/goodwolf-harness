@@ -41,4 +41,15 @@ recommended» — and «а, и game-delta»:
 6. **The span**: from 2026-09-05, the first day of both the transcripts and git, a bar per day and
    a seven-day moving average over it.
 
-Next: the person accepts this, then the script is written and the first page shown.
+Accepted, the person, 2026-12-04: «Accept, build it». Built:
+[daily.py](../research/measures-2026-12-04/daily.py) and
+[chart.py](../research/measures-2026-12-04/chart.py), 6f1f77ae; the week of 2026-11-17 agrees with
+the measure of 2026-11-25 within one per cent.
+
+Found in the first drawing: Claude Code's transcripts of fimonitor begin 2026-11-21, of game-delta
+2026-11-21, of DriftSense's `agents` 2026-11-25, while their commits run from September. Codex keeps
+644 sessions of its own since June — this tree 105, frost_map 69, meteoscape 26, fimonitor 12,
+game-delta 7, none of DriftSense's `agents` — read with their working folder and token counts. A
+record's line counts a store's migration as a day's openings: a spike there is a move, not work.
+
+Open: whether Codex's sessions join the token charts, and how a Codex token is weighed.
