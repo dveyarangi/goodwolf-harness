@@ -9,13 +9,11 @@ Implement the work described by the relevant architecture decisions (the
 question, ticket, RFC, prior discussion).
 
 During the work, run the checks in the project's verification set, as
-[`/verify`](../verify/SKILL.md#the-verification-set) defines it. `/verify` is the
-verification of landed work; a local run of a subset is not that pass.
+[`/verify`](../verify/SKILL.md#the-verification-set) defines it.
 
-Once done, and unless you need to take a break, use `/verify`.
+Once done, use `/verify`.
 
-Commit once `/verify` has passed on the work. Mending during the work stands
-on the rung of what it mends; it is not a substitute for `/verify`.
+Commit once `/verify` has passed on the work.
 
 ## Installed from other mechanisms
 
@@ -55,7 +53,7 @@ pointer.
 **T14** Make sure the errors follow error rules.
 
 Make sure to read and follow `/improve-comments` rules. Mark other pending actions — hotpaths that
-may need optimization, work with no named successor — as `TODO` too; without a ticket they are
+may need optimization, work with no named successor — as `TODO` too; naming no question they are
 notes, and the listing script reports them as guesses.
 </installed>
 
