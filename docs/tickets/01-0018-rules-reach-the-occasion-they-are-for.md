@@ -62,10 +62,10 @@ session now meets it nowhere, and wake still lands on `/align` by the pacer's st
 on the `/recall` installed the same day.
 
 What makes it this ticket's rather than a repair: **correctness at the statement level subtracted
-reachability, and nothing noticed.** Each edit removed a restatement, which is `/maintain`'s E1
-working exactly as written; the sum removed the only tier-1 copy. A rule for *what belongs at Tier 1
+reachability, and nothing noticed.** Each edit removed a restatement, which is `/maintain`'s H1,
+replace a restatement with a pointer, working exactly as written; the sum removed the only tier-1 copy. A rule for *what belongs at Tier 1
 versus Tier 2* — already this ticket's third build item — has to answer whether a shared fact may be
-restated at tier 1 precisely because it is needed there, which E1 currently reads as a duplicate.
+restated at tier 1 precisely because it is needed there, which H1 currently reads as a duplicate.
 
 ## What to build
 

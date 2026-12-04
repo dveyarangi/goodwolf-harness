@@ -11,7 +11,7 @@
 ## Where it stands
 
 A line every session reads at tier 1 may summarise a rule whose whole text an installed block
-carries where its occasion reads it. `/maintain`'s E1 replaces a restatement with a pointer, and
+carries where its occasion reads it. `/maintain`'s H1 replaces a restatement with a pointer, and
 says a summary that points deeper is not a duplicate; whether such a line is that summary, or one
 fact in two homes, is not settled.
 
