@@ -293,6 +293,7 @@ def churn(repos: list[str], words: str, since: str) -> dict[str, dict[str, int]]
 
 
 EARLIEST = "2025-12-01"
+METHOD_TREE = "goodwolf harness"  # the tree whose output is the method: its rules and skills count as output
 # The day the harness reached a tree that was worked before it, in Cursor, Codex or Claude Code.
 HARNESS_SINCE = {"DriftSense agents": "2026-09-27", "frost_map": "2026-09-09", "meteoscape": "2026-10-14"}
 
@@ -309,13 +310,14 @@ def _compare(name: str, tree: dict, cut: str, until: str) -> list[dict]:
         person = turns_by["claude"] + turns_by["codex"] + turns_by["cursor"]
         commits_n = sum(sum(c.values()) for c in inside(tree["commits"]))
         changed = sum(sum(c.values()) for c in inside(tree["churn"]))
-        reworked = sum(inside(tree["rework"]))
+        reworked = sum(sum(k.values()) for k in inside(tree["rework"]))
+        reworked_code = sum(k.get("code", 0) for k in inside(tree["rework"]))
         units = sum(sum(c.values()) for c in inside(tree["tokens"]))
         rows.append({"tree": name, "period": period, "from": first, "to": last, "turns": person,
                      "claude": turns_by["claude"], "codex": turns_by["codex"], "cursor": turns_by["cursor"],
                      "cursor steps": turns_by["cursor steps"], "cursor tokens in": turns_by["cursor tokens in"],
                      "cursor tokens out": turns_by["cursor tokens out"], "commits": commits_n,
-                     "changed": changed, "reworked": reworked, "units": units})
+                     "changed": changed, "reworked": reworked, "reworked code": reworked_code, "units": units})
     return rows
 
 
@@ -333,6 +335,7 @@ def main(argv: list[str]) -> int:
     codex_turns = turns.codex_turns(EARLIEST)
     print("reading Cursor", file=sys.stderr)
     cursor_turns = turns.cursor_turns(EARLIEST)
+    samples: list[dict] = []
     for name, (folders, repos, words) in TREES.items():
         print(f"reading {name}", file=sys.stderr)
         spent = tokens(folders, EARLIEST)
@@ -340,20 +343,22 @@ def main(argv: list[str]) -> int:
             if any(folder == r.lower() or folder.startswith(r.lower() + "\\") for r in repos):
                 for day, units in days.items():
                     spent.setdefault(day, {})["codex"] = spent.get(day, {}).get("codex", 0) + units
-        reworked: collections.Counter = collections.Counter()
+        reworked: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
         for repo in repos:
-            reworked.update(turns.rework(repo, words, EARLIEST))
+            for day, kinds in turns.rework(repo, words, EARLIEST, method=name == METHOD_TREE, samples=samples).items():
+                reworked[day].update(kinds)
         tree = data["trees"][name] = {
             "words": words,
             "tokens": spent,
             "commits": commits(repos, words, EARLIEST),
             "records": records(repos, EARLIEST),
             "churn": churn(repos, words, EARLIEST),
-            "rework": dict(reworked),
+            "rework": {d: dict(k) for d, k in reworked.items()},
             "turns": turns.host_turns(name, EARLIEST, codex_turns, cursor_turns),
         }
         if name in HARNESS_SINCE:
             data["compare"] += _compare(name, tree, HARNESS_SINCE[name], data["until"])
+    (out / "reworks.json").write_text(json.dumps(samples, indent=1, ensure_ascii=False), encoding="utf-8")
     (out / "daily.json").write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
     print(out / "daily.json")
     return 0

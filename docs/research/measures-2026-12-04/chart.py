@@ -127,9 +127,10 @@ for(const [name, tree] of Object.entries(DATA.trees)){
   html+=`<div class="ch" data-kind="turns"><h3>Ваших ходов в день</h3>${legend(HOSTS.map((h,i)=>[HOST_NAMES[h],SLOT(i)]))}${stacked(HOSTS,h=>SLOT(HOSTS.indexOf(h)),h=>HOST_NAMES[h],v=>String(Math.round(v)),false)}</div>`;
   DATAROW=tree.churn;
   html+=`<div class="ch" data-kind="churn"><h3>Изменённых строк за день, добавленных и удалённых</h3>${legend(BANDS.map((b,i)=>[BAND_NAMES[b],SLOT(i)]))}${stacked(BANDS,b=>SLOT(BANDS.indexOf(b)),b=>BAND_NAMES[b],fmt,false)}</div>`;
-  tree.reworkRow={}; for(const [d,v] of Object.entries(tree.rework||{})) tree.reworkRow[d]={"reworked":v};
-  DATAROW=tree.reworkRow;
-  html+=`<div class="ch" data-kind="reworkRow"><h3>Переделок в день — строк, написанных за 30 дней до того и снятых</h3>${stacked(["reworked"],()=>"var(--s8)",()=>"",fmt,false)}</div>`;
+  const KINDS=["code","research","decisions","rules","skills"], KIND_NAMES={"code":"код","research":"исследования","decisions":"решения: архитектура, ADR, глоссарий, доки механизмов","rules":"правила","skills":"скиллы"};
+  const reworkKinds=KINDS.filter(k=>Object.values(tree.rework||{}).some(r=>r[k]));
+  DATAROW=tree.rework||{};
+  html+=`<div class="ch" data-kind="rework"><h3>Переделок в день — единиц отданного, в которых изменили написанное раньше</h3>${legend(reworkKinds.map(k=>[KIND_NAMES[k],SLOT(KINDS.indexOf(k))]))}${stacked(reworkKinds,k=>SLOT(KINDS.indexOf(k)),k=>KIND_NAMES[k],v=>String(Math.round(v)),false)}</div>`;
   DATAROW=tree.ratio;
   html+=`<div class="ch" data-kind="ratio"><h3>Изменённых строк на миллион единиц, по дням</h3>${stacked(["per M"],()=>"var(--ink-2)",()=>"",fmt,false)}</div>`;
   const met=d=>(tree.records[d]||{})["criteria met"]||0;
@@ -156,7 +157,7 @@ for(const [name, tree] of Object.entries(DATA.trees)){
       else if(kind==="cumulative"){ const c=tree.cumulative[d]||{}; rows=[["единиц с начала",fmt(c.units||0)],["критериев с начала",c.criteria||0]]; }
       else if(kind==="window"){ rows=row.units?[["критериев на 100 М",(Math.round(row["per 100M"]*10)/10)],["критериев за 30 дней",row.criteria],["единиц за 30 дней",fmt(row.units)]]:[]; }
       else if(kind==="turns"){ rows=HOSTS.filter(h=>row[h]).map(h=>[HOST_NAMES[h],row[h]]); if(row["cursor steps"]) rows.push(["шагов агента в Cursor",row["cursor steps"]]); }
-      else if(kind==="reworkRow"){ const ch=BANDS.reduce((s,b)=>s+((tree.churn[d]||{})[b]||0),0); rows=row.reworked?[["переделано строк",row.reworked],["из изменённых",ch?Math.round(100*row.reworked/ch)+" %":"—"]]:[]; }
+      else if(kind==="rework"){ rows=KINDS.filter(k=>row[k]).map(k=>[KIND_NAMES[k],row[k]]); }
       else if(kind==="churn"){ rows=BANDS.filter(b=>row[b]).map(b=>[BAND_NAMES[b],row[b]+" строк"]); }
       else if(kind==="ratio"){ rows=row.units?[["строк на миллион единиц",Math.round(row["per M"])],["изменено строк",row.changed],["единиц",fmt(row.units)]]:[]; }
       else rows=recs.filter(k=>row[k]).map(k=>[RECORDS[k],row[k]]);
@@ -166,9 +167,9 @@ for(const [name, tree] of Object.entries(DATA.trees)){
 if(DATA.compare && DATA.compare.length){
   const per=(v,n)=>n?(v/n).toFixed(v/n>=10?0:1):"—";
   let c=`<h2 style="font-size:16px;margin:28px 0 8px">С харнессом и без — на ваш ход</h2><p class="lede">Те же репозитории до того, как харнесс до них дошёл, и после. Ваш ход — ваше сообщение в Cursor или Codex, ход, который разбудили вы, в Claude Code. Единицы — только Claude Code и Codex; Cursor считал токены лишь до января 2026, они стоят отдельно. «До» — обычно ранняя стадия проекта: разница показывает и стадию, и харнесс.</p>`;
-  c+=`<table><tr><th>дерево</th><th>период</th><th>ваших ходов</th><th>из них Cursor</th><th>коммитов на ход</th><th>изменённых строк на ход</th><th>переделок на ход</th><th>доля переделок</th><th>единиц на ход</th><th>токенов Cursor на ход</th></tr>`;
+  c+=`<table><tr><th>дерево</th><th>период</th><th>ваших ходов</th><th>из них Cursor</th><th>коммитов на ход</th><th>изменённых строк на ход</th><th>переделанных единиц на ход</th><th>из них файлов кода</th><th>единиц на ход</th><th>токенов Cursor на ход</th></tr>`;
   for(const r of DATA.compare){ c+=`<tr><td>${r.tree}</td><td>${r.period==="before"?"без":"с харнессом"} ${r.from} – ${r.to}</td><td>${r.turns}</td><td>${r.cursor}</td>
-    <td>${per(r.commits,r.turns)}</td><td>${per(r.changed,r.turns)}</td><td>${per(r.reworked,r.turns)}</td><td>${r.changed?Math.round(100*r.reworked/r.changed)+" %":"—"}</td>
+    <td>${per(r.commits,r.turns)}</td><td>${per(r.changed,r.turns)}</td><td>${per(r.reworked,r.turns)}</td><td>${per(r["reworked code"],r.turns)}</td>
     <td>${r.units?fmt(r.units/Math.max(r.claude+r.codex,1)):"—"}</td><td>${r["cursor tokens in"]?fmt((r["cursor tokens in"]+5*r["cursor tokens out"])/Math.max(r.cursor,1)):"—"}</td></tr>`; }
   const box=document.createElement("div"); box.innerHTML=c+"</table>"; document.getElementById("grid").after(box); }
 // The table view: each tree's week, tokens and commits.

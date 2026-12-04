@@ -2,9 +2,10 @@
 
 Agreed at q-vb4cfy daily-cost-and-output-charts. A turn of the person's is a message of theirs: in
 Claude Code a turn they woke, not another session or a subagent; in Codex a task it started; in
-Cursor a message they wrote in a chat, whose agent steps are counted beside it. A rework is a line a
-commit removed or replaced that a commit had written in the thirty days before, outside a straw dog
-and a TODO line, outside question bodies and session rows, in no commit of the store's own writes.
+Cursor a message they wrote in a chat, whose agent steps are counted beside it. A rework is a change
+to what the project already delivered - a code file, a research document, a decision record's
+section, and in the tree that builds the method a rule or a skill - counted as units, never lines;
+outside straw dogs and TODO lines, question bodies and session rows, and the store's own commits.
 """
 
 from __future__ import annotations
@@ -25,8 +26,7 @@ from compression import zstd
 import daily
 
 CURSOR = Path(os.environ.get("APPDATA", "")) / "Cursor" / "User"
-REWORK_DAYS = 30
-_NOT_REWORK = re.compile(r"^docs/(questions|sessions)/")
+_NOT_REWORK = re.compile(r"^docs/(questions/(?!evidence/)|sessions/)")
 
 
 def _norm(path: str) -> str:
@@ -141,27 +141,91 @@ def host_turns(name: str, since: str, codex: dict, cursor: dict) -> dict[str, di
     return {day: dict(c) for day, c in days.items()}
 
 
-def _straw_depth(lines: list[tuple[str, str]], upto: int) -> int:
+def _depth(lines: list[tuple[str, str]], upto: int, tag: str) -> int:
     depth = 0
     for _, text in lines[:upto]:
-        depth += text.count("<straw-dog") - text.count("</straw-dog>")
+        depth += text.count(f"<{tag}") - text.count(f"</{tag}>")
     return depth
 
 
-def rework(repo: str, words: str, since: str, replayed: dict | None = None) -> dict[str, int]:
-    """Lines reworked by day, replaying the repository's mainline from its first commit, each line
-    carrying the day it was written."""
-    days: collections.Counter = collections.Counter()
+KINDS = ("code", "research", "decisions", "rules", "skills")
+_RESEARCH = re.compile(r"^docs/(research|evidence|questions/evidence)/")
+_DECISIONS = re.compile(r"^docs/(architecture|adr/|glossary\.md|product\.md)")
+_RULES = re.compile(r"^(AGENTS\.md|local\.rules\.md|\.agents/mechanisms/[^/]+/[^/]+\.rules\.md)$")
+_MECHANISM_DOC = re.compile(r"^\.agents/mechanisms/[^/]+/[^/]+\.md$")
+_SKILL = re.compile(r"^\.agents/skills/([^/]+)/")
+_SECTION = re.compile(r"^(#{1,4} |- \*\*[^*]+\*\*|\*\*[^*]+\*\*)")
+_RULE_HEADING = re.compile(r"^## ")
+
+
+def _section(lines: list[tuple[str, str]], at: int, heading: re.Pattern = _SECTION) -> str:
+    """The heading, or the bold lead of a paragraph or list item, the line at `at` stands under."""
+    for _, text in reversed(lines[:at + 1]):
+        if heading.match(text):
+            return text[:80]
+    return ""
+
+
+def unit_of(path: str, lines: list[tuple[str, str]], at: int, method: bool) -> tuple[str, str] | None:
+    """The kind and the unit of the project's output a line belongs to, or None where the line is
+    no output: a record of the work, a copy core installed, a block another mechanism installed.
+    Rules and skills count only in the tree that builds the method; elsewhere they are core's copy."""
+    if _RESEARCH.match(path):
+        return "research", path
+    if path.startswith(".agents/") or path in ("AGENTS.md", "CLAUDE.md", "local.rules.md"):
+        if not method or _depth(lines, at, "installed") > 0:
+            return None
+        if _RULES.match(path):
+            if path.endswith(".rules.md"):
+                return "rules", f"{path} · {_section(lines, at, _RULE_HEADING)}"
+            return ("rules", f"{path} · {_section(lines, at)}") if "Entry contract: v" not in lines[at][1] else None
+        skill = _SKILL.match(path)
+        if skill:
+            return "skills", skill.group(1)
+        if _MECHANISM_DOC.match(path):
+            return "decisions", f"{path} · {_section(lines, at)}"
+        return ("code", path) if daily._band(path) == "code" else None
+    if _DECISIONS.match(path):
+        return "decisions", f"{path} · {_section(lines, at)}"
+    return ("code", path) if daily._band(path) == "code" else None
+
+
+def rework(repo: str, words: str, since: str, replayed: dict | None = None, method: bool = False,
+           samples: list | None = None) -> dict[str, dict[str, int]]:
+    """Units of output reworked by day and kind, replaying the repository's mainline from its first
+    commit, each line carrying the day it was written. A unit - a code file, a research document, a
+    section of a decision record, a rule, a skill - is reworked on a day a commit removes or replaces
+    a line of it written on an earlier day, outside a straw dog and a TODO line; a unit counts once
+    a day. A removed line the same commit writes again anywhere - a move, a line ending rewritten - or
+    that a line the commit adds to the same file contains - the line grown - is no rework. Each
+    reworked unit is appended to `samples` with its commit, for reading."""
+    days: dict[str, dict[str, set]] = collections.defaultdict(lambda: collections.defaultdict(set))
     files: dict[str, list[tuple[str, str]]] = {}
     process = subprocess.Popen(
         ["git", "-C", repo, "-c", "core.quotepath=off", "log", "--reverse", "--first-parent", "-m", "-p", "-U0", "-M",
-         "--no-color", "--no-ext-diff", "--date=format-local:%Y-%m-%d", "--format=\x1e%ad\x1f%s"],
+         "--no-color", "--no-ext-diff", "--date=format-local:%Y-%m-%d", "--format=\x1e%ad\x1f%h\x1f%s"],
         stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-    day, counted = "", False
+    day, commit, counted = "", "", False
     old = new = None
     renamed_from = renamed_to = None
     hunk_at = removed_from = 0
     lines: list[tuple[str, str]] | None = None
+    pending: list[tuple[str, str, str, str]] = []  # kind, unit, the removed text, path
+    added: set[str] = set()
+    added_in: dict[str, list[str]] = collections.defaultdict(list)
+
+    def settle() -> None:
+        """Count the commit's removals that it did not write again or grow."""
+        for kind, unit, text, path in pending:
+            if text in added or (len(text) >= 3 and any(text in a for a in added_in[path])):
+                continue
+            if unit not in days[day][kind]:
+                days[day][kind].add(unit)
+                if samples is not None:
+                    samples.append({"day": day, "kind": kind, "unit": unit, "repo": repo, "commit": commit, "path": path})
+        pending.clear()
+        added.clear()
+        added_in.clear()
 
     def counts(path: str | None) -> bool:
         return bool(path) and counted and day >= since and not _NOT_REWORK.match(path) and daily._band(path) is not None
@@ -178,7 +242,8 @@ def rework(repo: str, words: str, since: str, replayed: dict | None = None) -> d
         line = raw.decode("utf-8", errors="replace").rstrip("\n").rstrip("\r")
         if line.startswith("\x1e"):
             close_block()
-            day, _, subject = line[1:].partition("\x1f")
+            settle()
+            day, commit, subject = line[1:].split("\x1f", 2)
             counted = daily.kind_of(subject, words) != daily.STORE
             continue
         if line.startswith("diff --git "):
@@ -216,17 +281,24 @@ def rework(repo: str, words: str, since: str, replayed: dict | None = None) -> d
         path = new or old
         if line[0] == "-":
             if removed_from < len(lines):
-                born, text = lines.pop(removed_from)
-                if counts(path) and "TODO" not in text and born and \
-                        (date.fromisoformat(day) - date.fromisoformat(born)).days <= REWORK_DAYS and \
-                        (".md" not in (path or "") or _straw_depth(lines, removed_from) <= 0):
-                    days[day] += 1
+                born, text = lines[removed_from]
+                if counts(path) and "TODO" not in text and born and born < day and \
+                        (".md" not in (path or "") or (_depth(lines, removed_from, "straw-dog") <= 0 and "<straw-dog" not in text)):
+                    unit = unit_of(path, lines, removed_from, method)
+                    if unit:
+                        pending.append((unit[0], unit[1], " ".join(text.split()), path))
+                lines.pop(removed_from)
         elif line[0] == "+":
             lines.insert(hunk_at, (day, line[1:]))
+            if counted:
+                norm = " ".join(line[1:].split())
+                added.add(norm)
+                added_in[path].append(norm)
             hunk_at += 1
             removed_from = hunk_at
     close_block()
+    settle()
     process.wait()
     if replayed is not None:
         replayed.update(files)
-    return dict(days)
+    return {d: {k: len(units) for k, units in kinds.items()} for d, kinds in days.items()}

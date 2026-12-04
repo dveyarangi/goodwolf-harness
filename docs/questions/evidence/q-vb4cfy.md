@@ -75,3 +75,40 @@ much rework in share; in frost_map a turn yields a fifth less code and its rewor
 7 % to 10 %. A harness commits each step, so commits a turn are no measure across the two. The
 periods differ in the project's stage, the host and the model, which the table does not separate.
 meteoscape after the harness holds nineteen turns, too few to read.
+
+## Reworks counted as units of output, and how much of the count is real, 2026-12-04
+
+Counted by [turns.py](../../research/measures-2026-12-04/turns.py) on the person's choice of units:
+a code file, a research document, a decision record's section, and in this tree a rule or a skill,
+reworked on a day a commit removes a line of it written on an earlier day — not a line the same
+commit writes again anywhere, nor one a line it adds to the same file contains.
+
+| tree | period | person's turns | reworked units | a turn | of them code files | a turn |
+|---|---|---|---|---|---|---|
+| DriftSense's `agents` with its three | without | 6,614 | 811 | 0.12 | 798 | 0.12 |
+| the same | with | 1,767 | 143 | 0.08 | 111 | 0.06 |
+| frost_map with `forecast_collector` | without | 1,347 | 266 | 0.20 | 201 | 0.15 |
+| the same | with | 2,495 | 298 | 0.12 | 196 | 0.08 |
+
+Judged by two subagents, each from the diffs alone, on forty reworks drawn at random — ten of this
+tree's rules and skills, eight of its decisions and research, eleven of product work without the
+harness, eleven with it — the first sample before the commit's rewrites and grown lines were left
+out, the second after:
+
+| group | first: changed in substance or a defect fixed | second: the same |
+|---|---|---|
+| this tree's rules and skills | 2 of 10 | 3 of 10 |
+| this tree's decisions and research | 3 of 8 | 3 of 8 |
+| product, without the harness | 5 of 11 | 3 of 11 |
+| product, with the harness | 7 of 11 | 4 of 11 |
+| all | 17 of 40 | 13 of 40 |
+
+The rest, by the judges: rewording, reflowing and moving with the meaning kept; growth that rewraps
+the line it extends; links and ids repointed after a migration; markup only; files regenerated; one
+commit's rewrite counted once per section. Leaving out the exact rewrites and the grown lines cut
+the count by about a tenth in the product trees and two fifths in this tree's October, and did not
+raise the real share: what remains is told from a changed decision only by reading it.
+
+Read: a script counts about three reworks for every one that changed what was delivered. Taken at
+the judged shares, the changed decisions a turn of the person's are about the same with the harness
+as without it, in both trees; twenty-two judged reworks a side leave that wide.

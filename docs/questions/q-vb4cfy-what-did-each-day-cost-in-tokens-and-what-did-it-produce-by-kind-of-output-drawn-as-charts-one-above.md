@@ -158,4 +158,13 @@ the decisions having moved into question bodies; the product repositories of Dri
 architecture before it. Cursor keeps the person's own messages, 14.5 thousand, 350 characters on
 average, in which a decision overturned can be read on both sides alike.
 
+Agreed *(the person, 2026-12-04, «By units, as recommended»)* and built: a rework is counted on a
+unit of output — a code file, a research document, a decision record's section, and in this tree a
+rule or a skill — on a day a commit removes what it had said or done before that day; a unit once a
+day; the comparison counts reworked units a turn of the person's. Judged on two samples of forty by
+subagents reading the diffs (evidence: *Reworks counted as units of output*): about a third of what
+the script counts is a changed decision or a defect fixed, the rest rewording, moves, growth and
+mechanical edits, which leaving out exact rewrites and grown lines did not cure. Taken at the judged
+shares, changed decisions a turn come out about equal with the harness and without it.
+
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)
