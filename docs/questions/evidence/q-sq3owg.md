@@ -166,3 +166,64 @@ rules file, the glossary and the entry file.
   skill has no word for either.
 - *devops*: creates a remote repository and attaches a third-party service with no stop for the
   person; fixes the licence badge as MIT whatever the project's licence.
+
+## What every zone did, 2026-12-04
+
+Each skill read by a subagent that did not write it and its cut tried on a fresh agent, as each
+session told the keeper; the commits are on origin save where said.
+
+| whose | skill | words before | after | commit |
+|---|---|---|---|---|
+| the keeper | harness | 3,101 | 1,876 | 404eb7cb |
+| the keeper | mechanism | 1,930 | 1,319 | d224c3e7 |
+| the keeper | discover | 1,140 | 689 | d224c3e7 |
+| the keeper | review-architecture | 622 | 527 | b9f8a030 |
+| the keeper | edge | 557 | 364 | b9f8a030 |
+| the keeper | skill-up | 702 | 628 | b9f8a030 |
+| the keeper | dream | 495 | 478 | b9f8a030 |
+| the keeper | commit | 482 | 419 | b9f8a030 |
+| the keeper | devops | 175 | 189 | b9f8a030 — a stop added before a remote is created |
+| the keeper | impact, advise, celebrate | 249, 78, 36 | unchanged | read, nothing to cut |
+| the practice | align | 1,596 | 1,218 | 7245bb44 |
+| the practice | plan | 1,254 | 1,059 | 7e77b8b8 |
+| the practice | ticket | 1,082 | 801 | 49b5ac6b |
+| the practice | verify | 937 | 829 | 951714e1 |
+| the practice | improve-comments | 830 | 306 | 79f86ed5 |
+| the practice | tdd | 703 | 272 | 760687f2 |
+| the practice | implement | 636 | 592 | 6eaa4d03 |
+| the store | questions | 1,686 | ~1,170 | bf3c85f1 |
+| the store | recall | 942 | its own text ~520 to ~230 | c8314f3e |
+| the store | conclude | 590 | ~510 | a9448b19 |
+| the audit and maintenance | maintain | 1,999 | 1,815 | 13780254 |
+| the path | pathfinder | 787 | 687 | bee9532f |
+| the product | product, with its two shelves | 877 | ~705 | 78b37c2d |
+| the voice | debugging | 157 | 93 | as it told the person |
+
+Every session found more wrong or stale than long, as the first read had: a skill that told a
+close its mechanism forbids, a call given without its required arguments, a rule carried over
+from a record kind that no longer exists, a step minted before its decisions, another project's
+facts in a shipped skill.
+
+**Kept from growing back** *(the person, to the audit and maintenance's session, 2026-12-04:
+"Land it", as that session told the keeper; not read at its source)*: a rule of the maintain
+skill, 416fa2ff — when a skill's mechanism is due at its parts, one that did not write the skill
+reads it whole against *Two readers*.
+
+**Left open, in the keeper's zone**, told by the other sessions or found by the reads:
+
+- an install writes no `pre-push` in the clone it runs in; only the links step does — code;
+- the local rule of the voice is installed into the entry file and again into four skills, where
+  the entry file already carries it; the person's rule, theirs to say;
+- the maintain skill runs "the checks that the scope touched" where the local verification set
+  says "the checks always", and names no override;
+- the listing of straw dogs finds a `TODO` only after `#`, so one after `//` is never listed;
+- rule ids collide inside one file, and by *Never an id alone* a rule needs more than its id;
+- the mechanism skill keeps "archived records are not exempt" beside the installed "live rows
+  only", both the person's by date; and names no `amendment.py`;
+- the entry file says `/impact` determines load-bearingness and the ticketing shape, and the
+  skill has no word for either;
+- `/discover` cannot start a pass the host hands nothing of the tree; it now says so;
+- the commit skill's "separate implementation and documentation commits" is not this tree's
+  practice, and the installed list of prefixes says "no other" beside `RULE:` and `PRODUCT:` in
+  use;
+- nothing calls `/dream` or `/review-architecture`, and nothing reads a dream.

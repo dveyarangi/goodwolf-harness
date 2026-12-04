@@ -3,7 +3,7 @@
 <straw-dog question="q-n3pc22">
 Tier 2: read when an install meets a tree that already has a method — an entry file or a host
 stub of its own, or skills standing where a loader link goes. This shelf owns the study and the report; when the install stops for the
-person, and the two modes of taking the tree's method in, are the skill's. The shelf is read twice:
+person is the skill's. The shelf is read twice:
 before an install, on the tree as it is; and after a migration, on the same tree with the same
 sample and key, as that migration's verification — the second report beside the first, its ledger
 beside the first's.

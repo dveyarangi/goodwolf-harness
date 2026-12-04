@@ -26,17 +26,15 @@ holds it. The way: a read by one that did not write the skill, each passage set 
 the doc and the shelf that say the same; what restates goes; what keeps an agent from a harm
 stays; the cut is tried on a fresh agent before it lands.
 
-Whose each skill is: the keeper's — harness, mechanism, discover, skill-up, review-architecture,
-edge, dream, commit, impact, devops, advise, celebrate; the practice's — align, plan, ticket,
-verify, improve-comments, tdd, implement; the store's — questions, recall, conclude; the audit and
-maintenance's — maintain; the path's — pathfinder; the product's — product; the voice's —
-debugging. Sent to each on 2026-12-04 with the person's words.
+Done on 2026-12-04, by every session for the skills of its zone (evidence: *What every zone
+did, 2026-12-04*): twenty-three skills read, twenty cut, each cut tried on a fresh agent; and
+in every zone what was wrong or stale outweighed what was long. It is kept from growing back by
+a rule of the maintain skill (decision 3).
 
-Open: whether the words a refusal lacks move into the installer's messages, which would shrink
-the harness skill's refusals further and is code; whether the first install's two sections move
-to a shelf.
+Open, the keeper's and listed in that evidence: what the reads found that is code, or a dated
+rule of the person's, or another question's — none of it a cut.
 
-Next: the keeper's own twelve, the harness skill first. Nothing waits on the person.
+Next: those, each brought to the person in its turn. Nothing waits on the person here.
 
 ## Decisions
 
@@ -46,5 +44,9 @@ Next: the keeper's own twelve, the harness skill first. Nothing waits on the per
    безумно»)*.
 2. **The same is done for every other skill** *(the user, the same message: «и сделай тоже самое
    для всех остальных скилов»)*, each by the session whose zone holds it.
+3. **A skill is kept from growing back by the maintenance** *(the person, to the audit and
+   maintenance's session, 2026-12-04: "Land it", as that session told the keeper)*: when a
+   skill's mechanism is due at its parts, one that did not write the skill reads it whole →
+   [the maintain skill](../../.agents/skills/maintain/SKILL.md), *One home per fact*.
 
 Evidence: [q-sq3owg](evidence/q-sq3owg.md)
