@@ -57,3 +57,12 @@ cached 0.1, output 8 *(the person, 2026-12-04, «Add Codex»)*. It adds 105 mill
 tree, 81 to frost_map, 5.5 to fimonitor, 2.2 to game-delta. fimonitor's and game-delta's commits
 begin in November and DriftSense's `agents`'s on 2026-11-24, so their charts now start where their
 work does.
+
+Asked next *(the person, 2026-12-04: «надо как-то нормализовать токены по количеству аутпута, чтобы
+увидеть тренд. и параллельно показать размер репо»)*: tokens per unit of output, for the trend; and
+the repository's size beside it. Read so far: a day's size is `git ls-tree -l` at its last commit, a
+quarter of a second; this tree is 120 MB, of which 92 MB is `docs/cases`' recorded API inputs and
+9 MB one zip — matter no session reads.
+
+Open: the output a token is divided by; which bytes count as the repository's size; where the two
+charts stand in a card.
