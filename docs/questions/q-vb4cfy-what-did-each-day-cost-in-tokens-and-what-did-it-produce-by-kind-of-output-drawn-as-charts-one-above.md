@@ -105,4 +105,13 @@ whose slope is the yield, and as criteria a hundred million units over a thirty-
 first, a month at a time: this tree met 208 criteria in September at 70 a hundred million units,
 315 in October at 30, 68 in November at 14, 11 in December's first four days at 9.5; game-delta
 18.8 in November, fimonitor 28.5, DriftSense's `agents` 24.2. A criterion is not a fixed size of
-work, and this tree's September tickets were its smallest; the fall is read, not yet explained.
+work, and this tree's September tickets were its smallest.
+
+Why it fell, read on the person's «Yes, dig in» (evidence: *Why this tree's yield fell*): a request
+costs about what it did; the requests a criterion takes rose nine-fold, as the work turned from
+tickets to the method's own rules and records — ALIGN and MAINTAIN from 27 % of the commits to
+90 %, tickets minted from 130 in October to 1 in December — and the turns another session woke rose
+to a third of the units. The fall measures what the tree worked on more than what a piece of work
+costs. Not measured yet: the units spent on ticketed work alone.
+
+Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)
