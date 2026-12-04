@@ -199,9 +199,9 @@ person for its role.
 
 A mechanism's rules, skills and scripts are written, and put to the person, by the session whose
 zone holds it; a session that needs a change in another's asks that session, never the person.
-What the person gives one session to do in another's zone it neither does nor carries there: it
-tells the person whose zone it is and that the work goes on in that session. A mechanism no role
-here names is written by whoever works in it.
+What the person gives one session to do in another's zone it does not do: it may send it to that
+session, the person's words quoted, waiting on nothing, and it tells the person that the work goes
+on there. A mechanism no role here names is written by whoever works in it.
 </rule>
 </straw-dog>
 

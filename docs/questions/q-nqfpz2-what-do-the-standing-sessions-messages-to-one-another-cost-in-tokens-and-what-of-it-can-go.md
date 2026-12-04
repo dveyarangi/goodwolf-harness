@@ -20,9 +20,11 @@ read more than the person's own turns did — on the last day, 97 million cached
 session's context, not the message: the keeper's own stood at 917 thousand tokens, so one line
 sent to it cost a read of nine tenths of a million.
 
-Agreed: a task the person gives a session in another's zone is pointed home and not carried —
-L13, entry contract v151, the person's «просто сказать мне, чтобы за продолжением шел туда» and
-"Yes, land it", 2026-12-04. The person would mend all three proposals *(the user, 2026-12-04: «я бы
+Agreed: a task the person gives a session in another's zone may be sent on, the person's words
+quoted, waiting on nothing, and the person is pointed there — L13, entry contract v152, the
+person's «просто сказать мне, чтобы за продолжением шел туда», then «"не та" сессия может
+отправить сообщение, это нормально, но заодно и перенаправить пользователя и не ждать ответа»,
+2026-12-04. The person would mend all three proposals *(the user, 2026-12-04: «я бы
 чинил все три»)*, and corrected two of them: a role's session is cleared, not concluded, and
 nothing tells a woken session where to read what was not sent to it — «мы оставляем письма
 опять?».

@@ -15,6 +15,13 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v152 — 2026-12-04
+
+**The wrong session may still send it on** — L13 of v151 corrected: the session given another
+zone's task may send it to that session, the person's words quoted, waiting on nothing, and points
+the person there. The person, the same day: «"не та" сессия может отправить сообщение, это
+нормально, но заодно и перенаправить пользователя и не ждать ответа».
+
 ## v151 — 2026-12-04
 
 **A task given to the wrong session is pointed home, not carried** — the local rules' L13: what
