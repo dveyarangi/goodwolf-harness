@@ -19,6 +19,30 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A reply named the product document's pains, causes and answers by their numbers alone — 2026-12-04
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-04T00:00Z — the path's session, as it told the keeper the same day; the instant is approximate, and its message names no model.
+
+**Rules in play:** the entry file's *A reply speaks the method*: a reply "says what a thing is, never
+an id in its place".
+
+**What happened.** Replies to the person, and the one row of the roadmap, named the product document's
+parts bare — a pain by its number, a cause and an answer by a letter and a number. The person did not
+recognise their own roadmap's row by it. A fresh reader given the row alone could not say what the
+numbered pain was either.
+
+**Why it did not fire.** The rule speaks of a reply, and the form of the roadmap's row, written by a
+skill, asked for the bare number; and a number with a letter does not read as an id to whoever has the
+document open. This is the keeper's reading.
+
+**Amendment, landed:** the entry file's *Never an id alone*, v145, on the person's word of the same
+day — nothing named by its number or id alone, anywhere. Mechanical it is not: no check reads a tracked
+text or a reply for a bare id, and one is not proposed here.
+
+**Disposition:** closed on the rule's landing; a check of it is nobody's yet.
+
 ## A check that fails the run landed without the whole suite, and another module's tests failed for two days — 2026-11-30
 
 **Source, no case yet:**

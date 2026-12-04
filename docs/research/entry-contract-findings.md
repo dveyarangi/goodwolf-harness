@@ -15,6 +15,23 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v145 — 2026-12-04
+
+**Never an id alone** — a general rule, after *Two readers*: nothing is named by its number or
+its id alone, anywhere, at least its slug standing with it every time; a rule that lets an id
+stand alone yields. The person, to the path's session, whose replies had named the product
+document's pains, causes and answers by their numbers until the person did not know their own
+roadmap's row: "НИКОГДА НИГДЕ ВО ВСЕМ ХАРНЕССЕ - в скиллах, текстах которые ты мне показываешь,
+в сообщениям другим агентам или где либо еще, никакие элементы не должны называться просто по их
+номерам или id, всегда как минимум со слагом" — read at its source by the keeper and landed on
+the quote with no showing first, as the local rules have it of a word carried between zones.
+It stands over three installed rules until their sessions amend them: the ticket mechanism's
+leave for a later mention by the whole id alone, the questions mechanism's for a table that
+names a question by its id alone, and the session mechanism's table of sessions, each by its id
+alone. Left open by the quote and put to the person: what stands with the id of a thing that
+has no slug — a rule, a decision, an answer of the product document — and who sweeps the text
+already written. Not tried on a fresh reader.
+
 ## v144 — 2026-12-02
 
 **What waits on the person closes the reply, the next told out and the rest as rows that say
