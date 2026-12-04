@@ -113,5 +113,10 @@ the ring mark, deferred until the cap counts wrongly; the unit of work across me
    → [the roadmap](../roadmap.md). Not: pain 2 whole, 93 open questions, which orders nothing.
 11. Under that row the window drawn before every message is taken first, by the question store's keeper — the
    agent's recommendation, the user, 2026-12-04: "да, окно первым, передай хранилищу".
+12. A roadmap row says who decided it, when, and links the decision that holds the person's words; it carries
+   no quotes, and no order within a row that the work in hand will show — the agent's proposal, the user,
+   2026-12-04: "да, чини", after asking who reads the growing fragments of their phrases and why.
+   → [the pathfinder skill](../../.agents/skills/pathfinder/SKILL.md). Not: the person's words in the row — a
+   third copy of what the decision holds, growing with every word.
 
 Evidence: [q-huss2x](evidence/q-huss2x.md)

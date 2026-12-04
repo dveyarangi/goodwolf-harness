@@ -27,8 +27,8 @@ Mechanism: pathfinder
   belongs to none, and to no work under way, is a candidate like any other: weigh whether to put
   it to the person now or keep it for later.
 </straw-dog>
-- Record an order in the roadmap, in the person's words and dated; a suggestion they agreed to is
-  recorded as the agent's, agreed, never as theirs.
+- Record an order in the roadmap with who decided it, when, and the decision that holds their words;
+  a suggestion they agreed to is recorded as the agent's, agreed, never as theirs.
 - Before building a device that orders the work, try what the records already hold and judge it
   by its output; show what the person will see before it is built. A limit or a proxy built is an
   experiment: watch what it stops, and withdraw it when it misleads. Before removing a part, say
@@ -44,7 +44,8 @@ Mechanism: pathfinder
 as the product document writes them, such as `A3 A position kept through compaction and resume`,
 or a pain's, such as `pain 2 The agent is suboptimal`, where no one answer relieves it, narrowed by
 the cause the person meant where they meant part of it, such as `pain 2 The agent is suboptimal,
-through C8 The process weighs the same for small and large work` — a hole behind a front-page promise enters by the answer it rests on; the person's words; the date.
+through C8 The process weighs the same for small and large work` — a hole behind a front-page promise enters by the answer it rests on; `decided`, who and when, and a link
+to the decision that holds the person's words.
 <straw-dog question="q-ojs4jd">What removes a row: not yet.</straw-dog>
 
 ## What the person hears
