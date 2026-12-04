@@ -112,3 +112,29 @@ raise the real share: what remains is told from a changed decision only by readi
 Read: a script counts about three reworks for every one that changed what was delivered. Taken at
 the judged shares, the changed decisions a turn of the person's are about the same with the harness
 as without it, in both trees; twenty-two judged reworks a side leave that wide.
+
+## A hundred reworks a side, judged, 2026-12-05
+
+On the person's «Larger samples»: a hundred reworks drawn at random from each side of the
+comparison in DriftSense's `agents` with its three and in frost_map with `forecast_collector`,
+shuffled into four batches of a hundred, each read from its diffs by a subagent of its own. A changed
+decision or behaviour, or a defect fixed, counts as real; the interval is Wilson's at 95 %, of the
+share alone.
+
+| tree | period | judged | changed | defect fixed | same substance | growth | mechanical | real | reworked units a turn | real a turn |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DriftSense's `agents` with its three | without | 100 | 30 | 10 | 29 | 14 | 17 | 40 % (31–50) | 0.123 | 0.049 (0.038–0.061) |
+| the same | with | 100 | 46 | 11 | 10 | 21 | 12 | 57 % (47–66) | 0.081 | 0.046 (0.038–0.054) |
+| frost_map with `forecast_collector` | without | 100 | 40 | 8 | 21 | 25 | 6 | 48 % (38–58) | 0.197 | 0.095 (0.076–0.114) |
+| the same | with | 100 | 47 | 7 | 17 | 18 | 11 | 54 % (44–63) | 0.119 | 0.064 (0.053–0.076) |
+
+One judge classed its hundred in bulk, with a phrase a class for its reasons; leaving its batch out
+moves no share by more than three points. The judges read long diffs by their first hunks; one
+commit's rewrite of a record is counted once per section it touches; and before the harness a
+commit came once in fourteen turns in DriftSense and once in eight in frost_map, so work redone
+before it was committed does not show on that side.
+
+Read: a changed decision comes about once in twenty of the person's turns in DriftSense with the
+harness and without it alike; in frost_map once in ten without it and once in sixteen with it, the
+two intervals meeting at their ends. With the harness, more of what the script counts is real — a
+commit a step leaves less to tidy into one.

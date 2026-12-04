@@ -167,4 +167,10 @@ the script counts is a changed decision or a defect fixed, the rest rewording, m
 mechanical edits, which leaving out exact rewrites and grown lines did not cure. Taken at the judged
 shares, changed decisions a turn come out about equal with the harness and without it.
 
+Judged again on a hundred a side *(the person, 2026-12-05, «Larger samples»; evidence: *A hundred
+reworks a side, judged*)*: a changed decision or a defect fixed comes once in about twenty of the
+person's turns in DriftSense with the harness and without it alike; in frost_map once in ten
+without it and once in sixteen with it, the intervals meeting at their ends. Work redone before a
+commit does not show, and before the harness a commit came once in eight to fourteen turns.
+
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)
