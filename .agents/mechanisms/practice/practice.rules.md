@@ -167,6 +167,17 @@ may need optimization, work with no named successor — as `TODO` too; naming no
 notes, and the listing script reports them as guesses.
 </rule>
 
+<straw-dog question="q-2hy5ah">
+## T19 — errors follow the project's error rules
+
+- **target** `.agents/skills/implement/SKILL.md`
+- **authority** `/implement`'s own text, moved here on the user's word, 2026-11-16; kept, the person, 2026-12-04
+
+<rule>
+Make sure the errors follow error rules.
+</rule>
+</straw-dog>
+
 ## T15 — a fixture is built the way the thing came to be
 
 - **target** `.agents/skills/verify/SKILL.md`
