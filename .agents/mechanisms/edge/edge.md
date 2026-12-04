@@ -30,7 +30,7 @@ those before it, and a check added later shows at once as unanswered in every si
 
 **A landed change writes its record in the same commit.** The occasion that most changes an edge
 is a landing — a promise, a validator or a check, changed by delivered work — and a
-live observation is made in the same work. Both reach `/verify` as an installed rule, E4, since
+live observation is made in the same work. Both reach `/verify` as an installed rule, E4 *a landed change at an edge writes its record*, since
 holding landed work to what governs it is where the occasion is read; without it the record would
 be written only at alignment and in maintenance, and fall behind every landing *(the user,
 2026-10-10)*.
@@ -102,21 +102,21 @@ installer adds and an uninstaller removes.
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | the pass that re-reads a record | `.agents/skills/maintain/SKILL.md` | `maintain` |
 | the status vocabulary a record's aggregation sections keep out | `.agents/skills/ticket/TICKET-FORMAT.md` | `ticket` |
-| the challenge's heading in `/align`, where E3 is installed | `.agents/skills/align/SKILL.md` → "### Challenge against the Edge records" | `/align`'s own, its mechanism not yet |
-| the installed rules' heading in `/verify`, where E4 is installed | `.agents/skills/verify/SKILL.md` → "## Installed from other mechanisms" | `delivery` |
+| the challenge's heading in `/align`, where E3 *a plan is challenged against the edges it touches* is installed | `.agents/skills/align/SKILL.md` → "### Challenge against the Edge records" | `/align`'s own, its mechanism not yet |
+| the installed rules' heading in `/verify`, where E4 *a landed change at an edge writes its record* is installed | `.agents/skills/verify/SKILL.md` → "## Installed from other mechanisms" | `delivery` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it
 
 - **The edge records** — *what must always hold* — read by whoever plans or builds at an edge,
   through the challenge installed in `/align`; by the skill's *Extend* goal for the checks a new
-  extension passes; by `/verify` under E4 when a change at the edge lands; by `/maintain` when a
+  extension passes; by `/verify` under E4 *a landed change at an edge writes its record* when a change at the edge lands; by `/maintain` when a
   file a record names moves; and as the source of every
   text derived for a consumer or an extender.
 - **The sidecars** — *what exists* — read by whoever attaches or re-checks that extension, by
-  `/verify` under E4, and by `/maintain` under E2; each result is an observation as of its date, never a promise.
+  `/verify` under E4 *a landed change at an edge writes its record*, and by `/maintain` under E2 *a record is held to what it names*; each result is an observation as of its date, never a promise.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set,
-  by `/maintain` under E1 and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person
+  by `/maintain` under E1 *the records are checked by their maintainer* and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person
   reading a failure. It writes nothing.
 - **The rules file** — *what must always hold* — read by the installer alone, and by whoever amends
   a rule of this mechanism that another skill reads. Its blocks sit in `/maintain`, `/align` and
