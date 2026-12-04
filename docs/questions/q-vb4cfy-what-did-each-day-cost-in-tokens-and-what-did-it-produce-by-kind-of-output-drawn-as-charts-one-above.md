@@ -64,5 +64,8 @@ the repository's size beside it. Read so far: a day's size is `git ls-tree -l` a
 quarter of a second; this tree is 120 MB, of which 92 MB is `docs/cases`' recorded API inputs and
 9 MB one zip — matter no session reads.
 
-Open: the output a token is divided by; which bytes count as the repository's size; where the two
-charts stand in a card.
+The size is of the content the sessions wrote, not of the whole *(the person, 2026-12-04: «размер
+сгенерированного контента, не всего»)*: the method's text, the records and the code, and not the
+recorded API inputs, archives, images or data files.
+
+Open: the output a token is divided by; where the two charts stand in a card.
