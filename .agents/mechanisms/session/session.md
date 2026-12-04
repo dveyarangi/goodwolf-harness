@@ -70,7 +70,7 @@ messages between sessions stand in for that place, each unreliable, and nothing 
 beyond what they are used for below.</straw-dog>
 
 **Sessions see each other** through the rows alone: the window and the wake's read name the other
-running sessions, their positions and the unit each holds. <straw-dog question="q-2gw24v">A host may let one session message another; the method uses it to tell a holder its unit was taken, a session what another found or opened in the subtree of the question it stands on or in the unit it holds *(the user, 2026-10-25)*, and a session a question or what it must act on or would go wrong without, as S10 lists them, a session that holds a role written to asleep *(the user, 2026-11-16)*. It relies on it for nothing.</straw-dog> One folder in
+running sessions, their positions and the unit each holds. <straw-dog question="q-2gw24v">A host may let one session message another; the method uses it to tell a holder its unit was taken, a session what another found or opened in the subtree of the question it stands on or in the unit it holds *(the user, 2026-10-25)*, and a session a question or what it must act on or would go wrong without, as S10 (what one session writes to another) lists them, a session that holds a role written to asleep *(the user, 2026-11-16)*. It relies on it for nothing.</straw-dog> One folder in
 the working tree is how they see each other, so sessions that do not share the directory do not.
 
 **Free unless locked.** A session is not of one method: the question it stands on names its root,
@@ -165,10 +165,14 @@ for this mechanism.
 - **The check's report** — *what exists* — read by `/maintain` at its pass, by `/verify` through
   the verification set and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method.
 - **The rules file** — *what must always hold* — read by the installer alone. Its blocks sit in
-  `/recall` (S1, S11), `/conclude` (S2), `/maintain` (S3), the entry file's general rules (S6, S9, S10),
-  `/commit` (S5), and `/plan` and `/implement` (S7).
+  `/recall` (S1, the wake opens at where the sessions stand; S11, a session that holds a role names
+  its row), `/conclude` (S2, the conclude ends the session), `/maintain` (S3, the maintain pass
+  keeps the rows), the entry file's general rules (S6, every conversation starts with its recall;
+  S9, a unit another session holds is not worked without the person's word; S10, what one session
+  writes to another), `/commit` (S5, a commit holds one session's work), and `/plan` and
+  `/implement` (S7, a step that works a unit holds it).
 - **The refusal of a bare commit**, `pre_commit.sh` — *what must always hold* — read by the agent,
-  from Git, at a commit that names no paths: S5 held where the commit is made, which a rule in
+  from Git, at a commit that names no paths: S5 (a commit holds one session's work) held where the commit is made, which a rule in
   `/commit` alone did not hold (the register, *A directory-wide add committed another session's
   work in progress*, 2026-10-20). Only a clone whose `pre-commit` calls it is held; no install
   writes that hook. The script lets by itself every commit it does not stop, so the hook may be the

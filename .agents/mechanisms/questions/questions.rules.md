@@ -84,7 +84,7 @@ happened.
 ## Q4 — the store is checked
 
 - **target** `.agents/skills/maintain/SKILL.md`
-- **authority** the user, 2026-09-29, for M1's duty; an open question already answered, 2026-11-25 and 2026-11-27
+- **authority** the user, 2026-09-29, for the duty of M1 (what an inceptor hands /maintain); an open question already answered, 2026-11-25 and 2026-11-27
 
 <rule>
 Check the question store with `questions.py --check`. A diagnostic is a finding; repair it at the rung of what it mends.
@@ -95,7 +95,7 @@ reason, or, with no person, write them in its body and mark it `ask`.
 ## Q5 — a question is named by a link and its words
 
 - **target** `AGENTS.md`
-- **authority** the user, 2026-10-03 — rule failure 17; every mention a link, 2026-10-12; never an id alone, 2026-12-04, overturning a table's id-only form of 2026-10-14
+- **authority** the user, 2026-10-03 — rule failure 17 (A reply named what it asked about by bare ids); every mention a link, 2026-10-12; never an id alone, 2026-12-04, overturning a table's id-only form of 2026-10-14
 
 <rule>
 Every time a reply names a question — a table's cell included — its whole id is a link to its
@@ -108,7 +108,7 @@ written out, never named after the ticket it will belong to.
 ## Q6 — a decision lands as it is made
 
 - **target** `.agents/skills/align/SKILL.md`
-- **authority** the user, 2026-10-11; moved here from the ticket's P7; a decision not to act, 2026-10-14
+- **authority** the user, 2026-10-11; moved here from the ticket's P7 (a resolved decision leaves the ticket for its durable home); a decision not to act, 2026-10-14
 
 <rule>
 Land a decision as it is made, with its provenance: final in its durable home where no open

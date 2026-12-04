@@ -5,7 +5,7 @@
 - **state** open
 - **rung** development: load-bearing, self-improvement: a rule
 - **lean** 2026-12-01: the form landed and the store cleaned; what waits is the person's reading of the rewrite's flags
-- **asks** the person, 2026-11-25
+- **asks** the person, 2026-12-04
 - **opened** 2026-11-25T06:04:50Z
 - **struck** 2, last 2026-11-30T07:01Z
 

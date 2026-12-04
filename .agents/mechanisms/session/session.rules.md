@@ -16,7 +16,7 @@ install it with overwrite; the block in a target is never the place.
 ## S1 — the wake opens at where the sessions stand
 
 - **target** `.agents/skills/recall/SKILL.md`
-- **authority** the user, 2026-09-29 to 2026-10-04, as the questions mechanism's Q2; the session's since 2026-10-22
+- **authority** the user, 2026-09-29 to 2026-10-04, as the questions mechanism's Q2 (the wake opens at where the work stands); the session's since 2026-10-22
 
 <rule>
 Start from the wake's read — the one the host's session-start hook put in your context, or
@@ -28,7 +28,7 @@ stand, and re-rank nothing another running session is on.
 ## S2 — the conclude ends the session
 
 - **target** `.agents/skills/conclude/SKILL.md`
-- **authority** the user, 2026-09-29 and 2026-10-03, as the questions mechanism's Q3; the session's since 2026-10-22
+- **authority** the user, 2026-09-29 and 2026-10-03, as the questions mechanism's Q3 (the conclude writes the leans); the session's since 2026-10-22
 
 <rule>
 As the conclude's last act, run `sessions.py --end --session <tag>`.
@@ -37,7 +37,7 @@ As the conclude's last act, run `sessions.py --end --session <tag>`.
 ## S3 — the maintain pass keeps the rows
 
 - **target** `.agents/skills/maintain/SKILL.md`
-- **authority** the user, 2026-10-15, as `/maintain`'s F5; the check and the removal, 2026-10-22
+- **authority** the user, 2026-10-15, as `/maintain`'s F5 (the rows a wake ended committed with the pass); the check and the removal, 2026-10-22
 
 <rule>
 Check the rows with `sessions.py --check`; a diagnostic is a finding, repaired at the rung of what
