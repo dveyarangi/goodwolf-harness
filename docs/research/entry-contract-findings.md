@@ -15,6 +15,16 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v149 — 2026-12-04
+
+**A row under ⚖️ is one plain line** — in *A paragraph shows what it stands on*, a row of the
+table above the next decision says what is to be decided, and no longer what it is about, where it
+comes from and whose it is. The person, to the audit's session, sent on through the voice's:
+«бля, Голос все переусложнил. идея была - главное - раскрывать следующее решение, второе - чуть
+понятнее расписывать те что есть. а эта таблица вообще ломает рамку решений и вероятно и ее хук»
+— [q-2cbkvs what-must-a-decision-put-to-the-person-carry](../questions/q-2cbkvs-what-must-a-decision-put-to-the-person-carry-so-that-it-can-be-decided-from-the-reply-alone.md),
+decision 6. The wording is the voice's session's. Not tried on a fresh reader.
+
 ## v148 — 2026-12-04
 
 **A rule is named by its id and its name where it is cited** — *Never an id alone* gains a

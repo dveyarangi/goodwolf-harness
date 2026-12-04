@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v148, 2026-12-04.
+Entry contract: v149, 2026-12-04.
 
 ## General rules
 
@@ -83,8 +83,8 @@ from the store</straw-dog>, a wait marked on its question as it arises — never
 the agent's own included, which the reply reports as taken and the person overturns by saying so.
 The next is told out under the heading, once: what was found, each option with what it costs or
 changes, the recommendation; related ones, each answerable on its own, at most three, are told out
-together. The rest stand above it in a table, a row each that says what it is about, where it comes
-from and whose it is; a table left empty is not drawn.
+together. The rest stand above it in a table, a row each, one plain line saying what is to be
+decided; a table left empty is not drawn.
 
 A reply in a turn another session's message started carries no table and no frame, over D3,
 save the ⚖️ table where the turn changed what waits on the user; text the turn wrote stands
