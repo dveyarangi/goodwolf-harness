@@ -128,7 +128,7 @@ roles, is an open question of the store.
 | seeding the roots of a store holding no entry, called by the install | `.agents/scripts/gw/questions.py` | |
 | judging a message outside the agent | — | <straw-dog question="q-epk7c6">not yet</straw-dog> |
 | detecting a shape that hides children | — | <straw-dog question="q-mro2st">not yet</straw-dog> |
-| holding a ticket's open questions under the question it answers | `.agents/skills/ticket/SKILL.md` | |
+| holding a ticket's open questions under the question it answers | `.agents/skills/ticket/TICKET-FORMAT.md` | |
 | saying which straw dogs are due | `.agents/scripts/gw/questions.py` | |
 | carrying the hook wiring into a recipient tree | `.agents/scripts/gw/harness.py` | |
 | migrating a store whose ids say where a question sits to ids that never change, once in each tree | `.agents/scripts/gw/migrate_ids.py` | |
