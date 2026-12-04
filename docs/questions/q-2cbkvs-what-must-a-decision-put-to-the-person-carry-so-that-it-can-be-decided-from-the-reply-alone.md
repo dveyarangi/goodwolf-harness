@@ -36,9 +36,9 @@ Decision 6's wording landed in the entry file as v149 and v150 (dabc673c, 6b16b2
 rows of the `| ⚖️ Decisions |` table that opens the frame, above the decision told out, one plain
 line each saying what is to be decided.
 
-Next: a row must name its question for the turn-end hook, which reads the first question id or
-entry link in each row (`_named_under_the_table` in `questions.py`), while the entry file's "one
-plain line each" does not say so; that waits on the person.
+Next: a row names its question by its id alone (decision 7), which the entry file's ⚖️
+paragraph, its Never an id alone and Q5 · a question is named by a link and its words are to
+say; their text waits on the person's word.
 
 ## Decisions
 
@@ -80,5 +80,12 @@ plain line each" does not say so; that waits on the person.
    переусложнил. идея была - главное - раскрывать следующее решение, второе - чуть понятнее
    расписывать те что есть. а эта таблица вообще ломает рамку решений и вероятно и ее хук»
    *(the person, 2026-12-04, to the Аудит и обслуживание session, sent on to the Голос session)*.
+
+7. A row under ⚖️ names its question by its id alone, the line beside it saying what it is, so
+   that the turn-end hook of decisions 4 and 5 reads which question waits: the person's «строкак
+   может называть вопрос, но без слага» *(the person, 2026-12-04, to the Голос session)*. Not:
+   the hook leaving a mark on a question no row names, which keeps rows free of ids but keeps a
+   wait the person has answered until the agent takes it off; nor the id and its slug, the entry
+   file's Never an id alone as it stood, which adds a slug to every row.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
