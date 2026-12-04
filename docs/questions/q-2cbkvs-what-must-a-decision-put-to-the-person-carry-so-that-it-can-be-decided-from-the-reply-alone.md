@@ -36,10 +36,11 @@ Decision 6's wording landed in the entry file as v149 and v150 (dabc673c, 6b16b2
 rows of the `| ⚖️ Decisions |` table that opens the frame, above the decision told out, one plain
 line each saying what is to be decided.
 
-Next: a row names its question by its id alone (decision 7), which the entry file's ⚖️
-paragraph, its Never an id alone — an exception a rule names, not this one — and Q5 · a question
-is named by a link and its words are to say; their text waits on the person's word. The turn-end
-hook stops taking a mark off by absence (decision 8), the store's change, the Хранилище session's.
+A row names its question by its id alone (decision 7): the entry file's ⚖️ paragraph since v154
+(23dea11e), Never an id alone admitting an exception a rule names since v155, Q5 · a question is
+named by a link and its words since a61743c5. The turn-end hook only marks; a mark comes off by
+`unask` as the answer is recorded, or by the question's close (decision 8, a61743c5). Nothing
+waits on the person here.
 
 ## Decisions
 
