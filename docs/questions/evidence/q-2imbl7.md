@@ -21,3 +21,14 @@ does not exist, so a send the hook let through reached nobody. The wiring was re
 - The payload carries `tool_name`, `tool_input` with `to` or `session_id` and `message`,
   `session_id`, `transcript_path`, `cwd`, `permission_mode`.
 - The settings were edited mid-session and the first send after it was already caught.
+
+## The keeper's answer, 2026-12-04
+
+Asked by the Хранилище session, the Хранитель session answered by message: it will write the
+`before-send` branch in `.agents/scripts/gw/hook.sh` beside `before-tool` once the person agrees,
+and asks for the script's path, how it is called and its exit for a refusal. q-nqfpz2 holds the
+person's scheme of 2026-12-04, not landed as a rule: the sender always says whether it waits; a
+forgotten wait is read as waiting for an action, never for a report; the receiver then writes
+nothing, holds what matters for its next message, or writes at once where there is an action; the
+person also wanted a hook to hold the wait line. The three values fit it; a refusal costs one more
+tool call in the sender's turn, on a context already read, and adds nothing to waking a receiver.

@@ -4,6 +4,7 @@
 - **part of** q-c5x3mh
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-04
 - **opened** 2026-12-04T13:54:16Z
 - **struck** 0, last 2026-12-04T13:54Z
 
@@ -27,11 +28,17 @@ written twice. Proposed, not agreed: refuse a message whose last line does not s
 waits for — `Waits: an answer`, `the result of work` or `nothing`, the shelf's *Say what you wait
 for* given a form a script reads — with the shelf's checklist as the reason; any other passes.
 
-Open: whether the trigger is that missing line, or the first send of each turn; the line's form,
-which the shelf would then own; the `before-send` branch in `hook.sh`, the mechanism-shape's,
-which the Хранитель session keeps, and the script it calls, the session mechanism's; whether the
-other hosts have a call before a tool that sees a send.
+The Хранитель session, 2026-12-04 (evidence, *The keeper's answer, 2026-12-04*): it writes the
+`before-send` branch in `hook.sh` once the person agrees, calling the session mechanism's script,
+whose path and call it is sent; the line fits the person's scheme held at q-nqfpz2, not yet a
+rule — the sender always says whether it waits, a forgotten wait is read as waiting for an action
+— which the refusal makes a fallback for a host with no hook; a refusal costs one more call in the
+sender's own turn and wakes no receiver.
 
-Next: the person's word on the trigger, then the Хранитель session's on the branch.
+Open: whether the trigger is that missing line, or the first send of each turn; whether the other
+hosts have a call before a tool that sees a send.
+
+Next: the person's word on the trigger; then the script, its call sent to the Хранитель session,
+and the line's form on the shelf.
 
 Evidence: [q-2imbl7](evidence/q-2imbl7.md)
