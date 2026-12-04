@@ -32,10 +32,13 @@ Proposed by the keeper, corrected:
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s
   first trial; the bound is that question's decision 10, about 120 thousand tokens, agreed and not
   built. The writer then need not see the receiver's size.
-- What another session need not act on is not sent: withdrawn as proposed. The window shows a
-  woken session no commit or decision landed in its area since its last turn, and the letters that
-  would carry it are what q-mvd4pi proposes to drop. What S10 holds stays held and goes with the
-  next message; to a cleared session that message costs little.
+- The answers that ask no action, between sessions at work — the person's proposal, 2026-12-04,
+  correcting the keeper's reading of it as a matter of cleared sessions: the sender always says
+  whether it waits for an answer; one that forgot is read as waiting for an action, never for a
+  report. The receiver then writes nothing; or, what matters to the sender's context, in the
+  message of its next turn; or, an action, to it at once. The shelf's *Before sending* already asks
+  the wait said and *Receiving* the silence; the receiver's held answer and the reading of a
+  forgotten wait are new, and no hook holds the sending.
 - A word to every zone, no report asked back: S10 and the messages shelf already forbid the
   acknowledgement. Where a report was asked back, a rule failed to fire.
 
