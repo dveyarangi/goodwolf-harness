@@ -4,7 +4,7 @@
 - **part of** q-dmvmf2
 - **state** open
 - **rung** development: load-bearing, self-improvement: a rule
-- **lean** 2026-12-04: the flags sorted and handed on (decision 6); what waits is the person's word on the rule of decision 7, then the bodiless questions
+- **lean** 2026-12-05: decision 7 landed as Q7 (v156) with the reminders at an at and after a compaction; what waits is the bodiless questions
 - **asks** the person, 2026-12-04
 - **opened** 2026-11-25T06:04:50Z
 - **struck** 3, last 2026-12-04T15:36Z
@@ -33,8 +33,8 @@ outright by a home, the answered and stale handed to the sessions whose zones ho
 flags sorted against what stands — 2026-12-04*). A session rewrites a question's `Where it stands` as it
 leaves it — by an `at`, before it clears its own context, and after a compaction *(decision 7)* — landed
 as Q7 in the entry file (55d0eab0, v156); the `at` off an open question and the window after a compaction
-on Claude Code remind it. A person's own `/clear` leaves nobody to rewrite, so a standing session is
-compacted, never cleared.
+on Claude Code remind it. A `/clear` the person types leaves nobody to rewrite; one the session
+makes itself comes after its rewrite.
 
 Open: whether an open question with no body must have one — about 45 have none; the agent's lean, not.
 

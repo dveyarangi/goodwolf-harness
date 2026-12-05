@@ -65,6 +65,8 @@ answer does, by the `unask` that records it, or the question's close — a mark 
 stale one a line, and a wait answered and left marked is brought again until the person says it
 is decided *(q-2cbkvs what-must-a-decision-put-to-the-person-carry decision 8)*.
 Nothing is said back. The window lists the branch's marks, the rows the reply shows.
+Before a send to another session, Claude Code's call before a tool, wired on this mechanism's
+shelf, runs the session mechanism's refusal of a message without its wait line.
 A window stays in the conversation once drawn, so the next is drawn
 only when what it shows moved — another running session read for the unit it holds, never its
 position — and again at a start or after a compaction. It is kept under a host's cap on what a hook
@@ -109,6 +111,9 @@ roles, is an open question of the store.
 | moment | instructed by | kind, and why |
 |---|---|---|
 | placing a message before answering it | `AGENTS.md` | |
+| naming a question in a reply by its id and its slug, a decisions table's row by its id alone | `AGENTS.md` | |
+| rewriting a question's `Where it stands` whole as the session leaves it by an `at` on another, before it clears its context, and after a compaction | `AGENTS.md` | |
+| reminding a session of that rewrite, at an `at` off an open question and in the window after a compaction | `.agents/scripts/gw/questions.py` | |
 | closing, branching or dropping a question | `.agents/skills/questions/SKILL.md` | |
 | re-parenting, merging or pruning by hand | `.agents/skills/questions/SKILL.md` | |
 | drawing the window | `.agents/scripts/gw/questions.py` | |
@@ -196,6 +201,8 @@ roles, is an open question of the store.
   to tell whether anything moved; a start or a compaction clears it.
 - **The hook wiring** — *what must always hold* — read by the installer, which merges each shelf
   file into the host file at its own path beside the project's hooks, and by each host from there.
+  Claude Code's shelf carries, beside the store's hooks, the call before a send to another session,
+  which the session mechanism's `before_send.py` answers through the hooks' wrapper.
 - **The hook's answers** — *what exists* — read by the host, which places them in the agent's
   context, led by the lines the hooks' wrapper hands over as `GW_NOTICE`.
 - **The reading of a hook's payload**, `hook_input` and `session_of` — *what exists* — read by the

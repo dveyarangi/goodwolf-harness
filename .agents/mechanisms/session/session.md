@@ -84,8 +84,9 @@ calling the session script for the session's half — its tag, registered, seen,
 the rows — and drawing the window's half itself. The direction is decided and its cut deferred:
 the session sits on the store, which imports nothing of it, and the hooks' wrapper runs each
 installed mechanism's hook in turn; while the store, the session and maintain install as one
-package, the code stays as it is *(the user, 2026-10-26)*.</straw-dog> No recipient's host file changes
-for this mechanism.
+package, the code stays as it is *(the user, 2026-10-26)*.</straw-dog> A recipient's host file changes
+for this mechanism only through the questions mechanism's hook shelf: Claude Code's carries the call
+before a send to another session, which `before_send.py` answers.
 
 ## Moments
 
@@ -101,6 +102,7 @@ for this mechanism.
 | a step stops before a unit another running session holds | `AGENTS.md` | |
 | a session writes to another what it must act on, and nothing it need not | `AGENTS.md` | |
 | a message to another session is refused without its wait line, at the host's call before a send | `.agents/scripts/gw/before_send.py` | |
+| wiring the call before a send into a recipient's host file, from the questions mechanism's hook shelf | `.agents/scripts/gw/harness.py` | |
 | a session concludes: its record written, its leans, its row ended | `.agents/skills/conclude/SKILL.md` | |
 | a session that holds a role is not concluded; on the person's word to drop its role, its name is wiped from its row | `.agents/skills/conclude/SKILL.md` | |
 | a session wakes and reads where the work stands | `.agents/skills/recall/SKILL.md` | |
