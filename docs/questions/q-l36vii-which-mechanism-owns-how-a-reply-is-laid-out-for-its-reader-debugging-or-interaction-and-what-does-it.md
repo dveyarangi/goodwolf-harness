@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-gbt7cy
 - **state** closed:decided
-- **answer** [debugging.md](../../.agents/mechanisms/debugging/debugging.md) — debugging owns what shows the machinery, its rules swapped by the `debug` setting; the rest of the reply's layout is the voice's, its straw dog rebound to q-53jkvy; built by 01-0016.0020 — the user, 2026-10-25
+- **answer** [debugging.md](../../.agents/mechanisms/debugging/debugging.md) — debugging owns what shows the machinery, its rules swapped by the `debug` setting; the rest of the reply's layout is the voice's, its straw dog rebound to q-53jkvy; built by 01-0016.0020 — the user, 2026-10-25 — overturned by [q-53jkvy is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md) decision 12, 2026-12-04: each part of a reply is installed by the mechanism whose occasion it shows, as q-nlec4j does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism decision 7 has it; the voice is no mechanism and owns no layout
 - **lean** 2026-10-25: the debugging mechanism exists at the shape, declaring debug and owning the announce line under when debug=on; the rest of what debug shows moves under 01-0016.0020
 - **opened** 2026-10-24T22:59:12Z
 - **struck** 4, last 2026-10-25T11:37Z
@@ -34,6 +34,11 @@
    speaks the method* — moves into the voice mechanism, open at
    [q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md),
    not interaction's. Its home is work not done: the voice is not yet a mechanism with a rules file.
+   — overturned by
+   [q-53jkvy is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md)
+   decision 12, 2026-12-04: each part of a reply is installed by the mechanism whose occasion it
+   shows, as q-nlec4j does-every-rule-of-the-entry-file-belong-to-a-mechanism decision 7 has it;
+   the voice is no mechanism and owns no layout
    → [AGENTS.md](../../AGENTS.md), the reply form's straw dog bound to q-53jkvy
 
 Evidence: [q-l36vii](evidence/q-l36vii.md)

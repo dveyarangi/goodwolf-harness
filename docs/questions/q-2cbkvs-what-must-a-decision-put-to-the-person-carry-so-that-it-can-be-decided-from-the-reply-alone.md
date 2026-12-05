@@ -15,16 +15,22 @@ some ten replies until the person could not say what each was about; a landed te
 nine decisions as bare rows, in a recipient (evidence: *As it stood before the form*, *Rows carried
 from reply to reply*, *A landed decision shown twice and nine bare rows, in a recipient*).
 
-Agreed and landed (decisions 1 to 5; the person, 2026-12-02): what waits closes the reply under ⚖️;
-the next is told out once under the heading — what was found, each option with its cost, the
-recommendation — related ones, each answerable on its own, at most three, together; the rest stand
-above it as rows, each one plain line saying what is to be decided — not what each is about, where
-it comes from and whose it is, which decision 6 withdrew; a table left empty is not drawn. The waits are the `ask` marks of the session's branch, which the window lists;
-a wait is marked as it arises. The entry file says so since v144 (cd3201d2), retiring the carry by
-memory agreed in q-g2zdu7. A turn-end hook (f3f86f35) marks the first question link of each row and
-of the told-out decision, takes the mark off a branch's question named there no more, and changes
-nothing when a reply has no ⚖️ heading; the session takes the last answered wait's mark off with
-`unask` as it records the decision.
+Agreed and landed (decisions 1 to 5; the person, 2026-12-02; the entry file since v144, cd3201d2,
+retiring the carry by memory agreed in q-g2zdu7 how-does-a-reply-report-by-the-agents-dial): what
+waits closes the reply under ⚖️; the next is told out once under the heading — what was found, each
+option with its cost, the recommendation — related ones, each answerable on its own, at most three,
+together; the rest are rows of the `| ⚖️ Decisions |` table that opens the frame, above the decision
+told out, one plain line each saying what is to be decided — not what each is about, where it comes
+from and whose it is, which decision 6 withdrew (v149 and v150, dabc673c, 6b16b27c); a table left
+empty is not drawn. A row opens with its question's id alone (decision 7): the entry file's ⚖️
+paragraph since v154 (23dea11e), Never an id alone admitting an exception a rule names since v155,
+Q5 · a question is named by a link and its words since a61743c5.
+
+The waits are the `ask` marks of the session's branch, which the window lists; a wait is marked as
+it arises. A turn-end hook (f3f86f35) marks the first question each row names and the first the
+told-out decision names, and changes nothing when a reply has no ⚖️ heading. It only marks: no
+reply takes a mark off, a question no longer named keeping its mark; only the person's answer
+does, by the `unask` that records it, or the question's close (decision 8, a61743c5).
 
 Open: whether a landed text is shown again or only pointed to, which the entry file asks the former
 of; which rule carries `/align`'s part; whether the form holds in every kind of conversation — the
@@ -32,15 +38,7 @@ of; which rule carries `/align`'s part; whether the form holds in every kind of 
 when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
 L6.
 
-Decision 6's wording landed in the entry file as v149 and v150 (dabc673c, 6b16b27c): the rest are
-rows of the `| ⚖️ Decisions |` table that opens the frame, above the decision told out, one plain
-line each saying what is to be decided.
-
-A row names its question by its id alone (decision 7): the entry file's ⚖️ paragraph since v154
-(23dea11e), Never an id alone admitting an exception a rule names since v155, Q5 · a question is
-named by a link and its words since a61743c5. The turn-end hook only marks; a mark comes off by
-`unask` as the answer is recorded, or by the question's close (decision 8, a61743c5). Nothing
-waits on the person here.
+Nothing waits on the person here.
 
 ## Decisions
 
