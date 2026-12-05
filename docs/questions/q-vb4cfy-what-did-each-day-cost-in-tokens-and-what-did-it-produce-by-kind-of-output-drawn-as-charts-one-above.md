@@ -143,9 +143,9 @@ on the person's turn — a message of theirs in Cursor or Codex, a turn they wok
 commits, the changed lines and the reworks a turn of theirs yields in the same repositories before
 the harness reached them and after; tokens only beside it, for `static_frontend_farmer`, the one
 place both sides counted them. The comparison stands under the cards, and Cursor's turns and steps
-join each tree's card as a chart of their own, never turned into units. A rework is a line a commit
-removed or replaced that a commit had written in the thirty days before, outside a straw dog and a
-TODO line, outside question bodies and session rows, in no commit of the store's own writes.
+join each tree's card as a chart of their own, never turned into units. A rework was first counted
+as a line a commit removed or replaced that a commit had written in the thirty days before —
+overturned below: a rework is counted on a unit of output.
 
 The rework so counted is not what the person meant *(the person, 2026-12-04: «переделки это не
 меняющийся код - это вторично и не разделить - а изменившиеся архитектурные решения», then «нам
@@ -172,5 +172,13 @@ reworks a side, judged*)*: a changed decision or a defect fixed comes once in ab
 person's turns in DriftSense with the harness and without it alike; in frost_map once in ten
 without it and once in sixteen with it, the intervals meeting at their ends. Work redone before a
 commit does not show, and before the harness a commit came once in eight to fourteen turns.
+
+The comparison is of the same repositories before the harness reached them and after, not of the
+same tasks done with it and without it, which is how the product's answer A38 *The method measured
+against none* would have it measured
+([q-6ezmbo](q-6ezmbo-does-working-under-the-harness-deliver-software-better.md)).
+
+Next: whether this comparison bears on A38, or stands apart as a reading of this machine's history,
+waits on the person; then the redraw's cadence and the rework read by month after the harness.
 
 Evidence: [q-vb4cfy](evidence/q-vb4cfy.md)

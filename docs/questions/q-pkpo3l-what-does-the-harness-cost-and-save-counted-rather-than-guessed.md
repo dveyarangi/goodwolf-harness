@@ -36,7 +36,11 @@ sessions lands. Two projects at different stages compare nothing causal.
 
 **Open**: the align the ticket owns — the unit costs are counted against, which of the person's
 turns are burden, the proxies for what it saves, what leaves the machine, the hosts, the cadence and
-a ceiling. Whether sessions load the skill their act needs is counted at
+a ceiling. Part is settled at
+[q-vb4cfy](q-vb4cfy-what-did-each-day-cost-in-tokens-and-what-did-it-produce-by-kind-of-output-drawn-as-charts-one-above.md)
+what-did-each-day-cost-in-tokens: the person's turn as the unit work is compared on, with the
+harness and without it, and a rework counted on a unit of output, judged by reading a sample.
+Whether sessions load the skill their act needs is counted at
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md).
 
 Next: the ticket's align, which waits on the person to hold it.
