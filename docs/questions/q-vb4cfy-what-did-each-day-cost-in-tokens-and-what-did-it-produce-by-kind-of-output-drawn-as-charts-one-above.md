@@ -176,7 +176,7 @@ commit does not show, and before the harness a commit came once in eight to four
 The comparison is of the same repositories before the harness reached them and after, not of the
 same tasks done with it and without it, which is how the product's answer A38 *The method measured
 against none* would have it measured
-([q-6ezmbo](q-6ezmbo-does-working-under-the-harness-deliver-software-better.md)).
+([q-6ezmbo](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)).
 
 Next: whether this comparison bears on A38, or stands apart as a reading of this machine's history,
 waits on the person; then the redraw's cadence and the rework read by month after the harness.
