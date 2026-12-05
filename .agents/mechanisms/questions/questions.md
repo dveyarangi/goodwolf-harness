@@ -62,8 +62,9 @@ told out under a ⚖️ heading, the rows between left out — linked to its ent
 written; each such open question asks the person, save one in another running session's work,
 which is that session's to put and is never written. No reply takes a mark off: only the person's
 answer does, by the `unask` that records it, or the question's close — a mark lost costs a wait, a
-stale one a line, and a wait answered and left marked is brought again until the person says it
-is decided *(q-2cbkvs what-must-a-decision-put-to-the-person-carry decision 8)*.
+stale one a line: a marked wait whose answer the question already records is reported as taken and
+its mark taken off, never brought again *(q-2cbkvs what-must-a-decision-put-to-the-person-carry
+decision 8)*.
 Nothing is said back. The window lists the branch's marks, the rows the reply shows.
 Before a send to another session, Claude Code's call before a tool, wired on this mechanism's
 shelf, runs the session mechanism's refusal of a message without its wait line.
