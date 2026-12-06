@@ -19,6 +19,57 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A list of names was proposed before its consumers were known — 2026-12-06
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-06T16:30Z — fimonitor's diary session, as fimonitor's orchestrator told the keeper the same day; registered in fimonitor's own register under the same heading.
+
+**Rules in play:** the entry file's *The shape's context*: what the shape is one of, its
+relationships, the scopes it overlaps.
+
+**What happened.** Asked for the classes of a diary's marks, the agent proposed two roots and a
+dozen classes, argued from the entries alone. One class presumed the load an act puts on body and
+mind — a film as rest, where tai chi may be rest for the person — and the list was never tried on
+who reads it. The person caught both.
+
+**Why it did not fire.** The rule asks what a shape is one of and what it relates to, and never who
+consumes it; a list of names is a shape whose fault shows only at its readers. The person wants the
+principle general: wherever a closed list of names is made. This is the keeper's reading.
+
+**Proposed amendment:** a rewording, no check being able to judge a list's fit: *The shape's
+context* asks who consumes the shape and what each asks of it, and a closed list of names says which
+consumers it is made for, tried on their uses, and what its cut loses. Its text waits on the
+person's word.
+
+**Disposition:** open.
+
+## A commit took another session's uncommitted lines in a file both had written — 2026-12-06
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-06T15:06Z — a fimonitor session, as fimonitor's orchestrator told the keeper the same day; registered in fimonitor's own register as "A commit took another session's uncommitted lines in a shared file".
+
+**Rules in play:** the session mechanism's S5, installed into `/commit`: commit the current
+session's work only, with the paths named, each one this session wrote or moved; and S10, which
+tells the other session of a commit that took its lines.
+
+**What happened.** A session committed a shared document with `git commit -- <file>`. The file
+also held another running session's uncommitted paragraph, which went into the commit. `git status`
+had shown the file modified just before.
+
+**Why it did not fire.** S5 counts the work by path, and a path both sessions wrote passes whole;
+`git commit -- <file>` commits the file as it stands in the working tree, and S5's own ban on
+staging ahead of a commit, the index being shared, leaves no way to commit one session's hunks
+alone. This is the keeper's reading.
+
+**Proposed amendment** — fimonitor's: a file holding another session's uncommitted lines is
+committed with this session's hunks only, or waits for the holder; held by a hook that marks a file
+shared at a session's first edit of it while already changed, and refuses a commit of it whole.
+The session mechanism is the store's session's; sent to it 2026-12-06.
+
+**Disposition:** open.
+
 ## A path under the person's home folder reached the public repository in a commit a later one mended — 2026-12-04
 
 **Source, no case yet:**
