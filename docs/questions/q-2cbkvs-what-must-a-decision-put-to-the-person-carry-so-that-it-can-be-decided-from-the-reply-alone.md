@@ -67,7 +67,8 @@ Nothing waits on the person here.
 4. A turn-end hook keeps the mark: it marks each question named under ⚖️ and takes the mark off once
    answered, returning no reply: the person's "я согласен с хуком в общем" *(the person, 2026-12-02,
    to the Голос session)*. Not: a check at push alone, which misses a wait shown and not written;
-   nor the agent's memory, which failed four times.
+   nor the agent's memory, which failed four times. — the taking off is the answer's, by `unask` or
+   the question's close, not the hook's, decision 8, 2026-12-04
 
 5. The entry file's ⚖️ paragraph is rewritten to decisions 1 to 4, and the turn-end hook is built
    as described: it marks each question linked under ⚖️ and takes the mark off a question of the
@@ -95,6 +96,9 @@ Nothing waits on the person here.
    is decided. The id in a row keeps a wait that arises in a row from going unmarked; this keeps
    a marked wait from dropping: the person's «и вообще да, метку должен снимать ответ» *(the
    person, 2026-12-04, to the Голос session)*. Not: the mark taken off a question no longer under
-   ⚖️, decision 5's, which turns a row forgotten into a wait lost.
+   ⚖️, decision 5's, which turns a row forgotten into a wait lost. — a wait answered and left marked
+   is reported as taken and its mark taken off, never brought again, as the entry file's ⚖️
+   paragraph has it; "brought again" named the cost of a missed `unask`, not what a reply does,
+   2026-12-05
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)
