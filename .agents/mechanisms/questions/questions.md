@@ -167,6 +167,7 @@ roles, is an open question of the store.
 | the shape check | `.agents/scripts/gw/mechanisms.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — which runs the store's hook and hands it what the other mechanisms' hook lines print: the installer's, the harness mechanism's | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the refusal of a message to another session without its wait line, which Claude Code's shelf here wires before a send | `.agents/scripts/gw/before_send.py` | `session` |
 | the interpreter record the wrapper reads, made by the link step | `.agents/scripts/gw/harness.py` | `harness` |
 | the rows' script, for each session's row | `.agents/scripts/gw/sessions.py` | `session` |
 | <straw-dog question="q-2zouxq">the ticket maintainer, for the live tickets the counters count and the path reads</straw-dog> | `.agents/scripts/gw/tickets.py` | `ticket` |
@@ -191,8 +192,8 @@ roles, is an open question of the store.
   heading in them, the line last and naming its own file — and every file of evidence to its entry,
   and reads no evidence's text.
 - **The window** — *what exists* — read by the agent at a start, after a compaction and before every
-  message where what it shows moved, from the host's hook or the rule. After a compaction on Claude
-  Code it opens with the reminder to rewrite the `Where it stands` of the open question the session
+  message where what it shows moved, from the host's hook or the rule. After a compaction, where the
+  host's start hook is told so — Claude Code's and Codex's shelves both match it — it opens with the reminder to rewrite the `Where it stands` of the open question the session
   stands on, the summary still holding what moved; an `at` off an open question prints the same
   reminder for the one it leaves.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names

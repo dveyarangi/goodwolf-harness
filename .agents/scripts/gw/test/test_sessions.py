@@ -403,7 +403,7 @@ class TheHook(Hooked):
         self.assertEqual("", questions._compacted(self.root, "q-0008"), "a closed question is not rewritten")
         self.assertEqual("", questions._compacted(self.root, None), "a session on no question")
         self.assertIn(
-            "after a compaction, on q-0007: if the work on it moved, rewrite its `Where it stands`",
+            "after a compaction, on q-0007 Who moves a subtree?: if the work on it moved, rewrite its `Where it stands`",
             self.context(placed),
         )
 

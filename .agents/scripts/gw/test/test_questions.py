@@ -1598,7 +1598,7 @@ class TheCalls(Declared):
         stopped, and the call that moves it says so."""
         said = self.called("at", "q-0010")
 
-        self.assertIn("leaving q-0004: if the work on it stopped, rewrite its `Where it stands`", said)
+        self.assertIn("leaving q-0004 Which parts are optional?: if the work on it moved, rewrite its `Where it stands`", said)
 
     def test_open_draws_an_id_names_the_file_by_it_and_the_words_prints_it_and_leaves_the_session_where_it_stands(self) -> None:
         said = self.called("open", "Is the owner optional?", "--under", "q-0004")

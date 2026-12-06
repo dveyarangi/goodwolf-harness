@@ -99,7 +99,8 @@ _FORMER_ROW = re.compile(r"^\| *(q-\d{4,}(?:\.\d{4})*) *\| *(q-[a-z2-7]{6}) *\|"
 # RFC 4648's base32 alphabet, lowercase, which an id draws from.
 ID_ALPHABET = "abcdefghijklmnopqrstuvwxyz234567"
 # `asks`: an open question waits on the person's decision and every wake shows it until it is answered or closes
-# (q-re6h4k, the user, 2026-10-25).
+# (q-re6h4k how-does-what-a-pass-leaves-for-the-person-wait-in-the-wake-until-it-is-settled, the
+# user, 2026-10-25).
 PARTS = ("record of", "part of", "depends on", "state", "owner", "answer", "realizes", "rung", "lean", "asks", "opened", "struck")
 _ASKS = re.compile(r"^the person, (\d{4}-\d{2}-\d{2})$")
 # A trace link names each answer by its reference and its name, as a ticket is named by id and
@@ -120,7 +121,7 @@ DECISIONS = "## Decisions"
 # (the user, 2026-10-15).
 WHERE_IT_STANDS = "## Where it stands"
 # The folder beside the entries that holds each one's dated evidence, a file per question, and the
-# line that names it last in the entry's body (q-rslc3e, decision 1); an entry holds its two parts
+# line that names it last in the entry's body (q-rslc3e how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows, decision 1); an entry holds its two parts
 # in this order and nothing else besides (decisions 2 and 4).
 EVIDENCE = f"{STORE}/evidence"
 FORM = (WHERE_IT_STANDS, DECISIONS)
@@ -1066,7 +1067,7 @@ def _unstated(entries: list[Entry], index: dict[str, Entry]) -> list[Finding]:
     """Each live open question at the top of the work its owner answers that has no `Where it
     stands` — the one its ticket's `Answers` names, read from the store's parts alone: a child its
     owner also owns is held by the parent's picture. A finding, since the questions written before
-    the rule get theirs at their next touch (q-hzwok3, decision 2)."""
+    the rule get theirs at their next touch (q-hzwok3 what-does-spec-own, decision 2)."""
     notes = []
     for read in entries:
         owner = _owner(read)
@@ -1083,7 +1084,7 @@ def _unstated(entries: list[Entry], index: dict[str, Entry]) -> list[Finding]:
 
 
 def _form_problems(root: Path, entries: list[Entry]) -> list[Diagnostic]:
-    """Each entry whose body leaves the form (q-rslc3e): nothing before its first section but blank
+    """Each entry whose body leaves the form (q-rslc3e how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows): nothing before its first section but blank
     lines; no section but `Where it stands` and `Decisions`, each once and in that order, and no
     dated heading within them, which is evidence; last, where it has evidence, one line naming its
     own file, which exists; and no file of evidence its entry does not name, or with no entry. A
@@ -1176,7 +1177,7 @@ def _body_form(root: Path, read: Entry, beside: set[str]) -> list[Diagnostic]:
 def _unrunged(entries: list[Entry]) -> list[Finding]:
     """Each live open question without a `rung` part, in a store that uses the part: one whose
     method declares a ladder has given some question a rung, and then every open one carries its
-    own (q-huss2x, decision 2). A store with no rung anywhere has no ladder, and is asked
+    own (q-huss2x how-is-the-path-ahead-found-and-shown, decision 2). A store with no rung anywhere has no ladder, and is asked
     nothing. A finding, not a diagnostic: another session's question gains its rung at that
     session's next touch."""
     live = [read for read in entries if not read.archived]
@@ -1502,7 +1503,8 @@ BRANCH_ASKING = "asking the person on this branch, each a wait the reply's decis
 def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -> list[Entry]:
     """Every question of the session's branch — its position and all under it — that asks the
     person and is in no other running session's work, by its date then in the tree's order: the
-    rows the reply's decisions show (q-2cbkvs decision 3; S9)."""
+    rows the reply's decisions show (q-2cbkvs what-must-a-decision-put-to-the-person-carry decision
+    3; S9, a unit another session holds is not worked without the person's word)."""
     asking = [
         read
         for read in store.index.values()
@@ -2500,17 +2502,20 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
 def _compacted(root: Path, current: str | None) -> str:
     """The line that opens the window after a compaction, on an open question the session stands
     on: the reminder to rewrite its `Where it stands` where the work on it moved, which the summary
-    still holds (q-rslc3e decision 7, the user, 2026-12-04, a compaction in place of a clearing)."""
+    still holds (q-rslc3e how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows decision 7, the user, 2026-12-04, a compaction in place of a clearing)."""
     standing = read_store(root).index.get(current or "")
     if standing is None or not standing.open:
         return ""
-    return f"after a compaction, on {current}: if the work on it moved, rewrite its `{WHERE_IT_STANDS[3:]}` now\n\n"
+    return (
+        f"after a compaction, on {current} {standing.question}: if the work on it moved, "
+        f"rewrite its `{WHERE_IT_STANDS[3:]}` now\n\n"
+    )
 
 
 def _landed(root: Path, current: str | None, left: str | None) -> str:
     """Where an `at` placed the session: the question, and the one it left when it moved (the user,
     2026-10-03, amending decision 25, the attach moment's outputs); leaving an open question, the reminder to rewrite its
-    `Where it stands` where the work on it stopped (q-rslc3e decision 7, the user, 2026-12-04)."""
+    `Where it stands` where the work on it moved (q-rslc3e how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows decision 7, the user, 2026-12-04)."""
     index = read_store(root).index
 
     def titled(identity: str) -> str:
@@ -2522,7 +2527,7 @@ def _landed(root: Path, current: str | None, left: str | None) -> str:
     landed = f"at {titled(current or '')} (from {titled(left)})"
     gone = index.get(left)
     if gone is not None and gone.open:
-        landed += f"\nleaving {left}: if the work on it stopped, rewrite its `{WHERE_IT_STANDS[3:]}` before going on"
+        landed += f"\nleaving {titled(left)}: if the work on it moved, rewrite its `{WHERE_IT_STANDS[3:]}` before going on"
     return landed
 
 
