@@ -6,7 +6,7 @@
 - **owner** [01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md)
 - **realizes** A26 "Each skill owns only its own"
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-10-25: q-l36vii closed — debugging owns what shows the machinery, a pair of rules swapped by the debug setting; the rest of the reply form is the voice's, bound to q-53jkvy
+- **lean** 2026-12-06: q-53jkvy decision 12 - debugging owns what shows the machinery; every other part of a reply goes with the mechanism whose occasion it shows, the voice no mechanism of its own
 - **opened** 2026-10-03T11:36:22Z
 - **struck** 4, last 2026-12-03T23:59Z
 
@@ -21,9 +21,10 @@ installed, and a rule appears once.
 Agreed:
 - Every skill has a mechanism, with the mechanism's doc at the least; none is left unowned
   *(the user, 2026-11-16, decision 1)*.
-- What shows the machinery is the debugging mechanism's, a pair of rules swapped by the `debug`
-  setting; the rest of a reply's form is the voice's
-  *(the user, 2026-10-25, [q-l36vii](q-l36vii-which-mechanism-owns-how-a-reply-is-laid-out-for-its-reader-debugging-or-interaction-and-what-does-it.md))*.
+- What shows the machinery is the debugging mechanism's; every other part of a reply goes with the
+  mechanism whose occasion it shows, the voice having no mechanism of its own
+  *(the person, 2026-12-04, [q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md) decision 12, the
+  distribution of q-nlec4j decisions 5 and 7 standing; q-l36vii decision 4 overturned)*.
 - A spec is no separate document *(the user, 2026-10-15,
   [q-hzwok3](q-hzwok3-what-does-spec-own.md))*; folding the five left is
   [q-6mkomo](q-6mkomo-how-are-the-five-specs-folded-into-the-questions-they-argued-and-their-files-retired.md).
