@@ -43,8 +43,11 @@
   hook.
 - **Window** — observed 2026-10-02: a whole window, then the one-line unchanged notice, each
   reached the agent's context.
-- **Compaction** — unobserved; the host's row in `HOSTS` wires no compaction event, so nothing
-  makes the window after one whole.
+- **Compaction** — observed 2026-11-25 to 2026-12-04, session `9481427b`, seven times: the host
+  runs the start hook with source `compact`, and the store answers it with the whole window; the
+  host's row in `HOSTS` wires no compaction event of its own, none being needed. The reminder that
+  opens that window since 2026-12-04, to rewrite the `Where it stands` of the open question the
+  session stands on, is not yet seen live.
 - **Helper** — observed 2026-10-10, session `58bf3b88`: a helper agent ran some five minutes; the
   sessions file gained no row, and the session's next message carried a true unchanged notice.
   The helper's own hook input was not seen; no helper event is wired. Observed 2026-10-25: a
