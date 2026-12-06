@@ -66,7 +66,9 @@ xuanxue-cabinet its first case and live-spec a second check. Nothing here waits 
      wake ([questions.md](../../.agents/mechanisms/questions/questions.md), its moments);
    - *the development method*, a default a project may refuse: the delivery ring (234–237, 244–247),
      development's ladder (281–293), and the homes of load-bearing decisions (200–219);
-   - *open*: a reply's form (40–88), voice proposed; autonomy, the dial and the human checkpoints
+   - *open*: a reply's form (40–88), voice proposed — settled by decision 5, the voice moot since
+     [q-53jkvy is-the-voice-a-reply-speaks-in-its-own-mechanism](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md)
+     decision 12, 2026-12-04; autonomy, the dial and the human checkpoints
      (239, 242, 258–279), [q-x4flb3](q-x4flb3-is-autonomy-the-dial-the-ladders-read-by-it-the-human-checkpoints-a-mechanism-of-its-own-carrying-the.md).
    The ticket mechanism stays a mechanism of its own, beside the development method.
 3. **The principles are a mechanism's, the meta-principles'** *(the user, 2026-10-25)*: the
