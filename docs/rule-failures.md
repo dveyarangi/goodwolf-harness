@@ -42,7 +42,7 @@ context* asks who consumes the shape and what each asks of it, and a closed list
 consumers it is made for, tried on their uses, and what its cut loses. Its text waits on the
 person's word.
 
-**Disposition:** open.
+**Disposition:** closed 2026-12-08, the amendment landed as v157 on the person's word, «да, вписывай все три», after a first draft was refused for speaking of core's trees: the list is tried on every consumer's use of it, and this tree's own reach went to local rule L15.
 
 ## A commit took another session's uncommitted lines in a file both had written — 2026-12-06
 

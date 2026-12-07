@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v156, 2026-12-04.
+Entry contract: v157, 2026-12-08.
 
 ## General rules
 
@@ -11,7 +11,10 @@ to have a context and a structure, not yet exhausted by any one realization. Bei
 nothing about being load-bearing — an implementation method is a shape too. → [glossary](.agents/glossary.md).
 
 - **Generalize or ask.** Where there is a load-bearing reason to think the work will need a shape generalized, generalize if the effort and the output are small; otherwise ask the person. Preserve a seam either way.
-- **The shape's context.** Explore shape context - what is the shape one of? what are its relationships? does its scope overlap any other shape? Look in this tree and in every tree core reaches.
+- **The shape's context.** Explore shape context - what is the shape one of? what are its
+  relationships? who consumes it, and what does each consumer ask of it? does its scope overlap
+  any other shape? A closed list of names — classes, kinds, statuses, an enum — is tried on every
+  consumer's use of it, and says what its cut loses.
 - **The shape's structure.** Explore shape structure - how this shape is/can be built? does expanding its structure change the contract or even what the shape is?
 
 <straw-dog question="q-7rmmpw">
@@ -275,8 +278,8 @@ Do not reopen an accepted decision without new evidence.
 Autonomy is a dial on a ladder. A method whose decisions differ in how far their consequences
 reach has a ladder, its rungs ordered by that reach and declared by the method's mechanism; a
 method without one states which of its decisions are the agent's and which the person's. A
-decision's rung is read from what it decides, never from the record that holds it; a case between
-two rungs takes the higher.
+decision's rung is read from what it decides, never from the record that holds it, who asks for
+it or whose work it falls in; a case between two rungs takes the higher.
 
 - 🤖 Below the dial the agent settles and acts on its own.
 - ✋ At the dial it settles, and shows the person before acting.
@@ -384,6 +387,8 @@ zone holds it; a session that needs a change in another's asks that session, nev
 What the person gives one session to do in another's zone it does not do: it may send it to that
 session, the person's words quoted, waiting on nothing, and it tells the person that the work goes
 on there. A mechanism no role here names is written by whoever works in it.
+
+**L15** A shape's context is looked for in this tree and in every tree core reaches.
 </installed>
 
 ## Straw dogs

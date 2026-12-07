@@ -219,3 +219,12 @@ A pass with no person runs `uv run --offline --no-project python .agents/scripts
 --check --all`. A finding in nobody's work is scrubbed where it stands, by a same-length
 placeholder; in another session's work it is told to that session, and counts as swept.
 </rule>
+
+## L15 — a shape's context reaches every tree core reaches
+
+- **target** `AGENTS.md`
+- **authority** the person, 2026-12-08: «да, вписывай все три» — the general rule on a shape's context speaks to every tree; what core sees is this tree's
+
+<rule>
+A shape's context is looked for in this tree and in every tree core reaches.
+</rule>

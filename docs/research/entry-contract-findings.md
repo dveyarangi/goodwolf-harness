@@ -15,6 +15,23 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v157 — 2026-12-08
+
+**The shape's context asks who consumes a shape** — *The shape's context* asks who consumes it and
+what each consumer asks of it, and a closed list of names is tried on every consumer's use of it and
+says what its cut loses. Its last sentence, "Look in this tree and in every tree core reaches", left
+the general rule for local rule L15 of this tree: the person, refusing the first draft, «это правило
+должно быть у клиента, а для него нерелевантно что там у нас ядро видит. правило должно быть про
+всех». The register's "A list of names was proposed before its consumers were known — 2026-12-06",
+from fimonitor.
+
+**A decision's rung is not read from who asks for it** — *Autonomy*: a rung is read from what is
+decided, never from the record that holds it, who asks for it or whose work it falls in. In
+fimonitor a session took a peer's "shape it" as the work's rung and settled a load-bearing shape
+itself, and handed a choice the person would see on screen to the zone that draws it; fimonitor's
+register, "A peer's request lowered a question's rung — 2026-12-08". The person: «да, вписывай все
+три».
+
 ## v156 — 2026-12-04
 
 **A question's Where it stands is rewritten where the work on it moved** — Q7, installed from the
