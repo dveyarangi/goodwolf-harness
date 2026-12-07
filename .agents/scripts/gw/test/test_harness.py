@@ -1054,6 +1054,16 @@ class ARefusal(TwoTrees):
 
 
 class AnInstall(TwoTrees):
+    @proves_a_process
+    def test_the_clone_s_installer_hands_the_install_to_the_incoming_ref_s(self) -> None:
+        # A clone left lying beside a project is older than the ref it ships, and would refuse the
+        # ref by its own time's rules; the incoming ref's own installer runs the install.
+        status, report = self.run_harness("--install")
+
+        self.assertEqual([], report["refusals"])
+        self.assertEqual(0, status, report["gates"])
+        self.assertTrue(any(self.short_head() in note and "own installer" in note for note in report["notes"]), report["notes"])
+
     def test_a_core_file_committed_with_carriage_returns_ships_lf(self) -> None:
         held = self.read(KEEPER).replace(chr(10), chr(13) + chr(10))
         (self.source / KEEPER).write_bytes(held.encode("utf-8"))

@@ -178,11 +178,12 @@ def main(argv: list[str]) -> int:
             if repository is None:
                 repository = report.repository = home()
             with Source(repository) as source:
-                if mode == "--update" and HANDED_OFF not in os.environ:
-                    return _handed_off(source, source.resolve(ref or "HEAD"), target, overwrite)
-                if mode == "--update":
+                handing = mode in ("--install", "--update")
+                if handing and HANDED_OFF not in os.environ:
+                    return _handed_off(source, source.resolve(ref or "HEAD"), target, mode, overwrite, replace_clone)
+                if handing:
                     report.notes.append(
-                        f"the update ran {source.resolve(ref or 'HEAD').announced}'s own installer, "
+                        f"the {mode[2:]} ran {source.resolve(ref or 'HEAD').announced}'s own installer, "
                         f"handed the run by {os.environ[HANDED_OFF]}"
                     )
                 run(Path(target), mode, overwrite, source, ref, report, replace_clone)
@@ -194,11 +195,11 @@ def main(argv: list[str]) -> int:
     return 0 if report.arrived else 1
 
 
-def _handed_off(source: Source, wanted: Ref, target: str, overwrite: bool) -> int:
-    """An update run by the incoming ref's own installer, from that ref's core unpacked beside the
-    clone: the tree's installer is as old as its last install and cannot know what a later ref
-    brings, while the incoming one reads what an earlier one left. Pinned to the resolved commit,
-    so both read one ref; its report is the run's."""
+def _handed_off(source: Source, wanted: Ref, target: str, mode: str, overwrite: bool, replace_clone: bool) -> int:
+    """An install or an update run by the incoming ref's own installer, from that ref's core
+    unpacked beside the clone: the running installer is as old as the clone or the tree it came
+    from and cannot know what a later ref brings, while the incoming one reads what an earlier one
+    left. Pinned to the resolved commit, so both read one ref; its report is the run's."""
     with tempfile.TemporaryDirectory(prefix="harness-incoming-") as scratch:
         incoming = Path(scratch)
         for path, data in source.files(wanted).items():
@@ -206,12 +207,13 @@ def _handed_off(source: Source, wanted: Ref, target: str, overwrite: bool) -> in
             (incoming / path).write_bytes(data)
         script = incoming / SCRIPTS / "harness.py"
         if not script.is_file():
-            raise Refused(f"update: {wanted.announced} holds no {SCRIPTS}harness.py to run the update")
-        arguments = [target, "--update", "--from", source.repository, "--at", wanted.commit]
+            raise Refused(f"{mode[2:]}: {wanted.announced} holds no {SCRIPTS}harness.py to run the {mode[2:]}")
+        arguments = [target, mode, "--from", source.repository, "--at", wanted.commit]
+        flags = [*(["--overwrite"] if overwrite else []), *(["--replace-clone"] if replace_clone else [])]
         handed = subprocess.run(
-            [sys.executable, str(script), *arguments, *(["--overwrite"] if overwrite else [])],
+            [sys.executable, str(script), *arguments, *flags],
             capture_output=True, encoding="utf-8", errors="replace",
-            env={**os.environ, HANDED_OFF: "the tree's installer"},
+            env={**os.environ, HANDED_OFF: "the tree's installer" if mode == "--update" else "the clone's installer"},
         )
     print(handed.stdout, end="")
     print(handed.stderr, end="", file=sys.stderr)
