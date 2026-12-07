@@ -171,6 +171,11 @@ if python=$(interpreter); then
 }$moved"
         fi
     fi
+    # The local time with its offset, last, at every event: the model has no clock between its
+    # commands, and neither a person's message nor another session's carries one.
+    zone=$(date +%z)
+    notice="${notice:+$notice
+}local time: $(date '+%Y-%m-%d %H:%M:%S') ${zone%??}:${zone#???}"
     GW_NOTICE="$notice" "$python" .agents/scripts/gw/questions.py --hook "$host" < "$payload"
     status=$?
     rm -f "$payload"

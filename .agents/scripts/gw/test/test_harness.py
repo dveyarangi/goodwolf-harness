@@ -2222,9 +2222,12 @@ class TheHookWiring(TwoTrees):
 HOOK_COMMAND = 'git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook'
 # Stands in for the store's script: says what it was asked and what it was handed.
 ECHOING_QUESTIONS = "import sys\nprint('asked', ' '.join(sys.argv[1:]), 'handed', sys.stdin.read())\n"
-NOTICING_QUESTIONS = "import os, sys\nprint('noticed', repr(os.environ.get('GW_NOTICE', '')), 'handed', sys.stdin.read())\n"
+# The wrapper's time line, always last, is left out; a test of its own reads it.
+UNTIMED = "re.sub(r'\\n?local time: [^\\n]*$', '', os.environ.get('GW_NOTICE', ''))"
+NOTICING_QUESTIONS = f"import os, re, sys\nprint('noticed', repr({UNTIMED}), 'handed', sys.stdin.read())\n"
 # The same, in ASCII: what crosses the wrapper's environment is compared letter for letter.
-ASCII_NOTICING_QUESTIONS = "import os, sys\nprint('noticed', ascii(os.environ.get('GW_NOTICE', '')), 'handed', sys.stdin.read())\n"
+ASCII_NOTICING_QUESTIONS = f"import os, re, sys\nprint('noticed', ascii({UNTIMED}), 'handed', sys.stdin.read())\n"
+TIMED_QUESTIONS = "import os\nprint(os.environ.get('GW_NOTICE', ''))\n"
 # Stands in for the harness mechanism's hook line: says, in letters outside ASCII, what it was
 # asked and what it was handed.
 SAYING_ENTRY_NOTICE = (
@@ -2277,6 +2280,19 @@ class TheWrapper(RepositoryCase):
         self.assertEqual(0, started.returncode, started.stderr)
         self.assertEqual("noticed 'out of step' handed {\"hook_event_name\": \"SessionStart\"}", started.stdout.strip())
         self.assertEqual("noticed '' handed {\"hook_event_name\": \"UserPromptSubmit\"}", messaged.stdout.strip())
+
+    def test_every_start_and_message_is_handed_the_local_time_with_its_offset_last(self) -> None:
+        self.record(sys.executable)
+        self.write(".agents/scripts/gw/questions.py", TIMED_QUESTIONS)
+        self.write(".agents/scripts/gw/inject_rules.py", LINE_SAYING_INJECTOR)
+
+        started = self.run_hook("claude-code", '{"hook_event_name": "SessionStart"}')
+        messaged = self.run_hook("codex", '{"hook_event_name": "UserPromptSubmit"}')
+
+        timed = r"local time: \d{4}-\d\d-\d\d \d\d:\d\d:\d\d [+-]\d\d:\d\d"
+        self.assertEqual(0, started.returncode, started.stderr)
+        self.assertRegex(started.stdout.strip(), rf"\Aout of step\n{timed}\Z")
+        self.assertRegex(messaged.stdout.strip(), rf"\A{timed}\Z")
 
     def test_a_tree_with_no_installer_starts_with_no_line_and_fails_nothing(self) -> None:
         self.record(sys.executable)

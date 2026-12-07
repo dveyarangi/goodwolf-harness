@@ -284,7 +284,10 @@ class TheStartsLine(Calls):
 
 
 HOOK_COMMAND = 'git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook'
-NOTICING_STORE = "import os, sys\nprint('noticed', ascii(os.environ.get('GW_NOTICE', '')))\n"
+# The wrapper's time line, always last, is left out.
+NOTICING_STORE = (
+    "import os, re, sys\nprint('noticed', ascii(re.sub(r'\\n?local time: [^\\n]*$', '', os.environ.get('GW_NOTICE', ''))))\n"
+)
 
 
 class ThroughTheWrapper(RepositoryCase):
