@@ -54,6 +54,14 @@ MECHANISMS = ".agents/mechanisms"
 # the core directory cannot delete it. Its slug is the block tag the leak check already skips.
 LOCAL = "local"
 LOCAL_FILE = "local.rules.md"
+# The local file an install writes where none stands: the project's, holding no rule until the
+# person's answers fill it; read as nothing to install (the user, 2026-12-06, at q-dvsn25).
+LOCAL_SEED = (
+    "# local — this project's rules, installed into core\n\n"
+    "Machine input for the installer, read by nobody at session time: what this project answers and\n"
+    "overrides, in the grammar a mechanism's rules file uses. It holds no rule until the first install\n"
+    "closes with the person's answers; until then the installer installs nothing from it.\n"
+)
 MODES = ("--install", "--retract", "--check", "--set", "--settings")
 _USAGE = (
     "usage: inject_rules.py <slug> --install [--overwrite] | --install [--overwrite] | <slug> --retract"
@@ -501,12 +509,30 @@ def _sources_read(root: Path) -> dict[str, RulesFile | None]:
             files[slug] = read_rules_file(root, slug)
         except Refused:
             files[slug] = None
-    if (root / LOCAL_FILE).is_file():
+    if (root / LOCAL_FILE).is_file() and not local_unwritten(root):
         try:
             files[LOCAL] = read_rules_file(root, LOCAL)
         except Refused:
             files[LOCAL] = None
     return files
+
+
+def local_unwritten(root: Path) -> bool:
+    """The local file as an install seeds it, or any that holds no rule section yet: the
+    project's answers not yet given, which installs nothing and refuses nothing."""
+    text = _read(root / LOCAL_FILE)
+    return not _section_starts(list(zip(text.splitlines(keepends=True), without_code(text).splitlines(keepends=True))))
+
+
+def seed_local(root: Path) -> list[str]:
+    """The empty local file, written where none stands, on an install or an update alike; what was
+    written. One already there is the project's and is left as it stands."""
+    path = root / LOCAL_FILE
+    if path.exists():
+        return []
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        handle.write(LOCAL_SEED)
+    return [LOCAL_FILE]
 
 
 def conditions_resolve(rules: RulesFile, settings: Settings) -> None:
@@ -1032,7 +1058,7 @@ def check(root: Path) -> dict:
         except Refused as refusal:
             files[slug] = None
             diagnostics.append(f"{slug}: {refusal}")
-    if (root / LOCAL_FILE).is_file():
+    if (root / LOCAL_FILE).is_file() and not local_unwritten(root):
         try:
             files[LOCAL] = read_rules_file(root, LOCAL)
         except Refused as refusal:
@@ -1147,5 +1173,10 @@ def _write(path: Path, text: str) -> None:
 
 
 if __name__ == "__main__":
+    # A Windows console or pipe defaults to a code page that holds few characters: a title or a
+    # document in another script, printed as-is, would end the run with nothing shown.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     # The tree this script sits in; anything that imports it names its tree itself.
     sys.exit(main(sys.argv[1:], Path(__file__).resolve().parents[3]))

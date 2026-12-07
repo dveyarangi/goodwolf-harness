@@ -312,6 +312,7 @@ def run(
     _drop_the_former_list(target, report)
     _seed_store(target, report)
     _seed_product_document(target, report)
+    report.written += inject_rules.seed_local(target)
     _write_wiring(target, wiring, report)
     _make_links(target, plan, report)
     _exclude_links(target, plan, report)

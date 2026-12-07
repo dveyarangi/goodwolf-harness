@@ -133,7 +133,7 @@ Ask the person what the install needs, as *What the person hears* has it. A file
 holding secrets is a line of `local.secrets.txt`;
 <straw-dog question="q-v6bnoz">never open one to see</straw-dog>.
 
-With the answers, write `local.rules.md` beside the entry file, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
+With the answers, fill the `local.rules.md` the install left empty beside the entry file, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
 project's facts, its dials, its way of working with git, and its verification set — every command
 required of landed work, read off the project's own toolchain, a project without one saying so —
 and beside them the harness's own checks, the ones its `pre-push` runs: `questions.py`,

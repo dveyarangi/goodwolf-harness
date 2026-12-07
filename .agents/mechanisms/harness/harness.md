@@ -22,12 +22,14 @@ transformed before a byte is written: the origin's local blocks removed, every s
 and every `TODO`'s question binding sheared with the content kept, the announce line stamped, and
 the whole held to the leak rule the origin's check applies.
 
-**Two things outside the manifest are written, each only when absent**, both read by a fresh
+**Three things outside the manifest are written, each only when absent**, all read by a fresh
 tree's first session before anything has been written into it: a store's roots, into a store
 holding no entry, which the questions mechanism's script writes from its shelf, the install only
-calling it; and the product document, which the product mechanism's script writes from its shelf
-the same way. A tree that already has either keeps it untouched, overwrite included: from its
-first line each is the instance's. A product
+calling it; the product document, which the product mechanism's script writes from its shelf
+the same way; and the local file, holding no rule until the person's answers fill it, which the
+injector writes and reads as nothing to install, so a first install arrives with every gate passed
+*(the user, 2026-12-06)*. A tree that already has any keeps it untouched, overwrite included: from
+its first line each is the instance's. A product
 document there in another form is named in the report, since its check fails *(the user,
 2026-10-14)*. **A third is
 merged rather than written**: each host's shared, committed hook file, never a local settings
@@ -199,6 +201,7 @@ its own.
 | verifying that a host reads the loader link | — | <straw-dog question="q-7k6as2">not yet</straw-dog> |
 | opening a fresh tree's store with its roots, by the store's seed | `.agents/scripts/gw/harness.py` | |
 | writing a tree's empty product document, by the product seed | `.agents/scripts/gw/harness.py` | |
+| writing a tree's empty local file, by the injector's seed | `.agents/scripts/gw/harness.py` | |
 | merging core's hook wiring into each host's file | `.agents/scripts/gw/harness.py` | |
 | wiring a host's call before a tool, and its own rule for every listed file, where the tree lists files closed to agents | `.agents/scripts/gw/harness.py` | |
 | answering a host's call before a tool: refusing one that names a listed file, with the reason | `.agents/scripts/gw/before_tool.py` | |

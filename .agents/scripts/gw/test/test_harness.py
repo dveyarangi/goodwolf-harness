@@ -830,10 +830,22 @@ class ARefusal(TwoTrees):
 
         self.assert_refused(("--install",), "target:", "dubious ownership", "safe.directory")
 
-    def test_a_malformed_local_file_is_refused_before_the_copy(self) -> None:
-        (self.target / "local.rules.md").write_text("# local\n\nNo rule sections here.\n", encoding="utf-8")
+    def test_a_local_file_with_no_rule_yet_installs_nothing_and_is_left(self) -> None:
+        held = "# local\n\nNo rule sections here.\n"
+        (self.target / "local.rules.md").write_bytes(held.encode("utf-8"))
 
-        self.assert_refused(("--install",), "inject: local:", "no rule sections", "nothing was written")
+        status, report = self.run_harness("--install")
+
+        self.assertEqual([], report["refusals"], report)
+        self.assertEqual(held.encode("utf-8"), (self.target / "local.rules.md").read_bytes())
+        self.assertNotIn("local", [source["slug"] for source in report["injected"]])
+
+    def test_an_install_seeds_the_empty_local_file(self) -> None:
+        status, report = self.run_harness("--install")
+
+        self.assertEqual([], report["refusals"], report)
+        self.assertIn("local.rules.md", report["written"])
+        self.assertEqual(inject_rules.LOCAL_SEED, self.target_text("local.rules.md"))
 
     def test_an_override_naming_no_rule_is_refused_before_the_copy(self) -> None:
         (self.target / "local.rules.md").write_text(LOCAL_OVERRIDING_NO_RULE, encoding="utf-8")
@@ -874,8 +886,10 @@ class ARefusal(TwoTrees):
         self.assertEqual([], report["refusals"])
         self.assertTrue(report["arrived"], report["gates"])
         self.assertTrue(any("replace-clone" in note for note in report["notes"]), report["notes"])
-        for origins_own in (TICKET, "local.rules.md", "README.md"):
+        for origins_own in (TICKET, "README.md"):
             self.assertFalse((folder / origins_own).exists(), origins_own)
+        # The origin's own local file left with the clone; the one standing is the install's seed.
+        self.assertEqual(inject_rules.LOCAL_SEED, (folder / "local.rules.md").read_text(encoding="utf-8"))
         self.assertTrue((folder / KEEPER).is_file())
         self.assertIn(f"Entry contract: {self.source.name}@{self.short_head()}, ", (folder / "AGENTS.md").read_text(encoding="utf-8"))
         log = subprocess.run(["git", "-C", str(folder), "rev-list", "--count", "--all"], capture_output=True, text=True)
@@ -1145,7 +1159,7 @@ class AnInstall(TwoTrees):
         self.assertTrue((self.target / ".agents/scripts/gw/harness.py").is_file())
         self.assertFalse((self.target / "README.md").exists())
         self.assertEqual(FRONT_PAGE, self.target_text(INSTALLED_FRONT_PAGE))
-        self.assertFalse((self.target / "local.rules.md").exists())
+        self.assertEqual(inject_rules.LOCAL_SEED, self.target_text("local.rules.md"))
         self.assertFalse((self.target / TICKET).exists())
         entry = self.target_text("AGENTS.md")
         self.assertIn(f"Entry contract: {self.source.name}@{self.short_head()}, ", entry)
@@ -2781,9 +2795,15 @@ class TheOriginsCoreInAnEmptyTree(TwoTrees):
             (self.source / name).write_bytes(held)
         self.commit("the origin's core")
 
-    def test_it_arrives_once_the_local_file_stands_with_every_gate_passed(self) -> None:
-        # TODO q-dvsn25: the install alone does not arrive — two mechanisms rely on the local
-        # file, which the first install's last step writes — so the gates are read after it.
+    def test_the_first_install_arrives_with_every_gate_passed(self) -> None:
+        # The local file is seeded empty, so the two mechanisms relying on it find it standing.
+        status, report = self.run_harness("--install")
+
+        self.assertEqual({}, {name: gate for name, gate in report["gates"].items() if not gate["passed"]})
+        self.assertTrue(report["arrived"], report)
+        self.assertEqual(0, status)
+
+    def test_it_arrives_once_the_local_file_is_written_with_every_gate_passed(self) -> None:
         self.run_harness("--install")
         self.write_the_local_file()
 

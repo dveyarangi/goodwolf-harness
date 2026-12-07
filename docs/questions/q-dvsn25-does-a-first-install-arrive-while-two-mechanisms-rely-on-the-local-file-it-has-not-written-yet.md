@@ -1,10 +1,10 @@
 # q-dvsn25 Does a first install arrive, while two mechanisms rely on the local file it has not written yet?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-veooj7
-- **state** open
+- **state** closed:decided
+- **answer** [harness.md](../../.agents/mechanisms/harness/harness.md) — the person, 2026-12-06
 - **rung** development: a feature, self-improvement: a rule
-- **asks** the person, 2026-12-02
 - **opened** 2026-11-29T10:41:51Z
 - **struck** 0, last 2026-11-29T10:41Z
 
@@ -19,14 +19,14 @@ bound here (evidence: *As it stood before the form — 2026-11-30*). Seen in a r
 2026-12-07: a fresh project's first install reported `arrived: false` on these two rows, read by its
 session as a failure though the local file is the install's last step.
 
-Agreed: nothing.
+Decided *(the person, 2026-12-06, «б», of three ways put to them: the check asks no path of a row
+the project owns; the install writes an empty local file, as it writes the store's roots and the
+product document; the two rows name what a recipient always holds)*: the install writes the local
+file empty where none stands, and the injector reads a local file holding no rule section as
+nothing to install, in its run and its check alike. Landed in the harness mechanism's doc, its
+skill's first close, `inject_rules.py`'s seed and `harness.py`; a first install of the origin's core
+into an empty tree arrives with every gate passed, which `TheOriginsCoreInAnEmptyTree` holds.
 
-Proposed, three ways, none chosen: the check asks no path of a row the project owns; the install
-writes an empty local file, as it writes the store's roots and the product document; the two rows
-name what a recipient always holds. The first two change what core promises a recipient.
-
-Open: which way.
-
-Next: a way chosen and shown to the person before it is built; none has been put to them yet.
+Next: nothing; the question closes against the harness mechanism's doc.
 
 Evidence: [q-dvsn25](evidence/q-dvsn25.md)
