@@ -1085,9 +1085,28 @@ def _holds(target: Path, path: str, shipped: dict[str, str]) -> bool:
 
 
 def _write(target: Path, shipment: Shipment, previous: Shipment | None, report: Report) -> None:
-    """Every manifest file, then what left the manifest since the previous ref. A failure partway
-    is reported in the mover's form — done, pending, the failed path — and nothing is rolled back."""
+    """Every manifest file, then what left the manifest since the previous ref. Every file already
+    there is first opened for writing, and one that refuses — a lock, a read-only mark, a virus
+    scanner holding it — stops the copy before any file is written, all of them named: a tree in
+    fimonitor was left with 27 files of the new ref and the rest of the old. A failure partway past
+    that is reported in the mover's form — done, pending, the failed path — and nothing is rolled
+    back."""
     planned = list(shipment.files.items())
+    blocked = []
+    for path, _ in planned:
+        place = target / path
+        if not place.is_file() or _holds(target, path, shipment.files):
+            continue
+        try:
+            with place.open("r+b"):
+                pass
+        except OSError as failure:
+            blocked.append(f"{path} ({failure.strerror or failure})")
+    if blocked:
+        raise Refused(
+            f"copy: {len(blocked)} file(s) cannot be written, so none was: {'; '.join(blocked)}; "
+            "free them and run again"
+        )
     done: list[str] = []
     for path, text in planned:
         if _holds(target, path, shipment.files):

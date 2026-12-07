@@ -1533,6 +1533,21 @@ class AnUpdate(TwoTrees):
         with path.open("w", encoding="utf-8", newline="") as handle:
             handle.write(text)
 
+    def test_a_file_that_cannot_be_written_stops_the_copy_before_any_file_is_written(self) -> None:
+        self.write(KEEPER, f"{KEEPER_NAMES}# Keeper\n\nKeep more things.\n")
+        self.commit("core moved")
+        locked = self.target / KEEPER
+        before = self.target_snapshot()
+        locked.chmod(stat.S_IREAD)
+        self.addCleanup(locked.chmod, stat.S_IREAD | stat.S_IWRITE)
+
+        status, report = self.run_harness("--update")
+
+        self.assertEqual(1, status)
+        self.assertIn("cannot be written, so none was", report["refusals"][0])
+        self.assertIn(KEEPER, report["refusals"][0])
+        self.assertEqual(before, self.target_snapshot())
+
     def test_leaves_the_local_file_byte_identical_and_restores_its_block_last(self) -> None:
         self.write(KEEPER, f"{KEEPER_NAMES}# Keeper\n\nKeep more things.\n")
         self.commit("core moved")
