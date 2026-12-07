@@ -63,3 +63,15 @@ self-incepting roles, it is basically it" and "sessions are yours and mine visib
 its sessions did and recut from that, no structure fixed up front; and an anchor against regress —
 a level of the method is worth keeping only if the level below gets better. Nothing is decided by
 it.
+
+## A recipient's role started headless, with narrow rights, 2026-12-07
+
+In fimonitor, a recipient, the diary agent is planned as a role an agent starts with and no
+session holds: the project's back end starts a headless Claude Code run with one skill and narrow
+rights — its allowed tools scoped to the diary's two files and their loader, written beside the
+skill — and no person stands at its turns. Its plan is fimonitor's RFC
+`docs/rfc/01-0050-person-marks-state.md`; the skill itself has not landed. Recorded here on the
+person's word, relayed by this tree's dashboard session, 2026-12-07. What it brings: the account
+of a role as what an agent starts with — its rights and its skill — met in a recipient's own
+work, with the rights declared beside the skill and checked by the host, not by the store.
+Nothing is decided by it.
