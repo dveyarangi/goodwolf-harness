@@ -48,4 +48,8 @@ which real tree grounds the code half.
 Next: 01-0010.0175's `/plan`, the ticket Planned; the rung is a product slice, above the
 development dial, so its shape waits on the person.
 
+Seen 2026-12-07: a fresh project held its owner's accepted `PRODUCT.md` at its root; the install
+seeded an empty `docs/product.md` beside it and named the root one nowhere — neither in its notes
+nor among the signs of a method of its own — leaving two homes for one document.
+
 Evidence: [q-g63szs](evidence/q-g63szs.md)

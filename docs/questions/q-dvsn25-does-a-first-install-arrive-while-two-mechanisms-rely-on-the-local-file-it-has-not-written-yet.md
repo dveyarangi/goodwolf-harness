@@ -15,8 +15,9 @@ A first install into an empty tree does not arrive: its shape gate fails for `de
 the project, while the check holds every row of that table to a path that exists — and the local
 file is written only at the first install's last step. Once it is written the gates pass;
 `TheOriginsCoreInAnEmptyTree` in `.agents/scripts/gw/test/test_harness.py` holds that, a `TODO`
-bound here (evidence: *As it stood before the form — 2026-11-30*). Not seen in a recipient: every
-tree that reported an update had its local file.
+bound here (evidence: *As it stood before the form — 2026-11-30*). Seen in a recipient on
+2026-12-07: a fresh project's first install reported `arrived: false` on these two rows, read by its
+session as a failure though the local file is the install's last step.
 
 Agreed: nothing.
 
