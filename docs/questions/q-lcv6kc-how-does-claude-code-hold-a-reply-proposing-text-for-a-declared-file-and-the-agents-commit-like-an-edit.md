@@ -34,7 +34,7 @@ Open, for the plan: the person's two points against holding the reply — the fr
 the guard stands on, and a proposal the person passes over is held for nothing — with their
 question whether to guard the rule files' change directly instead
 ([evidence of q-5jcptm](evidence/q-5jcptm.md#the-person-on-holding-the-reply-2026-11-24)). The
-headers are the voice's rule, still a straw dog under
+headers' rule is still a straw dog under
 [q-53jkvy](q-53jkvy-is-the-voice-a-reply-speaks-in-its-own-mechanism-owning-how-everything-the-person-hears-is-said-apart.md),
 so the plan reads them where that rule then stands. A commit made outside any agent is git's own
 hook's,
