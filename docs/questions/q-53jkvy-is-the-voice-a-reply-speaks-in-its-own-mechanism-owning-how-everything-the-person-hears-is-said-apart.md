@@ -90,7 +90,11 @@ voice.
    stood in every run of the speech bench and the voice never showed, and it misdescribes the voice;
    nor samples written here — they would teach their own content and a voice not Lem's. What else L9
    holds — that speech invents nothing, that tables and texts for a record keep their forms'
-   exactness — is not the voice's value; its home is settled with the mechanism's rules.
+   exactness — is not the voice's value; its home is settled with the mechanism's rules. —
+   overturned by decision 8, "The voice is one rule of the project's local file", 2026-10-25, and
+   decision 12, "The distribution … stands, and decision 11 is withdrawn", 2026-12-04: there is no
+   voice mechanism, no setting and no mechanism of the voice's own; the voice is L9 of the local
+   rules, naming Lem's voice alone, and what else L9 holds stays in L9
 5. The voice reaches every skill that marks itself as speaking, as one installed block, and the
    entry file for a reply outside any skill's moment; the voice knows no skill in advance, and a
    skill joins by marking itself *(the user, 2026-10-24)*. Not: a block per skill authored in the

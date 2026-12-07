@@ -55,7 +55,9 @@ Next: a second count once replies in the new form have gathered; nothing waits o
 
 3. A question is linked at its first mention in a reply only, later named by its id and slug: the
    person's "Оба", to that cut and the next, put together *(the person, 2026-12-04, to the Голос
-   session)*.
+   session)*. — as landed in Q5 · a question is named by a link and its words: linked again in the
+   decision told out, and named by its id alone in a row of the ⚖️ table, q-2cbkvs
+   what-must-a-decision-put-to-the-person-carry decision 7, 2026-12-04
 4. The head table goes, with its rows — the question, those opened and closed, the delivery step,
    the skills read: the same "Оба" *(the person, 2026-12-04, to the Голос session)*. Not kept for
    the 🌱 and ✅ rows: the reply says in words what it opened and closed.

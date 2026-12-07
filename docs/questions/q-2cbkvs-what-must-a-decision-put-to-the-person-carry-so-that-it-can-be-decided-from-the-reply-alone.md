@@ -88,7 +88,9 @@ Nothing waits on the person here.
    может называть вопрос, но без слага» *(the person, 2026-12-04, to the Голос session)*. Not:
    the hook leaving a mark on a question no row names, which keeps rows free of ids but keeps a
    wait the person has answered until the agent takes it off; nor the id and its slug, the entry
-   file's Never an id alone as it stood, which adds a slug to every row.
+   file's Never an id alone as it stood, which adds a slug to every row. — the first Not
+   overturned by decision 8, "Only the person's answer takes a mark off", 2026-12-04: the hook
+   leaves the mark on a question no row names any longer; the row's id stands
 
 8. Only the person's answer takes a mark off: the turn-end hook marks the questions named under ⚖️
    and leaves on the mark of one no longer named, so that a session that leaves a wait out of its
