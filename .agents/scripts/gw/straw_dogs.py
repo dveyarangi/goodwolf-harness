@@ -513,5 +513,10 @@ def _replace_content(path: Path, text: str) -> None:
 
 
 if __name__ == "__main__":
+    # A Windows console or pipe defaults to a code page that holds few characters: a title or a
+    # document in another script, printed as-is, would end the run with nothing shown.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     # The tree this script sits in; anything that imports it names its tree itself.
     raise SystemExit(main(sys.argv[1:], Path(__file__).resolve().parents[3]))
