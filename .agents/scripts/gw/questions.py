@@ -1512,7 +1512,7 @@ def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -
         and "asks" in read.parts
         and _ASKS.match(read.parts["asks"].value)
         and _within(store.index, read.identity, current)
-        and not _whose(store, read, others)
+        and not _whose(store, read, others, current)
     ]
     asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), _order(read)))
     return asking
@@ -1566,7 +1566,7 @@ def _wake_read(root: Path, held: sessions.Session, header: str, now: datetime) -
         + _own_unit_lines(store, held)
         + [""]
         + _section("most struck, open:", [f"  {_line(read)}" for read in _most_struck(live)])
-        + _asking_section(store, live, others)
+        + _asking_section(store, live, others, held.current)
         + _section("sessions:", [f"  {sessions.state(other, lambda at: _position(store, at))}{_holding(store, other)}" for other in others])
         + _section(
             "deferred, to re-check whether each condition is met:",
@@ -1582,7 +1582,7 @@ def _wake_read(root: Path, held: sessions.Session, header: str, now: datetime) -
 ASKING = "asking the person, each to put to them as a decision:"
 
 
-def _asking_section(store: Store, live: list[Entry], others: list[sessions.Session]) -> list[str]:
+def _asking_section(store: Store, live: list[Entry], others: list[sessions.Session], current: str | None) -> list[str]:
     """Every open question asking the person, by its date then its id, none held back — a wait
     behind a count would sink; one in another running session's work names that session, whose
     it is to put. No heading where none asks."""
@@ -1590,15 +1590,20 @@ def _asking_section(store: Store, live: list[Entry], others: list[sessions.Sessi
     if not asking:
         return []
     asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), _order(read)))
-    return _section(ASKING, [f"  {read.identity} {read.question} ({_ASKS.match(read.parts['asks'].value).group(1)}){_whose(store, read, others)}" for read in asking])
+    return _section(ASKING, [f"  {read.identity} {read.question} ({_ASKS.match(read.parts['asks'].value).group(1)}){_whose(store, read, others, current)}" for read in asking])
 
 
-def _whose(store: Store, read: Entry, others: list[sessions.Session]) -> str:
-    """The running session whose work holds the question — it stands on it or above it, or holds
-    it or a question above it, the unit open — or nothing."""
+def _whose(store: Store, read: Entry, others: list[sessions.Session], current: str | None = None) -> str:
+    """The running session whose work holds the question — it holds it or a question above it, the
+    unit open, or stands on it or above it nearer than `current`, the position of the session
+    asking — or nothing. A session standing at or above `current` does not take a mark under it
+    from the one standing nearer, so a mark is never lost from both: two standing on one question
+    both see it."""
     above = {each.identity for each in _ancestry(store.index, read.identity or "")}
+    mine = {each.identity for each in _ancestry(store.index, current)} if current else set()
     for other in others:
-        if other.current in above or (other.holds in above and store.index[other.holds].open):
+        stands = other.current in above and other.current not in mine
+        if stands or (other.holds in above and store.index[other.holds].open):
             return f" — in {_session_named(store, other.tag)}'s work"
     return ""
 
@@ -2144,7 +2149,7 @@ def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
             Clause("asks", identity)
             for identity in waits
             if identity in index and index[identity].open and "asks" not in index[identity].parts
-            and not _whose(store, index[identity], others)
+            and not _whose(store, index[identity], others, next((own.current for own in store.sessions if own.tag == tag), None))
         ]
         if not clauses:
             return

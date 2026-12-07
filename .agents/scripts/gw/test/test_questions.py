@@ -2927,3 +2927,17 @@ class TheBranchAsking(Declared):
         self.called("ask", "q-0007")
 
         self.assertNotIn(self.HEADING, self.drawn())
+
+    def test_a_mark_is_shown_to_the_session_standing_nearest_it(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0002 q-0001\ns-beta running 2026-09-29T11:00Z q-0004\n")
+        self.called("ask", "q-0004")
+
+        beta = self.said("--window", "--session", "s-beta", "--full")[1]
+
+        self.assertIn("q-0004", self.section(beta, self.HEADING))
+
+    def test_a_mark_two_sessions_stand_on_is_shown_to_both(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 q-0001\ns-beta running 2026-09-29T11:00Z q-0004\n")
+        self.called("ask", "q-0004")
+
+        self.assertIn("q-0004", self.section(self.drawn(), self.HEADING))
