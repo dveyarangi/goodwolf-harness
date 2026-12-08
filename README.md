@@ -178,7 +178,7 @@ On Windows, run the scripts with `py -3` where these steps say `python`: a bare 
 the Microsoft Store stub.
 
 What lands: `.agents/`, `AGENTS.md` (the rules every session reads) and a one-line `CLAUDE.md`
-pointing to it; `local.rules.md` and `docs/` are written as you work. Claude Code and Cursor reach
+pointing to it; an empty `local.rules.md`, which your answers fill; `docs/` is written as you work. Claude Code and Cursor reach
 the skills through symbolic links: the install makes them in its clone, and
 `python .agents/scripts/gw/harness.py . --links` makes them in every fresh clone after; on Windows,
 where creating one may need an elevated prompt, it prints the command to run.
