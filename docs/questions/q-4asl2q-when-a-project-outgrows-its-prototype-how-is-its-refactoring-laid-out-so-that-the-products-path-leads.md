@@ -44,6 +44,17 @@ order. It found the question assuming, among others, that the product knows what
 that the flood of old defects is the parallel layout's cost rather than a missing rule of scope,
 and that a rewrite is out.
 
-Next: the align, its first decision what leads the order — the product's next need or the risk.
+Agreed: the product's next need sets the order of a restructuring's stages; risk is its check —
+a known fault that cuts across the whole is marked as a seam in the architecture and takes its
+stage when a product need first touches it (decision 1).
+
+Next: whether defects already there are recorded and kept out of the restructuring's change.
+
+## Decisions
+
+1. The product's next need sets the order of a restructuring's stages; risk is its check, a known
+   cross-cutting fault marked as a seam in the architecture taking its stage when a product need
+   first touches it *(the person, 2026-12-09, «Product, risk as a check»)*. Not: the hardest cases
+   first, which makes the restructuring a project of its own beside the product.
 
 Evidence: [q-4asl2q](evidence/q-4asl2q.md)
