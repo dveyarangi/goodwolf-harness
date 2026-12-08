@@ -33,3 +33,5 @@ mechanism owns that; what a marked seam holds before its stage comes.
 
 Next: the person decides which session shapes it, and whether an outside read of how others stage
 a restructuring is wanted first.
+
+Evidence: [q-4asl2q](evidence/q-4asl2q.md)
