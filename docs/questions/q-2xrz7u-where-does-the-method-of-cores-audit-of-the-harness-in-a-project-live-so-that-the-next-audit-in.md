@@ -4,29 +4,25 @@
 - **part of** q-2iboch
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
+- **asks** the person, 2026-12-04
 - **opened** 2026-11-29T00:40:21Z
-- **struck** 0, last 2026-11-29T00:40Z
+- **struck** 1, last 2026-12-08T16:42Z
 
 ## Where it stands
 
-The first audit of the harness as a project runs it, in DriftSense, worked by a method of rounds
-that is written only as evidence of its question —
-[q-2iboch's *The method, 2026-11-27*](evidence/q-2iboch.md#the-method-2026-11-27) — worded for
-DriftSense. What each round taught about auditing stands apart, a line per round in
-[the health record](../research/harness-in-driftsense-audit.md); the four counting scripts beside it
-take any host project folder. No mechanism of core owns audits, so the next audit reaches the
-method only by finding the question.
+The method of auditing the harness as a project runs it stands in this question, worded for any
+project, with the four standards the person set and what each round of the first audit, in
+DriftSense, taught (evidence: *The method, for any project — 2026-12-08*). The four counting
+scripts stand beside [the first audit's record](../research/harness-in-driftsense-audit.md). No
+mechanism of core owns audits: the next audit reaches the method by finding this question.
 
 Agreed: what is audited is the harness, never the project, and the method's name and words say so
-(the user, 2026-11-29).
+(the user, 2026-11-29). The method stays here until a second audit has run by it, in game-delta, and
+the skill is built from the two (the user, 2026-12-08, decision 2).
 
-Proposed, two shapes (evidence: *What stands — 2026-11-29*): a skill and its mechanism, incepted
-through `/align`, holding the method, what the rounds taught and the scripts — read at the
-occasion, but paid for by every session's description and generalized from one audit; or the
-method kept in the question, worded for any project with the rounds' lessons gathered under it,
-and the skill built at the second audit. The audit session recommends the second.
-
-Open: which shape. Next: the person chooses it.
+Open: what game-delta's audit must not read, and whether its own sessions may be polled — the
+person's, before round 0. Next: the second audit, run by the audit and maintenance session; it
+waits on the person for those bounds.
 
 ## Decisions
 
@@ -34,5 +30,12 @@ Open: which shape. Next: the person chooses it.
   lands, its name and words say so and cannot be read as an audit of the project. *(the user,
   2026-11-29: "это метод аудита, но в той форме какой он у нас это аудит харнесса по отношению к
   проекту. он не должен вводить в заблуждение что это аудит самого проекта")*
+- **The method stays in this question, worded for any project; the second audit runs by it in
+  game-delta, and the skill is built from the two audits.** Not: a skill and its mechanism now —
+  generalized from one audit, its description paid by every session in every tree core reaches;
+  fimonitor as the second case — younger, and holding the person's health data, which the rounds
+  that read transcripts would pass through. *(the user, 2026-12-08: «game-delta», of game-delta
+  and fimonitor, to the proposal that the method be rewritten here for any project first and the
+  second audit run by it)*
 
 Evidence: [q-2xrz7u](evidence/q-2xrz7u.md)
