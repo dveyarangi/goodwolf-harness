@@ -17,7 +17,7 @@ a listed file read through such a gap, or the host's own rule for a listed file 
 hold it.
 
 **Met once, 2026-11-29**, in the refusal's live check in a recipient's tree
-([Claude Code's sidecar](../../edge/hosts/claude-code.md), **Call refusal**): a payload that was no
+([Claude Code's sidecar](../../hosts/claude-code.md), **Call refusal**): a payload that was no
 JSON, made by hand by the session that ran the check, was refused by the wrapper as built. No
 session's work was stopped by it; a payload the host itself sends malformed would stop every
 call, and none was seen.

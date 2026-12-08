@@ -137,7 +137,7 @@ reason, or, with no person, write them at the close of its `Where it stands` and
 </installed>
 
 <installed by="edge">
-**E1** Check the edge records and their sidecars with `edges.py --check` — form, never content. A
+**E1** Check the edge records and the extensions' conformance to them with `edges.py --check` — form, never content. A
 diagnostic is a finding; repair it at the rung of what it mends.
 
 **E2** An edge record is of the code and configuration it names. When the scope moves a part that a

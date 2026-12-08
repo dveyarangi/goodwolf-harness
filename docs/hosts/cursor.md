@@ -1,4 +1,6 @@
-# Cursor — Hosts edge
+# Cursor
+
+A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in part: no wake, no window and no notice of a changed entry file reach the agent, the entry file's rule stands in; registration leaves a second line.
 
 ## Integration
 
@@ -16,10 +18,10 @@
   `.agents/scripts/gw/test/test_harness.py`.
 - Version in use 2026-10-02: 3.22.7. The host's Hooks output channel is where a hook's run is seen.
 
-## Conformance
+## Conformance — [Hosts](../edge/hosts.md)
 
 - **Entry file** — observed 2026-09-06, in
-  [01-0010.0020 live-alignment-across-hosts](../../tickets/done/01-0010.0020-live-alignment-across-hosts.md):
+  [01-0010.0020 live-alignment-across-hosts](../tickets/done/01-0010.0020-live-alignment-across-hosts.md):
   a fresh session opened with the entry contract line.
 - **Skills** — observed 2026-09-06, in the same ticket: the catalog listed `align` and `impact`, and
   `/impact` ran when asked what installing `/ticket` would take.

@@ -15,7 +15,7 @@ install it with overwrite; the block in a target is never the place.
 - **authority** the user, 2026-10-10
 
 <rule>
-Check the edge records and their sidecars with `edges.py --check` — form, never content. A
+Check the edge records and the extensions' conformance to them with `edges.py --check` — form, never content. A
 diagnostic is a finding; repair it at the rung of what it mends.
 </rule>
 
@@ -57,6 +57,6 @@ validator, or a check of its Extending — the same commit writes its record und
 promise the landing makes true loses its `⚠ pending` mark, and the record leaves
 `Normative (tentative)` when no mark is left; a landing that breaks a promise no decision changed
 is a finding, never written into the record. The Roadmap entry of the ticket that landed is
-removed. An extension observed live in this work has what was seen written in its sidecar, dated,
+removed. An extension observed live in this work has what was seen written in its conformance, dated,
 not only in the ticket or the session record.
 </rule>

@@ -39,7 +39,7 @@ Decision 6 took the script's part alone; nothing else of the question is in work
 **Open**: what the host's rule makes of such a line. Written once that is seen, and left as they
 stand until then: the installer's report, which says without a qualifier that the host's rule keeps
 a listed file out of a search; the harness skill's sentence, *its path from the tree's root*; and
-the [hosts edge](../edge/hosts.md), [Claude Code's sidecar](../edge/hosts/claude-code.md) and the
+the [hosts edge](../edge/hosts.md), [Claude Code's sidecar](../hosts/claude-code.md) and the
 harness mechanism's doc, which say nothing of a line that leaves the tree.
 
 Next: the recipient's session runs the trial of the host's rule on a decoy in a folder beside its

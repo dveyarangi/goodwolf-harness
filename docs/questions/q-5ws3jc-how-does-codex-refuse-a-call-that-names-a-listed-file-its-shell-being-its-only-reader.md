@@ -13,7 +13,7 @@
 In Codex a session reads a file only through its shell, so a refusal of a call that names a file
 on the project's list of secret holders can stand only on the hook Codex runs before a shell
 command and a patch — a hook Codex's own documentation calls a guardrail, not a complete boundary
-([the Codex record](../edge/hosts/codex.md)).
+([the Codex record](../hosts/codex.md)).
 
 Agreed above it, on
 [q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)

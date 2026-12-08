@@ -1,12 +1,11 @@
 # Mechanism: edge
-"""Whether each live edge record and its sidecars keep the edge format's shape.
+"""Whether each live edge record, and each extension's conformance to it, keep the edge format's shape.
 
     uv run --offline --no-project python .agents/scripts/gw/edges.py --check
 
 The shape is the edge format shelf's, `.agents/skills/edge/EDGE-FORMAT.md`: a record's title and
-status, its sections and their order, a validator on every invariant, a sidecar for every
-extension and a row for every sidecar, and a sidecar's conformance answering every check the
-record's `Extending` names. This script rules on form alone. Whether a promise is true, whether an
+status, its sections and their order, a validator on every invariant, and every `## Conformance`
+section under `docs/` that links a record answering every check the record's `Extending` names. This script rules on form alone. Whether a promise is true, whether an
 observation was really made, whether a check is the right one, are judgments it never makes.
 
 A tree with no `docs/edge/` has no records, and that is clean. The script writes nothing; its exit
@@ -23,17 +22,15 @@ from pathlib import Path
 
 EDGES = "docs/edge"
 STATUSES = ("Stub", "Normative", "Normative (tentative)")
-SECTIONS = ("Contract", "Invariants", "Extending", "Extensions", "Concerns", "Roadmap")
+DOCS = "docs"
+SECTIONS = ("Contract", "Invariants", "Extending", "Concerns", "Roadmap")
 REQUIRED = ("Contract", "Invariants", "Concerns", "Roadmap")
-# An edge things attach to names its checks and its extensions; one without the other is half.
-PAIRED = ("Extending", "Extensions")
-SIDECAR_SECTIONS = ("Integration", "Conformance")
-EXTENSIONS_COLUMNS = ("extension", "standing", "sidecar")
 RESULTS = ("observed", "documented", "unobserved", "absent")
 UNGUARDED = "⚠ unguarded"
 _USAGE = "usage: edges.py --check"
 _TITLE = re.compile(r"^# Edge — (\S.*)$")
-_SIDECAR_TITLE = re.compile(r"^# (\S.*?) — (\S.*) edge$")
+# An extension's own document answers an edge's checks under a heading that links the record.
+_CONFORMANCE = re.compile(r"^## Conformance — \[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)\s*$")
 _STATUS = re.compile(r"^- \*\*Status:\*\* (.*)$")
 _CHECK = re.compile(r"^\d+\. \*\*([^*]+)\*\* — \S")
 _NUMBERED = re.compile(r"^\d+\. ")
@@ -41,7 +38,6 @@ _RESULT = re.compile(r"^- \*\*([^*]+)\*\* — (.*)$")
 _VALIDATED = re.compile(r"\*validated by:\*\s*(.*)$")
 _LIVE = re.compile(r"^live — \*\*([^*]+)\*\*")
 _CODE = re.compile(r"`([^`]+)`")
-_LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 _DATE = re.compile(r"^observed \d{4}-\d{2}-\d{2}\b")
 
 
@@ -113,8 +109,9 @@ def main(argv: list[str], root: Path) -> int:
 
 
 def check(root: Path) -> Checked:
-    """Every record under `docs/edge/` against the format, and every sidecar against its record.
-    The folder's own `README.md` is its page and never a record: a record is named by its edge."""
+    """Every record under `docs/edge/` against the format, and every conformance section under
+    `docs/` against the record it links. The folder's own `README.md` is its page and never a
+    record: a record is named by its edge."""
     edges = root / EDGES
     records: list[Read] = []
     diagnostics: list[Diagnostic] = []
@@ -130,11 +127,11 @@ def check(root: Path) -> Checked:
             continue
         records.append(read)
         diagnostics += _record_problems(root, read)
-        diagnostics += _sidecar_problems(root, path, read, skipped)
     for directory in sorted(found for found in edges.iterdir() if found.is_dir()):
-        if not (edges / f"{directory.name}.md").is_file():
-            name = f"{EDGES}/{directory.name}/"
-            diagnostics.append(Diagnostic(name, None, f"sidecars of `{directory.name}`, an edge with no record"))
+        name = f"{EDGES}/{directory.name}/"
+        diagnostics.append(Diagnostic(name, None, "a folder beside the records: what an extension brings stands in its own document"))
+    by_path = {(root / read.record).resolve(): read for read in records}
+    diagnostics += _conformance_problems(root, by_path, skipped)
     return Checked(records, diagnostics, skipped)
 
 
@@ -201,7 +198,7 @@ def _record_problems(root: Path, read: Read) -> list[Diagnostic]:
 
 
 def _extending_problems(read: Read) -> list[Diagnostic]:
-    """A numbered line `_checks` cannot read would drop out of every sidecar's count unseen."""
+    """A numbered line `_checks` cannot read would drop out of every conformance's count unseen."""
     extending = read.section("Extending")
     if extending is None:
         return []
@@ -231,9 +228,6 @@ def _section_problems(read: Read) -> list[Diagnostic]:
     known = [title for title in titles if title in SECTIONS]
     if known != sorted(known, key=SECTIONS.index):
         problems.append(Diagnostic(read.record, None, f"sections out of order: {', '.join(known)}"))
-    present = [name for name in PAIRED if name in titles]
-    if len(present) == 1:
-        problems.append(Diagnostic(read.record, None, "`## Extending` and `## Extensions` appear together, or neither"))
     return problems
 
 
@@ -267,89 +261,70 @@ def _invariant_problems(root: Path, read: Read, status: str | None) -> list[Diag
     return problems
 
 
-# --- the sidecars -------------------------------------------------------------------------------
+# --- an extension's conformance -----------------------------------------------------------------
 
 
-def _sidecar_problems(root: Path, path: Path, read: Read, skipped: list[Skipped]) -> list[Diagnostic]:
+def _conformance_problems(root: Path, records: dict[Path, Read], skipped: list[Skipped]) -> list[Diagnostic]:
+    """Each `## Conformance — [<edge>](<record>)` section of a document under `docs/`, outside
+    the records themselves, against the checks of the record it links."""
     problems: list[Diagnostic] = []
-    named = _named_sidecars(path, read, problems)
-    directory = path.with_suffix("")
-    present = {found.resolve() for found in directory.glob("*.md")} if directory.is_dir() else set()
-    for target, number in named.items():
-        if target not in present:
-            shown = target.relative_to(root).as_posix() if target.is_relative_to(root) else str(target)
-            problems.append(Diagnostic(read.record, number, f"sidecar `{shown}` does not exist"))
-    title = _TITLE.match(read.title)
-    edge = title.group(1).strip() if title else None
-    checks = _checks(read)
-    for found in sorted(present):
-        if found not in named:
-            problems.append(Diagnostic(read.record, None, f"sidecar `{found.relative_to(root).as_posix()}` has no row in `## Extensions`"))
-        side = _read(root, found)
-        if isinstance(side, Skipped):
-            skipped.append(side)
+    docs = root / DOCS
+    if not docs.is_dir():
+        return problems
+    for path in sorted(docs.rglob("*.md")):
+        if path.resolve() in records:
             continue
-        problems += _one_sidecar(side, edge, checks)
+        try:
+            raw = path.read_bytes()
+        except OSError as error:
+            skipped.append(Skipped(path.relative_to(root).as_posix(), str(error)))
+            continue
+        if b"## Conformance" not in raw:
+            continue
+        read = _read(root, path)
+        if isinstance(read, Skipped):
+            skipped.append(read)
+            continue
+        for found in read.sections:
+            heading = _CONFORMANCE.match(f"## {found.title}")
+            if heading is None:
+                if found.title.startswith("Conformance"):
+                    problems.append(Diagnostic(read.record, found.line, "a conformance heading not `## Conformance — [<edge>](<its record>)`"))
+                continue
+            target = (path.parent / heading.group(1)).resolve()
+            record = records.get(target)
+            if record is None:
+                problems.append(Diagnostic(read.record, found.line, f"`{heading.group(1)}` is not an edge record"))
+                continue
+            if record.section("Extending") is None:
+                problems.append(Diagnostic(read.record, found.line, f"`{record.record}` has no `## Extending` to answer"))
+                continue
+            problems += _answers(read.record, found, _checks(record))
     return problems
 
 
-def _named_sidecars(path: Path, read: Read, problems: list[Diagnostic]) -> dict[Path, int]:
-    """Each sidecar the `## Extensions` table links, resolved, with the row's line."""
-    extensions = read.section("Extensions")
-    if extensions is None:
-        return {}
-    rows = [(number, line) for number, line in extensions.body if line.strip().startswith("|")]
-    if not rows:
-        return {}
-    header = tuple(cell.strip() for cell in rows[0][1].strip().strip("|").split("|"))
-    if header != EXTENSIONS_COLUMNS:
-        problems.append(Diagnostic(read.record, rows[0][0], f"the Extensions table's columns are not {' | '.join(EXTENSIONS_COLUMNS)}"))
-        return {}
-    named: dict[Path, int] = {}
-    for number, line in rows[2:]:
-        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-        link = _LINK.search(cells[-1]) if cells else None
-        if link is None:
-            problems.append(Diagnostic(read.record, number, "a row whose sidecar cell links no file"))
-            continue
-        target = (path.parent / link.group(1)).resolve()
-        if target in named:
-            problems.append(Diagnostic(read.record, number, f"two rows name the sidecar `{link.group(1)}`"))
-        named[target] = number
-    return named
-
-
-def _one_sidecar(side: Read, edge: str | None, checks: list[str]) -> list[Diagnostic]:
+def _answers(name: str, conformance: Section, checks: list[str]) -> list[Diagnostic]:
     problems: list[Diagnostic] = []
-    title = _SIDECAR_TITLE.match(side.title)
-    if title is None or (edge is not None and title.group(2).strip() != edge):
-        problems.append(Diagnostic(side.record, 1, f"the title is not `# <Extension> — {edge or '<Name>'} edge`"))
-    titles = [found.title for found in side.sections]
-    if titles != list(SIDECAR_SECTIONS):
-        problems.append(Diagnostic(side.record, None, f"sections are {', '.join(titles) or 'none'}, not Integration, Conformance"))
-    conformance = side.section("Conformance")
-    if conformance is None:
-        return problems
     answered: list[str] = []
     for number, bullet in _bullets(conformance):
         found = _RESULT.match(bullet)
         if found is None:
-            problems.append(Diagnostic(side.record, number, "a conformance bullet not `- **<check>** — <result>`"))
+            problems.append(Diagnostic(name, number, "a conformance bullet not `- **<check>** — <result>`"))
             continue
-        name, result = found.group(1).strip(), found.group(2).strip()
-        if name in answered:
-            problems.append(Diagnostic(side.record, number, f"check `{name}` answered twice"))
-        answered.append(name)
-        if name not in checks:
-            problems.append(Diagnostic(side.record, number, f"`{name}` is not a check of the record's `## Extending`"))
+        check, result = found.group(1).strip(), found.group(2).strip()
+        if check in answered:
+            problems.append(Diagnostic(name, number, f"check `{check}` answered twice"))
+        answered.append(check)
+        if check not in checks:
+            problems.append(Diagnostic(name, number, f"`{check}` is not a check of the record's `## Extending`"))
         word = re.split(r"[\s,;:.]", result, maxsplit=1)[0]
         if word not in RESULTS:
-            problems.append(Diagnostic(side.record, number, f"the result opens with `{word}`, not one of {', '.join(RESULTS)}"))
+            problems.append(Diagnostic(name, number, f"the result opens with `{word}`, not one of {', '.join(RESULTS)}"))
         elif word == "observed" and not _DATE.match(result):
-            problems.append(Diagnostic(side.record, number, "an observation without its date, `observed YYYY-MM-DD`"))
-    for name in checks:
-        if name not in answered:
-            problems.append(Diagnostic(side.record, None, f"check `{name}` of the record's `## Extending` has no result"))
+            problems.append(Diagnostic(name, number, "an observation without its date, `observed YYYY-MM-DD`"))
+    for check in checks:
+        if check not in answered:
+            problems.append(Diagnostic(name, conformance.line, f"check `{check}` of the record's `## Extending` has no result"))
     return problems
 
 

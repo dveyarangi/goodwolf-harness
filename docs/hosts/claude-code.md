@@ -1,4 +1,6 @@
-# Claude Code — Hosts edge
+# Claude Code
+
+A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in full; compaction and helper ids not watched.
 
 ## Integration
 
@@ -25,10 +27,10 @@
   `.agents/scripts/gw/test/test_harness.py`.
 - A project `settings.json` written mid-session is read without a restart; nothing to approve.
 
-## Conformance
+## Conformance — [Hosts](../edge/hosts.md)
 
 - **Entry file** — observed 2026-09-06, desktop app, in
-  [01-0010.0020 live-alignment-across-hosts](../../tickets/done/01-0010.0020-live-alignment-across-hosts.md):
+  [01-0010.0020 live-alignment-across-hosts](../tickets/done/01-0010.0020-live-alignment-across-hosts.md):
   a fresh session's first reply opened with the entry contract line; again 2026-10-10, session
   `58bf3b88`.
 - **Skills** — observed 2026-09-06, in the same ticket: the catalog listed `align` and `impact`, and
@@ -136,7 +138,7 @@
   the request to start one was refused by the classifier of that mode, `[Undermining
   Oversight]`, and was not repeated; under another mode it is untried, and stays so: a helper's
   own call is taken on the host's documentation *(the user, 2026-11-30,
-  [q-wjv4mi how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders](../../questions/q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
+  [q-wjv4mi how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders](../questions/q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
   decision 4)*. Not seen either: the terminal, and a
   call under the mode that skips permission prompts. The wiring is read live:
   a session running since before the update had its next shell command naming the decoy refused

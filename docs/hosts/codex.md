@@ -1,4 +1,6 @@
-# Codex — Hosts edge
+# Codex
+
+A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in full; start-hook attribution qualified; compaction and helper ids not watched.
 
 ## Integration
 
@@ -16,10 +18,10 @@
   The host in use is the ChatGPT desktop app's Codex mode, sharing `~/.codex` with the Codex CLI;
   the `codex` on PATH is a stale May 2025 build and not the host.
 
-## Conformance
+## Conformance — [Hosts](../edge/hosts.md)
 
 - **Entry file** — documented: Codex reads `AGENTS.md` natively, the premise of
-  [01-0010.0020 live-alignment-across-hosts](../../tickets/done/01-0010.0020-live-alignment-across-hosts.md);
+  [01-0010.0020 live-alignment-across-hosts](../tickets/done/01-0010.0020-live-alignment-across-hosts.md);
   no first reply opening with the line is recorded.
 - **Skills** — observed 2026-09-06 by the user, the listing only, in the same ticket: Codex listed
   the installed skills; none was recorded run by name.

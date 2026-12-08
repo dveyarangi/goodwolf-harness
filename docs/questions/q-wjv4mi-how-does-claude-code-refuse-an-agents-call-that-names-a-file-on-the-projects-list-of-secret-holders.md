@@ -47,7 +47,7 @@ slices use them too.
    2026-11-27: "Обоими", of the three put to them after the live try — the hook alone, the
    host's rule alone, both)*. The rule, written from the list, is the floor and holds a search
    over a folder; the hook gives the reason and holds a shell's any command. What the try saw of
-   each: [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**. Its cost, put
+   each: [Claude Code's sidecar](../hosts/claude-code.md), **Call refusal**. Its cost, put
    with it: the installer writes a rule for every listed file beside the hook's entry. →
    [the hosts edge](../edge/hosts.md), its Contract.
 2. **The person is asked which files still hold secrets, at the first install** *(the user,
@@ -65,14 +65,14 @@ slices use them too.
    ([q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md)).
    That tree closes them by its own means *(the user, 2026-11-29: «вот пусть сам себе и
    закроет»)*; whether a line can name such a file is decision 6. →
-   [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**.
+   [Claude Code's sidecar](../hosts/claude-code.md), **Call refusal**.
 4. **A helper's own call is taken on the host's documentation, not seen live** *(the user,
    2026-11-30: "Да, принять", of the two put to them — take it on the documentation, or try
    again under another permission mode)*. The host documents that its call before a tool fires
    for a helper's calls; both tries to see it were refused by the host's classifier before a
    helper started, and that refusal is not worked round.
    The ticket's criterion says so. →
-   [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**, which keeps it as
+   [Claude Code's sidecar](../hosts/claude-code.md), **Call refusal**, which keeps it as
    not seen.
 5. **At a refusal the agent reads the host's own words or the reason, by the way of access and
    the host** *(the user, 2026-11-30: «при чтении и правке агент видит слова хоста ИЛИ нашу

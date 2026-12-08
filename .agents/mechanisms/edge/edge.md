@@ -10,10 +10,11 @@
 An **edge** is where the system meets someone outside it: a consumer of what it promises, or an
 extender attaching to it — a host and its integration, a recipient project with its own
 mechanisms. Each edge has one record: what is promised and what is required there, the checks a
-new extension passes, where each extension stands, the edge's concerns and its roadmap. An edge
-things attach to keeps one sidecar per extension, holding where that extension's integration lives
-and its result for every check. The shape is the format shelf beside the skill; the maintainer
-script holds every live record and sidecar to it.
+new extension passes, the edge's concerns and its roadmap — the seam and how to build what attaches
+to it, never which things exist. What an extension brings is kept in that extension's own document,
+which answers every check of the record in a conformance section linking it. The shape is the format
+shelf beside the skill; the maintainer script holds every live record and conformance section to
+it.
 
 **The record informs; the integration is elsewhere.** A record lives in the instance half, under
 `docs/edge/`, and nothing an integration needs to work is read from it: the integration is code and
@@ -24,9 +25,10 @@ an install guide — is derived from the record.
 
 **The checks are the record's, the act is the skill's.** A record's `Extending` lists the checks
 every extension passes, as a ticket lists its criteria; the skill's *Extend* goal is the
-instruction to build an extension to the contract, pass those checks live, and write the sidecar.
-Because every sidecar answers every check by name, a new extension is held to the same checks as
-those before it, and a check added later shows at once as unanswered in every sidecar.
+instruction to build an extension to the contract, pass those checks live, and write its
+conformance. Because every conformance section answers every check by name, a new extension is held
+to the same checks as those before it, and a check added later shows at once as unanswered in every
+one.
 
 **A landed change writes its record in the same commit.** The occasion that most changes an edge
 is a landing — a promise, a validator or a check, changed by delivered work — and a
@@ -56,10 +58,10 @@ installer adds and an uninstaller removes.
 | E2 — a record is held to what it names | the user, 2026-10-10: the maintenance rule fits maintenance |
 | no staleness marking: an observation keeps its date | the user, 2026-10-10 |
 | E3 — a plan is challenged against the edges it touches | the align skill's own text, moved here 2026-10-10 |
-| E4 — a landed change at an edge writes its record, a live observation its sidecar | the user, 2026-10-10 |
+| E4 — a landed change at an edge writes its record, a live observation the extension's conformance | the user, 2026-10-10 |
 | an edge is met by consumers and extenders, plugin-like shapes included | the user, 2026-10-10 |
 | the record in `docs/edge/`, informing and never depended on | the user, 2026-10-10 |
-| the general checks in the record, each extension's specifics in a sidecar | the user, 2026-10-10 |
+| the general checks in the record, each extension's specifics in its own document, never the edge's | the user, 2026-10-10; in fimonitor, 2026-12-08: «edge не должен описывать какие клиенты существуют, он должен описывать как строить клиент и шов» |
 | `Contract`, `Invariants` with inline validators, `Concerns`, `Roadmap`, the three statuses | with the selected skills, 2026-09-05 |
 
 ## Moments
@@ -67,17 +69,17 @@ installer adds and an uninstaller removes.
 | moment | instructed by | kind, and why |
 |---|---|---|
 | establishing an edge's record, or populating it from docs, tests and code | `.agents/skills/edge/SKILL.md` | |
-| writing a record or a sidecar to its shape | `.agents/skills/edge/EDGE-FORMAT.md` | |
+| writing a record or an extension's conformance to its shape | `.agents/skills/edge/EDGE-FORMAT.md` | |
 | attaching an extension and passing the record's checks live | `.agents/skills/edge/SKILL.md` | |
 | passing the checks again for an extension that changed upstream | `.agents/skills/edge/SKILL.md` | |
 | noticing that an extension changed upstream, a host's new version | — | <straw-dog question="q-kecvv7">not yet</straw-dog> |
 | checking a change against the edges it touches, when asked | `.agents/skills/edge/SKILL.md` | |
 | writing a record when a change at its edge lands | `.agents/skills/verify/SKILL.md` | |
-| writing a live observation of an extension into its sidecar | `.agents/skills/verify/SKILL.md` | |
+| writing a live observation of an extension into its conformance | `.agents/skills/verify/SKILL.md` | |
 | challenging a plan against an edge's record | `.agents/skills/align/SKILL.md` | |
 | validating code, tests and derived text against a record | `.agents/skills/edge/SKILL.md` | |
 | deriving text for a consumer or an extender | `.agents/skills/edge/SKILL.md` | |
-| checking live records and sidecars against the shape | `.agents/scripts/gw/edges.py` | |
+| checking live records and conformance sections against the shape | `.agents/scripts/gw/edges.py` | |
 | re-reading a record when a file it names moved | `.agents/skills/maintain/SKILL.md` | |
 | writing an installation-edge change's line as it is made | — | <straw-dog question="q-xk6nkk">not yet</straw-dog> |
 | installing this mechanism into a tree, with the rest of core | `.agents/scripts/gw/harness.py` | |
@@ -113,7 +115,7 @@ installer adds and an uninstaller removes.
   extension passes; by `/verify` under E4 *a landed change at an edge writes its record* when a change at the edge lands; by `/maintain` when a
   file a record names moves; and as the source of every
   text derived for a consumer or an extender.
-- **The sidecars** — *what exists* — read by whoever attaches or re-checks that extension, by
+- **An extension's conformance** — *what exists* — read by whoever attaches or re-checks that extension, by
   `/verify` under E4 *a landed change at an edge writes its record*, and by `/maintain` under E2 *a record is held to what it names*; each result is an observation as of its date, never a promise.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set,
   by `/maintain` under E1 *the records are checked by their maintainer* and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person

@@ -1,5 +1,5 @@
 # Mechanism: edge
-"""Reading a live edge record and its sidecars, and saying whether each keeps the format's shape."""
+"""Reading a live edge record and each extension's conformance to it, and saying whether each keeps the format's shape."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from repository import RepositoryCase
 import edges
 
 RECORD = "docs/edge/hosts.md"
-SIDECAR = "docs/edge/hosts/alpha.md"
+EXTENSION = "docs/hosts/alpha.md"
 VALIDATOR = ".agents/scripts/gw/test/test_something.py"
 
 CONTRACT = "## Contract\n\nWhat a host is owed and owes.\n\n"
@@ -27,12 +27,6 @@ EXTENDING = (
     "1. **Entry file** — the first reply opens with the contract line.\n"
     "2. **Wake** — the wake's read is in context before the first command.\n\n"
 )
-EXTENSIONS = (
-    "## Extensions\n\n"
-    "| extension | standing | sidecar |\n"
-    "|---|---|---|\n"
-    "| Alpha | both observed | [alpha](hosts/alpha.md) |\n\n"
-)
 TAIL = "## Concerns\n\n- q-0001, read here as a host's.\n\n## Roadmap\n\n- More hosts.\n"
 
 
@@ -41,32 +35,31 @@ def record(
     contract: str = CONTRACT,
     invariants: str = INVARIANTS,
     extending: str = EXTENDING,
-    extensions: str = EXTENSIONS,
     tail: str = TAIL,
     title: str = "# Edge — Hosts",
 ) -> str:
-    return f"{title}\n\n- **Status:** {status}\n\n{contract}{invariants}{extending}{extensions}{tail}"
+    return f"{title}\n\n- **Status:** {status}\n\n{contract}{invariants}{extending}{tail}"
 
 
-def sidecar(
+def extension(
     conformance: str = (
         "- **Entry file** — observed 2026-10-02, version 1.2, the line opened the reply.\n"
         "- **Wake** — absent; the entry file's rule stands in.\n"
     ),
-    title: str = "# Alpha — Hosts edge",
-    integration: str = "## Integration\n\n- `.alpha/hooks.json`\n\n",
+    heading: str = "## Conformance — [Hosts](../edge/hosts.md)",
 ) -> str:
-    return f"{title}\n\n{integration}## Conformance\n\n{conformance}"
+    """An extension's own document: whatever the project keeps there, and its conformance."""
+    return f"# Alpha\n\n## Integration\n\n- `.alpha/hooks.json`\n\n{heading}\n\n{conformance}\n## Notes\n\n- Its own.\n"
 
 
 class Records(RepositoryCase):
-    """A tree with one edge record, one extension and its sidecar, all conforming."""
+    """A tree with one edge record and one extension's own document answering it, all conforming."""
 
     def setUp(self) -> None:
         super().setUp()
         self.write(VALIDATOR, "")
         self.write(RECORD, record())
-        self.write(SIDECAR, sidecar())
+        self.write(EXTENSION, extension())
 
     def checked(self) -> edges.Checked:
         return edges.check(self.root)
@@ -80,23 +73,21 @@ class Records(RepositoryCase):
 
 
 class AConformingTree(Records):
-    def test_a_record_and_its_sidecar_in_shape_raise_nothing(self) -> None:
+    def test_a_record_and_an_extensions_conformance_in_shape_raise_nothing(self) -> None:
         checked = self.checked()
         self.assertEqual([], checked.diagnostics)
         self.assertEqual(["docs/edge/hosts.md"], [read.record for read in checked.records])
 
     def test_a_tree_with_no_edge_records_is_clean_and_says_it_read_none(self) -> None:
-        (self.root / SIDECAR).unlink()
-        (self.root / SIDECAR).parent.rmdir()
+        (self.root / EXTENSION).unlink()
         (self.root / RECORD).unlink()
         checked = self.checked()
         self.assertEqual(([], [], []), (checked.records, checked.diagnostics, checked.skipped))
 
-    def test_an_edge_nothing_attaches_to_needs_neither_extending_nor_extensions(self) -> None:
-        (self.root / SIDECAR).unlink()
-        (self.root / SIDECAR).parent.rmdir()
+    def test_an_edge_nothing_attaches_to_needs_no_extending(self) -> None:
+        (self.root / EXTENSION).unlink()
         only_tests = "## Invariants\n\n" f"- A hook never fails the host — *validated by:* `{VALIDATOR}`\n\n"
-        self.write(RECORD, record(invariants=only_tests, extending="", extensions=""))
+        self.write(RECORD, record(invariants=only_tests, extending=""))
         self.assertEqual([], self.problems())
 
 
@@ -134,9 +125,14 @@ class TheRecord(Records):
         self.write(RECORD, record(contract=fenced))
         self.assertEqual([], self.problems())
 
-    def test_extending_without_extensions_is_flagged(self) -> None:
-        self.write(RECORD, record(extensions=""))
-        self.assertFlagged("together")
+    def test_an_extensions_section_is_no_longer_of_the_format(self) -> None:
+        listed = "## Extensions\n\n| extension | standing |\n|---|---|\n| Alpha | observed |\n\n"
+        self.write(RECORD, record(extending=EXTENDING + listed))
+        self.assertFlagged("`## Extensions` is not a section")
+
+    def test_a_folder_beside_the_records_is_flagged(self) -> None:
+        self.write("docs/edge/hosts/alpha.md", "# Alpha — Hosts edge\n")
+        self.assertFlagged("a folder beside the records")
 
 
 class Invariants(Records):
@@ -180,69 +176,60 @@ class Invariants(Records):
         self.assertFlagged("Nap")
 
 
-class Extensions(Records):
-    def test_a_row_whose_sidecar_does_not_exist_is_flagged(self) -> None:
-        (self.root / SIDECAR).unlink()
-        self.assertFlagged("hosts/alpha.md")
-
-    def test_a_sidecar_no_row_names_is_flagged(self) -> None:
-        self.write("docs/edge/hosts/beta.md", sidecar(title="# Beta — Hosts edge"))
-        self.assertFlagged("beta.md")
-
-    def test_two_rows_naming_one_sidecar_are_flagged(self) -> None:
-        twice = EXTENSIONS.rstrip("\n") + "\n| Alpha again | the same | [alpha](hosts/alpha.md) |\n\n"
-        self.write(RECORD, record(extensions=twice))
-        self.assertFlagged("two rows")
-
-    def test_a_sidecar_directory_with_no_record_is_flagged(self) -> None:
-        self.write("docs/edge/orphan/one.md", sidecar(title="# One — Orphan edge"))
-        self.assertFlagged("orphan")
-
-    def test_an_extensions_table_with_other_columns_is_flagged(self) -> None:
-        self.write(RECORD, record(extensions=EXTENSIONS.replace("| extension | standing | sidecar |", "| host | sidecar |")))
-        self.assertFlagged("columns")
-
-
-class Sidecars(Records):
-    def test_a_sidecar_title_not_naming_its_extension_and_edge_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(title="# Alpha"))
-        self.assertFlagged("title")
-
-    def test_a_sidecar_missing_integration_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(integration=""))
-        self.assertFlagged("Integration")
-
+class Conformance(Records):
     def test_a_check_of_extending_missing_from_conformance_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(conformance="- **Entry file** — unobserved.\n"))
+        self.write(EXTENSION, extension(conformance="- **Entry file** — unobserved.\n"))
         self.assertFlagged("Wake")
 
     def test_a_conformance_bullet_naming_no_check_of_extending_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(conformance=(
+        self.write(EXTENSION, extension(conformance=(
             "- **Entry file** — unobserved.\n- **Wake** — unobserved.\n- **Nap** — unobserved.\n"
         )))
         self.assertFlagged("Nap")
 
     def test_a_result_opening_with_no_word_of_the_format_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(conformance="- **Entry file** — works.\n- **Wake** — unobserved.\n"))
+        self.write(EXTENSION, extension(conformance="- **Entry file** — works.\n- **Wake** — unobserved.\n"))
         self.assertFlagged("the result opens with `works`")
 
-    def test_a_sidecar_titled_for_another_edge_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(title="# Alpha — Plugins edge"))
-        self.assertFlagged("— Hosts edge")
-
     def test_a_check_answered_twice_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(conformance=(
+        self.write(EXTENSION, extension(conformance=(
             "- **Entry file** — unobserved.\n- **Wake** — unobserved.\n- **Wake** — absent.\n"
         )))
         self.assertFlagged("twice")
 
     def test_a_result_word_followed_by_its_colon_is_read(self) -> None:
-        self.write(SIDECAR, sidecar(conformance="- **Entry file** — documented: the docs.\n- **Wake** — absent: the rule.\n"))
+        self.write(EXTENSION, extension(conformance="- **Entry file** — documented: the docs.\n- **Wake** — absent: the rule.\n"))
         self.assertEqual([], self.problems())
 
     def test_an_observation_without_its_date_is_flagged(self) -> None:
-        self.write(SIDECAR, sidecar(conformance="- **Entry file** — observed, fine.\n- **Wake** — unobserved.\n"))
+        self.write(EXTENSION, extension(conformance="- **Entry file** — observed, fine.\n- **Wake** — unobserved.\n"))
         self.assertFlagged("date")
+
+    def test_a_heading_linking_no_edge_record_is_flagged(self) -> None:
+        self.write(EXTENSION, extension(heading="## Conformance — [Plugins](../edge/plugins.md)"))
+        self.assertFlagged("is not an edge record")
+
+    def test_a_conformance_heading_linking_nothing_is_flagged(self) -> None:
+        self.write(EXTENSION, extension(heading="## Conformance"))
+        self.assertFlagged("a conformance heading not")
+
+    def test_conformance_to_an_edge_with_no_extending_is_flagged(self) -> None:
+        self.write(RECORD, record(extending="", invariants=(
+            "## Invariants\n\n" f"- A hook never fails the host — *validated by:* `{VALIDATOR}`\n\n"
+        )))
+        self.assertFlagged("has no `## Extending`")
+
+    def test_one_document_answers_two_edges_each_by_its_own_checks(self) -> None:
+        self.write("docs/edge/settings.md", record(title="# Edge — Settings", invariants=(
+            "## Invariants\n\n" f"- A hook never fails the host — *validated by:* `{VALIDATOR}`\n\n"
+        ), extending="## Extending\n\n1. **Read** — the setting is read.\n\n"))
+        both = extension() + "\n## Conformance — [Settings](../edge/settings.md)\n\n- **Read** — unobserved.\n"
+        self.write(EXTENSION, both)
+        self.assertEqual([], self.problems())
+
+    def test_a_conformance_heading_inside_a_fence_is_not_read(self) -> None:
+        self.write("docs/guide.md", "# Guide\n\n```md\n## Conformance — [Plugins](../edge/plugins.md)\n```\n")
+        self.assertEqual([], self.problems())
 
 
 class TheCommandLine(Records):

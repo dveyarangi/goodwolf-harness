@@ -94,7 +94,7 @@ Where the system meets someone outside it: a consumer of what it promises, or an
 _Avoid_: surface, boundary as names for this.
 
 **Extension**:
-One thing attached at an edge — a host, with the integration that reaches it — kept in a sidecar of its edge record, which holds where the integration lives and its result for every check the record names.
+One thing attached at an edge — a host, with the integration that reaches it — kept in its own document, which answers every check of its edge record in a conformance section; the record never lists which extensions exist.
 _Avoid_: plugin, adapter.
 
 **Installation edge**:

@@ -25,7 +25,7 @@ What it bears on here:
 
 Stage 5, run in a recipient's tree by its own harness session, which did not build it, on a decoy
 of invented values; what was seen, call by call, is in
-[Claude Code's sidecar](../../edge/hosts/claude-code.md), **Call refusal**. Every call that named
+[Claude Code's sidecar](../../hosts/claude-code.md), **Call refusal**. Every call that named
 the decoy was refused, a search over its folder printed nothing of it, a read of another file
 passed.
 

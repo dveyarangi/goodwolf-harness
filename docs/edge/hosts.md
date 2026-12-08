@@ -4,8 +4,8 @@
 
 ## Contract
 
-A **host** runs an agent's session and reads the tree for it. The hosts met are the rows of
-`## Extensions`.
+A **host** runs an agent's session and reads the tree for it. A host attached keeps its own
+document, which answers this record's `Extending` checks.
 
 **Promised to whoever works in a host:** the same entry file, the same skills and the same rules
 in every host reached; the question store's wake at session start and its window before every
@@ -43,7 +43,7 @@ stop that needs no window.
 **Promised to a project that keeps a list of the files that hold secrets**:
 an agent's call that names a listed file — a read, a search, a change, a shell
 command — is refused before it runs, and the agent reads the host's own words or the reason, by
-the way of access and the host, in each host whose sidecar says the
+the way of access and the host, in each host whose own document says the
 refusal was seen there; a tree that keeps no list has no call before its tools. It asks of a host
 a hook before every tool call that can refuse the call and tell the agent why. Not promised: a
 read that never names the file to the host, a copy in a file the list does not name, a value
@@ -95,7 +95,7 @@ with no load recorded has nothing loaded, and its edit is refused.
 - its hook cases in `.agents/scripts/gw/test/test_sessions.py`, and its merge in
   `.agents/scripts/gw/test/test_harness.py`.
 
-Each sidecar names its own parts.
+Each host's own document names its own parts.
 
 ## Invariants
 
@@ -176,21 +176,13 @@ Each sidecar names its own parts.
     host's own words or the reason; a helper's call is refused the same, seen or, where the person
     so decided, taken on the host's documentation; a call that names none passes.
 
-## Extensions
-
-| extension | standing | sidecar |
-|---|---|---|
-| Claude Code | reached in full; compaction and helper ids not watched | [claude-code](hosts/claude-code.md) |
-| Codex | reached in full; start-hook attribution qualified; compaction and helper ids not watched | [codex](hosts/codex.md) |
-| Cursor | reached in part: no wake, no window and no notice of a changed entry file reach the agent, the entry file's rule stands in; registration leaves a second line | [cursor](hosts/cursor.md) |
-
 ## Concerns
 
 - [q-kecvv7 how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor](../questions/q-kecvv7-how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor.md)
   — which hosts come next, and by what; here, whether a fourth can pass these checks.
 - [q-of6uro what-does-each-host-put-in-front-of-an-agent-without-being-asked](../questions/q-of6uro-what-does-each-host-put-in-front-of-an-agent-without-being-asked.md)
-  — what each host places in front of an agent unasked; its observations are this record's
-  sidecars.
+  — what each host places in front of an agent unasked; its observations are the hosts'
+  own documents.
 - [q-7k6as2 how-is-it-observed-that-a-host-reads-the-loader-link](../questions/q-7k6as2-how-is-it-observed-that-a-host-reads-the-loader-link.md)
   — whether a host reads the loader link is not observable from inside a tree; **Skills** is the
   nearest check, and Codex has no link to read.

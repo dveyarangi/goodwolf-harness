@@ -2,12 +2,12 @@
 
 One record per edge, a living document at `docs/edge/<edge>.md`, named by the edge — `hosts.md`,
 `installation.md`, `mcp.md`. No numbers, no `done/`: the record never completes, and its history
-is git's. An edge things attach to keeps one sidecar per extension at
-`docs/edge/<edge>/<extension>.md`.
+is git's. The record describes the seam and how to build what attaches to it, never which things
+exist: what an extension brings, and how it stands against `Extending`, is kept in that extension's
+own document.
 
 An **edge** is where the system meets those who consume it or extend it. Its record holds what the
-system promises them, what it requires of what attaches to it, the checks a new attachment passes,
-where each attached thing stands, the edge's open questions, and its staged evolution. The
+system promises them, what it requires of what attaches to it, the checks a new attachment passes, the edge's open questions, and its staged evolution. The
 audience is the project at work, user and agents. Text written for a consumer or an extender — a
 tool description, a public API doc, the front page, an install guide — is **derived from** the
 record and stays a subset of it.
@@ -28,15 +28,12 @@ and configuration in its own home, and the record names it.
 
 ## Extending
 
-## Extensions
-
 ## Concerns
 
 ## Roadmap
 ```
 
-Sections appear in this order and no others. `Extending` and `Extensions` appear together, on an
-edge things attach to, or neither does.
+Sections appear in this order and no others. `Extending` appears on an edge things attach to.
 
 - **Contract** — the edge as built: what it promises those who consume it, and what it requires of
   what attaches to it. Reference canonical semantics (ADRs, architecture) instead of restating
@@ -48,38 +45,26 @@ edge things attach to, or neither does.
 - **Extending** — the checks a new extension passes, in general terms: a numbered list, one check
   each, `1. **<check>** — <what it observes>`. The same checks hold for every extension, and are
   passed again when one changes upstream.
-- **Extensions** — one row per extension attached:
-
-  ```md
-  | extension | standing | sidecar |
-  |---|---|---|
-  | Claude Code | every check observed but two | [claude-code](hosts/claude-code.md) |
-  ```
-
-  `standing` is a few words; the sidecar holds the evidence. Every file in `docs/edge/<edge>/` is
-  a row's sidecar.
 - **Concerns** — edge-scoped open questions and risks: pointers into the question store,
   `docs/questions/`, which stays their owner, each with its edge-local reading.
 - **Roadmap** — the staged evolution of the edge, one line per stage, linked to its owning ticket.
   Plans, not promises.
 
-## The sidecar
+## An extension's conformance
+
+An extension's own document — wherever the project keeps it — answers an edge's checks in a section
+headed by a link to the record, one such section per edge it attaches to:
 
 ```md
-# {Extension} — {Name} edge
+## Conformance — [Hosts](../edge/hosts.md)
 
-## Integration
-
-## Conformance
+- **Wake** — observed 2026-10-10, version 2.1, the wake's read headed the context.
 ```
 
-- **Integration** — where the extension's integration lives, every part backticked: files,
-  configuration, the code written for it, and what it needs from outside the tree — an approval,
-  a version, a setting. Where to look, never a copy of what is there.
-- **Conformance** — one bullet per check of the record's `Extending`, named as it names it,
-  `- **<check>** — <result>`, the result opening with one of: `observed <date>`, with the version
-  where known and what was seen; `documented`, with the source; `unobserved`; `absent`, with what
-  stands in.
+One bullet per check of the record's `Extending`, named as it names it, `- **<check>** —
+<result>`, the result opening with one of: `observed <date>`, with the version where known and what
+was seen; `documented`, with the source; `unobserved`; `absent`, with what stands in. The rest of
+the document is the project's.
 
 ## Rules
 
@@ -89,7 +74,7 @@ edge things attach to, or neither does.
   load-bearing for what it states, but a landing ticket is reshaping the edge, so a promise may
   carry **⚠ pending — \<ticket\>**, naming the ticket and stage that clears it. It is not a softer
   `Normative`: an unmarked claim in a tentative record is held to the same standard, and the
-  qualifier goes with the commit that lands the change. `Extensions`, `Concerns` and `Roadmap` are aggregation — pointers and plans,
+  qualifier goes with the commit that lands the change. `Concerns` and `Roadmap` are aggregation — pointers and plans,
   never validated, carrying no delivery-status vocabulary
   → [Status](../ticket/TICKET-FORMAT.md#status).
 - **Per-invariant validators, not a separate section.** Each promise points at what enforces it,
@@ -108,8 +93,8 @@ edge things attach to, or neither does.
 - **The check.** `edges.py --check` holds the form it can read, never whether a promise is true:
   the title and status, the sections and their order, a validator or **⚠ unguarded** on every
   invariant and an unguarded one only in a Stub, a validator path that exists and a live validator
-  naming a check, the checks' form, a sidecar for every row and a row for every sidecar, each
-  sidecar's title and sections, and one result per check, each opening with its word and an
-  observation with its date. Whether a Concern points into the store, a Roadmap line links a
+  naming a check, the checks' form, no folder beside the records, and in every conformance section
+  under `docs/` a link to a record that has checks and one result per check, each opening with its
+  word and an observation with its date. Whether a Concern points into the store, a Roadmap line links a
   ticket, a `documented` result names its source or an `absent` one what stands in, is the
   reader's.

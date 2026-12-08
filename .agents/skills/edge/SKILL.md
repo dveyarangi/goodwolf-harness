@@ -7,7 +7,7 @@ Mechanism: edge
 
 # Edge records
 
-The shape of a record and of a sidecar, the statuses and the words of a result are
+The shape of a record and of an extension's conformance, the statuses and the words of a result are
 [EDGE-FORMAT.md](./EDGE-FORMAT.md)'s: read it before writing either.
 
 ## Goals
@@ -17,7 +17,8 @@ The shape of a record and of a sidecar, the statuses and the words of a result a
    either names a passing validator or is consciously dropped.
 2. **Extend** — attach a new extension, such as a host. Build its integration in its own home —
    code and configuration, never the record — to the record's `Contract`; pass each of the
-   record's `Extending` checks in a live session; then write its sidecar and its `Extensions` row.
+   record's `Extending` checks in a live session; then write its conformance section in the
+   extension's own document.
    A check nobody watched is never `observed`: it is `documented`, with its source, or
    `unobserved`. Pass the checks again for an extension that changed upstream or whose integration
    moved, rewriting only the results they touch.

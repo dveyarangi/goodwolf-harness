@@ -39,7 +39,7 @@ Open too, for the plan and its align, neither decided nor seen: how an agent ref
 own words learns of the reader — at `Read`, `Edit` and `Write` in Claude Code the host's own rule
 answers first, and the agent reads the host's words and never core's text
 ([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
-decision 5; [Claude Code's sidecar](../edge/hosts/claude-code.md), **Call refusal**) — and whether
+decision 5; [Claude Code's sidecar](../hosts/claude-code.md), **Call refusal**) — and whether
 the reader's command, naming a listed file, passes Claude Code's own deny rule.
 
 Next: the refusal whose text its command joins is closed
