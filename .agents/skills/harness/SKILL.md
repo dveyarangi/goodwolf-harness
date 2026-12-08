@@ -17,6 +17,7 @@ edits it once.
 Repository: https://github.com/dveyarangi/goodwolf-harness.git
 
 ```
+git clone -c core.longpaths=true <Repository> <clone>
 python <clone>/.agents/scripts/gw/harness.py <target> --install [--replace-clone] [--from REPOSITORY] [--at REF]
 python <clone>/.agents/scripts/gw/harness.py <target> --update [--overwrite] [--from REPOSITORY] [--at REF]
 python <target>/.agents/scripts/gw/harness.py . --check [--from REPOSITORY]

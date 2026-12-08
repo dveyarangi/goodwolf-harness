@@ -5,9 +5,8 @@
 - **state** open
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** the user, 2026-10-11: seven first installs in a day, the hook wiring stands; 2026-10-25: core works on Windows with long paths off and in any script, names fitted to a clone 128 deep, the store renamed to fit, the hook saying why a store is cut short (01-0010.0230); still open: the loader-link misjudgement and the release flow
-- **asks** the person, 2026-12-08
 - **opened** 2026-10-13T14:38:27Z
-- **struck** 4, last 2026-10-25T19:28Z
+- **struck** 5, last 2026-12-08T17:39Z
 
 ## Where it stands
 
@@ -28,7 +27,10 @@ as the shipment's (evidence: *An update from `06a2afd`, 2026-10-14*; *The migrat
 [q-t4q6fi](q-t4q6fi-which-copy-of-the-script-runs-an-update-the-trees-own-or-the-incoming-refs.md).
 A first install arrives, the local file seeded empty
 ([q-dvsn25](q-dvsn25-does-a-first-install-arrive-while-two-mechanisms-rely-on-the-local-file-it-has-not-written-yet.md),
-9f9d4ce8), and is run by the incoming ref's own installer, as an update is (05650dea).
+9f9d4ce8), and is run by the incoming ref's own installer, as an update is (05650dea). The
+harness skill's hand clone takes `core.longpaths`, so it checks out on Windows past core's long
+names under `docs/cases` *(the person, 2026-12-08)*; those names stay past what a clone 128 deep
+leaves room for.
 
 **Open**, each met in a recipient and none mended (evidence: *The migrations of 2026-11-15*; *A
 case, 2026-11-21*; *From a production tree, 2026-11-24*; *Met in a recipient, 2026-11-27*):
