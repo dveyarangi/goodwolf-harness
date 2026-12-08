@@ -46,9 +46,12 @@ and that a rewrite is out.
 
 Agreed: the product's next need sets the order of a restructuring's stages; risk is its check —
 a known fault that cuts across the whole is marked as a seam in the architecture and takes its
-stage when a product need first touches it (decision 1).
+stage when a product need first touches it (decision 1). A defect already there that a stage
+surfaces is recorded where the project keeps its work and kept out of the stage's change, which
+its review judges alone; it takes its stage when a product need first touches it, save one the
+stage cannot stay working over, which becomes the stage's prerequisite (decision 2).
 
-Next: whether defects already there are recorded and kept out of the restructuring's change.
+Next: what marks a restructuring's time.
 
 ## Decisions
 
@@ -56,5 +59,10 @@ Next: whether defects already there are recorded and kept out of the restructuri
    cross-cutting fault marked as a seam in the architecture taking its stage when a product need
    first touches it *(the person, 2026-12-09, «Product, risk as a check»)*. Not: the hardest cases
    first, which makes the restructuring a project of its own beside the product.
+2. A defect already there that a stage surfaces is recorded where the project keeps its work and
+   kept out of the stage's change, whose review judges only what the stage changes; it takes its
+   stage when a product need first touches it, save one the stage cannot stay working over, which
+   becomes the stage's prerequisite *(the person, 2026-12-09, «Yes, kept out»)*. Not: fixed as found,
+   which takes a stage's boundary away.
 
 Evidence: [q-4asl2q](evidence/q-4asl2q.md)
