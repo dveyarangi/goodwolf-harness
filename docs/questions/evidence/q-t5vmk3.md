@@ -167,3 +167,13 @@ told to the keeper: the recipient's clone holds no `pre-push`. The installer wri
 that never ran `--links` pushes unchecked and nothing tells it so. Lesson 6 of
 [the recipient lessons](../../research/recipient-lessons-2026-11-24.md), now seen in the field.
 Nothing is decided by it.
+
+## Met again, 2026-12-08 — the skill's own clone fails on the long names
+
+fimonitor's orchestrator, updating from `e7f51577` to `686224ac`, cloned core by hand, as the
+harness skill directs, since its tree's own copy predated handing the run on; the checkout failed
+on Windows, "Filename too long", on `docs/cases/*/source-artifacts`. The open item of 2026-11-15
+above, met a second time, and this time by the skill's own step. 86 tracked names under
+`docs/cases` run past 131 characters, the room a clone 128 deep leaves. Tried by the keeper the
+same day in a folder 77 deep: a plain clone fails its checkout, one with
+`-c core.longpaths=true` checks out clean.
