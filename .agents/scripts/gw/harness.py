@@ -92,8 +92,9 @@ OWN_HOOKS = f"{SKILLS}/harness/hooks/"
 FRONT_PAGE = "README.md"
 REPOSITORY = re.compile(r"^Repository: (?P<url>\S+)[ \t]*(?:\r?\n|\Z)", re.M)
 MODES = ("--install", "--update", "--check", "--links")
-# Set by the installer that hands an update on, so the incoming ref's own runs it and hands it on
-# to nobody.
+# Set by the installer that hands an install or an update on, so the incoming ref's own runs it
+# and hands it on to nobody. Its name keeps UPDATE: an older installer sets it, the incoming one
+# reads it.
 HANDED_OFF = "GOODWOLF_UPDATE_HANDED_OFF"
 _USAGE = (
     "usage: harness.py <target> --install [--replace-clone] [--from REPOSITORY] [--at REF]\n"

@@ -249,7 +249,7 @@ The instructions every host supplies at session start, versioned, and announced 
 A method's decisions ordered by how far their consequences reach, one rung each kind; declared by the method's mechanism.
 
 **Rung**:
-One step of a ladder. A decision's rung is read from what it decides, never from the record that holds it.
+One step of a ladder. A decision's rung is read from what it decides, never from the record that holds it, who asks for it or whose work it falls in.
 
 **Dial**:
 The rung a project sets on a ladder: below it the agent acts on its own, at it the agent shows the person before acting, above it the person decides.

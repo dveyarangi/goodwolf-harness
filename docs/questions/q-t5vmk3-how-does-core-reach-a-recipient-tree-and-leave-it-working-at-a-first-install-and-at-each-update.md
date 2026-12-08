@@ -25,15 +25,15 @@ settings render, reads a missing front page or license as no edit, and shears a 
 as the shipment's (evidence: *An update from `06a2afd`, 2026-10-14*; *The migrations of 2026-11-15
 — what the migrated trees met*). Which copy of the script runs an update is settled in
 [q-t4q6fi](q-t4q6fi-which-copy-of-the-script-runs-an-update-the-trees-own-or-the-incoming-refs.md).
+A first install arrives, the local file seeded empty
+([q-dvsn25](q-dvsn25-does-a-first-install-arrive-while-two-mechanisms-rely-on-the-local-file-it-has-not-written-yet.md),
+9f9d4ce8), and is run by the incoming ref's own installer, as an update is (05650dea).
 
 **Open**, each met in a recipient and none mended (evidence: *The migrations of 2026-11-15*; *A
 case, 2026-11-21*; *From a production tree, 2026-11-24*; *Met in a recipient, 2026-11-27*):
-a first install ends *not arrived* on a local file it has not written yet,
-[q-dvsn25](q-dvsn25-does-a-first-install-arrive-while-two-mechanisms-rely-on-the-local-file-it-has-not-written-yet.md);
 an announce stamp that git lengthens reads as an edit in core; the citation reader takes a code
-block's text for a link; the entry file is rewritten at every update; a first install from an older
-clone writes that clone's transformations; a core rule landing beside a local rule on the same
-ground goes untold; a per-clone part such as the pre-push hook is not written after the clone was
+block's text for a link; the entry file is rewritten at every update; a core rule landing beside
+a local rule on the same ground goes untold; a per-clone part such as the pre-push hook is not written after the clone was
 linked; a skill an update renames leaves the project's links to it dead. Also open: the loader
 links misjudged under Codex,
 [q-y7wq6e](q-y7wq6e-why-did-an-update-run-by-codex-judge-correct-loader-links-wrong.md); the

@@ -31,7 +31,7 @@ injector writes and reads as nothing to install, so a first install arrives with
 *(the user, 2026-12-06)*. A tree that already has any keeps it untouched, overwrite included: from
 its first line each is the instance's. A product
 document there in another form is named in the report, since its check fails *(the user,
-2026-10-14)*. **A third is
+2026-10-14)*. **A fourth is
 merged rather than written**: each host's shared, committed hook file, never a local settings
 file, receives core's hook entries beside the project's own *(the user, 2026-10-09)*. The entries'
 words are the questions mechanism's shelf, shipped as core; an update replaces core's entries and
@@ -139,7 +139,9 @@ clone shares what the step wrote for the clone and lacks the links: where its ho
 missing at a session's start, the wrapper runs `--links --line`, which makes the links and their
 exclude entries alone and never fails the hook; its one line joins the installer's in the wake —
 the command where the platform refused, or that the skills load from the worktree's next session,
-a host reading them before its start hook runs. A run that fails after it began writing stops,
+a host reading them before its start hook runs. Before writing, it opens every file it will
+replace, and one it cannot open stops the run with nothing written, each such file named
+*(fimonitor's orchestrator, 2026-12-08)*; a run that fails after it began writing stops,
 reports what it wrote, what was pending and the path that failed, and rolls nothing back: the
 person recovers from the files as they stand.
 
