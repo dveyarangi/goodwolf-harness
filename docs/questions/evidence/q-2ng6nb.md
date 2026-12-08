@@ -35,3 +35,25 @@ neighbour's decision was put to the person by a second session*.
   [the window's own question](../q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md).
 
 The text of Q2 and the calls are drafted on this, and shown before they land.
+
+## What the store does since, and a fifth strike — 2026-12-08
+
+- At a turn's end the store marks each open question named under the reply's decisions as asking
+  the person, and writes no mark on one in another running session's work; the window shows a
+  mark on a session's branch to the session standing nearest it (23595436). It records no one who
+  put a mark, and tells a session nothing of a neighbour's question it carried in its table.
+- The register's entry *A neighbour's decision was put to the person by a second session —
+  2026-11-16* was struck a fifth time in fimonitor (b910c897): one session sent another a design
+  point of its own work, framed as one the receiver's edge might want, and the receiver put it in
+  its own decisions table, reading the framing as naming the decision's owner. The entry, struck
+  past its second time, names this question's record of who put a wait as its mechanical
+  amendment.
+- fimonitor's orchestrator proposes, through the keeper, S9's last sentence reading: "A decision
+  on another running session's question or unit, read from what it decides however its message
+  frames it, is that session's to put to the person, though its message brings it: it enters no
+  table of your replies." A rule's change, at self-improvement's dial; it lands apart from the
+  record here, and is put to the person with S9's other open amendment, a mark two sessions stand
+  on being both sessions' (recorded in q-6svnqj
+  when-a-session-is-made-to-take-over-part-of-other-sessions-work).
+- A decision with no question in the store, as fimonitor's was, is beyond any record of the
+  store's: only the rule's words reach it.

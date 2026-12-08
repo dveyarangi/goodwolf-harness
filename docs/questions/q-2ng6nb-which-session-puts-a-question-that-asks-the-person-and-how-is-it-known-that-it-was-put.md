@@ -28,6 +28,14 @@ answering are apart, so an answered question not yet closable stops asking. No `
 yet; the work of [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)
 leaves it to this question, for the person alone.
 
+Since, the store marks a question named under a reply's decisions as asking, never one in another
+running session's work, and shows a mark to the session standing nearest it (23595436); it still
+records nobody who put one, and tells a session nothing of a neighbour's question its table
+carried. The register's entry on a neighbour's decision put by a second session, struck a fifth
+time in fimonitor on 2026-12-08, takes this record as its mechanical amendment; fimonitor's
+rewording of S9 lands apart from it (evidence: *What the store does since, and a fifth strike —
+2026-12-08*).
+
 Open: each part of that proposal; where the one who owes a question sees it, which waits on
 [q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md).
 
