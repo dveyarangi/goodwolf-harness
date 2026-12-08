@@ -19,6 +19,57 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## An RFC cited a record's section for a claim the section contradicts, and four judge passes let it through — 2026-12-08
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-08T17:11Z — a fimonitor session planning one RFC; the instant is the one fimonitor's orchestrator told the keeper at, on the person's word; registered in fimonitor's own register, its third occurrence there of a claim about what a record holds made without reading it.
+
+**Rules in play:** `/plan`'s *verify facts in code or authoritative sources*.
+
+**What happened.** A plan cited the architecture's *Provenance* section for a claim, unread; the
+section says the opposite. The fifth judge pass let it through, the seventh caught it.
+
+**Why it did not fire.** The rule asks the planner to verify and gives the judge nothing to
+check a citation by, so a cited section reads as verified. This is fimonitor's reading.
+
+**Proposed amendment** — fimonitor's, mechanical, in the judge's brief: the judge reads every
+record section the RFC cites and checks the claim against it; a citation the section does not bear
+out is a blocking finding. The plan skill is the practice session's; sent to it 2026-12-08.
+
+**Disposition:** open.
+
+## One family of gaps was patched instance by instance across judge passes, its missing decision found at the tenth — 2026-12-08
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-08T17:11Z — a fimonitor session planning the same RFC; the instant is the one fimonitor's orchestrator told the keeper at, on the person's word; registered in fimonitor's own register.
+
+**Rules in play:** `/plan`'s *If passes keep bringing up gaps, find the contradiction … that causes
+the oscillation*, and T18, which forbids freezing a reversible implementation choice into the plan.
+Pushing toward patching: *amend it in place*; *make the RFC determinate where a choice shapes
+observable behavior*; *every new promise names how it will be validated*, with T3; and a judge's
+brief that asked for instances and never handed over the families already found.
+
+**What happened.** Judge passes 6, 8, 9 and 10 each found one blocking case of one family — a
+half's output reaching the store by a path the intake's checks do not cover — and each was patched
+as one more refusal in a list. Only at pass 10 did the root fix come: the output goes in by the
+intake's own reader.
+
+**Why it did not fire.** Nothing counts findings by family, so the oscillation the rule names was
+never seen as one; each pass's brief held instances only. The person, 2026-12-08: a decision that
+breaks something else, or a hole that comes back, hints at a missing load-bearing decision.
+
+**Proposed amendment** — fimonitor's, mechanical, beside the RFC verdict gate above: each judge pass
+records, for every blocking finding, which earlier finding's family it is of, and the brief hands
+the judge the families found so far; a second blocking finding of one family, or a fix that breaks
+another part, stops the passes until the RFC names the load-bearing decision it lacks, put to the
+person at its rung before any further pass; and `/plan`'s *amend it in place* first names the
+earlier finding a fix is kin to and fixes where the two meet. Sent to the practice session
+2026-12-08.
+
+**Disposition:** open.
+
 ## An RFC amended to a judge's findings was shown as ready without another pass — 2026-12-08
 
 **Source, no case yet:**
