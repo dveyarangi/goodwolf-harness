@@ -32,6 +32,11 @@ its own mark taken off where nothing else waits on it — and steps off a positi
 The new session holds the part's question at once. Not proposed: a zone in core, which has none —
 a question subtree is the part.
 
+Open beside it: the mend shows a mark two running sessions both stand on to both, where S9's
+words — a decision on another running session's question enters no table of your replies — would
+keep it from both; S9 amended to make such a mark both sessions', or the script kept to S9's
+words, is the person's (the pass with no person, 2026-12-08).
+
 Next: the shape put to the person.
 
 Evidence: [q-6svnqj](evidence/q-6svnqj.md)

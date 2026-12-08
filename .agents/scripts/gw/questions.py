@@ -2213,12 +2213,12 @@ def _refuse_a_store_cut_short(root: Path) -> None:
 
 
 def _noticed(context: str) -> str:
-    """The store's own text — a wake's read, a window — led by what other mechanisms' hook lines
-    handed the hooks' wrapper, as `GW_NOTICE`: the installer's, when the tree's installed blocks
-    are out of step with its rules files and settings, and the harness mechanism's, when the entry
-    file changed under the session. First, since a wake or a window drawn whole passes a host's
-    cap on a hook's output — Claude Code's 10,000 characters — and only its head stays in the
-    agent's context."""
+    """The store's own text — a wake's read, a window — led by what the hooks' wrapper hands it as
+    `GW_NOTICE`, the other mechanisms' hook lines first: the installer's, when the tree's installed blocks
+    are out of step with its rules files and settings, the harness mechanism's, when the entry
+    file changed under the session, and, last, the wrapper's own, the local time with its offset,
+    at every event. First, since a wake or a window drawn whole passes a host's cap on a hook's
+    output — Claude Code's 10,000 characters — and only its head stays in the agent's context."""
     notice = os.environ.get("GW_NOTICE", "").strip()
     return f"{notice}\n\n{context}" if notice else context
 
