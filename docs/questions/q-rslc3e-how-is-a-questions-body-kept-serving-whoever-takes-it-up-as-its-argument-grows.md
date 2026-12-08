@@ -41,7 +41,11 @@ A tree that received the check without the move had no way to its form: fimonito
 dated sections to the evidence, the rest kept in the entry under `Where it stands`, every citation
 of a moved heading re-aimed; what holds now is the tree's sessions' to write, and the run names
 it. Judged four times by fresh readers on fimonitor's store and mended on their findings: the check
-passes after it, no citation breaks, a second run changes nothing.
+passes after it, no citation breaks, a second run changes nothing. In game-delta, where many
+sessions share one checkout, it met an entry another session held uncommitted (Хранитель,
+2026-12-09, [q-t5vmk3 how-does-core-reach-a-recipient-tree](evidence/q-t5vmk3.md)'s evidence); since, it writes no file Git holds uncommitted or untracked:
+such an entry is left and named for a run once it is committed, a citation in such a file named
+with where it answers now and re-aimed by that later run. Judged once more and mended.
 
 Open: whether an open question with no body must have one — about 45 have none; the agent's lean, not.
 

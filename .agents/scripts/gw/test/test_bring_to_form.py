@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import unittest
 
+from repository import proves_a_process
 from test_questions import Store
 
 import bring_to_form
@@ -13,15 +14,19 @@ import questions
 
 STORE = "docs/questions"
 ENTRY = f"{STORE}/q-0001-which-store-holds-the-questions.md"
+CHILD = f"{STORE}/q-0001.0001-what-an-entry-holds.md"
 EVIDENCE = f"{STORE}/evidence/q-0001.md"
 
 
 class BringingToTheForm(Store):
+    # The files a case holds as uncommitted, read in place of Git's status.
+    left: frozenset[str] = frozenset()
+
     def body(self, text: str, name: str = ENTRY) -> None:
         self.write(name, (self.root / name).read_text(encoding="utf-8") + "\n" + text)
 
     def run_it(self, dry_run: bool = False) -> bring_to_form.Brought:
-        return bring_to_form.bring(self.root, dry_run=dry_run)
+        return bring_to_form.bring(self.root, dry_run=dry_run, unsettled=lambda _, names: sorted(self.left & set(names)))
 
     def read(self, name: str) -> str:
         return (self.root / name).read_text(encoding="utf-8")
@@ -384,6 +389,93 @@ class BringingToTheForm(Store):
 
         raw = (self.root / EVIDENCE).read_bytes()
         self.assertEqual(raw.count(b"\n"), raw.count(b"\r\n"))
+
+    def test_an_uncommitted_entry_is_left_as_it_stands_and_named(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n")
+        self.body("## Where it stands\n\nTwo.\n\n## Notes — 2026-11-16\n\nIt ran too.\n", name=CHILD)
+        before = self.read(CHILD)
+        self.left = frozenset({CHILD})
+
+        brought = self.run_it()
+
+        self.assertEqual(before, self.read(CHILD))
+        self.assertFalse((self.root / f"{STORE}/evidence/q-0001.0001.md").exists())
+        self.assertEqual([ENTRY], brought.entries)
+        self.assertEqual([CHILD], brought.skipped)
+
+    def test_an_entry_whose_evidence_is_uncommitted_is_left_as_it_stands(self) -> None:
+        self.write(EVIDENCE, "# Evidence of q-0001\n\n- **record of** what happened\n\n## Run — 2026-11-14\n\nOnce.\n")
+        self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n\nEvidence: [q-0001](evidence/q-0001.md)\n")
+        before = self.read(ENTRY), self.read(EVIDENCE)
+        self.left = frozenset({EVIDENCE})
+
+        brought = self.run_it()
+
+        self.assertEqual(before, (self.read(ENTRY), self.read(EVIDENCE)))
+        self.assertEqual([ENTRY], brought.skipped)
+
+    def test_a_citation_in_an_uncommitted_file_is_left_and_named_with_where_it_answers_now(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Run — 2026-11-15\n\nIt ran.\n")
+        cited = "[r](questions/q-0001-which-store-holds-the-questions.md#run--2026-11-15)\n"
+        self.write("docs/notes.md", cited)
+        self.left = frozenset({"docs/notes.md"})
+
+        brought = self.run_it()
+
+        self.assertEqual(cited, self.read("docs/notes.md"))
+        self.assertEqual({}, brought.reaimed)
+        self.assertEqual(
+            [("docs/notes.md", "questions/q-0001-which-store-holds-the-questions.md#run--2026-11-15", "questions/evidence/q-0001.md#run--2026-11-15")],
+            brought.unaimed,
+        )
+
+    def test_a_dry_run_names_what_it_would_leave(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n", name=CHILD)
+        self.left = frozenset({CHILD})
+
+        self.assertEqual([CHILD], self.run_it(dry_run=True).skipped)
+
+    @proves_a_process
+    def test_what_git_holds_as_uncommitted_or_untracked_is_left(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n")
+        self.commit()
+        self.body("## Where it stands\n\nTwo.\n\n## Notes — 2026-11-16\n\nIt ran too.\n", name=CHILD)
+        self.write("docs/notes.md", "[r](questions/q-0001-which-store-holds-the-questions.md#notes--2026-11-15)\n")
+
+        brought = bring_to_form.bring(self.root)
+
+        self.assertEqual([ENTRY], brought.entries)
+        self.assertEqual([CHILD], brought.skipped)
+        self.assertEqual(["docs/notes.md"], [name for name, _, _ in brought.unaimed])
+
+    @proves_a_process
+    def test_a_citation_left_in_an_uncommitted_file_is_re_aimed_by_a_run_once_it_is_committed(self) -> None:
+        self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n")
+        self.commit()
+        self.write("docs/notes.md", "[r](questions/q-0001-which-store-holds-the-questions.md#notes--2026-11-15)\n")
+        bring_to_form.bring(self.root)
+        self.commit()
+
+        again = bring_to_form.bring(self.root)
+
+        self.assertEqual([], again.entries)
+        self.assertEqual("[r](questions/evidence/q-0001.md#notes--2026-11-15)\n", self.read("docs/notes.md"))
+
+    @proves_a_process
+    def test_git_status_is_read_from_a_root_below_the_repositorys_top_staged_and_renamed_included(self) -> None:
+        for name in ("sub/a.md", "sub/b.md", "sub/c.md", "sub/d.md", "e.md"):
+            self.write(name, f"{name}\n")
+        self.commit()
+        self.write("sub/a.md", "changed\n")
+        self.write("sub/b.md", "staged\n")
+        self.git("add", "sub/b.md")
+        self.git("mv", "sub/c.md", "sub/c moved é.md")
+        self.write("sub/f.md", "untracked\n")
+        self.write("e.md", "above the root\n")
+
+        held = bring_to_form._unsettled(self.root / "sub", ["a.md", "b.md", "c.md", "c moved é.md", "d.md", "f.md", "e.md"])
+
+        self.assertEqual(["a.md", "b.md", "c moved é.md", "c.md", "f.md"], held)
 
 
 if __name__ == "__main__":

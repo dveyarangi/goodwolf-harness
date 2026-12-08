@@ -25,6 +25,12 @@ moved: what of them holds now, and a missing rung, are the tree's own sessions' 
 once in a tree whose store predates the form; run again, or on a store in form, it changes
 nothing.
 
+A file Git holds uncommitted or untracked may be another session's work in a checkout many share,
+and the run writes none: an entry whose file or evidence is such is left and named, to be brought
+by a run once it is committed; a citation in such a file is left and named with where it answers
+now, for whoever holds the file to re-aim — or for a run once the file is committed, which aims a
+citation of a heading the entry no longer has and its evidence does at the evidence.
+
     uv run --offline --no-project python .agents/scripts/gw/bring_to_form.py [--dry-run]
 """
 
@@ -34,6 +40,7 @@ from __future__ import annotations
 
 import posixpath
 import re
+import subprocess
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -70,6 +77,8 @@ class Brought:
     renamed: list[tuple[str, str]] = field(default_factory=list)
     moved: list[tuple[str, str]] = field(default_factory=list)
     dropped: list[str] = field(default_factory=list)
+    skipped: list[str] = field(default_factory=list)
+    unaimed: list[tuple[str, str, str]] = field(default_factory=list)
 
 
 @dataclass
@@ -109,11 +118,14 @@ def main(argv: list[str], root: Path) -> int:
     return 0
 
 
-def bring(root: Path, dry_run: bool = False) -> Brought:
+def bring(root: Path, dry_run: bool = False, unsettled=None) -> Brought:
     """Every entry of the store brought to the form, and every citation of a heading whose fragment
-    changed re-aimed."""
+    changed re-aimed — but in a file Git holds uncommitted or untracked, which is left as it stands
+    and named: an entry to bring once it is committed, a citation with where it answers now."""
     brought = Brought()
     entries, _, _ = questions._entries(root)
+    names = corpus(root)
+    left = set((unsettled or _unsettled)(root, [*names, *(f"{questions.EVIDENCE}/{read.identity}.md" for read in entries)]))
     writes: dict[str, str] = {}
     endings: dict[str, str] = {}
     changed: dict[str, dict[str, tuple[str, str]]] = {}
@@ -124,6 +136,9 @@ def bring(root: Path, dry_run: bool = False) -> Brought:
         if result is None:
             continue
         evidence = f"{questions.EVIDENCE}/{read.identity}.md"
+        if left & {read.record, evidence}:
+            brought.skipped.append(read.record)
+            continue
         writes[read.record] = result.entry
         if result.evidence is not None:
             writes[evidence] = result.evidence
@@ -136,10 +151,24 @@ def bring(root: Path, dry_run: bool = False) -> Brought:
         brought.moved += [(read.record, heading) for heading in result.moved]
         if result.dropped:
             brought.dropped.append(read.record)
+    # A heading an earlier run moved is cited where it stands now as well: what that run left in a
+    # file then uncommitted is re-aimed by a run once the file is committed.
+    for read in entries:
+        if read.identity is None or posixpath.dirname(read.record) != questions.STORE:
+            continue
+        evidence = f"{questions.EVIDENCE}/{read.identity}.md"
+        moved_text = writes.get(evidence) or _read(root / evidence)
+        entry_text = writes.get(read.record) or _read(root / read.record)
+        if moved_text is None or entry_text is None:
+            continue
+        kept = set(_fragments(entry_text))
+        for fragment in _fragments(moved_text):
+            if fragment not in kept:
+                changed.setdefault(read.record, {}).setdefault(fragment, (evidence, fragment))
     # A document only cited keeps its bytes but for the citations, its line endings as they were.
     as_found: set[str] = set()
     if changed:
-        for name in dict.fromkeys([*corpus(root), *writes]):
+        for name in dict.fromkeys([*names, *writes]):
             if not name.endswith(".md"):
                 continue
             text = writes.get(name)
@@ -147,6 +176,9 @@ def bring(root: Path, dry_run: bool = False) -> Brought:
                 if (text := _read(root / name)) is None:
                     continue
                 as_found.add(name)
+            if name in left:
+                with_citations_retargeted(text, lambda written: _named(brought.unaimed, name, written, _reaimed(root, name, written, changed)))
+                continue
             count = [0]
             again = with_citations_retargeted(text, lambda written: _counted(count, _reaimed(root, name, written, changed)))
             if again != text:
@@ -478,6 +510,36 @@ def _counted(count: list[int], written: str | None) -> str | None:
     return written
 
 
+def _named(unaimed: list[tuple[str, str, str]], citing: str, written: str, aimed: str | None) -> None:
+    """A citation left as it stands in a file not the run's to write, named with where it answers
+    now; the text is not rewritten."""
+    if aimed is not None:
+        unaimed.append((citing, written, aimed))
+
+
+def _unsettled(root: Path, names: list[str]) -> list[str]:
+    """The files among `names` Git holds changes of, or does not track: another session's work,
+    perhaps, in a checkout many share."""
+    # No optional lock: a status that refreshed the index would hold it against another session's commit.
+    said = subprocess.run(
+        ["git", "--no-optional-locks", "status", "--porcelain", "-z", "--untracked-files=all", "--", "."],
+        cwd=root, capture_output=True, encoding="utf-8", check=True,
+    )
+    # Status names paths from the repository's top; the run names them from its root, which may stand below.
+    prefix = subprocess.run(
+        ["git", "rev-parse", "--show-prefix"], cwd=root, capture_output=True, encoding="utf-8", check=True
+    ).stdout.strip()
+    fields = iter(said.stdout.split("\0"))
+    held: set[str] = set()
+    for entry in fields:
+        if len(entry) > 3:
+            held.add(entry[3:])
+            # A rename or a copy names the path it came from in the field after.
+            if "R" in entry[:2] or "C" in entry[:2]:
+                held.add(next(fields, ""))
+    return sorted({path[len(prefix):] for path in held if path.startswith(prefix)} & set(names))
+
+
 def _ends_with(body: str, own: list[str]) -> bool:
     """The body's last line is the one naming its evidence, where it names any."""
     lines = [line for line in body.split("\n") if line.strip()]
@@ -517,6 +579,14 @@ def _report(brought: Brought, dry_run: bool) -> None:
         print("the line naming the evidence taken out, no file standing beside the entry:")
         for record in brought.dropped:
             print(f"  {record}")
+    if brought.skipped:
+        print("left as they stand, they or their evidence uncommitted or untracked; run again once they are committed:")
+        for record in brought.skipped:
+            print(f"  {record}")
+    if brought.unaimed:
+        print("citations left as they stand in files uncommitted or untracked, for whoever holds each to re-aim:")
+        for citing, written, aimed in brought.unaimed:
+            print(f"  {citing}: {written} -> {aimed}")
 
 
 if __name__ == "__main__":
