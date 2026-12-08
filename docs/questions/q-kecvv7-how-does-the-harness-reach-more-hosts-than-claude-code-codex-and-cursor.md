@@ -20,6 +20,8 @@ host live in the hosts edge record, [docs/edge/hosts.md](../edge/hosts.md) (the 
 [q-ziwdk4](q-ziwdk4-where-does-the-contract-a-host-must-meet-live-with-each-hosts-standing-against-it-and-the-procedure.md)).
 The record grades each host against them: Claude Code and Codex reached in full, Cursor in part,
 the entry file's rule standing in for the wake and the window it lacks.
+Since 2026-12-08 (e8557123) host standing lives in each host's own document under its
+conformance to the [hosts edge](../edge/hosts.md), never in the record.
 
 Open: which host comes fourth, and by what — users asking, hook support, or the peers' lists; and
 whether a candidate can pass the record's checks. Also bound here: noticing a host's new version,

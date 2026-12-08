@@ -26,6 +26,8 @@ stands at the [hosts edge](../edge/hosts.md). Three acts are held by that test: 
 declared file; a reply proposing text for one, sent back at its end; and the agent's `git commit`
 while a staged declared file's skill is not loaded. Cursor, which sees no skill load, is guarded in
 part.
+Since 2026-12-08 (e8557123) host standing lives in each host's own document under its
+conformance to the [hosts edge](../edge/hosts.md), never in the record.
 
 **When it is built** (the user, 2026-11-25): the guard is a reinforcement, taken up only if the
 roles and the short sessions leave skills unread (evidence: *The person on when the guard is

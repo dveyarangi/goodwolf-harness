@@ -28,7 +28,7 @@ decision 4).
 [01-0120.0030 codex-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0030-codex-refuses-a-call-that-names-a-listed-file.md),
 Planned, answers it: the same script that answers Claude Code's hook answers Codex's; a shell
 command and a patch naming a listed file are each refused and the reader's command let through,
-observed live by someone who did not build it; Codex's record at the hosts edge says what was seen
+observed live by someone who did not build it; Codex's conformance to the hosts edge says what was seen
 and what the hook does not hold, observed, never assumed from the other host.
 
 Open: what Codex's hook lets past. The plan's: whether Codex's refusal is to be held by both a

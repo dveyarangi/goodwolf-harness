@@ -34,7 +34,7 @@ told to its session, 2026-11-25.
   recorded as holding secrets, one of a copy in a host's transcript.
 - **Why what exists does not hold it**: the record that a file holds secrets is read by nobody at
   the moment of the read. Each host documents a refusal before a tool call
-  ([the hosts' records](../../edge/hosts/)); core wires none since 19356b62, and none was ever
+  ([the hosts' records](../../hosts/)); core wires none since 19356b62, and none was ever
   wired for a read.
 - **What both a guard and a notice assume**: the secrets stay in files a session can reach.
   Moving them out is the project's mending; this question is what holds until then.

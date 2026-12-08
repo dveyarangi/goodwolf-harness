@@ -36,8 +36,8 @@ decision 4).
 ## Acceptance criteria
 
 - [ ] In each of Claude Code, Codex and Cursor, in a tree that keeps a list, an agent's call that
-      names a listed file is refused and the reader shows the file with no value, or the
-      [hosts edge](../edge/hosts.md) says what that host cannot hold.
+      names a listed file is refused and the reader shows the file with no value, or that host's
+      conformance to the [hosts edge](../edge/hosts.md) says what that host cannot hold.
 - [ ] A tree that keeps no list has no refusal wired.
 - [ ] The entry file carries no rule for the refusal.
 - [ ] `/verify` passes against this ticket and the governing docs.

@@ -31,9 +31,10 @@ Proposed only, by
 [01-0120.0040 cursor-refuses-a-call-that-names-a-listed-file](../tickets/01-0120.0040-cursor-refuses-a-call-that-names-a-listed-file.md),
 Planned: Cursor's hooks before a tool and before a file is read answered by the same script as
 Claude Code's; the entry written to refuse when the hook fails; what is seen of the command-line
-agent written at the [hosts edge](../edge/hosts.md) — or the edge saying what Cursor cannot hold.
+agent written in Cursor's own document, under its conformance to the
+[hosts edge](../edge/hosts.md) — or that document saying what Cursor cannot hold.
 
-Open: all of it; Cursor's sidecar has the call refusal unobserved, its form known only from the
+Open: all of it; Cursor's own document has the call refusal unobserved, its form known only from the
 documentation of its edit refusal. The plan's: whether Cursor's refusal is to be held by both a
 rule of the host's own and the hooks, as Claude Code's is by the person's decision
 ([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)

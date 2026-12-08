@@ -86,7 +86,7 @@ A recipient's own record of its burned secrets answers three of these from a wee
 Not seen for Claude Code, and owned by no narrower question now that
 [q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
 is closed: the terminal, and a call under the mode that skips permission prompts. Not settled: which
-standing word a sidecar uses for a check taken on the host's documentation.
+standing word a host's conformance uses for a check taken on the host's documentation.
 
 Next: the update notes, with the question of which files hold secrets as the first of them, and
 with it the slice for decisions 6 and 7, its split put to the person before it is minted; then

@@ -16,7 +16,7 @@ and the person is told a session is working that is not (evidence: *The case, 20
 Known: the session mechanism's S1 keeps a bare `--wake` for a host whose hook registered none.
 Cursor is where it bites: its start hook's context never reaches the agent, and the tag the hook
 hands on reaches only later hooks, so its agent can learn no tag but the one it mints, as [Cursor's
-sidecar](../hosts/cursor.md) records under *Registration*.
+own document](../hosts/cursor.md) records under *Registration*.
 
 Proposed, neither decided: a bare `--wake` adopts the line the hook registered for the same chat; or
 Cursor's hook registers nothing, the agent's own wake the one line. Both are named in

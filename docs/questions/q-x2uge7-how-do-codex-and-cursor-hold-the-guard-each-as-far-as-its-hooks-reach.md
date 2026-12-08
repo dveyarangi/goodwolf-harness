@@ -21,6 +21,8 @@ its skill's lifetime the turn, by its `turn_id`, since its own catalog tells the
 a skill further; Cursor holds what its hooks reach, and while no hook is seen to load a skill its
 edits are not refused, the commit standing in and its reply's end able only to add a follow-up. The
 hosts edge carries each host's **Edit refusal**, **Skill load** and **Skill lifetime** as observed.
+Since 2026-12-08 (e8557123) host standing lives in each host's own document under its
+conformance to the [hosts edge](../edge/hosts.md), never in the record.
 
 **Open.** Cursor's skill load, observed live or recorded absent; Codex's three acts observed live
 by someone who did not build them.
