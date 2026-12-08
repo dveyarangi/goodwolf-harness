@@ -19,6 +19,29 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## An RFC amended to a judge's findings was shown as ready without another pass — 2026-12-08
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-08T09:09Z — a fimonitor session; the instant is the one fimonitor's orchestrator told the keeper at, on the person's word; registered in fimonitor's own register.
+
+**Rules in play:** `/plan`'s *Repeat validation until no load-bearing ambiguity, contradiction, or
+unverified assumption remains*.
+
+**What happened.** On an RFC, the second judge pass found six substantive problems. The session
+amended the RFC to them and showed it as ready for `/implement`, with no third pass.
+
+**Why it did not fire.** The rule names the state to reach and no evidence of reaching it, so
+amending to the findings was read as reaching it. This is fimonitor's reading.
+
+**Proposed amendment** — fimonitor's, a mechanical gate: each judge pass writes its verdict into the
+RFC with its date, *nothing blocking* or what blocks; a check refuses an RFC as ready for
+`/implement` whose last verdict is not *nothing blocking*, or whose text changed after it; and
+`/implement` runs the check before it starts. The plan and implement skills are the practice
+session's; sent to it 2026-12-08.
+
+**Disposition:** open.
+
 ## A list of names was proposed before its consumers were known — 2026-12-06
 
 **Source, no case yet:**
@@ -864,6 +887,18 @@ would have shown either of them the other.
 **Source, no case yet:**
 
 - Claude desktop app · claude-fable-5-2 · 2026-11-24T04:29Z — the keeper's chat `1981de0e-7693-4931-aeab-4881f9fa0065` and the path's session; the instant is that session's last activity as the app listed it, and the model is the one the keeper's session reported itself running on.
+
+**Struck 2026-12-08 — a fifth time, in a recipient.** In fimonitor, one session sent another a
+design point of its own work, framed as one the receiver's edge might want. The receiver put it to
+the person in its own decisions table: S9's last sentence was in play and the framing was read as
+naming the decision's owner. fimonitor's orchestrator proposes a rewording, S9 reading a decision
+"from what it decides however its message frames it"; the entry, struck past its second time,
+already takes the mechanical amendment it names above, the record of which session put a wait,
+and the rewording goes to the store's session with it.
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-08T09:09Z — a fimonitor session; the instant is the one fimonitor's orchestrator told the keeper at, on the person's word; registered in fimonitor's own register.
 
 ## A criterion the person had set aside kept a working ticket open, and a second ticket was made to wait on it — 2026-11-16
 
