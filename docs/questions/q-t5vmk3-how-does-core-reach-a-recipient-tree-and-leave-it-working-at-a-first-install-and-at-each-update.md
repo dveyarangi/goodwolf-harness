@@ -34,7 +34,9 @@ A first install arrives, the local file seeded empty
 case, 2026-11-21*; *From a production tree, 2026-11-24*; *Met in a recipient, 2026-11-27*):
 an announce stamp that git lengthens reads as an edit in core; the citation reader takes a code
 block's text for a link; the entry file is rewritten at every update; a core rule landing beside
-a local rule on the same ground goes untold; a per-clone part such as the pre-push hook is not written after the clone was
+a local rule on the same ground goes untold; an update arrives with every gate passed while a
+check it ships fails the tree — the store's form in fimonitor, 2026-12-08, its migration the
+store's to ship, whether the arrival runs or reports it this question's; a per-clone part such as the pre-push hook is not written after the clone was
 linked; a skill an update renames leaves the project's links to it dead. Also open: the loader
 links misjudged under Codex,
 [q-y7wq6e](q-y7wq6e-why-did-an-update-run-by-codex-judge-correct-loader-links-wrong.md); the
