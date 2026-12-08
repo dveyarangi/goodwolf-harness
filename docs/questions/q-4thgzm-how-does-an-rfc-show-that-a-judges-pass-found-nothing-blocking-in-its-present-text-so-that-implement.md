@@ -1,7 +1,7 @@
 # q-4thgzm How does an RFC show that a judge's pass found nothing blocking in its present text, so that /implement starts only on such an RFC?
 
 - **record of** what it intends to become
-- **part of** q-oehis2
+- **part of** q-kjd6ej
 - **state** open
 - **realizes** derived
 - **rung** self-improvement: a rule
@@ -22,12 +22,15 @@ fimonitor proposes a mechanical gate: each judge pass writes its verdict into th
 blocking* or what blocks; a check refuses the RFC as ready while its last verdict blocks or its text
 changed after it; `/implement` runs the check before it starts.
 
-Proposed here, narrower: only the passing verdict is written — a blocking one becomes the
-amendment itself — as one RFC header line carrying the date and a fingerprint of the rest of the
-text, so any amendment voids it with no date to compare; `/plan` stamps it on a judge's clean pass,
-`/implement` starts on an RFC only where the check finds the stamp matching. Its cost: about twenty
-words across the two skills, against the person's ask that skill texts only shrink
-*(the user, 2026-12-04)*, and a script with its tests.
+A judge's verdict goes into the record it is of *(the user, 2026-10-23, [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md) decision 2)*, so
+fimonitor's shape follows a standing decision. Proposed here: every verdict a line in the RFC, its
+date, *nothing blocking* or what blocks, and a fingerprint of the rest of the text, so an amendment
+after it shows with no date to compare; `/implement` starts only where the last verdict is *nothing
+blocking* and its fingerprint matches, a script checking both. A verdict line carries the family of
+each blocking finding where
+[q-3ifhva](q-3ifhva-when-do-an-rfcs-passes-stop-for-a-load-bearing-decision-it-lacks-a-second-blocking-finding-of-one.md)
+is answered so. Its cost: about twenty words across the two skills, against the person's ask that
+skill texts only shrink *(the user, 2026-12-04)*, and a script with its tests.
 
 Next: the person's word on the shape, at this tree's dial for a rule; nothing is built before it.
 
