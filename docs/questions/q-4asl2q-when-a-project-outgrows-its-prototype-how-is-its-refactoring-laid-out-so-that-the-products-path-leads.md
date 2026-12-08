@@ -1,0 +1,35 @@
+# q-4asl2q When a project outgrows its prototype, how is its refactoring laid out so that the product's path leads it stage by stage, instead of opening everywhere at once?
+
+- **record of** what it intends to become
+- **part of** q-fjlob4
+- **state** open
+- **rung** self-improvement: the method
+- **opened** 2026-12-08T22:08:02Z
+- **struck** 0, last 2026-12-08T22:08Z
+
+## Where it stands
+
+Two recipients, fimonitor and game-delta, went from a prototype to a restructuring that opened a
+storm of problems *(the person, 2026-12-09)*. Read from their git and records (evidence: *Two
+recipients' restructurings, 2026-12-09*): the one restructuring laid out as ordered steps
+finished; the two laid out as an end state handed to many sessions at once did not, and what
+surfaced was mostly defects already there, found by the method's own review run over the whole
+end state, with friction between sessions on top. In neither tree did a roadmap order the work;
+fimonitor wrote one only after the person objected. Neither used `/review-architecture`.
+
+The person's guess, not decided: a refactoring advances beside the product's path and is led by
+it; robustness is paid at the stage that needs it, and at the start a seam marked in the
+architecture is enough; its time may be noticed automatically; `/review-architecture` may be
+revived for it.
+
+Near it: what `/review-architecture` owns,
+[q-a2mmjn](q-a2mmjn-what-does-review-architecture-own.md), whose proposed list already holds
+*offer deepening as refactor tickets* and *run again as the project grows*; the weight a stage
+carries, [q-p2tgdv](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md);
+the path ahead, [q-huss2x](q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md).
+
+Open: what marks a refactoring's time; what lays it out against the product's path, and which
+mechanism owns that; what a marked seam holds before its stage comes.
+
+Next: the person decides which session shapes it, and whether an outside read of how others stage
+a restructuring is wanted first.
