@@ -20,9 +20,13 @@ Agreed: what is audited is the harness, never the project, and the method's name
 (the user, 2026-11-29). The method stays here until a second audit has run by it, in game-delta, and
 the skill is built from the two (the user, 2026-12-08, decision 2).
 
-Open: what game-delta's audit must not read, and whether its own sessions may be polled — the
-person's, before round 0. Next: the second audit, run by the audit and maintenance session; it
-waits on the person for those bounds.
+game-delta stands on core 1e4ac9ad since 2026-12-09, updated from a32a0fff by the keeper's session
+(its commits local, the push the person's); it closes no file to agents yet.
+
+Open, the person's, before round 0: what game-delta's audit must not read, and whether its own
+sessions may be polled; and whether the audit runs now, over its history under the old core, or
+waits until game-delta has worked under the new one. Next: the second audit, run by the audit and
+maintenance session.
 
 ## Decisions
 
