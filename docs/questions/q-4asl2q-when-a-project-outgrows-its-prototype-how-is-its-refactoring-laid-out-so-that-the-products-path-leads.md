@@ -49,9 +49,11 @@ a known fault that cuts across the whole is marked as a seam in the architecture
 stage when a product need first touches it (decision 1). A defect already there that a stage
 surfaces is recorded where the project keeps its work and kept out of the stage's change, which
 its review judges alone; it takes its stage when a product need first touches it, save one the
-stage cannot stay working over, which becomes the stage's prerequisite (decision 2).
+stage cannot stay working over, which becomes the stage's prerequisite (decision 2). A restructuring's time is marked when the planning
+of a product ticket — its impact or its plan — finds the restructuring that prepares the feature
+larger than the feature; it is laid out from that need, as its first stage (decision 3).
 
-Next: what marks a restructuring's time.
+Next: how a due restructuring is laid out into stages, and where parallel work may run.
 
 ## Decisions
 
@@ -64,5 +66,10 @@ Next: what marks a restructuring's time.
    stage when a product need first touches it, save one the stage cannot stay working over, which
    becomes the stage's prerequisite *(the person, 2026-12-09, «Yes, kept out»)*. Not: fixed as found,
    which takes a stage's boundary away.
+3. A restructuring's time is marked when the planning of a product ticket — its impact or its
+   plan — finds the restructuring that prepares the feature larger than the feature; it is laid out
+   from that need, as its first stage *(the person, 2026-12-09, «When planning finds it»)*. Not: a
+   measured signal of churn and complexity, weak on a young prototype; nor the person calling it,
+   which nothing prompts.
 
 Evidence: [q-4asl2q](evidence/q-4asl2q.md)
