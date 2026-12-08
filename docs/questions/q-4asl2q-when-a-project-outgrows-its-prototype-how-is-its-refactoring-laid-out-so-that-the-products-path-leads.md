@@ -35,7 +35,15 @@ mechanism owns that; what a marked seam holds before its stage comes.
 Agreed: Практика shapes it, its zone holding `/review-architecture`, `/ticket` and `/impact`, with
 Путь for the roadmap *(the person, 2026-12-09, «Практика, Путь helps»)*.
 
-Next: Практика takes it up; an outside read of how others stage a restructuring, recommended
-before the shape is drawn, is not yet decided.
+An outside read of how others stage a restructuring ran, on the person's word (evidence: *An
+outside read of how a restructuring is staged, 2026-12-09*): nine accounts, none tested on a case
+like these. They meet on one goal at a time kept green, the defects already there recorded and kept
+out of the change, parallel work only where it is mechanical and split into independent pieces,
+and order by where change is about to land; they part on whether the product or the risk sets that
+order. It found the question assuming, among others, that the product knows what it needs next,
+that the flood of old defects is the parallel layout's cost rather than a missing rule of scope,
+and that a rewrite is out.
+
+Next: the align, its first decision what leads the order — the product's next need or the risk.
 
 Evidence: [q-4asl2q](evidence/q-4asl2q.md)
