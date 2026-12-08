@@ -4,6 +4,7 @@
 - **part of** q-fjlob4
 - **state** open
 - **rung** self-improvement: the method
+- **asks** the person, 2026-12-08
 - **opened** 2026-12-08T22:08:02Z
 - **struck** 0, last 2026-12-08T22:08Z
 
