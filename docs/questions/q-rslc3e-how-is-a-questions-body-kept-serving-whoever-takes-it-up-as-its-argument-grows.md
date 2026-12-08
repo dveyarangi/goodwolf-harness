@@ -36,6 +36,13 @@ as Q7 in the entry file (55d0eab0, v156); the `at` off an open question and the 
 on Claude Code remind it. A `/clear` the person types leaves nobody to rewrite; one the session
 makes itself comes after its rewrite.
 
+A tree that received the check without the move had no way to its form: fimonitor, updated to core
+686224ac, failed it on 104 entries' sections. `bring_to_form.py` ships for it, once in each tree:
+dated sections to the evidence, the rest kept in the entry under `Where it stands`, every citation
+of a moved heading re-aimed; what holds now is the tree's sessions' to write, and the run names
+it. Judged four times by fresh readers on fimonitor's store and mended on their findings: the check
+passes after it, no citation breaks, a second run changes nothing.
+
 Open: whether an open question with no body must have one — about 45 have none; the agent's lean, not.
 
 Next: the bodiless questions are put to the person, and this question closes.

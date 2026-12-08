@@ -138,6 +138,7 @@ roles, is an open question of the store.
 | saying which straw dogs are due | `.agents/scripts/gw/questions.py` | |
 | carrying the hook wiring into a recipient tree | `.agents/scripts/gw/harness.py` | |
 | migrating a store whose ids say where a question sits to ids that never change, once in each tree | `.agents/scripts/gw/migrate_ids.py` | |
+| bringing each entry's body in a store that predates the form to it, once in each tree | `.agents/scripts/gw/bring_to_form.py` | |
 | removing this mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
 
 ## Install adds, uninstall removes
@@ -153,6 +154,8 @@ roles, is an open question of the store.
 | its tests | `.agents/scripts/gw/test/test_questions.py`; the marks hook's, `TheMarksAtATurnsEnd` in `.agents/scripts/gw/test/test_sessions.py` |
 | the one-time migration | `.agents/scripts/gw/migrate_ids.py` |
 | its tests | `.agents/scripts/gw/test/test_migrate_ids.py` |
+| the one-time bringing to the form | `.agents/scripts/gw/bring_to_form.py` |
+| its tests | `.agents/scripts/gw/test/test_bring_to_form.py` |
 | the shelf of Claude Code's hook wiring | `.agents/skills/questions/hooks/.claude/settings.json` |
 | the shelf of Codex's hook wiring | `.agents/skills/questions/hooks/.codex/hooks.json` |
 | the shelf of Cursor's hook wiring | `.agents/skills/questions/hooks/.cursor/hooks.json` |
