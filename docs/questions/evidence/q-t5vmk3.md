@@ -177,3 +177,15 @@ above, met a second time, and this time by the skill's own step. 86 tracked name
 `docs/cases` run past 131 characters, the room a clone 128 deep leaves. Tried by the keeper the
 same day in a folder 77 deep: a plain clone fails its checkout, one with
 `-c core.longpaths=true` checks out clean.
+
+## game-delta's update, 2026-12-09 — arrived, the migration met other sessions' text
+
+Run by game-delta's Оркестратор at the person's word («игре передай обновляться»): core a32a0fff →
+1e4ac9ad, `arrived: true` from the incoming ref's installer and from `--check`; core in ce25764
+(86 paths), the store brought to form in 47179ff (33 entries, 14 citations re-aimed); neither
+pushed, the tree's own L4 leaving a push to the person. Two frictions, as its keeper reported:
+`bring_to_form.py` takes the working tree whole and has no way to skip a path, while one entry
+stood in form at HEAD and out of form in another session's uncommitted text — the keeper ran it
+on a copy of HEAD and carried 55 files over by hand; and the tree's commit gate refuses lines an
+installer writes, so each of 141 paths was declared by hand — the gate the tree's own, met again
+at every update. The store's check left 50 findings of content for the owning sessions.
