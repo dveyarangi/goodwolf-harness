@@ -263,10 +263,19 @@ listed file is in work ([q-wjv4mi](../questions/q-wjv4mi-how-does-claude-code-re
 ticket 01-0120.0010); DriftSense's register holds the secret's entry, struck four times and open.
 After this round, 2026-11-28, core's harness skill tells how a project closes such a file to
 agents: a line in `local.closed.txt`, then an update (`.agents/skills/harness/SKILL.md`, *Files
-closed to agents*, `e4caf407`). Which of DriftSense's files go on it the person says.
+closed to agents*, `e4caf407`). Which of DriftSense's files go on it the person says. On
+2026-11-30 the host's refusal of a call that names a listed file landed in core
+([01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md)).
 
 **For the person to set:** whether any read of a file that holds secrets is acceptable — a refusal
 at the host, or reading allowed with printing refused; the next round on safety judges against it.
+Set on 2026-12-08 — the decision on secrets in
+[q-2iboch](../questions/q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md)
+how-does-the-harness-fare-in-a-project-that-runs-it. A secret's value printed into a session's
+context fails, and so does a read of a file the project closed to agents; a read of a file that
+holds secrets and is not closed is counted and told to the project as one to close. By that
+standard this round's 11 values printed are 11 failures, if the pattern took them rightly; its 77
+reads are counted, not failed, since DriftSense had closed no file then.
 
 **What it taught about auditing a project's harness:** an audit that reads for secrets carries the
 risk it measures: every count here was taken by hash in memory, and a reader's first probe of the
@@ -314,5 +323,5 @@ sessions; DriftSense's own, through rounds 0–3, to its Harness session. What n
 could judge, because nothing written says what working means, waits on the person: the cost a
 method's steps may take, the person's load, how a citation of code should hold, and what reading of
 secrets is acceptable. The next audit judges against what the person sets. Set since, on
-2026-12-04: the cost, the person's load and the citation of code, each under its round's *For the
-person to set*.
+2026-12-04: the cost, the person's load and the citation of code; on 2026-12-08, secrets — each
+under its round's *For the person to set*.

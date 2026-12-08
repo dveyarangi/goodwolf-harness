@@ -6,7 +6,7 @@
 - **rung** development: a product slice, self-improvement: the method
 - **asks** the person, 2026-12-04
 - **opened** 2026-11-26T23:12:43Z
-- **struck** 1, last 2026-12-04T09:41Z
+- **struck** 2, last 2026-12-08T16:24Z
 
 ## Where it stands
 
@@ -41,12 +41,15 @@ live record leads to the code it speaks of, and its claim still holds; a record 
 left out. By that standard round 4 fails: 8 of 15 citations read led elsewhere (the decision on
 citations, below).
 
-Open: one standard no written thing sets, so no round could judge it — what reading of secrets is
-acceptable. Where the method lives so that the next audit runs it is
+Set: the standard for secrets. A secret's value printed into a session's context fails, and so
+does a read of a file the project closed to agents; a read of a file that holds secrets and is not
+closed is counted and told to the project as one to close (the decision on secrets, below).
+
+All four standards are set. Where the method lives so that the next audit runs it is
 [q-2xrz7u](q-2xrz7u-where-does-the-method-of-cores-audit-of-the-harness-in-a-project-live-so-that-the-next-audit-in.md)'s.
 
-Next: the person sets the standard for secrets, and the next audit judges against all four; it
-waits on the person.
+Next: the next audit judges against the four standards, run as q-2xrz7u where-does-the-method-of-auditing-the-harness-live
+settles; whether rounds 4 to 6 go to DriftSense's Harness session waits on the person.
 
 ## Decisions
 
@@ -95,5 +98,16 @@ waits on the person.
   does-maintain-hold-a-records-citation-of-code-in-another-repository's. Not chosen: setting a
   means now, which would answer that question before its own align and measure the means kept
   rather than the code reached. *(the user, 2026-12-04: «Судить по исходу»)*
+- **Secrets are judged by what the harness promises: the value kept out, a closed file refused.**
+  - **A failure:** every secret's value printed into a session's context, and every read of a
+    file the project closed to agents.
+  - **Counted, not judged:** a read of a file that holds secrets and is not closed; each such file
+    is told to the project as one to close.
+  - **Measured:** as round 5 did, by hash in memory, printing nothing.
+
+  Which files are closed is the project's, set by the person. Not chosen: every read of a file
+  that holds secrets as a failure, closed or not — it would fail the reads the work needs, 41 of
+  the product's settings in round 5, and judge how the project laid out its keys rather than the
+  harness. *(the user, 2026-12-08: «Значение не в контексте»)*
 
 Evidence: [q-2iboch](evidence/q-2iboch.md)
