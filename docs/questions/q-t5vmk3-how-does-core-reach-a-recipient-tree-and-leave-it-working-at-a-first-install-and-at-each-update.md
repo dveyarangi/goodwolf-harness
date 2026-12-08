@@ -5,7 +5,6 @@
 - **state** open
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** the user, 2026-10-11: seven first installs in a day, the hook wiring stands; 2026-10-25: core works on Windows with long paths off and in any script, names fitted to a clone 128 deep, the store renamed to fit, the hook saying why a store is cut short (01-0010.0230); still open: the loader-link misjudgement and the release flow
-- **asks** the person, 2026-12-08
 - **opened** 2026-10-13T14:38:27Z
 - **struck** 5, last 2026-12-08T17:39Z
 
