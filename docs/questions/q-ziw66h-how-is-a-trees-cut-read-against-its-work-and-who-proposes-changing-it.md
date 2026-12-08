@@ -36,6 +36,12 @@ it checked which role eats its window fastest, a hint that its zone is overloade
 use subagents more; the agent's reading of how — from the host's transcripts by a script, per role,
 the window at each piece of work's release and what filled it — is not decided.
 
+A second reading is in use in a recipient (evidence: *Two sessions writing one file, read in a
+recipient — 2026-12-09*): game-delta's rule takes a file written by two sessions as the sign that the
+boundary between them has gone stale, counted from its own commit gate's record of the paths each
+session wrote; that count — 68 of 231 paths — preceded the one restructuring of two trees that
+finished. No script of core's was found keeping such a record; whether `/pack` reads it, and from what, is for the plan's pass.
+
 Open: the plan's shape worked anew to those decisions, the ticket's text and criteria with it; an
 installed block's place in a zone; how `/pack` lists the files with no holder, tried on this tree
 first.
