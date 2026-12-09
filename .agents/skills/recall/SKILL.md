@@ -10,8 +10,7 @@ bears on the item in flight, following its references until they converge; surve
 only when nothing is in flight.
 
 - Session records, `tickets/done` and `rfc/done` are dated snapshots: read them for *why*, never
-  for *whether* something is still open. `git status` and the recent log are part of the state:
-  uncommitted work is some session's.
+  for *whether* something is still open. `git status` and the recent log are part of the state.
 - An open ticket whose work has landed but whose criteria are not all checked is unfinished: the
   still-open ticket is the evidence, never a session record. It is a candidate like any other.
 - Every question you surface as open cites its entry in the store; one with no entry is opened

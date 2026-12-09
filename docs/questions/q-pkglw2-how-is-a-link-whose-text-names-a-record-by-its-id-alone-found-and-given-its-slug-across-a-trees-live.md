@@ -18,7 +18,11 @@ record — `[q-xxxxxx](…)`, `[NN-NNNN](…)` — nothing finds or mends. game-
 own tree (about 280 links in 98 files): it skips uncommitted files and records of what happened,
 and checks that stripping the slugs it added gives HEAD back; its orchestrator offers it to core
 as a check and a mend (Хранитель, 2026-12-09). Near it: a commit subject naming an id alone, in the
-rule-failure register at 88aeaf83.
+rule-failure register at 88aeaf83. Bare ids outside links as well: the maintenance pass with
+no person found 64 `lean` or `answer` lines in this tree's store naming a ticket by its id alone,
+q-ktwi2e's lean «01-0016 elects the owner» among them, against P9; game-delta's script reads links,
+so (A) would take these in as a case of its own; their mend waits on this choice (Хранитель,
+2026-12-09).
 
 Options, for the person:
 

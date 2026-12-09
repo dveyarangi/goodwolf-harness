@@ -6,10 +6,8 @@ This shelf owns the shape of the store's records: an entry and its body.
 
 One file in `docs/questions/`, named `<id>-<slug>.md`, the slug made by the script from the
 question's words as it was opened — so phrase a question short — and kept for good: a reword
-changes the title alone. Tier 2: read by the script, and by a person through
-the questions skill. It stays where it is, closed or not, and is never deleted; once it and every
-question below it is neither open, deferred nor suspect, and no question held open depends on any
-of them, it is finished, and the window leaves it out.
+changes the title alone. Tier 2: read by the script, and by a person through the questions skill.
+It stays where it is, closed or not, and is never deleted.
 
 ```md
 # q-7f3k2a Which package manager do we use?
@@ -36,15 +34,14 @@ a closed entry carries its **answer**. **realizes** is the trace link, kept as w
 resolved; a question without one carries its nearest ancestor's. **rung** is the question's
 highest rung on each ladder it touches, `<ladder>: <rung>`, comma-separated, each ladder once; the
 rungs' names and order are each ladder's. **asks** is `the person, <date>`: an open question
-waiting on the person's decision, shown by every wake until it is answered or closes; `unask` or a
-close ends it, a merge or
-a supersession carries it to its open target. **opened** is the second the question was opened;
-siblings stand in its order. The state is `open` or
+waiting on the person's decision, shown by every wake until it is answered, closes, or its wait is
+sent at a cut where nothing else waits on it (S12 a part cut for a session takes what the others carry for it); a merge or a supersession
+carries it to its open target. **opened** is the
+second the question was opened; siblings stand in its order. The state is `open` or
 `closed:<kind>`, with `, suspect` after it at most.
 
 **The id never changes**: `q-` and six characters of lowercase base32, a letter and a digit among
-them, given when the question opens. Its place is its **part of** alone, so a move rewrites that
-part and nothing else, and a reword changes the title alone.
+them, given when the question opens. Its place is its **part of** alone.
 
 ## The body
 
@@ -54,12 +51,12 @@ in this order, and nothing else:
 
 - `## Where it stands` — the question as it stands, for a reader arriving cold: the problem, the
   shape agreed so far, told from what is only proposed, what is open, and last the next step and
-  what waits on the person. Rewritten whole whenever a decision lands, and as a session leaves it
-  where the work on it moved; it holds no history. A question a ticket answers carries it.
+  what waits on the person. Rewritten whole whenever a decision lands; it holds no history. A
+  question a ticket answers — the one its `Answers` names — carries it; a child the same ticket
+  owns needs none: the answered question's `Where it stands` holds it.
 - `## Decisions` — a decision with nowhere to land yet is an item, `- ` or `N. `, and takes
   `→ <link>` to its home when it lands. A decision that refused an alternative names it and why,
-  after `Not:`. The script reads the list at `close` and in the check; prose between the items and
-  a fenced block hold no decision.
+  after `Not:`. Prose between the items and a fenced block hold no decision.
 - Last, where it has evidence, the line `Evidence: [<id>](evidence/<id>.md)`.
 
 `docs/questions/evidence/<id>.md` holds the dated evidence — the case, a discovery's material, an

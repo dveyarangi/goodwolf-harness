@@ -59,12 +59,15 @@ the session and mark it seen. At a turn's end, where the host has a hook there �
 `Stop` — the store reads the finished reply and keeps the marks of its decisions. From the first line
 opening with ⚖️ on, a wait is named by the first question in a table's row, and in the decision
 told out under a ⚖️ heading, the rows between left out — linked to its entry, else by its id as
-written; each such open question asks the person, save one in another running session's work,
-which is that session's to put and is never written. No reply takes a mark off: only the person's
-answer does, by the `unask` that records it, or the question's close — a mark lost costs a wait, a
-stale one a line: a marked wait whose answer the question already records is reported as taken and
-its mark taken off, never brought again *(q-2cbkvs what-must-a-decision-put-to-the-person-carry
-decision 8)*.
+written; each such open question asks the person, save one in another running session's work — at
+or under the question it stands on, unless this session stands there too or below it, or in a
+unit it holds — which is that session's to put and is never written; one both stand on is both
+sessions'. No reply takes a mark off: the `unask` that records the person's answer does, or the
+question's close, or the `unask` a session makes as it sends a wait at a cut to the session the
+part was cut for, where nothing else waits on it (S12 a part cut for a session takes what the
+others carry for it) — a mark lost costs a wait, a stale one a line: a marked wait whose answer the
+question already records is reported as taken and its mark taken off, never brought again
+*(q-2cbkvs what-must-a-decision-put-to-the-person-carry decision 8)*.
 Nothing is said back. The window lists the branch's marks, the rows the reply shows.
 Before a send to another session, Claude Code's call before a tool, wired on this mechanism's
 shelf, runs the session mechanism's refusal of a message without its wait line.
@@ -126,7 +129,7 @@ roles, is an open question of the store.
 | checking the store | `.agents/scripts/gw/questions.py` | |
 | finding, at a maintenance, an open question a decision in force answers or makes moot, and putting it to the person or marking it as asking them | `.agents/skills/maintain/SKILL.md` | |
 | reading the store at a session's wake: the most struck, what asks the person, the deferred, the straw dogs due | `.agents/scripts/gw/questions.py` | |
-| marking an open question as asking the person, shown by every wake until it is answered or closes, closed on the person's word | `.agents/skills/questions/SKILL.md` | |
+| marking an open question as asking the person, shown by every wake until it is answered or closes, closed on the person's word; its mark taken off by the session that sends its wait at a cut, where nothing else waits on it (S12 a part cut for a session takes what the others carry for it) | `.agents/skills/questions/SKILL.md` | |
 | <straw-dog question="q-huss2x">reading the path ahead at the wake and on request: the roadmap's rows, the work in hand, what was touched lately with no ticket, the candidates with their reasons and the running sessions beside each, the roots</straw-dog> | `.agents/scripts/gw/questions.py` | |
 | writing the session's leans | `.agents/skills/conclude/SKILL.md` | |
 | leaving a finished subtree out of the window, where it stands | `.agents/scripts/gw/questions.py` | |
@@ -137,8 +140,8 @@ roles, is an open question of the store.
 | holding a ticket's open questions under the question it answers | `.agents/skills/ticket/TICKET-FORMAT.md` | |
 | saying which straw dogs are due | `.agents/scripts/gw/questions.py` | |
 | carrying the hook wiring into a recipient tree | `.agents/scripts/gw/harness.py` | |
-| migrating a store whose ids say where a question sits to ids that never change, once in each tree | `.agents/scripts/gw/migrate_ids.py` | |
-| bringing each entry's body in a store that predates the form to it, and an owner an older `assign` named by its record's id alone to its slug, once in each tree | `.agents/scripts/gw/bring_to_form.py` | |
+| <straw-dog question="q-ubd6uz">migrating a store whose ids say where a question sits to ids that never change, once in each tree</straw-dog> | `.agents/scripts/gw/migrate_ids.py` | |
+| <straw-dog question="q-rslc3e">bringing each entry's body in a store that predates the form to it, and an owner an older `assign` named by its record's id alone to its slug, once in each tree</straw-dog> | `.agents/scripts/gw/bring_to_form.py` | |
 | removing this mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
 
 ## Install adds, uninstall removes
@@ -152,10 +155,10 @@ roles, is an open question of the store.
 | its rules file | `.agents/mechanisms/questions/questions.rules.md` |
 | the store's script | `.agents/scripts/gw/questions.py` |
 | its tests | `.agents/scripts/gw/test/test_questions.py`; the marks hook's, `TheMarksAtATurnsEnd` in `.agents/scripts/gw/test/test_sessions.py` |
-| the one-time migration | `.agents/scripts/gw/migrate_ids.py` |
-| its tests | `.agents/scripts/gw/test/test_migrate_ids.py` |
-| the one-time bringing to the form | `.agents/scripts/gw/bring_to_form.py` |
-| its tests | `.agents/scripts/gw/test/test_bring_to_form.py` |
+| <straw-dog question="q-ubd6uz">the one-time migration</straw-dog> | `.agents/scripts/gw/migrate_ids.py` |
+| <straw-dog question="q-ubd6uz">its tests</straw-dog> | `.agents/scripts/gw/test/test_migrate_ids.py` |
+| <straw-dog question="q-rslc3e">the one-time bringing to the form</straw-dog> | `.agents/scripts/gw/bring_to_form.py` |
+| <straw-dog question="q-rslc3e">its tests</straw-dog> | `.agents/scripts/gw/test/test_bring_to_form.py` |
 | the shelf of Claude Code's hook wiring | `.agents/skills/questions/hooks/.claude/settings.json` |
 | the shelf of Codex's hook wiring | `.agents/skills/questions/hooks/.codex/hooks.json` |
 | the shelf of Cursor's hook wiring | `.agents/skills/questions/hooks/.cursor/hooks.json` |
@@ -176,7 +179,7 @@ roles, is an open question of the store.
 | <straw-dog question="q-2zouxq">the ticket maintainer, for the live tickets the counters count and the path reads</straw-dog> | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the product document's reader, for how much of each answer is built, which the path shows | `.agents/scripts/gw/product.py` | `product` |
 | the roadmap's keeper — its rows the path prints first, once the person has ordered the work | `.agents/skills/pathfinder/SKILL.md` | `pathfinder` |
-| the mover, which the migration moves the entries with | `.agents/scripts/gw/move_doc.py` | `ticket` |
+| <straw-dog question="q-ubd6uz">the mover, which the migration moves the entries with</straw-dog> | `.agents/scripts/gw/move_doc.py` | `ticket` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it
@@ -201,7 +204,9 @@ roles, is an open question of the store.
   reminder for the one it leaves.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names
   the straw dogs due, whose text `/maintain` rewrites, and every open question asking the person, which
-  `/recall` puts to them as a decision until it is answered or closes *(the user, 2026-10-25 and 2026-10-26)*.
+  `/recall` puts to them as a decision until it is answered or closes *(the user, 2026-10-25 and 2026-10-26)*;
+  S12 (a part cut for a session takes what the others carry for it) adds the `unask` of the session
+  that sends its wait at a cut.
 - **The fingerprint of each session's last window**, outside the tree — *what exists* — read by the script alone,
   to tell whether anything moved; a start or a compaction clears it.
 - **The hook wiring** — *what must always hold* — read by the installer, which merges each shelf
@@ -214,7 +219,9 @@ roles, is an open question of the store.
   harness mechanism's hook line, `entry_notice.py`: the payload as the host wrote it, and the host,
   the event and the session it speaks for.
 - **The check's report** — *what exists* — read by `/maintain` at its pass, by `/verify` through the
-  verification set and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method.
+  verification set and by the pre-push check, `harness.py --pre-push`, at a push that carries a file
+  of the method, and by the CI run at every push and pull request where the project holds core's
+  workflow.
 - **The former ids** — *what happened* — `docs/questions/former-ids.md`, written once by the
   migration: each old id beside the id it has now, read by the script to tell a session naming an
   old id where it went, and by a person reading history.

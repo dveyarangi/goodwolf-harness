@@ -17,9 +17,10 @@ a decision not landed in its home, a change of its own not committed, drift met 
 unrepaired, a message held for another session — and finish or name each.
 
 Write one session record under `docs/sessions/`, named `NNNN-<YYYYMMDD>-<name>.md`, its number
-the next after the highest there and its name a few words of what the session did: the account of what happened, for a reader who has the tree and not the transcript,
-by its decisions rather than its commits. It opens with `- **record of** what happened`, the line
-after its title, and holds:
+the next after the highest there and its name a few words of what the session did — tier 2, read
+by the next session's `/recall`, and kept by design: the account of what happened, for a reader
+who has the tree and not the transcript, by its decisions rather than its commits. It opens with
+`- **record of** what happened`, the line after its title, and holds:
 
 - Each decision with what chose it: the alternatives weighed, what refuted them, and the
   correction that turned the answer, in the user's words where the wording carried the point. The

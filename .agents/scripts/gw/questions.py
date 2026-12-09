@@ -100,7 +100,8 @@ _FORMER_ROW = re.compile(r"^\| *(q-\d{4,}(?:\.\d{4})*) *\| *(q-[a-z2-7]{6}) *\|"
 ID_ALPHABET = "abcdefghijklmnopqrstuvwxyz234567"
 # `asks`: an open question waits on the person's decision and every wake shows it until it is answered or closes
 # (q-re6h4k how-does-what-a-pass-leaves-for-the-person-wait-in-the-wake-until-it-is-settled, the
-# user, 2026-10-25).
+# user, 2026-10-25), or its wait is sent at a cut where nothing else waits on it (S12 a part cut for a session takes what the
+# others carry for it).
 PARTS = ("record of", "part of", "depends on", "state", "owner", "answer", "realizes", "rung", "lean", "asks", "opened", "struck")
 _ASKS = re.compile(r"^the person, (\d{4}-\d{2}-\d{2})$")
 # A trace link names each answer by its reference and its name, as a ticket is named by id and
@@ -2165,11 +2166,13 @@ def _named_under_the_table(reply: str) -> list[str]:
 def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
     """At a turn's end, the reply's decisions kept on the store (q-2cbkvs
     what-must-a-decision-put-to-the-person-carry decisions 3, 4, 7 and 8): each open question named
-    under them asks the person. No reply takes a mark off: the person's answer does, by the `unask`
-    that records it, or the question's close — a mark lost costs a wait, a stale one a line. A mark
-    in another running session's work is that session's to put (S9 a unit another session holds
-    is not worked without the person's word), and is not written. A write another writer refused
-    is tried again on what it wrote."""
+    under them asks the person. No reply takes a mark off: the `unask` that records the person's
+    answer does, or the question's close, or the `unask` a session makes as it sends a wait at a cut
+    to the session the part was cut for, where nothing else waits on it (S12 a part cut for a
+    session takes what the others carry for it) — a mark lost costs a wait, a stale one a line. A
+    mark in another running session's work is that session's to put (S9 a unit another session
+    holds is not worked without the person's word), and is not written. A write another writer
+    refused is tried again on what it wrote."""
     waits = _named_under_the_table(reply)
     for attempt in range(1, MARK_ATTEMPTS + 1):
         store = read_store(root)
@@ -2616,8 +2619,8 @@ def _calls() -> argparse.ArgumentParser:
     closing.add_argument("pointer", nargs="?", help="what the questions skill's Closing names for the kind")
     of_question("suspect", "mark a question's answer to be re-read")
     of_question("clear", "lift the mark")
-    of_question("ask", "mark an open question as asking the person, shown by every wake until it is answered or closes")
-    of_question("unask", "take the mark off a question the person has answered")
+    of_question("ask", "mark an open question as asking the person, shown by every wake until it is answered, closes, or its wait is sent at a cut where nothing else waits on it")
+    of_question("unask", "take the mark off a question the person has answered, or whose wait was sent at a cut to the session the part was cut for, where nothing else waits on it")
     of_question("lean", "write a question's lean").add_argument("text")
     of_question("assign", "name the record of the work that answers a question").add_argument("text", metavar="path")
     of_question("realize", 'write the answers a question realizes, `A7 "<name>", ...`, or `derived`').add_argument(

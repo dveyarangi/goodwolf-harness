@@ -22,48 +22,42 @@ Asked where things stand mid-session: `questions.py --wake --session <tag>`; it 
 ## The calls
 
 `questions.py <call> … --session <tag>`, one event each, written whole or refused with its reason;
-`--help` after a call says what it takes. The calls: `at`, `open` (`--under`, `--between`), `move`,
-`reword`, `depend`, `undepend`, `close`, `suspect`, `clear`, `lean`, `rung`, `ask`, `unask`,
-`assign`, `realize`. `open` leaves the session where it stands: to stand on the new question, call
-`at` on the id it printed. `unask` is called as the decision is recorded on the question. A refused
-call is fixed and called again in the same turn.
+`--help` lists the calls, and after a call says what it takes. `unask` is called as the decision is
+recorded on the question, or, where nothing else waits on it, as a wait is sent to the session a
+part was cut for. A refused call is fixed and called again in the same turn.
 
 Free text goes in single quotes, which neither bash nor PowerShell expands; a text holding an
 apostrophe goes in double quotes, with no backtick or `$` inside.
 
 ## A raised question
 
-**Look it up first**, before anything is opened: the docs, the code, and the decisions waiting in
-the `## Decisions` lists of the questions' entries, where a decision sits until it has a home. An
-answer that leaves part unsettled is found only in part: the rest is a raised question of its own.
+**Look it up first**: besides the docs and the code, in the decisions waiting in the `## Decisions`
+lists of the questions' entries, where a decision sits until it has a home.
 
 **A question's rung.** `questions.py rung q-N '<ladder>: <rung>, ...' --session <tag>`; raise it
 when a higher decision turns up, never lower it — the person may.
 
-**A request.** *Build X* is a proposed answer: lean it on the question X answers — *what is X
-for?* — or open that question when none is held. Open *how to build X?* under it once X is
-accepted; the ticket's plan answers it. A trivial request is settled by doing it.
+**A request** to build X: open *how to build X?* under the question X answers once X is accepted;
+the ticket's plan answers it. A trivial request is settled by doing it.
 
-**Where to open it.** Under the lowest question that contains it, whatever the session stands
-on. One that bears on the current question — what that question cannot be answered without
-deciding, or what the method's plan expects here — is opened `--between` the current question's
-parent and the current question when answering it narrows the current one and answering the
-current one contributes to it; when only the first holds, beside it, under the same parent, with
-`depend <current> --on <new>`.
+**Where to open it.** One that bears on the current question — what that question cannot be
+answered without deciding, or what the method's plan expects here — is opened `--between` the
+current question's parent and the current question when answering it narrows the current one and
+answering the current one contributes to it; when only the first holds, beside it, under the same
+parent, with `depend <current> --on <new>`.
 
 **Outgrown words.** When the discussion on a question has moved past its words — it took in a
-related topic, or found what it was really asking — `reword` it in the turn that notices. A closed
-question is never reworded. Reword when everything under the question still belongs under the new
-words; open a parent when the old question stays a distinct part of the wider one.
+related topic, or found what it was really asking — `reword` it in the turn that notices. Reword
+when everything under the question still belongs under the new words; open a parent when the old
+question stays a distinct part of the wider one.
 
-**A missing parent.** When only a far question contains the message and two or more of its
-children resemble it, the question those children jointly serve is missing. Size it by the
-children, never by the message. Test it: would you look under it for this question? `open` it
-under the far one, `move` each child you would look for under it, leave a child you doubt where
-it is, call `at` on it, and say in the reply which moved and which you left. Neither the number
-of children moved nor a second parent that would sit inside or around this one is a reason to
-ask. Ask only when two parents would each take the same children. Then the turn is uncharted,
-and the ask names each parent you weighed and the children it would take.
+**A missing parent.** Size it by the questions it would serve — those that resemble the message —
+never by the message. Test it: would you look under it for this question? `open` it under the
+parent those questions share, `move` each of them you would look for under it, leave one you doubt
+where it is, call `at` on it, and say in the reply which moved and which you left. Neither the
+number of questions moved nor a second parent that would sit inside or around this one is a reason
+to ask. Ask only when two parents would each take the same questions. Then the turn is uncharted,
+and the ask names each parent you weighed and the questions it would take.
 
 **Uncharted.** The reply does the work asked and puts the question's home to the user: the
 question the message is one case of, never the message restated, the homes you weighed, and the
@@ -96,8 +90,7 @@ assumption the answer changes. Closing the question the session stands on, call 
 `close` — on the question a merge or a supersession points to, else on the parent.
 A decision with no home in the question's `## Decisions` list is landed first, or moved to the
 nearest open question above that holds everyone who needs it — on a merge or a supersession, to
-the question it points to. The straw dogs bound to a question come due once every link of its
-answer is a home, never a question's list, a ticket or an RFC.
+the question it points to.
 
 ## Branching
 
