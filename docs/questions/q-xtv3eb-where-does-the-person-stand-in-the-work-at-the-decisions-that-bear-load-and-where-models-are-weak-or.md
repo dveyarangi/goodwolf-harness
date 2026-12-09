@@ -28,9 +28,10 @@ decision 1)*.
 Open: how the harness knows what the person learns and opens points of contact — q-p3khdo, and
 [q-2xcunj](q-2xcunj-how-does-the-harness-explain-a-systems-architecture-to-the-person-in-cuts-each-driven-through-one-key.md),
 architecture explained in cuts; what keeps the person awake to a contradiction, since nothing asks
-whether they noticed one or were carried past it — one case so far, the person catching unasked a
-bridge the agent's own audit of its reply missed (evidence: *A non sequitur the person caught —
-2026-12-09*); what the dials order a decision by, now that
+whether they noticed one or were carried past it — one case so far: the person caught unasked a
+bridge the agent's own audit of its reply missed, and a fresh subagent, told the kind of fault to
+look for, found that bridge and ten more serious ones in the same replies (evidence: *A non
+sequitur the person caught*, *A fresh reader on the same replies*, both 2026-12-09); what the dials order a decision by, now that
 some of these points are not measured by how far a decision's consequences reach. Where models are
 weak stays
 [q-jv7khp](q-jv7khp-where-are-coding-models-known-to-be-weak-recorded-so-that-it-decides-which-decisions-go-to-the-person.md)'s.
