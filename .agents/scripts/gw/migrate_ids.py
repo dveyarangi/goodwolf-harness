@@ -453,7 +453,7 @@ def _report(migrated: Migrated, dry_run: bool) -> None:
     if not dry_run:
         print(
             "next: run every script's --check, commit this alone, then "
-            "`maintain.py --mark '*' decisions <outcome> <that commit>`"
+            "`maintain.py --mark '*' decisions <outcome> <that commit> --findings <file>`, its file holding no finding"
         )
 
 
