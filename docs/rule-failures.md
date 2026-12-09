@@ -2744,6 +2744,10 @@ and a check before a commit that touches `docs/questions/` refuses it while the 
 fails. Both carry out Q1 and the questions format, a script's rung, below the dial; the store's,
 sent to Хранилище 2026-12-09, with the keeper's caution that a check before a commit judge only
 the entries the commit carries, never another session's uncommitted ones.
+The rung landed, 4249603c: `questions.py open` writes the parent's rung, Q1 reworded. The stub asks
+the person on q-azzw5w does-a-question-carry-a-where-it-stands-from-its-opening, and the check
+before a commit on q-5kuknk is-a-commit-that-carries-a-broken-entry-of-the-store-refused-before-it-lands,
+its install the harness's `--links`.
 
 **Source, no case yet:**
 
