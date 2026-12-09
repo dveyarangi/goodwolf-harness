@@ -1,9 +1,10 @@
 # q-3g2wsy How does an update turn a recipient's switches into its dial?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-t5vmk3
-- **state** open
+- **state** closed:decided
 - **owner** [01-0010.0210 a-recipients-switches-become-its-dial](../tickets/done/01-0010.0210-a-recipients-switches-become-its-dial.md)
+- **answer** [its Decisions](q-3g2wsy-how-does-an-update-turn-a-recipients-switches-into-its-dial.md#decisions) — the person, 2026-12-09
 - **rung** development: a feature, self-improvement: a rule
 - **lean** minted as 01-0010.0210; five recipients carry a switches line; waits on the dial's form
 - **opened** 2026-10-14T22:13:46Z
@@ -50,9 +51,8 @@ verification set kept as committed, on the person's word; ai-game-1 and wind-201
 their harness untracked as it stood; xuanxue-workshop 371c279, its `step=ask` and the rules naming a
 switch reworded with the person's approval. 01-0010.0210 is verified and done.
 
-Next: the question is answered and closes once its three decisions land in the harness mechanism's
-doc, `.agents/mechanisms/harness/harness.md`, which is Хранитель's to write under `AGENTS.md` L13;
-each decision then takes its `→` link there.
+Its three decisions landed in the harness mechanism's doc, written by Хранитель, b3bf0bae; the
+question is answered.
 
 ## Decisions
 
@@ -62,14 +62,14 @@ each decision then takes its `→` link there.
    `repair=report` become nothing; `debug=on|off` becomes a settings row; `self-improvement=a rule`
    is added; anything else, and every local rule naming a switch, is put to the person *(the
    person, 2026-12-09 18:24 +02:00, to Хранитель, «да, D1 и D2 (a)»)*. Not: a dial chosen afresh
-   per tree.
+   per tree. → [harness, *How it works*](../../.agents/mechanisms/harness/harness.md#how-it-works)
 2. research-harness's `repair=ask` is dropped, as
    [q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)
    decision 6, *Repair is no rung*, holds *(the person, 2026-12-09 18:24 +02:00, to Хранитель,
-   «да, D1 и D2 (a)»)*. Not: a local rule that shows a repair before it is made.
+   «да, D1 и D2 (a)»)*. Not: a local rule that shows a repair before it is made. → [harness, *How it works*](../../.agents/mechanisms/harness/harness.md#how-it-works)
 3. No script reads a switch: the five recipients are updated by hand, each dial line taken from
    decision 1's table, and 01-0010.0210 closes with them *(the person, 2026-12-09 18:27 +02:00, to Философ, «Да, без скрипта»)*. No tree holds a switch after them,
    and a new install never gets one. Not: the RFC's `switches_translated` and its note in the
-   update's report.
+   update's report. → [harness, *How it works*](../../.agents/mechanisms/harness/harness.md#how-it-works)
 
 Evidence: [q-3g2wsy](evidence/q-3g2wsy.md)
