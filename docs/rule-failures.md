@@ -725,18 +725,20 @@ the stash list is empty. The person was not told.
 **The slip, broadly.** A git command that moves the whole working tree, run where other sessions'
 uncommitted work stands in it.
 
-**Struck 2026-12-09 — twice, six minutes apart.** The maintenance pass ran
+**Struck 2026-12-09 — three times.** A session the reflog does not name ran
+`git pull --rebase --autostash` at 01:12:51Z. The maintenance pass ran
 `git pull -q --rebase --autostash` in the shared checkout, and its reapply returned an old copy of
 q-t5vmk3 how-does-core-reach-a-recipient-tree over a committed change, put back by hand. The
 Аудит и обслуживание session ran the same pull before a commit: its autostash took 23 files of
 four sessions out of the tree, the reapply was refused, and `git stash pop` restored them a minute
-later. Struck a second time, the entry takes a mechanical amendment: a refusal in `before_tool.py`,
+later. Struck again, the entry takes a mechanical amendment: a refusal in `before_tool.py`,
 drafted and asking the person on
 [q-4vk5hv](questions/q-4vk5hv-does-the-host-refuse-a-git-command-that-moves-the-whole-working-tree-while-uncommitted-work-stands-in.md)
 does-the-host-refuse-a-git-command-that-moves-the-whole-working-tree.
 
 **Source, no case yet:**
 
+- Claude desktop app · unknown · 2026-12-09T01:12Z — a session the reflog does not name, found by Хранилище.
 - Claude desktop app · unknown · 2026-12-09T04:16Z — the maintenance pass with no person, as Хранилище traced it.
 - Claude desktop app · claude-opus-5-5 · 2026-12-09T04:22Z — the Аудит и обслуживание session, as it reported.
 
