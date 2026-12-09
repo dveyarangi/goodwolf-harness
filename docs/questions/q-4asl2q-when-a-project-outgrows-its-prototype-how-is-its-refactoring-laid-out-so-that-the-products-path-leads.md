@@ -33,7 +33,7 @@ the path ahead, [q-huss2x](q-huss2x-how-is-the-path-ahead-found-and-shown-the-gu
 Open: what marks a refactoring's time; what lays it out against the product's path, and which
 mechanism owns that; what a marked seam holds before its stage comes.
 
-Agreed: Практика shapes it, its zone holding `/review-architecture`, `/ticket` and `/impact`, with
+Agreed: Практика shapes it, with
 Путь for the roadmap *(the person, 2026-12-09, «Практика, Путь helps»)*.
 
 An outside read of how others stage a restructuring ran, on the person's word (evidence: *An
