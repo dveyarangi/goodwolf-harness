@@ -616,6 +616,27 @@ quoted words alone; what they agreed to is named as the agent's, agreed.
 **Disposition:** open — the lean is the store's, whose session drafts it; told with this session's
 next message to it.
 
+**Struck 2026-12-09 — twice, in a recipient.** fimonitor's own register holds both, as *A yes to a
+reply was read as consent to the agent's own recommendation in it — 2026-12-06*, struck 2026-12-08;
+its orchestrator sent them up on the person's word «Отправляй», 2026-12-09. On 2026-12-06 the
+person's "Yes, like that" to a reply was taken as consent to the agent's recommendation inside it.
+On 2026-12-08, asked where a device search's findings are kept, the person answered «файл на
+канал. ну или строчка в бд? не знаю»; the adapters' session landed "a file per link" as *(the
+user, 2026-12-08)* in its question and in a load-bearing edge record, and the person answered that
+they had asked, not decided; the landing was taken back. The same shape widened: the person's
+words recorded as their decision wider than they were said — a yes past what it answered, a hedge
+as a choice. Q6 lands a decision with its provenance and does not say what makes one.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-06T15:49Z — a fimonitor session, as fimonitor's orchestrator reported it.
+- Claude desktop app · claude-opus-5-5 · 2026-12-08T20:32Z — fimonitor's adapters session, as fimonitor's orchestrator reported it.
+
+**Proposed amendment**, fimonitor's, a rewording of Q6, since no check can tell a hedge from a
+choice: *"Only a choice the person says as one is their decision: a yes lands no wider than what it
+answered, and a question back or a hedge lands as nothing. What the agent takes on its own it lands
+as its own taking."* Q6 is the questions mechanism's; sent to the store's session 2026-12-09.
+
 ## A shared checkout was stashed whole to push one commit — 2026-11-24
 
 **Source, no case yet:**
