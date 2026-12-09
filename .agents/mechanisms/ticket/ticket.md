@@ -122,7 +122,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 - **The list** — *what exists* — read under P12 (the live tickets are read from the list) by whoever is about to mint a ticket, and by whoever
   orders the work; rendered from the headers on request by `tickets.py --list` and never committed.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set, by `/maintain`
-  under P5 (the records are checked by their maintainer) and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person reading a
+  under P5 (the records are checked by their maintainer) and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow. Its exit status is what the set consumes; its JSON is for the person reading a
   failure. It writes nothing.
 - **The mover's report** — *what happened* — read by the maintainer who ran it: what moved, what was repaired, what
   it could not rewrite, and a source edited after the move was derived, which stops the close as
