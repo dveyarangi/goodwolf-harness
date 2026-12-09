@@ -5,6 +5,7 @@
 - **state** open
 - **realizes** A45 "Work weighed to its shape"
 - **rung** self-improvement: the method
+- **asks** the person, 2026-12-09
 - **opened** 2026-12-08T22:08:02Z
 - **struck** 1, last 2026-12-09T16:03Z
 
@@ -52,8 +53,20 @@ Worked through by Путь, not decided (evidence: *The layout worked through, 2
   Planned ticket, which fimonitor's collector seam stood as for three weeks, ordered by nothing;
   nor the architecture's sentence alone, which reads as true while the code contradicts it, and
   which every review finds again.
+- **The principles the project is brought to, who holds them and how they reach every reader** —
+  raised by the person, 2026-12-09: a restructuring is also the principles it aligns the project
+  to. They are load-bearing decisions, settled with the person at an align before the first stage
+  and landed in the architecture, its ADRs and glossary, the home every `/plan` reads. A reader
+  meets them three ways: the architecture, read when any ticket is planned; a `TODO` at each place
+  the code does not follow them yet, bound to the seam's question; and a check, where a script can
+  hold one, that fails new code breaking them, so that what is not yet restructured does not grow.
+  New code follows them at once; old code waits for the stage a product need calls. Read against
+  the two trees: game-delta's finished restructuring had its principle stated first, one file one
+  owner (97edc01), then five steps; fimonitor's principles were decided inside the tickets, by many
+  sessions at once — the place for devices settled three times, the vocabulary renamed mid-flight.
+  Not: principles decided stage by stage as the work meets them.
 
-Next: the person decides the two; on their word, the path's part lands in the pathfinder skill
+Next: the person decides the three; on their word, the path's part lands in the pathfinder skill
 by Путь, and the ticket's, impact's and plan's parts go to Практика.
 
 ## Decisions
