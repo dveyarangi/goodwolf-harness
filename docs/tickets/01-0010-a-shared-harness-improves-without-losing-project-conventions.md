@@ -802,7 +802,7 @@ descriptions of `/implement`, `/improve-comments`, `/celebrate` and `/conclude`,
 case.
 
 **Folded:** the recipient's loader links ignored by Git → [01-0010.0172 a-first-install-says-what-stopped-it](./done/01-0010.0172-a-first-install-says-what-stopped-it.md);
-a suite run on Linux and CI → [01-0011.0090 a-test-catches-what-its-name-promises](./01-0011.0090-a-test-catches-what-its-name-promises.md);
+a suite run on Linux and CI → [01-0011.0090 a-test-catches-what-its-name-promises](./done/01-0011.0090-a-test-catches-what-its-name-promises.md);
 what the method may cost and what it is for → [01-0010.0168 the-harness-measures-what-it-costs-and-saves](./01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s
 align; a Claude Code hook ahead of the host survey → [01-0010.0125 the-host-blocks-what-a-rule-forbids](./01-0010.0125-the-host-blocks-what-a-rule-forbids.md)'s
 align. The light path for small work is [01-0020 each-turn-knows-its-next-step](./done/01-0020-each-turn-knows-its-next-step.md)'s already *(carried

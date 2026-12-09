@@ -68,7 +68,7 @@ sort so, the most compounding first:
    a check that a rule reaches its occasion; it would have caught the queue's own rule. Its
    status says responsibility (01-0016) precedes; by the criterion it outranks the describing
    slices, so that precedence is a dependency to test, not an order.
-3. [01-0011.0090 a-test-catches-what-its-name-promises](../../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md) —
+3. [01-0011.0090 a-test-catches-what-its-name-promises](../../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md) —
    Ready, AFK: every script change after it is held by tests that catch their regression. Cheap.
 4. [01-0011.0100.0050 a-question-branches-before-it-is-answered](../../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md) —
    a store tool every align leans on.

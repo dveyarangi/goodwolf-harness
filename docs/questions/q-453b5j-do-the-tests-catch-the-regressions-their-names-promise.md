@@ -1,9 +1,10 @@
 # q-453b5j Do the tests catch the regressions their names promise?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-fjlob4
-- **state** open
-- **owner** [01-0011.0090 a-test-catches-what-its-name-promises](../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md)
+- **state** closed:decided
+- **owner** [01-0011.0090 a-test-catches-what-its-name-promises](../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md)
+- **answer** [01-0011.0090 a-test-catches-what-its-name-promises](../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md) — Практика, verified by a fresh judge, 2026-12-09
 - **realizes** A18 "Guards on the checks", A23 "Tests that catch what they promise"
 - **rung** development: a feature, self-improvement: a script
 - **opened** 2026-10-03T11:36:20Z
@@ -11,38 +12,23 @@
 
 ## Where it stands
 
-The audit of 2026-09-27 found three things: tests that pass with the line they guard deleted,
-script branches no test reaches, and a suite that had only ever run on Windows.
-[01-0011.0090 a-test-catches-what-its-name-promises](../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md)
-answers it, and is in progress. Its plan is
-[the RFC](../rfc/01-0011.0090-a-test-catches-what-its-name-promises.md).
+Answered. The audit of 2026-09-27 found three things: tests that pass with the line they guard
+deleted, script branches no test reaches, and a suite that had only ever run on Windows.
+[01-0011.0090 a-test-catches-what-its-name-promises](../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md)
+closed all three on 2026-12-09, by
+[its plan](../rfc/done/01-0011.0090-a-test-catches-what-its-name-promises.md):
 
-Written, and waiting uncommitted (2026-12-09):
+- every weak test and every untested branch on its list has a test proven by its mutation in a
+  copy, or is skipped with its reason;
+- four tests that assumed their platform were mended, so the suite of 1513 tests runs green on
+  Windows and on Linux, as root and as a plain user;
+- a fresh judge passed it, retrying eight mutations.
 
-- 252 lines added and 41 removed, across seven test files.
-- Every weak test and every untested branch on the ticket's list is covered, or skipped with its
-  reason in the RFC.
-- Each test was proven by mutation in a copy of the scripts, and three judge passes confirmed it.
-- The tests were written before the ruling that this question's plan is shown to the person
-  first, so nothing of them is committed.
-
-The suite on Linux in a container ran 1502 tests. Every test written here passed. Four tests
-already in the suite fail. The code shows each cause, and each is a test assuming its platform:
-
-- two fail only as root, on read-only files;
-- one is a link test whose patch does not reach a child process;
-- one is a personal test that reads a Windows home as a Linux path.
-
-The plan mends all four in the tests.
-
-The person approved the plan, 2026-12-09, and chose its decision 4's first option: the suite's CI
-run is a ticket of its own,
-[01-0011.0130 the-suite-runs-on-every-push](../tickets/01-0011.0130-the-suite-runs-on-every-push.md),
-answering [q-y7bchl how-does-cores-test-suite-run-on-every-push-on-windows-and-on-linux-and-who-keeps-the-run](q-y7bchl-how-does-cores-test-suite-run-on-every-push-on-windows-and-on-linux-and-who-keeps-the-run.md)
-under q-t3p7na. This ticket closes on the strengthened and new tests and on the Linux runs.
-
-Next: the tests are committed, the four Linux failures and `FailingMidWrite` are mended in the
-tests, the suite runs again on Linux, and `/verify` closes the ticket.
+Holding the suite there on every push is
+[01-0011.0130 the-suite-runs-on-every-push](../tickets/01-0011.0130-the-suite-runs-on-every-push.md)'s,
+split off on the person's word, 2026-12-09, answering
+[q-y7bchl how-does-cores-test-suite-run-on-every-push-on-windows-and-on-linux-and-who-keeps-the-run](q-y7bchl-how-does-cores-test-suite-run-on-every-push-on-windows-and-on-linux-and-who-keeps-the-run.md);
+a Windows that allows symlinks is first run there.
 
 Settled beneath it:
 

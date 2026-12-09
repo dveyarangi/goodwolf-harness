@@ -62,7 +62,7 @@ installer rule was already R5. Only the edit-tools preference stays in memory.
 - **Rule failure 13 is not replayed**, by the method on
   [01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md).
 - **The two POSIX test fixes have not run on Linux.** Left to
-  [01-0011.0090 a-test-catches-what-its-name-promises](../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md),
+  [01-0011.0090 a-test-catches-what-its-name-promises](../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md),
   which now asks for a Linux run and CI.
 - **What the memory is for, and what it may cost** — on
   [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s align.

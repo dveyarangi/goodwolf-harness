@@ -27,7 +27,7 @@ closed with its RFC: 8 tests that could not fail gone, 50 duplicates folded, a g
 unmarked test starting a process, plain folders, the harness's source held in memory. 289 tests,
 **24.2 s**; production unchanged, graded on ai-game-1. The testing decision in both specs changed
 *(the user)*: a test builds a real repository only when Git or a child process is what it proves.
-[01-0011.0090](../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md) holds the weak
+[01-0011.0090](../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md) holds the weak
 tests and untested branches the audit found, Ready. A parallel runner was declined.
 
 ## What the passes kept finding
@@ -58,7 +58,7 @@ tests and untested branches the audit found, Ready. A parallel runner was declin
 
 ## Continuation
 
-- **Next in the ring:** [01-0011.0090](../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md)
+- **Next in the ring:** [01-0011.0090](../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md)
   is Ready and AFK; [01-0010.0172](../tickets/done/01-0010.0172-a-first-install-says-what-stopped-it.md)
   is Ready and starts with its align on `arrived`. `next-cycle=ask`.
 - **Nothing is pushed** — this session's commits sit on `main`. `push=ask`.

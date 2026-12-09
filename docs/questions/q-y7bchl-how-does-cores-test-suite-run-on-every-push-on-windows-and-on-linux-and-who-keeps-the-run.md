@@ -15,7 +15,7 @@ on the person's word, 2026-12-09: the suite proven once on Linux is held there b
 where that run lives and who keeps it waits on what
 [q-t3p7na is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does](q-t3p7na-is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does.md)
 decides of the pipeline. The options weighed are in the plan of
-[01-0011.0090 a-test-catches-what-its-name-promises](../rfc/01-0011.0090-a-test-catches-what-its-name-promises.md),
+[01-0011.0090 a-test-catches-what-its-name-promises](../rfc/done/01-0011.0090-a-test-catches-what-its-name-promises.md),
 decision 4: this tree's own workflow, a job in core's workflow, or a run that reads the
 verification set from its one home.
 

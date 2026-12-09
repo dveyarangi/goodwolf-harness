@@ -148,7 +148,7 @@ the links says nothing about whether an appropriately configured host can discov
 
 These findings surviving the green suite establish specific coverage gaps, not that the entire
 suite is worthless. Existing work already catalogs other weak tests and missing cross-platform
-coverage in [01-0011.0090-a-test-catches-what-its-name-promises](../../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md).
+coverage in [01-0011.0090-a-test-catches-what-its-name-promises](../../tickets/done/01-0011.0090-a-test-catches-what-its-name-promises.md).
 
 ## Workflow, human experience and personal value
 
