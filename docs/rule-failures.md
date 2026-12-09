@@ -648,6 +648,17 @@ mechanism's, drafted and put to the person by the session that holds it.
 
 **Disposition:** open — handed to the maintenance session, which reported it, 2026-11-23.
 
+**Struck 2026-12-09 — a third time, by the night run of 2026-12-08.** A fresh subagent judged that
+run fail, narrow: it again left findings in none of the three states (record:
+[q-hh7trc](questions/q-hh7trc-how-does-a-pass-with-no-person-sweep-the-tree-for-what-the-decisions-landed-since-its-last-sweep.md)'s
+evidence, *The night run of 2026-12-08, judged — 2026-12-09*). The mechanical amendment — two
+`maintain.py` checks and G3's new text — is drafted and asks the person on q-hh7trc
+how-does-a-pass-with-no-person-sweep.
+
+**Source, no case yet:**
+
+- Claude Code desktop · unknown · 2026-12-08T04:07Z — the scheduled pass, transcript caed71c1, as the maintenance session reported it on 2026-12-09.
+
 ## An agent's proposal, agreed to, was recorded as the person's words, and a decision was asked on it — 2026-11-24
 
 **Source, no case yet:**
@@ -1051,6 +1062,14 @@ and the rewording goes to the store's session with it.
 **Source, no case yet:**
 
 - Claude desktop app · unknown · 2026-12-08T09:09Z — a fimonitor session; the instant is the one fimonitor's orchestrator told the keeper at, on the person's word; registered in fimonitor's own register.
+
+**Struck 2026-12-09 — a sixth time, by the night run of 2026-12-08.** The scheduled pass put two of
+Хранилище's decisions in its own ⚖️ Decisions, as the fresh judge of that run found (same record as
+the strike above in *A sweep's findings…*). S9's rewording of 2026-12-09 (baf9040f) postdates it.
+
+**Source, no case yet:**
+
+- Claude Code desktop · unknown · 2026-12-08T04:07Z — the scheduled pass, transcript caed71c1, as the maintenance session reported it on 2026-12-09.
 
 ## A criterion the person had set aside kept a working ticket open, and a second ticket was made to wait on it — 2026-11-16
 
