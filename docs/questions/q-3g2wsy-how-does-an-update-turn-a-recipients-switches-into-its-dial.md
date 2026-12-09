@@ -41,7 +41,16 @@ judged by five fresh passes to nothing blocking (evidence: *The third to fifth p
   note.
 - The person writes the dial, and the agent re-installs the local block.
 
+The person's word on the five: «ну так эти старые проекты надо просто обновить» *(the person,
+2026-12-09 18:20 +02:00, to Философ)*. Their updates are Хранитель's, under `AGENTS.md` L13, and
+were sent there; each proposes the dial by D1's table.
+
 Next: the person decides before anything is built.
+- **Whether the script is needed.** Once the five are updated by hand, no tree holds a switch, and
+  a new install never gets one. (a) Close 01-0010.0210 with the five updates, the table used by
+  hand as for goodwolf-harness and frost_map, and build nothing; or (b) build the plan below.
+  Recommended: (a), as the shape with the fewest parts. Taking (a) leaves the plan's rewordings
+  and its hand-off moot.
 - **The plan as a whole.** It includes rewording the ticket: the update proposes rather than
   writes, its type becomes HITL, criterion 2 has the person write the dial, and the recipients
   become those of 2026-12-09. Accepting it also confirms that Хранитель handed the build of
