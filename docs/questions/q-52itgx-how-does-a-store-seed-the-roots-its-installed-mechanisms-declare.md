@@ -46,7 +46,7 @@ Under either, a named declaration that is missing is refused as a damaged tree, 
 mechanism not installed, since a store seeded short cannot be reseeded.
 
 Next: on the person's choice, the build — its second stage in one commit with the install's ship
-check in `harness.py`, which waits on the Голос session releasing that file, and the product
+check in `harness.py`, which waits on the session holding that file releasing it, and the product
 shelf's wordings asked of the Продукт session.
 
 Evidence: [q-52itgx](evidence/q-52itgx.md)
