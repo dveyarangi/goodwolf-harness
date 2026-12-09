@@ -112,3 +112,21 @@ The user, 2026-11-25, of that: "расход первым, но я хочу ка
 order is cost first. No product answer says that the work costs little — A39 counts it, A45 weighs
 work to its shape — so a row had nothing to name. A row may name a pain: "дорожная карта конечно может называть боль"
 (the user, 2026-11-25), and the first row is `pain 2`.
+
+## The first milestone measured between, 2026-12-09
+
+Read from the host's transcripts of this tree since 2026-12-01, the hook's text before each message
+(local time, window and counters), by one count for both sides of the window's change of
+2026-12-04 (the fingerprint made the drawn text):
+
+| | messages | characters a message | windows drawn whole |
+|---|---|---|---|
+| before 2026-12-04 05:00 | 312 | 3,998 | 174 |
+| after | 244 | 2,479 | 76 |
+
+The baseline's 4,360 was read by another count; by this one the window gave about 1,500 characters a
+message. The entry file over the same days: 27,184 before, 28,797 on 2026-12-09, versions 149 to 157
+adding about 1,600. The skill descriptions of the harness's skills: 3,060 characters in their
+frontmatter both days. Sum: about 37,500 against the baseline's 37,900, about 1% lighter. The milestone
+asks at most about 30,300; the window as it now prints, emptied, would not reach it alone.
+

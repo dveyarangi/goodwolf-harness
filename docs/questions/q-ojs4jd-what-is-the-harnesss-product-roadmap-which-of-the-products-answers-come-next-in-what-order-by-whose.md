@@ -23,18 +23,26 @@ wrapped as a straw dog; otherwise work that is a bottleneck, moves many at once,
 stage, or closes something of the product on its own (the user, 2026-11-22).
 
 Proposed, not decided: inside cost, a session taken for one piece of work and ended first
-([q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)),
+([q-mvd4pi how-does-a-session-take-on-a-standing-role](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)),
 a letter waiting in a sleeping session's record taken inside it, and subagents by the weight of the
-work ([q-p2tgdv](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md))
+work ([q-p2tgdv how-does-the-method-lighten-for-small-work](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md))
 after; and seven directions grouping the open work, the agent's grouping (evidence: *The open work
 by direction, 2026-11-24*).
 
 Open: what follows the first milestone. The person's wish to see the work better
 is carried by
-[q-p7qw6i](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
+[q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
 
-Next: the work under the first milestone, the window first; its measure taken again when that work lands.
-Nothing waits on the person.
+Measured between, 2026-12-09: the window, now drawn again only when what it shows moved, fell from
+about 4,000 to about 2,480 characters a message; the entry file grew from 27,184 to 28,797; the skill
+descriptions are unchanged. The turn's own text is about 1% lighter, not 20% (evidence: *The first
+milestone measured between, 2026-12-09*). The 20% asks some 7,000 characters more off a turn, more than
+the whole window now prints: the entry file is where the milestone is reached or not.
+
+Next: the entry file's weight, under the first milestone — what of it every session reads that a skill
+or a script could carry; the reply's form, part of it, is
+[q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md). The milestone is measured again when that
+work lands. Nothing waits on the person here.
 
 ## Decisions
 
