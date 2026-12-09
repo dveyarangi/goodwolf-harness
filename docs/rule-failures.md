@@ -71,7 +71,8 @@ marked suspect (0a08b54d), the cuts reverted (e78d859e).
 `questions.py close` refuses a question that carries an `asks` mark, the mark taken off first by
 `unask` on the person's word. Sent to Хранилище, 2026-12-09.
 
-**Disposition:** open.
+**Disposition:** closed 2026-12-09 — the amendment landed, b04436c9: `questions.py close` refuses a
+question that still asks the person, a merge or supersession carrying the wait to its open target.
 
 ## A session kept its old title after the zone of its role landed — 2026-12-08
 
