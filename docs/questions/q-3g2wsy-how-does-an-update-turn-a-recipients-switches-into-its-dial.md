@@ -3,7 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-t5vmk3
 - **state** open
-- **owner** [01-0010.0210 a-recipients-switches-become-its-dial](../tickets/01-0010.0210-a-recipients-switches-become-its-dial.md)
+- **owner** [01-0010.0210 a-recipients-switches-become-its-dial](../tickets/done/01-0010.0210-a-recipients-switches-become-its-dial.md)
 - **rung** development: a feature, self-improvement: a rule
 - **lean** minted as 01-0010.0210; five recipients carry a switches line; waits on the dial's form
 - **opened** 2026-10-14T22:13:46Z
@@ -31,8 +31,8 @@ The dial's form is built in core:
 [01-0020.0010 the-agent-asks-at-its-dial](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md).
 
 Planned, and not to be built (decision 3):
-[the RFC](../rfc/01-0010.0210-a-recipients-switches-become-its-dial.md) of
-[01-0010.0210 a-recipients-switches-become-its-dial](../tickets/01-0010.0210-a-recipients-switches-become-its-dial.md),
+[the RFC](../rfc/done/01-0010.0210-a-recipients-switches-become-its-dial.md) of
+[01-0010.0210 a-recipients-switches-become-its-dial](../tickets/done/01-0010.0210-a-recipients-switches-become-its-dial.md),
 judged by five fresh passes to nothing blocking (evidence: *The third to fifth passes*).
 - The update reads a tree's switches and adds one note to its report proposing the dial they
   translate to. It writes nothing.
@@ -44,15 +44,15 @@ The person's word on the five: «ну так эти старые проекты 
 2026-12-09 18:20 +02:00, to Философ)*. Their updates are Хранитель's, under `AGENTS.md` L13, and
 were sent there; each takes its dial line from decision 1's table, and Хранитель is running them.
 
-Updated by 2026-12-09 18:30, each dial line from decision 1's table: research-harness (a19d848,
-no remote, `repair=ask` dropped), ai-game-1 and wind-2016 (their harness untracked, as it stood, so
-no commit). Stopped on the person, Хранитель's to put to them: studies, whose local file has held an
-uncommitted removal of its verification set since 2026-10-09 with no owner; xuanxue-workshop, whose
-`step=ask` and local rules L14, L15 and L17 have no translation, beside a session's uncommitted
-work there.
+All five were updated by 2026-12-09 19:40, each dial line from decision 1's table, and no local file
+holds a switch: research-harness a19d848, no remote, `repair=ask` dropped; studies 28591be, its
+verification set kept as committed, on the person's word; ai-game-1 and wind-2016 with no commit,
+their harness untracked as it stood; xuanxue-workshop 371c279, its `step=ask` and the rules naming a
+switch reworded with the person's approval. 01-0010.0210 is verified and done.
 
-Next: those two updates. When they land, 01-0010.0210 is verified and closes, and so does this
-question.
+Next: the question is answered and closes once its three decisions land in the harness mechanism's
+doc, `.agents/mechanisms/harness/harness.md`, which is Хранитель's to write under `AGENTS.md` L13;
+each decision then takes its `→` link there.
 
 ## Decisions
 

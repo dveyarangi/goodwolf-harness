@@ -4,8 +4,8 @@
 
 ## Impact of planning 01-0010.0210 — 2026-12-09
 
-Read on planning [01-0010.0210 a-recipients-switches-become-its-dial](../../tickets/01-0010.0210-a-recipients-switches-become-its-dial.md);
-the plan is [its RFC](../../rfc/01-0010.0210-a-recipients-switches-become-its-dial.md).
+Read on planning [01-0010.0210 a-recipients-switches-become-its-dial](../../tickets/done/01-0010.0210-a-recipients-switches-become-its-dial.md);
+the plan is [its RFC](../../rfc/done/01-0010.0210-a-recipients-switches-become-its-dial.md).
 
 - **Recipients.** Four trees held a switches line, not five: meteoscape's harness was removed on
   2026-10-15, 2d994da, and its line was the same as studies'. goodwolf-harness was translated on

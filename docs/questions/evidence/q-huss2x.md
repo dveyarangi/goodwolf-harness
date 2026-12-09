@@ -77,7 +77,7 @@ sort so, the most compounding first:
 6. [01-0020.0020 a-reply-reports-by-its-dial](../../tickets/01-0020.0020-a-reply-reports-by-its-dial.md) —
    the reply's form; describes more than it tools.
 7. [01-0010.0175 arrival-describes-what-it-finds](../../tickets/01-0010.0175-arrival-describes-what-it-finds.md),
-   the queue's current next, and [01-0010.0210](../../tickets/01-0010.0210-a-recipients-switches-become-its-dial.md) —
+   the queue's current next, and [01-0010.0210](../../tickets/done/01-0010.0210-a-recipients-switches-become-its-dial.md) —
    recipients' needs; little leverage on the harness's own development, so they drop below 2–6.
 8. The coherence chain — [01-0014](../../tickets/01-0014-scope-reads-the-same-everywhere.md),
    [01-0017](../../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
