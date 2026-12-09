@@ -10,12 +10,12 @@ One row per mechanism per level, then each file that level was checked against, 
 | debugging | output | 77490efc072fe26a1626665e812e0e55de05cdf13ba165af59f97502da59d36a | 2026-12-05 | nothing to change |
 | delivery | parts | ef0a9cb01e994e4232828f3b9878ea19b8943a5bbd46c17e3dd06e72d56661ed | 2026-12-05 | nothing to change |
 | delivery | output | 348d570491fb7386988f097a57b37e385df52e35aa26457c18a03db215f4a244 | 2026-12-05 | nothing to change |
-| edge | parts | 1a92345fb575f9947d03d03cfbafa7a396d90af95c3700461ea60235031ddc75 | 2026-12-04 | nothing to change |
-| edge | output | d33903eb76c3b0ec087c538f5a37221c59228be692953035eccae2bc609ae787 | 2026-12-05 | nothing to change |
+| edge | parts | d1a87c7892ab953b3cc2cb16d705b375d06b109947f5821663df8a36e5b9118c | 2026-12-09 | amended |
+| edge | output | 60d8a348f956462c096c51114052d96b4e54c12a403403817b3d8211fd87c748 | 2026-12-09 | repaired |
 | harness | parts | fdcda5842632b112a0c86c4d6ae3f0634125d655562df7a889efa927e888fc5c | 2026-12-05 | nothing to change |
 | harness | output | eed09c70d0c504dcff5b839143abe216c66492660e48f138bfe8a93796275983 | 2026-12-05 | nothing to change |
 | maintain | parts | 1f4614351d3ce5fb198539e3cfc26c73af9ab5bb00380b4cc76bd89bc7444ac0 | 2026-12-05 | nothing to change |
-| maintain | output | 803fe7447ab4fb333409090f3e1b6640e62efa3f6fb52b46d56918d9fd2896d9 | 2026-12-05 | nothing to change |
+| maintain | output | 93a61f1ef52ade70c0aa36a59dca94ede46faab77b523aff8fa6a26a64d5a73c | 2026-12-09 | amended |
 | mechanism-shape | parts | 118a8ba425554bf01d0dc1d92677f34827777627b38467fd1c9a8b5c6c11f60f | 2026-12-05 | nothing to change |
 | mechanism-shape | output | f923f9f095b9a5ec233522121ed523340b2a342ee67b2d27aa4da3a2f5332987 | 2026-12-05 | nothing to change |
 | pathfinder | parts | 0b0901e626355c620c3d0128b65c9528416fac698daf5906a7aa91d13c9a9eaf | 2026-12-04 | nothing to change |
@@ -54,17 +54,17 @@ One row per mechanism per level, then each file that level was checked against, 
 | delivery | output | .agents/skills/mechanism/SKILL.md | f3d972f597f4541ea98c8dca8c092223f9d68a5436775c618eb2a24cc4675157 |
 | delivery | output | .agents/skills/plan/SKILL.md | 5d9ab61f07a16b7494d9c334674803eb23f0ce47c4c38935021e5fcae7433feb |
 | delivery | output | .agents/skills/verify/SKILL.md | 0c0342ed1008048dcc775ce6a855edcb7043f311b8459513394cbe455279d337 |
-| edge | parts | .agents/mechanisms/edge/edge.rules.md | 59963f35ba6e27067f22082a704fab893f9ab6140333cb89f4d2c6480e135d19 |
-| edge | parts | .agents/scripts/gw/edges.py | 5b80ae3a2313503103623bab2969670980fd83e647acd92c02394e23890b8f9b |
-| edge | parts | .agents/scripts/gw/test/test_edges.py | 603ed723ea01d8a5929e8cd7d80011aa2725d1e827372cef8b2bf68653efc787 |
-| edge | parts | .agents/skills/edge/EDGE-FORMAT.md | a58e6acfc2cbc596e621ce1438054e78443b847ac9632167d7b987fa53016dd9 |
-| edge | parts | .agents/skills/edge/SKILL.md | 9706efa2ed984bc5006ef84a81e59bf2472b2b1a86382e3729a266eedd09cc0e |
-| edge | output | .agents/mechanisms/edge/edge.md | 7da8f248fe859fef9f36b5fe240b4874580952725b45b0b6d8df42a033ab8697 |
-| edge | output | .agents/mechanisms/edge/edge.rules.md | 59963f35ba6e27067f22082a704fab893f9ab6140333cb89f4d2c6480e135d19 |
-| edge | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 25f19285956f0b09b01a18bc73518ce33afdd93346d39fda4bca4e93c8209de1 |
+| edge | parts | .agents/mechanisms/edge/edge.rules.md | 83f6437885d7c9d6d1a4a36e8a35e28896d699a4236f8f804e9a1e36e852e7b4 |
+| edge | parts | .agents/scripts/gw/edges.py | 60acca7c371283b1a5188f03401ce0a85011ae713078a54c9a067f42a72dcee7 |
+| edge | parts | .agents/scripts/gw/test/test_edges.py | cc2159f598c382d7fe7319f978c9d5a884d3d3a9b1fc083f8b985de7b636addf |
+| edge | parts | .agents/skills/edge/EDGE-FORMAT.md | d0cb334da7446bdcb0b01f0760982aef619c7e033e45fc16dc71d37b4d69532d |
+| edge | parts | .agents/skills/edge/SKILL.md | dd47238b66ea89b39e460005249d0fcf991bf110dc0ed6f86797325ca7f1f557 |
+| edge | output | .agents/mechanisms/edge/edge.md | 2414c84be937df00b6de46d657a9bb5ffe21a5cde203464e08cdf904afb90858 |
+| edge | output | .agents/mechanisms/edge/edge.rules.md | 83f6437885d7c9d6d1a4a36e8a35e28896d699a4236f8f804e9a1e36e852e7b4 |
+| edge | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | e6b23a66b13c41efc7f8c0c060bb542bfa6bd30baf0dd52898b9f5e83a8a4543 |
 | edge | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| edge | output | .agents/skills/edge/EDGE-FORMAT.md | a58e6acfc2cbc596e621ce1438054e78443b847ac9632167d7b987fa53016dd9 |
-| edge | output | .agents/skills/edge/SKILL.md | 9706efa2ed984bc5006ef84a81e59bf2472b2b1a86382e3729a266eedd09cc0e |
+| edge | output | .agents/skills/edge/EDGE-FORMAT.md | d0cb334da7446bdcb0b01f0760982aef619c7e033e45fc16dc71d37b4d69532d |
+| edge | output | .agents/skills/edge/SKILL.md | dd47238b66ea89b39e460005249d0fcf991bf110dc0ed6f86797325ca7f1f557 |
 | edge | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | fd234dae8e17cdd05aa9342c7b14ffbfc0d83549780df025e7196abae19d461a |
 | edge | output | .agents/skills/mechanism/SKILL.md | f3d972f597f4541ea98c8dca8c092223f9d68a5436775c618eb2a24cc4675157 |
 | harness | parts | .agents/scripts/gw/before_tool.py | f1cac5a37e455f503033a90d7e66b4898f867ffd72e19799b9db360f94ccb5f8 |
@@ -93,9 +93,9 @@ One row per mechanism per level, then each file that level was checked against, 
 | maintain | parts | .agents/scripts/gw/test/test_straw_dogs.py | d6f39f4245ffff85c0158dbb0202e0338b42238153adcbe33cecb2774b7ac697 |
 | maintain | parts | .agents/skills/maintain/MARKS-FORMAT.md | f40f53414877a72cd19606cc282b2ca5564532cdf9b2fbb1eca1e3306032c55f |
 | maintain | parts | .agents/skills/maintain/SKILL.md | 3ad850ed88ad3807f99567aa0cdf4098ca32e6d7d9cee6f1e1f65ca042bc8b8c |
-| maintain | output | .agents/mechanisms/maintain/maintain.md | fe970925998349e17ad77a400fd6ed597b8e13306cdb6d41ab8264580ee86729 |
-| maintain | output | .agents/mechanisms/maintain/maintain.rules.md | 44b7503ca5886dc56f6b84b176d3118c5431c0d0f687ac18dee6875b444fed03 |
-| maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 25f19285956f0b09b01a18bc73518ce33afdd93346d39fda4bca4e93c8209de1 |
+| maintain | output | .agents/mechanisms/maintain/maintain.md | 5e8ad8f280ed82b416cefc0469361b673091aecd76d10d4f5b2f7bb6a8b313c3 |
+| maintain | output | .agents/mechanisms/maintain/maintain.rules.md | e256a928a3515d95f728e99398bc4f6d54903d0237698ef2d840a4622e10b14b |
+| maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | e6b23a66b13c41efc7f8c0c060bb542bfa6bd30baf0dd52898b9f5e83a8a4543 |
 | maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
 | maintain | output | .agents/skills/maintain/MARKS-FORMAT.md | f40f53414877a72cd19606cc282b2ca5564532cdf9b2fbb1eca1e3306032c55f |
 | maintain | output | .agents/skills/maintain/SKILL.md | 3ad850ed88ad3807f99567aa0cdf4098ca32e6d7d9cee6f1e1f65ca042bc8b8c |
