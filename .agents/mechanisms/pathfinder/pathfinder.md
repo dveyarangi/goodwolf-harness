@@ -16,8 +16,7 @@ takes the place of the milestone whose answers it serves. A proxy such as how mu
 The mechanism weighs questions, never the method's records: a unit of work is whatever the
 installed method materialises a question into, so it works in a tree with no method installed.
 
-The skill was written from the person's corrections over the session that built it — the first
-case of a session writing the method of its own work. A standing session holding the path's role
+A standing session holding the path's role
 keeps the roadmap where a tree has standing sessions; elsewhere whoever orders the work does.
 
 It is **installed**. It ships with core like every mechanism. The roadmap is written when the
