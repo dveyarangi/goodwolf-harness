@@ -5,7 +5,6 @@
 - **state** open
 - **realizes** A45 "Work weighed to its shape"
 - **rung** self-improvement: the method
-- **asks** the person, 2026-12-09
 - **opened** 2026-12-08T22:08:02Z
 - **struck** 1, last 2026-12-09T16:03Z
 
@@ -62,8 +61,10 @@ Worked through by Путь, not decided (evidence: *The layout worked through, 2
   devices three times, the vocabulary renamed mid-flight — where game-delta's finished one stated its
   principle first, one file one owner (97edc01).
 
-Next: the person decides the two; on their word, the path's part lands in the pathfinder skill
-by Путь, and the ticket's, impact's and plan's parts go to Практика.
+Next: the practice's principles brought to one home that every reader reaches, first (decision 5),
+[q-6vy3ya where-does-the-practice-hold-its-meta-principles-of-clean-architecture](q-6vy3ya-where-does-the-practice-hold-its-meta-principles-of-clean-architecture-deep-modules-boundaries.md), Практика's;
+then the two above are put to the person again, the path's part to land in the pathfinder skill by
+Путь, the ticket's, impact's and plan's to go to Практика.
 
 ## Decisions
 
@@ -86,5 +87,9 @@ by Путь, and the ticket's, impact's and plan's parts go to Практика.
    how many are open. Its working-through is a scenario for Путь *(the person, 2026-12-09, «да,
    только это сценарий для проработки Пути»)*. Not: an end state drawn first and cut into
    tickets, what both stalled restructurings did.
+5. The practice's principles are brought to one home that every reader reaches before a
+   restructuring's layout is settled *(the person, 2026-12-09, «сначала надо упорядочить наши
+   принципы практики - сделать их одним домом, и чтобы все читатели могли дотянуться»)*. Not: the
+   layout decided first, its stages applying principles held in pieces.
 
 Evidence: [q-4asl2q](evidence/q-4asl2q.md)
