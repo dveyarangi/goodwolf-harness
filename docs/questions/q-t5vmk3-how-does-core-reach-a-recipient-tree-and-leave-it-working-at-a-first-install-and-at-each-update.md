@@ -5,7 +5,6 @@
 - **state** open
 - **rung** development: a product slice, self-improvement: a rule
 - **lean** the user, 2026-10-11: seven first installs in a day, the hook wiring stands; 2026-10-25: core works on Windows with long paths off and in any script, names fitted to a clone 128 deep, the store renamed to fit, the hook saying why a store is cut short (01-0010.0230); still open: the loader-link misjudgement and the release flow
-- **asks** the person, 2026-12-09
 - **opened** 2026-10-13T14:38:27Z
 - **struck** 6, last 2026-12-09T16:24Z
 
@@ -46,15 +45,19 @@ links misjudged under Codex,
 release flow; and the children on switches, departing mechanisms, telling a recipient what a change
 asks of it, and meeting a tree with a method of its own.
 
-The five trees still holding switches are being updated, their dial from the translation of
+The five trees that still held switches are updated, their dial from the translation of
 [q-3g2wsy](q-3g2wsy-how-does-an-update-turn-a-recipients-switches-into-its-dial.md)
 how-does-an-update-turn-a-recipients-switches-into-its-dial *(the person, 2026-12-09, «да, D1 и
-D2 (a)»)*: research-harness landed, a19d848, its store's form failing its own check after the
-gates passed until `bring_to_form.py` ran — the open fault above, met again; ai-game-1 and
-wind-2016 landed with the harness untracked in both, as it stood. Waiting on the person: studies,
-whose local file has held an uncommitted removal of its verification set since 2026-10-09; and
-xuanxue-workshop, whose `step=ask` and the three rules naming a switch have no translation, and
-whose tree holds a session's uncommitted work of this morning.
+D2 (a)»; for studies and xuanxue-workshop, «да, оба»)*: research-harness a19d848; studies 28591be,
+its verification set kept as committed, its ids migrated in 09c1d7d; ai-game-1 and wind-2016 with
+the harness untracked in both, as it stood; xuanxue-workshop 371c279, its rules naming a switch
+reworded and pushed. Met on the way, each an open fault above again: the store's form failing
+after every gate passed (research-harness, studies, xuanxue-workshop, mended by
+`bring_to_form.py` and `migrate_ids.py`); the announce stamp read as an edit in core (studies,
+wind-2016); and, new, a check core ships failing a recipient's own records — xuanxue-workshop's own
+mechanisms named no owner, its tests no mechanism, a local rule's anchor gone with a core skill's
+renumbering, one of its tickets holds a section the ticket form refuses — the first three mended
+in the update, the ticket left to that tree.
 
 Next: weigh the open faults into tickets; which are taken, and in what order, waits on the person.
 
