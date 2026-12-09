@@ -19,6 +19,31 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A session kept its old title after the zone of its role landed — 2026-12-08
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-08T18:15Z — fimonitor's publisher session, as fimonitor's orchestrator reported it; registered in fimonitor's own register under the same heading, sent up on the person's word «отправь ядру», 2026-12-09.
+
+**Rules in play:** the session mechanism's S11 — a session that holds a role writes its name on its
+row; fimonitor's L5 — a session names itself `<glyph> <role> — <scope>` after its zone.
+
+**What happened.** The publisher session took its role before its zone existed and wrote «Издатель»
+on its row; the zone landed later in fimonitor's local rules. The host's title still read
+«Репозиторий для проекта» until the person asked why.
+
+**Why it did not fire.** fimonitor's reading: the row refuses the full form, so it took the bare
+word, and that read as the naming done; neither rule names the host's title as where the full name
+goes; nothing fires when a role is defined after its session took it.
+
+**Proposed amendment**, fimonitor's, to S11: *"A session that holds a role titles itself in its
+host with the role's full name, its row bearing the role's word. The session that defines or
+renames a role after another session took it has that session retitled at once, where the host
+lets one session retitle or message another."* fimonitor keeps a local version until core answers.
+S11 is the session mechanism's; sent to the store's session 2026-12-09.
+
+**Disposition:** open.
+
 ## A session asked to describe a load-bearing shape decided it, and landed it before asking — 2026-12-07
 
 **Source, no case yet:**
