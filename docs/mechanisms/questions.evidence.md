@@ -29,6 +29,14 @@ by writing and insertion cost — flat files with a parent line — and never by
 reads the store. The window as drawn adds each line's state and lean, the other sessions and the
 next free id to the rendering measured; a change to its format reruns the test.
 
+**Overturned in part, 2026-11-24.** The constant cost did not hold in this tree's real store, which
+came to hold 218 open questions under one root and a window of about 58 KB drawn whole; the window's
+form was replaced by
+[q-dhrg3r](../questions/q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)
+what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context,
+decision 1. Placing a near message held when run again:
+[window-test-2026-11-24](../research/window-test-2026-11-24.md) stands now.
+
 [Run again on 2026-11-24](../research/window-test-2026-11-24.md) over this tree's store, for a
 window that no longer lists the root's open questions: of fourteen, the 2,000 characters a host had
 been showing placed six, the whole window thirteen, the short one with the tree under what it shows

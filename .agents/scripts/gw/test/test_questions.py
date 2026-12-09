@@ -1656,6 +1656,29 @@ class TheCalls(Declared):
         self.assertIn("opened q-open3a", said)
         self.assertTrue((self.root / STORE / "q-open3a-is-the-owner-optional.md").is_file())
 
+    def test_open_writes_the_parents_rung_and_a_parent_without_one_gives_none(self) -> None:
+        self.called("rung", "q-0004", "development: a feature, self-improvement: a rule")
+
+        self.called("open", "Is the owner optional?", "--under", "q-0004")
+        self.called("open", "Is there a third root?")
+        self.called("open", "Who keeps the id?", "--under", "q-0002")
+
+        self.assertEqual(
+            "development: a feature, self-improvement: a rule", self.part("q-open2a-is-the-owner-optional", "rung")
+        )
+        self.assertIsNone(self.part("q-open3a-is-there-a-third-root", "rung"))
+        self.assertIsNone(self.part("q-open4a-who-keeps-the-id", "rung"))
+
+    def test_open_under_a_question_no_entry_holds_is_refused_and_writes_nothing(self) -> None:
+        self.assertRefused("no entry holds q-0099", "open", "Is the owner optional?", "--under", "q-0099")
+
+    def test_open_between_writes_the_upper_ones_rung(self) -> None:
+        self.called("rung", "q-0002", "development: load-bearing")
+
+        self.called("open", "What must an entry hold?", "--between", "q-0002", "q-0004")
+
+        self.assertEqual("development: load-bearing", self.part("q-open2a-what-must-an-entry-hold", "rung"))
+
     def test_open_a_root_has_no_part_of(self) -> None:
         said = self.called("open", "Is there a third root?")
 

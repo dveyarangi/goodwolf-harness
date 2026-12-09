@@ -2820,11 +2820,14 @@ class _Draft:
 
     def _opens(self, clause: Clause) -> None:
         """A new question takes an id drawn at random; the recheck finds it still free, or
-        `declare` draws again."""
-        if clause.other:
-            self._existing(clause.other)
+        `declare` draws again. It carries its parent's rung, where that is in form, which `rung`
+        raises where the question reaches higher (Q1); a `rung` another session writes on the parent
+        meanwhile is not seen, and costs the child a raise by hand."""
+        parent = self._existing(clause.other) if clause.other else None
         identity = self._free_id()
         parts = {"state": "open", "opened": self._opened_under(clause.other), "struck": Strike(0, self.now).text}
+        if parent is not None and "rung" in parent.parts and _rung(parent.parts["rung"].value) is not None:
+            parts["rung"] = parent.parts["rung"].value
         if clause.other:
             parts = {"part of": clause.other} | parts
         record = f"{STORE}/{entry_name(self.root, identity, clause.text or '')}"
