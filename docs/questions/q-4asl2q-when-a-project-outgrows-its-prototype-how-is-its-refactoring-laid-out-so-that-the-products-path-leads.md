@@ -5,9 +5,8 @@
 - **state** open
 - **realizes** A45 "Work weighed to its shape"
 - **rung** self-improvement: the method
-- **asks** the person, 2026-12-08
 - **opened** 2026-12-08T22:08:02Z
-- **struck** 0, last 2026-12-08T22:08Z
+- **struck** 1, last 2026-12-09T16:03Z
 
 ## Where it stands
 
@@ -54,21 +53,14 @@ stage cannot stay working over, which becomes the stage's prerequisite (decision
 of a product ticket — its impact or its plan — finds the restructuring that prepares the feature
 larger than the feature; it is laid out from that need, as its first stage (decision 3).
 
-Waiting on the person (2026-12-09): how a due restructuring is laid out into stages, and where
-parallel work may run. The one restructuring here that finished went as ordered steps; the two
-that stalled were an end state handed to many sessions at once, which broke every condition the
-outside read gives for parallel change.
+Agreed: a due restructuring is laid out as a goal and its prerequisites, one at a time — the
+product need is the goal, a naive attempt shows what breaks, each break a prerequisite, the
+attempt reverted and the prerequisites done from the leaves up as tickets, each kept working before
+the next; parallel work only where the pieces are mechanical and independent, each reviewed on its
+own, with a cap on how many are open (decision 4). Its working-through is a scenario for Путь.
 
-- **A goal and its prerequisites, one at a time** — recommended. The product need is the goal; a
-  naive attempt shows what breaks, each break a prerequisite; the attempt is reverted and the
-  prerequisites are done from the leaves up as tickets, each kept working before the next. Parallel
-  work only where the pieces are mechanical and independent, each reviewed on its own, with a cap
-  on how many are open. Reverting costs an agent little, the prerequisites become the stage's
-  tickets, and no end state is reviewed whole.
-- **An end state drawn first, then cut into tickets** — what both stalled restructurings did: the
-  whole picture is seen, but reviewed at once, and its pieces lean on each other.
-
-Then: which mechanism owns the layout, and what a marked seam holds before its stage comes.
+Open: which mechanism owns the layout — the person hands its working-through to Путь, whose
+mechanism is the path ahead — and what a marked seam holds before its stage comes.
 
 ## Decisions
 
@@ -86,5 +78,10 @@ Then: which mechanism owns the layout, and what a marked seam holds before its s
    from that need, as its first stage *(the person, 2026-12-09, «When planning finds it»)*. Not: a
    measured signal of churn and complexity, weak on a young prototype; nor the person calling it,
    which nothing prompts.
+4. A due restructuring is laid out as a goal and its prerequisites, one at a time; parallel work
+   only where the pieces are mechanical and independent, each reviewed on its own, with a cap on
+   how many are open. Its working-through is a scenario for Путь *(the person, 2026-12-09, «да,
+   только это сценарий для проработки Пути»)*. Not: an end state drawn first and cut into
+   tickets, what both stalled restructurings did.
 
 Evidence: [q-4asl2q](evidence/q-4asl2q.md)
