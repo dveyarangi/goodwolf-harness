@@ -8,7 +8,7 @@
 - **lean** the user, 2026-10-25: no self-deprecation — a hole that matters is closed, not listed, and what does not work yet stays in the tree's records; the meeting agent brought to a full check of its own project by suggestions through the page, each asking how reliably that thing works there; everything that matters on the page, each with why, and the offer to check one's own project; the strengths first, as outside reviews count them (the user, 2026-10-24); graded by a fresh session in xuanxue-cabinet
 - **asks** the person, 2026-12-04
 - **opened** 2026-10-11T19:36:30Z
-- **struck** 8, last 2026-12-04T01:33Z
+- **struck** 9, last 2026-12-09T15:51Z
 
 ## Where it stands
 
@@ -53,9 +53,12 @@ the person where the work needs them or where they choose to be — then cut to 
 needs to decide, 3,085 words to 2,035: the strengths in the order an outside review of 2026-12-04
 counts them, each with its own check for the reader's project; an example its record did not bear
 out removed (6f9cf4b3, 8f3a2b14, 2ba25b09; evidence: *An outside review counts what sets the
-harness apart — 2026-12-04*).
+harness apart — 2026-12-04*). A second outside review, brought by the person 2026-12-09, reached
+the page's first paragraph — a method of your own built on the harness — only by reading the
+mechanisms, and found the page states that reach without showing it (evidence: *A second outside
+review finds a system for building methods — 2026-12-09*).
 
-Asks the person, two decisions, each answerable alone:
+Asks the person, three decisions, each answerable alone:
 
 1. **The migration the page offers.** The page says the harness goes beside the reader's method
    *or in its place*, decided on the report; the harness skill stops at a yes to migrate, that step
@@ -71,6 +74,14 @@ Asks the person, two decisions, each answerable alone:
    as its answer is built — where models are weak waits on A15; (b) the page names them all now.
    Recommended: (a) — *where you choose to be* already carries learning, and naming the rest before
    they work is a claim the tree does not bear.
+3. **The method as a thing built and tried.** The second review counts as a strength what the page
+   leaves out: each mechanism declares its files, the moments its instructions are read and what
+   it depends on, the declaration checked against the files; the practice installed into the
+   steps; a rule change tried before it lands. Options: (a) a fifth strength under *What sets it
+   apart*, about 130 words with its check for the reader's project, claiming only what a reader
+   who wrote none of it found to hold — the experiments at their scale, no second method; (b) the
+   page unchanged until a second method stands on the harness. Recommended: (a) — it is true of the
+   development method today, and two outside reviews count it.
 
 Open: whether the page's checks are the right ones —
 [q-yagd3j](q-yagd3j-which-checks-does-the-front-page-put-to-the-reader-about-their-own-project-and-are-they-the-ones-that.md);
@@ -79,7 +90,7 @@ the numbers it may tell —
 [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md); whether it
 shows the diagram; and the installing agent's words, not yet graded by a first install.
 
-Next: the two decisions above; then a fresh session in xuanxue-cabinet grades the page as it
+Next: the three decisions above; then a fresh session in xuanxue-cabinet grades the page as it
 stands against these words, a run that is the person's to start.
 
 Evidence: [q-osjub2](evidence/q-osjub2.md)

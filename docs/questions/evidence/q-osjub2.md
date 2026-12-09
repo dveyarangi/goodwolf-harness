@@ -355,3 +355,58 @@ Its first pass also called the harness a persistent inquiry environment, and lat
 as flattering. These are the reviewer's words, not the person's. The lean asks for the strengths first,
 as outside reviews count them, so this review is one count for the front page's order of strengths,
 taken by a cold reader. Brought by the session Аудит и обслуживание.
+
+## A second outside review finds a system for building methods — 2026-12-09
+
+The person brought, in two pastes of 2026-12-09, an outside model's reading of the public repository,
+made from its files alone, without a run. These are the reviewer's words, not the person's.
+
+**What it says.** The page explains seven mechanisms weakly — pathfinder, product, edge, straw dogs,
+maintain, session, debugging. The deeper find is the architecture of the mechanisms themselves: the
+delivery ring kept apart from the practice injected into its steps ("dependency injection for LLM
+instructions"); a shape every mechanism declares, the shape's own included; rule changes tried in
+controlled experiments, `amendment.py`. It reads three loops — the product, the method, the system
+that improves the method — with intent, memory and decisions kept across all three, and the trials
+in `docs/research/` turned into the system's input. Its verdict: the coding harness is the first
+applied product of a wider system for agent work; the page *undersells the concept's scale while not
+showing its practical payoff convincingly*; the main risk is recursive self-improvement becoming
+recursive complication. Its scores, out of 10: concept 9, architectural integrity 9, engineering 8,
+experiment culture 9, practical maturity 6, proven effectiveness 5, access for an outsider 5.
+
+**Its claims against the tree**, read by a subagent that wrote none of it, 2026-12-09, each with
+the line it rests on in its report:
+
+- Hold: product's links from work to answers, an unlinked open question reported as an orphan;
+  straw dogs; maintain's dueness by what a level depends on; session holds kept off the work's
+  records; `/dream` writing only its own record; provenance written on each rule, authority kept
+  apart from evidence (`.agents/glossary.md`); the game-delta audit's collisions; the recipient
+  whose local ticket shape fails `tickets.py --check` 121 times.
+- Hold with a caveat: the pathfinder writes no list of work, but the order is the person's roadmap
+  and the agent recommends; edge shows a later check at once as unanswered, by form alone, testing
+  no integration; practice reaches the steps as installed blocks, but the steps still say "code"
+  and swapping a practice is not built; `amendment.py` has all four parts at small scale — one case,
+  three runs in each of three conditions, one host — its "no stray change" holding the two rule
+  versions apart, not the agent's output; the judge bench's 18 of 33 hidden problems and 5 false
+  flags stand on labels one model triaged and the person had not checked; the game-delta audit ran
+  on another project, on core before random question ids.
+- Hold in part: debugging is a switch for what a reply shows, not observability; the mechanism
+  shape requires no "conditions for completing work", and its record declaration is checked by no
+  script yet; judges are calibrated only in rule experiments and the bench, not at `/verify`;
+  a changed answer brings up its dependents only through recorded links; recipients feed back by
+  sessions and the person, through no channel the harness builds.
+- Wrong: removing one mechanism is not partly built but not built; no method other than software
+  development is built on the harness in this tree — study and research stand as the open
+  [q-5jy2c3](../q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md).
+- Stale: the context weight of `context-tax-peers-2026-10-11.md`, 2–10 times the peers at a
+  session's start and mid-pack over a whole ring, was not measured again against peers; the entry
+  file, 17,008 characters in that study, is 28,469 on 2026-12-09.
+
+**What it is evidence of.** Its verdict on the project's reach is the product document's own words,
+*(the user, 2026-10-25)*, and the page's first paragraph: a cold reader reached them only by
+reading the mechanisms, so the page states the reach without showing it. Its payoff complaint is
+[q-ecxzr5](../q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md)
+and
+[q-pkpo3l](../q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md), both
+open; its risk of recursive complication is cause C8 of `docs/product.md`. A second count for the
+page's order of strengths, after the review of 2026-12-04: it adds the method built and tried as
+an object of its own.

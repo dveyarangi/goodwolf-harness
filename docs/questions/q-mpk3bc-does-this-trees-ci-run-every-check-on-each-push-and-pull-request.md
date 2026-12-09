@@ -27,7 +27,10 @@ Built 2026-12-09 by
 its plan judged by a fresh subagent: the file's source is core's, under the harness skill's shelf,
 and this tree's copy is checked byte for byte against it; Python 3.13; the eight read from the list
 the pre-push hook runs, each run, every finding named (evidence: *Impact and local proof of the
-plan — 2026-12-09*).
+plan — 2026-12-09*). The harness, product and mechanism-shape docs, read the night after by a
+reader who wrote none of it as claiming more than the run does, say since 65752149 what it runs:
+the push's checks without the reading of what is the person's own, and the copy held to its source;
+the sessions keeping the other mechanisms' docs were sent the same reader line.
 
 Asks the person: the ticket's second criterion, a pull request carrying a broken record seen red.
 The pre-push hook refuses such a branch before it reaches the remote, so seeing it takes either
