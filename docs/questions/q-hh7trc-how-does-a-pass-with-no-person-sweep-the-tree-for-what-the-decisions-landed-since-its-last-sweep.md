@@ -6,6 +6,7 @@
 - **owner** [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-12-09: the run of 2026-12-08 judged, fail narrow, the third strike; the two checks in maintain.py and G3's new text ask the person again
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-25T20:00:44Z
 - **struck** 4, last 2026-12-09T01:23Z
 
@@ -67,7 +68,10 @@ holds only a finding written into the file; one left out it cannot see.
 Asks the person, found by the judge: F4 marks a level once what was repaired is committed — the
 pass now learns that order from the refusal; and how subagents write into one findings file —
 appending, never rewriting, or a file each — since two writing at once can lose a finding the
-check cannot see. Both are rule changes, to be tried on a fresh agent before they are put.
+check cannot see. Both tried on fresh agents and judged, holding with mends, the mended text tried
+again (evidence: *F4's order and how subagents write the findings file, tried and judged,
+2026-12-09*). Recommended: F4 marks a level "once your repairs are committed"; G3's subagents
+append "by a write that only adds, never one that rewrites the file".
 
 Next: a night run under the new G3, judged; then `/verify` and the ticket's close.
 

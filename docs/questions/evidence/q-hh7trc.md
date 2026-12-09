@@ -163,3 +163,24 @@ committed the file before the mark. Left open: "each one its subagents wrote the
 two ways — whether the subagents write into the file or the file records theirs; what a commit
 landed and a push refused leaves to do, which the old text left open too; where the file lives and
 its form, which `MARKS-FORMAT.md` does not say and the check's build will.
+
+## F4's order and how subagents write the findings file, tried and judged, 2026-12-09
+
+Found by the judge of the build (806a2ed5): F4 marks a level with no word of committing first, so
+a pass learns the order from the new refusal; and nothing says how subagents write into one
+findings file, two writing at once able to lose a finding the check cannot see. Drafted: F4 marks
+a level "once what you repaired in it is committed"; G3's "each one its subagents wrote there
+themselves" becomes "each subagent appending its own and rewriting nothing". Tried on a subagent
+that read only the entry file, the skill with the drafts and MARKS-FORMAT.md, in six situations:
+it committed before marking, and briefed four subagents to append in one write each — the safe
+means its own addition, as it said. Judged by another subagent: both hold with a mend. F4's "what
+you repaired in it" is narrower than the script, which refuses where any file the level was checked
+against is uncommitted, a repair under another level included: "once your repairs are committed".
+G3's "appending" names an intent, not a means — an edit tool appends by rewriting the file: "each
+subagent appending its own by a write that only adds, never one that rewrites the file". The
+mended text tried on a third subagent: it marked three levels only after one repair commit touching
+two of them, briefed each subagent to append by a shell or append-mode write and never by a tool
+that writes the file back, and, with only a whole-file tool, had the subagent return its findings
+for the pass to write once all returned. Left open: whether concurrent appends are atomic on this
+host; who creates the file and its heading; whether the marks file is committed after a level mark,
+which G3 says only for the sweep.
