@@ -22,12 +22,14 @@ diagnostic is a finding; repair it at the rung of what it mends.
 ## E2 — a record is held to what it names
 
 - **target** `.agents/skills/maintain/SKILL.md`
-- **authority** the user, 2026-10-10
+- **authority** the user, 2026-10-10; widened to an extension's own document, the person, 2026-12-09
 
 <rule>
-An edge record is of the code and configuration it names. When the scope moves a part that a
-record under `docs/edge/` names, re-read what it says of that part. A promise the code no longer
-keeps is drift, reported with its evidence and never rewritten to fit.
+An edge record is of the code and configuration it names, and so is an extension's own document
+the record points to, in its conformance and its list of the code it is made of. When the scope
+moves a part that one of them names, re-read what it says of that part. The list is of what exists
+and is brought to the code; a promise the code no longer keeps is drift, reported with its evidence
+and never rewritten to fit.
 </rule>
 
 ## E3 — a plan is challenged against the edges it touches

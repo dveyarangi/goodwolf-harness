@@ -2,8 +2,8 @@
 
 - **record of** what happened
 - **part of** q-gbt7cy
-- **state** closed:decided, suspect
-- **answer** [q-sq3owg does-the-harness-skill-say-only-what-its-occasions-need](q-sq3owg-does-the-harness-skill-say-only-what-its-occasions-need-or-what-the-installer-the-mechanisms-doc-and.md) decision 3 — the person, 2026-12-04
+- **state** closed:decided
+- **answer** [the maintain skill](../../.agents/skills/maintain/SKILL.md) B2, G2, F3 cut, C3 and H4 kept — the person, 2026-12-09: «да, оба — и три выреза тоже»
 - **rung** self-improvement: a rule
 - **opened** 2026-12-09T01:42:49Z
 - **struck** 0, last 2026-12-09T01:42Z
@@ -28,7 +28,8 @@ agent and judged by another (evidence: *The five cuts reverted, tried on a fresh
 judged, 2026-12-09*): B2, G2 and F3 hold, each restating text read at the same occasion; C3 and
 H4 fail, each changing what the skill means.
 
-Asks the person, though closed: whether the three that hold land again — B2's motive clause, G2's
-opening, F3's first clause — and C3 and H4 stay as they stand. Recommended: land the three.
+Decided by the person, 2026-12-09: «да, оба — и три выреза тоже» — the three that hold landed
+again, C3 and H4 kept; the person read F3's old first clause, *Do not verify landed work*, as
+saying landed work needs no verification.
 
 Evidence: [q-d3irci](evidence/q-d3irci.md)

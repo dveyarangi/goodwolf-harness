@@ -55,7 +55,7 @@ installer adds and an uninstaller removes.
 | rule | decided by |
 |---|---|
 | E1 — the records are checked by `edges.py` | the user, 2026-10-10, owed to `/maintain`'s M1 |
-| E2 — a record is held to what it names | the user, 2026-10-10: the maintenance rule fits maintenance |
+| E2 — a record is held to what it names | the user, 2026-10-10: the maintenance rule fits maintenance; widened to an extension's own document, its conformance and its code list, the person, 2026-12-09, under q-ivco6r since-an-edge-record-holds-only-the-seam |
 | no staleness marking: an observation keeps its date | the user, 2026-10-10 |
 | E3 — a plan is challenged against the edges it touches | the align skill's own text, moved here 2026-10-10 |
 | E4 — a landed change at an edge writes its record, a live observation the extension's conformance | the user, 2026-10-10 |

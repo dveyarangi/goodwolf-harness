@@ -6,7 +6,6 @@
 - **owner** [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-12-09: the run of 2026-12-08 judged, fail narrow, the third strike; the two checks in maintain.py and G3's new text ask the person again
-- **asks** the person, 2026-12-09
 - **opened** 2026-10-25T20:00:44Z
 - **struck** 4, last 2026-12-09T01:23Z
 
@@ -39,7 +38,8 @@ subagent returned dropped while the sweep was marked, the third strike, and anot
 decisions in its own ⚖️ Decisions, against S9 (evidence: *The night run of 2026-12-08, judged —
 2026-12-09*).
 
-Asks the person, 2026-12-09, the decision put 2026-11-23 and 2026-11-25 and still untaken: the two
+Decided by the person, 2026-12-09, «да, оба», with the mends the trial brought: both checks and G3's
+new text are built. What was put to them, 2026-11-23, 2026-11-25 and 2026-12-09: the two
 checks in `maintain.py` and G3's new text. The checks: the sweep is marked only with a findings
 file, every finding the pass and its subagents met standing in it with what was done — repaired,
 told, asked, or judged no drift and why — and refused where one stands without; a level is marked

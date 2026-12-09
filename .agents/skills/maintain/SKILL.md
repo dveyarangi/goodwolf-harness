@@ -31,8 +31,8 @@ Mechanism: maintain
   governing docs.
 - **B2** Certify only what you examined; mark nothing checked that was not. Route a finding
   outside the scope to the record that owns its subject — the open question in the store that
-  already holds it, else the owning work item, else `/align` — after searching the store, so a
-  finding already held is cited, not rewritten.
+  already holds it, else the owning work item, else `/align` — after searching the store; one
+  already held is cited.
 - **B3** Archive every finished record, whatever scope you declared. The record's format says
   what finished means and where it goes.
 - **B4** Re-check every mechanism the check reports due or never maintained, whatever scope you
@@ -80,9 +80,8 @@ Mechanism: maintain
   similarity; for each decision that landed or changed there, find by subagents briefed with these
   bounds every text across the tree that contradicts it — records of what happened aside, save an
   earlier decision the new one overturns or narrows without saying so.
-- **G2** Repair what stands below the dial, in your own work or nobody's: bringing a record to a
-  decision the person has taken, in that decision's own words and adding nothing, decides nothing
-  new — what the decision leaves unsaid is asked, and so is an earlier decision it overturns or
+- **G2** Bringing a record to a decision the person has taken, in that decision's own words and
+  adding nothing, decides nothing new — what the decision leaves unsaid is asked, and so is an earlier decision it overturns or
   narrows; what landed before the mark is not this sweep's; a text that describes an instruction
   you leave for the person stays as it is until the instruction moves. In work another session
   holds or the project gives to one, or a file another session has changed and not committed,
@@ -140,9 +139,11 @@ reason, or, with no person, write them at the close of its `Where it stands` and
 **E1** Check the edge records and the extensions' conformance to them with `edges.py --check` — form, never content. A
 diagnostic is a finding; repair it at the rung of what it mends.
 
-**E2** An edge record is of the code and configuration it names. When the scope moves a part that a
-record under `docs/edge/` names, re-read what it says of that part. A promise the code no longer
-keeps is drift, reported with its evidence and never rewritten to fit.
+**E2** An edge record is of the code and configuration it names, and so is an extension's own document
+the record points to, in its conformance and its list of the code it is made of. When the scope
+moves a part that one of them names, re-read what it says of that part. The list is of what exists
+and is brought to the code; a promise the code no longer keeps is drift, reported with its evidence
+and never rewritten to fit.
 </installed>
 
 <installed by="product">
@@ -159,7 +160,7 @@ it mends. Commit with the pass each row a wake ended or removed in another sessi
 ## Finish
 
 - **F1** Run the checks in the project's verification set that the scope touched.
-- **F3** Do not verify landed work; a close needs verification to have already happened.
+- **F3** A close needs verification to have already happened.
 - **F4** Mark each level you re-checked, as the step that closes it and before the report:
   `maintain.py --mark <mechanism> <level> <outcome>`.
 

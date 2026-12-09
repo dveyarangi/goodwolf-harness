@@ -1,10 +1,10 @@
 # q-ivco6r Since an edge record holds only the seam, what holds an extension's own document's list of the code it names to that code?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-c5x3mh
-- **state** open
+- **state** closed:decided
+- **answer** [edge.rules.md E2](../../.agents/mechanisms/edge/edge.rules.md) widened to an extension's own document, its conformance and its code list — the person, 2026-12-09
 - **rung** self-improvement: a rule
-- **asks** the person, 2026-12-09
 - **opened** 2026-12-09T01:38:01Z
 - **struck** 0, last 2026-12-09T01:38Z
 
@@ -20,7 +20,8 @@ to the code: a hook renamed or a script removed leaves the list wrong, and no ch
 it. The decision does not say so; it follows from it. Found by the edge mechanism's re-check of
 2026-12-09.
 
-Asks the person: whether a rule holds the list. Widen E2's reach to an extension's own document,
+Decided by the person, 2026-12-09, «да, оба», with the mend the trial brought: E2 widened, landed in
+`edge.rules.md` and installed. What was put to them: whether a rule holds the list. Widen E2's reach to an extension's own document,
 its conformance and the code it names — `/maintain` reads them as it read the sidecars, one rule
 changed in `edge.rules.md`; hold only conformance, as now, and say in the edge mechanism's doc that
 the list is the project's and nobody's to check; or drop the list from the hosts' documents, the
