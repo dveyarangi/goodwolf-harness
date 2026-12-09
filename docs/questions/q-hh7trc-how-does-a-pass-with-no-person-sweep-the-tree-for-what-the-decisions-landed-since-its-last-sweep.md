@@ -8,7 +8,7 @@
 - **lean** 2026-12-09: the two checks in `maintain.py` and G3's new text ask the person again; a judge reads the night run of 2026-12-08
 - **asks** the person, 2026-12-09
 - **opened** 2026-10-25T20:00:44Z
-- **struck** 3, last 2026-11-25T07:48Z
+- **struck** 4, last 2026-12-09T01:23Z
 
 ## Where it stands
 
@@ -33,8 +33,11 @@ the failure G3 was amended for came back, its second strike, which takes a mecha
 design does not hold the first check, and whether the pass takes the maintenance role is
 [q-m2dquq](q-m2dquq-does-a-pass-with-no-person-take-the-role-that-holds-the-maintenance.md)
 (evidence: *The two checks and the new G3: the person's answer, 2026-11-25*). What the run of
-2026-11-24 told this unit is mostly not re-read (evidence: *The night run of 2026-11-24: told to
-this unit, waiting*); no run since 2026-11-23 has been judged.
+2026-11-24 told this unit was mended 2026-12-09 (evidence: *The night run of 2026-11-24: told to
+this unit, waiting*). The run of 2026-12-08, judged 2026-12-09, failed narrow again: a finding its
+subagent returned dropped while the sweep was marked, the third strike, and another session's
+decisions in its own ⚖️ Decisions, against S9 (evidence: *The night run of 2026-12-08, judged —
+2026-12-09*).
 
 Asks the person, 2026-12-09, the decision put 2026-11-23 and 2026-11-25 and still untaken: the two
 checks in `maintain.py` and G3's new text. The checks: the sweep is marked only with a findings
@@ -46,8 +49,9 @@ repaired, told nor asked" from what leaves the sweep unmarked, the script holdin
 options: build both — the second strike takes a mechanical amendment, and neither check depends on
 whether the pass takes the role (q-m2dquq does-a-pass-with-no-person-take-the-role); build only the
 second, the committed-text check, leaving the abandoned finding to G3's words that failed twice;
-build neither. Recommended: both. The checks hold only a finding the pass writes into the file;
-one it leaves out they cannot see.
+build neither. Recommended: both — the run of 2026-12-08 dropped a finding a third time, under
+G3's words. The checks hold only a finding the pass writes into the file; one it leaves out they
+cannot see.
 
 Next: on the person's word, the checks and G3 are built by a subagent and judged by another; then a
 night run is judged, and the ticket goes to `/verify` and its close.

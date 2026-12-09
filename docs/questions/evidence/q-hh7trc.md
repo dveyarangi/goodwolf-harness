@@ -114,3 +114,32 @@ decided a session of no role; the hand-over is a rule of judgement on a closing 
 leftovers, and the one check proposed beside it, unbuilt, never reads whether a finding was placed.
 The second check is untouched by it. Whether the pass takes the role:
 [q-m2dquq](../q-m2dquq-does-a-pass-with-no-person-take-the-role-that-holds-the-maintenance.md). The two checks and G3 go back to the person.
+
+## The night run of 2026-12-08, judged — 2026-12-09
+
+The pass of 2026-12-08 (`fe62bf91` the repairs, `5c182b80` the sweep marked `amended` through
+`e8557123`, range `6b2510b3..e8557123`) was read by a judge who built neither, briefed with the
+rules as they stood at the run and the two earlier failures to watch for. No wake followed it on
+2026-12-08 for the judge to read. Verdict: **fail, narrow**. Met: the repairs below the dial in
+nobody's work, no uncommitted file touched; three sessions told, each acting the same day
+(`1a5c6cba`, `c77ced08`, `2ba25b09`); commit and push before the mark, the mark after, its row
+ended last; no level marked against another session's uncommitted text. Failed:
+
+1. A finding its subagent returned was dropped while the sweep was marked — the third strike of the
+   failure G3 was amended for on 2026-11-21. Four lines of the hosts edge record still said which
+   hosts exist or how one stands, against `e8557123`; the subagent called them borderline, the pass
+   called all fifteen findings nobody's work and left these out of its repair, told no one, asked
+   nothing, gave no reason. A lesser case: q-xmk75m which-of-the-agents-acts-need-the-persons-yes,
+   named beside the glossary, was neither repaired nor told.
+2. Хранилище's two decisions stood in the pass's own ⚖️ Decisions section and its recap, against
+   S9, Хранилище having taken them up itself (`c77ced08`) — the second strike of the third failure
+   of 2026-11-23.
+
+Beside them: the due mechanisms were left due, against G1's "re-checks what is due"; three of the
+sixteen landed diffs were read by the pass itself, the rest handed to a subagent as a list of
+commits that missed two in range.
+
+The four lines and q-xmk75m's paragraph were given, the same night, to a subagent of the session
+holding this unit. The drift the run of 2026-11-24 told this unit was mended the same night
+(`037901f9`, `f19e298f`).
+
