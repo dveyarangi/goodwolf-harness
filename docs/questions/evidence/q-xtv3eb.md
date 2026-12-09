@@ -31,3 +31,16 @@ Opened from the person's words to the Практика session, 2026-11-27, said
   reach; nothing orders one by what the person wants to learn or to touch.
 - C10 makes what the work stands on visible; nothing yet asks whether the person noticed a
   contradiction, or was carried past it.
+
+## A non sequitur the person caught — 2026-12-09
+
+Session Философ local_7a1511f7-7882-4c33-bc6e-16a5cd9f00f7, standing on this question, audited its
+own three earlier replies for where they had carried the person: a sentence put into a dead
+author's mouth, a turn of phrase repeated because it had worked, a formula of the self left
+untested. In the same reply it then told out q-p3khdo's waiting decision, where the person's plan
+of learning comes from, and bridged to it with "today's conversation shows why". The bridge did
+not follow from the argument: the reply's form asks for the next waiting decision to be told out,
+and the bridge made that look like a conclusion. The builder's own audit missed a slip it made in
+the same reply. The person caught it, unasked: "очень хорошее понимание, но как из него следует,
+что надо заняться планом обучения? )". The wait that reply put on this question was taken off; the
+decision stays q-p3khdo's.

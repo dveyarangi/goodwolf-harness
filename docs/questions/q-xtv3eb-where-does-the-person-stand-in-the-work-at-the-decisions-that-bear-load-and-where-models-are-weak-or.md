@@ -5,7 +5,7 @@
 - **state** open
 - **rung** development: the whole product
 - **opened** 2026-11-26T22:00:16Z
-- **struck** 1, last 2026-12-02T00:33Z
+- **struck** 2, last 2026-12-09T00:14Z
 
 ## Where it stands
 
@@ -28,7 +28,9 @@ decision 1)*.
 Open: how the harness knows what the person learns and opens points of contact — q-p3khdo, and
 [q-2xcunj](q-2xcunj-how-does-the-harness-explain-a-systems-architecture-to-the-person-in-cuts-each-driven-through-one-key.md),
 architecture explained in cuts; what keeps the person awake to a contradiction, since nothing asks
-whether they noticed one or were carried past it; what the dials order a decision by, now that
+whether they noticed one or were carried past it — one case so far, the person catching unasked a
+bridge the agent's own audit of its reply missed (evidence: *A non sequitur the person caught —
+2026-12-09*); what the dials order a decision by, now that
 some of these points are not measured by how far a decision's consequences reach. Where models are
 weak stays
 [q-jv7khp](q-jv7khp-where-are-coding-models-known-to-be-weak-recorded-so-that-it-decides-which-decisions-go-to-the-person.md)'s.
