@@ -276,6 +276,17 @@ committed with this session's hunks only, or waits for the holder; held by a hoo
 shared at a session's first edit of it while already changed, and refuses a commit of it whole.
 The session mechanism is the store's session's; sent to it 2026-12-06.
 
+**Struck 2026-12-09 — once, in this tree.** Практика appended its trial to
+`docs/questions/evidence/q-sq3owg.md` and committed it with `git commit -- <file>` whole in
+cd005f10, taking Продукт's uncommitted twenty-line section on the product skill's trial;
+`git status` had shown the file modified in the same chained command, so nothing could stop on
+its output. Продукт was told. The strike bears on the amendment as proposed: the hook that refuses
+a whole-file commit of a file already changed at the session's first edit would have held.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T16:23Z — Практика, as it reported.
+
 **Disposition:** open.
 
 ## A path under the person's home folder reached the public repository in a commit a later one mended — 2026-12-04
