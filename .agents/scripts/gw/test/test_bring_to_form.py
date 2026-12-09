@@ -413,6 +413,7 @@ class BringingToTheForm(Store):
 
         self.assertEqual(before, (self.read(ENTRY), self.read(EVIDENCE)))
         self.assertEqual([ENTRY], brought.skipped)
+        self.assertEqual({ENTRY: [EVIDENCE]}, brought.held)
 
     def test_a_citation_in_an_uncommitted_file_is_left_and_named_with_where_it_answers_now(self) -> None:
         self.body("## Where it stands\n\nOne.\n\n## Run — 2026-11-15\n\nIt ran.\n")

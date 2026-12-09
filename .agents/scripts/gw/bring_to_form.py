@@ -78,6 +78,8 @@ class Brought:
     moved: list[tuple[str, str]] = field(default_factory=list)
     dropped: list[str] = field(default_factory=list)
     skipped: list[str] = field(default_factory=list)
+    # Per entry left as it stands, the files held: the entry, its evidence, or both.
+    held: dict[str, list[str]] = field(default_factory=dict)
     unaimed: list[tuple[str, str, str]] = field(default_factory=list)
 
 
@@ -138,6 +140,7 @@ def bring(root: Path, dry_run: bool = False, unsettled=None) -> Brought:
         evidence = f"{questions.EVIDENCE}/{read.identity}.md"
         if left & {read.record, evidence}:
             brought.skipped.append(read.record)
+            brought.held[read.record] = sorted(left & {read.record, evidence})
             continue
         writes[read.record] = result.entry
         if result.evidence is not None:
@@ -582,7 +585,7 @@ def _report(brought: Brought, dry_run: bool) -> None:
     if brought.skipped:
         print("left as they stand, they or their evidence uncommitted or untracked; run again once they are committed:")
         for record in brought.skipped:
-            print(f"  {record}")
+            print(f"  {record}, held: {', '.join(brought.held.get(record, []))}")
     if brought.unaimed:
         print("citations left as they stand in files uncommitted or untracked, for whoever holds each to re-aim:")
         for citing, written, aimed in brought.unaimed:
