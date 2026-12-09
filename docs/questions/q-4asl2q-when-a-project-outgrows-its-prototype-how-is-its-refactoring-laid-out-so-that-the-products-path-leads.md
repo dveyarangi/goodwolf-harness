@@ -53,7 +53,21 @@ stage cannot stay working over, which becomes the stage's prerequisite (decision
 of a product ticket — its impact or its plan — finds the restructuring that prepares the feature
 larger than the feature; it is laid out from that need, as its first stage (decision 3).
 
-Next: how a due restructuring is laid out into stages, and where parallel work may run.
+Waiting on the person (2026-12-09): how a due restructuring is laid out into stages, and where
+parallel work may run. The one restructuring here that finished went as ordered steps; the two
+that stalled were an end state handed to many sessions at once, which broke every condition the
+outside read gives for parallel change.
+
+- **A goal and its prerequisites, one at a time** — recommended. The product need is the goal; a
+  naive attempt shows what breaks, each break a prerequisite; the attempt is reverted and the
+  prerequisites are done from the leaves up as tickets, each kept working before the next. Parallel
+  work only where the pieces are mechanical and independent, each reviewed on its own, with a cap
+  on how many are open. Reverting costs an agent little, the prerequisites become the stage's
+  tickets, and no end state is reviewed whole.
+- **An end state drawn first, then cut into tickets** — what both stalled restructurings did: the
+  whole picture is seen, but reviewed at once, and its pieces lean on each other.
+
+Then: which mechanism owns the layout, and what a marked seam holds before its stage comes.
 
 ## Decisions
 
