@@ -1,7 +1,8 @@
 # The harness in DriftSense — the audit's health records
 
-The audit of [q-2iboch](../questions/q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md),
-by the method its body holds, a section per round.
+The audit of [q-2iboch how-does-the-harness-fare-in-a-project-that-runs-it](../questions/q-2iboch-how-does-the-harness-fare-in-a-project-that-runs-it-judged-by-what-it-promises-first-audited-in.md),
+a section per round. Rounds 0–6 ran by the method its body then held; since 2026-12-08 the method
+stands in [q-2xrz7u where-does-the-method-of-cores-audit-of-the-harness-live](../questions/q-2xrz7u-where-does-the-method-of-cores-audit-of-the-harness-in-a-project-live-so-that-the-next-audit-in.md).
 
 ## Round 0 — the baseline, 2026-11-27
 

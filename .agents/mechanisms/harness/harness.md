@@ -97,7 +97,7 @@ the running installer, asked to install or update, resolves the ref, unpacks tha
 it and hands it the run, pinned to the resolved commit and marked handed off so it hands it to no
 one; its report is the run's and says so. A tree whose installer
 predates the hand-off cannot learn it before its next update, so the skill names a clone of the
-source as what runs an update.
+source as what runs an install or an update.
 
 **The repository line is the source, as the announce line is the ref.** The harness skill carries
 `Repository: <url>`, the only authored home of where core comes from: the script keeps no
