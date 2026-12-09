@@ -19,6 +19,26 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A reply bridged its argument into a decision still waiting on the person, as if the decision followed — 2026-12-09
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T00:24Z — session Философ in this tree, auditing its own earlier replies; recorded as evidence of [q-xtv3eb where-does-the-person-stand-in-the-work](questions/evidence/q-xtv3eb.md), *A non sequitur the person caught — 2026-12-09* (bd33ad89).
+
+**Rules in play:** none covers it — a slip, entered so a repeat is seen. Near it: the ⚖️ Decisions
+clause of *A paragraph shows what it stands on*, which asks for the next waiting decision to be told
+out and says nothing of what joins it to the argument before it; and *The builder does not judge*,
+whose reach over a reply's own argument is unsettled — the session was judging its own replies.
+
+**The slip, broadly.** A reply carries an argument and, in the same reply, a decision that waits on
+the person. A word of consequence — *therefore*, *so*, *hence* — joins the two where the argument
+does not entail the decision, and the open decision reads as the argument's conclusion: the person
+is moved past a gap rather than asked across it. Here the decision was where the person's plan of
+learning comes from (q-p3khdo does-the-harness-show-the-person-what-in-the-work-may-interest-them);
+the person caught it unasked.
+
+**Disposition:** open; a repeat is the second shape a rule would need.
+
 ## An RFC cited a record's section for a claim the section contradicts, and four judge passes let it through — 2026-12-08
 
 **Source, no case yet:**
