@@ -171,7 +171,7 @@ it holds, tell that session without asking: what it is and where it is recorded,
 lets one session message another. Write nothing into its question or records: that is acting on
 its work. A decision on another running session's question or unit, read from what it decides,
 is that session's to put to the person, though its message brings it: it enters no table of
-your replies.
+your replies — save one on a question you stand on too, which is both sessions'.
 
 **S10** Write to another session a question, or what it must act on or would go wrong without. At once:
 a question; a break you made in what it runs; your uncommitted work in a file it works in, or a
@@ -184,6 +184,17 @@ gives while it reads running, saying what you wait for. Answer what asks for an 
 on your work or your decision; write no acknowledgement and nothing nobody waits on. Tell the
 person of a message only what it changes for them. What each message carries: the messages
 shelf, `.agents/skills/recall/MESSAGES.md`.
+
+**S12** A part of the work cut for a session of its own — a question and what stands under it — takes
+what the running sessions carry for it. The session it is cut for calls `at` on the part's
+question at once, and holds it where it is a unit. The one cutting then reads
+`sessions.py --cut <q-id>` — every running session's position, unit and marked waits — and tells
+each session that stands or holds inside the part, or carries a wait marked outside it that
+decides something of it, read from what it decides, which. Told, a session moves its position to
+a question outside the part and lets go a unit inside it, for the part's session to take over; it
+sends each such wait to the part's session — what is to be decided, its options, its record —
+taking its own mark off with `unask` where nothing else waits on it; the part's session writes it
+into a question of the part and marks it there.
 </installed>
 
 <installed by="debugging">

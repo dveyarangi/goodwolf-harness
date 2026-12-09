@@ -1843,3 +1843,57 @@ class TheMarksAtATurnsEnd(Hooked):
 
         self.assertEqual(0, status)
         self.assertTrue(self.asks("q-0004"))
+
+
+class CuttingAPart(Rendered):
+    """`--cut <q-id>` lists, for a part about to be cut at a question, what every running session
+    carries: where it stands, the unit it holds and each wait its window marks, those inside the
+    part named so; the rest is read for what each decides (q-6svnqj
+    when-a-session-is-made-to-take-over-part-of-other-sessions-work)."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0001 holds q-0007\ns-beta running 2026-09-29T11:00Z q-0010\ns-gamma ended 2026-09-28 q-0003\n")
+        for identity in ("q-0004", "q-0007", "q-0003"):
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(0, questions.main(["ask", identity, "--session", "s-alpha"], root=self.root, today=TODAY, now=NOW))
+
+    def cut(self, *argv: str) -> tuple[int, str]:
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            status = sessions.main(["--cut", *argv], root=self.root, now=NOW)
+        return status, out.getvalue()
+
+    def test_each_running_sessions_position_unit_and_waits_are_listed_those_inside_the_part_so_named(self) -> None:
+        status, said = self.cut("q-0003")
+
+        self.assertEqual(0, status, said)
+        lines = said.splitlines()
+        self.assertIn("q-0003 How is a subtree archived?", lines[0])
+        self.assertIn("  s-alpha at q-0001 Which store holds the questions?", lines)
+        self.assertIn("    holds q-0007 Who moves a subtree? — inside", lines)
+        self.assertIn("    waits q-0003 How is a subtree archived? (2026-09-29) — inside", lines)
+        self.assertIn("    waits q-0007 Who moves a subtree? (2026-09-29) — inside", lines)
+        self.assertIn("    waits q-0004 Which parts are optional? (2026-09-29)", lines)
+        self.assertIn("  s-beta at q-0010 How do sessions reach each other?", lines)
+        self.assertNotIn("s-gamma", said)
+
+    def test_a_position_inside_the_part_is_named_so(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0007\n")
+
+        _, said = self.cut("q-0003")
+
+        self.assertIn("  s-alpha at q-0007 Who moves a subtree? — inside", said.splitlines())
+
+    def test_a_cut_at_a_question_the_store_does_not_hold_is_refused(self) -> None:
+        status, said = self.cut("q-9999")
+
+        self.assertEqual(2, status)
+        self.assertIn("q-9999", said)
+
+    def test_it_writes_nothing(self) -> None:
+        untouched = self.snapshot()
+
+        self.cut("q-0003")
+
+        self.assertEqual(untouched, self.snapshot())

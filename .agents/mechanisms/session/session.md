@@ -100,6 +100,8 @@ before a send to another session, which `before_send.py` answers.
 | a step that works a unit holds it, at its implementation | `.agents/skills/implement/SKILL.md` | |
 | a session takes over a unit another holds, and leaves its mark | `.agents/scripts/gw/sessions.py` | |
 | a step stops before a unit another running session holds | `AGENTS.md` | |
+| a part is cut for a session of its own, and the others' waits and positions in it move to it | `AGENTS.md` | |
+| what each running session carries is listed for a part about to be cut | `.agents/scripts/gw/sessions.py` | |
 | a session writes to another what it must act on, and nothing it need not | `AGENTS.md` | |
 | a message to another session is refused without its wait line, at the host's call before a send | `.agents/scripts/gw/before_send.py` | |
 | wiring the call before a send into a recipient's host file, from the questions mechanism's hook shelf | `.agents/scripts/gw/harness.py` | |
@@ -174,7 +176,7 @@ before a send to another session, which `before_send.py` answers.
   its row), `/conclude` (S2, the conclude ends the session), `/maintain` (S3, the maintain pass
   keeps the rows), the entry file's general rules (S6, every conversation starts with its recall;
   S9, a unit another session holds is not worked without the person's word; S10, what one session
-  writes to another), `/commit` (S5, a commit holds one session's work), and `/plan` and
+  writes to another; S12, a part cut for a session takes what the others carry for it), `/commit` (S5, a commit holds one session's work), and `/plan` and
   `/implement` (S7, a step that works a unit holds it).
 - **The refusal of a bare commit**, `pre_commit.sh` — *what must always hold* — read by the agent,
   from Git, at a commit that names no paths: S5 (a commit holds one session's work) held where the commit is made, which a rule in

@@ -7,6 +7,7 @@
     uv run --offline --no-project python .agents/scripts/gw/sessions.py --release --session <tag>
     uv run --offline --no-project python .agents/scripts/gw/sessions.py --name <name> --session <tag>
     uv run --offline --no-project python .agents/scripts/gw/sessions.py --drop-name --session <tag>
+    uv run --offline --no-project python .agents/scripts/gw/sessions.py --cut <q-id>
     uv run --offline --no-project python .agents/scripts/gw/sessions.py --check
 
 A session is one chat of a host with the tree, from its `/recall` to its `/conclude`, known by the
@@ -28,7 +29,9 @@ with its answer — the store may stand without this script, the row on the stor
 `--end` is the conclude's last act, refused to a row that bears a name; `--hold`, `--take` and
 `--release` take, take over and let go the unit a session works, named by the question it
 answers; `--name` writes the name of a session that holds a role on its row, and `--drop-name`
-wipes it, on the person's word; `--check` is the rows' maintainer, format never content.
+wipes it, on the person's word; `--cut` lists, for a part about to be cut at a question, what
+every running session carries — its position, its unit, each wait its window marks — and writes
+nothing; `--check` is the rows' maintainer, format never content.
 """
 
 from __future__ import annotations
@@ -71,7 +74,7 @@ _NAME = r"\w[\w-]*(?: \w[\w-]*)*"
 ROW_FORM = "`<tag> running|ended <YYYY-MM-DDTHH:MMZ> <q-id>|- [<q-id>,… up to four] [holds <q-id> | taken <q-id> by <tag>] [as <name>]`"
 _USAGE = (
     "usage: sessions.py --end --session <tag> | --hold <q-id> --session <tag> | --take <q-id> --session <tag>"
-    " | --release --session <tag> | --name <name> --session <tag> | --drop-name --session <tag> | --check"
+    " | --release --session <tag> | --name <name> --session <tag> | --drop-name --session <tag> | --cut <q-id> | --check"
 )
 
 
@@ -137,6 +140,9 @@ def main(argv: list[str], root: Path, now: datetime | None = None) -> int:
         if len(argv) == 3 and argv[:2] == ["--release", "--session"]:
             released = release(root, argv[2], now)
             print(f"{released.tag} holds nothing")
+            return 0
+        if len(argv) == 2 and argv[0] == "--cut":
+            print(cut(root, argv[1]))
             return 0
         if argv == ["--check"]:
             problems, findings, unreadable = check(root, _index(root))
@@ -610,6 +616,33 @@ def _take_into(root: Path, held_row: Session, unit: str, now: datetime) -> Sessi
     holding = dataclasses.replace(held_row, running=True, wrote=minute(now), holds=unit, taken=None, taken_by=None)
     write_row(root, holding)
     return holding
+
+
+def cut(root: Path, part: str) -> str:
+    """For a part about to be cut at the question `part`, what every running session carries: where
+    it stands, the unit it holds, and each wait its window marks as asking the person, those inside
+    the part named so. Whether a wait outside it is the part's is read from what it decides, by the
+    one cutting; the listing says nothing of it, and writes nothing."""
+    from questions import _ASKS, _branch_asking, _within, now_called, read_store  # noqa: PLC0415  (it imports this module)
+
+    store = read_store(root)
+    index = store.index
+    if part not in index:
+        _refuse(f"no entry holds {part}{now_called(root, part, index)}")
+
+    def inside(identity: str | None) -> str:
+        return " — inside" if identity and _within(index, identity, part) else ""
+
+    running = [row for row in store.sessions if row.running]
+    lines = [f"cutting at {question_named(index, part)}: what each running session carries, each wait read for what it decides"]
+    for row in running:
+        lines.append(f"  {session_named(row)} at {question_named(index, row.current) if row.current else 'no position'}{inside(row.current)}")
+        if row.holds:
+            lines.append(f"    holds {question_named(index, row.holds)}{inside(row.holds)}")
+        others = [other for other in running if other.tag != row.tag]
+        for read in _branch_asking(store, row.current or "", others):
+            lines.append(f"    waits {question_named(index, read.identity)} ({_ASKS.match(read.parts['asks'].value).group(1)}){inside(read.identity)}")
+    return "\n".join(lines)
 
 
 def _mark_taken(root: Path, holder: Session, taker: str) -> None:

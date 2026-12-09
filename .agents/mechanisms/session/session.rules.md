@@ -85,7 +85,7 @@ nothing.
 ## S9 — a unit another session holds is not worked without the person's word
 
 - **target** `AGENTS.md`
-- **authority** the user, 2026-10-24 and 2026-10-25, at the align on how sessions hand work to each other; telling a neighbour, discussed and accepted, 2026-10-25; a neighbour's decision left to it, 2026-10-25
+- **authority** the user, 2026-10-24 and 2026-10-25, at the align on how sessions hand work to each other; telling a neighbour, discussed and accepted, 2026-10-25; a neighbour's decision left to it, 2026-10-25; a decision on a question two sessions stand on is both's, the user, 2026-12-09, at q-6svnqj
 
 <rule>
 A unit your window shows another running session holding is not finished, closed, verified,
@@ -100,7 +100,7 @@ it holds, tell that session without asking: what it is and where it is recorded,
 lets one session message another. Write nothing into its question or records: that is acting on
 its work. A decision on another running session's question or unit, read from what it decides,
 is that session's to put to the person, though its message brings it: it enters no table of
-your replies.
+your replies — save one on a question you stand on too, which is both sessions'.
 </rule>
 
 <straw-dog question="q-gus5k2">
@@ -135,4 +135,22 @@ A session that holds a role writes its own name on its row before anything else:
 its roles' in its place. A new chat taking over a role's session takes, with the name, the
 question its predecessor stood on and the work it held. Refused because the predecessor is
 still alive, two chats bear one name: stop, and tell the person.
+</rule>
+
+## S12 — a part cut for a session takes what the others carry for it
+
+- **target** `AGENTS.md`
+- **authority** the user, 2026-12-09, at q-6svnqj: a decision moves by what it decides, not by where it is marked; a part is a question and what stands under it
+
+<rule>
+A part of the work cut for a session of its own — a question and what stands under it — takes
+what the running sessions carry for it. The session it is cut for calls `at` on the part's
+question at once, and holds it where it is a unit. The one cutting then reads
+`sessions.py --cut <q-id>` — every running session's position, unit and marked waits — and tells
+each session that stands or holds inside the part, or carries a wait marked outside it that
+decides something of it, read from what it decides, which. Told, a session moves its position to
+a question outside the part and lets go a unit inside it, for the part's session to take over; it
+sends each such wait to the part's session — what is to be decided, its options, its record —
+taking its own mark off with `unask` where nothing else waits on it; the part's session writes it
+into a question of the part and marks it there.
 </rule>

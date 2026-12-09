@@ -1,42 +1,43 @@
 # q-6svnqj When a session is made to take over part of other sessions' work, how do the decisions they carry for it, and their positions in it, move to it?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-mvd4pi
-- **state** open
+- **state** closed:decided
+- **answer** [S12, a part cut for a session takes what the others carry for it](../../.agents/mechanisms/session/session.rules.md) — the user, 2026-12-09
 - **realizes** derived
 - **rung** development: a feature, self-improvement: a rule
-- **asks** the person, 2026-12-08
 - **opened** 2026-12-07T23:59:27Z
 - **struck** 0, last 2026-12-07T23:59Z
 
 ## Where it stands
 
 A session made to take over part of other sessions' work — in fimonitor, a new zone and its
-session — finds the decisions that part needs still in the others' decisions tables, and that
-part's questions still their positions. The decisions are the problem, the positions only part
-of it (the user, 2026-12-08). S9 moves a held unit by `sessions.py --take`; nothing moves a
-decision or a position.
+session — found the decisions that part needs still in the others' decisions tables, and that
+part's questions still their positions; the decisions were the problem, the positions only part of
+it (the user, 2026-12-08). The store already moves the marks inside the part once the new session
+stands on its question; what stayed were decisions about the part marked outside it.
 
-What the store already does: a table's row is a question marked as asking the person, and a mark
-leaves a session's table once another running session holds that question or one above it, or
-stands nearer it — the case of two sessions one inside the other mended 2026-12-08, where the mark
-reached neither table. So the new session's `at` or hold on the part's root moves the marks inside
-the part. It does not move a decision about the part marked on a question outside it — the
-service session's own position, a parent — and those are the ones that stay.
+Landed: S12, a part cut for a session takes what the others carry for it — the part's session
+stands on its question at once; the one cutting reads `sessions.py --cut <q-id>`, every running
+session's position, unit and marked waits, those inside the part named so, and tells each session
+standing or holding inside it, or carrying a wait outside it that decides something of it, which;
+a session told moves its position out, lets go its unit there, and sends each such wait to the
+part's session, which writes it into a question of the part and marks it there. S9 amended: a
+decision on a question two running sessions stand on is both sessions'. Tried on a fresh reader and
+reworded on what it could not tell: who stands the part's session on its question, what `--cut`
+lists, where a session told steps off to.
 
-Proposed, not agreed, beside S9: a decision moves by what it decides, not by where it is marked.
-The one cutting the part reads every running session's marked waits, `sessions.py` listing them
-with the positions inside the part; each session carrying one that falls in the part is told
-which, and it moves it — the decision written into a question under the part and marked there,
-its own mark taken off where nothing else waits on it — and steps off a position inside the part.
-The new session holds the part's question at once. Not proposed: a zone in core, which has none —
-a question subtree is the part.
+Not decided here: a role for the part's session in a tree's table of roles, which is that tree's
+local rules'; a session told that disputes that a wait is the part's, which asks the one cutting
+as any question.
 
-Open beside it: the mend shows a mark two running sessions both stand on to both, where S9's
-words — a decision on another running session's question enters no table of your replies — would
-keep it from both; S9 amended to make such a mark both sessions', or the script kept to S9's
-words, is the person's (the pass with no person, 2026-12-08).
+## Decisions
 
-Next: the shape put to the person.
+1. **A decision moves by what it decides, not by where it is marked** — the one cutting reads every
+   running session's waits, `sessions.py --cut` listing them; each session carrying one that falls
+   in the part sends it to the part's session, which marks it there; a part is a question and what
+   stands under it, no zone in core. The user, 2026-12-09 → [S12](../../.agents/mechanisms/session/session.rules.md)
+2. **A mark on a question two running sessions stand on is both sessions'** — S9 amended, the
+   store's window kept as it shows it. The user, 2026-12-09 → [S9](../../.agents/mechanisms/session/session.rules.md)
 
 Evidence: [q-6svnqj](evidence/q-6svnqj.md)
