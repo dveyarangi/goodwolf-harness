@@ -64,3 +64,8 @@ them:
 
 The person caught one of these; the agent's own audit caught three others and missed the rest.
 The reader's pass cost 64,654 tokens and 82 seconds.
+
+The person, on the finding that the agent audited itself under "the builder does not judge": "вообще-то
+не факт что ты этого не можешь совсем, просто с внешним - надежнее чуток" (2026-12-09). On this one
+set of replies the agent's audit caught three of the eleven the reader rated serious, but the two
+were not run under the same conditions: only the reader was told what kind of fault to look for.
