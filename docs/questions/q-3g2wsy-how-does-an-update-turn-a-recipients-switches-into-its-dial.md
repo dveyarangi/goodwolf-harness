@@ -44,9 +44,15 @@ The person's word on the five: «ну так эти старые проекты 
 2026-12-09 18:20 +02:00, to Философ)*. Their updates are Хранитель's, under `AGENTS.md` L13, and
 were sent there; each takes its dial line from decision 1's table, and Хранитель is running them.
 
-Next: Хранитель's five updates, each dial line from decision 1's table, xuanxue-workshop's `step=ask`
-and its local rules naming a switch put to the person at its update. When the five have landed,
-01-0010.0210 closes and so does this question.
+Updated by 2026-12-09 18:30, each dial line from decision 1's table: research-harness (a19d848,
+no remote, `repair=ask` dropped), ai-game-1 and wind-2016 (their harness untracked, as it stood, so
+no commit). Stopped on the person, Хранитель's to put to them: studies, whose local file has held an
+uncommitted removal of its verification set since 2026-10-09 with no owner; xuanxue-workshop, whose
+`step=ask` and local rules L14, L15 and L17 have no translation, beside a session's uncommitted
+work there.
+
+Next: those two updates. When they land, 01-0010.0210 is verified and closes, and so does this
+question.
 
 ## Decisions
 
