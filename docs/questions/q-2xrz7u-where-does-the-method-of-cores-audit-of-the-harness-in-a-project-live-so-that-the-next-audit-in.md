@@ -23,10 +23,20 @@ the skill is built from the two (the user, 2026-12-08, decision 2).
 game-delta stands on core 1e4ac9ad since 2026-12-09, updated from a32a0fff by the keeper's session
 (its commits local, the push the person's); it closes no file to agents yet.
 
-Open, the person's, before round 0: what game-delta's audit must not read, and whether its own
-sessions may be polled; and whether the audit runs now, over its history under the old core, or
-waits until game-delta has worked under the new one. Next: the second audit, run by the audit and
-maintenance session.
+Asks the person, before round 0:
+
+- **What game-delta's audit must not read.** Recommended: the method's floor — any file holding a
+  secret, the person's mail, transcripts except through the counting scripts — and nothing more,
+  game-delta tracking no file whose name suggests a secret and closing none to agents.
+- **Whether its own sessions may be polled.** Recommended: only on the person's yes each time, as
+  in DriftSense; the rounds that read transcripts run without them.
+- **When it runs.** Now: its history, about a thousand commits and forty sessions, judges core as
+  it stood before 1e4ac9ad, the rounds reading transcripts read the old core's work. Later: the
+  audit judges the new core, once game-delta has worked under it for some days. Recommended: now,
+  rounds 0 to 6 over the history, the date of the update a seam in every count, so the next audit
+  in game-delta reads the new core against this one.
+
+Next: the second audit, run by the audit and maintenance session.
 
 ## Decisions
 

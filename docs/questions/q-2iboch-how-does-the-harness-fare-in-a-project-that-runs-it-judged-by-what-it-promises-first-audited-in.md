@@ -49,7 +49,16 @@ All four standards are set. Where the method lives so that the next audit runs i
 [q-2xrz7u](q-2xrz7u-where-does-the-method-of-cores-audit-of-the-harness-in-a-project-live-so-that-the-next-audit-in.md)'s.
 
 Next: the next audit judges against the four standards, run as q-2xrz7u where-does-the-method-of-auditing-the-harness-live
-settles; whether rounds 4 to 6 go to DriftSense's Harness session waits on the person.
+settles.
+
+Asks the person: whether rounds 4 to 6 — citations of code that lead elsewhere, secrets printed or
+read, the fit of the method — go to DriftSense's Harness session. Each round's findings in
+DriftSense's own records went there on 2026-11-27; what waits is the rounds judged since against
+the standards set. Send: DriftSense's Harness session gets each failure with its standard, its
+lines and the home the cause has in core, and decides what of it to mend; the cost is one message
+and that session's turn. Hold: DriftSense hears nothing until the next audit there. Recommended:
+send — round 4's eight citations leading elsewhere and round 5's eleven values printed are
+DriftSense's records and context, which only its sessions mend.
 
 ## Decisions
 

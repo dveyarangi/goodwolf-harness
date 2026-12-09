@@ -6,6 +6,7 @@
 - **owner** [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-17: the first night run stopped on G2 — another session's work told only when running; G2 amended on the user's word, a finding told to its session counts as swept; waits on the next night run read by a judge, then /verify and the close of 01-0011.0110.0100
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-25T20:00:44Z
 - **struck** 3, last 2026-11-25T07:48Z
 
@@ -35,8 +36,21 @@ design does not hold the first check, and whether the pass takes the maintenance
 2026-11-24 told this unit is mostly not re-read (evidence: *The night run of 2026-11-24: told to
 this unit, waiting*); no run since 2026-11-23 has been judged.
 
-Next: the person decides the two checks and G3's text; then a night run is judged, and the ticket
-goes to `/verify` and its close.
+Asks the person, 2026-12-09, the decision put 2026-11-23 and 2026-11-25 and still untaken: the two
+checks in `maintain.py` and G3's new text. The checks: the sweep is marked only with a findings
+file, every finding the pass and its subagents met standing in it with what was done — repaired,
+told, asked, or judged no drift and why — and refused where one stands without; a level is marked
+only against committed text, refused where a file it reads differs from its commit. G3 then reads
+`--mark '*' decisions <outcome> <commit> --findings <file>` and drops "a finding left neither
+repaired, told nor asked" from what leaves the sweep unmarked, the script holding it instead. The
+options: build both — the second strike takes a mechanical amendment, and neither check depends on
+whether the pass takes the role (q-m2dquq does-a-pass-with-no-person-take-the-role); build only the
+second, the committed-text check, leaving the abandoned finding to G3's words that failed twice;
+build neither. Recommended: both. The checks hold only a finding the pass writes into the file;
+one it leaves out they cannot see.
+
+Next: on the person's word, the checks and G3 are built by a subagent and judged by another; then a
+night run is judged, and the ticket goes to `/verify` and its close.
 
 ## Decisions
 
