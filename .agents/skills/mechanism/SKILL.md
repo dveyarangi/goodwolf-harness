@@ -61,9 +61,7 @@ own skill included *(the user, 2026-09-20)*.
 
 The installer is `inject_rules.py`: `<slug> --install`, with `--overwrite` when the source has
 moved; `<slug> --retract`; `--check` over the tree, in the verification set. An install also takes
-the source's block out of a file it no longer names. A block that differs from its rules file is
-refused: a hand-edited block is drift, never a second opinion — carry its change to the rules file
-before `--overwrite` replaces it. Grammar and block form:
+the source's block out of a file it no longer names. Grammar and block form:
 [MECHANISM-FORMAT.md](./MECHANISM-FORMAT.md#the-rules-file).
 
 **A sentence about another mechanism is that mechanism's** *(the user, 2026-09-07)*: what shapes
@@ -74,8 +72,7 @@ here.
 
 A mechanism is designed from inception for mechanical derivation, checking and repair: its
 identity, governing sources, dependencies and record contracts are explicit enough for a script
-to enumerate what a change affects. Anything that can be maintained mechanically is; a missing
-script is written as part of the repair; archived records are not exempt *(the user,
+to enumerate what a change affects. Anything that can be maintained mechanically is; archived records are not exempt *(the user,
 2026-09-05)*.
 
 ## What it produces
@@ -139,11 +136,11 @@ written into `/maintain` by hand.
 
 Editing a skill that is an instruction file is amending its mechanism — run the steps
 still live, aligning again when the shape itself moves. Amend a rule in its rules file, then
-install it with overwrite; the block in a target is never the place.
+install it with overwrite; the block in a target is never the place, and an edit made in one is
+carried to the rules file before `--overwrite` discards it.
 
 Retiring runs `--retract` first, then removes the mechanism's parts and its directory, its
-own trigger among them. `--retract` cannot remove the always-on mechanism: it is the tool that
-retracts the others and owns the shared parts no uninstall may remove.
+own trigger among them. `--retract` cannot remove the always-on mechanism.
 
 ## Siblings
 

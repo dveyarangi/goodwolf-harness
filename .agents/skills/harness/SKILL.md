@@ -25,7 +25,7 @@ python <target>/.agents/scripts/gw/harness.py . --links
 ```
 
 The target is the top level of a git work tree. Run an install or an update from a clone of the
-harness, never from the tree's own copy: the incoming ref's installer runs it. The scripts need
+harness, never from the tree's own copy. The scripts need
 Python 3.12 or later and its standard library alone; on Windows run them with `py -3`, a bare
 `python` being often the Microsoft Store stub. `--at` takes a branch, a tag or a commit and
 defaults to the default branch's head; a local clone's path as `--from` tries its committed `HEAD`
@@ -126,9 +126,8 @@ and stop; the install is not run again and nothing is moved by hand.
 
 ## After the first install
 
-The tree has core and no answers, and its entry file arrived after this session began, so none of
-its rules are in your context: read it now — from here they govern this session, as they will
-every next one.
+The tree has core and no answers. Read its entry file now: from here its rules govern this
+session, as they will every next one.
 
 Ask the person what the install needs, as *What the person hears* has it. A file they name as
 holding secrets is a line of `local.secrets.txt`;
@@ -145,8 +144,7 @@ commit, named in the project's own convention where it states one.
 
 ## What the person hears
 
-After the first install. They asked for a method to work by, not for files: tell
-them that it is installed and what it spares them, and how — concrete troubles and the answer to
+After the first install: tell them that it is installed and what it spares them, and how — concrete troubles and the answer to
 each, never as slogans<straw-dog question="q-osjub2">: work called done that does not work, or is
 not what was meant — each piece of work gets checkable criteria and a plan and counts as done only
 once checked against them and the project's tests, and an accepted architectural decision binds the
