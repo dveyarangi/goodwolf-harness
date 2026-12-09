@@ -18,6 +18,9 @@ No entry's words are rewritten; what the form has no place for is placed where i
 - `Where it stands` is put before `Decisions`, and the entry ends with the one line naming its
   evidence where it has any.
 
+An owner an older `assign` wrote naming its record by the id alone is named with the slug its file
+bears, its line alone rewritten — never an id alone.
+
 Every citation of a heading whose fragment changed — moved to the evidence, or renumbered in the
 entry — is re-aimed, in every markdown document of the tree; the moved text's own citations are
 re-aimed from the evidence's folder. The run names each section it folded or renamed and each it
@@ -81,6 +84,10 @@ class Brought:
     # Per entry left as it stands, the files held: the entry, its evidence, or both.
     held: dict[str, list[str]] = field(default_factory=dict)
     unaimed: list[tuple[str, str, str]] = field(default_factory=list)
+    # The entries whose owner named its record by the id alone, now named with its slug.
+    owners: list[str] = field(default_factory=list)
+    # Those whose owner's line was not where the store read it, left for a hand to mend.
+    owners_missed: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -131,18 +138,38 @@ def bring(root: Path, dry_run: bool = False, unsettled=None) -> Brought:
     writes: dict[str, str] = {}
     endings: dict[str, str] = {}
     changed: dict[str, dict[str, tuple[str, str]]] = {}
+    owners_only: set[str] = set()
     for read in entries:
         if read.identity is None or posixpath.dirname(read.record) != questions.STORE:
             continue
         result = _brought(root, read)
-        if result is None:
+        said = read.parts.get("owner")
+        owner = questions.owner_named_alone(said.value) if said else None
+        if result is None and owner is None:
             continue
         evidence = f"{questions.EVIDENCE}/{read.identity}.md"
         if left & {read.record, evidence}:
             brought.skipped.append(read.record)
             brought.held[read.record] = sorted(left & {read.record, evidence})
             continue
-        writes[read.record] = result.entry
+        if owner is not None:
+            # The link's text on the owner's own line alone is rewritten, wherever the line breaks
+            # or however it is spaced, so an entry otherwise in form keeps its bytes.
+            text = result.entry if result is not None else _read(root / read.record) or ""
+            lines = text.splitlines(keepends=True)
+            alone, named = f"[{owner[0]}](", f"[{owner[0]} {owner[1]}]("
+            at = said.line - 1
+            if 0 <= at < len(lines) and alone in lines[at]:
+                lines[at] = lines[at].replace(alone, named, 1)
+                writes[read.record] = "".join(lines)
+                brought.owners.append(read.record)
+                if result is None:
+                    owners_only.add(read.record)
+            else:
+                brought.owners_missed.append(read.record)
+        if result is None:
+            continue
+        writes[read.record] = writes.get(read.record, result.entry)
         if result.evidence is not None:
             writes[evidence] = result.evidence
             endings[evidence] = _ending(root / read.record)
@@ -169,7 +196,7 @@ def bring(root: Path, dry_run: bool = False, unsettled=None) -> Brought:
             if fragment not in kept:
                 changed.setdefault(read.record, {}).setdefault(fragment, (evidence, fragment))
     # A document only cited keeps its bytes but for the citations, its line endings as they were.
-    as_found: set[str] = set()
+    as_found: set[str] = set(owners_only)
     if changed:
         for name in dict.fromkeys([*names, *writes]):
             if not name.endswith(".md"):
@@ -581,6 +608,14 @@ def _report(brought: Brought, dry_run: bool) -> None:
     if brought.dropped:
         print("the line naming the evidence taken out, no file standing beside the entry:")
         for record in brought.dropped:
+            print(f"  {record}")
+    if brought.owners:
+        print("an owner named by its record's id alone, given its slug:")
+        for record in brought.owners:
+            print(f"  {record}")
+    if brought.owners_missed:
+        print("an owner named by its record's id alone, its line not found where the store read it; mend it by hand:")
+        for record in brought.owners_missed:
             print(f"  {record}")
     if brought.skipped:
         print("left as they stand, they or their evidence uncommitted or untracked; run again once they are committed:")

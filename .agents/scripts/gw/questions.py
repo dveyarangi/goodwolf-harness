@@ -426,6 +426,7 @@ def check(root: Path) -> Checked:
         + _unstated(entries, index)
         + _unrunged(entries)
         + _former_ids_named(root, entries)
+        + _owners_named_alone(entries)
     )
     return Checked(True, len(entries), diagnostics, findings, skipped + unreadable)
 
@@ -1198,6 +1199,35 @@ def _owner(read: Entry) -> str | None:
     if target is None:
         return None
     return posixpath.normpath(posixpath.join(posixpath.dirname(read.record), target.group(1)))
+
+
+def owner_named_alone(value: str) -> tuple[str, str] | None:
+    """The record's id and the slug its linked file bears, where an owner part names the record by
+    the id alone, as an older `assign` wrote it — never an id alone; `None` where the link's text
+    already says more than the id, or the file bears no record's id."""
+    label, target = _LINK_LABEL.match(value), _LINK_TARGET.search(value)
+    if label is None or target is None:
+        return None
+    path = re.split(r"[#?]", target.group(1).strip("<>"), maxsplit=1)[0]
+    named = _RECORD_ID.match(posixpath.splitext(posixpath.basename(path))[0])
+    if named is None or label.group(1) != named.group(1):
+        return None
+    return named.group(1), named.group(2)
+
+
+def _owners_named_alone(entries: list[Entry]) -> list[Finding]:
+    """Each entry whose owner names its record by the id alone. A finding: the lines an older
+    `assign` wrote predate the slug, and the store's one-time bringing to the form mends them."""
+    notes = []
+    for read in entries:
+        said = read.parts.get("owner")
+        named = owner_named_alone(said.value) if said else None
+        if named is not None:
+            notes.append(Finding(
+                read.record, said.line,
+                f"{read.identity}'s owner names {named[0]} by its id alone, its slug {named[1]} missing; bring_to_form.py mends it",
+            ))
+    return notes
 
 
 # --- the window ---------------------------------------------------------------------------------

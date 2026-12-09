@@ -958,6 +958,42 @@ class BodyForm(Store):
         self.assertNotEqual(0, status)
 
 
+class AnOwnerNamedByItsIdAlone(Store):
+    """An owner written by an older `assign` names its ticket by the id alone, against the entry
+    file's "Never an id alone"; the check names it, and the store's one-time bringing to the form
+    mends it — a finding, since the lines predate the rule's reach into the store's parts."""
+
+    def owned(self, owner: str) -> None:
+        self.place("q-0001-which-store-holds-the-questions", "Which store holds the questions?", {"state": "open", "owner": owner})
+
+    def named_alone(self) -> list[str]:
+        return [note.finding for note in questions.check(self.root).findings if "by its id alone" in note.finding]
+
+    def test_an_owner_named_by_its_id_alone_is_a_finding_naming_its_slug(self) -> None:
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+
+        self.assertEqual(["q-0001's owner names 01-0001 by its id alone, its slug the-store missing; bring_to_form.py mends it"], self.named_alone())
+        self.assertEqual([], self.problems())
+
+    def test_an_owner_named_with_its_slug_is_not(self) -> None:
+        self.owned("[01-0001 the-store](../tickets/01-0001-the-store.md)")
+
+        self.assertEqual([], self.named_alone())
+
+    def test_an_owner_whose_file_bears_no_record_id_is_not(self) -> None:
+        self.write("docs/notes.md", "# Notes\n")
+        self.owned("[notes](../notes.md)")
+
+        self.assertEqual([], self.named_alone())
+
+    def test_the_id_and_slug_are_read_from_the_linked_file_and_none_where_nothing_is_to_mend(self) -> None:
+        self.assertEqual(("01-0001", "the-store"), questions.owner_named_alone("[01-0001](../tickets/done/01-0001-the-store.md)"))
+        self.assertEqual(("01-0040.0060", "seeded-roots"), questions.owner_named_alone("[01-0040.0060](../tickets/01-0040.0060-seeded-roots.md)"))
+        self.assertEqual(("01-0001", "the-store"), questions.owner_named_alone("[01-0001](../tickets/01-0001-the-store.md#1.2-a)"))
+        self.assertIsNone(questions.owner_named_alone("[01-0001 the-store](../tickets/01-0001-the-store.md)"))
+        self.assertIsNone(questions.owner_named_alone("[notes](../notes.md)"))
+
+
 class WhereItStands(Store):
     """A question a ticket answers carries its `Where it stands` (q-0037.0009.0017, decision 2): the
     top of the work an owner owns, read from the store's own parts, is named while it lacks one."""

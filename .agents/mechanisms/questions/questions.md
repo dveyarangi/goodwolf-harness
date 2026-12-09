@@ -138,7 +138,7 @@ roles, is an open question of the store.
 | saying which straw dogs are due | `.agents/scripts/gw/questions.py` | |
 | carrying the hook wiring into a recipient tree | `.agents/scripts/gw/harness.py` | |
 | migrating a store whose ids say where a question sits to ids that never change, once in each tree | `.agents/scripts/gw/migrate_ids.py` | |
-| bringing each entry's body in a store that predates the form to it, once in each tree | `.agents/scripts/gw/bring_to_form.py` | |
+| bringing each entry's body in a store that predates the form to it, and an owner an older `assign` named by its record's id alone to its slug, once in each tree | `.agents/scripts/gw/bring_to_form.py` | |
 | removing this mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
 
 ## Install adds, uninstall removes

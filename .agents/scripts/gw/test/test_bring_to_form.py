@@ -436,6 +436,84 @@ class BringingToTheForm(Store):
 
         self.assertEqual([CHILD], self.run_it(dry_run=True).skipped)
 
+    def owned(self, owner: str, lead: str = "- **owner** ") -> None:
+        text = self.read(ENTRY).replace("- **state** open\n", f"- **state** open\n{lead}{owner}\n")
+        self.write(ENTRY, text)
+
+    def test_an_owner_spaced_or_broken_over_two_lines_is_mended_on_its_own_line(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)\n  since 2026", lead="- **owner**  ")
+
+        brought = self.run_it()
+
+        self.assertIn("- **owner**  [01-0001 the-store](../tickets/01-0001-the-store.md)\n  since 2026\n", self.read(ENTRY))
+        self.assertEqual(([ENTRY], []), (brought.owners, brought.owners_missed))
+
+    def test_a_dry_run_names_the_owners_it_would_mend_and_writes_none(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+        before = self.read(ENTRY)
+
+        brought = self.run_it(dry_run=True)
+
+        self.assertEqual(before, self.read(ENTRY))
+        self.assertEqual([ENTRY], brought.owners)
+
+    def test_a_second_run_finds_no_owner_to_mend(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+        self.run_it()
+        after = self.read(ENTRY)
+
+        again = self.run_it()
+
+        self.assertEqual((after, []), (self.read(ENTRY), again.owners))
+
+    def test_an_owner_named_by_its_id_alone_is_named_with_its_slug_and_nothing_else_moves(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+        before = self.read(ENTRY)
+
+        brought = self.run_it()
+
+        self.assertEqual(before.replace("[01-0001](", "[01-0001 the-store]("), self.read(ENTRY))
+        self.assertEqual([ENTRY], brought.owners)
+        self.assertEqual([], brought.entries)
+        self.assertEqual([], [note for note in questions.check(self.root).findings if "id alone" in note.finding])
+
+    def test_an_owner_mended_in_an_entry_brought_to_the_form_keeps_both(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+        self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n")
+
+        brought = self.run_it()
+
+        self.assertIn("- **owner** [01-0001 the-store](../tickets/01-0001-the-store.md)\n", self.read(ENTRY))
+        self.assertTrue((self.root / EVIDENCE).exists())
+        self.assertEqual(([ENTRY], [ENTRY]), (brought.owners, brought.entries))
+
+    def test_an_uncommitted_entry_keeps_its_owner_as_written(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+        before = self.read(ENTRY)
+        self.left = frozenset({ENTRY})
+
+        brought = self.run_it()
+
+        self.assertEqual(before, self.read(ENTRY))
+        self.assertEqual(([], [ENTRY]), (brought.owners, brought.skipped))
+
+    def test_a_crlf_entry_whose_owner_is_mended_keeps_its_line_endings(self) -> None:
+        self.write("docs/tickets/01-0001-the-store.md", "# The store\n")
+        self.owned("[01-0001](../tickets/01-0001-the-store.md)")
+        self.write(ENTRY, self.read(ENTRY).replace("\n", "\r\n"))
+
+        self.run_it()
+
+        raw = (self.root / ENTRY).read_bytes()
+        self.assertIn(b"[01-0001 the-store]", raw)
+        self.assertEqual(raw.count(b"\n"), raw.count(b"\r\n"))
+
     @proves_a_process
     def test_what_git_holds_as_uncommitted_or_untracked_is_left(self) -> None:
         self.body("## Where it stands\n\nOne.\n\n## Notes — 2026-11-15\n\nIt ran.\n")
