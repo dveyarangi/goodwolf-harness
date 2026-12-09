@@ -4,8 +4,9 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** 2026-10-13: the purpose root by its words; its open questions wait as undecided answers A15, A21, A51 and A52 in docs/product.md
+- **asks** the person, 2026-12-04
 - **opened** 2026-10-10T12:19:56Z
-- **struck** 4, last 2026-11-25T00:12Z
+- **struck** 6, last 2026-12-09T00:12Z
 
 ## Where it stands
 
@@ -17,10 +18,11 @@ page derive from the answer. It is the store's purpose root (the user, 2026-10-1
 
 **Agreed**, landed in [the product document](../product.md), the leading one:
 
-- Three pains — the agent ineffective, the agent suboptimal, the person's agency off its point at
-  either end, loss of control or micromanagement; two goals with no guarantee yet, better over time
-  and no harm; ten causes; and the answers against them (the user, 2026-10-09; evidence: *The pains
-  generalized — fourth sorting, 2026-10-09*).
+- Four pains — the agent ineffective; the agent costly or slow; the person in the wrong place; the
+  person unable to tell what works (the user, 2026-12-04; evidence: *Product signals, gathered
+  2026-11-16*, its signal of 2026-12-04); where the person stands — where the work needs them or where they choose to be
+  (the user, 2026-12-02); four goals with no guarantee yet, the fourth the person's places kept
+  visible as autonomy grows (the user, 2026-12-02); twelve causes; and the answers against them.
 - What it is for: a harness that keeps an agent's work coherent on any task that needs a memory of
   its own and holds a moving target; a core of memory and self-improvement with a method installed
   on it, software development the first method and the one the product is tested by (the user,
@@ -36,7 +38,7 @@ harness makes the work better is the measured comparison's,
 on [q-ggpx2r](q-ggpx2r-what-does-the-practice-mechanism-own.md); the person's place as learning to
 take on harder work rather than steering the architecture,
 [q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md),
-which would move pain 3's right point.
+its first decision landed as *Where the person stands* and G4.
 
 **Open**, each under its own question: A15, a record of where models are weak
 ([q-jv7khp](q-jv7khp-where-are-coding-models-known-to-be-weak-recorded-so-that-it-decides-which-decisions-go-to-the-person.md));
@@ -54,7 +56,29 @@ the roadmap
 the whole state at a glance
 ([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)).
 
-**Next:** the root decides nothing of its own; the work goes on in its children, in the roadmap's
-order, and nothing waits on the person here.
+**Asks the person**, two decisions on the product document, each answerable alone:
+
+1. **Which answers serve the fourth goal.** No answer marks G3 or G4, and the table has columns for
+   G1 and G2 alone. A13, the human checkpoints and the dial, keeps the person's places as autonomy
+   is set; A16, each reply showing its footing, is the artifact G4 names. Options: (a) both mark
+   G4, and the table gains a G4 column; (b) the goal stays unmarked until an answer is built for it
+   alone. Recommended: (a).
+2. **The open purpose questions no answer row names.** `product.py --check` reports eight. Options
+   for each: name it on a row's *waits on*, or open a new waiting row, or leave it as a question the
+   document carries otherwise. Recommended: the numbers
+   ([q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md))
+   and the meeting
+   ([q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md))
+   on A52, the front page; the roadmap
+   ([q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md))
+   on A33, the path read from the records; the whole state at a glance
+   ([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
+   its drawing of the work under it) a new waiting row; where the person stands
+   ([q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
+   and the two under it) left until the work on it settles, its first decision already landed as a
+   section and a goal.
+
+**Next:** the two decisions above; otherwise the root decides nothing of its own, and the work goes
+on in its children, in the roadmap's order.
 
 Evidence: [q-m6unv4](evidence/q-m6unv4.md)

@@ -6,8 +6,9 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-10-25: no self-deprecation — a hole that matters is closed, not listed, and what does not work yet stays in the tree's records; the meeting agent brought to a full check of its own project by suggestions through the page, each asking how reliably that thing works there; everything that matters on the page, each with why, and the offer to check one's own project; the strengths first, as outside reviews count them (the user, 2026-10-24); graded by a fresh session in xuanxue-cabinet
+- **asks** the person, 2026-12-04
 - **opened** 2026-10-11T19:36:30Z
-- **struck** 7, last 2026-11-25T08:01Z
+- **struck** 8, last 2026-12-04T01:33Z
 
 ## Where it stands
 
@@ -47,6 +48,30 @@ Agreed:
 - **The installing agent introduces from the front page**, no second text — the user, 2026-10-11,
   carried here from q-4leela on the person's word, 2026-11-25.
 
+The page as it stands, 2026-12-04 to 2026-12-08: brought to the product document — four pains,
+the person where the work needs them or where they choose to be — then cut to what a cold reader
+needs to decide, 3,085 words to 2,035: the strengths in the order an outside review of 2026-12-04
+counts them, each with its own check for the reader's project; an example its record did not bear
+out removed (6f9cf4b3, 8f3a2b14, 2ba25b09; evidence: *An outside review counts what sets the
+harness apart — 2026-12-04*).
+
+Asks the person, two decisions, each answerable alone:
+
+1. **The migration the page offers.** The page says the harness goes beside the reader's method
+   *or in its place*, decided on the report; the harness skill stops at a yes to migrate, that step
+   not carried. Options: (a) the page offers only *beside* until the migration is carried — true
+   today, lists no hole; (b) the migration step is built first, the page unchanged meanwhile — the
+   page claims more than the tree does until it lands. Recommended: (a), the page following the
+   tree, and *in its place* returning with the step.
+2. **The person's places the page leaves out.** The product document's *Where the person stands*
+   names where models are weak, where the person wants to learn, where the agent persuades, where
+   its picture breaks, and the seams; the page names the decisions that reach far or cannot be
+   undone, what the project is for and what comes next, the way of working, and where the person
+   chooses to be. Options: (a) the page keeps to the places the harness already serves, adding each
+   as its answer is built — where models are weak waits on A15; (b) the page names them all now.
+   Recommended: (a) — *where you choose to be* already carries learning, and naming the rest before
+   they work is a claim the tree does not bear.
+
 Open: whether the page's checks are the right ones —
 [q-yagd3j](q-yagd3j-which-checks-does-the-front-page-put-to-the-reader-about-their-own-project-and-are-they-the-ones-that.md);
 the numbers it may tell —
@@ -54,7 +79,7 @@ the numbers it may tell —
 [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md); whether it
 shows the diagram; and the installing agent's words, not yet graded by a first install.
 
-Next: a fresh session in xuanxue-cabinet grades the page as it stands against these words; that run
-is the person's to start.
+Next: the two decisions above; then a fresh session in xuanxue-cabinet grades the page as it
+stands against these words, a run that is the person's to start.
 
 Evidence: [q-osjub2](evidence/q-osjub2.md)
