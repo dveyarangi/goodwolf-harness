@@ -69,3 +69,8 @@ The person, on the finding that the agent audited itself under "the builder does
 не факт что ты этого не можешь совсем, просто с внешним - надежнее чуток" (2026-12-09). On this one
 set of replies the agent's audit caught three of the eleven the reader rated serious, but the two
 were not run under the same conditions: only the reader was told what kind of fault to look for.
+
+The person disputed two of the reader's serious findings, 2026-12-09. On the circular definition
+of the self: "это нормально для сознания ) определение через само себя только в математике и
+логике не ахти". On compassion as an example of self-interest: "сострадание это таки и
+самоинтерес, вспомни буддистский подход". The fresh reader is not always right either.
