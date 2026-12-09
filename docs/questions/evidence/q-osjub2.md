@@ -402,6 +402,10 @@ the line it rests on in its report:
   against peers. In tokens, the entry file stood at about 4,300 in that study (17,008 characters,
   the study's own conversion) and at about 8,700 on 2026-12-09, by the host's own count of its
   memory files, 8.8K with the memory index.
+  Measured again the same day, the peers in use:
+  [context-tax-peers-2026-12-09](../../research/context-tax-peers-2026-12-09.md) — the harness
+  about 9,200 tokens fresh and 17,700 in this tree, the peers 350–4,300; the gap holds and has
+  grown.
 
 **What it is evidence of.** Its verdict on the project's reach is the product document's own words,
 *(the user, 2026-10-25)*, and the page's first paragraph: a cold reader reached them only by

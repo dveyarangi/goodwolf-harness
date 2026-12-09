@@ -51,3 +51,14 @@ counted in again after migration. Specimen:
 session's letter woke against 28 % the person's, and 4 % and 10 % in two other trees:
 [the measure](../../research/measures-2026-11-25/REPORT.md), its script beside it, to be run again
 after the work on sessions lands.
+
+## The context tax measured again, the peers in use — 2026-12-09
+
+On the person's doubt of the October figures:
+[context-tax-peers-2026-12-09](../../research/context-tax-peers-2026-12-09.md). Before the first
+message, tokens estimated at 3.3 characters each from Claude Code's own count: this harness about
+9,200 fresh and 17,700 in this tree, three quarters of its fresh start the entry file; the seven
+peers 350–4,300, adding little once in use. October's direction holds and the gap has grown, the
+entry file from 16,812 characters to 23,009 fresh and 28,638 here. What the context buys is still
+measured nowhere; the per-step comparison, where October found the harness mid-pack over a whole
+ring, was not redone.

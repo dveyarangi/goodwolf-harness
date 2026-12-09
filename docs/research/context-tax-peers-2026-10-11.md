@@ -4,6 +4,12 @@
 first message, in a freshly installed project under Claude Code, for this harness and seven peers;
 and, [below](#per-step), what each step of the work makes the agent read.
 
+**Measured again, 2026-12-09:** [context-tax-peers-2026-12-09](context-tax-peers-2026-12-09.md)
+stands now for the session-start table. Its direction holds and the gap has grown; this record
+counted tokens as four characters where Claude Code reads about 3.3, left the peers' use out, and
+left this harness's own session-start hook out of its total. The per-step section below is not
+measured again.
+
 **Method.** Tokens are characters ÷ 4. *Always-loaded instructions* is the CLAUDE.md or AGENTS.md
 text the tool installs, plus whatever its session-start hook injects. *Descriptions* is the
 frontmatter `name` and `description` of every skill, command and subagent the host lists at start;
