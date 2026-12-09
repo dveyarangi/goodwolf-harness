@@ -257,3 +257,35 @@ rule, a hand-edited block the installer refuses, retiring a mechanism and the al
 record-bearing mechanism with no maintainer script. Both took the same actions in all seven; the
 cut reader marked as its own inference, not the file's, why the tree's own copy must not run an
 update. The cuts stand.
+
+## The product skill's cuts of 2026-12-09 tried on a fresh agent after they landed, 2026-12-09
+
+The cuts of 31b85357 — *It ranks nothing* under the tickets goal — and of 65752149 — *An answer's id
+is never renumbered*, goal 1's account of how a decided answer lands, goal 2's *Its sub-questions
+carry it without writing it* — landed on a fresh reader's finding, without this question's trial;
+the register's *Skill cuts landed on a judge of the diff, without the trial on a fresh agent the
+agreed way asks — 2026-12-09* holds the slip, told by the keeper. Tried afterwards: two fresh
+subagents, one reading the skill as it stood before 31b85357, one as cut, each with the product
+format and the product document beside it, in the same seven situations — which unbuilt answer to
+build first, tidying the ids' numbering after a retirement, a purpose question decided as its row
+words it, a new answer decided, a question opened under one that carries a trace link, a question
+that builds no answer, a newcomer asking what the project is. Six alike: neither ranked, both
+handing the order to the person and the roadmap; both refused to renumber, from the format; both
+emptied the *waits on* cell, added a row with the next id, ran `derived`, told the project by its
+pains and answers. One differed: under a linked parent the reader of the uncut skill ran nothing,
+the reader of the cut one wrote the link on the child. That cut is reverted; the other three stand.
+Both readers marked as thin, and nothing was mended: the syntax of `realize … derived`, how a
+retired answer is marked.
+
+## The ticket skill's cut of 2026-12-09 tried on a fresh agent after it landed, 2026-12-09
+
+The cut of 9b8a9b79 — /ticket's restated "below the dial, mint without waiting", the reason after
+"Do NOT close or modify the parent", and the question-promotion bullet folded into step 4 — landed
+on a judge of the diff, without this question's trial; it is the second source of the register's
+*Skill cuts landed on a judge of the diff, without the trial on a fresh agent the agreed way asks
+— 2026-12-09*. Tried afterwards: two fresh subagents, one reading the skill as cut, one as it stood
+before, each in the same eight situations — a split at the dial, above it and below it; a slice
+whose question the store holds and one whose it does not; where a promoted question's argument
+goes; a parent whose children are all done and whose own criteria are not; a child closed and its
+parent. Both took the same actions in all eight. The cut reader read "below the dial" from the
+entry file's Autonomy where the other read it from the skill. The cut stands.
