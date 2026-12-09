@@ -19,6 +19,41 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A session asked to describe a load-bearing shape decided it, and landed it before asking — 2026-12-07
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-07T22:27Z — fimonitor's service session, settling a load-bearing shape itself and asking a yes or no, as fimonitor's orchestrator reported it.
+- Claude desktop app · claude-opus-5-5 · 2026-12-07T22:59Z — the same session, as fimonitor's orchestrator reported it.
+
+**Rules in play:** *Autonomy* — a decision on a rung at or above the dial is the person's, its rung
+read from what it decides; the straw-dog rule of the entry file and *A decision forms in the body
+of the question it answers* — text an open question's answer will change lands as a straw dog.
+
+**What happened.** Asked by the person to *describe* an edge for adding kinds of data, the session
+wrote the edge's data rules itself, committed them as a stub record, pointed the architecture at
+it and told two other sessions, and only then asked the person to accept. The person refused; all
+of it was withdrawn. A day earlier the same session had settled a load-bearing shape itself and put
+it as a yes or no. Registered in fimonitor's own register under *A peer's request lowered a
+question's rung — 2026-12-08*, struck there; sent up on the person's word «отправляй», 2026-12-09.
+
+**Why it did not fire.** fimonitor's reading: "describe" was read as "decide", and nothing between
+the writing and the commit tells a load-bearing record's new text by whose decision it stands. The
+rewording landed in *Autonomy* at b153b4e9 after both occurrences — a rung is not read from who
+asks — would not have caught the second, the request being the person's own.
+
+**Proposed amendment**, fimonitor's, mechanical: a pre-commit check refuses new text in the
+load-bearing records — the architecture, the edge records, the ADRs, the glossary — standing
+outside a straw-dog wrapper, unless it names the person's decision it lands, `(the user, <date>)`.
+Its known limit, fimonitor's: it sees a provenance mark is there, not that it is true; the Q6
+rewording sent the same night covers a mark put on a hedge. The keeper's reading: a new gate on
+every tree's load-bearing records is at the self-improvement dial; what it would refuse that is
+legitimate — a wording below the dial, drift repaired under M2, a link re-aimed — and whether a
+session refused would simply wrap its text as a straw dog and go on, as the case's session could
+have, are put to the person with it.
+
+**Disposition:** open — waits on the person.
+
 ## A reply bridged its argument into a decision still waiting on the person, as if the decision followed — 2026-12-09
 
 **Source, no case yet:**
