@@ -31,8 +31,8 @@ Mechanism: maintain
   governing docs.
 - **B2** Certify only what you examined; mark nothing checked that was not. Route a finding
   outside the scope to the record that owns its subject — the open question in the store that
-  already holds it, else the owning work item, else `/align` — after searching the store; one
-  already held is cited.
+  already holds it, else the owning work item, else `/align` — after searching the store, so a
+  finding already held is cited, not rewritten.
 - **B3** Archive every finished record, whatever scope you declared. The record's format says
   what finished means and where it goes.
 - **B4** Re-check every mechanism the check reports due or never maintained, whatever scope you
@@ -44,7 +44,8 @@ Mechanism: maintain
 ## Judge
 
 - **C1** Decide that a record is finished yourself; scripts move and check form, never decide.
-- **C3** Before removing a straw dog, rehome what outlives it.
+- **C3** Before removing a straw dog, rehome what outlives it, and write what is then true where
+  the block was.
 
 ## Repair
 
@@ -60,8 +61,9 @@ Mechanism: maintain
 - **H2** Let live records carry duplicate context.
 - **H3** Do not cite a record for architecture in a core document.
 - **H4** Once in a pass, have one reader who did not write them read together, each whole, the
-  skills whose mechanism is due at `parts`, against the entry file's *Two readers*; what keeps an
-  agent from a harm stays.
+  skills whose mechanism is due at `parts`, against the entry file's *Two readers*: what another
+  home already tells the agent at that occasion, what a script prints at that moment, and story
+  go; what keeps an agent from a harm stays.
 
 ## Straw dogs
 
@@ -78,8 +80,9 @@ Mechanism: maintain
   similarity; for each decision that landed or changed there, find by subagents briefed with these
   bounds every text across the tree that contradicts it — records of what happened aside, save an
   earlier decision the new one overturns or narrows without saying so.
-- **G2** Bringing a record to a decision the person has taken, in that decision's own words and
-  adding nothing, decides nothing new — what the decision leaves unsaid is asked, and so is an earlier decision it overturns or
+- **G2** Repair what stands below the dial, in your own work or nobody's: bringing a record to a
+  decision the person has taken, in that decision's own words and adding nothing, decides nothing
+  new — what the decision leaves unsaid is asked, and so is an earlier decision it overturns or
   narrows; what landed before the mark is not this sweep's; a text that describes an instruction
   you leave for the person stays as it is until the instruction moves. In work another session
   holds or the project gives to one, or a file another session has changed and not committed,
@@ -156,7 +159,7 @@ it mends. Commit with the pass each row a wake ended or removed in another sessi
 ## Finish
 
 - **F1** Run the checks in the project's verification set that the scope touched.
-- **F3** A close needs verification to have already happened.
+- **F3** Do not verify landed work; a close needs verification to have already happened.
 - **F4** Mark each level you re-checked, as the step that closes it and before the report:
   `maintain.py --mark <mechanism> <level> <outcome>`.
 
