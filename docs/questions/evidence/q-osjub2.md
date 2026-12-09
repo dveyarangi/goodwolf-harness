@@ -412,3 +412,13 @@ and
 open; its risk of recursive complication is cause C8 of `docs/product.md`. A second count for the
 page's order of strengths, after the review of 2026-12-04: it adds the method built and tried as
 an object of its own.
+
+## The records are the first meeting too — 2026-12-09
+
+Told that the October study of the context tax stands only in the tree's records, not on the page,
+the person: «да, но все агенты-ревьюеры находят этот рисерч и ссылаются на него. это и есть первая
+встреча» *(the user, 2026-12-09)*. Both outside reviews read past the front page into `docs/` — the
+second scored the culture of experiment 9 of 10 from `docs/research/` and quoted the study's
+"two to ten times heavier" as a finding. So a cold reader meets the harness in every public record,
+and a dated record whose headline a later measure overturns, or that measured unlike against unlike,
+reads to that reader as the harness's present verdict on itself.

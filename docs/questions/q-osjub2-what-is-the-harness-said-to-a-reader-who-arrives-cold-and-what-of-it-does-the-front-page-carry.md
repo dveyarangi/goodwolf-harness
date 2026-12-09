@@ -62,7 +62,7 @@ page shows it as a fifth strength, *A metasystem*, the word kept — «ведь 
 word first; the strength claims only what the reader who wrote none of it found to hold, no second
 method.
 
-Asks the person, two decisions, each answerable alone:
+Asks the person, three decisions, each answerable alone:
 
 1. **The migration the page offers.** The page says the harness goes beside the reader's method
    *or in its place*, decided on the report; the harness skill stops at a yes to migrate, that step
@@ -78,6 +78,15 @@ Asks the person, two decisions, each answerable alone:
    as its answer is built — where models are weak waits on A15; (b) the page names them all now.
    Recommended: (a) — *where you choose to be* already carries learning, and naming the rest before
    they work is a claim the tree does not bear.
+3. **The records a reviewer reads past the page.** Outside reviewers read `docs/` and quote its
+   dated findings as the harness's verdict on itself — the person, 2026-12-09 (evidence: *The
+   records are the first meeting too — 2026-12-09*). Options: (a) the records stay whole and
+   honest; one whose headline a later record overturns, or that compared unlike with unlike, opens
+   with a line naming the record that stands now, and the page says once that `docs/` is the dated
+   record of building the harness, refuted findings kept as refuted; (b) the working records leave
+   the public repository, core and the page alone published — the reviews' highest marks, for the
+   culture of experiment, rested on them; (c) as now. Recommended: (a), with the October study of
+   the context tax the first such line, once its re-measure lands.
 
 Open: whether the page's checks are the right ones —
 [q-yagd3j](q-yagd3j-which-checks-does-the-front-page-put-to-the-reader-about-their-own-project-and-are-they-the-ones-that.md);
@@ -86,7 +95,7 @@ the numbers it may tell —
 [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md); whether it
 shows the diagram; and the installing agent's words, not yet graded by a first install.
 
-Next: the two decisions above; then a fresh session in xuanxue-cabinet grades the page as it
+Next: the three decisions above; then a fresh session in xuanxue-cabinet grades the page as it
 stands against these words, a run that is the person's to start.
 
 Evidence: [q-osjub2](evidence/q-osjub2.md)
