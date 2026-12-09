@@ -195,5 +195,5 @@ Each host's own document names its own parts.
 - The checks a host's own document leaves unwatched — compaction, helper ids, which hook delivered
   the wake — observed: [01-0010.0120 what-each-host-says-without-being-asked](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md).
 - A file that holds secrets closed to agents, host by host: [01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md).
-- The guard on the files a mechanism controls, once q-5jcptm's `Where it stands` is
-  accepted: [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md).
+- The guard on the files a mechanism controls, once the `Where it stands` of
+  [q-5jcptm which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the](../questions/q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md) is accepted: [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md).

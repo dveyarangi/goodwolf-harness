@@ -22,7 +22,7 @@ written into `/maintain` by hand.
 ## M2 — drift is repaired where met
 
 - **target** `AGENTS.md`
-- **authority** the user, 2026-10-25, q-scwwz3; its subagent's bounds, the user, 2026-10-29
+- **authority** the user, 2026-10-25, q-scwwz3 how-is-drift-managed-repaired-by-the-session-that-meets-it-as-the-method-promises-or-only-at-maintain; its subagent's bounds, the user, 2026-10-29
 
 <rule>
 Drift — a record out of agreement with what it is of, or silent on which side wins — is repaired

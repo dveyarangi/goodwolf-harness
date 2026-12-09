@@ -54,6 +54,6 @@ rule stands in the agent's hands</straw-dog>.
 
 - The dial's two rows in the table, once a ladder's mechanism declares them —
   [q-ggpx2r what-does-the-practice-mechanism-own](../questions/q-ggpx2r-what-does-the-practice-mechanism-own.md),
-  deferred from [01-0010.0220](../tickets/done/01-0010.0220-a-tree-carries-the-methods-text-its-settings-call-for.md).
+  deferred from [01-0010.0220 a-tree-carries-the-methods-text-its-settings-call-for](../tickets/done/01-0010.0220-a-tree-carries-the-methods-text-its-settings-call-for.md).
 - The host refusing an agent's change of a person's setting —
-  [01-0010.0125](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md).
+  [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md).

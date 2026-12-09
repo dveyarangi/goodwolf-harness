@@ -116,7 +116,7 @@ installer adds and an uninstaller removes.
   file a record names moves; and as the source of every
   text derived for a consumer or an extender.
 - **An extension's conformance** — *what exists* — read by whoever attaches or re-checks that extension, by
-  `/verify` under E4 *a landed change at an edge writes its record*, and by `/maintain` under E2 *a record is held to what it names*; each result is an observation as of its date, never a promise.
+  `/verify` under E4 *a landed change at an edge writes its record*, and by `/maintain` under E1 *the records are checked by their maintainer*; each result is an observation as of its date, never a promise.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set,
   by `/maintain` under E1 *the records are checked by their maintainer* and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is what the set consumes; its JSON is for the person
   reading a failure. It writes nothing.
