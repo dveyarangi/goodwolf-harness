@@ -3,6 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
+- **realizes** derived
 - **rung** self-improvement: the method
 - **asks** the person, 2026-12-08
 - **opened** 2026-12-08T22:08:02Z

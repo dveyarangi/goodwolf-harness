@@ -3,6 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
+- **realizes** derived
 - **rung** development: a feature
 - **asks** the person, 2026-12-08
 - **opened** 2026-12-08T18:13:04Z
