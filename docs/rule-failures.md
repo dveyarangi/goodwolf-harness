@@ -2733,6 +2733,22 @@ rule, shown before it lands:
 **Disposition:** struck 2026-10-22 by 59, whose amendment carries the rung; the back-fill stays
 proposed as a step of q-huss2x's align.
 
+**Struck 2026-12-09 — in fimonitor, after the rewording landed.** Minting tickets, a session
+opened two questions with `questions.py open` and gave neither a rung nor a `Where it stands`, and
+wrote a question's evidence file with no line in the question naming it; `questions.py --check`
+caught it only after the commit, and failed for every session in the tree until mended. Struck
+again after its rewording, the entry takes a mechanical amendment — fimonitor's, sent up on the
+person's word «Отправляй»: `questions.py open` writes the parent's rung itself, raised where the
+question names a higher one, and a `Where it stands` stub the check refuses while it is a stub;
+and a check before a commit that touches `docs/questions/` refuses it while the store's check
+fails. Both carry out Q1 and the questions format, a script's rung, below the dial; the store's,
+sent to Хранилище 2026-12-09, with the keeper's caution that a check before a commit judge only
+the entries the commit carries, never another session's uncommitted ones.
+
+**Source, no case yet:**
+
+- Claude Code desktop · claude-opus-5-5 · 2026-12-09T17:00Z — a fimonitor session, as fimonitor's orchestrator reported it; registered in fimonitor's register as "Questions were opened without their rung or standing — 2026-12-09".
+
 ## 56. A directory-wide add committed another session's work in progress — 2026-10-20
 
 **Source cases, retrospective extraction:**
