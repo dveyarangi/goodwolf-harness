@@ -3688,6 +3688,23 @@ skill's body and the entry file's included; once written, the reply reporting it
 under `Landed`, though a proposal earlier in the turn showed it. Graded by the next reply that
 lands an instruction.
 
+**Struck 2026-12-09 — twice, in turns other sessions' messages started.** Продукт wrote into the
+product skill and three mechanism docs (31b85357, 65752149, abd28c2e), and Хранитель into the
+harness and mechanism skills (e371fc13) and three recipients' dial lines, each in a turn another
+session's message started, which draws no frame; the replies to the person that followed told the
+changes in prose and showed none of the text. The person, 18:26: «где измененые строки навыка?
+почему мне никто ничего не показывает?» The duty is carried to the next reply to the person, and
+nothing carries it: such a turn ends owing nothing on record, and the next turn is about something
+else. Proposed, mechanical, Продукт's: the window lists, for its session, every commit since its
+last reply to the person that touched an instruction file — a skill, a rules file, a mechanism
+doc, the entry file, a recipient's local file — until a reply shows that commit's text under its
+header. The window is the store's; at the dial, so the person's.
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-5 · 2026-12-09T16:26Z — Продукт, as it reported.
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T16:31Z — Хранитель, its own.
+
 ## 35. Running sessions' questions were named in words the window never wrote — 2026-10-11
 
 **Source cases, retrospective extraction:**
