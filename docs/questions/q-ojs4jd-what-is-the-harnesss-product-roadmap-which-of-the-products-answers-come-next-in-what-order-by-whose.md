@@ -40,7 +40,9 @@ milestone measured between, 2026-12-09*). The 20% asks some 7,000 characters mor
 the whole window now prints: the entry file is where the milestone is reached or not.
 
 Next: the entry file's weight, under the first milestone — what of it every session reads that a skill
-or a script could carry; the reply's form, part of it, is
+or a script could carry, which [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md) asks
+whole, linked to no product answer, so no reading of the path puts it under the milestone; the reply's
+form, part of it, is
 [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md). The milestone is measured again when that
 work lands. Nothing waits on the person here.
 

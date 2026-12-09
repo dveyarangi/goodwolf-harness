@@ -130,3 +130,14 @@ adding about 1,600. The skill descriptions of the harness's skills: 3,060 charac
 frontmatter both days. Sum: about 37,500 against the baseline's 37,900, about 1% lighter. The milestone
 asks at most about 30,300; the window as it now prints, emptied, would not reach it alone.
 
+## The second outside review weighed against the roadmap, 2026-12-09
+
+The review, brought by the person and read against the tree in q-osjub2's evidence, names as its
+main risk recursive self-improvement turning into recursive complication, and counts the entry
+file at 28,469 characters against 17,008 when last compared with peers, 2026-10-11. That is the
+first milestone's ground: the measure taken between on 2026-12-09 found the turn's own text about
+1% lighter, the entry file grown. Of its other findings, payoff shown in numbers (q-ecxzr5
+which-numbers-say-what-the-harness-gives, q-pkpo3l what-does-the-harness-cost-and-save) is the
+nearest candidate for what follows the first milestone, and shares its need of a counted measure;
+the rest stand under questions of their own and order nothing by themselves.
+
