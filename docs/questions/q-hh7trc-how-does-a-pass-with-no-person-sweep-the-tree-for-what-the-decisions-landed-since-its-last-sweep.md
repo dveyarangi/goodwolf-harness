@@ -53,6 +53,10 @@ build neither. Recommended: both — the run of 2026-12-08 dropped a finding a t
 G3's words. The checks hold only a finding the pass writes into the file; one it leaves out they
 cannot see.
 
+Tried on fresh agents and judged, 2026-12-09: holds with a mend — the subagents write their own
+findings into the file, written once all have returned, and an unfinished sweep stays unmarked
+(evidence: *G3's new text tried on fresh agents and judged, 2026-12-09*).
+
 Next: on the person's word, the checks and G3 are built by a subagent and judged by another; then a
 night run is judged, and the ticket goes to `/verify` and its close.
 

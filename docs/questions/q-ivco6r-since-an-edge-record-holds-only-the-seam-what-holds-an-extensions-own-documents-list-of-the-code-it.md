@@ -27,3 +27,8 @@ the list is the project's and nobody's to check; or drop the list from the hosts
 code then named nowhere but in itself. Recommended: widen E2 — the list
 is what a reader of a host's document builds from, and it went unread once already when the
 sidecars went.
+
+Tried on fresh agents and judged, 2026-12-09: holds with a mend, the list brought to the code and
+a promise never rewritten to fit (evidence: *E2 widened, tried on fresh agents and judged*).
+
+Evidence: [q-ivco6r](evidence/q-ivco6r.md)

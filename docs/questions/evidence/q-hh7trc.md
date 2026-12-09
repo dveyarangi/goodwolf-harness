@@ -143,3 +143,23 @@ The four lines and q-xmk75m's paragraph were given, the same night, to a subagen
 holding this unit. The drift the run of 2026-11-24 told this unit was mended the same night
 (`037901f9`, `f19e298f`).
 
+
+## G3's new text tried on fresh agents and judged, 2026-12-09
+
+The person, shown G3's proposed text: «надо проверить на свежем агенте». The proposal — the sweep
+marked with `--findings <file>`, every finding and what became of it in the file, "a finding left
+neither repaired, told nor asked" dropped from what leaves the sweep unmarked — tried on a subagent
+that read only the entry file and the skill with it, in four situations: a finding it could not
+place, a late finding, a refused push, a no-drift entry. It kept every finding with its outcome
+and marked after. Judged by another subagent, which wrote none of it: holds with a mend. A pass
+that drops a finding leaves it out of the file as easily as it leaves it unhandled, and a script
+that refuses a finding without an outcome cannot see one left out; and the cut took with it "a pass
+that cannot finish its sweep … leaves the sweep unmarked", which a sweep cut short by a lost
+subagent or the budget needs. Its mend: the file written once every subagent has returned, the
+subagents writing their own findings into it, the findings file committed with the changes, and the
+unfinished sweep back. The mended text tried on a third subagent in six situations: it waited for
+the last subagent, left a half-done sweep unmarked, wrote a finding a subagent only reported, and
+committed the file before the mark. Left open: "each one its subagents wrote there themselves" read
+two ways — whether the subagents write into the file or the file records theirs; what a commit
+landed and a push refused leaves to do, which the old text left open too; where the file lives and
+its form, which `MARKS-FORMAT.md` does not say and the check's build will.
