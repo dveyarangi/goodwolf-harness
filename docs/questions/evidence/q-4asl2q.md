@@ -412,3 +412,28 @@ tested on a case like yours:
 
 They disagree on one point: whether that ordering should come from the product (accounts A, B, C, I)
 or from risk (account F).
+
+## The layout worked through, 2026-12-09
+
+By Путь, on the person's word that the working-through is its scenario, read against the two
+recipients and the harness's own skills.
+
+Where each part of decisions 1 to 4 already has a home: the time, `/impact` and `/plan`
+(decision 3); breaking a parent into children in dependency order, blockers first, `/ticket`; one
+in work at a time and a cap, the ring's cap on questions in work where a tree sets one (fimonitor
+set none); order among the rest of the work, the path, its candidates under the roadmap's
+milestones; marking what an open question will change, the straw dog in a record and the `TODO`
+in code, read at every wake and by `straw_dogs.py --guess`.
+
+Read against the two trees: fimonitor's call came from a product need, the app passed to others,
+but no milestone held it, so the layout had nothing to be ordered by and drew the whole end state;
+its one marked seam, the collector writing only through the back end, stood in architecture.md and
+as a Planned ticket from 11-16, the code still crossing it at `collector.py:27` on 12-07, and was
+pulled into the first tickets with everything else. game-delta's finished restructuring was one
+goal, files cut to one owner, laid out as five steps, the suite after each — the shape of decision
+4; its stalled one was five decisions accepted whole and handed to five sessions, the shape refused.
+
+What meets the layout in the skills: `/ticket` asks for vertical slices through every layer and
+refuses a horizontal one, where a prerequisite is often structure alone; `/plan` changes no code,
+where the outside read's goal-and-prerequisites method tries the goal naively and reverts.
+

@@ -11,56 +11,50 @@
 ## Where it stands
 
 Two recipients, fimonitor and game-delta, went from a prototype to a restructuring that opened a
-storm of problems *(the person, 2026-12-09)*. Read from their git and records (evidence: *Two
-recipients' restructurings, 2026-12-09*): the one restructuring laid out as ordered steps
+storm of problems *(the person, 2026-12-09)*. The one restructuring laid out as ordered steps
 finished; the two laid out as an end state handed to many sessions at once did not, and what
-surfaced was mostly defects already there, found by the method's own review run over the whole
-end state, with friction between sessions on top. In neither tree did a roadmap order the work;
-fimonitor wrote one only after the person objected. Neither used `/review-architecture`.
+surfaced was mostly defects already there, found by the method's own review over the whole end
+state; in neither tree did a roadmap order the work (evidence: *Two recipients' restructurings*).
+An outside read of nine accounts meets the same points, none tested on such a case (evidence: *An
+outside read of how a restructuring is staged*).
 
-The person's guess, not decided: a refactoring advances beside the product's path and is led by
-it; robustness is paid at the stage that needs it, and at the start a seam marked in the
-architecture is enough; its time may be noticed automatically; `/review-architecture` may be
-revived for it.
+Agreed: the product's next need orders the stages, risk its check, a known cross-cutting fault
+marked as a seam and staged when a product need first touches it (decision 1); a defect already
+there is recorded and kept out of the stage, save one the stage cannot stay working over
+(decision 2); the time is marked when a product ticket's impact or plan finds the restructuring
+larger than the feature (decision 3); the layout is a goal and its prerequisites, one at a time,
+parallel only where mechanical and independent, with a cap (decision 4). Its working-through is
+Путь's *(the person, 2026-12-09)*.
 
-Near it: what `/review-architecture` owns,
-[q-a2mmjn](q-a2mmjn-what-does-review-architecture-own.md), whose proposed list already holds
-*offer deepening as refactor tickets* and *run again as the project grows*; the weight a stage
-carries, [q-p2tgdv](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md);
-the path ahead, [q-huss2x](q-huss2x-how-is-the-path-ahead-found-and-shown-the-guesses-held-as-questions-each-weighed-against-the-three.md).
+Worked through by Путь, not decided (evidence: *The layout worked through, 2026-12-09*):
 
-Open: what marks a refactoring's time; what lays it out against the product's path, and which
-mechanism owns that; what a marked seam holds before its stage comes.
+- **Who owns the layout** — no mechanism of its own; the parts fall where the delivery ring
+  already stands. The time is marked by `/impact` and `/plan` (decision 3). The layout is the
+  ticket mechanism's: the product ticket is the parent, the prerequisites its children in
+  dependency order, leaves first, one in work at a time. The order among other work is the
+  path's: a restructuring takes no row of the roadmap, its tickets stand under the milestone of
+  the need that called it, and where no milestone holds that need the person is asked for it
+  before anything is laid out — fimonitor's restructuring was laid out with no roadmap at all.
+  `/review-architecture` owns none of it; its proposed *offer deepening as refactor tickets*
+  ([q-a2mmjn what-does-review-architecture-own](q-a2mmjn-what-does-review-architecture-own.md))
+  would order work by no product need, against decision 1, and reads *mark it as a seam* instead.
+  Two rules meet it: `/ticket` asks every slice to be vertical, and a prerequisite is often a
+  change of structure alone, verified by the behaviour it keeps; `/plan` changes no code, so the
+  naive attempt is the impact's trace, and a break that `/implement` meets past it becomes a new
+  prerequisite, the stage reverted to working. Not: the layout the path's, which builds nothing
+  and decomposes no work; nor a mechanism of its own, one more part for what three already do.
+- **What a marked seam holds before its stage** — an open question naming the fault and the
+  boundary meant; the architecture's sentence of that boundary wrapped as a straw dog bound to it;
+  a `TODO` naming the question at each place the code crosses it; and in the question's body the
+  defects met there, per decision 2. No ticket, no design, no tests until a product need touches
+  it, and the touch is readable: a straw dog or a `TODO` of a seam's question in what a product
+  ticket changes makes the seam's stage that ticket's prerequisite, which `/impact` names. Not: a
+  Planned ticket, which fimonitor's collector seam stood as for three weeks, ordered by nothing;
+  nor the architecture's sentence alone, which reads as true while the code contradicts it, and
+  which every review finds again.
 
-Agreed: Практика shapes it, with
-Путь for the roadmap *(the person, 2026-12-09, «Практика, Путь helps»)*.
-
-An outside read of how others stage a restructuring ran, on the person's word (evidence: *An
-outside read of how a restructuring is staged, 2026-12-09*): nine accounts, none tested on a case
-like these. They meet on one goal at a time kept green, the defects already there recorded and kept
-out of the change, parallel work only where it is mechanical and split into independent pieces,
-and order by where change is about to land; they part on whether the product or the risk sets that
-order. It found the question assuming, among others, that the product knows what it needs next,
-that the flood of old defects is the parallel layout's cost rather than a missing rule of scope,
-and that a rewrite is out.
-
-Agreed: the product's next need sets the order of a restructuring's stages; risk is its check —
-a known fault that cuts across the whole is marked as a seam in the architecture and takes its
-stage when a product need first touches it (decision 1). A defect already there that a stage
-surfaces is recorded where the project keeps its work and kept out of the stage's change, which
-its review judges alone; it takes its stage when a product need first touches it, save one the
-stage cannot stay working over, which becomes the stage's prerequisite (decision 2). A restructuring's time is marked when the planning
-of a product ticket — its impact or its plan — finds the restructuring that prepares the feature
-larger than the feature; it is laid out from that need, as its first stage (decision 3).
-
-Agreed: a due restructuring is laid out as a goal and its prerequisites, one at a time — the
-product need is the goal, a naive attempt shows what breaks, each break a prerequisite, the
-attempt reverted and the prerequisites done from the leaves up as tickets, each kept working before
-the next; parallel work only where the pieces are mechanical and independent, each reviewed on its
-own, with a cap on how many are open (decision 4). Its working-through is a scenario for Путь.
-
-Open: which mechanism owns the layout — the person hands its working-through to Путь, whose
-mechanism is the path ahead — and what a marked seam holds before its stage comes.
+Next: the person decides the two; on their word, the path's part lands in the pathfinder skill
+by Путь, and the ticket's, impact's and plan's parts go to Практика.
 
 ## Decisions
 
