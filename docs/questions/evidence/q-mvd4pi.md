@@ -652,3 +652,16 @@ host's app has no switch for; which role eats its window fastest, read by `/pack
    37 % and 15 %.
 5. The register's strikes and skills unread, against the base.
 6. Does a chat that clears itself keep its row and its unit?
+
+## A role the person named outside the tree's table — 2026-12-09
+
+Told by the session the person named Философ (local_7a1511f7), 2026-12-09, from its own
+transcript; recorded nowhere else. The person gave the session a role name that L13's table of this
+tree's standing sessions does not list. Under S11 it wrote the name on its row, and the row then
+held a name with no area, no question and no work: S11 has a successor take the name, the question
+its predecessor stood on and the work it held, so until the session's first `at` a successor would
+have taken the name alone. The person left the session to choose its own question (2026-12-09);
+it stands on q-m6unv4 what-is-this-project-for. Neither L13 nor S11 says what a role
+named outside the table is: whether it is a standing role, who gives it an area, whether its name
+alone outlives the chat. Proposing the role to L13 is the person's and Хранитель's; the session did
+not.

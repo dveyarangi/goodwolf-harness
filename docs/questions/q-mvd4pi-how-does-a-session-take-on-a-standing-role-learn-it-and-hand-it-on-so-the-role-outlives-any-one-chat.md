@@ -5,8 +5,9 @@
 - **state** open
 - **realizes** A4 "A session resumes at its step"
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-04
 - **opened** 2026-11-15T00:43:21Z
-- **struck** 1, last 2026-11-24T21:24Z
+- **struck** 2, last 2026-12-09T00:05Z
 
 ## Where it stands
 
@@ -51,7 +52,10 @@ a second trial, at `/implement`'s middle, before A4 is met; what a session reads
 besides the work's record (evidence: *The judge's findings*); how far an always-reached session
 starts others;
 [q-jn54hg](q-jn54hg-how-does-a-session-split-its-effort-between-the-task-in-hand-and-improvements-for-later-and-where-is.md)'s
-split as a role's setting; tools by role; other hosts.
+split as a role's setting; tools by role; other hosts; what a role the person names outside the
+tree's table of standing sessions is — a session so named wrote the name on its row with no area,
+question or work for a successor to take (evidence: *A role the person named outside the tree's
+table — 2026-12-09*).
 
 Next: the whole, rewritten without letters, put to the person, then Хранитель, Голос and Путь told
 what it changes for them, then a plan, the base counted first
