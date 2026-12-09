@@ -5,8 +5,10 @@
 ## The plan and its judges — 2026-12-09
 
 - **Handed:** the Хранитель session gave the ticket to the Голос session for the night of
-  2026-12-09, under the person's word that the sessions move the work while the person sleeps;
-  asked whether to build past the dial, it answered no: the plan is the person's to see first.
+  2026-12-09, under the person's word that the sessions move the work while the person sleeps
+  *(the person, 2026-12-09T01:06Z, to Хранитель, «пусть остальные сессии двигают работу, сообщают
+  тебе и ты тащи дальше - подбирай задания, если есть освободившиеся, закрывай вопросы и тикеты -
+  если только не упрутся во что-то что требует моего решения - ты будешь судьей.»)*; asked whether to build past the dial, it answered no: the plan is the person's to see first.
 - **Impact, read from the code:** the change is one new mode of `harness.py`, its tests in
   `test_harness.py`, one line of the harness skill and a moment's row in the mechanism's doc. It
   reads the announced ref's shipment as `Shipment.earlier` does for an update and a check, and
