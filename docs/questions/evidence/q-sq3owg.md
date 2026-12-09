@@ -242,3 +242,18 @@ its commit; created no repository without the person's word. Where it was left u
 was mended: how a pass is started outside the tree on a given host; which question a deepening is
 aligned on; that a commit by named paths with nothing staged cannot take a new file, which is the
 session mechanism's rule.
+
+## The keeper's cuts of 2026-12-09 tried on a fresh agent after they landed, 2026-12-09
+
+The cuts of e371fc13 — the harness skill's reason for running from a clone, the first install's
+reason for reading the entry file, the story opening *What the person hears*; the mechanism
+skill's restated refusal, its restatement of R1, the reason the always-on mechanism cannot be
+retracted — landed on a judge of the diff, without this question's trial; the register's *Skill
+cuts landed on a judge of the diff, without the trial on a fresh agent the agreed way asks —
+2026-12-09* holds the slip. Tried afterwards: two fresh subagents, one reading the two skills as
+cut, one as they stood before, each in the same seven situations — an update and which copy runs
+it, the step after a first install, what the person is told and what not, amending an installed
+rule, a hand-edited block the installer refuses, retiring a mechanism and the always-on one, a
+record-bearing mechanism with no maintainer script. Both took the same actions in all seven; the
+cut reader marked as its own inference, not the file's, why the tree's own copy must not run an
+update. The cuts stand.

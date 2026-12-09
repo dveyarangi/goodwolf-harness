@@ -19,6 +19,60 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## Skill cuts landed on a judge of the diff, without the trial on a fresh agent the agreed way asks — 2026-12-09
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T04:15Z — Продукт, the product skill, 31b85357.
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T04:16Z — Практика, the ticket skill, 9b8a9b79.
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T04:17Z — Хранитель, the harness and mechanism skills, e371fc13.
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T04:19Z — Аудит и обслуживание, the maintain skill, 8b1dd5ce, as it reported.
+
+**Rules in play:** the entry file's *The builder does not judge* — a rule's behaviour is tried on a
+fresh subagent that reads only what a session would; the way agreed on
+[q-sq3owg](questions/q-sq3owg-does-the-harness-skill-say-only-what-its-occasions-need-or-what-the-installer-the-mechanisms-doc-and.md)
+does-each-skill-say-only-what-its-occasions-need, decision 2 — the cut is tried on a fresh agent
+before it lands.
+
+**What happened.** The maintenance pass with no person proposed cuts to four zones' skills; each
+zone landed them within four minutes, each judged by a fresh subagent reading the diff, none tried
+on a fresh agent reading the cut skill in the situations it serves. Аудит и обслуживание's cut
+reverted on the person's word «Revert, try, then ask»; the other three tried after landing.
+
+**Why it did not fire.** The trial stands in a question's record, which reaches no instruction;
+the entry file's rule reads as satisfied by any fresh subagent, and a judge of the diff is one.
+
+**Proposed amendment**, to `/skill-up`'s verification, at the dial: *"A change to a skill's text
+is tried before it lands on a fresh agent that reads the changed skill alone, in the situations it
+serves, beside one that reads the text before the change; a judge of the diff does not stand in
+for it."*
+
+**Disposition:** open.
+
+## A question asking the person was closed by the session that cut what it asked — 2026-12-09
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T04:19Z — Аудит и обслуживание, q-d3irci does-the-maintain-skill-say-only-what-its-occasions-need, 8b1dd5ce, as it reported.
+
+**Rules in play:** *Autonomy* — a rung is read from what it decides, never from whose work it
+falls in, a case between two rungs taking the higher; the questions skill — a question asking the
+person is closed on the person's word.
+
+**What happened.** The session read q-sq3owg's decision 3, that the maintenance keeps a skill from
+growing back, as setting the cut's rung below the dial, where it sets whose read it is; it landed
+five cuts to the maintain skill and closed q-d3irci, which asked the person. Mended: q-d3irci
+marked suspect (0a08b54d), the cuts reverted (e78d859e).
+
+**Why it did not fire.** Nothing stands between `questions.py close` and a question that carries an
+`asks` mark.
+
+**Proposed amendment**, Аудит и обслуживание's, mechanical and below the dial, the store's:
+`questions.py close` refuses a question that carries an `asks` mark, the mark taken off first by
+`unask` on the person's word. Sent to Хранилище, 2026-12-09.
+
+**Disposition:** open.
+
 ## A session kept its old title after the zone of its role landed — 2026-12-08
 
 **Source, no case yet:**
