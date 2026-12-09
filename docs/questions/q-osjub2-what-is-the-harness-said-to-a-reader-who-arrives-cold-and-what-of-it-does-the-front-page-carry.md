@@ -82,8 +82,9 @@ Asks the person, three decisions, each answerable alone:
    dated findings as the harness's verdict on itself — the person, 2026-12-09 (evidence: *The
    records are the first meeting too — 2026-12-09*). Options: (a) the records stay whole and
    honest; one whose headline a later record overturns, or that compared unlike with unlike, opens
-   with a line naming the record that stands now, and the page says once that `docs/` is the dated
-   record of building the harness, refuted findings kept as refuted; (b) the working records leave
+   with a line naming the record that stands now, the page saying nothing of it — a page that points
+   to a wrong record is self-deprecation (the person, 2026-12-09: «зачем в ридми писать что где-то
+   есть рисерч, но он неправильный, смотри другой»); (b) the working records leave
    the public repository, core and the page alone published — the reviews' highest marks, for the
    culture of experiment, rested on them; (c) as now. Recommended: (a), with the October study of
    the context tax the first such line, once its re-measure lands.
