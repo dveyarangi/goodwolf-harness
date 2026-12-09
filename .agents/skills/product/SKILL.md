@@ -15,7 +15,7 @@ The project's account of what it is for lives in `docs/product.md`, written to
 1. **Keep the document.**
 2. **Link the work.** A question that builds an answer carries its trace link:
    `questions.py realize q-N 'A7 "<name>"' --session <tag>`, or `derived` for one that realizes
-   none.
+   none. Its sub-questions carry it without writing it.
 3. **See coverage**: `product.py --coverage`.
 <straw-dog question="q-2zouxq">
 4. **See the tickets beside it**: `product.py --tickets` — what each live ticket realizes, and the
