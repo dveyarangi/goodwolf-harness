@@ -1,6 +1,6 @@
 # Claude Code
 
-A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in full; compaction and helper ids not watched.
+A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in full.
 
 ## Integration
 

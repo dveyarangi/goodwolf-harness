@@ -1,6 +1,6 @@
 # Codex
 
-A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in full; start-hook attribution qualified; compaction and helper ids not watched.
+A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in full; start-hook attribution qualified; compaction not watched.
 
 ## Integration
 

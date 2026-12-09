@@ -36,8 +36,8 @@ took over a unit tells its holder;</straw-dog>
 uses as the judge of work its starter built. A helper receives no wake and no window, having no
 start of its own and no message of the person, so a judge reads the entry file and runs the wake
 itself, and the host's delivery of that text is this edge's live check, never the judge's.</straw-dog>
-Where the window does not reach the agent, as in Cursor, a session sees another's hold only when
-it draws its window itself, as the entry file's rule asks, and the refusal at a hold is the one
+Where the window does not reach the agent, a session sees another's hold only when it draws its
+window itself, as the entry file's rule asks, and the refusal at a hold is the one
 stop that needs no window.
 
 **Promised to a project that keeps a list of the files that hold secrets**:
@@ -179,22 +179,21 @@ Each host's own document names its own parts.
 ## Concerns
 
 - [q-kecvv7 how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor](../questions/q-kecvv7-how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor.md)
-  — which hosts come next, and by what; here, whether a fourth can pass these checks.
+  — which hosts come next, and by what; here, whether a new host can pass these checks.
 - [q-of6uro what-does-each-host-put-in-front-of-an-agent-without-being-asked](../questions/q-of6uro-what-does-each-host-put-in-front-of-an-agent-without-being-asked.md)
   — what each host places in front of an agent unasked; its observations are the hosts'
   own documents.
 - [q-7k6as2 how-is-it-observed-that-a-host-reads-the-loader-link](../questions/q-7k6as2-how-is-it-observed-that-a-host-reads-the-loader-link.md)
   — whether a host reads the loader link is not observable from inside a tree; **Skills** is the
-  nearest check, and Codex has no link to read.
+  nearest check, and a host that reads `.agents/skills` natively has no link to read.
 - [q-5jcptm which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the](../questions/q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md)
   — the guard on the files a mechanism controls; here, how each host loads and keeps a skill, read
   from **Skill load** and **Skill lifetime**, and which hosts can refuse an edit at all.
 
 ## Roadmap
 
-- The three hosts' unwatched checks — compaction, helper ids, Codex's start-hook attribution —
-  observed: [01-0010.0120 what-each-host-says-without-being-asked](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md).
-- A fourth host, chosen under q-kecvv7 how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor: no ticket yet.
+- The checks a host's own document leaves unwatched — compaction, helper ids, which hook delivered
+  the wake — observed: [01-0010.0120 what-each-host-says-without-being-asked](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md).
 - A file that holds secrets closed to agents, host by host: [01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md).
 - The guard on the files a mechanism controls, once q-5jcptm's `Where it stands` is
   accepted: [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md).
