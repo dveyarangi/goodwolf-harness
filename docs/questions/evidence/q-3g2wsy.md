@@ -66,3 +66,14 @@ from a script to a rule, since stage 3 changes a skill.
 
 The five passes cost 130,973, 150,919, 122,326, 77,520 and 77,811 tokens, 559,549 in all. The
 plan grew from two recipients to five.
+
+## Which core each recipient runs — 2026-12-09
+
+Asked why other projects have another dial, each recipient's `AGENTS.md` was read on 2026-12-09:
+
+- studies and wind-2016 run an entry file older than the dial. Its *Autonomy* is the switches
+  table, so their switches are live and their rules agree with each other.
+- research-harness, ai-game-1 and xuanxue-workshop run an entry file with development's ladder.
+  Their local block holds the switches and no dial line. An unset dial is at the lowest rung,
+  so in these three the dial stands at *code*, below this tree's *a feature*, while their switches
+  say `commit=auto`, `push=auto` and the like. Nothing says which wins.
