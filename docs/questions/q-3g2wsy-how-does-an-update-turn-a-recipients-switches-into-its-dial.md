@@ -20,6 +20,9 @@ Five trees still hold switches on 2026-12-09: research-harness, studies, ai-game
 xuanxue-workshop. xuanxue-workshop holds its own `step` switch, and three of its local rules name
 a switch. goodwolf-harness and frost_map were translated earlier, on the person's words. meteoscape
 removed the harness (evidence: *Impact of planning 01-0010.0210*, *A second judge's pass*).
+studies and wind-2016 still run the core of the switches, so theirs are live. The other three run
+the ladder with no dial line, so their dial stands at its lowest rung, *code*, against their
+switches (evidence: *Which core each recipient runs*).
 
 Agreed: autonomy is a dial on a ladder, and development's ladder runs code, a feature,
 load-bearing, a product slice, the whole product *(the user, 2026-10-14,
