@@ -33,6 +33,13 @@ person of 2026-12-03:
   (a method whose working nobody needs to see) and grades itself by whether what shows follows the
   setting, not by whether the work beneath gets better.
 
+Since then (the pass with no person of 2026-12-09): commit 69bf041a reworded the skill and
+mechanism-shape.md to say only that `--retract` cannot remove the always-on mechanism. Still
+reading as an exemption: «this mechanism is the one that cannot leave» in the claims column of
+mechanism-shape.md, harness.md, maintain.md and ticket.md; and ticket.md's decisions row «check-only,
+and nothing retires this» *(the user, 2026-09-08)*, an earlier decision of the person's the 2026-12-02
+one overturns without saying so, beside its *What retires this*: «so nobody re-investigates it».
+
 Options:
 
 1. **Every mechanism is held to it, the always-on ones included** — *cannot be retired* is read as

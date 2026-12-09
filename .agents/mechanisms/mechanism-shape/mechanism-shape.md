@@ -74,6 +74,7 @@ absence is honestly classified, are judgements it records and never makes.
 | checking that a declaration is true | `.agents/scripts/gw/mechanisms.py` | |
 | refusing an edit to a file a mechanism declares while the skill it names is not loaded — this mechanism's, since the declarations it holds the edit to and the hooks' wrapper that launches it are, the host's row read from `HOSTS` | — | <straw-dog question="q-qd74xu">not yet</straw-dog> |
 | installing a mechanism's rules into skills, its own included, and the project's local file after every mechanism's | `.agents/scripts/gw/inject_rules.py` | |
+| writing a tree's empty local file where none stands, called by the install; a local file with no rule is nothing to install and nothing to refuse | `.agents/scripts/gw/inject_rules.py` | |
 | retracting them | `.agents/scripts/gw/inject_rules.py` | |
 | running the installer over every source under the tree's settings, so a changed setting brings the tree to match | `.agents/scripts/gw/inject_rules.py` | |
 | changing one of the tree's settings and bringing the tree to match | `.agents/scripts/gw/inject_rules.py` | |
@@ -84,6 +85,7 @@ absence is honestly classified, are judgements it records and never makes.
 | running the harness mechanism's answer to a host's call before a tool, <straw-dog question="q-hqk736">and refusing the call where it cannot answer</straw-dog> | `.agents/scripts/gw/hook.sh` | |
 | running the session mechanism's answer to a host's call before a message to another session, and letting the send pass where it cannot answer | `.agents/scripts/gw/hook.sh` | |
 | deciding at a push whether what it sends wakes the method's checks | `.agents/scripts/gw/hook.sh` | |
+| handing the store's hook the local time with its offset, last, at every event | `.agents/scripts/gw/hook.sh` | |
 | reporting a retired tag left in core | `.agents/scripts/gw/mechanisms.py` | |
 | writing a mechanism's rule where a session reads it, the entry file included, at `/align` or here | `.agents/skills/mechanism/SKILL.md` | |
 | re-checking a mechanism when what governs it has moved | — | elsewhere — re-checking derived work against a changed source is maintenance, `.agents/skills/maintain/SKILL.md` |
@@ -105,7 +107,7 @@ absence is honestly classified, are judgements it records and never makes.
 | the check's tests | `.agents/scripts/gw/test/test_mechanisms.py` |
 | the installer | `.agents/scripts/gw/inject_rules.py` |
 | the installer's tests | `.agents/scripts/gw/test/test_inject_rules.py` |
-| the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — running every mechanism's hook line, and its own: the local time with its offset, at every start and message | `.agents/scripts/gw/hook.sh` |
+| the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — running every mechanism's hook line, and its own: the local time with its offset, at every event | `.agents/scripts/gw/hook.sh` |
 | the wrapper's tests of its call before a send | `.agents/scripts/gw/test/test_hook.py` |
 | the test harness's tests | `.agents/scripts/gw/test/test_repository.py` |
 | one-case instruction experiment | `.agents/scripts/gw/amendment.py` |
