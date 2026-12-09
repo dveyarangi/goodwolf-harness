@@ -5,9 +5,10 @@
 - **state** open
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
-- **lean** 2026-10-24: minted as its slice of 01-0019, Planned
+- **lean** 2026-12-09: planned, the RFC judged and amended; four choices ask the person, the counting rule and the bench's known answer decided together
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-26T15:07:45Z
-- **struck** 0, last 2026-10-23T22:57Z
+- **struck** 1, last 2026-12-09T01:46Z
 
 ## Where it stands
 
@@ -31,7 +32,33 @@ Proposed in the ticket: the auditor reads the amended text with the files it sha
 lists the conflicts; run on the doc-rule bench's first compression, it must report the conflicts
 that bench found.
 
-Nothing of the audit is built: `amendment.py` runs behaviour cases and judges them, and no plant or
-background run exists. The ticket has no RFC.
+Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
+judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
+of planning 01-0019.0030 — 2026-12-09*). Nothing is built.
 
-Next: the ticket's `/plan`, then its build; it is AFK, and nothing waits on the person.
+Asks the person, four choices the RFC leaves open, each in its *For /align* with what it costs:
+
+1. **What the auditor reads.** The ticket's "the files it shares terms with" selects nearly all:
+   the changed block's glossary terms stand in 38 of 43 skill files. Recommended: the whole
+   instruction corpus, the entry file and every skill, about 200 kB a call, the ticket's sentence
+   reworded to it.
+2. **Where a plant is kept**, against q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test
+   decision 12, which puts instruction versions in the experiment and not the case. Recommended:
+   one folder per case under `docs/cases/` with one `case.json` — the pinned corpus, the
+   substitution, the expected conflicts — decision 12 read as speaking of replay cases.
+3. **The bench's known answer on another model.** The bench found its three conflicts on one model
+   over five runs, one of them two times in five; the audit runs on Codex, three runs. Recommended:
+   strict — each must stand above the background, a miss fails the criterion and comes to the
+   person.
+4. **What counts above the background.** Three changed runs against three on the unchanged text,
+   counted "more in the changed", lets a standing conflict through about one audit in three, and
+   nothing measures false findings on changed text. Recommended together: null plants, rewordings
+   that keep the meaning, giving a false-finding rate; a conflict known by the sentences it quotes,
+   not by their blocks; and a finding counted at two changed runs of three and none in the
+   background — a standing conflict through about one time in sixteen. That rule reaches the
+   bench's rarest conflict about one time in three, so under choice 3's strict reading the third
+   criterion would fail about two runs in three: choices 3 and 4 are decided together.
+
+Next: on the person's word, `/implement` by the RFC's stages; the ticket stays AFK from there.
+
+Evidence: [q-gn6qmj](evidence/q-gn6qmj.md)

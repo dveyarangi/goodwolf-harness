@@ -1,0 +1,62 @@
+# Evidence of q-gn6qmj
+
+- **record of** what happened
+
+## Impact of planning 01-0019.0030 — 2026-12-09
+
+Read on planning [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md);
+the plan is [its RFC](../../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md).
+
+**Impact.** Must change: `.agents/scripts/gw/amendment.py` gains the audit beside the behaviour
+case, through the tracer's `ask`, ledger, health probe and `CodexHost`; `test_amendment.py` its
+tests; `mechanism-shape`'s declaration its moments, its parts row for the script, and its line on
+an instruction experiment's files. New records: the audit cases under `docs/cases` — the plants
+and the doc-rule bench's first compression — and the runs' reports under
+`docs/research/case-runs/`. The ticket's header gains its plan; its sentence *the files it shares
+terms with* changes if the align picks the whole corpus. Must verify:
+`docs/research/case-runs/discover-material/recover.py` imports `validate_case`, `CodexHost`,
+`judge`, `save`, `measure` and `accounting` with their present signatures; `rule_failures.py
+--check` reads every `case.json` under `docs/cases`, so an audit case must parse and claim no
+occurrence; `mechanisms.py --check` reads the script's and the auditor text's core cites. Blast
+radius: one script of one mechanism and its new records; no skill, entry-file rule, installer or
+other session's work changes. Not load-bearing by the counter-test, save the case form, which
+q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule decision 12
+bears on.
+
+**Hidden edges.** The bench's first compression was audited on Opus over five files read whole;
+the adapter is Codex, and the audit as planned reads the whole corpus or nearly — measured, the
+glossary terms in the changed block stand in 38 of 43 skill files at `26f4e37` — so the bench's
+answer is a known answer on other terms, D at 2 of 5 there. Copies of instruction text kept under
+`docs/` must not be `.md` files a check or a host reads as the tree's own: the bench renamed its
+copies to `.txt` for that. A prompt of some 200 kB on stdin is untried with this adapter. The CLI
+attests the requested model only. The plants are the cases the audit is tried on, so their writer
+is not the auditor text's writer. `main()` refuses output inside Git, so every run's record
+reaches `docs/` by a copy afterwards, as the tracer's did.
+
+**Leave alone.** The doc-rule bench's files and results, as evidence. The tracer's case, its
+report, record and recovery script. `validate_case`'s straw dog bound to q-j5s7gp. The behaviour
+cases' reuse of standing results and their subset,
+[01-0019.0050 an-amendment-runs-on-the-skills-it-touches](../../tickets/01-0019.0050-an-amendment-runs-on-the-skills-it-touches.md);
+the rule that every amendment is tested,
+[01-0019.0070 every-amendment-is-tested-before-it-lands](../../tickets/01-0019.0070-every-amendment-is-tested-before-it-lands.md).
+
+**Recommendation.** Proceed, narrowed to the shape the RFC gives, after the align on four
+items: what the auditor reads, the plant's form against decision 12, how criterion 3 is read on
+another model, and what a finding above the background is — a fresh reader showed that three runs
+against three with *more than* puts a standing conflict at a middling rate above about one time in
+three, and that nothing measures false findings on changed text. No general abstraction is added: the audit case's one form covers a plant and the
+bench's recorded change, two materially different shapes, and the host is reached only through
+the tracer's `run(directory)`.
+
+## The RFC judged — 2026-12-09
+
+A reader who did not write the RFC judged it against the plan skill, this question, q-7f4anv
+how-is-an-amendment-to-an-instruction-tested-before-it-lands, the tracer's code and the bench:
+sound with amendments. Its claims about `amendment.py`, `recover.py`, the bench's copies and run 1's
+tallies held. It found the counting rule unable to separate a finding from noise — run 1's standing
+conflicts at middling rates pass "more in the changed" about one audit in three — and nothing
+measuring false findings on changed text; the health probe not movable unchanged; the fingerprint
+too narrow; no recovery path; a blindness test that fails on the real corpus; plants that miss the
+cut exception the bench's three conflicts came from; the arms run unshuffled; and smaller slips.
+The writer amended the RFC on each, disputing one in part (the confounded test moved to recovery),
+and the counting rule became the RFC's fourth choice for the person.
