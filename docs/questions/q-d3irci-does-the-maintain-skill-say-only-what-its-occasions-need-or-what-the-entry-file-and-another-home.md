@@ -22,3 +22,13 @@ entry file's *Straw dogs*, B2's motive clause, and — found by the pass with no
 2026-12-09 — G2's opening, which restates M2, and F3's first clause, which the skill's
 description says. Kept: G2's clause on a file another session has changed and not committed,
 its words being the person's of 2026-11-17; a cut of the person's words is not the maintenance's.
+
+Reverted at e78d859e on the person's word, «Revert, try, then ask», 2026-12-09; tried on a fresh
+agent and judged by another (evidence: *The five cuts reverted, tried on a fresh agent and
+judged, 2026-12-09*): B2, G2 and F3 hold, each restating text read at the same occasion; C3 and
+H4 fail, each changing what the skill means.
+
+Asks the person, though closed: whether the three that hold land again — B2's motive clause, G2's
+opening, F3's first clause — and C3 and H4 stay as they stand. Recommended: land the three.
+
+Evidence: [q-d3irci](evidence/q-d3irci.md)
