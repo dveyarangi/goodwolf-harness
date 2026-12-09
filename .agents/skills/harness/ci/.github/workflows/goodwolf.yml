@@ -1,0 +1,57 @@
+# GoodWolf: every harness check on each push and pull request, a check of its own beside the
+# project's workflows, which it never touches. Written by the harness from core's copy at
+# .agents/skills/harness/ci/.github/workflows/goodwolf.yml; edit that copy, not this one.
+# TODO q-jcxu4t: the install writes this file on the person's yes; until then this tree's copy is
+# written by hand, byte for byte the source.
+# TODO q-4seese: once the questions live on a branch of their own, fetch it and read them there.
+name: goodwolf
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: goodwolf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: the copy matches core's source
+        run: |
+          source=.agents/skills/harness/ci/.github/workflows/goodwolf.yml
+          copy=.github/workflows/goodwolf.yml
+          if [ -f "$source" ] && ! cmp -s "$source" "$copy"; then
+            echo "::error file=$copy::$copy differs from core's source $source"
+            exit 1
+          fi
+      - name: every check
+        run: |
+          checks=$(python -c "import sys; sys.path.insert(0, '.agents/scripts/gw'); import harness; print(' '.join(harness.PUSH_CHECKS))")
+          if [ -z "$checks" ]; then
+            echo "::error::no checks read from harness.py's PUSH_CHECKS"
+            exit 1
+          fi
+          failed=""
+          for name in $checks; do
+            echo "::group::$name"
+            if ! python ".agents/scripts/gw/$name.py" --check; then
+              failed="$failed $name"
+            fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "::error::failed:$failed"
+            exit 1
+          fi
+          echo "all passed: $checks"

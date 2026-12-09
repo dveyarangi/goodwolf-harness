@@ -211,6 +211,7 @@ its own.
 | recording, per clone, the interpreter the hooks run under | `.agents/scripts/gw/harness.py` | |
 | writing the clone's `pre-push` inside the project, or giving the line beside another's hook | `.agents/scripts/gw/harness.py` | |
 | checking a push in a copy of what it sends, and each commit it sends for what is the person's own, and refusing it on a finding | `.agents/scripts/gw/harness.py` | |
+| running every check on each push and pull request, in the project's CI | `.agents/skills/harness/ci/.github/workflows/goodwolf.yml` | |
 | showing a running session, with its next message, what changed in the entry file since its context took it in | `.agents/scripts/gw/entry_notice.py` | |
 | removing one mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
 | turning a clean clone of the origin, standing where the project was meant, into an install | `.agents/scripts/gw/harness.py` | |
@@ -222,6 +223,7 @@ its own.
 |---|---|
 | instruction file | `.agents/skills/harness/SKILL.md` |
 | the shelf of the study and the report | `.agents/skills/harness/MEETING.md` |
+| the CI workflow's source, written as `.github/workflows/goodwolf.yml` | `.agents/skills/harness/ci/.github/workflows/goodwolf.yml` |
 | this doc | `.agents/mechanisms/harness/harness.md` |
 | the script | `.agents/scripts/gw/harness.py` |
 | its tests | `.agents/scripts/gw/test/test_harness.py` |
@@ -290,6 +292,8 @@ would otherwise fail the shape check for the same absence the report already nam
   what the push sends; made by the link step, never where husky keeps its
   hooks nor outside the project, where the report gives the line and its place.
 </straw-dog>
+- **The CI run's verdict** — *what exists* — every check on each push and pull request, red on
+  any finding, each named in its log; read by whoever opens the run or the pull request.
 - **The interpreter record**, in the clone's common Git directory — *what exists* — shared by the
   clone's worktrees and read by the hooks' wrapper before every hook that starts the interpreter;
   made by the link step, so `--links` is the one step a fresh clone runs, and a worktree of the
