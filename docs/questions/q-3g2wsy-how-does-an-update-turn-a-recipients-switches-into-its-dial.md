@@ -6,9 +6,8 @@
 - **owner** [01-0010.0210 a-recipients-switches-become-its-dial](../tickets/01-0010.0210-a-recipients-switches-become-its-dial.md)
 - **rung** development: a feature, self-improvement: a rule
 - **lean** minted as 01-0010.0210; five recipients carry a switches line; waits on the dial's form
-- **asks** the person, 2026-12-09
 - **opened** 2026-10-14T22:13:46Z
-- **struck** 1, last 2026-12-09T01:24Z
+- **struck** 2, last 2026-12-09T16:27Z
 
 ## Where it stands
 
@@ -31,7 +30,7 @@ decisions 1 and 2)*. The agent never writes its dial (decision 13, *the dial sta
 The dial's form is built in core:
 [01-0020.0010 the-agent-asks-at-its-dial](../tickets/done/01-0020.0010-the-agent-asks-at-its-dial.md).
 
-Planned, not built:
+Planned, and not to be built (decision 3):
 [the RFC](../rfc/01-0010.0210-a-recipients-switches-become-its-dial.md) of
 [01-0010.0210 a-recipients-switches-become-its-dial](../tickets/01-0010.0210-a-recipients-switches-become-its-dial.md),
 judged by five fresh passes to nothing blocking (evidence: *The third to fifth passes*).
@@ -45,16 +44,9 @@ The person's word on the five: «ну так эти старые проекты 
 2026-12-09 18:20 +02:00, to Философ)*. Their updates are Хранитель's, under `AGENTS.md` L13, and
 were sent there; each takes its dial line from decision 1's table, and Хранитель is running them.
 
-Next: the person decides before anything is built.
-- **Whether the script is needed.** Once the five are updated by hand, no tree holds a switch, and
-  a new install never gets one. (a) Close 01-0010.0210 with the five updates, the table used by
-  hand as for goodwolf-harness and frost_map, and build nothing; or (b) build the plan below.
-  Recommended: (a), as the shape with the fewest parts. Taking (a) leaves the plan's rewordings
-  and its hand-off moot.
-- **The plan as a whole.** It includes rewording the ticket: the update proposes rather than
-  writes, its type becomes HITL, criterion 2 has the person write the dial, and the recipients
-  become those of 2026-12-09. Accepting it also confirms that Хранитель handed the build of
-  `harness.py` to Философ, which L13 makes no provision for, or returns the build to Хранитель.
+Next: Хранитель's five updates, each dial line from decision 1's table, xuanxue-workshop's `step=ask`
+and its local rules naming a switch put to the person at its update. When the five have landed,
+01-0010.0210 closes and so does this question.
 
 ## Decisions
 
@@ -69,5 +61,9 @@ Next: the person decides before anything is built.
    [q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)
    decision 6, *Repair is no rung*, holds *(the person, 2026-12-09 18:24 +02:00, to Хранитель,
    «да, D1 и D2 (a)»)*. Not: a local rule that shows a repair before it is made.
+3. No script reads a switch: the five recipients are updated by hand, each dial line taken from
+   decision 1's table, and 01-0010.0210 closes with them *(the person, 2026-12-09 18:27 +02:00, to Философ, «Да, без скрипта»)*. No tree holds a switch after them,
+   and a new install never gets one. Not: the RFC's `switches_translated` and its note in the
+   update's report.
 
 Evidence: [q-3g2wsy](evidence/q-3g2wsy.md)
