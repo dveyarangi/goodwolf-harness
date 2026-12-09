@@ -40,7 +40,8 @@ A fresh subagent read the amended RFC and found four blocking faults:
 - xuanxue-workshop's local rules L14, L15 and L17 name a switch: `next-cycle checkpoint`,
   `step=ask`, `the project's push switch`. The RFC had said nothing reads a switch.
 - The RFC did not say who writes `harness.py`, which is Хранитель's under L13. Хранитель had
-  handed the build to Философ by message the same night.
+  handed the build to Философ by message the same night, under the person's word for the night
+  *(the person, 2026-12-09T01:06Z, to Хранитель, «в общем я иду спать. пусть остальные сессии двигают работу, сообщают тебе и ты тащи дальше - подбирай задания, если есть освободившиеся, закрывай вопросы и тикеты - если только не упрутся во что-то что требует моего решения - ты будешь судьей.»)*.
 
 A search of every `local.rules.md` under D:\Dev to six levels then found five live recipients:
 research-harness, studies, ai-game-1, wind-2016 and xuanxue-workshop. The rest were copies an
