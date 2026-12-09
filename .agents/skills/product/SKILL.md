@@ -21,7 +21,7 @@ renumbered.
 3. **See coverage**: `product.py --coverage`.
 <straw-dog question="q-2zouxq">
 4. **See the tickets beside it**: `product.py --tickets` — what each live ticket realizes, and the
-   answers no ticket builds under the pains and goals they serve. It ranks nothing.
+   answers no ticket builds under the pains and goals they serve.
 </straw-dog>
 5. **Tell the project from it**: by the pains it relieves and the answers it gives, never by its
    mechanisms.
