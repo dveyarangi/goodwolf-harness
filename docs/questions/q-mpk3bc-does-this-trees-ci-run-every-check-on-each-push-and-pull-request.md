@@ -5,6 +5,7 @@
 - **state** open
 - **owner** [01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md)
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-29T18:04:49Z
 - **struck** 2, last 2026-12-09T01:18Z
 
