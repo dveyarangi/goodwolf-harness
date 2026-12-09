@@ -176,7 +176,7 @@ the dial sets it, recording the cause in the evidence.
 - **The clock's report** — *what exists* — read by `/maintain` at the start of every pass, a due
   level naming the files that moved, were added or went since its mark, which the re-check reads;
   and by `/verify` through the verification set and by the pre-push check, `harness.py --pre-push`,
-  at a push that carries a file of the method, where only an unreadable mark or surface fails it.
+  at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow, where only an unreadable mark or surface fails it.
 
 Nothing else; no index.
 
