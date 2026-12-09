@@ -385,3 +385,13 @@ person's words where they said it, with where it stands.
 is a signal of where to look, not a verdict on an answer; whether the harness makes the work better
 is the measured comparison's, q-6ezmbo, answered by A38. Said against the product session's reading
 of the same day, which took the complaints of weight as the main product finding.
+
+## A metasystem — 2026-12-09
+
+On the front page's draft that left out the word, after a second outside review called the harness
+the first applied product of a wider system *(evidence of q-osjub2, 2026-12-09)*, the person:
+«метасистему надо оставить тоже, или ты против? ведь это метасистема. она разрабатывает уже две
+вещи - себя и код других проектов» *(the user, 2026-12-09)*. The two things are worked by the same
+means: this tree develops the harness with the harness, and a project that takes it develops its
+own code with it, each amending its own method as it goes. Said against the product session's
+draft, which kept the word out because no method other than software development is built.
