@@ -4,12 +4,12 @@
 from __future__ import annotations
 
 import contextlib
+import errno
 import io
 import json
-import os
-import stat
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from repository import RepositoryCase
 
@@ -287,11 +287,18 @@ class LocalSource(RepositoryCase):
     def test_a_mechanism_installed_after_the_local_block_still_lands_before_it(self) -> None:
         self.run_installer(LOCAL, "--install")
 
+        local_alone = self.read(TARGET)
+
         self.assertEqual(0, self.run_installer(SLUG, "--install")[0])
 
-        written = self.read(TARGET)
-        self.assertLess(written.index(INSTALLED), written.index(LOCAL_INSTALLED))
+        self.assertEqual(
+            TARGET_TEXT.replace(f"{ANCHOR}\n", f"{ANCHOR}\n\n{INSTALLED}\n\n{LOCAL_INSTALLED}\n"),
+            self.read(TARGET),
+            "spaced as the installer writes it, a blank line each side",
+        )
         self.assertEqual(0, self.run_installer("--check")[0])
+        self.assertEqual(0, self.run_installer(SLUG, "--retract")[0])
+        self.assertEqual(local_alone, self.read(TARGET))
 
     def test_a_local_anchor_ahead_of_a_mechanism_block_is_refused_naming_that_block(self) -> None:
         self.write(TARGET, TARGET_TEXT.replace("- **A1** Keep things.\n", "- **A1** Keep things.\n\n## Local\n"))
@@ -439,6 +446,9 @@ class Refusing(RepositoryCase):
     def test_overwrite_with_retract_is_usage(self) -> None:
         self.assert_refused(2, "usage", SLUG, "--retract", "--overwrite")
 
+    def test_an_unknown_flag_is_usage(self) -> None:
+        self.assert_refused(2, "usage", SLUG, "--install", "--force")
+
     def test_a_slug_with_no_rules_file_is_refused(self) -> None:
         self.assert_refused(1, "no rules file", "nobody", "--install")
 
@@ -481,6 +491,16 @@ class Refusing(RepositoryCase):
         self.write(RULES, rules_file().replace("- **authority** the user, 2026-09-07\n", "", 1))
         self.assert_refused(1, "authority exactly once", SLUG, "--install")
 
+    def test_a_section_with_two_authorities_refuses(self) -> None:
+        authority = "- **authority** the user, 2026-09-07\n"
+        self.write(RULES, rules_file().replace(authority, authority + "- **authority** the keeper, 2026-09-08\n", 1))
+        self.assert_refused(1, "authority exactly once", SLUG, "--install")
+
+    def test_a_span_closing_before_it_opens_refuses(self) -> None:
+        body = "Move story out of a doc into its evidence.\n"
+        self.write(RULES, rules_file().replace(f"<rule>\n{body}</rule>\n", f"</rule>\n{body}<rule>\n"))
+        self.assert_refused(1, "exactly one <rule>", SLUG, "--install")
+
     def test_a_section_without_exactly_one_span_refuses(self) -> None:
         spans = {
             "none": rules_file().replace("<rule>\n", "", 1),
@@ -513,6 +533,13 @@ class Refusing(RepositoryCase):
         self.write(RULES, rules_file().replace("Move story out", "## Move story out"))
         self.assert_refused(1, "heading line", SLUG, "--install")
 
+    def test_a_body_holding_a_heading_of_another_level_refuses(self) -> None:
+        # A `## ` line is refused as a section start; only the body's own check sees the others.
+        for hashes in ("#", "###"):
+            with self.subTest(heading=hashes):
+                self.write(RULES, rules_file().replace("Move story out", f"{hashes} Move story out"))
+                self.assert_refused(1, "heading line", SLUG, "--install")
+
     def test_a_body_holding_a_straw_dog_tag_refuses(self) -> None:
         wrapped = rules_file().replace(
             "Move story out",
@@ -527,14 +554,12 @@ class Refusing(RepositoryCase):
             "## R2 — story leaves the doc",
             '<straw-dog question="q-0002">\n'
             "## R2 — story leaves the doc",
-        ).replace("</rule>\n", "</rule>\n</straw-dog>\n", 2)
+        ).replace("into its evidence.\n</rule>\n", "into its evidence.\n</rule>\n</straw-dog>\n")
         self.write(RULES, marked)
 
         self.assertEqual(0, self.run_installer(SLUG, "--install")[0])
 
-        written = self.read(TARGET)
-        self.assertIn("**R2** Move story out of a doc into its evidence.", written)
-        self.assertNotIn("straw-dog", written)
+        self.assertEqual(TARGET_TEXT.replace(f"{ANCHOR}\n", f"{ANCHOR}\n\n{INSTALLED}\n"), self.read(TARGET))
 
     def test_a_body_quoting_the_straw_dog_tag_in_a_code_span_installs_byte_for_byte(self) -> None:
         quoted = 'Wrap it as `<straw-dog question="q-N">`, the tag closing after.'
@@ -553,6 +578,10 @@ class Refusing(RepositoryCase):
     def test_a_block_that_never_closes_refuses(self) -> None:
         self.write(TARGET, TARGET_TEXT + f'\n<installed by="{SLUG}">\nlost\n')
         self.assert_refused(1, "never closes", SLUG, "--install")
+
+    def test_retract_refuses_a_block_not_spaced_as_the_installer_writes_it(self) -> None:
+        self.write(TARGET, TARGET_TEXT + f"\n{INSTALLED}")
+        self.assert_refused(1, "not spaced", SLUG, "--retract")
 
     def test_a_tag_inside_a_fence_is_not_a_block(self) -> None:
         self.write(TARGET, TARGET_TEXT + f"\n```md\n{INSTALLED}\n```\n")
@@ -733,28 +762,38 @@ class Placing(RepositoryCase):
 
 
 class FailingMidWrite(RepositoryCase):
-    """Preflight passed, the first target was written, the second cannot be: say so, roll nothing back."""
+    """Preflight passed, the first target was written, the second cannot be, the third is never
+    tried: say so, roll nothing back."""
 
     OTHER = ".agents/skills/other/SKILL.md"
+    THIRD = ".agents/skills/third/SKILL.md"
 
     def setUp(self) -> None:
         super().setUp()
-        table = "| target | anchor |\n|---|---|\n" f"| `{TARGET}` | `{ANCHOR}` |\n| `{self.OTHER}` | `{ANCHOR}` |\n"
+        table = (
+            "| target | anchor |\n|---|---|\n"
+            f"| `{TARGET}` | `{ANCHOR}` |\n| `{self.OTHER}` | `{ANCHOR}` |\n| `{self.THIRD}` | `{ANCHOR}` |\n"
+        )
         self.write(RULES, rules_file(table=table).replace(
             f"- **target** `{TARGET}`\n- **authority** the user, 2026-09-07\n\n<rule>\nCheck",
-            f"- **target** `{TARGET}`\n- **target** `{self.OTHER}`\n- **authority** the user, 2026-09-07\n\n<rule>\nCheck",
+            f"- **target** `{TARGET}`\n- **target** `{self.OTHER}`\n- **target** `{self.THIRD}`\n"
+            "- **authority** the user, 2026-09-07\n\n<rule>\nCheck",
         ))
         self.write(TARGET, TARGET_TEXT)
         self.write(self.OTHER, TARGET_TEXT)
-        os.chmod(self.root / self.OTHER, stat.S_IREAD)
-        self.addCleanup(os.chmod, self.root / self.OTHER, stat.S_IWRITE | stat.S_IREAD)
-        try:
-            with (self.root / self.OTHER).open("a", encoding="utf-8"):
-                pass
-        except PermissionError:
-            pass
-        else:
-            self.skipTest("this user may write a read-only file, as root may")
+        self.write(self.THIRD, TARGET_TEXT)
+        # The second target refuses to be opened for writing, as a lock would; a read-only mark
+        # does not stop root.
+        opened = Path.open
+
+        def refusing(path: Path, mode: str = "r", *args, **kwargs):
+            if "w" in mode and path.as_posix().endswith(self.OTHER):
+                raise PermissionError(errno.EACCES, "permission denied", str(path))
+            return opened(path, mode, *args, **kwargs)
+
+        refused = mock.patch.object(Path, "open", refusing)
+        refused.start()
+        self.addCleanup(refused.stop)
 
     def test_a_target_that_cannot_be_written_is_reported_with_what_landed_and_what_did_not(self) -> None:
         said = io.StringIO()
@@ -764,10 +803,11 @@ class FailingMidWrite(RepositoryCase):
 
         self.assertEqual(1, status)
         self.assertEqual([TARGET], report["done"])
-        self.assertEqual([], report["pending"])
+        self.assertEqual([self.THIRD], report["pending"], "neither what landed nor what failed")
         self.assertIn(self.OTHER, report["refusals"][0])
         self.assertIn(f'<installed by="{SLUG}">', self.read(TARGET))
         self.assertEqual(TARGET_TEXT, self.read(self.OTHER))
+        self.assertEqual(TARGET_TEXT, self.read(self.THIRD))
 
 
 SECOND = ".agents/skills/sweeper/SKILL.md"
@@ -1109,6 +1149,14 @@ class Checking(RepositoryCase):
         (self.root / TARGET).unlink()
         status, report = self.checked()
         self.assertEqual("target missing", report["blocks"][0]["state"])
+
+    def test_an_anchor_standing_twice_is_named_ambiguous_not_missing(self) -> None:
+        self.write(TARGET, TARGET_TEXT + f"\n{ANCHOR}\n")
+
+        status, report = self.checked()
+
+        self.assertEqual(1, status)
+        self.assertEqual("anchor ambiguous", report["blocks"][0]["state"])
 
 
 if __name__ == "__main__":

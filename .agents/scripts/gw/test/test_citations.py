@@ -49,9 +49,12 @@ class CitationRepair(RepositoryCase):
         )
 
     def test_an_external_reference_is_never_treated_as_a_repository_path(self) -> None:
+        # Read as a path from docs/, the URL's `..` segments land on the moving ticket: only its
+        # being elsewhere keeps it out of the repair.
         self.write(
             "docs/notes.md",
-            "# Notes\n\n[home](https://example.invalid/01-0010.0040-install-plan.md) and [anchor](#section).\n",
+            "# Notes\n\n[home](https://example.invalid/../../tickets/01-0010.0040-install-plan.md)"
+            " and [anchor](#section).\n",
         )
         before = self.read("docs/notes.md")
 

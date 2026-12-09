@@ -310,11 +310,11 @@ class WhatIsRead(RepositoryCase):
         self.commit("takes it out")
         tip = self.git("rev-parse", "HEAD").strip()
         line = f"refs/heads/main {tip} refs/heads/main {published}\n"
-        refusals = harness._personal_refusals(self.root, "origin", line, Path(str(HOME)))
+        refusals = harness._personal_refusals(self.root, "origin", line, HOME)
         self.assertEqual(len(refusals), 1)
         self.assertIn("evidence.md:1", refusals[0])
         nothing_sent = f"refs/heads/main {published} refs/heads/main {published}\n"
-        self.assertEqual(harness._personal_refusals(self.root, "origin", nothing_sent, Path(str(HOME))), [])
+        self.assertEqual(harness._personal_refusals(self.root, "origin", nothing_sent, HOME), [])
 
 
 class Usage(RepositoryCase):

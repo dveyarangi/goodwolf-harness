@@ -144,6 +144,13 @@ class ANamedPart(Declared):
         self.assertEqual(1, len(problems))
         self.assertIn(".agents/scripts/nowhere.py", problems[0])
 
+    def test_relied_on_that_does_not_resolve_is_reported_by_its_path(self) -> None:
+        self.write(DOC, self.doc(relied_on=RELIED_ON + "| a reader | `.agents/scripts/nowhere.py` | nobody |\n"))
+
+        problems = self.problems()
+
+        self.assertEqual([".agents/scripts/nowhere.py does not resolve"], problems)
+
     def test_whose_anchor_phrase_is_not_in_the_file_it_names_is_reported(self) -> None:
         self.write(
             DOC,
@@ -360,6 +367,13 @@ class AMomentsRow(Declared):
         self.assertEqual(1, len(problems))
         self.assertIn(".agents/skills/gone/SKILL.md", problems[0])
         self.assertIn("does not resolve", problems[0])
+
+    def test_saying_elsewhere_or_embedded_must_name_a_path(self) -> None:
+        for kind in ("elsewhere", "embedded"):
+            with self.subTest(kind=kind):
+                self.write(DOC, self.doc(moments=self.moments(f"| archiving | — | {kind} — another mechanism's skill |\n")))
+
+                self.assertEqual([f"'archiving' is {kind} and names nothing"], self.problems())
 
     def test_takes_the_first_code_span_as_the_referent(self) -> None:
         # The format's rule: one code span per absence cell. A skill named in backticks before
@@ -638,6 +652,14 @@ class TheDoc(Declared):
         self.assertIn("2", problems[0])
         self.assertIn("3", problems[0])
 
+    def test_reports_a_relies_on_table_missing_its_owner_column(self) -> None:
+        self.write(
+            DOC,
+            self.doc(relied_on="| part | where |\n|---|---|\n| corpus reader | `.agents/scripts/docs_corpus.py` |\n"),
+        )
+
+        self.assertEqual(["Relies on, and does not own has no owner column"], self.problems())
+
     def test_reads_an_escaped_pipe_as_part_of_a_cell_not_as_a_column(self) -> None:
         self.write(
             DOC,
@@ -727,6 +749,15 @@ class TheIndex(Declared):
         rendered = self.rendered()
 
         self.assertIn("unreadable", rendered)
+        rows = [line for line in rendered.splitlines() if line.startswith("| ")]
+        self.assertEqual(3, len(rows))
+
+    def test_keeps_the_row_of_a_directory_holding_no_doc_and_says_so(self) -> None:
+        (self.root / MECHANISMS / "orphan").mkdir(parents=True)
+
+        rendered = self.rendered()
+
+        self.assertIn("| orphan | no doc in the directory |", rendered)
         rows = [line for line in rendered.splitlines() if line.startswith("| ")]
         self.assertEqual(3, len(rows))
 

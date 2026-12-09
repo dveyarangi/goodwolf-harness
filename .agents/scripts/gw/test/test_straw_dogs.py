@@ -7,6 +7,7 @@ import contextlib
 import hashlib
 import io
 import json
+import os
 import unittest
 
 from repository import RepositoryCase
@@ -164,6 +165,15 @@ class Survey(Bound):
         self.assertIn("retired", problems[0])
         self.assertIn("<straw-dog>", problems[0])
 
+    def test_a_record_under_git_is_not_in_the_scope_walk(self) -> None:
+        self.write(".git/notes.md", "# Notes\n\n<straw-dog>Rule.</straw-dog>\n")
+
+        surveyed = self.surveyed(".")
+
+        self.assertNotIn(".git/notes.md", surveyed.scanned)
+        self.assertIn(ENTRY, surveyed.scanned)
+        self.assertEqual([], surveyed.diagnostics)
+
     def test_the_retired_tag_name_inside_a_code_span_is_nothing(self) -> None:
         self.write("docs/process.md", "# Process\n\nIt used to be `<temporary>`.\n")
 
@@ -240,8 +250,17 @@ class Removal(Bound):
         self.assertEqual("# Process\n\n", self.read("docs/process.md"))
 
     def test_a_path_outside_the_repository_is_refused(self) -> None:
-        with self.assertRaises(straw_dogs.Refused):
-            straw_dogs.remove_straw_dog(self.root, "../elsewhere.md", 3, self.fingerprint())
+        """The record outside exists and would otherwise be removed from, so the guard refuses it."""
+        outside = self.another_repository() / "docs/process.md"
+        outside.parent.mkdir(parents=True)
+        outside.write_bytes(self.before.encode("utf-8"))
+        digest = "sha256:" + hashlib.sha256(outside.read_bytes()).hexdigest()
+
+        with self.assertRaises(straw_dogs.Refused) as refused:
+            straw_dogs.remove_straw_dog(self.root, os.path.relpath(outside, self.root), 3, digest)
+
+        self.assertIn("outside the repository", str(refused.exception))
+        self.assertEqual(self.before.encode("utf-8"), outside.read_bytes())
 
 
 class Guessing(Bound):
@@ -412,12 +431,18 @@ class CommandLine(Bound):
         self.assertNotIn('"scanned"', said)
 
     def test_a_removal_names_its_line_after_the_final_colon_so_drive_letters_survive(self) -> None:
-        digest = "sha256:" + hashlib.sha256((self.root / "docs/process.md").read_bytes()).hexdigest()
+        """Named by its absolute path, the record carries a drive's colon on Windows; elsewhere a
+        colon in its own name stands in, so the operand holds two colons on every system."""
+        name = "docs/process.md" if os.name == "nt" else "docs/pro:cess.md"
+        (self.root / "docs/process.md").rename(self.root / name)
+        where = f"{(self.root / name).as_posix()}:3"
+        digest = "sha256:" + hashlib.sha256((self.root / name).read_bytes()).hexdigest()
+        self.assertEqual(2, where.count(":"), where)
 
-        status, _ = self.run_tool("--remove", "docs/process.md:3", "--expect", digest)
+        status, _ = self.run_tool("--remove", where, "--expect", digest)
 
         self.assertEqual(0, status)
-        self.assertEqual("# Process\n\n", self.read("docs/process.md"))
+        self.assertEqual("# Process\n\n", self.read(name))
 
 
 if __name__ == "__main__":

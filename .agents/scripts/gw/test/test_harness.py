@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import contextlib
 import datetime
+import errno
 import hashlib
 import io
 import json
@@ -470,6 +471,20 @@ class TheShear(unittest.TestCase):
         self.assertIn("a.md", str(refused.exception))
         self.assertIn("never closes", str(refused.exception))
 
+    def test_a_tag_that_never_ends_refuses_as_malformed_naming_its_line(self) -> None:
+        with self.assertRaises(harness.Refused) as refused:
+            harness.sheared("a.md", '# A\n<straw-dog question="q-0001"\nRule.\n</straw-dog>\n')
+
+        self.assertIn("a.md:2", str(refused.exception))
+        self.assertIn("malformed", str(refused.exception))
+
+    def test_a_close_before_any_open_refuses_naming_its_line(self) -> None:
+        with self.assertRaises(harness.Refused) as refused:
+            harness.sheared("a.md", 'Rule.\n</straw-dog>\n<straw-dog question="q-0001">\nMore.\n')
+
+        self.assertIn("a.md:2", str(refused.exception))
+        self.assertIn("nothing opened", str(refused.exception))
+
     def test_a_todo_loses_its_binding_and_keeps_its_words(self) -> None:
         code = "x = 1\n# TODO q-0002: the shear strips\n# this on install.\n"
 
@@ -498,12 +513,40 @@ class TheFrontPage(unittest.TestCase):
         self.assertIn("Not yet.", shipped)
 
 
+class AScriptsCitation(unittest.TestCase):
+    """The leak rule read in code: a shipped script citing a document only the origin has cannot
+    ship, and a test under the scripts' test folder is exempt."""
+
+    REF = TheFrontPage.REF
+    CITING = f'SWEEP = "{TICKET}"\n'
+
+    def test_a_script_citing_an_origin_document_refuses_naming_both(self) -> None:
+        with self.assertRaises(harness.Refused) as refused:
+            harness.shipped(".agents/scripts/gw/sweep.py", self.CITING, self.REF, "o")
+
+        self.assertIn(f"ship: .agents/scripts/gw/sweep.py cites {TICKET}", str(refused.exception))
+
+    def test_a_test_citing_it_ships_as_written(self) -> None:
+        path = ".agents/scripts/gw/test/test_sweep.py"
+
+        self.assertEqual(self.CITING, harness.shipped(path, self.CITING, self.REF, "o"))
+
+
 class TheLocalBlockStrip(unittest.TestCase):
     def test_the_block_and_the_newline_the_installer_added_leave_and_the_rest_is_byte_identical(self) -> None:
         around = "## Project-local\n\n<installed by=\"shape\">\n**R7** Core's.\n</installed>\n"
         text = around + '\n<installed by="local">\n**L1** Ours.\n</installed>\n' + "\n## Straw dogs\n"
 
         self.assertEqual(around + "\n## Straw dogs\n", harness.without_local_blocks("AGENTS.md", text))
+
+    def test_a_block_that_never_closes_refuses_naming_the_file(self) -> None:
+        text = '## Project-local\n\n<installed by="local">\n**L1** Ours.'
+
+        with self.assertRaises(harness.Refused) as refused:
+            harness.without_local_blocks("AGENTS.md", text)
+
+        self.assertIn("ship: AGENTS.md", str(refused.exception))
+        self.assertIn("the local block opens and never closes", str(refused.exception))
 
 
 class TheStamp(unittest.TestCase):
@@ -643,6 +686,23 @@ class TheLinks(unittest.TestCase):
 
         command = self.report.pending[0]
         self.assertLess(command.index("rmdir" if os.name == "nt" else "rm "), command.index("mklink" if os.name == "nt" else "ln -s"))
+
+    def test_a_repointed_link_is_replaced_by_the_one_made_beside_it(self) -> None:
+        # Directories stand in for links, so the platform's refusal does not decide the case: the
+        # old one is empty, and the one the step makes holds a mark that must end where the link goes.
+        def made(_target: str, place: Path, **_: object) -> None:
+            Path(place).mkdir()
+            (Path(place) / "new").touch()
+
+        os.symlink = made
+        self.link.mkdir(parents=True)
+
+        harness._make_links(self.target, {".claude/skills": "repoint"}, self.report)
+
+        self.assertEqual("repointed", self.report.links[0]["state"])
+        self.assertTrue((self.link / "new").is_file())
+        self.assertFalse(os.path.lexists(self.link.with_name("skills.gw-new")))
+        self.assertEqual([], self.report.pending)
 
     def test_a_link_written_to_the_skills_is_kept_by_a_process_that_cannot_see_through_it(self) -> None:
         os.symlink = self.symlink
@@ -1137,6 +1197,24 @@ class AnInstall(TwoTrees):
         self.assertIn("is not UTF-8", report["refusals"][0])
         self.assertFalse((self.target / KEEPER).exists(), "a refusal writes nothing")
 
+    def test_a_write_that_fails_partway_names_the_path_and_the_resume_and_rolls_nothing_back(self) -> None:
+        write = harness._write_text
+
+        def failing(path: Path, text: str) -> None:
+            if path == self.target / KEEPER:
+                raise OSError("the disk is full")
+            write(path, text)
+
+        self._patch(harness, "_write_text", failing)
+
+        status, report = self.run_harness("--install")
+
+        self.assertEqual(1, status)
+        self.assertRegex(report["refusals"][0], rf"copy: {re.escape(KEEPER)} could not be written — the disk is full; done [1-9]")
+        self.assertIn("run --update --overwrite", report["refusals"][0])
+        self.assertTrue((self.target / ".agents/README.md").is_file(), "what was written before stays")
+        self.assertFalse((self.target / "AGENTS.md").exists(), "what was pending is not written")
+
     def test_a_shipped_rule_installed_into_a_file_that_stays_refuses_and_writes_nothing(self) -> None:
         self.seed_the_origins_local_mechanism()
         self.write(
@@ -1536,12 +1614,18 @@ class AnUpdate(TwoTrees):
     def test_a_file_that_cannot_be_written_stops_the_copy_before_any_file_is_written(self) -> None:
         self.write(KEEPER, f"{KEEPER_NAMES}# Keeper\n\nKeep more things.\n")
         self.commit("core moved")
-        locked = self.target / KEEPER
         before = self.target_snapshot()
-        locked.chmod(stat.S_IREAD)
-        self.addCleanup(locked.chmod, stat.S_IREAD | stat.S_IWRITE)
+        opened = Path.open
 
-        status, report = self.run_harness("--update")
+        def locked(path: Path, mode: str = "r", *args, **kwargs):
+            # The keeper's file is held, as a lock or a scanner holds it; a read-only mark does
+            # not stop root.
+            if mode == "r+b" and path.as_posix().endswith(KEEPER):
+                raise PermissionError(errno.EACCES, "Permission denied", str(path))
+            return opened(path, mode, *args, **kwargs)
+
+        with mock.patch.object(Path, "open", locked):
+            status, report = self.run_harness("--update")
 
         self.assertEqual(1, status)
         self.assertIn("cannot be written, so none was", report["refusals"][0])
@@ -1791,6 +1875,21 @@ class AnUpdate(TwoTrees):
         self.assertIn("L1 overrides sample/P9", report["refusals"][0])
         self.assertIn("nothing was written", report["refusals"][0])
         self.assertIn("Keep things.", self.target_text(KEEPER), "the moved core was not copied")
+
+    def test_an_injector_refusal_the_rehearsal_did_not_foresee_names_the_resume_after_the_copy(self) -> None:
+        self._patch(harness, "_refuse_unless_injectable", lambda *_: None)
+        self.write_target("local.rules.md", LOCAL_OVERRIDING_NO_RULE)
+        self.write(KEEPER, f"{KEEPER_NAMES}# Keeper\n\nKeep more things.\n")
+        self.commit("core moved")
+
+        status, report = self.run_harness("--update")
+
+        self.assertEqual(1, status)
+        self.assertIn(
+            "; fix local.rules.md, run inject_rules.py local --install, then harness.py . --check",
+            report["refusals"][0],
+        )
+        self.assertIn("Keep more things.", self.target_text(KEEPER), "the run has written")
 
 
 GROUP_RULES = (
@@ -3016,7 +3115,6 @@ class TheLinkStep(TwoTrees):
         for link in harness.LINKS:
             self.assertEqual(1, exclude.splitlines().count(link), exclude)
 
-    @proves_a_process
     def test_a_pending_link_is_excluded_before_it_exists(self) -> None:
         def refuse(*arguments: object, **options: object) -> None:
             raise OSError("a required privilege is not held")

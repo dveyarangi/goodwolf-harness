@@ -3,9 +3,10 @@
 
 from __future__ import annotations
 
-import os
-import stat
+import errno
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from repository import RepositoryCase
 
@@ -40,33 +41,30 @@ class InterruptedClose(RepositoryCase):
         self.assertEqual(rfc_before, self.read(RFC))
         self.assertEqual(citing_before, self.read(CITING))
 
-    def test_a_record_whose_write_is_refused_keeps_its_content(self) -> None:
-        os.chmod(self.root / CITING, stat.S_IREAD)
-        self.addCleanup(os.chmod, self.root / CITING, stat.S_IWRITE | stat.S_IREAD)
-        if not self._write_is_refused():
-            self.skipTest("this platform lets a read-only record be replaced")
+    def test_a_record_whose_write_fails_midway_keeps_its_content(self) -> None:
+        # The disk fills after part of the text is out: a write in place would already have
+        # truncated the record, so only a staged write keeps it whole.
         citing_before = self.read(CITING)
+        opened = Path.open
 
-        with self.assertRaises(move_doc.CloseInterrupted) as stopped:
-            move_doc.perform(self.root, self.pairs)
+        def filling_up(path: Path, mode: str = "r", *args, **kwargs):
+            handle = opened(path, mode, *args, **kwargs)
+            if "w" in mode and path.name.startswith(Path(CITING).name):
+
+                def write_part(text: str) -> int:
+                    opened_write(text[: len(text) // 2])
+                    raise OSError(errno.ENOSPC, "no space left on device")
+
+                opened_write = handle.write
+                handle.write = write_part
+            return handle
+
+        with mock.patch.object(Path, "open", filling_up):
+            with self.assertRaises(move_doc.CloseInterrupted) as stopped:
+                move_doc.perform(self.root, self.pairs)
 
         self.assertEqual(citing_before, self.read(CITING), "a failed write must not cost content")
         self.assertEqual(CITING, stopped.exception.failed)
-
-    def _write_is_refused(self) -> bool:
-        """Whether this platform's read-only bit actually stops a write — POSIX ignores it here."""
-        guarded = self.root / "probe-read-only.md"
-        guarded.write_text("probe", encoding="utf-8")
-        os.chmod(guarded, stat.S_IREAD)
-        self.addCleanup(os.chmod, guarded, stat.S_IWRITE | stat.S_IREAD)
-        staging = self.root / "probe.tmp"
-        staging.write_text("replacement", encoding="utf-8")
-        try:
-            staging.replace(guarded)
-        except OSError:
-            staging.unlink()
-            return True
-        return False
 
     def test_a_destination_that_appears_mid_run_is_a_failure_not_an_overwrite(self) -> None:
         interference = "# written by somebody else, mid-run\n"

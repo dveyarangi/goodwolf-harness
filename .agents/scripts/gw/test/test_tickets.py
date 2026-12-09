@@ -135,6 +135,14 @@ class TheHeader(Records):
         self.assertIn("Done", problems[0])
         self.assertIn("date", problems[0])
 
+    def test_a_bare_done_is_reported_since_it_carries_no_date(self) -> None:
+        self.write(LIVE, ticket(BEFORE.replace("Ready", "Done")))
+
+        problems = self.problems()
+
+        self.assertEqual(1, len(problems))
+        self.assertIn("Done carries its date", problems[0])
+
     def test_done_dated_with_words_after_a_comma_is_fine(self) -> None:
         self.write(LIVE, ticket(BEFORE.replace("Ready", "Done (2026-09-08, split)")))
 
@@ -224,6 +232,14 @@ class TheHeader(Records):
 
         self.assertEqual(1, len(problems))
         self.assertIn("01-0001-elsewhere.md", problems[0])
+
+    def test_a_link_to_another_site_is_not_this_trees_to_resolve(self) -> None:
+        self.write(
+            LIVE,
+            ticket(BEFORE.replace("- **Type:** HITL\n", "- **Related:** [the spec](https://example.com/spec.md)\n- **Type:** HITL\n")),
+        )
+
+        self.assertEqual([], self.problems())
 
     def test_a_status_line_in_a_later_section_is_prose_not_header(self) -> None:
         self.write(
@@ -511,8 +527,9 @@ class Pairing(Records):
         self.assertIn("no ticket", problems[0])
 
     def test_a_closed_pair_is_matched_by_name_and_never_opened(self) -> None:
+        """The RFC's bytes are not UTF-8, so a check that opened it would fail to read it."""
         self.write("docs/tickets/done/01-0004-closed.md", "**Status:** bare, and never read\n")
-        self.write("docs/rfc/done/01-0004-closed.md", b"\xff\xfe not even text".decode("latin-1"))
+        self.write("docs/rfc/done/01-0004-closed.md", "").write_bytes(b"\xff\xfe not even text")
 
         self.assertEqual([], self.problems())
         self.assertEqual([], self.checked().skipped)
