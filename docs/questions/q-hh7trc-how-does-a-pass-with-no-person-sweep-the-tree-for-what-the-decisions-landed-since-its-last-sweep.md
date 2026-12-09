@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-17: the first night run stopped on G2 — another session's work told only when running; G2 amended on the user's word, a finding told to its session counts as swept; waits on the next night run read by a judge, then /verify and the close of 01-0011.0110.0100
+- **lean** 2026-12-09: the two checks in `maintain.py` and G3's new text ask the person again; a judge reads the night run of 2026-12-08
 - **asks** the person, 2026-12-09
 - **opened** 2026-10-25T20:00:44Z
 - **struck** 3, last 2026-11-25T07:48Z

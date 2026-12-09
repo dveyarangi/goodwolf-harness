@@ -48,8 +48,13 @@ tree's, the commit the decisions were last swept through, moved only by the pass
 sweep *(the user, 2026-10-25)*; `maintain.py --landed` lists every file in the decisions' homes
 that changed between that commit and the head, and the agent reads what each change decides.
 What it leaves at or above the dial is a question asking the person, which every wake shows.
-What it finds in work another session holds or the project gives to one, it tells that session,
-and the finding counts as swept *(the user, 2026-11-17)*.
+What it finds in work another session holds or the project gives to one, or in a file another
+session has changed and not committed, it tells that session, and the finding counts as swept
+*(the user, 2026-11-17)*. A pass that cannot finish its sweep — a finding left neither repaired,
+told nor asked —, or whose commit or push is refused, leaves the sweep unmarked, and the repairs
+a refused commit leaves undone are discarded and asked of the person *(the user, 2026-10-29; the
+finding left, the person, 2026-11-21)*. Last, the pass ends its own row *(the person,
+2026-11-21)*.
 
 In a recipient the mechanisms that came with core are maintained where core is made: the clock
 leaves them out and a mark refuses them, and the origin's marks never ship.
@@ -83,7 +88,7 @@ the dial sets it, recording the cause in the evidence.
 | B3 | a maintenance pass, 2026-09-07, from `TICKET-FORMAT` stating the duty unconditionally |
 | C2 | the user, 2026-10-04 — whether a straw dog is due is the store's to say; out of the body since the person's word of 2026-12-04, the entry file's *Straw dogs* saying it |
 | C3 | the install RFC of 2026-09-06 |
-| G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29 |
+| G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29; G2's finding told to the session whose work holds it, counted as swept, the user, 2026-11-17, its *running or not* dropped 2026-11-18; G3's finding left neither repaired, told nor asked, and the pass's own row ended last, the person, 2026-11-21; G2's and G3's calls written out and G4 reworded, the person's word of 2026-12-04 |
 | H1–H3 | `/denoise` as selected, 2026-09-05; E1–E3 until 2026-12-04, renumbered beside the edge mechanism's installed E1 *the records are checked by their maintainer* and E2 *a record is held to what it names* |
 | H4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
 | the mechanism shape's block, R1–R4 | the user, 2026-09-07, in the shape's rules file; installed here |
@@ -113,7 +118,7 @@ the dial sets it, recording the cause in the evidence.
 | running the verification set the scope touched | `.agents/skills/maintain/SKILL.md` | |
 | installing this mechanism into a tree, with the rest of core | `.agents/scripts/gw/harness.py` | |
 | removing this mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
-| picking up a dream | — | unowned by design — the entry file says *may*, a permission and not a duty, while the dream skill is experimental |
+| picking up a dream | — | unowned by design — no instruction asks a pass to pick a dream up; the entry file has named no `/dream` since 2026-09-27, when it left the loop's helpers as optional |
 
 ## Install adds, uninstall removes
 
@@ -150,7 +155,8 @@ the dial sets it, recording the cause in the evidence.
 
 - **The pass's report** — *what happened* — read by the person who asked for the pass, and by `/conclude` when
   the session is recorded. A pass with no person leaves what waits on the person as questions
-  asking them, read at every wake.
+  asking them, read at every wake, and what it finds in another session's work as a message to
+  that session, read by it.
 - **Repaired files** — *its format's* — read by whoever reads them next; the report names each thing that was out
   of agreement, now right, and the commit the rule each repair restored.
 - **Moved records** — *its format's* — read through their repaired citations; the mover reports what it
