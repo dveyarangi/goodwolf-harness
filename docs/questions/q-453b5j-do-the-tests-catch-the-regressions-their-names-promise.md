@@ -6,7 +6,6 @@
 - **owner** [01-0011.0090 a-test-catches-what-its-name-promises](../tickets/01-0011.0090-a-test-catches-what-its-name-promises.md)
 - **realizes** A18 "Guards on the checks", A23 "Tests that catch what they promise"
 - **rung** development: a feature, self-improvement: a script
-- **asks** the person, 2026-12-09
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 3, last 2026-12-09T01:11Z
 
@@ -36,25 +35,14 @@ already in the suite fail. The code shows each cause, and each is a test assumin
 
 The plan mends all four in the tests.
 
-Waiting on the person (2026-12-09), the plan's decision 4: where the suite's CI run lives, and
-who keeps it. The judge passes kept finding the CI half of criterion 3 incomplete, and the passes
-stopped on that. The run is a file of the project's pipeline, shaped by two open load-bearing
-questions:
+The person approved the plan, 2026-12-09, and chose its decision 4's first option: the suite's CI
+run is a ticket of its own,
+[01-0011.0130 the-suite-runs-on-every-push](../tickets/01-0011.0130-the-suite-runs-on-every-push.md),
+answering [q-y7bchl how-does-cores-test-suite-run-on-every-push-on-windows-and-on-linux-and-who-keeps-the-run](q-y7bchl-how-does-cores-test-suite-run-on-every-push-on-windows-and-on-linux-and-who-keeps-the-run.md)
+under q-t3p7na. This ticket closes on the strengthened and new tests and on the Linux runs.
 
-- [q-t3p7na](q-t3p7na-is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does.md)
-  asks what owns a project's toolchain, its checks and its pipeline.
-- [q-z6agzf](q-z6agzf-where-does-a-projects-verification-set-live-and-what-shape-does-it-take.md)
-  asks where the verification set lives.
-
-The options:
-
-- **Recommended: split the CI half into a ticket of its own**, under q-t3p7na. This ticket would
-  then close on the strengthened and new tests and on the Linux runs.
-- **Build this tree's own workflow now**, carrying a straw dog on q-t3p7na for its copy of L3.
-- **Add a job to core's workflow**, which another zone keeps and which every recipient runs.
-
-On the person's word on the plan: the tests are committed, the four Linux failures are mended in
-the tests, the suite is run again on Linux, and `/verify` closes what the decision leaves here.
+Next: the tests are committed, the four Linux failures and `FailingMidWrite` are mended in the
+tests, the suite runs again on Linux, and `/verify` closes the ticket.
 
 Settled beneath it:
 
