@@ -81,17 +81,17 @@ A split stands on the rung of what its tickets decide. At or above its
 ladder's dial, do not mint until the user approves this presentation, iterating
 until they do. That approval is what gets minted. Ask again only if a later
 `/impact` would change membership, granularity, or dependencies. Recording the
-impact text, or copy-edits, is not a new approval. Below the dial, mint the
-post-impact breakdown without waiting.
+impact text, or copy-edits, is not a new approval.
 
 ### 4. Create the ticket files
 
 For each approved slice, write the ticket under `docs/tickets/`, named per
 [TICKET-FORMAT.md](./TICKET-FORMAT.md), in dependency order so each
 `Depends on` links a real file. `Answers` links the question the slice's goal
-answers: open it in the store under the parent's question when the store holds
-none, and `assign` it to the slice. Each child carries a one-line pointer to
-the parent's recorded `/impact` assessment.
+answers: `assign` that question to the slice, opening it first under the
+parent's question when the store holds none; the question's argument stays in
+its evidence. Each child carries a one-line pointer to the parent's recorded
+`/impact` assessment.
 
 Minted, the work goes on with the ticket — its align or its plan — unless the
 person sets it aside. In doubt, say why, and ask one thing: go on, or set it aside.
@@ -102,8 +102,6 @@ A ticket is minted from the body of the question its work answers once the form
 of the work is seen and the person has accepted its `Where it stands`, never
 before — for decision-bearing work, after its align.
 
-- **Question promotion:** an open question that becomes work is `assign`ed to
-  the ticket minted for it; its argument stays in the question's evidence.
 - **At resolution:** the ticket is minted at behavior altitude; open a new
   question for separately-scoped residue.
 - **If alignment eliminates the feature:** no ticket is minted. <straw-dog question="q-q6xwpv">A
@@ -122,5 +120,4 @@ Criteria state observable behavior; code shape is the RFC's
 
 ### 5. Completing a ticket
 
-Do NOT close or modify the parent; a parent ticket completes on its own
-acceptance criteria, not by its children emptying out.
+Do NOT close or modify the parent.
