@@ -43,7 +43,7 @@ judged by five fresh passes to nothing blocking (evidence: *The third to fifth p
 
 The person's word on the five: «ну так эти старые проекты надо просто обновить» *(the person,
 2026-12-09 18:20 +02:00, to Философ)*. Their updates are Хранитель's, under `AGENTS.md` L13, and
-were sent there; each proposes the dial by D1's table.
+were sent there; each takes its dial line from decision 1's table, and Хранитель is running them.
 
 Next: the person decides before anything is built.
 - **Whether the script is needed.** Once the five are updated by hand, no tree holds a switch, and
@@ -55,15 +55,19 @@ Next: the person decides before anything is built.
   writes, its type becomes HITL, criterion 2 has the person write the dial, and the recipients
   become those of 2026-12-09. Accepting it also confirms that Хранитель handed the build of
   `harness.py` to Философ, which L13 makes no provision for, or returns the build to Хранитель.
-- **D1, the translation table.** `push=auto` becomes "Push each commit as it lands." `push=ask`
-  becomes "A push waits until the person lets it in." `next-cycle=ask` and `breakdown=ask` become
-  `development=a feature`. `commit` and `repair=report` become nothing. `debug=on|off` becomes a
-  settings row. `self-improvement=a rule` is added. Anything else is asked. Recommended: as
-  written, since every translated row follows a precedent the person accepted.
-- **D2, research-harness's `repair=ask`.** (a) Drop it, as decision 6, *repair is no rung*,
-  holds; or (b) keep it as a local rule, "A repair is shown to the person before it is made."
-  Recommended: (a), since decision 6 was the person's answer to this very switch.
 
 ## Decisions
+
+1. A recipient's switches translate to the dial by this table: `push=auto` becomes "Push each
+   commit as it lands."; `push=ask` becomes "A push waits until the person lets it in.";
+   `next-cycle=ask` and `breakdown=ask` become `development=a feature`; `commit` and
+   `repair=report` become nothing; `debug=on|off` becomes a settings row; `self-improvement=a rule`
+   is added; anything else, and every local rule naming a switch, is put to the person *(the
+   person, 2026-12-09 18:24 +02:00, to Хранитель, «да, D1 и D2 (a)»)*. Not: a dial chosen afresh
+   per tree.
+2. research-harness's `repair=ask` is dropped, as
+   [q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)
+   decision 6, *Repair is no rung*, holds *(the person, 2026-12-09 18:24 +02:00, to Хранитель,
+   «да, D1 и D2 (a)»)*. Not: a local rule that shows a repair before it is made.
 
 Evidence: [q-3g2wsy](evidence/q-3g2wsy.md)
