@@ -99,6 +99,15 @@ one; its report is the run's and says so. A tree whose installer
 predates the hand-off cannot learn it before its next update, so the skill names a clone of the
 source as what runs an install or an update.
 
+**A recipient that still holds switches has them translated by hand at its update** *(the person,
+2026-12-09, «да, D1 и D2 (a)» and «Да, без скрипта»)*: no script reads a switch, and an install
+never writes one. `push=auto` becomes "Push each commit as it lands."; `push=ask`, "A push waits
+until the person lets it in."; `next-cycle=ask` and `breakdown=ask`, `development=a feature`;
+`commit` and `repair=report`, nothing — a commit follows `/verify`, a repair takes the rung of what
+it mends; `repair=ask` is dropped, as *Repair is no rung* holds; `debug=on|off`, a settings row;
+and `self-improvement=a rule` is added. Any other switch, and every local rule that names one, is
+put to the person. Not: a dial chosen afresh per tree; a script that reads the switches at update.
+
 **The repository line is the source, as the announce line is the ref.** The harness skill carries
 `Repository: <url>`, the only authored home of where core comes from: the script keeps no
 constant and reads its default there, an install stamps a recipient's copy with the source the
