@@ -4229,6 +4229,20 @@ repaired where a session meets them. Q5 unchanged. Graded by the next lean any s
 - [Claude Code · claude-fable-5-1 · 2026-10-22T22:58:54.944Z](cases/rf-a-reply-named-what-it-asked-abou-428737172b/case.json).
 - [Claude Code · claude-fable-5-1 · 2026-10-22T23:13:04.389Z](cases/rf-a-reply-named-what-it-asked-abou-f1a8f025ff/case.json).
 
+
+**Struck 2026-12-09 — in a commit subject.** The keeper's commit 77ee980c, pushed, opened a
+question and named it and its parent by id alone: "SESSION: q-7qjy6i opened under q-ggpx2r". The
+subject was built from a shell variable holding the id, so no slug could stand beside it; *Never
+an id alone* names commit subjects among *anywhere*, and nothing checks them.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-09T01:00Z — the keeper, this tree.
+
+**Proposed amendment**, mechanical, as a repeat after a landed rewording asks: a commit-message
+check refuses a subject in which a question's id is not followed by its slug — the store resolves
+both. The hook is the mechanism-shape's; put to the person before it is built, at the dial.
+
 ## 16. A session stopped placing its messages once the window said nothing moved — 2026-10-03
 
 **Source cases, retrospective extraction:**
