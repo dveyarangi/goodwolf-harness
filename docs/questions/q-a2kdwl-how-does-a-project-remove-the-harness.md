@@ -5,8 +5,9 @@
 - **state** open
 - **owner** [01-0010.0200 a-project-can-remove-the-harness](../tickets/01-0010.0200-a-project-can-remove-the-harness.md)
 - **rung** development: a feature, self-improvement: a script
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-03T10:08:03Z
-- **struck** 0, last 2026-10-03T09:54Z
+- **struck** 1, last 2026-12-09T01:16Z
 
 ## Where it stands
 
@@ -32,5 +33,25 @@ give back; whichever of this ticket and
 [01-0010.0150 harness-meets-a-tree-with-a-method](../tickets/01-0010.0150-harness-meets-a-tree-with-a-method.md)
 lands second owes the other a case.
 
-Next: the ticket's `/plan`; its rung, a feature, is at the dial, so the plan is shown to the
-person before it is built, and nothing waits on the person until then.
+Planned, 2026-12-09, by the Голос session on work the Хранитель session handed it for the night:
+[the RFC](../rfc/01-0010.0200-a-project-can-remove-the-harness.md), judged three times by a fresh
+subagent, the last pass finding nothing blocking (evidence: *The plan and its judges*). The command
+is `harness.py <target> --uninstall [--from REPOSITORY]`; it reads the announced ref as an update
+does, refuses before any write, removes the entry file last so a stopped run is finished by running
+again, and takes Python's caches beside core's scripts with it. Nothing is built: the plan waits on
+the person, as this question reserved it.
+
+Waits on the person — the plan, and three things an install or the link step writes that the
+ticket does not name, each with what the RFC recommends:
+1. The host files' hook wiring (`.claude/settings.json`, `.codex/hooks.json`, `.cursor/hooks.json`):
+   core's entries taken out, the project's left, a file left empty deleted; the deny rules for files
+   closed to agents left and named. Left as it is, every host session in the tree runs a hook whose
+   script is gone.
+2. The clone's own — core's `pre-push`, the interpreter record, the links' exclude lines: removed,
+   but left and reported when another worktree of the clone still holds core, or Git cannot say.
+   These are shared by every worktree; a line pasted beside another tool's hook is named for the
+   person to take out by hand.
+3. The folders the install made to hold a link or a host file: pruned when empty.
+Recommended: the plan as written, with all three. Built after the person's word, tests first.
+
+Evidence: [q-a2kdwl](evidence/q-a2kdwl.md)
