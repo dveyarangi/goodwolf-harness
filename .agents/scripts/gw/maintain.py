@@ -4,7 +4,7 @@
     uv run --offline --no-project python .agents/scripts/gw/maintain.py --check
     uv run --offline --no-project python .agents/scripts/gw/maintain.py --mark <mechanism> <level> <outcome>
     uv run --offline --no-project python .agents/scripts/gw/maintain.py --landed
-    uv run --offline --no-project python .agents/scripts/gw/maintain.py --mark '*' decisions <outcome> <commit>
+    uv run --offline --no-project python .agents/scripts/gw/maintain.py --mark '*' decisions <outcome> <commit> --findings <file>
 
 A record is due when what it depends on moved, and a mechanism has two dependences, so it is
 checked at two levels. At `parts` its doc is due when a part it owns moved since its mark — the
@@ -17,9 +17,16 @@ re-check reads in the direction the file gives — a shape file against the doc 
 file against the records. A mark is the fingerprint of what a maintenance checked, written by `--mark` when the
 maintenance finishes and by nothing else: no edit to a doc counts as a re-check. It keeps each
 file's fingerprint too, so a level falling due names the files that moved, were added or went,
-and the re-check reads those (the user, 2026-10-11). Dueness is derived at every look and never
-stored. The marks' format is `/maintain`'s, in the format shelf beside its skill,
-`MARKS-FORMAT.md`.
+and the re-check reads those (the user, 2026-10-11). A level is marked only against committed
+text: a file of its surface that differs from what HEAD holds, staged or not, refuses the mark,
+so no mark fingerprints another session's draft (the person, 2026-12-09). Dueness is derived at
+every look and never stored. The marks' format is `/maintain`'s, in the format shelf beside its
+skill, `MARKS-FORMAT.md`.
+
+The sweep of a pass with no person is marked only with its findings file, committed as it stands,
+every finding the pass met standing in it with what became of it — repaired, told, asked, or no
+drift and why; one left without refuses the mark (the person, 2026-12-09). Its form is the marks'
+shelf's too.
 
 `--check` never fails on a due mechanism — being due is the news, not a defect — only on marks it
 cannot read or a surface it cannot fingerprint. In a recipient the built-in mechanisms are
@@ -67,13 +74,22 @@ FILE_COLUMNS = ("mechanism", "level", "file", "fingerprint")
 _FINGERPRINT = re.compile(r"^[0-9a-f]{64}$")
 _USAGE = (
     "usage: maintain.py --check | --mark <mechanism> <level> <outcome> | --landed"
-    " | --mark '*' decisions <outcome> <commit>"
+    " | --mark '*' decisions <outcome> <commit> --findings <file>"
 )
 # The tree-wide mark of a pass with no person: the commit the decisions were last swept through
 # (q-3n54ky, decision 2). `*` is no slug a mechanism can take.
 SWEEP = ("*", "decisions")
 _COMMIT = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
 _GIVEN_COMMIT = re.compile(r"^[0-9a-f]{4,64}$")
+# A sweep's findings file, in the form the marks' shelf gives: what became of each finding.
+FINDINGS_FLAG = "--findings"
+FINDINGS_HEADING = "# Sweep through "
+FINDING_OUTCOMES = ("repaired", "told", "asked", "no drift")
+_FINDINGS_HEADING = re.compile(r"^# Sweep through ([0-9a-f]{40}|[0-9a-f]{64})$")
+_FINDING_OUTCOME = re.compile(r"^  \*\*outcome\*\*(.*)$")
+_OUTCOME_SAID = re.compile(r"^ (.+?)(?: — (.*))?$")
+# What an outcome must go on to say, after ` — `.
+_SAYS_MORE = {"told": "whom", "asked": "which question", "no drift": "its why"}
 # Where decisions land, the homes a sweep reads; this tuple is the only list of them.
 # An entry's evidence beside it holds what happened, never a decision, so the sweep reads past it.
 DECISION_HOMES = ("docs/questions", ":(exclude)docs/questions/evidence", ":(glob).agents/mechanisms/*/*.rules.md", "local.rules.md", "AGENTS.md")
@@ -202,6 +218,12 @@ def mark(root: Path, mechanism: str, level: str, outcome: str, today: date) -> d
             raise Refused(f"the marks do not read — {unreadable[0]}; repair them before marking over them")
         marked = _markable(root, declared, mechanism, level, outcome)
         texts = _authored_surface(root, _surface(root, declared, marked, level))
+        drafted = uncommitted(root, [*texts, *_read_from(declared, marked, level)])
+        if drafted:
+            raise Refused(
+                f"a file of the surface differs from what HEAD holds — {', '.join(drafted)}; a level is marked "
+                "only against committed text: commit it, or leave the level unmarked where the change is another's"
+            )
     except (Refused, Unreadable) as refusal:
         return {"refusals": [str(refusal)]}
     written = Mark(mechanism, level, _fingerprint(texts), today.isoformat(), outcome, _file_fingerprints(texts))
@@ -220,6 +242,40 @@ def _kept(held_marks: list[Mark], clocked: list[Declaration], written: Mark) -> 
 
 def _key(held: Mark) -> tuple[str, str]:
     return held.mechanism, held.level
+
+
+def _read_from(declared: list[Declaration], mechanism: Declaration, level: str) -> list[str]:
+    """What a level's surface is derived from besides its files: the docs whose tables name the
+    parts, and the skill directories whose files it lists — at `output` the shape's too. A surface
+    read from the working tree loses a part the doc dropped and a file deleted from a skill's
+    directory, so these are held to HEAD as well, a directory catching what went from it."""
+    readers = [mechanism]
+    if level == "output":
+        readers += [one for one in declared if one.slug == SHAPE]
+    return [
+        *(one.doc for one in readers),
+        *(Path(named).parent.as_posix() for one in readers for named in one.instructions),
+    ]
+
+
+def uncommitted(root: Path, names: list[str]) -> list[str]:
+    """Each file under `names` — a file or a directory — whose text differs from what HEAD holds:
+    changed or deleted, staged or not, untracked or ignored, in Git's words. No optional lock: a
+    status that refreshed the index would hold it against another session's commit."""
+    if not names:
+        return []
+    status = subprocess.run(
+        ["git", "--no-optional-locks", "-c", "core.quotepath=off", "status", "--porcelain", "-z", "--no-renames",
+         "--untracked-files=all", "--ignored=matching", "--", *(f":(literal){name}" for name in names)],
+        cwd=root, capture_output=True, encoding="utf-8",
+    )
+    if status.returncode != 0:
+        raise Refused(f"what HEAD holds cannot be read — {status.stderr.strip() or 'git status failed'}")
+    return sorted({entry[3:] for entry in status.stdout.split("\0") if entry})
+
+
+def _held_by(root: Path, commit: str, name: str) -> bool:
+    return subprocess.run(["git", "cat-file", "-e", f"{commit}:{name}"], cwd=root, capture_output=True).returncode == 0
 
 
 def _standings(
@@ -416,7 +472,7 @@ def landed(root: Path) -> dict:
     if unreadable:
         return {"refusals": [f"the marks do not read — {unreadable[0]}; repair them first"]}
     swept = next((held for held in held_marks if _key(held) == SWEEP), None)
-    start = "`maintain.py --mark '*' decisions nothing to change <the head>`"
+    start = "`maintain.py --mark '*' decisions nothing to change <the head> --findings <file>`, its file holding no finding"
     if swept is None:
         return {"refusals": [f"no sweep has been marked; start the record with {start}, sweeping nothing"]}
     if not _is_commit(root, swept.fingerprint):
@@ -430,10 +486,17 @@ def landed(root: Path) -> dict:
 
 def mark_sweep(root: Path, rest: list[str], today: date) -> dict:
     """The sweep's row: the commit a listing read through, resolved to its full hex — a name, a
-    commit off the head's history, or one before the commit already marked refused."""
-    if len(rest) != 2:
-        return {"refusals": ["`--mark '*' decisions <outcome> <commit>`: the commit swept through is needed"]}
-    outcome, given = rest
+    commit off the head's history, or one before the commit already marked refused — written only
+    with the sweep's findings file, committed as it stands, in its form, naming that commit, and
+    holding no finding without what became of it."""
+    if len(rest) < 2:
+        return {"refusals": [f"`--mark '*' decisions <outcome> <commit> {FINDINGS_FLAG} <file>`: the commit swept through is needed"]}
+    if len(rest) != 4 or rest[2] != FINDINGS_FLAG:
+        return {"refusals": [
+            f"`--mark '*' decisions <outcome> <commit> {FINDINGS_FLAG} <file>`: the sweep is marked only with its "
+            "findings file, every finding the pass met standing in it with what became of it"
+        ]}
+    outcome, given, _, findings = rest
     held_marks, unreadable = _read_marks(root)
     try:
         if unreadable:
@@ -444,11 +507,90 @@ def mark_sweep(root: Path, rest: list[str], today: date) -> dict:
         swept = next((held for held in held_marks if _key(held) == SWEEP), None)
         if swept is not None and _is_commit(root, swept.fingerprint) and swept.fingerprint != commit and _is_ancestor(root, commit, swept.fingerprint):
             raise Refused(f"{given} comes before {swept.fingerprint}, the commit already swept through")
+        problems = _findings_problems(root, findings, commit)
     except Refused as refusal:
         return {"refusals": [str(refusal)]}
+    if problems:
+        return {"refusals": problems}
     written = Mark(SWEEP[0], SWEEP[1], commit, today.isoformat(), outcome)
     _write_marks(root, [held for held in held_marks if _key(held) != SWEEP] + [written])
     return {"marked": written.row}
+
+
+def _findings_problems(root: Path, given: str, commit: str) -> list[str]:
+    """Every place the findings file falls short of what lets the sweep be marked. Whether it
+    lies in the tree, exists, is committed as it stands, is new since the commit swept through and
+    reads as UTF-8 — a byte-order mark allowed — are refused alone, since a file that fails one is
+    not yet this sweep's record to read; its form is read whole, each problem at its line."""
+    path = Path(given) if Path(given).is_absolute() else root / given
+    try:
+        name = path.resolve().relative_to(root.resolve()).as_posix()
+    except ValueError:
+        raise Refused(f"{given} is not in the tree; a sweep's findings file is a record the tree keeps") from None
+    if not path.is_file():
+        raise Refused(f"{name} does not exist; write the sweep's findings file and commit it before the mark")
+    if uncommitted(root, [name]):
+        raise Refused(f"{name} is not committed as it stands; commit the findings file, then mark")
+    if _held_by(root, commit, name):
+        raise Refused(
+            f"{name} already stood in {commit}, the commit swept through; a sweep's findings file is "
+            "this sweep's own, written after what it swept"
+        )
+    try:
+        text = path.read_bytes().decode("utf-8-sig").replace("\r\n", "\n")
+    except UnicodeDecodeError:
+        raise Refused(f"{name} is not UTF-8") from None
+    return [f"{name}:{number}: {problem}" for number, problem in _findings_read(text, commit)]
+
+
+def _findings_read(text: str, commit: str) -> list[tuple[int, str]]:
+    """The findings file's form, as the marks' shelf gives it: the heading naming the commit swept
+    through, then each finding a top-level item whose lines are indented two spaces, one of them
+    its outcome."""
+    lines = text.split("\n")
+    numbered = [(number, line) for number, line in enumerate(lines, 1) if line.strip()]
+    if not numbered:
+        return [(1, f"no heading; the file opens `{FINDINGS_HEADING}<the commit swept through>`")]
+    first, heading = numbered[0]
+    named = _FINDINGS_HEADING.match(heading)
+    if not named:
+        return [(first, f"the file opens `{FINDINGS_HEADING}<the commit swept through>`, its full hex")]
+    problems: list[tuple[int, str]] = []
+    if named.group(1) != commit:
+        problems.append((first, f"names {named.group(1)}, not the commit swept through, {commit}"))
+    findings: list[tuple[int, list[tuple[int, str]]]] = []
+    for number, line in numbered[1:]:
+        if line.startswith("- ") or line == "-":
+            findings.append((number, [(number, line)]))
+        elif line.startswith("  ") and findings:
+            findings[-1][1].append((number, line))
+        else:
+            problems.append((number, "neither a finding nor a line of one; a finding opens `- ` and its lines are indented two spaces"))
+    for opened, held in findings:
+        problems += _finding_problems(opened, held)
+    return sorted(problems)
+
+
+def _finding_problems(opened: int, held: list[tuple[int, str]]) -> list[tuple[int, str]]:
+    """One finding: something said, and exactly one outcome among the four, each but `repaired`
+    saying more — `told` whom, `asked` which question, `no drift` why."""
+    problems: list[tuple[int, str]] = []
+    if not held[0][1][2:].strip():
+        problems.append((opened, "a finding that says nothing; say what was found and where"))
+    outcomes = [(number, _FINDING_OUTCOME.match(line).group(1)) for number, line in held if _FINDING_OUTCOME.match(line)]
+    if not outcomes:
+        return problems + [(opened, "the finding stands without an outcome; add `  **outcome** repaired | "
+                                    "told — <whom> | asked — <which question> | no drift — <why>`")]
+    if len(outcomes) > 1:
+        return problems + [(opened, "the finding holds two outcomes; it takes one")]
+    number, said = outcomes[0]
+    read = _OUTCOME_SAID.match(said)
+    word, why = (read.group(1), read.group(2)) if read else (said.strip(), None)
+    if word not in FINDING_OUTCOMES:
+        problems.append((number, f"{word or 'nothing'} is not an outcome; a finding ends {', '.join(FINDING_OUTCOMES)}"))
+    elif word in _SAYS_MORE and not (why or "").strip():
+        problems.append((number, f"{word} without {_SAYS_MORE[word]}; write `{word} — <{_SAYS_MORE[word]}>`"))
+    return problems
 
 
 def _resolved(root: Path, given: str) -> str:

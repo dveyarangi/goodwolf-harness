@@ -57,8 +57,19 @@ Tried on fresh agents and judged, 2026-12-09: holds with a mend — the subagent
 findings into the file, written once all have returned, and an unfinished sweep stays unmarked
 (evidence: *G3's new text tried on fresh agents and judged, 2026-12-09*).
 
-Next: on the person's word, the checks and G3 are built by a subagent and judged by another; then a
-night run is judged, and the ticket goes to `/verify` and its close.
+Built 2026-12-09, test-first by a subagent, judged by another — sound with mends, the mends made:
+the sweep is marked only with a committed findings file, every finding in it with its outcome,
+`told` naming whom, `asked` the question, `no drift` its why, a file the swept commit already held
+refused; a level is marked only where its surface, its doc and its skill directories stand as HEAD
+holds them (form: [MARKS-FORMAT.md](../../.agents/skills/maintain/MARKS-FORMAT.md)). The check
+holds only a finding written into the file; one left out it cannot see.
+
+Asks the person, found by the judge: F4 marks a level once what was repaired is committed — the
+pass now learns that order from the refusal; and how subagents write into one findings file —
+appending, never rewriting, or a file each — since two writing at once can lose a finding the
+check cannot see. Both are rule changes, to be tried on a fresh agent before they are put.
+
+Next: a night run under the new G3, judged; then `/verify` and the ticket's close.
 
 ## Decisions
 

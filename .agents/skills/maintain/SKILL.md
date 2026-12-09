@@ -89,12 +89,14 @@ Mechanism: maintain
   above the dial, asking no one, as a question of its own asking the person, opened under the
   lowest question that contains it, its body naming the decision, every text that contradicts it and where — the rule and what describes it alike — the options
   and your recommendation; then `questions.py ask <q-id> --session <tag>`.
-- **G3** Commit and push what you changed as the project's way of working with git says; then mark
-  the sweep with `maintain.py --mark '*' decisions <outcome> <the commit --landed read through>`,
-  and commit and push the mark the same way. A pass that cannot finish its sweep — a finding left
-  neither repaired, told nor asked —, or whose commit or push is refused, leaves the sweep
-  unmarked; repairs a refused commit leaves undone are discarded and asked of the person. Last,
-  end your own row, `sessions.py --end --session <tag>`.
+- **G3** Commit and push what you changed, the findings file with it, as the project's way of
+  working with git says; then mark the sweep with `maintain.py --mark '*' decisions <outcome>
+  <the commit --landed read through> --findings <file>`, the file holding, once every subagent has
+  returned, every finding the pass met and each one its subagents wrote there themselves, and what
+  became of it — repaired, told, asked, or no drift and why —, and commit and push the mark the
+  same way. A pass that cannot finish its sweep, or whose commit or push is refused, leaves the
+  sweep unmarked; repairs a refused commit leaves undone are discarded and asked of the person.
+  Last, end your own row, `sessions.py --end --session <tag>`.
 - **G4** With no mark, do what `--landed` says. A mark whose commit the history lacks is asked of
   the person as G2 asks a decision; never write over a mark.
 
@@ -202,4 +204,4 @@ agreed, the marks and the checks stay in the records and the commit, said on req
 
 ## Marks
 
-The marks' format is [MARKS-FORMAT.md](./MARKS-FORMAT.md).
+The marks' format, and a sweep's findings file's, is [MARKS-FORMAT.md](./MARKS-FORMAT.md).

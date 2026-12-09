@@ -34,11 +34,14 @@ when the mechanism shape's did — every mechanism's doc and skill are the shape
 against it one mechanism at a time in that mechanism's own row, the entry file governing none in
 particular *(the user, 2026-10-11)*. `maintain.py
 --check` derives that at every pass and never fails on it — being due is news, not a defect — and
-`--mark` is the only writer; the format is the shelf beside the skill, `MARKS-FORMAT.md`. A due mechanism joins
+`--mark` is the only writer; the format, the marks' and the findings file's, is the shelf beside the skill, `MARKS-FORMAT.md`. A due mechanism joins
 whatever scope a pass declared, because a pass that closes one ticket would otherwise never reach
 a mechanism doc. A mark fingerprints the surface as it stands when written, so what moved between
 the re-check and the mark is cleared unread; marking is therefore the step that closes the
-re-check. It fingerprints each file of the surface too, so a level falling due names what moved,
+re-check. It is written only against committed text: a file of the surface, the doc whose table
+names its parts, or a file in its skill's directory — at `output` the shape's too — that differs
+from what HEAD holds, changed or deleted, staged or not, refuses the mark, named, so no mark
+fingerprints another session's draft *(the person, 2026-12-09)*. It fingerprints each file of the surface too, so a level falling due names what moved,
 was added or went, and the re-check reads those rather than guessing *(the user, 2026-10-11)*.
 
 A pass with no person sweeps the whole tree, across mechanisms, for what contradicts the decisions
@@ -50,11 +53,18 @@ that changed between that commit and the head, and the agent reads what each cha
 What it leaves at or above the dial is a question asking the person, which every wake shows.
 What it finds in work another session holds or the project gives to one, or in a file another
 session has changed and not committed, it tells that session, and the finding counts as swept
-*(the user, 2026-11-17)*. A pass that cannot finish its sweep — a finding left neither repaired,
-told nor asked —, or whose commit or push is refused, leaves the sweep unmarked, and the repairs
-a refused commit leaves undone are discarded and asked of the person *(the user, 2026-10-29; the
-finding left, the person, 2026-11-21)*. Last, the pass ends its own row *(the person,
-2026-11-21)*.
+*(the user, 2026-11-17)*. The sweep is marked only with its findings file, committed with the
+pass's changes: every finding the pass met, each one its subagents wrote there themselves, and
+what became of it — repaired, told whom, asked which question, or no drift and why. The mark
+refuses where the flag or the file is missing, or the file lies outside the tree, is not committed
+as it stands, already stood in the commit swept through, or is not UTF-8; and, naming each line,
+where it is out of its form, names another commit, or holds a finding without its outcome or
+without what `told`, `asked` or `no drift` must say after it. It holds only a finding written into
+the file; one left out it cannot see *(the person, 2026-12-09)*. A pass that cannot finish its sweep, or whose commit or
+push is refused, leaves the sweep unmarked, and the repairs a refused commit leaves undone are
+discarded and asked of the person *(the user, 2026-10-29; a finding left neither repaired, told
+nor asked, the person, 2026-11-21, held by the findings file since 2026-12-09)*. Last, the pass
+ends its own row *(the person, 2026-11-21)*.
 
 In a recipient the mechanisms that came with core are maintained where core is made: the clock
 leaves them out and a mark refuses them, and the origin's marks never ship.
@@ -88,7 +98,7 @@ the dial sets it, recording the cause in the evidence.
 | B3 | a maintenance pass, 2026-09-07, from `TICKET-FORMAT` stating the duty unconditionally |
 | C2 | the user, 2026-10-04 — whether a straw dog is due is the store's to say; out of the body since the person's word of 2026-12-04, the entry file's *Straw dogs* saying it |
 | C3 | the install RFC of 2026-09-06 |
-| G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29; G2's finding told to the session whose work holds it, counted as swept, the user, 2026-11-17, its *running or not* dropped by a maintenance pass, 2026-11-18; G3's finding left neither repaired, told nor asked, and the pass's own row ended last, the person, 2026-11-21; G2's and G3's calls written out and G4 reworded, the person's word of 2026-12-04 |
+| G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29; G2's finding told to the session whose work holds it, counted as swept, the user, 2026-11-17, its *running or not* dropped by a maintenance pass, 2026-11-18; G3's finding left neither repaired, told nor asked, and the pass's own row ended last, the person, 2026-11-21; G2's and G3's calls written out and G4 reworded, the person's word of 2026-12-04; G3's findings file, the sweep marked only with it and a level only against committed text, the person's word of 2026-12-09 |
 | H1–H3 | `/denoise` as selected, 2026-09-05; E1–E3 until 2026-12-04, renumbered beside the edge mechanism's installed E1 *the records are checked by their maintainer* and E2 *a record is held to what it names* |
 | H4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
 | the mechanism shape's block, R1–R4 | the user, 2026-09-07, in the shape's rules file; installed here |
@@ -173,6 +183,9 @@ the dial sets it, recording the cause in the evidence.
   never ships.
 - **The listing of what landed**, `maintain.py --landed` — *what exists* — read by a pass with no
   person, each file it names by its diff.
+- **A sweep's findings file**, in `docs/mechanisms/` — *what happened* — read by the sweep's mark,
+  which refuses it while a finding stands without what became of it, and by whoever reads the
+  sweep after.
 - **The clock's report** — *what exists* — read by `/maintain` at the start of every pass, a due
   level naming the files that moved, were added or went since its mark, which the re-check reads;
   and by `/verify` through the verification set and by the pre-push check, `harness.py --pre-push`,
