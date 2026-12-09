@@ -107,13 +107,14 @@ your replies — save one on a question you stand on too, which is both sessions
 ## S10 — what one session writes to another
 
 - **target** `AGENTS.md`
-- **authority** the user, 2026-11-16, after the messages between sessions were counted; tried on a fresh reader beside one without it and judged by another, five rewordings taken; a role's sleeping session, what is not written, the receiver's side and what the person is told, the user the same day, tried again and judged, three rewordings taken; compressed to what a session needs at the moment, its detail on a shelf it links, the user the day after, tried a third time on two readers free to open the shelf and judged; grouped, the urgent at once and the rest held for one message, the user, 2026-11-21, tried on a fresh reader
+- **authority** the user, 2026-11-16, after the messages between sessions were counted; tried on a fresh reader beside one without it and judged by another, five rewordings taken; a role's sleeping session, what is not written, the receiver's side and what the person is told, the user the same day, tried again and judged, three rewordings taken; compressed to what a session needs at the moment, its detail on a shelf it links, the user the day after, tried a third time on two readers free to open the shelf and judged; grouped, the urgent at once and the rest held for one message, the user, 2026-11-21, tried on a fresh reader; a cut and a wait carried for a part cut for a session go at once, the user, 2026-12-09, at q-fk3qon does-a-wait-a-session-sends-to-the-session-a-part-was-cut-for-go-at-once
 
 <rule>
 Write to another session a question, or what it must act on or would go wrong without. At once:
-a question; a break you made in what it runs; your uncommitted work in a file it works in, or a
-commit that took its uncommitted lines, before your turn ends; what it would go wrong without
-now. The rest — a step of an agreed order done, the person's settled decision in its area, a
+a question; a cut, to a session that stands or holds in the part or carries a wait deciding
+something of it; a wait you carry that decides something of a part cut for that session; a break
+you made in what it runs; your uncommitted work in a file it works in, or a commit that took its
+uncommitted lines, before your turn ends; what it would go wrong without now. The rest — a step of an agreed order done, the person's settled decision in its area, a
 change landed that it carries further — is held and goes as one message to that session, when
 you write to it anyway, when holding it longer would cost it, or before your session falls
 quiet. Check a claim about its lines or a commit against git first; write to the id its row

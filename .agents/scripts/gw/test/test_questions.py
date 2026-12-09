@@ -2750,7 +2750,8 @@ if __name__ == "__main__":
 
 class AQuestionAskingThePerson(Declared):
     """A decision left for the person is an open question carrying `asks`: every wake shows it
-    until it closes, and the close is the person's (01-0011.0110.0090)."""
+    until the person's answer takes its mark off; a close refuses while it stands, save a merge or
+    a supersession, which carries it on (01-0011.0110.0090)."""
 
     SECTION = "asking the person, each to put to them as a decision:"
 
@@ -2814,10 +2815,23 @@ class AQuestionAskingThePerson(Declared):
         self.called("move", moved, "--to-root")
         self.assertEqual("the person, 2026-09-29", self.asks("Who moves a subtree?"))
 
-    def test_a_decided_close_ends_it_and_the_wake_shows_it_no_more(self) -> None:
+    def test_a_close_that_carries_it_nowhere_is_refused_while_it_asks(self) -> None:
+        self.called("ask", "q-0007")
+
+        for kind, pointer in (
+            ("decided", "[the record](../record.md) — the user, 2026-09-29"),
+            ("deferred", "until the mover exists, meanwhile by hand"),
+            ("pruned", "nobody moves a subtree"),
+            ("moot", "nobody asks it any more"),
+        ):
+            self.assertRefused("`unask q-0007`", "close", "q-0007", kind, pointer)
+        self.assertEqual("the person, 2026-09-29", self.asks("Who moves a subtree?"))
+
+    def test_unask_then_a_decided_close_ends_it_and_the_wake_shows_it_no_more(self) -> None:
         self.called("ask", "q-0007")
         self.assertIn(self.SECTION, self.wake())
 
+        self.called("unask", "q-0007")
         self.called("close", "q-0007", "decided", "[the record](../record.md) — the user, 2026-09-29")
 
         self.assertNotIn(self.SECTION, self.wake())

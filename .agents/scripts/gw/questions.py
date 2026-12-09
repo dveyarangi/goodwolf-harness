@@ -98,10 +98,10 @@ FORMER_IDS = f"{STORE}/former-ids.md"
 _FORMER_ROW = re.compile(r"^\| *(q-\d{4,}(?:\.\d{4})*) *\| *(q-[a-z2-7]{6}) *\|")
 # RFC 4648's base32 alphabet, lowercase, which an id draws from.
 ID_ALPHABET = "abcdefghijklmnopqrstuvwxyz234567"
-# `asks`: an open question waits on the person's decision and every wake shows it until it is answered or closes
+# `asks`: an open question waits on the person's decision and every wake shows it until its mark is taken off
 # (q-re6h4k how-does-what-a-pass-leaves-for-the-person-wait-in-the-wake-until-it-is-settled, the
-# user, 2026-10-25), or its wait is sent at a cut where nothing else waits on it (S12 a part cut for a session takes what the
-# others carry for it).
+# user, 2026-10-25) — on the person's answer, or as its wait is sent at a cut where nothing else waits on it (S12 a part
+# cut for a session takes what the others carry for it); a close other than a merge or a supersession waits for it.
 PARTS = ("record of", "part of", "depends on", "state", "owner", "answer", "realizes", "rung", "lean", "asks", "opened", "struck")
 _ASKS = re.compile(r"^the person, (\d{4}-\d{2}-\d{2})$")
 # A trace link names each answer by its reference and its name, as a ticket is named by id and
@@ -2167,7 +2167,7 @@ def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
     """At a turn's end, the reply's decisions kept on the store (q-2cbkvs
     what-must-a-decision-put-to-the-person-carry decisions 3, 4, 7 and 8): each open question named
     under them asks the person. No reply takes a mark off: the `unask` that records the person's
-    answer does, or the question's close, or the `unask` a session makes as it sends a wait at a cut
+    answer does, or the `unask` a session makes as it sends a wait at a cut
     to the session the part was cut for, where nothing else waits on it (S12 a part cut for a
     session takes what the others carry for it) — a mark lost costs a wait, a stale one a line. A
     mark in another running session's work is that session's to put (S9 a unit another session
@@ -2619,7 +2619,7 @@ def _calls() -> argparse.ArgumentParser:
     closing.add_argument("pointer", nargs="?", help="what the questions skill's Closing names for the kind")
     of_question("suspect", "mark a question's answer to be re-read")
     of_question("clear", "lift the mark")
-    of_question("ask", "mark an open question as asking the person, shown by every wake until it is answered, closes, or its wait is sent at a cut where nothing else waits on it")
+    of_question("ask", "mark an open question as asking the person, shown by every wake until it is answered or its wait is sent at a cut where nothing else waits on it")
     of_question("unask", "take the mark off a question the person has answered, or whose wait was sent at a cut to the session the part was cut for, where nothing else waits on it")
     of_question("lean", "write a question's lean").add_argument("text")
     of_question("assign", "name the record of the work that answers a question").add_argument("text", metavar="path")
@@ -2908,9 +2908,18 @@ class _Draft:
 
     def _closes(self, clause: Clause) -> None:
         """A question closes only by a recorded kind with its pointer (decision 35, rule: close); a prune
-        leaves no open question under it, so the ones that stand alone are moved out first."""
+        leaves no open question under it, so the ones that stand alone are moved out first. One
+        asking the person closes only into an open question that takes the wait on: else its mark
+        comes off first, by the `unask` that records the person's answer, so no close decides
+        what waits on them."""
         closing = self._existing(clause.question or "")
         kind = clause.other or ""
+        if "asks" in closing.parts and kind not in ("merged", "superseded"):
+            raise Refused(
+                f"`close {closing.identity} {kind}`: {closing.identity} {closing.question} asks the person; "
+                f"on their answer take the mark off with `unask {closing.identity}` first, or merge or "
+                "supersede it into an open question, which takes the wait on"
+            )
         if kind == "pruned":
             left = [
                 read.identity for read in self.index.values() if read.parent == closing.identity and read.open

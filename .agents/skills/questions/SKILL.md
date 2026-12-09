@@ -83,7 +83,8 @@ with its kind and pointer:
 | `merged` · `superseded` | the id it points to |
 | `pruned` · `moot` | a one-line reason; a longer one goes to its evidence, under its date |
 
-A question asking the person is closed on the person's word alone, whatever its kind.
+A question asking the person is closed on the person's word alone, whatever its kind, its mark
+taken off with `unask` first; a merge or a supersession carries it to its open target instead.
 
 The answer is never the deliberation itself. `suspect` every open child and dependent whose
 assumption the answer changes. Closing the question the session stands on, call `at` before the

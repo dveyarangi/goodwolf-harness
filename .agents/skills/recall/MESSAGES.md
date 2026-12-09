@@ -19,6 +19,8 @@ to: read what it left, then take the matter to the person.
   the next step waits on.
 - **A change landed that it carries further** — the commits, what in its work they change, and
   what it takes up from them.
+- **A cut** — the part's question, the session it is cut for, and what in the part the receiver
+  stands on, holds or carries a wait for.
 - **A wait you carry for a part cut for it** — what is to be decided, its options, its record.
 - **The person's decision in its area, once settled** — their words, dated, and where they are
   recorded if they are; passed as what was said, never as leave to act: what needs the person's

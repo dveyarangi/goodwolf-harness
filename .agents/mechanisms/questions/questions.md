@@ -62,8 +62,9 @@ told out under a ⚖️ heading, the rows between left out — linked to its ent
 written; each such open question asks the person, save one in another running session's work — at
 or under the question it stands on, unless this session stands there too or below it, or in a
 unit it holds — which is that session's to put and is never written; one both stand on is both
-sessions'. No reply takes a mark off: the `unask` that records the person's answer does, or the
-question's close, or the `unask` a session makes as it sends a wait at a cut to the session the
+sessions'. No reply takes a mark off, nor a close save a merge or a supersession, which carries it to its
+target: the `unask` that records the person's answer
+does, or the `unask` a session makes as it sends a wait at a cut to the session the
 part was cut for, where nothing else waits on it (S12 a part cut for a session takes what the
 others carry for it) — a mark lost costs a wait, a stale one a line: a marked wait whose answer the
 question already records is reported as taken and its mark taken off, never brought again
@@ -129,7 +130,7 @@ roles, is an open question of the store.
 | checking the store | `.agents/scripts/gw/questions.py` | |
 | finding, at a maintenance, an open question a decision in force answers or makes moot, and putting it to the person or marking it as asking them | `.agents/skills/maintain/SKILL.md` | |
 | reading the store at a session's wake: the most struck, what asks the person, the deferred, the straw dogs due | `.agents/scripts/gw/questions.py` | |
-| marking an open question as asking the person, shown by every wake until it is answered or closes, closed on the person's word; its mark taken off by the session that sends its wait at a cut, where nothing else waits on it (S12 a part cut for a session takes what the others carry for it) | `.agents/skills/questions/SKILL.md` | |
+| marking an open question as asking the person, shown by every wake until it is answered, its mark taken off on the person's word before the question closes, a merge or a supersession carrying it to its open target; its mark taken off by the session that sends its wait at a cut, where nothing else waits on it (S12 a part cut for a session takes what the others carry for it) | `.agents/skills/questions/SKILL.md` | |
 | <straw-dog question="q-huss2x">reading the path ahead at the wake and on request: the roadmap's rows, the work in hand, what was touched lately with no ticket, the candidates with their reasons and the running sessions beside each, the roots</straw-dog> | `.agents/scripts/gw/questions.py` | |
 | writing the session's leans | `.agents/skills/conclude/SKILL.md` | |
 | leaving a finished subtree out of the window, where it stands | `.agents/scripts/gw/questions.py` | |
@@ -204,7 +205,7 @@ roles, is an open question of the store.
   reminder for the one it leaves.
 - **The wake's read** — *what exists* — read by the agent at session start, from the hook or `/recall`; it names
   the straw dogs due, whose text `/maintain` rewrites, and every open question asking the person, which
-  `/recall` puts to them as a decision until it is answered or closes *(the user, 2026-10-25 and 2026-10-26)*;
+  `/recall` puts to them as a decision until it is answered and its mark taken off with `unask` *(the user, 2026-10-25 and 2026-10-26)*;
   S12 (a part cut for a session takes what the others carry for it) adds the `unask` of the session
   that sends its wait at a cut.
 - **The fingerprint of each session's last window**, outside the tree — *what exists* — read by the script alone,

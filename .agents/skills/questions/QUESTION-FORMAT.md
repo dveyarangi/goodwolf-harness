@@ -34,9 +34,9 @@ a closed entry carries its **answer**. **realizes** is the trace link, kept as w
 resolved; a question without one carries its nearest ancestor's. **rung** is the question's
 highest rung on each ladder it touches, `<ladder>: <rung>`, comma-separated, each ladder once; the
 rungs' names and order are each ladder's. **asks** is `the person, <date>`: an open question
-waiting on the person's decision, shown by every wake until it is answered, closes, or its wait is
-sent at a cut where nothing else waits on it (S12 a part cut for a session takes what the others carry for it); a merge or a supersession
-carries it to its open target. **opened** is the
+waiting on the person's decision, shown by every wake until it is answered or its wait is
+sent at a cut where nothing else waits on it (S12 a part cut for a session takes what the others carry for it); a close refuses while it
+stands, save a merge or a supersession, which carries it to its open target. **opened** is the
 second the question was opened; siblings stand in its order. The state is `open` or
 `closed:<kind>`, with `, suspect` after it at most.
 

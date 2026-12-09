@@ -27,8 +27,18 @@ The options:
    on the question or above, unless both stand on it; a session working deeper under another's
    position then cannot put the decisions of its own work.
 
-Recommended: 1. A session standing deeper works that part; under 2 its own decisions go to a
-session that stands above and does not work them.
+3. **A mark is a session's only where it is that session's task** — the person's proposal *(the
+   user, 2026-12-09: «а нельзя просто записать в вопрос, если эти решения не связаны с текущей
+   задачей одной из сессий?»)*. A wait is another running session's only on the question it stands
+   on or in the unit it holds; any other is written on its question and is nobody's, put by
+   whichever session meets it. `_whose` narrows to those two; S9's "another running session's
+   question or unit" reads as exactly that. A position high in the tree — a role's standing session
+   on a root — then no longer takes every wait under it; two sessions may both put a wait no one
+   owns, which costs a line, never a lost wait.
 
-Next: the person chooses; on 1, S9 amended in the session rules file and installed. Waits on the
-person.
+Recommended: 3. Ownership follows the work actually in hand, which is what S9 protects; 1 and 2 both
+keep ownership by mere height in the tree.
+
+Next: the person confirms 3 as read here; then `_whose` narrowed test-first, S9's words made exact
+in the session rules file and installed, the questions doc's delivery paragraph to match. Waits on
+the person.
