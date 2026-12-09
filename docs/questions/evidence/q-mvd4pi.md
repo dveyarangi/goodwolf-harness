@@ -665,3 +665,22 @@ it stands on q-m6unv4 what-is-this-project-for. Neither L13 nor S11 says what a 
 named outside the table is: whether it is a standing role, who gives it an area, whether its name
 alone outlives the chat. Proposing the role to L13 is the person's and Хранитель's; the session did
 not.
+
+## A role's session kept its old title after its zone landed — 2026-12-09
+
+Хранитель, 2026-12-09, from fimonitor's orchestrator on the person's word that day; registered in
+core's rule-failure register as *A session kept its old title after the zone of its role landed —
+2026-12-08*. fimonitor's publisher session took its role before its zone existed and wrote its role
+word on its row; the zone landed later in fimonitor's local rules; the host's title still read as
+the chat's first title until the person asked why. fimonitor's reading: the row refuses the full
+form a title takes there (`<glyph> <role> — <scope>`), so the bare word went on the row and read as
+the naming done; no rule names the host's title as where the full name goes; nothing fires when a
+role is defined after its session took it.
+
+fimonitor's proposal, to S11: *"A session that holds a role titles itself in its host with the
+role's full name, its row bearing the role's word. The session that defines or renames a role after
+another session took it has that session retitled at once, where the host lets one session retitle
+or message another."* Its "the row bearing the role's word" stands against S11 as it is — the row
+bears the name the person gave the session, never one of its roles' in its place (the user,
+2026-11-21) — and goes with this question's whole, in doubt, which would have a row bear its role.
+The store's session's draft keeps S11's row and takes the rest.

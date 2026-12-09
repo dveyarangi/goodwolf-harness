@@ -47,6 +47,11 @@ It saves at most 4 % of the tree's cost; the 22 % measured is clearing's. One cl
 next session took up the step with its row, name and unit, the person restating nothing — on an
 align, passing decision 13's check, A4 not met by it (evidence: *The first trial's verdict*).
 
+**Proposed, not decided:** S11 amended so a session that holds a role titles itself in its host by
+its name, in the tree's form for a title, and one whose role is set after it took it is retitled
+by the session that set it — fimonitor's case, its row's half left out as against S11 (evidence:
+*A role's session kept its old title after its zone landed — 2026-12-09*).
+
 **Open:** whether a chat that clears itself is decision 13's *next session*, the agent reading yes, and
 a second trial, at `/implement`'s middle, before A4 is met; what a session reads on taking a role
 besides the work's record (evidence: *The judge's findings*); how far an always-reached session
