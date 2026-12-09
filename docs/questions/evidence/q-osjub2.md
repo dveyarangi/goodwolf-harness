@@ -397,9 +397,11 @@ the line it rests on in its report:
 - Wrong: removing one mechanism is not partly built but not built; no method other than software
   development is built on the harness in this tree — study and research stand as the open
   [q-5jy2c3](../q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md).
-- Stale: the context weight of `context-tax-peers-2026-10-11.md`, 2–10 times the peers at a
-  session's start and mid-pack over a whole ring, was not measured again against peers; the entry
-  file, 17,008 characters in that study, is 28,469 on 2026-12-09.
+- Stale: the context weight of `context-tax-peers-2026-10-11.md` — the harness's start about
+  4,000 tokens against the peers' 370–2,100, mid-pack over a whole ring — was not measured again
+  against peers. In tokens, the entry file stood at about 4,300 in that study (17,008 characters,
+  the study's own conversion) and at about 8,700 on 2026-12-09, by the host's own count of its
+  memory files, 8.8K with the memory index.
 
 **What it is evidence of.** Its verdict on the project's reach is the product document's own words,
 *(the user, 2026-10-25)*, and the page's first paragraph: a cold reader reached them only by
