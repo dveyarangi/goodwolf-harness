@@ -22,7 +22,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | pathfinder | output | 41fc405e9ea82c6739196d56c9dffc1abaa8d6bd407ed5e26fd1a956f7a6f4ea | 2026-12-09 | nothing to change |
 | practice | parts | 7b77bf6606de235cbacb38815d10a3eebb6d7c6e90650b34f215712691c313ee | 2026-12-05 | nothing to change |
 | practice | output | 4236fe266ae24fe37d35221e0994a1a8f06fd4619b86e228dd03a2ee9526f7f6 | 2026-12-09 | nothing to change |
-| product | parts | 99339af04105d1a32711f221b58a6720b23cf18436555a7cb6acf9d92ef7cc1f | 2026-12-09 | nothing to change |
+| product | parts | 838367f5b9f5ba99e441270823af49dd0cd3c7776fed7dd6315b2babe8c84175 | 2026-12-09 | amended |
 | product | output | 7eedc40401edbd58d209671f78485d0bc70efcfc90970d1f343a1e7b01b576b7 | 2026-12-09 | nothing to change |
 | questions | parts | 70063a7f187d642bd21483f3e81b455567ae51e6385e23ee282cfe6239ad52d6 | 2026-12-09 | nothing to change |
 | questions | output | 7abc0b49a854db7f009f2fc69fc06d2add76ed4542af88cc7c8aa93ecf19115f | 2026-12-09 | nothing to change |
@@ -159,7 +159,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | product | parts | .agents/scripts/gw/test/test_product.py | 042847244df16ba86b1f899563aab8b8c86a012557804f400721d0ad0600da64 |
 | product | parts | .agents/skills/product/PRODUCT-ARRIVAL.md | c80fbcebc4948b3e828427469a5ab2aa3364af7bad6d6baa25773fab930ed0ad |
 | product | parts | .agents/skills/product/PRODUCT-FORMAT.md | fd79efc901f4f02e0ac4f76bb8c3f1f4ac48f50c9f2a72758b3158e66eb84a24 |
-| product | parts | .agents/skills/product/SKILL.md | 120624d6b34753c07cddde4432b10737a6cb2c7f840a89e173910dafa517604d |
+| product | parts | .agents/skills/product/SKILL.md | 03164c766bd001b616872597d31e0b2d1cf1cffaaf84b2350a98e79c66ad7380 |
 | product | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 5903c0cea9c3f702bb89cf04ace57a3be6d0e12393ff049c532189c53c0fcbad |
 | product | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
 | product | output | .agents/mechanisms/product/product.md | 1d88a25c19b851e9247b3f269d830a9e45c8b6a2535872f706ff06bfb9d47c1d |

@@ -23,7 +23,8 @@ it on request, and the document holds no status of its own.
 the structure root by their seeded words. What is broken fails the check: a document with no
 answers heading, not in the format at all; an answer with no id or
 name, an id written twice, a link naming no answer or quoting a name its answer no longer has, an
-undecided row bound to nothing or to a question outside the purpose root. What is missing is
+undecided row bound to nothing, to a question the store does not hold, or to one outside the
+purpose root. What is missing is
 reported and never fails it: an open structure question with no link and not derived — an orphan
 —, a decided answer nothing realizes, an open purpose question no row names. A tree with no
 product document has nothing to check and passes.
@@ -117,7 +118,7 @@ check fails.
 </straw-dog>
 
 - **The maintainer's report** — *what exists* — read by `/maintain` under U1 and by
-  the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method. Its exit status is
+  the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow. Its exit status is
   the verdict; its JSON is for the person reading a failure. It writes nothing.
 - **The rules file** — *what must always hold* — read by the installer alone, and by whoever amends
   a rule of this mechanism that another skill reads. Its blocks sit in `/maintain`, `/align` and

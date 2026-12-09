@@ -140,7 +140,7 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   by whoever is about to change this doc and needs to know what was already refuted. Never read
   during ordinary work, which is why it lives outside `.agents/` and is excluded from re-checks.
 - **`--check`'s report** — *what exists* — read by `/verify` through the verification set, by
-  the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by anyone who runs it. Its exit status is what the set consumes; its JSON is for the person reading a failure.
+  the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow, and by anyone who runs it. Its exit status is what the set consumes; its JSON is for the person reading a failure.
   Its `core cites` key lists every path under `docs/` a core file names and where it stands —
   a painted door, skipped inside an instance-owned block, local in a file of a local mechanism,
   or a leak — read by whoever ports core: an exclusion nobody can see is the review the check
@@ -181,7 +181,7 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   The alternative — authored in the owner, installed elsewhere — puts one rule in two files and
   leaves the check nothing to compare the authored copy against.
 - **The installer's `--check` report** — *what exists* — read by `/verify` through the verification set, by
-  the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by anyone who runs it. Its exit status is what the set consumes; a block absent, drifted or
+  the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow, and by anyone who runs it. Its exit status is what the set consumes; a block absent, drifted or
   owned by nothing is what it fails on, and a block outside the section its anchor heads, a local
   block that is not last in its file, or an override naming a rule that is not installed where the
   override is.
@@ -204,7 +204,8 @@ Apart from these experiment files, it writes no records beyond the mechanism dir
 <straw-dog question="q-of6uro">
 **Only a push runs the check unasked.** It runs when a person types it, when the project's
 verification set is run, which happens at `/verify`, and at every push that carries a file of the
-method, through the pre-push hook and `harness.py --pre-push`; nothing else runs it. That is
+method, through the pre-push hook and `harness.py --pre-push`, and in CI at every push and pull
+request where the project holds core's workflow; nothing else runs it. That is
 better than remembering and weaker than a mechanism that speaks at wake; the hook it speaks from
 runs at push. A run that stays quiet
 because nobody started it is indistinguishable from one that passed.

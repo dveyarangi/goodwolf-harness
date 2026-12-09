@@ -8,16 +8,14 @@ Mechanism: product
 # The product document
 
 The project's account of what it is for lives in `docs/product.md`, written to
-[PRODUCT-FORMAT.md](./PRODUCT-FORMAT.md): read it before writing a row. An answer's id is never
-renumbered.
+[PRODUCT-FORMAT.md](./PRODUCT-FORMAT.md): read it before writing a row.
 
 ## Goals
 
-1. **Keep the document.** A decided answer lands as a new row with the next id, or empties the
-   *waits on* cell of the row that waited on its question.
+1. **Keep the document.**
 2. **Link the work.** A question that builds an answer carries its trace link:
    `questions.py realize q-N 'A7 "<name>"' --session <tag>`, or `derived` for one that realizes
-   none. Its sub-questions carry it without writing it.
+   none.
 3. **See coverage**: `product.py --coverage`.
 <straw-dog question="q-2zouxq">
 4. **See the tickets beside it**: `product.py --tickets` — what each live ticket realizes, and the
