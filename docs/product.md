@@ -9,8 +9,9 @@ of its own and holds a moving target — research, learning, a diary, developmen
 work the memory of the exploration space, the person's place in it, and instructions that reach
 the occasion they are for and can be carried out there. And it lets your own method be built on
 it: a memory of its own, its instructions reaching their occasions, and its amendment by the same
-means as the harness amends itself. It is modular: a core of memory and self-improvement, and the
-method for the work at hand installed on it. Software development is the first such method, and
+means as the harness amends itself. It is a metasystem: it develops two things by the same means —
+a project's work and the method it is worked by *(the user, 2026-12-09)*. It is modular: a core
+of memory and self-improvement, and the method for the work at hand installed on it. Software development is the first such method, and
 the one the product is tested by *(the user, 2026-10-25)*: this tree develops the harness with the
 harness, and every project that takes it is a trial. What such a project sends up is the product's
 own feedback, weighed as this tree's work whether or not this tree uses what it touches

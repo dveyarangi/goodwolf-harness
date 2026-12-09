@@ -56,9 +56,13 @@ out removed (6f9cf4b3, 8f3a2b14, 2ba25b09; evidence: *An outside review counts w
 harness apart — 2026-12-04*). A second outside review, brought by the person 2026-12-09, reached
 the page's first paragraph — a method of your own built on the harness — only by reading the
 mechanisms, and found the page states that reach without showing it (evidence: *A second outside
-review finds a system for building methods — 2026-12-09*).
+review finds a system for building methods — 2026-12-09*). Decided *(the user, 2026-12-09)*: the
+page shows it as a fifth strength, *A metasystem*, the word kept — «ведь это метасистема. она
+разрабатывает уже две вещи - себя и код других проектов» — and the product document carries the
+word first; the strength claims only what the reader who wrote none of it found to hold, no second
+method.
 
-Asks the person, three decisions, each answerable alone:
+Asks the person, two decisions, each answerable alone:
 
 1. **The migration the page offers.** The page says the harness goes beside the reader's method
    *or in its place*, decided on the report; the harness skill stops at a yes to migrate, that step
@@ -74,14 +78,6 @@ Asks the person, three decisions, each answerable alone:
    as its answer is built — where models are weak waits on A15; (b) the page names them all now.
    Recommended: (a) — *where you choose to be* already carries learning, and naming the rest before
    they work is a claim the tree does not bear.
-3. **The method as a thing built and tried.** The second review counts as a strength what the page
-   leaves out: each mechanism declares its files, the moments its instructions are read and what
-   it depends on, the declaration checked against the files; the practice installed into the
-   steps; a rule change tried before it lands. Options: (a) a fifth strength under *What sets it
-   apart*, about 130 words with its check for the reader's project, claiming only what a reader
-   who wrote none of it found to hold — the experiments at their scale, no second method; (b) the
-   page unchanged until a second method stands on the harness. Recommended: (a) — it is true of the
-   development method today, and two outside reviews count it.
 
 Open: whether the page's checks are the right ones —
 [q-yagd3j](q-yagd3j-which-checks-does-the-front-page-put-to-the-reader-about-their-own-project-and-are-they-the-ones-that.md);
@@ -90,7 +86,7 @@ the numbers it may tell —
 [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md); whether it
 shows the diagram; and the installing agent's words, not yet graded by a first install.
 
-Next: the three decisions above; then a fresh session in xuanxue-cabinet grades the page as it
+Next: the two decisions above; then a fresh session in xuanxue-cabinet grades the page as it
 stands against these words, a run that is the person's to start.
 
 Evidence: [q-osjub2](evidence/q-osjub2.md)

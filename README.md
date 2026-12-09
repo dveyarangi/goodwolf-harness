@@ -92,6 +92,20 @@ own that, by how far they reach, should have come to you, and where is the line 
 have told it? Of the last ten things it asked you, how many needed you? And open whatever holds the
 questions waiting on you: how many, and how old is the oldest?*
 
+**A metasystem: it builds your project and the way your project is built.** GoodWolf works on two
+things by the same means — your project, and the method your project is worked by. The method is
+made of mechanisms — the open questions, the sessions, the tickets, the checks, the product's
+account, the path ahead — and each declares its files, the moments its instructions are read and
+what it depends on; a check holds every declaration to the files, the declaration's own shape
+included. The core every project takes is a memory of where the work stands and the means by
+which the method amends itself; on it sits a method, with what your kind of work asks installed
+into each step. Software development is the first such method, and this repository develops
+GoodWolf with GoodWolf. A rule an agent ignored is recorded, and its amendment can be tried before
+it lands: the same task with no rule, the current rule and the amended one, graded blind by a
+judge that first had to tell a known right answer from a known wrong one.
+*In your project: where are your agent's instructions written, and what checked them last? When
+you last changed one, how did you know the agent then worked better?*
+
 ## What it builds on
 
 - **Done means checked.** Each change becomes a ticket with checkable criteria and a written plan,
