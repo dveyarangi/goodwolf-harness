@@ -118,7 +118,7 @@ the dial sets it, recording the cause in the evidence.
 | running the verification set the scope touched | `.agents/skills/maintain/SKILL.md` | |
 | installing this mechanism into a tree, with the rest of core | `.agents/scripts/gw/harness.py` | |
 | removing this mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
-| picking up a dream | — | unowned by design — no instruction asks a pass to pick a dream up; the entry file has named no `/dream` since 2026-09-27, when it left the loop's helpers as optional |
+| picking up a dream | — | unowned by design — no instruction asks a pass to pick a dream up; the entry file has named no dream since 2026-09-27, when it left the loop's helpers as optional |
 
 ## Install adds, uninstall removes
 
