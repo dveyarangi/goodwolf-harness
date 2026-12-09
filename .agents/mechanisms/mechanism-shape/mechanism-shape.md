@@ -212,8 +212,8 @@ because nobody started it is indistinguishable from one that passed.
 
 **Nothing refuses to retract the shape's own block from its own skill.** R1 *records are checked
 by their maintainer script* and R4 *an index is derived* are installed
-into this mechanism's instruction file by the same tool that retracts them, and an always-on
-mechanism cannot be retired. The shape's block absent from `/mechanism` under `--check` is the
+into this mechanism's instruction file by the same tool that retracts them, and `--retract`
+cannot remove the always-on mechanism. The shape's block absent from `/mechanism` under `--check` is the
 signal that the always-on mechanism has lost what it installed into itself, and the check is
 what says it happened.
 

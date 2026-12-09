@@ -142,7 +142,8 @@ still live, aligning again when the shape itself moves. Amend a rule in its rule
 install it with overwrite; the block in a target is never the place.
 
 Retiring runs `--retract` first, then removes the mechanism's parts and its directory, its
-own trigger among them. An always-on mechanism cannot be retired.
+own trigger among them. `--retract` cannot remove the always-on mechanism: it is the tool that
+retracts the others and owns the shared parts no uninstall may remove.
 
 ## Siblings
 
