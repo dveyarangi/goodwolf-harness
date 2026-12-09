@@ -27,7 +27,14 @@ check can tell a hedge from a choice, so a rewording is the strongest form that 
 
 Proposed by this session beside it: the same words as a rule of their own in the entry file rather
 than in Q6, which reaches `/align` alone — two of the three cases were recorded outside an align, a
-lean and a working session's landing — the 2026-11-24 amendment folded in.
+lean and a working session's landing — the 2026-11-24 amendment folded in. Recommended, the
+store's session's: its cost is four lines every session reads; Q6's place costs nothing at tier 1
+and reaches one occasion of three. The draft, as `Q8` under the entry file's general rules:
+
+> **Q8** Record as the person's decision only a choice they said as one, and name them for their own
+> words alone: a yes lands no wider than what it answered; a question back or a hedge lands as
+> nothing; what they agreed to of the agent's proposal is the agent's, agreed. What the agent takes
+> on its own it records as its own taking.
 
 Next: the person's choice between the two; then the rule installed, tried on a fresh reader, and the
 register's entry closed.

@@ -50,7 +50,14 @@ align, passing decision 13's check, A4 not met by it (evidence: *The first trial
 **Proposed, not decided:** S11 amended so a session that holds a role titles itself in its host by
 its name, in the tree's form for a title, and one whose role is set after it took it is retitled
 by the session that set it — fimonitor's case, its row's half left out as against S11 (evidence:
-*A role's session kept its old title after its zone landed — 2026-12-09*).
+*A role's session kept its old title after its zone landed — 2026-12-09*). Recommended, the store's
+session's draft, added to S11's end; the other way, fimonitor's whole, has the row bear the role's
+word, against S11 and with the whole in doubt above:
+
+> It titles itself in its host by that name, in the form the tree's local rules give a title where
+> they give one, where the host lets a session title itself. A role whose name or area is set after
+> a session took it has that session retitled at once by the one that set it, where the host lets
+> one session retitle another, or told, where it lets one message another.
 
 **Open:** whether a chat that clears itself is decision 13's *next session*, the agent reading yes, and
 a second trial, at `/implement`'s middle, before A4 is met; what a session reads on taking a role
