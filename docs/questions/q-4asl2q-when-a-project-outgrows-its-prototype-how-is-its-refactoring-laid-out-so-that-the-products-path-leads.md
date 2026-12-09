@@ -60,6 +60,17 @@ Worked through by Путь, not decided (evidence: *The layout worked through, 2
   restructuring settled its own shape inside the tickets, by many sessions at once — the place for
   devices three times, the vocabulary renamed mid-flight — where game-delta's finished one stated its
   principle first, one file one owner (97edc01).
+- **The scale, read at a restructuring's start** — the person's guess, 2026-12-09: `/impact` or a
+  new audit, perhaps `/review-architecture` under a shorter name, run first to see how large the work
+  is. Worked through: `/impact` traces one change's consequences and finds the restructuring larger
+  than the feature (decision 3), but reads no whole; the whole is read against the practice's
+  principles, once they have one home (decision 5) — every place the code departs from them, each
+  marked as a seam, their count and spread the scale. That is `/review-architecture`'s ground
+  widened: today it finds deepening opportunities alone, and its kept use is the harness's arrival
+  in a project that already exists, the same reading
+  ([q-a2mmjn what-does-review-architecture-own](q-a2mmjn-what-does-review-architecture-own.md)).
+  Not decided: the reading, its name, and whether it runs at every restructuring's start or only
+  where `/impact` finds the need larger than the feature.
 
 Next: the practice's principles brought to one home that every reader reaches, first (decision 5),
 [q-6vy3ya where-does-the-practice-hold-its-meta-principles-of-clean-architecture](q-6vy3ya-where-does-the-practice-hold-its-meta-principles-of-clean-architecture-deep-modules-boundaries.md), Практика's;
