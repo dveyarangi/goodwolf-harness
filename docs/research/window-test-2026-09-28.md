@@ -8,6 +8,13 @@ store is readable at all as the store grows; and which rendering a model reads h
 The generator, scorer, taxonomy, trials and every answer are kept beside this record in
 [`window-test/`](./window-test/) so the test reruns when the format changes.
 
+**Overturned in part, 2026-11-24.** Its first finding's constant cost did not hold in a real store:
+the synthetic stores were many small roots, while this tree came to hold 218 open questions under
+one, and the window drawn whole reached about 58 KB; its form was replaced by
+[q-dhrg3r](../questions/q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s
+decision 1. Placing a near message held when run again:
+[window-test-2026-11-24](window-test-2026-11-24.md) stands now.
+
 ## Design
 
 **Stores.** A taxonomy of 795 design questions of one realistic product — a multiplayer web

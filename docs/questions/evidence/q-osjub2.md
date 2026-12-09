@@ -387,7 +387,8 @@ the line it rests on in its report:
   and swapping a practice is not built; `amendment.py` has all four parts at small scale — one case,
   three runs in each of three conditions, one host — its "no stray change" holding the two rule
   versions apart, not the agent's output; the judge bench's 18 of 33 hidden problems and 5 false
-  flags stand on labels one model triaged and the person had not checked; the game-delta audit ran
+  flags stand on labels two blind passes agreed on for 62 of 66 drafts, the person settling the four
+  apart (evidence of q-ctb74s), the subagent's reading of one model's triage corrected the same day; the game-delta audit ran
   on another project, on core before random question ids.
 - Hold in part: debugging is a switch for what a reply shows, not observability; the mechanism
   shape requires no "conditions for completing work", and its record declaration is checked by no

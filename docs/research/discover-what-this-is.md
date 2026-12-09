@@ -7,6 +7,12 @@ only this tree's account and two reviews by models that had read it
 answer format. Filed as it came back, its claims, confidences and sources whole and only its
 layout condensed; what the align took from it is the align's.
 
+**Overturned in part, 2026-10-08.** Its *rare* list — a per-session loop and a separate stage for
+drift, with no comparator among the peers — no longer held: superpowers orients at session start,
+and every peer compared checks drift at least in part.
+[peer-capabilities-2026-10-08](peer-capabilities-2026-10-08.md) stands now. Its families of what
+the harness is an instance of stand.
+
 Two things the pass reported about its own isolation, before the material:
 
 - **The host loaded this tree's entry file and the user's memory index into it** before it read
