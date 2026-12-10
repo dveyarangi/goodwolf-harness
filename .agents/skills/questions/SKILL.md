@@ -84,15 +84,11 @@ with its kind and pointer:
 | `merged` · `superseded` | the id it points to |
 | `pruned` · `moot` | a one-line reason; a longer one goes to its evidence, under its date |
 
-A question asking the person is closed on the person's word alone, whatever its kind, its mark
-taken off with `unask` first; a merge or a supersession carries it to its open target instead.
+A question asking the person is closed on the person's word alone, whatever its kind.
 
 The answer is never the deliberation itself. `suspect` every open child and dependent whose
 assumption the answer changes. Closing the question the session stands on, call `at` before the
 `close` — on the question a merge or a supersession points to, else on the parent.
-A decision with no home in the question's `## Decisions` list is landed first, or moved to the
-nearest open question above that holds everyone who needs it — on a merge or a supersession, to
-the question it points to.
 
 ## Branching
 
@@ -107,8 +103,7 @@ until its children close or are deferred with a default.
 
 **When** a held question is not worth holding: its answer is entailed by what is settled and
 nobody can say what one might have thought instead; or answering it costs more than it is worth;
-or the person drops it. **Do** close it `pruned` with its reason, after moving out the open
-children that stand alone and closing the rest.
+or the person drops it. **Do** close it `pruned` with its reason.
 
 ## Records
 
