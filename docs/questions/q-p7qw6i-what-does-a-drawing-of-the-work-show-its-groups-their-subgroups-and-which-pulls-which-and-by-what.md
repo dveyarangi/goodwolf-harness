@@ -33,12 +33,27 @@ goal stands below; four colours say who it waits on (evidence: *The second drawi
 goals — 2026-12-10*). It shows what the first could not, which work leads where and what holds the
 most; its links to goals are the drawer's reading, since the records write none.
 
-Open: which form stays, the second put to the person; how the same instructions update the roadmap
-and serve the server's map; a script of the store that prints the cards, the store session's to
-build and not yet asked for.
+Agreed: the second form takes the first's place, and the server is to show it (decision 3). No server
+runs yet: it is
+[01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md),
+Planned, behind
+[01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)
+and the work ordered before that.
 
-Next: the person says whether the second form takes the first's place; on their yes BOARD.md is
-rewritten to it, its text shown first.
+Put to the person, two:
+
+- **When it is shown.** (a) A script draws the page from the records now, opened in a browser, and the
+  server serves the same page once it runs. (b) The page waits for the server. Recommended: (a), the
+  drawing being needed either way.
+- **Where its judgement is kept.** State and written dependencies a machine reads; a box's short name,
+  what it gathers, the goal it leads to and a dashed arrow it cannot, and decision 2 keeps no list.
+  (a) The path keeps a record of those alone, colour and written arrows read live. (b) Everything
+  derived: ticket titles for names, and nearly nothing leading to a goal, since the records write no
+  such link. Recommended: (a), which narrows decision 2 to the state of a card.
+
+Open: how the same instructions update the roadmap.
+
+Next: the person's word on the two and on BOARD.md's new text; then the page goes to Хранилище.
 
 ## Decisions
 
@@ -47,5 +62,8 @@ rewritten to it, its text shown first.
    → [BOARD.md](../../.agents/skills/pathfinder/BOARD.md)
 2. **The cards are derived and no list of them is kept** — the user, 2026-11-25: "Карточки выводить,
    списка не хранить - принято". → [BOARD.md](../../.agents/skills/pathfinder/BOARD.md)
+3. **The second form is the board, and the server is to show it** — the person, 2026-12-10: «доску
+   принимаю, надо сделать чтобы сервер ее умел показывать». Not: the first form, whose rows were the
+   product headings its questions reach.
 
 Evidence: [q-p7qw6i](evidence/q-p7qw6i.md)
