@@ -24,7 +24,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | practice | output | 80f47d8220d39b9789c825f707d46a2957756434a9f79a33dcf3ccf85ac90109 | 2026-12-10 | nothing to change |
 | product | parts | 4095cad88beb44efc0d6265d8820ba7bf6810f8399ac0e8c2a906b7d1db8ec9f | 2026-12-09 | amended |
 | product | output | d392dbd5bdfb8782f92b312bd1d496d0dce1bb33622f4a5c5c1ae8809a3a0945 | 2026-12-10 | nothing to change |
-| questions | parts | 6dd8c7112564e34531110164e11a4fdecc2a746edd4da008d75b37c7795d095d | 2026-12-10 | nothing to change |
+| questions | parts | 55ffb6d800df6ef932ecf1da1370e3593fa795b3b5d1baa1933ec7b41e3896c9 | 2026-12-10 | repaired |
 | questions | output | c84fda6ae412709f4e1349d91adfae06a916520c598e869b4fb06db701b974e7 | 2026-12-10 | nothing to change |
 | session | parts | 7311c200a7d5058884c75d42600065022bbdce1fb6c2ba384a4eb0f1592efad1 | 2026-12-10 | nothing to change |
 | session | output | d26843892a36ff1060b3a5a67f6574295060c091e5e79b1648e7dc91b8934b80 | 2026-12-10 | nothing to change |
@@ -178,7 +178,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | questions | parts | .agents/scripts/gw/test/test_migrate_ids.py | 819b9f865b8f62421a90e809f3a2ff0611b3368283aa039d40ba01b0836e7f7e |
 | questions | parts | .agents/scripts/gw/test/test_questions.py | e016a6cc97087480c0566313ab97b0aec44c60c8ceea90cb81c9e8154e7db78a |
 | questions | parts | .agents/skills/questions/QUESTION-FORMAT.md | 0adbce3b4969e61abb5c8010ec46a9c1d43c7a8a1765448eea1612646804367d |
-| questions | parts | .agents/skills/questions/SKILL.md | 30645d6bb77f479b2457eb293f80b3f0ec1b4880d3a1bdb6828d573133a9e914 |
+| questions | parts | .agents/skills/questions/SKILL.md | 54de7531c0e816fc6ce3100c9986a44b15745b2cf7b55f7cef1643ea8fec8a80 |
 | questions | parts | .agents/skills/questions/STORE-ARRIVAL.md | d5a88149eaffede34f1b7867f8b7e5c64b061466a6ee7f6938445e40bcd22e05 |
 | questions | parts | .agents/skills/questions/hooks/.claude/settings.json | 0e5dfec272d2be8e3c14aff51caed99417c68d9bc289484557160c02f40144dd |
 | questions | parts | .agents/skills/questions/hooks/.codex/hooks.json | dee1313d892392fe04424e44608c4f5c7d44f608dbf80cc7822afa43b6f37ca4 |
