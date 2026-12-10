@@ -90,15 +90,15 @@ the dial sets it, recording the cause in the evidence.
 
 | rule | decided by |
 |---|---|
-| A1, A4 | the user, 2026-09-07; A1's three outcomes of a due pair, the user, 2026-10-11; A2, drift only, said by the description and F3 since the person's word of 2026-12-04 |
+| A1, A4 | the user, 2026-09-07; A1's three outcomes of a due pair, the user, 2026-10-11; A2, drift only, said by the description and F3 since the person's word of 2026-12-04, by the description alone since F3's *Do not verify landed work* was cut by the person's word of 2026-12-09, under q-d3irci does-the-maintain-skill-say-only-what-its-occasions-need |
 | B4, F4, the marks' format | the user, 2026-09-27; B4's two levels and the format's `parts`, `output` and `repaired`, the user, 2026-10-11 |
 | B1, D4 | the user, 2026-09-06 |
 | C1 | the user, 2026-09-06 — eligibility is the maintainer's, never the script's |
-| A3, B2, D3 | drafted into the process document 2026-09-05, never separately decided |
+| A3, B2, D3 | drafted into the process document 2026-09-05, never separately decided; B2's *so a finding already held is cited, not rewritten* cut to *one already held is cited*, the person's word of 2026-12-09 |
 | B3 | a maintenance pass, 2026-09-07, from `TICKET-FORMAT` stating the duty unconditionally |
 | C2 | the user, 2026-10-04 — whether a straw dog is due is the store's to say; out of the body since the person's word of 2026-12-04, the entry file's *Straw dogs* saying it |
 | C3 | the install RFC of 2026-09-06 |
-| G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29; G2's finding told to the session whose work holds it, counted as swept, the user, 2026-11-17, its *running or not* dropped by a maintenance pass, 2026-11-18; G3's finding left neither repaired, told nor asked, and the pass's own row ended last, the person, 2026-11-21; G2's and G3's calls written out and G4 reworded, the person's word of 2026-12-04; G3's findings file, the sweep marked only with it and a level only against committed text, the person's word of 2026-12-09 |
+| G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29; G2's finding told to the session whose work holds it, counted as swept, the user, 2026-11-17, its *running or not* dropped by a maintenance pass, 2026-11-18; G3's finding left neither repaired, told nor asked, and the pass's own row ended last, the person, 2026-11-21; G2's and G3's calls written out and G4 reworded, the person's word of 2026-12-04; G3's findings file, the sweep marked only with it and a level only against committed text, the person's word of 2026-12-09; G2's opening *Repair what stands below the dial, in your own work or nobody's:* cut, the person's word of 2026-12-09 |
 | H1–H3 | `/denoise` as selected, 2026-09-05; E1–E3 until 2026-12-04, renumbered beside the edge mechanism's installed E1 *the records are checked by their maintainer* and E2 *a record is held to what it names* |
 | H4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
 | the mechanism shape's block, R1–R4 | the user, 2026-09-07, in the shape's rules file; installed here |
