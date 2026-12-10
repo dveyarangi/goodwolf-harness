@@ -141,3 +141,28 @@ which-numbers-say-what-the-harness-gives, q-pkpo3l what-does-the-harness-cost-an
 nearest candidate for what follows the first milestone, and shares its need of a counted measure;
 the rest stand under questions of their own and order nothing by themselves.
 
+## The open questions hung on milestones, 2026-12-11
+
+The person, 2026-12-11, of the two marks: «да. но надо проанализировать все вопросы и попробовать
+поразвешивать вехи )». Read: the words and places of all 269 open questions, and *Where it stands* of
+twenty-four that head a part; the other bodies were not read. Each question was hung on one milestone,
+its own or the nearest question's above it; one that serves two is counted at the first.
+
+| milestone | open | with a ticket | asking the person |
+|---|---|---|---|
+| fewer tokens (stands) | 20 | 8 | 5 |
+| rules no worse for an amendment | 23 | 9 | 6 |
+| any project: enter, update, leave | 50 | 17 | 6 |
+| clear to a newcomer | 10 | 1 | 3 |
+| sessions not in each other's way | 40 | 10 | 4 |
+| the whole work on one page | 10 | 1 | 4 |
+| no harm: secrets and refusals | 17 | 9 | 5 |
+| a night with no person | 14 | 2 | 4 |
+| a changed answer reaches all it bears | 26 | 5 | 2 |
+| a method that is not development | 17 | 7 | 2 |
+| none | 42 | 8 | 6 |
+
+Drawn with all ten, thirty-six boxes led to a goal, and what leads to *a night*, *a changed answer* and
+*not development* was nearly all boxes with no ticket and no wait, so those three were set apart as
+directions to unfold; their tickets lead elsewhere first. With the seven it is
+twenty-five, the three directions, and eleven boxes that lead to no goal.

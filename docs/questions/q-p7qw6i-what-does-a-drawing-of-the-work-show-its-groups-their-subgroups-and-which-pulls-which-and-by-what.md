@@ -4,7 +4,6 @@
 - **part of** q-pcnqd5
 - **state** open
 - **rung** development: the whole product
-- **asks** the person, 2026-12-10
 - **opened** 2026-11-24T22:29:17Z
 - **struck** 1, last 2026-12-10T16:21Z
 
@@ -44,23 +43,26 @@ and the work ordered before that; the script's page is what it will show.
 Tried, 2026-12-10: a script outside the tree drew the board from the records, two marks fed to it from
 a file of its own, and gave nearly the board accepted (evidence: *The board drawn by a script —
 2026-12-10*). The records already give a box's content, its colour, the arrows between tickets and what
-each holds. What they lack, proposed and put to the person:
+each holds. Colour needs no mark: of 47 questions asking the person, 14 hold something up — a ticket is
+theirs, or other work or a goal depends on them — and those alone are drawn as a wait.
 
-- **A name on a question** — a new part of the entry, two or three words for the person. A named
-  question is a box, and every open question under it counts into that box down to the next named
-  one; a question with no name needs none. About thirty names make the board.
-- **A milestone is a question of the store**, its answer the measure that shows it reached, and the
-  roadmap's row links it. What leads to it is what it depends on, the part an entry already has, so
-  every arrow on the board is one kind of mark. Not: the product answers a milestone serves, which
-  lead to none of the work the first milestone stands on.
+Agreed: the two marks the records lack are added (decision 5) — a name on a question, which makes it a
+box every open question under it counts into, down to the next named one; and each milestone a
+question of the store, which what leads to it is named under as what it depends on, so every arrow on
+the board is one kind of mark. The store's calls already bear the second: an open dependent is marked suspect
+by a session's judgement alone, and `--check` reports a milestone closed while a question it
+depends on is open.
 
-Colour needs no mark: of 47 questions asking the person, 14 hold something up — a ticket is theirs,
-or other work or a goal depends on them — and those alone are drawn as a wait.
+A box whose open questions have neither a ticket nor a wait is drawn white, *to be unfolded*, never as
+free to take: on a trial over all 269 open questions such boxes had read as work (evidence of
+[q-ojs4jd what-is-the-harnesss-product-roadmap](evidence/q-ojs4jd.md): *The open questions hung on milestones, 2026-12-11*).
 
-Open: how the same instructions update the roadmap.
+Open: how the same instructions update the roadmap; the language of the names where a tree has none
+said.
 
-Next: the person's word on the two marks. Then the name is Хранилище's to add to the entry, and the
-script, with its tests, and BOARD.md's new text are the path's.
+Next: the name is Хранилище's to add to the entry; the script with its tests, BOARD.md's new text and
+the roadmap's link to a milestone's question are the path's, once the person has said which
+milestones stand.
 
 ## Decisions
 
@@ -77,5 +79,8 @@ script, with its tests, and BOARD.md's new text are the path's.
    генерит такую борду. однако, если механических меток не хватает, надо подумать какие добавить,
    чтобы ее таки можно было ВЫВОДИТЬ а не писать ручками». Not: the path keeping a record of names
    and goals; waiting for the server.
+5. **Two marks are added: a name on a question, and each milestone a question of the store** — the
+   agent's proposal, the person, 2026-12-11: «да». Not: the product answers a milestone serves, which
+   lead to none of the work the first milestone stands on.
 
 Evidence: [q-p7qw6i](evidence/q-p7qw6i.md)

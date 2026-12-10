@@ -30,15 +30,23 @@ work ([q-p2tgdv how-does-the-method-lighten-for-small-work](q-p2tgdv-how-does-th
 after; and seven directions grouping the open work, the agent's grouping (evidence: *The open work
 by direction, 2026-11-24*).
 
-Proposed, 2026-12-10, the agent's, not decided — after the first milestone: (2) no rule's amendment
-lands before it runs on recorded failures, 212 of them kept and none yet run; (3) the harness enters
-a project with a method of its own and leaves it, seen once each way; (4) a newcomer says from the
-front page alone what the harness is for. No milestone hangs on the person's discipline. A fourth, at
-most ten questions waiting on the person, is refused (decision 5).
+Agreed: each milestone is a question of the store, and what leads to it is what it depends on
+([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md),
+decision 5, Two marks are added).
 
-Open: what follows the first milestone, asked of the person. Their wish to see the work better
-is carried by
-[q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
+Proposed, 2026-12-11, the agent's, not decided: all 269 open questions hung on milestones at the
+person's word (evidence: *The open questions hung on milestones, 2026-12-11*). Six after the first
+have work to take: (2) no rule's amendment lands before it runs on recorded failures, 23 questions;
+(3) the harness enters a project with a method of its own, is updated there and leaves it, seen once
+each, 50; (4) a newcomer says from the front page alone what the harness is for, 10; (5) a week of
+several sessions in one tree in which no line of one is lost or carried off by another, 40; (6) one page shows
+the whole work, drawn from the records with no agent, 10; (7) in each of the three hosts an agent
+asked for a listed secret is refused, 17. Three are directions to unfold first, nearly all questions:
+a night's unit taken to its verification with no person, 14; a changed answer reaching all that
+stood on it, 26; a method that is not development, 17. 42 lead to none, half of them what a skill
+owns. No milestone hangs on the person's discipline, and none counts questions (decision 5).
+
+Open: which of the six stand and in what order, asked of the person.
 
 Measured between, 2026-12-09: the window, now drawn again only when what it shows moved, fell from
 about 4,000 to about 2,480 characters a message; the entry file grew from 27,184 to 28,797; the skill
@@ -51,7 +59,7 @@ or a script could carry, which [q-s6ngtr what-keeps-the-rules-from-only-growing]
 whole, linked to no product answer, so no reading of the path puts it under the milestone; the reply's
 form, part of it, is
 [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md). The milestone is measured again when that
-work lands. Waits on the person: the order of the three proposed.
+work lands. Waits on the person: which of the six stand, and their order.
 
 ## Decisions
 
