@@ -118,3 +118,35 @@ holds the most. It stumbled on names — *run the edit*, *enter and leave*, *the
 *plan ready* — on a count of held work with fewer arrows than it counts, and on whether the top row
 comes first; the names and the legend were mended. It could not know the house's words, which the
 person does.
+
+## The board drawn by a script — 2026-12-10
+
+The person, 2026-12-10: «нам нужно не только описание, но и скрипт который генерит такую борду. однако,
+если механических меток не хватает, надо подумать какие добавить, чтобы ее таки можно было ВЫВОДИТЬ а
+не писать ручками». A trial script, kept outside the tree, read the store, the tickets and the sessions'
+rows through their own readers, and took from a file of its own the marks the records lack: 32 names,
+the four goals with the nine questions leading to them, and three dependencies between questions.
+
+How it draws. A box is a named question; an open question falls to the nearest named one above it. A box
+stands in a goal's row where the goal depends on it, or where work already in the row does, followed by
+the question needed and not by its whole box. An arrow another path already shows is left out. Colour:
+the person's word, where a question asking them has a ticket, or other work or a goal depends on it; in
+work, where a session holds a unit in it or a ticket reads In progress; free, where a Ready ticket waits
+on nothing; else waiting, on the box it names.
+
+What it found:
+
+- Of 47 questions asking the person, 14 hold something up by that test; drawn all alike, they had made
+  nearly every box below the rows the person's.
+- The goal cannot be read from a milestone's *serves*: the first milestone's pain and cause meet at
+  A31, A39, A44 and A45, and the questions it stands on (q-s6ngtr what-keeps-the-rules-from-only-growing,
+  q-f6r3xb how-is-the-entry-file-laid-out, q-sq3owg does-each-skill-say-only-what-its-occasions-need)
+  reach A36 and A26.
+- Dependencies are written in the tickets; between questions five stand in the whole store.
+- 15 of 43 Planned tickets name nothing unfinished that they wait on, so their boxes cannot say what
+  they wait for. Some say it in the status's qualifier: an align of their own first.
+
+A fresh reader, from the picture alone, said what it shows, what may be taken and what the colours mean.
+It stumbled on a box called free with two arrows into it, on counts of held work past the arrows drawn,
+on an arrow and a line naming different predecessors, on a wait for a box not drawn, and on names alike;
+all were mended in the script, and the mended picture was read by its maker alone.

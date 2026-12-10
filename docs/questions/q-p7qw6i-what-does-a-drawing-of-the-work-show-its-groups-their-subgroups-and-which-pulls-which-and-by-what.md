@@ -33,27 +33,34 @@ goal stands below; four colours say who it waits on (evidence: *The second drawi
 goals — 2026-12-10*). It shows what the first could not, which work leads where and what holds the
 most; its links to goals are the drawer's reading, since the records write none.
 
-Agreed: the second form takes the first's place, and the server is to show it (decision 3). No server
-runs yet: it is
+Agreed: the second form takes the first's place, and the server is to show it (decision 3); a script
+draws it, and where the records lack a mark for it the mark is added, so that nothing on the board is
+written by hand (decision 4). No server runs yet: it is
 [01-0010.0250.0030 a-session-in-a-worktree-opens-a-question-through-the-coordinator](../tickets/01-0010.0250.0030-a-session-in-a-worktree-opens-a-question-through-the-coordinator.md),
 Planned, behind
 [01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)
-and the work ordered before that.
+and the work ordered before that; the script's page is what it will show.
 
-Put to the person, two:
+Tried, 2026-12-10: a script outside the tree drew the board from the records, two marks fed to it from
+a file of its own, and gave nearly the board accepted (evidence: *The board drawn by a script —
+2026-12-10*). The records already give a box's content, its colour, the arrows between tickets and what
+each holds. What they lack, proposed and put to the person:
 
-- **When it is shown.** (a) A script draws the page from the records now, opened in a browser, and the
-  server serves the same page once it runs. (b) The page waits for the server. Recommended: (a), the
-  drawing being needed either way.
-- **Where its judgement is kept.** State and written dependencies a machine reads; a box's short name,
-  what it gathers, the goal it leads to and a dashed arrow it cannot, and decision 2 keeps no list.
-  (a) The path keeps a record of those alone, colour and written arrows read live. (b) Everything
-  derived: ticket titles for names, and nearly nothing leading to a goal, since the records write no
-  such link. Recommended: (a), which narrows decision 2 to the state of a card.
+- **A name on a question** — a new part of the entry, two or three words for the person. A named
+  question is a box, and every open question under it counts into that box down to the next named
+  one; a question with no name needs none. About thirty names make the board.
+- **A milestone is a question of the store**, its answer the measure that shows it reached, and the
+  roadmap's row links it. What leads to it is what it depends on, the part an entry already has, so
+  every arrow on the board is one kind of mark. Not: the product answers a milestone serves, which
+  lead to none of the work the first milestone stands on.
+
+Colour needs no mark: of 47 questions asking the person, 14 hold something up — a ticket is theirs,
+or other work or a goal depends on them — and those alone are drawn as a wait.
 
 Open: how the same instructions update the roadmap.
 
-Next: the person's word on the two and on BOARD.md's new text; then the page goes to Хранилище.
+Next: the person's word on the two marks. Then the name is Хранилище's to add to the entry, and the
+script, with its tests, and BOARD.md's new text are the path's.
 
 ## Decisions
 
@@ -65,5 +72,10 @@ Next: the person's word on the two and on BOARD.md's new text; then the page goe
 3. **The second form is the board, and the server is to show it** — the person, 2026-12-10: «доску
    принимаю, надо сделать чтобы сервер ее умел показывать». Not: the first form, whose rows were the
    product headings its questions reach.
+4. **A script draws the board, and marks the records lack are added so that it is derived and not
+   written by hand** — the person, 2026-12-10: «нам нужно не только описание, но и скрипт который
+   генерит такую борду. однако, если механических меток не хватает, надо подумать какие добавить,
+   чтобы ее таки можно было ВЫВОДИТЬ а не писать ручками». Not: the path keeping a record of names
+   and goals; waiting for the server.
 
 Evidence: [q-p7qw6i](evidence/q-p7qw6i.md)
