@@ -19,6 +19,32 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## An instruction named an open question outside a straw dog — 2026-12-08
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-08T18:16Z — fimonitor, its own diary skill linked an open question; registered in fimonitor's own register under *A skill pointed at an open question outside a straw dog*, sent up on the person's word «напиши об этом ядру», 2026-12-10.
+- Claude desktop app · claude-opus-5-5 · 2026-12-10T17:20Z — fimonitor, the link removed on a check's refusal and the question left named by id.
+
+**Rules in play:** the entry file's *Straw dogs* — a wrapped body names no question or ticket; *A
+document informs* — a question records, and instructions live elsewhere. Neither says it of an
+instruction's own text. The local rule L10, what core names under docs/, says it of what ships, and
+is written in this tree alone.
+
+**What happened.** The skill named a question as the home of what its instruction needed. The
+leak check refused the path; the session removed the path and kept the id and slug, and the check
+passed. The person caught it: «скил не может ссылаться на вопросы, иначе как через соломенную
+собаку».
+
+**Why it did not fire.** No rule a recipient reads says it, and the check reads paths, not ids.
+
+**Proposed amendment**, mechanical, with the sentence it holds: `mechanisms.py --check` refuses a
+question's or a ticket's id in an instruction outside a straw dog's binding; the text of both stands
+on [q-sonc4m](questions/q-sonc4m-does-the-leak-check-catch-a-ticket-named-by-a-bare-id-in-core.md)
+does-the-leak-check-catch-a-ticket-named-by-a-bare-id-in-core, put to the person 2026-12-10.
+
+**Disposition:** open.
+
 ## Skill cuts landed on a judge of the diff, without the trial on a fresh agent the agreed way asks — 2026-12-09
 
 **Source, no case yet:**
