@@ -94,3 +94,27 @@ store's 243 open questions, calling no model:
 
 So no list is kept, and the agent's proposal of one is withdrawn (decision 2). A script of the store that prints the cards would spare each maker the writing of it; it is
 the store's session's to build, and nobody is asked for it yet.
+
+## The second drawing, rows running to goals — 2026-12-10
+
+On the person's word, sent through another tree's orchestrator and Хранитель, that the path learn the
+form of that tree's board and try it here. The form alone was taken. Read: the wake's path block, the
+tickets and their *Depends on*, where each question asking the person stands, the product's coverage.
+
+What it showed of this tree, 2026-12-10: 44 questions ask the person, three of them by their own text
+waiting on nothing from them (q-dhrg3r what-does-the-window-show, q-sq3owg
+does-each-skill-say-only-what-its-occasions-need, q-ggpx2r what-does-delivery-own); of five tickets In
+progress three wait on the person too; one ready ticket,
+[01-0017.0040 the-entry-file-has-a-section-per-owner](../../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md),
+holds eight others and no session holds it.
+
+Where it left BOARD.md: a box is a piece of work, not a head of three open questions; a row ends in a
+goal, not in the product heading its questions reach; colour says who it waits on, with one for what
+anyone may take; the drawer's own reading is drawn dashed and the legend says so. Some fifty live
+tickets are on it only as what a box holds.
+
+A fresh reader, from the picture alone, said what it shows, what waits, what may be taken and what
+holds the most. It stumbled on names — *run the edit*, *enter and leave*, *the same at others'*,
+*plan ready* — on a count of held work with fewer arrows than it counts, and on whether the top row
+comes first; the names and the legend were mended. It could not know the house's words, which the
+person does.

@@ -4,8 +4,9 @@
 - **part of** q-pcnqd5
 - **state** open
 - **rung** development: the whole product
+- **asks** the person, 2026-12-10
 - **opened** 2026-11-24T22:29:17Z
-- **struck** 0, last 2026-11-24T22:29Z
+- **struck** 1, last 2026-12-10T16:21Z
 
 ## Where it stands
 
@@ -26,12 +27,18 @@ majority to a row it has little to do with (evidence: *The cards derived, not ke
 and pulls between questions, of which few are written, so a subgroup with no ticket pulls nothing
 on the board (evidence: *The first drawing, 2026-11-25*).
 
-Open: the drawing for good — whether the board stays or another form takes its place; how the same
-instructions update the roadmap and serve the server's map; a script of the store that prints the
-cards, the store session's to build and not yet asked for.
+A second form was tried on this tree, 2026-12-10, learned from another tree's board on the person's
+word: some twenty boxes, each a piece of work or a wait, run left to right to a goal; what reaches no
+goal stands below; four colours say who it waits on (evidence: *The second drawing, rows running to
+goals — 2026-12-10*). It shows what the first could not, which work leads where and what holds the
+most; its links to goals are the drawer's reading, since the records write none.
 
-Next: the board is drawn when the person asks to see the work, and whether it stays is asked then; nothing waits on
-them now.
+Open: which form stays, the second put to the person; how the same instructions update the roadmap
+and serve the server's map; a script of the store that prints the cards, the store session's to
+build and not yet asked for.
+
+Next: the person says whether the second form takes the first's place; on their yes BOARD.md is
+rewritten to it, its text shown first.
 
 ## Decisions
 

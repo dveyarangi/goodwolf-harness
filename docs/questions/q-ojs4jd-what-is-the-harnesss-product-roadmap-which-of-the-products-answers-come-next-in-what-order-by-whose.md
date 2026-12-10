@@ -5,6 +5,7 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is pain 2, cost, the user, 2026-11-25: "расход первым"; what follows it, open
+- **asks** the person, 2026-12-10
 - **opened** 2026-10-25T19:34:35Z
 - **struck** 4, last 2026-12-04T00:51Z
 
@@ -29,7 +30,15 @@ work ([q-p2tgdv how-does-the-method-lighten-for-small-work](q-p2tgdv-how-does-th
 after; and seven directions grouping the open work, the agent's grouping (evidence: *The open work
 by direction, 2026-11-24*).
 
-Open: what follows the first milestone. The person's wish to see the work better
+Proposed, 2026-12-10, the agent's, not decided — after the first milestone: (2) at most ten questions
+wait on the person, 44 now, reached by the sessions merging, closing and settling what is below the
+dial, never by the person answering more; (3) no rule's amendment lands before it runs on recorded
+failures, 212 of them kept and none yet run; (4) the harness enters a project with a method of its own
+and leaves it, seen once each way; (5) a newcomer says from the front page alone what the harness is
+for. No milestone hangs on the person's discipline, the person's correction of another tree's roadmap,
+2026-12-10.
+
+Open: what follows the first milestone, asked of the person. Their wish to see the work better
 is carried by
 [q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md).
 
@@ -44,7 +53,7 @@ or a script could carry, which [q-s6ngtr what-keeps-the-rules-from-only-growing]
 whole, linked to no product answer, so no reading of the path puts it under the milestone; the reply's
 form, part of it, is
 [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md). The milestone is measured again when that
-work lands. Nothing waits on the person here.
+work lands. Waits on the person: the order of the four proposed.
 
 ## Decisions
 
