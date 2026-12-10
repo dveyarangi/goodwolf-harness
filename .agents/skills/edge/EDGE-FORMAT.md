@@ -64,7 +64,8 @@ headed by a link to the record, one such section per edge it attaches to:
 One bullet per check of the record's `Extending`, named as it names it, `- **<check>** —
 <result>`, the result opening with one of: `observed <date>`, with the version where known and what
 was seen; `documented`, with the source; `unobserved`; `absent`, with what stands in. The rest of
-the document is the project's.
+the document is the project's, save the list of the code the extension is made of, such as a host's
+`## Integration`, which is held to the code under E2 *a record is held to what it names*.
 
 ## Rules
 

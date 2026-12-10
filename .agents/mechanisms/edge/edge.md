@@ -37,9 +37,10 @@ holding landed work to what governs it is where the occasion is read; without it
 be written only at alignment and in maintenance, and fall behind every landing *(the user,
 2026-10-10)*.
 
-**Maintenance fits `/maintain`'s model.** A record is of the code and configuration it names, so
-when a pass's scope moves a named part the record is re-read against it, and a broken promise is
-reported as drift. That duty reaches `/maintain` as an installed block, beside the check that
+**Maintenance fits `/maintain`'s model.** A record is of the code and configuration it names, and
+so is an extension's own document the record points to, in its conformance and its list of the code
+it is made of; when a pass's scope moves a part one of them names, what it says of that part is
+re-read, and a promise the code no longer keeps is reported as drift. That duty reaches `/maintain` as an installed block, beside the check that
 holds the form. Re-observing is live work and never a maintenance pass's.
 
 **An observation keeps its date, and nothing marks it stale** *(the user, 2026-10-10)*. Its date,
@@ -116,7 +117,10 @@ installer adds and an uninstaller removes.
   file a record names moves; and as the source of every
   text derived for a consumer or an extender.
 - **An extension's conformance** — *what exists* — read by whoever attaches or re-checks that extension, by
-  `/verify` under E4 *a landed change at an edge writes its record*, and by `/maintain` under E1 *the records are checked by their maintainer*; each result is an observation as of its date, never a promise.
+  `/verify` under E4 *a landed change at an edge writes its record*, and by `/maintain` under E1 *the records are checked by their maintainer*, and under E2 *a record is held to what it names* when a part it names moves; each result is an observation as of its date, never a promise.
+- **An extension's list of the code it is made of** — *what exists* — in the extension's own
+  document, brought to the code by `/maintain` under E2 *a record is held to what it names* when a
+  part it names moves.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set,
   by `/maintain` under E1 *the records are checked by their maintainer* and by the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow. Its exit status is what the set consumes; its JSON is for the person
   reading a failure. It writes nothing.

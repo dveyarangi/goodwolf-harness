@@ -19,8 +19,7 @@ The shape of a record and of an extension's conformance, the statuses and the wo
    code and configuration, never the record — to the record's `Contract`; pass each of the
    record's `Extending` checks in a live session; then write its conformance section in the
    extension's own document.
-   A check nobody watched is never `observed`: it is `documented`, with its source, or
-   `unobserved`. Pass the checks again for an extension that changed upstream or whose integration
+   Pass the checks again for an extension that changed upstream or whose integration
    moved, rewriting only the results they touch.
 3. **Monitor** — when asked, check recent changes (a diff, a branch) against the affected records.
    A change that alters a promise is a finding until a decision changes the promise: name it
