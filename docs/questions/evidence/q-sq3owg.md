@@ -298,3 +298,13 @@ subagents, one reading the skill as cut and one as before, in three situations â
 did not arrive with the shape gate failed, an install that arrived with links pending, and what
 `arrived: true` checked. Both took the same actions in the first two; in the third the cut reader
 named the gates by the report, not the skill. The cut stands.
+
+## The ticket skill's rung sentence cut and tried on a fresh agent, 2026-12-10
+
+The maintenance pass of 2026-12-10 found "A split stands on the rung of what its tickets decide"
+restating the entry file's *Autonomy*; it was cut to "At or above the dial, do not mint". Tried
+before it landed: two fresh subagents, one reading the skill as cut and one as before, in six
+situations â€” a split of code inside agreed work, one with a module boundary, one of three
+features, one mixing a feature with code, a dependency moved after approval, a copy-edit after
+it. Both took the same actions in all six, and both took a mixed split's rung from the entry
+file's "a question carries its highest rung", which the skill says in neither form. The cut stands.

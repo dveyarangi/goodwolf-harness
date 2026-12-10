@@ -77,8 +77,7 @@ Ask the user:
 - Should any slices be merged or split further?
 - Are the correct slices marked as HITL and AFK?
 
-A split stands on the rung of what its tickets decide. At or above its
-ladder's dial, do not mint until the user approves this presentation, iterating
+At or above the dial, do not mint until the user approves this presentation, iterating
 until they do. That approval is what gets minted. Ask again only if a later
 `/impact` would change membership, granularity, or dependencies. Recording the
 impact text, or copy-edits, is not a new approval.
