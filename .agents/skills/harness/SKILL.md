@@ -37,9 +37,8 @@ interpreter the hooks run under and writes the clone's `pre-push`.
 
 ## What a run does
 
-The report is JSON and says what the run did. `arrived: true` is the gate passed: the copy
-compared against the ref, the injector's check, the shape check and, where the tree lists files
-closed to agents, that Git does not ignore the list. Where it is false the failing gate names what
+The report is JSON and says what the run did. `arrived: true` is every gate in `gates`
+passed. Where it is false the failing gate names what
 differs: mend that and run `--check`, and never tell the person an install is done before it
 arrives. The shipped tests are not run; a project that wants them names them in its own
 verification set.

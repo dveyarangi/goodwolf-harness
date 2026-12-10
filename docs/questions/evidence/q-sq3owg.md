@@ -289,3 +289,12 @@ whose question the store holds and one whose it does not; where a promoted quest
 goes; a parent whose children are all done and whose own criteria are not; a child closed and its
 parent. Both took the same actions in all eight. The cut reader read "below the dial" from the
 entry file's Autonomy where the other read it from the skill. The cut stands.
+
+## The harness skill's gate list cut and tried on a fresh agent, 2026-12-10
+
+The maintenance pass of 2026-12-10 found *What a run does* naming the gates the report prints in
+`gates`; the list was cut to "every gate in `gates` passed". Tried before it landed: two fresh
+subagents, one reading the skill as cut and one as before, in three situations — an update that
+did not arrive with the shape gate failed, an install that arrived with links pending, and what
+`arrived: true` checked. Both took the same actions in the first two; in the third the cut reader
+named the gates by the report, not the skill. The cut stands.
