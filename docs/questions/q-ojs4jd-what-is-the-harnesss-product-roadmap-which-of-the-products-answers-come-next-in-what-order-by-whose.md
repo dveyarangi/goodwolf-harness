@@ -71,6 +71,8 @@ work lands. Waits on the person: which of the six stand, and their order.
    again — an order of tickets; nor an order kept in the product document — the product session's
    record, which carries no order; nor the order left unwritten, as it stood from 2026-10-25, each
    session recommending from nothing → [the roadmap](../roadmap.md). Widened by decision 2.
+   Narrowed on the board, 2026-12-11, by [q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md),
+   decision 5, Two marks are added: there a piece of work takes the place of the milestone whose question depends on it.
 2. **A row may name a pain, where no one answer relieves it** *(the user, 2026-11-25: "дорожная карта
    конечно может называть боль")* — decision 1's *answers and holes* with a third thing beside them
    → [the roadmap](../roadmap.md).
