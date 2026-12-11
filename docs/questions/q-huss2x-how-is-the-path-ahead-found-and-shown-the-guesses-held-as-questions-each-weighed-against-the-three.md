@@ -38,7 +38,8 @@ whole, counted*).
 **Open.** Whether the wake finds a milestone's work as the board does, by what the milestone's question depends on
 ([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md),
 decision 5, Two marks are added), in place of decision 9's link to the answers it serves; recommended that it
-does, one reading for both, the questions leading to no milestone staying counted under the answer each builds.
+does, one reading for both, the questions leading to no milestone staying counted under the answer each builds
+(evidence: *A recipient whose tickets name no answer — 2026-12-11*).
 The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 

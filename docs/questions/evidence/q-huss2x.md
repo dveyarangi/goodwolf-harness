@@ -790,3 +790,9 @@ the whole window, some 7,000 characters, about 2,000 tokens; 63 the one line say
 the whole window holds, the path's session used in a turn its position, what asks the person, the other sessions'
 holds and the counters; the frontier under the root, the suspects, the other roots and the recently attached, in
 no turn.
+
+## A recipient whose tickets name no answer — 2026-12-11
+
+In fimonitor, 14 of 16 tickets carry no link to a product answer and 2 are derived, so a path standing candidates under
+the roadmap's rows by the answers they serve finds next to nothing there; its orchestrator read the bodies
+instead, as Хранитель reported it. It counts for finding a milestone's work by what its question depends on.
