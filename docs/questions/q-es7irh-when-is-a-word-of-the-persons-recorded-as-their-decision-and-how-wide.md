@@ -14,27 +14,46 @@ Sessions record as the person's decision what the person did not decide: an agen
 agreed to, recorded as their words (the Путь session, 2026-11-22); a "yes" to a reply taken as consent
 to the agent's recommendation inside it (fimonitor, 2026-12-06); a hedge — two options and "I don't
 know" — landed as the person's choice in a question and a load-bearing edge record, then taken back
-when the person said they had asked, not decided (fimonitor, 2026-12-08). The rule-failure register
-holds them as one entry, *An agent's proposal, agreed to, was recorded as the person's words, and a
-decision was asked on it — 2026-11-24*, struck three times. Q6, a decision lands as it is made, lands
-one with its provenance and does not say what makes one; its amendment of 2026-11-24, a lean names
-the person for their quoted words alone, was left to this mechanism and never landed.
+when the person said they had asked, not decided (fimonitor, 2026-12-08); a ban on new work, written
+by the agent inside the option to accept an order, landed as the person's word on «принимаю
+порядок», and held tickets back until the person asked why (fimonitor, 2026-12-11). The rule-failure
+register holds them as one entry, *An agent's proposal, agreed to, was recorded as the person's
+words, and a decision was asked on it — 2026-11-24*. Q6, a decision lands as it is made, lands one
+with its provenance and does not say what makes one. No amendment has landed: the one of
+2026-11-24, a lean names the person for their quoted words alone, was left to this mechanism, and the
+rewording of 2026-12-09 waits here.
 
-Proposed by fimonitor's orchestrator through Хранитель, 2026-12-09: a rewording added to Q6 — only a
-choice the person says as one is their decision; a yes lands no wider than what it answered; a
-question back or a hedge lands as nothing; what the agent takes on its own it lands as its own. No
-check can tell a hedge from a choice, so a rewording is the strongest form that holds.
+Two things are the person's to decide, each answerable on its own.
 
-Proposed by this session beside it: the same words as a rule of their own in the entry file rather
-than in Q6, which reaches `/align` alone — two of the three cases were recorded outside an align, a
-lean and a working session's landing — the 2026-11-24 amendment folded in. Recommended, the
-store's session's: its cost is four lines every session reads; Q6's place costs nothing at tier 1
-and reaches one occasion of three. The draft, as `Q8` under the entry file's general rules:
+**Where the rewording stands.** fimonitor's orchestrator, through Хранитель, 2026-12-09, proposed it
+for Q6: "Only a choice the person says as one is their decision: a yes lands no wider than what it
+answered, and a question back or a hedge lands as nothing. What the agent takes on its own it lands
+as its own taking."
+
+1. **A rule of its own in the entry file**, recommended. The lean of 2026-11-22 and the landing of
+   2026-12-08 were recorded outside an align. Costs six lines every session reads.
+2. **In Q6**, which reaches `/align` alone. Costs nothing at tier 1, and misses those two.
+
+The draft for 1, under the entry file's questions block, the amendment of 2026-11-24 folded in; its
+third sentence is this session's, for the case of 2026-12-11, which the words before it do not
+reach — the yes there did answer the option the ban stood in:
 
 > **Q8** Record as the person's decision only a choice they said as one, and name them for their own
 > words alone: a yes lands no wider than what it answered; a question back or a hedge lands as
-> nothing; what they agreed to of the agent's proposal is the agent's, agreed. What the agent takes
-> on its own it records as its own taking.
+> nothing; what they agreed to of the agent's proposal is the agent's, agreed. What would stop or
+> put off other work is put to them as a decision of its own, never inside an option. What the agent
+> takes on its own it records as its own taking.
 
-Next: the person's choice between the two; then the rule installed, tried on a fresh reader, and the
-register's entry closed.
+**Whether `ask` refuses without saying what a yes would stop.** fimonitor's, through Хранитель,
+2026-12-11: `questions.py ask` takes what a yes would stop or put off and until when, or that it
+stops nothing, refuses without it, and the window shows it beside the wait.
+
+1. **Not now; the rule first**, recommended. The field is the agent's own word, which no script can
+   check: one that does not notice its ban writes that nothing stops. The turn-end hook marks a wait
+   from the reply with no call, so it must be let by, or every mark it makes is refused in silence.
+   And every wait pays for the one shape the rule's third sentence names.
+2. **Build it.** The register's own rule asks a mechanical amendment of an entry struck twice; what
+   speaks against that reading is that nothing has landed yet to be shown too weak.
+
+Next: the person's two choices; then the rule installed and tried on a fresh reader, the register's
+entry closed by Хранитель, who tells fimonitor. Waits on the person.
