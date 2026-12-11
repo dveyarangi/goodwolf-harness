@@ -800,6 +800,21 @@ choice: *"Only a choice the person says as one is their decision: a yes lands no
 answered, and a question back or a hedge lands as nothing. What the agent takes on its own it lands
 as its own taking."* Q6 is the questions mechanism's; sent to the store's session 2026-12-09.
 
+**Struck 2026-12-11, in a recipient.** fimonitor's own register holds it, struck 2026-12-11 under
+the same heading. Its orchestrator, proposing an order of the work, wrote inside the option to
+accept it that nothing new on two areas is taken before the third step, with no end but a count. The
+person's «принимаю порядок» took it along; it landed in the roadmap as the person's word, and
+sessions were told to hold tickets agreed the day before. The person asked why a parallel track
+stood forbidden. The shape repeats: the agent's own addition landed on a yes to something else.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-11T07:02Z — fimonitor's orchestrator, as it reported.
+
+**Proposed amendment**, fimonitor's, mechanical: `questions.py ask` takes what a yes would stop or
+put off and until when, or that it stops nothing, refuses without it, and the window shows it
+beside the wait. Sent to the store's session 2026-12-11.
+
 ## A shared checkout was stashed whole to push one commit — 2026-11-24
 
 **Source, no case yet:**
