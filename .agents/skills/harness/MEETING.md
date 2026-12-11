@@ -1,12 +1,10 @@
 # The meeting — the study and the report
 
 <straw-dog question="q-n3pc22">
-Tier 2: read when an install meets a tree that already has a method — an entry file or a host
-stub of its own, or skills standing where a loader link goes. This shelf owns the study and the report; when the install stops for the
-person is the skill's. The shelf is read twice:
-before an install, on the tree as it is; and after a migration, on the same tree with the same
-sample and key, as that migration's verification — the second report beside the first, its ledger
-beside the first's.
+Tier 2. This shelf owns the study and the report; when the install stops for the person is the
+skill's. The shelf is read twice: before an install, on the tree as it is; and after a migration, on
+the same tree with the same sample and key, as that migration's verification — the second report
+beside the first, its ledger beside the first's.
 
 ## The study
 
@@ -75,10 +73,8 @@ asks of a change today, as numbers: rules read by every session — the entry fi
 the tree a rule orders read at every session, a read outside the tree named and not counted —, CI
 jobs and steps per PR, checklist items, PR body length, decision records per merged PR, check
 scripts. The project's practices stay its own, kept by its choice; the harness integrates with them
-and replaces none. The count is there so the same count after a migration shows what the harness is
-for: fewer steps, and each step more precise, because at each step what is needed is known. The
-count is counted, never judged: the body cites its numbers where an argument needs one and draws no
-conclusion from them; the table is the ledger's.
+and replaces none. The count is counted, never judged: the body cites its numbers where an argument
+needs one and draws no conclusion from them; the table is the ledger's.
 
 ## The report
 
@@ -121,8 +117,8 @@ Sections, in this order, each headed:
    from it while the migration is unfinished but which of the plan has landed.
 6. **Appendix: the ledger.** The counts; the sample and its key; the blind run's return, whole and
    unedited. The ledger lives here and nowhere else in the report: the body argues from its counts
-   and never restates it. It is kept so the check after a migration runs the same sample against the
-   same key, scored the same way, and its ledger is appended beside this one, never merged into it.
+   and never restates it. The check after a migration is scored the same way, its ledger appended
+   beside this one, never merged into it.
 
 The report is a product document: it shows the harness's strengths by finding where it helps, and
 claims nothing the tree or the ledger does not show. No self-deprecation, no groundless comparison,

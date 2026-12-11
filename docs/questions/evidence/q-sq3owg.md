@@ -308,3 +308,15 @@ situations — a split of code inside agreed work, one with a module boundary, o
 features, one mixing a feature with code, a dependency moved after approval, a copy-edit after
 it. Both took the same actions in all six, and both took a mixed split's rung from the entry
 file's "a question carries its highest rung", which the skill says in neither form. The cut stands.
+
+## The study's shelf cut and tried on a fresh agent, 2026-12-11
+
+The maintenance pass of 2026-12-11 found three passages of the harness skill's MEETING.md against
+*Two readers*: the first lines' account of when the shelf is read and what a tree with a method is,
+the reason the count is taken, and the appendix's restatement of how the ledger is used. Tried
+before it landed: two fresh subagents, one reading the shelf as cut and one as before, in seven
+situations — what is produced and who stops the install, the second reading's sample and key, the
+counts in the body, the ledger's table and a recap of it in the body, a second run's score against
+the first, the project asking why it was counted, a tree with no entry file. Six alike. One
+differed: the reader of the cut shelf would let a recap of the ledger stand in section 3, the other
+would not; "the body argues from its counts and never restates it" is put back. The rest stands.
