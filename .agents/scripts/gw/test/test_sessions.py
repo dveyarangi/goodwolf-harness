@@ -1669,9 +1669,7 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertFalse(self.asks("q-0007"))
         self.assertTrue(self.asks("q-0003"))
 
-    def test_a_decision_told_out_under_its_own_heading_keeps_its_mark(self) -> None:
-        self.store("ask", "q-0004")
-
+    def test_a_decision_told_out_under_its_own_heading_is_marked(self) -> None:
         self.ended(f"{self.TABLE}| Take up {self.link('q-0003')}. |\n\n### ⚖️ Which parts are optional\n\n"
                    f"Of {self.link('q-0004')}, found beside {self.link('q-0007')}: the options.\n")
 
@@ -1692,7 +1690,7 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertFalse(self.asks("q-0003"))
 
     def test_a_footnote_under_the_table_names_no_wait(self) -> None:
-        self.ended(f"{self.TABLE}| Take up {self.link('q-0007')}. |\n\n[^1]: The case, {self.link('q-0003')}.\n")
+        self.ended(f"## ⚖️ Decisions\n\n{self.TABLE}| Take up {self.link('q-0007')}. |\n\n[^1]: The case, {self.link('q-0003')}.\n")
 
         self.assertTrue(self.asks("q-0007"))
         self.assertFalse(self.asks("q-0003"))
@@ -1705,8 +1703,6 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertFalse(self.asks("q-0005"))
 
     def test_the_heading_may_be_a_heading_line_with_the_rows_and_the_next_under_it(self) -> None:
-        self.store("ask", "q-0004")
-
         self.ended(f"## ⚖️ Decisions\n\n| {self.link('q-0003')} |\n|---|\n\n### ⚖️ Next\n\nOf {self.link('q-0004')}: the options.\n")
 
         self.assertTrue(self.asks("q-0004"))
@@ -1726,8 +1722,6 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertFalse(self.asks("q-0007"))
 
     def test_a_row_names_its_wait_by_its_id_unlinked(self) -> None:
-        self.store("ask", "q-0004")
-
         self.ended(f"{self.TABLE}| q-0007 who-moves-a-subtree: take it up. |\n\n### ⚖️ Next\n\nOf q-0004, the options.\n")
 
         self.assertTrue(self.asks("q-0007"))
@@ -1770,9 +1764,7 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertEqual((0, ""), (status, said.strip()))
         self.assertEqual(written, self.snapshot())
 
-    def test_the_next_told_out_under_the_heading_after_the_rows_keeps_its_mark(self) -> None:
-        self.store("ask", "q-0004")
-
+    def test_the_next_told_out_under_the_heading_after_the_rows_is_marked(self) -> None:
         self.ended(f"## ⚖️ Decisions\n\n| Take up {self.link('q-0003')} |\n|---|\n\n"
                    f"Next, {self.link('q-0004')}: found beside {self.link('q-0007')}, the options.\n")
 
@@ -1780,12 +1772,26 @@ class TheMarksAtATurnsEnd(Hooked):
         self.assertTrue(self.asks("q-0003"))
         self.assertFalse(self.asks("q-0007"))
 
-    def test_the_next_told_out_under_the_tables_header_keeps_its_mark(self) -> None:
+    def test_the_text_under_a_table_with_no_heading_names_no_wait(self) -> None:
         self.store("ask", "q-0004")
+        self.store("unask", "q-0004")
 
-        self.ended(f"{self.TABLE}| Take up {self.link('q-0003')} |\n\nNext, {self.link('q-0004')}: the options.\n")
+        self.ended(f"{self.TABLE}| Take up {self.link('q-0003')} |\n\nThe mark on {self.link('q-0004')} is taken off.\n")
 
+        self.assertTrue(self.asks("q-0003"))
+        self.assertFalse(self.asks("q-0004"))
+
+    def test_the_next_told_out_below_a_whole_table_under_the_heading_is_marked(self) -> None:
+        self.ended(f"## ⚖️ Decisions\n\n{self.TABLE}| Take up {self.link('q-0003')} |\n\n"
+                   f"Next, {self.link('q-0004')}: the options.\n")
+
+        self.assertTrue(self.asks("q-0003"))
         self.assertTrue(self.asks("q-0004"))
+
+    def test_the_text_under_a_quoted_table_with_no_heading_names_no_wait(self) -> None:
+        self.ended(f"> | ⚖️ Decisions |\n> |---|\n> | Six questions |\n\nThe mark on {self.link('q-0007')} is off.\n")
+
+        self.assertFalse(self.asks("q-0007"))
 
     def test_a_row_naming_no_question_takes_no_mark_off(self) -> None:
         self.store("ask", "q-0004")

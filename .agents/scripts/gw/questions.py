@@ -2069,9 +2069,9 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
         return notice
 
 
-# The reply's decisions open on their heading — a table's header row, a heading or a bold line
-# leading with the scales, outside a fenced block; a question is named under it by a link to its
-# entry, never to its evidence, or, unlinked, by its id as written (q-2cbkvs
+# The reply's decisions open on a line leading with the scales, outside a fenced block — a table's
+# header row, or a heading or a bold line, under which alone a decision is told out; a question is
+# named by a link to its entry, never to its evidence, or, unlinked, by its id as written (q-2cbkvs
 # what-must-a-decision-put-to-the-person-carry decisions 4 and 6).
 _DECISIONS_HEADER = re.compile(r"^[ \t]*(?:[|>*+-][ \t]*)*(?:#{1,6}[ \t]+)?(?:\*\*|__)?\u2696")
 _REPLY_LINK = re.compile(r"\]\(<?([^)\s>]+)>?(?:\s[^)]*)?\)")
@@ -2120,7 +2120,7 @@ def _named_under_the_table(reply: str) -> list[str]:
     the reply's end, outside fenced blocks: the first question named in each row of a table, and
     the first named in the decision told out under a ⚖️ heading, from the heading's own line on,
     the rows between left out — a link to its entry first, else its id as written; a footnote
-    names none."""
+    names none, nor does the text under a table no heading stands over."""
     fenced = False
     started = False
     telling = False
@@ -2148,15 +2148,11 @@ def _named_under_the_table(reply: str) -> list[str]:
         started = started or heading
         if not started:
             continue
-        row = line.lstrip().startswith("|")
-        if heading:
-            telling = True
-            if row:
-                continue
-        elif row:
-            if not _TABLE_RULE.match(line) and (found := first(line)):
+        if line.lstrip(" \t>").startswith("|"):
+            if not heading and not _TABLE_RULE.match(line) and (found := first(line)):
                 name(found)
             continue
+        telling = telling or heading
         if telling and not _FOOTNOTE.match(line) and (found := first(line)):
             name(found)
             telling = False

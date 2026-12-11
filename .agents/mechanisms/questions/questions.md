@@ -58,8 +58,8 @@ of its agent, so the agent draws the wake and the window by the rule, and the ho
 the session and mark it seen. At a turn's end, where the host has a hook there — Claude Code's
 `Stop` — the store reads the finished reply and keeps the marks of its decisions. From the first line
 opening with ⚖️ on, a wait is named by the first question in a table's row, and in the decision
-told out under a ⚖️ heading, the rows between left out — linked to its entry, else by its id as
-written; each such open question asks the person, save one in another running session's work — at
+told out under a ⚖️ heading, which a table's header row is not, the rows between left out — linked
+to its entry, else by its id as written; each such open question asks the person, save one in another running session's work — at
 or under the question it stands on, unless this session stands there too or below it, or in a
 unit it holds — which is that session's to put and is never written; one both stand on is both
 sessions'. No reply takes a mark off, nor a close save a merge or a supersession, which carries it to its
