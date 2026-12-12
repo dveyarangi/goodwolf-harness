@@ -7,7 +7,7 @@
 - **rung** self-improvement: a rule
 - **asks** the person, 2026-12-08
 - **opened** 2026-12-08T09:12:19Z
-- **struck** 0, last 2026-12-08T09:12Z
+- **struck** 1, last 2026-12-12T12:37Z
 
 ## Where it stands
 
@@ -31,6 +31,8 @@ each blocking finding where
 [q-3ifhva](q-3ifhva-when-do-an-rfcs-passes-stop-for-a-load-bearing-decision-it-lacks-a-second-blocking-finding-of-one.md)
 is answered so. Its cost: about twenty words across the two skills, against the person's ask that
 skill texts only shrink *(the user, 2026-12-04)*, and a script with its tests.
+
+A second case, 2026-12-12, fails the same gate from the other side: an RFC judged before a decision on its own shape landed was built as it stood, its text unchanged. Proposed here, in the same gate and no further text: the script also refuses where a question the RFC keeps a line of — its ticket's `Answers` question or one under it — was decided after the last verdict, read from the date its **answer** carries. A decision still in a `## Decisions` list carries no date a script reads, so it stays outside the check.
 
 Next: the person's word on the shape, at this tree's dial for a rule; nothing is built before it.
 
