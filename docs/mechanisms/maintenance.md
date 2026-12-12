@@ -12,8 +12,8 @@ One row per mechanism per level, then each file that level was checked against, 
 | delivery | output | 1dcb70376f53b976ea6c78f96c8e06dadd2ef7c4c1626ac528c76dcc2e832577 | 2026-12-10 | nothing to change |
 | edge | parts | d58940faf672bc1789b50fd988d7fb2f54ad4269205100e1ff2e96d57ee46e4c | 2026-12-10 | nothing to change |
 | edge | output | 1df1b10873d565564bfd43a11f878232da23bacf237e02022458856c96780c0a | 2026-12-10 | amended |
-| harness | parts | cb64b03109ef6e6321ece2c08d48c65a59a05f9ba1d3a3be08803f64114b1b3e | 2026-12-11 | nothing to change |
-| harness | output | 33904463d92e8c59a29e4b418b50172fd5b7554bc965f6fd4f10f82baed855dd | 2026-12-10 | nothing to change |
+| harness | parts | 9d738b3b27351d3dd01ea728e98e11d884d142a1906c51b1547347bb502248d4 | 2026-12-12 | nothing to change |
+| harness | output | f285ac7c11b4da9d4606591a87c4f8b17ab6fa6de1afd967dc9fa784dca9de5f | 2026-12-12 | nothing to change |
 | maintain | parts | 19e13a5b8d75cf7e0f276770b1e3a5b7b335e355284c3130b3eac7a212682f30 | 2026-12-10 | amended |
 | maintain | output | b621d35fddf1db94db31f0e5dc037e392bf1b165e2d865e377284612a4a1f011 | 2026-12-10 | nothing to change |
 | mechanism-shape | parts | a59282714b0fca17777b1ca750ba202a815e9a1864b14e0a73b5e0d8c4a84e4f | 2026-12-10 | nothing to change |
@@ -30,7 +30,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | session | output | d26843892a36ff1060b3a5a67f6574295060c091e5e79b1648e7dc91b8934b80 | 2026-12-10 | nothing to change |
 | ticket | parts | 93d0920bdeb943aeda3ce1d9ec8c9bfcfec24b1b92e93846d9c96ff7f26bbf1a | 2026-12-10 | nothing to change |
 | ticket | output | 10a9a88e92460d0fe5d2c25c69155879ba38ade06f1cb052161f9dcbaccce7f3 | 2026-12-10 | nothing to change |
-| * | decisions | 638f819d3bd60c166af133e10b9dfe0ec7c9c2ff | 2026-12-11 | nothing to change |
+| * | decisions | 7530a1f83af97197dfda7258402b7631ba334476 | 2026-12-12 | nothing to change |
 
 | mechanism | level | file | fingerprint |
 |---|---|---|---|
@@ -73,7 +73,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | parts | .agents/scripts/gw/test/test_before_tool.py | acb2601c830f790eeafdd466f8c71b911f5b230062fff63db4479d06c1152aed |
 | harness | parts | .agents/scripts/gw/test/test_entry_notice.py | 4a9f5e4ee3ae6aaba1576b4c9bcefffd60a540369726a4b403446b70daccb57d |
 | harness | parts | .agents/scripts/gw/test/test_harness.py | 722888e5ba894bbc96a8d88211c306088337b7da5ee68f587c9623ee69ab2bc8 |
-| harness | parts | .agents/skills/harness/MEETING.md | a42019fde77fe7d2a3f577ac9df3206d478f438a1d346fdfd013801c9166d4dd |
+| harness | parts | .agents/skills/harness/MEETING.md | 6735a2f30c0dc9908b37465632d7c4bfe74f7bc6986b670124314ee66a528e0d |
 | harness | parts | .agents/skills/harness/SKILL.md | 761e56b979999753d738f486cc3f95444cef5128186473f29d067b98d34cbb69 |
 | harness | parts | .agents/skills/harness/ci/.github/workflows/goodwolf.yml | ec0d2eb402c371207de47edd3387e39d281dcc9f748322f51b4bb7a1eb2204b6 |
 | harness | parts | .agents/skills/harness/hooks/.claude/settings.json | 090f9c74f4c0190c6104dfebd19a3932088cfbf2d4cf2b8fd4baa2fe73b13c99 |
@@ -82,7 +82,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | output | .agents/mechanisms/harness/harness.md | 49a86ff32c0344871c106ee27acc968c2bf44ea5ffc7b5d14db9f5c9a1339210 |
 | harness | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 12e35118d075ca61c5547d259112301b38807b095f7f8160d4ab027c0270be07 |
 | harness | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| harness | output | .agents/skills/harness/MEETING.md | a42019fde77fe7d2a3f577ac9df3206d478f438a1d346fdfd013801c9166d4dd |
+| harness | output | .agents/skills/harness/MEETING.md | 6735a2f30c0dc9908b37465632d7c4bfe74f7bc6986b670124314ee66a528e0d |
 | harness | output | .agents/skills/harness/SKILL.md | 761e56b979999753d738f486cc3f95444cef5128186473f29d067b98d34cbb69 |
 | harness | output | .agents/skills/harness/ci/.github/workflows/goodwolf.yml | ec0d2eb402c371207de47edd3387e39d281dcc9f748322f51b4bb7a1eb2204b6 |
 | harness | output | .agents/skills/harness/hooks/.claude/settings.json | 090f9c74f4c0190c6104dfebd19a3932088cfbf2d4cf2b8fd4baa2fe73b13c99 |
