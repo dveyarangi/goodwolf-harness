@@ -24,9 +24,9 @@ One row per mechanism per level, then each file that level was checked against, 
 | practice | output | 80f47d8220d39b9789c825f707d46a2957756434a9f79a33dcf3ccf85ac90109 | 2026-12-10 | nothing to change |
 | product | parts | 4095cad88beb44efc0d6265d8820ba7bf6810f8399ac0e8c2a906b7d1db8ec9f | 2026-12-09 | amended |
 | product | output | d392dbd5bdfb8782f92b312bd1d496d0dce1bb33622f4a5c5c1ae8809a3a0945 | 2026-12-10 | nothing to change |
-| questions | parts | 55ffb6d800df6ef932ecf1da1370e3593fa795b3b5d1baa1933ec7b41e3896c9 | 2026-12-10 | repaired |
+| questions | parts | e7c0b03ceef9e40aa90a55e3096df6e1c2c35164cb1b5181600eeaa90f4145fd | 2026-12-12 | repaired |
 | questions | output | 3d9395523104793cb4a0ffed86868ff454d61a5a80cce4992c312294f7195a37 | 2026-12-11 | nothing to change |
-| session | parts | 7311c200a7d5058884c75d42600065022bbdce1fb6c2ba384a4eb0f1592efad1 | 2026-12-10 | nothing to change |
+| session | parts | c230ebab8440b3a79c923318b0aa00bfd921cb7458f314ae2a69ea3f13825a5c | 2026-12-12 | repaired |
 | session | output | d26843892a36ff1060b3a5a67f6574295060c091e5e79b1648e7dc91b8934b80 | 2026-12-10 | nothing to change |
 | ticket | parts | 93d0920bdeb943aeda3ce1d9ec8c9bfcfec24b1b92e93846d9c96ff7f26bbf1a | 2026-12-10 | nothing to change |
 | ticket | output | 10a9a88e92460d0fe5d2c25c69155879ba38ade06f1cb052161f9dcbaccce7f3 | 2026-12-10 | nothing to change |
@@ -174,12 +174,12 @@ One row per mechanism per level, then each file that level was checked against, 
 | questions | parts | .agents/mechanisms/questions/questions.rules.md | 8f758494400946f988e251eae3c9a1d3d6ddd86d0c3ae762c0ef48d9c05f6d56 |
 | questions | parts | .agents/scripts/gw/bring_to_form.py | d3117c523c211a5fe05a5082ed5f746639a9bad96af85e7a7ab521648d0dadcf |
 | questions | parts | .agents/scripts/gw/migrate_ids.py | 8c3d8c34d0ab3ba31d8c59087606fc0161cccdc6ee47c059e58c5a28a25a5f0f |
-| questions | parts | .agents/scripts/gw/questions.py | 6b40a6af0c40d864e7bd7804aa47d6cb9a66b4d3d080095c4c21dde749850812 |
+| questions | parts | .agents/scripts/gw/questions.py | c32a12e3b8659eddb6e0e83b5f7a597a89e143a5f446c2450e8c359ed955826d |
 | questions | parts | .agents/scripts/gw/test/test_bring_to_form.py | 566d7b91e34a9ff9c739ac62b2121a8d54262ee00c8bb54571217f068ed95626 |
 | questions | parts | .agents/scripts/gw/test/test_migrate_ids.py | 819b9f865b8f62421a90e809f3a2ff0611b3368283aa039d40ba01b0836e7f7e |
 | questions | parts | .agents/scripts/gw/test/test_questions.py | e016a6cc97087480c0566313ab97b0aec44c60c8ceea90cb81c9e8154e7db78a |
 | questions | parts | .agents/skills/questions/QUESTION-FORMAT.md | 0adbce3b4969e61abb5c8010ec46a9c1d43c7a8a1765448eea1612646804367d |
-| questions | parts | .agents/skills/questions/SKILL.md | 54de7531c0e816fc6ce3100c9986a44b15745b2cf7b55f7cef1643ea8fec8a80 |
+| questions | parts | .agents/skills/questions/SKILL.md | f488602d781e449834abd26f46ee3085a3843a35f17ea5325cea560f4be7e8bd |
 | questions | parts | .agents/skills/questions/STORE-ARRIVAL.md | d5a88149eaffede34f1b7867f8b7e5c64b061466a6ee7f6938445e40bcd22e05 |
 | questions | parts | .agents/skills/questions/hooks/.claude/settings.json | 0e5dfec272d2be8e3c14aff51caed99417c68d9bc289484557160c02f40144dd |
 | questions | parts | .agents/skills/questions/hooks/.codex/hooks.json | dee1313d892392fe04424e44608c4f5c7d44f608dbf80cc7822afa43b6f37ca4 |
@@ -202,8 +202,8 @@ One row per mechanism per level, then each file that level was checked against, 
 | session | parts | .agents/scripts/gw/sessions.py | cb2a198792f0547ce7acf7c46835fb795cdc4df8fe24ee4b078058d305e4164b |
 | session | parts | .agents/scripts/gw/test/test_before_send.py | f56a188024f8702146b8ad8ec862fc2520011d9876ea0899336087d1dc126fc8 |
 | session | parts | .agents/scripts/gw/test/test_pre_commit.py | 8d699dc94a54694b8cf2562f4a844da94d8958ad63afa65ee0402b72492583f7 |
-| session | parts | .agents/scripts/gw/test/test_sessions.py | e21ad5be1ecd4ec178b124d02cb18b1cbeb6ad55330743b9e3d524ee19c7476a |
-| session | parts | .agents/skills/conclude/SKILL.md | 73781ac3663091a851bffb455520cb497b34fdaeabd0f622bb48585d02d97279 |
+| session | parts | .agents/scripts/gw/test/test_sessions.py | 891103e07764b5555786fc803c413436805e2265429046bb719692b86f5faf4f |
+| session | parts | .agents/skills/conclude/SKILL.md | df05f6e2295e1b8f37dd529e8408b56ec767a61c1615895d6381f64553c6b511 |
 | session | parts | .agents/skills/recall/MESSAGES.md | 426327e753a795f5b914030165391253cad864d3987891c00ed7dff2438932d4 |
 | session | parts | .agents/skills/recall/SKILL.md | 6ff2a6db056af99d73f6fde415c810e68b9720c6551a50e85fd5fc7cc2f239b6 |
 | session | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 12e35118d075ca61c5547d259112301b38807b095f7f8160d4ab027c0270be07 |
