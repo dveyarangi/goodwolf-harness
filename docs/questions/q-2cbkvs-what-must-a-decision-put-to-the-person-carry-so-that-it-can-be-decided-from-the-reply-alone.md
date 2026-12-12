@@ -4,6 +4,7 @@
 - **part of** q-53jkvy
 - **state** open
 - **rung** self-improvement: the method
+- **asks** the person, 2026-12-12
 - **opened** 2026-11-26T23:36:41Z
 - **struck** 2, last 2026-12-04T01:25Z
 
@@ -38,7 +39,21 @@ of; which rule carries `/align`'s part; whether the form holds in every kind of 
 when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
 L6.
 
-Nothing waits on the person here.
+Waits on the person — whether the entry file says the ⚖️ heading stands over the table (found by
+the pass with no person, 2026-12-12, docs/mechanisms/sweep-2026-12-12-7530a1f83a.md). Since
+38e46f8e the turn-end hook marks nothing named in text under a table no ⚖️ heading or bold line
+stands over; the entry file's ⚖️ paragraph says the decision told out stands "under the heading"
+and the `| ⚖️ Decisions |` table "opens the frame, above the decision told out" — read as table
+first, it yields a told-out wait the hook does not mark (40 of 2680 replies, by 38e46f8e's
+count). Options:
+1. The entry file follows the hook: "closes the reply under a `⚖️ Decisions` heading", and the
+   rest "are rows of a table that opens the section, above the decision told out" — two phrases,
+   one line more per reply; the layout decided here (table above the decision told out) kept.
+   Recommended.
+2. The hook reads a table's ⚖️ header row as a heading again — the fault 38e46f8e fixed comes
+   back: a mark taken off in a turn put back by the same reply; Хранилище's script.
+3. The decision told out above the table — overturns this question's layout, decided by the
+   person on 2026-12-02.
 
 ## Decisions
 
