@@ -44,8 +44,8 @@ the ticket's plan answers it. A trivial request is settled by doing it.
 answered without deciding, or what the method's plan expects here — is opened `--between` the
 current question's parent and the current question when answering it narrows the current one and
 answering the current one contributes to it; when only the first holds, beside it, under the same
-parent, with `depend <current> --on <new>`. One opened `--between` takes the upper's rung: raise it
-to the lower's where that is higher.
+parent, with `depend <current> --on <new>`. One opened `--between` is raised from its parent's
+rung to the lower's where that is higher.
 
 **Outgrown words.** When the discussion on a question has moved past its words — it took in a
 related topic, or found what it was really asking — `reword` it in the turn that notices. Reword

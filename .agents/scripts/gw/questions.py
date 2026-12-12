@@ -1953,7 +1953,8 @@ class Host:
     # A message event whose answer reaches no agent: the session is only marked seen.
     signs_of_life: str | None = None
     # A turn's end, whose payload carries the finished reply or the transcript holding it: the
-    # marks of the reply's decisions table are kept, and nothing is answered.
+    # marks of the reply's decisions, its table's and the one told out under a ⚖️ heading, are kept,
+    # and nothing is answered.
     ends: str | None = None
 
 
