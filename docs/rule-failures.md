@@ -19,6 +19,29 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A plan older than the decision on its own shape was built as it stood — 2026-12-12
+
+**Source, no case yet:**
+
+- Claude Code (desktop) · claude-opus-5-5 · 2026-12-12T12:33Z — fimonitor's workplace session, as fimonitor's orchestrator reported it; registered in fimonitor's own register as *A kind's place on the page was taken from a plan older than the decision governing it — 2026-12-12*.
+
+**Rules in play:** the entry file's *The shape's context* — a closed list of names is tried on
+every consumer's use of it. `/plan` validates an RFC against its governing docs when it is written
+or revalidated; nothing in `/plan` or `/implement` asks, at the build, whether a decision on the
+same shape landed after the plan.
+
+**What happened.** On 2026-12-09 an RFC planned a lane of its own on the page for the mouse's
+movements. On 2026-12-10 a question decided that the input's kinds stand as rows of one Input
+lane. On 2026-12-12 the session declaring the movements' kind took the RFC's plan as given and
+built the separate lane. The person caught it: it should have been a fourth row from the start.
+
+**Proposed amendment**, fimonitor's workplace session's, mechanical: plan validation lists the
+decisions landed on an RFC's questions after its authored date, and an RFC planned before one is
+checked against it before it is built. `/plan` and `/implement` are the practice's; sent to its
+session 2026-12-12.
+
+**Disposition:** open.
+
 ## An instruction named an open question outside a straw dog — 2026-12-08
 
 **Source, no case yet:**
@@ -2139,6 +2162,34 @@ and offers the pass, and the person decides whether it runs. Its first text, a m
 no skill open, so the rule stands where every session reads it. A sentence for the entry file's
 general rules was put to them and accepted, "по правилу ок"; landed 2026-11-21 at entry contract
 v140, tried first on a fresh reader.
+
+**Struck twice more, in a recipient, after v140.** fimonitor's own register holds both under *A
+measure was judged unreadable from the first derivation tried — 2026-11-17*, sent to the keeper as
+the case alone on the person's word, the amendment core's to weigh (fimonitor's orchestrator,
+2026-12-12). On 2026-12-10 a repeat of the same kind. On 2026-12-12 an analysis session wrote into
+a question's record "Nothing the strap gives says the sitting has lasted too long", resting on one
+pass — minute medians and straight-line slopes of four series over 22 sitting stretches — its scope
+in the evidence file alone. The person: «это твой поверхностный вывод? почему такой категоричны?».
+The v140 rule names the telling; this finding went into a record.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-10T19:21Z — a fimonitor session, as fimonitor's orchestrator reported it.
+- Claude Desktop · claude-opus-5-5 · 2026-12-12T12:31Z — fimonitor's analysis session, as fimonitor's orchestrator reported it.
+
+**Weighed, 2026-12-12.** A sentence widening the rule to a record — "Written into a record, it
+stands no wider than the passes it rests on, and names them" — tried on two fresh readers given
+the entry file, one with it and one without, in the record's case, the telling's and a finding
+that a thing works. Both wrote the record no wider than its pass and named what was not tried;
+both told the webcam's finding with its ground and the offer; neither offered anything on the
+finding that works. The words hold on a reader who has the rule in front of it; the sessions that
+failed had it at tier 1 and wrote deep in their own analysis. Not the wording but its means: a
+rewording would add text that changes nothing on the trial. **Proposed amendment**, mechanical,
+the person's to decide, since a check between a finding and the person is a setting they left
+off on 2026-11-21: Claude Code's call before a tool, on a write into a question's record or its
+evidence, finds a sentence saying a thing cannot be done or read and puts to the writer, without
+refusing, the rule and a request to name the passes it rests on. Put to the person at
+[q-uj5v4t](questions/q-uj5v4t-what-does-discover-own.md) what-does-discover-own.
 
 ## 73. Replies left the person's language mid-align, twice — 2026-10-25
 
