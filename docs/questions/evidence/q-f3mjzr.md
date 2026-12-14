@@ -322,8 +322,9 @@ record of its own, likely large and divided, and that the pains lie at the point
 marked on it; a third time: how a large model is divided is left open until the trial shows
 what documents result, and the kinds of solution wait on a discovery; a fourth: depth is paid by
 its catch; and by two clauses from the discovery of how others find losses — a point names what it
-holds up, the whole is drawn shallow first. The text a format file beside the product skill would
-hold:
+holds up, the whole is drawn shallow first; and, on the person's word, its section on kinds
+rewritten as questions asked of a solution, from the discovery on kinds. The text a format file
+beside the product skill would hold:
 
 > # Product model format
 >
@@ -366,11 +367,23 @@ hold:
 >
 > A solution's kind is chosen, and its limits come with it.
 > <straw-dog question="q-dj4rmb">
-> By how much of the process it carries: a record of what was done; a picture of the state; advice
-> on what to do and when; a decision taken within limits the person sets; the doing itself. Each
-> next kind asks less of the person's reserve and more of their trust, and takes more of the
-> liability. By how it reaches the person: a tool of its own, a part of a tool they already use, a
-> person who brings it.
+> No one ladder orders the kinds; a solution at a point answers each of these:
+>
+> - **Whether a technology is the answer** — or the thing is better not done, the process changed, a
+>   missing institution built.
+> - **What of the work it takes** — gathering what is known, reading it, choosing what to do, doing
+>   it — and what that leaves the person: one left to watch takes over at the hardest moment.
+> - **What it does to the task, and for whom** — takes it from a person, strengthens them in it,
+>   makes a new one, or only moves its cost onto another; and whether the one who does the added
+>   work is the one who gains.
+> - **Which limitation it removes**, and which rules and habits built round that limitation must
+>   change before the gain arrives.
+> - **How much is rebuilt round it** — dropped into one step, or the process, or the dealings
+>   between businesses.
+> - **What it leans on** — it removes the loss, or leaves it and asks a person's constant right
+>   behaviour; and what it needs that someone else holds.
+> - **How it reaches the person** — a tool of its own, a part of one they already use, a person who
+>   brings it.
 > </straw-dog>
 >
 > ## What the project already holds
@@ -416,7 +429,7 @@ Where each joint takes its mechanism from, by the discoveries above — the agen
 | built and not used, as a check on the whole | agricultural decision-support research |
 | the time to trust | ADOPT |
 
-Not from the discoveries: the ladder of kinds of solution — the agent's background knowledge of
-levels of automation, unchecked, beside FARMSCAPE's move from software to a facilitated
-discussion, which the third pass brought; and layer 4's reserves, which stand on the person's
-words alone.
+The section on kinds stands on the discovery filed in q-dj4rmb's evidence; its last line, how a
+solution reaches the person, on the third pass above — the advice channel, FARMSCAPE's move from
+software to a facilitated discussion. Layer 4's reserves stand on the person's words, and on the
+one field the discovery in q-par7jb's evidence found that makes strain its centre.

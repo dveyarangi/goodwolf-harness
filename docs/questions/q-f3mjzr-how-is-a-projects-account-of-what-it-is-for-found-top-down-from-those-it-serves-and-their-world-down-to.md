@@ -91,7 +91,8 @@ What the world's practice shows of finding losses on such a model is
 [q-par7jb](q-par7jb-how-are-the-places-where-a-domain-loses-something-found-on-a-model-of-its-work-and-economy-how-deep-is.md),
 come back and filed there: no practice joins the work, the money between businesses and the human
 load in one map, and nothing measures what depth finds. The discovery on kinds came back and
-stands in q-dj4rmb, which asks the person what the draft's section on kinds becomes.
+stands in q-dj4rmb; on the person's word the draft's section on kinds is questions asked of a
+solution, no ladder.
 
 Here it waits on DriftSense's trial.
 

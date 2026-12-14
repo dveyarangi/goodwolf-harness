@@ -4,7 +4,6 @@
 - **part of** q-f3mjzr
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T21:09:55Z
 - **struck** 0, last 2026-12-14T21:09Z
 
@@ -34,7 +33,10 @@ covers the work, the money and the people together, nor a tested way to choose a
   surprise; that whoever bears the loss gains by its removal, or does the added work; that a
   technology is the right class of answer at all.
 
-The draft's ladder still stands as a straw dog bound here. Not yet put to the person: what the
-draft's section on kinds becomes — questions asked of a solution at a point, in place of a ladder.
+The person, 23:23, on questions asked of a solution in place of the ladder: «Да, перепиши». The
+draft method's section on kinds is rewritten so — whether a technology is the answer, what of the
+work it takes, what it does to the task and for whom, which limitation it removes, how much is
+rebuilt round it, what it leans on, how it reaches the person — and stands in q-f3mjzr's evidence,
+a straw dog bound here until the trial on DriftSense has tried it and the method lands.
 
 Evidence: [q-dj4rmb](evidence/q-dj4rmb.md)
