@@ -319,9 +319,9 @@ problem or process and how. Amended the same evening on the person's word that a
 all a project holds — its built solutions, every customer, the roadmap, the release notes — and
 that the method is for any domain or product; and again on their word that the model is a
 record of its own, likely large and divided, and that the pains lie at the points of inefficiency
-marked on it; and a third time: how a large model is divided is left open until the trial shows
-what documents result, and the kinds of solution wait on a discovery. The text a format file
-beside the product skill would hold:
+marked on it; a third time: how a large model is divided is left open until the trial shows
+what documents result, and the kinds of solution wait on a discovery; a fourth: depth is paid by
+its catch. The text a format file beside the product skill would hold:
 
 > # Product model format
 >
@@ -389,8 +389,11 @@ beside the product skill would hold:
 >
 > Gather what the project holds and place it; derive the layers down from the domain and mark the
 > points; where the two do not meet — a candidate nothing confirms, evidence with no point — write
-> what is missing as a question to the person or to a customer. The person reads
-> the model against what they know of the domain; what they correct is evidence like the rest.
+> what is missing as a question to the person or to a customer. The person reads the model against
+> what they know of the domain; what they correct is evidence like the rest.
+>
+> Depth is paid by its catch: a layer is dug further where digging brings up points, and left where
+> it brings none, its depth said.
 >
 > ## What the product document takes
 >

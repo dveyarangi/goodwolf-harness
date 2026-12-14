@@ -12,8 +12,28 @@
 The person, 2026-12-14, on the ladder of kinds the agent had guessed into the draft method —
 record, picture, advice, a decision within limits, the doing: «по видам решений надо сделать
 исследование. о том как модель мира и экономики взаимодействуют с технологией, в общем виде, а не
-про погоду». A discovery is started on it the same evening: a subagent the host starts inside this
-tree, told to read nothing of it, web only, handed the question in general words — a model of a
-domain, its economy and its people, places where something is lost, and how a technology enters
-such a place — with no domain, no technology and no candidate kinds named. Its return is filed in
-this question's evidence as it comes back.
+про погоду».
+
+A discovery the same evening, filed whole (evidence): nine accounts, and no one typology that
+covers the work, the money and the people together, nor a tested way to choose a kind for a place —
+«each field gives criteria; none gives the choice». The agent's reading, not the pass's:
+
+- The guessed ladder is one field's cut, human factors' — which function is taken over, gathering,
+  analysing, selecting, acting, and how far. That field adds that automation changes the work
+  rather than removing it, that the person left watching takes over at the hardest moment, and
+  that the line that costs most is crossed between analysing and selecting.
+- The other cuts are not rungs of that ladder: what happens to the task — taken from a person,
+  strengthened, made new, or its cost only moved onto someone else; which cost falls, and whether
+  the solution is dropped into a step or the workflow is rebuilt round it; how much of the
+  organisation must change for the gain to arrive; which limitation is diminished and which rules
+  built round it must change; whether the loss is removed or left to lean on a person's constant
+  right behaviour; who holds what the solution needs, and so who gains.
+- The question's own assumptions the accounts dispute: that a loss sits at a place and stays put
+  when mended; that a loss is waste — it may be another's income, or the slack that absorbs
+  surprise; that whoever bears the loss gains by its removal, or does the added work; that a
+  technology is the right class of answer at all.
+
+The draft's ladder still stands as a straw dog bound here. Not yet put to the person: what the
+draft's section on kinds becomes — questions asked of a solution at a point, in place of a ladder.
+
+Evidence: [q-dj4rmb](evidence/q-dj4rmb.md)

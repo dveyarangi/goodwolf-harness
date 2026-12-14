@@ -80,6 +80,17 @@ trial shows it. The kinds of solution are
 [q-dj4rmb](q-dj4rmb-in-what-kinds-does-a-technological-solution-enter-a-point-of-inefficiency-in-a-model-of-a-domain-and.md),
 with a discovery started; the draft's ladder stands as a straw dog bound to it.
 
-Nothing here waits on the person: it waits on DriftSense's trial and on that discovery.
+Asked whether they overcomplicate, the agent answered no in substance and named two risks — no
+rule for when a layer is filled enough, and a general method written before one model exists. The
+person, 23:15, to both: «Нет правила остановки - значит есть правило глубины. глубина приносит
+улов в виде точек неэффективности. обобщение из моего опыта а не одного случая. это у нас один
+случай, а что в мире?». The draft took the first as its rule of depth — a layer is dug where
+digging brings up points; the agent's condition that only what the trial used enters the general
+method is withdrawn: the method stands on the person's experience, and the trial tries its wording.
+What the world's practice shows of finding losses on such a model is
+[q-par7jb](q-par7jb-how-are-the-places-where-a-domain-loses-something-found-on-a-model-of-its-work-and-economy-how-deep-is.md),
+a discovery started. The discovery on kinds came back and stands in q-dj4rmb.
+
+Nothing here waits on the person: it waits on DriftSense's trial and on the two discoveries' use.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
