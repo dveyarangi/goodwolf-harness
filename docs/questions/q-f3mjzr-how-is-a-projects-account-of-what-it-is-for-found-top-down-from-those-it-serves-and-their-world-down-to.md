@@ -4,6 +4,7 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
+- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -94,6 +95,16 @@ load in one map, and nothing measures what depth finds. The discovery on kinds c
 stands in q-dj4rmb; on the person's word the draft's section on kinds is questions asked of a
 solution, no ladder.
 
-Here it waits on DriftSense's trial.
+The person, 23:26: «так как дрифтсенс сделает пробу без нашей новой методологии?». As it stands
+DriftSense's session holds a pointer to the draft in this question's evidence — a blockquote in
+another tree's record, amended five times in the evening — and nothing in its own tree's harness
+reaches it: the trial would try one session's reading of a document, not the method as an agent
+receives it.
+
+Asks the person how the method reaches DriftSense for the trial: (a) core lands the draft now as
+the product skill's format file for the model, a straw dog bound to this question, the skill
+naming its use, tried first on fresh agents, and DriftSense takes it by an update of its harness
+copy — recommended; (b) the draft goes to DriftSense as a file of its own, outside the harness,
+core landing nothing until the trial is over.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
