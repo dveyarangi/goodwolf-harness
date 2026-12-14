@@ -321,7 +321,9 @@ that the method is for any domain or product; and again on their word that the m
 record of its own, likely large and divided, and that the pains lie at the points of inefficiency
 marked on it; a third time: how a large model is divided is left open until the trial shows
 what documents result, and the kinds of solution wait on a discovery; a fourth: depth is paid by
-its catch. The text a format file beside the product skill would hold:
+its catch; and by two clauses from the discovery of how others find losses — a point names what it
+holds up, the whole is drawn shallow first. The text a format file beside the product skill would
+hold:
 
 > # Product model format
 >
@@ -351,9 +353,9 @@ its catch. The text a format file beside the product skill would hold:
 >    what they check again. A person's reserve is counted beside money and never converted into it.
 > 5. **Points of inefficiency** — marked on 1 to 4 wherever something is lost: money spent that
 >    need not be, profit not earned, a loss risked, time, a person's reserve. Each names who bears
->    it and who lives off it, and is a candidate until what the project holds, or a customer,
->    confirms it. Ranked by what a change there returns against what is done today without the
->    project.
+>    it, who lives off it and what it holds up — a buffer, a workaround that keeps the work going —
+>    and is a candidate until what the project holds, or a customer, confirms it. Ranked by what a
+>    change there returns against what is done today without the project.
 > 6. **The solution** — for each point of 5 the project takes: the kind of solution, how exactly it
 >    helps there, what that kind asks — of the person, of the data, of the business — and what it
 >    cannot do.
@@ -392,8 +394,8 @@ its catch. The text a format file beside the product skill would hold:
 > what is missing as a question to the person or to a customer. The person reads the model against
 > what they know of the domain; what they correct is evidence like the rest.
 >
-> Depth is paid by its catch: a layer is dug further where digging brings up points, and left where
-> it brings none, its depth said.
+> Depth is paid by its catch: the whole is drawn shallow first, a layer is dug further where digging
+> brings up points, and left where it brings none, its depth said.
 >
 > ## What the product document takes
 >

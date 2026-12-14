@@ -12,8 +12,32 @@
 The person, 2026-12-14, on the points of inefficiency as where the pains lie, and on the agent's
 doubt that the method generalises from one case: «глубина приносит улов в виде точек
 неэффективности. обобщение из моего опыта а не одного случая. это у нас один случай, а что в
-мире?». A discovery is started on it the same evening: a subagent the host starts inside this
-tree, told to read nothing of it, web only, handed the question in general words — someone models
-a domain's work, economy and people, marks where something is lost, and holds that depth pays in
-what it finds; who works this way and what is known of it — with no field and no practice named.
-Its return is filed in this question's evidence as it comes back.
+мире?».
+
+A discovery the same evening, filed whole (evidence): eight practices that find losses by
+modelling real work — value-stream mapping, the theory of constraints, task analysis and
+activity ergonomics, food-loss analysis and market-systems diagnosis, waste accounting and
+time-driven costing, failure demand, soft systems methodology, customer development — and a
+yardstick from design science. Not found: one practice that joins the work, the money between
+businesses and the human load in a single map; and any direct evidence that depth pays for itself.
+The agent's reading, not the pass's:
+
+- **That a marked loss is a pain** every field refuses, each by its own test: only at the
+  constraint; only where it blocks what the customer needs; only where the remedy costs less than
+  the loss; and a deviation may be the adaptation, a buffer the protection, that holds the work up.
+- **On depth** the practices that say anything prescribe a shallow pass over the whole and depth
+  only where it shows the largest loss or the highest risk; two lean the other way — a finer model
+  finds what a coarser hides, a diagnosis stopped early leaves one fighting fires. No study in any
+  field measures what is found against how deep the model went: the person's rule is neither
+  confirmed nor refuted.
+- **On people** one field alone makes strain its centre, and the best-known practice of removing
+  waste is reported to intensify work. Counting a person's reserve beside money is what the found
+  practices lack.
+- **On one case**: by the fields' own measures one mapped stream or one case study is a single
+  observation, and a method stated from it a first step toward a general one. The pass was not
+  told that the method here stands on the person's experience of more than this case.
+
+The draft method was amended by two clauses from it, put to the person: a point names what it
+holds up, and the whole is drawn shallow before any layer is dug.
+
+Evidence: [q-par7jb](evidence/q-par7jb.md)

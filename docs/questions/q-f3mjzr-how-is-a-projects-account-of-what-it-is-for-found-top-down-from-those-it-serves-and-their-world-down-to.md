@@ -89,8 +89,10 @@ digging brings up points; the agent's condition that only what the trial used en
 method is withdrawn: the method stands on the person's experience, and the trial tries its wording.
 What the world's practice shows of finding losses on such a model is
 [q-par7jb](q-par7jb-how-are-the-places-where-a-domain-loses-something-found-on-a-model-of-its-work-and-economy-how-deep-is.md),
-a discovery started. The discovery on kinds came back and stands in q-dj4rmb.
+come back and filed there: no practice joins the work, the money between businesses and the human
+load in one map, and nothing measures what depth finds. The discovery on kinds came back and
+stands in q-dj4rmb, which asks the person what the draft's section on kinds becomes.
 
-Nothing here waits on the person: it waits on DriftSense's trial and on the two discoveries' use.
+Here it waits on DriftSense's trial.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
