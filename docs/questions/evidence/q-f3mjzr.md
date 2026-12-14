@@ -320,8 +320,8 @@ its own; the pains at the points of inefficiency; depth paid by its catch; the k
 questions, no ladder. It stood as a format of seven numbered layers and five sections, 89 lines,
 then 92, and was tried twice on fresh agents (below). Both judges found the model built by it no
 better than one built without it: what paid was a handful of ideas, what cost was the form. It was
-cut to those ideas, 47 lines. The text a file beside the product skill would hold, as it stands
-now:
+cut to those ideas, 47 lines, tried a third time, and mended by that judge to 50. The text a file
+beside the product skill would hold, as it stands now:
 
 > # Product model
 >
@@ -342,29 +342,32 @@ now:
 > money spent that need not be, profit not earned, a loss risked, time, a person's reserve — and a
 > pain of the product document is such a point, confirmed.
 >
-> ## What a model does not skip
+> ## What a model looks for
+>
+> Each of these is written where it shows something, and left out where it shows nothing.
 >
 > - **Whose word.** What the builder knows of the domain stands in one place, apart from what the
 >   project holds, each with how far it is trusted. An account the project wrote to persuade — an
 >   investor, a funder, a customer — is read with whom it was written for, and when. Where two
 >   pieces disagree, the model says which it stands on.
 > - **Who.** Those who carry the work, those who decide, and those who choose and pay are kept
->   apart. A point is confirmed by the one who bears it, never by the project's own account.
+>   apart. A point is confirmed by those who bear it — it says by whom, and by how many — never by
+>   the project's own account.
+> - **Why.** Why the loss happens, down to the mechanism; a solution names the cause it acts on.
 > - **A person's reserve** — where they tire, are worn down, do not cope, what they trust and what
 >   they check again — is counted beside money and never converted into it.
-> - **A loss may be needed.** A buffer or a workaround may be what holds the work up, and someone
->   may live off the loss: a point says so.
+> - **A loss may be needed.** A buffer or a workaround may be what holds the work up, and another
+>   business may earn from the loss.
 > <straw-dog question="q-dj4rmb">
-> - **What a solution does to the work.** A solution is of a kind — it informs, advises, decides or
->   does — and its limits come with the kind: what it leaves the person; whether the one who does
+> - **What a solution does to the work.** Whether a technology is the answer at that point at all;
+>   what of the work the solution takes, and what that leaves the person; whether the one who does
 >   the added work is the one who gains; whether it removes the loss or leans on someone's constant
->   right behaviour; which habits must change before the gain arrives; whether a technology is the
->   answer there at all.
+>   right behaviour; which habits must change before the gain arrives.
 > </straw-dog>
-> - **Where the project stands.** The points it has answered, and those nearest them: the same
->   people, the same process, what is already built.
+> - **Where the project stands.** The points it has built for, whether anything shows them smaller,
+>   and the points nearest them: the same people, the same process, what is already built.
 > - **What does not fit.** A request with no point behind it, a built solution nobody uses, a point
->   no solution touches, a solution the points call for that nobody has asked: each is said.
+>   no solution touches, a solution the points call for that nobody has asked.
 > - **What is not known**, where knowing it would change a point, is a question to the person or to
 >   a customer, and the questions stand in one list.
 >
@@ -619,6 +622,85 @@ D, from words and usage: the roadmap's first item "meets pain 1 where the pain i
 - Split statuses ← "a candidate until the one who bears it confirms it".
 - Leftovers landing on reception ← "whether the one who does the added work is the one who gains".
 - Not traceable: the nine items — D matched each with no model instruction. D's causes, goal and refusal to invent pains came from PRODUCT-FORMAT: "down to the mechanism", "what must not be lost", "no root pain".
+
+### The third trial — the 47-line short text, own knowledge allowed
+
+E is the model built with the short text; D is the second trial's model built without any. The
+judge's report, whole:
+
+**Verdict.** E is not better than D in what it finds; it is a quarter shorter. Both caught all nine things and marked their own knowledge honestly. D goes deeper on mechanism: a causes table, every solution tied to a cause. E is clearer on who bears what, on the loss that is a buffer, and on what could be measured. The instruction shaped E's form and a handful of real observations; it also produced E's few inventions, and it has no sentence for causes, which is where D is stronger.
+
+**a) Inventions**
+
+E, unmarked: "the vet-owner pays" (Mill Lane; its own question 7 asks this); "The owner who misses pays nothing for it"; "the insurer, who lives off the wait"; "The clinic learns nothing back"; two-way SMS "Still 24 hours". Numbers: none changed; derived ones (180, thirteen months, 32, "at most six") are right. Own knowledge: nothing wrong.
+
+D, unmarked: "four clinics of 41 have been heard" (the pack names three: wrong); "A manager wants every slot filled (E6)" (E6 says no such thing, and Q14 is built on it); "losing a client for good" (pack: "often stays"). Own knowledge: K6, "A deposit or prepayment lowers no-shows more than a reminder does", is over-confident at medium.
+
+**b) The nine things** (both "used well" unless said)
+
+1. E: "written three months before the first thing built against no-shows". D: "a missed visit would have to be worth more than three times an attended one".
+2. E: "What is risked without them is the client, not the visit". D: "The book knows only 'empty'"; adds a second reading of the mornings (the surgery block).
+3. E: "*Opened* is not *used*"; "a list to phone lands on the desk". D: "As built it feeds C7 rather than relieving it".
+4. E: "Told by the owner, not by her". D: "heard only asking for features (E7), never on this".
+5. E: "two hours, three resources, and not refillable at a day's notice". D: "Whether Harbour books its surgery in Pawline at all is not held".
+6. E: mentioned, used once: "if they are what drives people out, technology is not the answer here". D: used well: "a limit on every sum below", cited at each sum.
+7. E: "an appointment is not an invoice"; alone notes the roadmap omits "the export three clinics asked for". D: "holds no prices that this model knows of".
+8. E: items 1, 3, 4 tied; item 2 half-hanging: no point named, absent from "The roadmap against the points". D: all four tied to a cause, or to "no recorded pain".
+9. E: three columns per clinic; pet owner "pays the clinic and never Pawline"; one cell invented. D: by role; who pays "is not held"; more honest, less explicit.
+
+**c) What a founder learns**
+
+Both, reasoning down from the domain: surgery is staff-booked, so deposits on online bookings miss Harbour's pain; 24 hours is too late for a theatre. Both, from customers' words and usage: the recall list loads the desk that is already leaving; the booking page broke a practice clinics keep; the book all 41 use has no recorded pain.
+
+Only E: the one who phones recalls is not the one who gains (words); the deck predates any reminder (dates); five measurements the book could give (usage); a missed consultation may be the day's slack (domain).
+
+Only D, or sharper: why clinics took Pawline's diary over their practice system's, which may already do recalls (domain); the busy phone as a cause of silent no-shows, joining the two pains (words); a page cannot triage (domain).
+
+**d) Length**
+
+E: 3,914 words, about 15% filler (the source table restating the pack, kind labels, "who lives off it"). D: 5,232, about 25% (section 2 restates the whole pack; id apparatus; section 10).
+
+**e) Model E against PRODUCT-MODEL.md**
+
+- Paragraph 1, form and length: form only. Every bullet became a section; notes: "I covered every item and kept thin ones thin".
+- Paragraph 2: down, followed thinly ("It earns… It spends… It depends…"); up, followed ("Measured, and what could be"); point and pain, followed ("Confirmed, at one clinic").
+- Whose word: followed: "The model stands on the survey and Harbour".
+- Who: followed, one cell invented: "the vet-owner pays".
+- Reserve: followed: "counted as itself, not as the cost of replacing her".
+- A loss may be needed: followed for the slot ("A loss that is needed"); form only for "live off" ("The project's own pitch has lived off the figure").
+- Solution's kind: kinds in form only ("informs — a shared record"); limits followed ("leans on that each time").
+- Where the project stands: followed: "Answered: none, read strictly".
+- What does not fit: followed, clause by clause.
+- What is not known: followed past the letter: 18 questions, some changing no point.
+- Depth: form only: "dug at three places where two sources met".
+
+**f) Sentences that failed**
+
+- "it informs, advises, decides or does — and its limits come with the kind": kinds undefined, no limit tied to a kind; the calendar "fits none cleanly". Sentence's.
+- "A point is confirmed by the one who bears it, never by the project's own account": who bears a clinic's money; whether support's note is the customer's word; once, or at large. Sentence's.
+- "The points it has answered": built for, or shown smaller? Sentence's.
+- "nothing is filled in to complete it", against the heading "What a model does not skip": every slot was filled. The sentence's contradiction, the author's choice.
+- "someone may live off the loss: a point says so": stretched to the pitch and the absent owner. Author's stretch, invited by the sentence.
+- "dug further only where digging brings up points": unknowable beforehand. Sentence's.
+- "where knowing it would change a point": knowingly exceeded. Author's.
+- "whether a technology is the answer there at all": asks of a point, listed under a solution. Sentence's.
+- Reported unclear, read rightly, each the sentence's: "What the builder knows"; "a pain of the product document is such a point, confirmed"; "what could be and is not"; "which technological solution helps where and how".
+
+**g) What made E worse**
+
+The kind column: labels without use; no solution is classed "advises" or "decides". "Who lives off it": three places, two doubted by their own author, two unmarked assertions. The pays column: unfillable from the pack, filled once by invention. The one list of questions repeats unknowns the points already mark.
+
+**h) Tracing the differences**
+
+To the instruction: E's who-table and "Two losses, two bearers" ("Who"; "A person's reserve"); the buffer framing ("A loss may be needed"); "The one who does the added work is not the one who gains" (the bullet's words); the deck's timing ("and when"); the measurement list ("what could be and is not"); questions to customers ("or to a customer"). E's inventions too (g).
+
+Not to the instruction: the nine catches; D made them all without it. D's advantages come from PRODUCT-FORMAT.md's causes and its author's knowledge. PRODUCT-MODEL.md never asks why a loss happens or which point a solution acts on; hence E's hanging roadmap item 2 and its missing chain of mechanism.
+
+The short text was mended by it: a lens is written where it shows something and left out where it
+shows nothing, the heading no longer saying a model skips none; why a loss happens, and the cause a
+solution acts on; a point confirmed by whom and by how many; the four named kinds dropped, and
+whether a technology is the answer asked first; where the project stands as what it has built for
+and whether anything shows it smaller.
 
 ## The layered form, the second arm at DriftSense — 2026-12-15
 

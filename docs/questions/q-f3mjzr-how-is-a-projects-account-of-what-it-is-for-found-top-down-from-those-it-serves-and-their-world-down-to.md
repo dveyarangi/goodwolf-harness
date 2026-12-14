@@ -142,7 +142,11 @@ could not be applied, what each left to decide, the differences and the person's
 whether either changed a pain, an answer or a priority of its product document, and what documents
 came out. Core writes the method from that; nothing of it is in core's product skill.
 
-A third trial in core, of the short text on the invented material, is with its judge.
+A third trial in core, of the short text on the invented material (evidence): «E is not better than
+D in what it finds; it is a quarter shorter» — clearer on who bears what, on the loss that is a
+buffer and on what could be measured, weaker on mechanism, the text having no sentence for why a
+loss happens. The short text was mended by it and the mended text sent to DriftSense's Product
+session, once.
 
 Here it waits on DriftSense's comparison; nothing waits on the person.
 
