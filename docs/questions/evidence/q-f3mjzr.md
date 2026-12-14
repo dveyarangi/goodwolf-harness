@@ -310,3 +310,76 @@ joining most.
 with ADOPT its agricultural descendant; Zook and Bain adjacency mapping — about one in four adjacency
 moves succeed; Blue Ocean's noncustomer tiers and utility map. Not researched this pass: design
 thinking, QFD, Kano, Theory of Change, systems engineering's concept of operations.
+
+## A draft of the method — 2026-12-14, landed nowhere
+
+Composed by the agent after the person accepted its reading of the task and added two things: the
+people's reserves, and the model as which technological solution, of which kind, helps a real
+problem or process and how. The text a format file beside the product skill would hold:
+
+> # Product model format
+>
+> One record per project, at `docs/product-model.md`: what is real for those the project serves, and
+> which technological solution, of which kind, helps there and how. The product document stands on
+> it. It is built from both ends — down from the domain, up from what the served ask and do — and
+> the two meet at a process or a decision.
+>
+> Every statement names what it stands on: the layer it is derived from, or its source outside —
+> the literature, a customer's word, a measurement — and how far that is trusted. What is not known
+> is written as not known, never filled in.
+>
+> ## Layers
+>
+> 1. **The domain** — the system the served work in: what is done, in what order and season, under
+>    which rules.
+> 2. **Its economies** — the kinds of business in it and those tied to them, as they depend on one
+>    another: where each one's money comes from and goes, at its real size.
+> 3. **Processes and decisions** — from 1 and 2: what is done and decided there, by whom, and what
+>    each costs the business that bears it when it fails, runs late or runs badly.
+> 4. **The people** — who carries each process and decision through a working day, and what it costs
+>    them: where they tire, where they are worn down, where they do not cope, what they trust and
+>    what they check again. A person's reserve is counted beside money and never converted into it.
+> 5. **Where help is worth it** — from 3 and 4: the processes and decisions where a change returns
+>    most, in money or in reserve, against what is done there today without the project.
+> 6. **The solution** — for each place of 5 the project takes: the kind of solution, how exactly it
+>    helps there, what that kind asks — of the person, of the data, of the business — and what it
+>    cannot do.
+> 7. **The position** — the places the project holds, those within reach of them, the adjacent, the
+>    further.
+>
+> ## Kinds of solution
+>
+> A solution's kind is chosen, and its limits come with it. By how much of the process it carries:
+> a record of what was done; a picture of the state; advice on what to do and when; a decision
+> taken within limits the person sets; the doing itself. Each next kind asks less of the person's
+> reserve and more of their trust, and takes more of the liability. By how it reaches the person: a
+> tool of its own, a part of a tool they already use, a person who brings it.
+>
+> ## From below
+>
+> A request, a complaint, a workaround seen in use is evidence. It is placed on a process or
+> decision of layer 3 and a person of layer 4, as the need behind it. One that finds no place shows
+> a hole in the model, mended before the request is answered.
+>
+> ## What the product document takes
+>
+> A pain is a place of layer 5, said as the served feel it, at the size layers 3 and 4 give it; a
+> cause comes from layers 1 to 3; an answer is a solution of layer 6.
+
+Where each joint takes its mechanism from, by the discoveries above — the agent's mapping:
+
+| joint | mechanism |
+|---|---|
+| the domain to its economies | farm typologies; whole-farm and enterprise budgets |
+| the economies to a process's or decision's price | cost-loss and the value of information, taken wider than weather: any protective decision |
+| the interdependencies, the adoption chain | Adner's blueprint |
+| the position, the adjacent | Wardley mapping |
+| the working day, where the work breaks | contextual design |
+| a request to the need behind it | the opportunity tree; market-driven requirements |
+| built and not used, as a check on the whole | agricultural decision-support research |
+| the time to trust | ADOPT |
+
+Not from the discoveries: the ladder of kinds of solution — the agent's background knowledge of
+levels of automation, unchecked, beside FARMSCAPE's move from software to a facilitated
+discussion, which the third pass brought; and layer 4's reserves, which stand on the person's
+words alone.
