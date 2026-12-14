@@ -1,7 +1,7 @@
 # q-umwua5 Does a product document start from the customer's world and economy - who decides and pays, their world, where their money comes in and goes out, what moves their margin - before the product's anchors in it, so that its pains come out at their real share?
 
 - **record of** what it intends to become
-- **part of** q-5wbvz6
+- **part of** q-f3mjzr
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
 - **opened** 2026-12-14T20:03:33Z
