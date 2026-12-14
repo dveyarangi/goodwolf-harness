@@ -801,3 +801,359 @@ differences:
 > A pain is a confirmed point of layer 5, or several the served meet as one, said as they feel it,
 > at the size layers 3 and 4 give it; a cause comes from layers 1 to 3; an answer is a solution of
 > layer 6.
+
+## How the question stood until DriftSense's first report — its `Where it stands` as it read, 2026-12-15
+
+Moved here whole when the question's `Where it stands` was rewritten on DriftSense's report;
+its links re-based, nothing else changed.
+
+The person, 2026-12-14, set the question as it reads now. A project holds uneven inputs — users'
+requests, mostly for a better thing, a button, a report, ACP alone naming a pain at once; a model
+of the farm's reality, from the literature; a model of the economies of different farm businesses,
+a hierarchy of interdependencies; where the product already sits there, what is within reach,
+adjacent, further; the end user's trust and friction, which needs a model of their working day;
+the decision makers' trust — and asks for the methodology that builds a product's model from them,
+by both paths: «я затрудняюсь поверить, что такая или похожая или лучшая методология еще никем не
+разработаны». The customer's world and economy before the product's anchors,
+[q-umwua5](../q-umwua5-does-a-product-document-start-from-the-customers-world-and-economy-who-decides-and-pays-their-world.md),
+is one case of it.
+
+Three discoveries, 2026-12-14, filed as they came back (evidence, and q-umwua5's): no methodology
+in any field searched joins all the inputs; each documented join covers two or three.
+
+The person refused the three options first put on that — a catalogue handed on, nothing composed:
+«то есть ты из всего богатства что притащил решил ничего не делать? и дрифтсенс это просто погода
+для тебя? понятное дело что нужна экономика решения, но она же выводится из экономики домена, бро,
+а не сама по себе возникает». The third pass had been handed «a farm spray-weather company» and
+answered with the weather chain; a decision's economics is derived from the domain's, not an input.
+
+The reading the person accepted the same evening, «да, так гораздо лучше»: the model is a chain of
+derivations — the domain's reality, its economies, the decisions in them and their price, where
+value lies, the product's place, the people, and requests as evidence from below — the two paths
+meeting at the decision, the found methods giving the mechanism of each joint. Their two additions,
+in their words:
+
+- the people: «от чего он устает, где он задолбался, где не тащит … это же люди а не абстрактные
+  машины, в этом вся фишка. мы не работаем со стройной логической системой на уровне конечного
+  пользователя, а с резервами психосоматики»;
+- the model: «модель продукта это то какое и как именно технологическое решение помогает решить
+  реальную проблему или сделать реальный процесс более эффективным. у нас есть иерархия видов
+  продуктовых решений, а не одна форма на все. выбор - и ограничения выбранного вида - это тоже
+  параметр модели».
+
+A draft of the method stands in the evidence, composed by the agent and landed nowhere: seven
+layers — the domain, its economies, processes and decisions, the people, where help is worth it,
+the solution and its kind, the position — what the project already holds placed on them, how the
+model is built, and what the product document takes from it. The ladder of kinds is the agent's
+guess at the person's hierarchy. On a person's reserves no pass brought anything: human factors
+was in none of the three.
+
+The person, the same evening, on trying the layers on the ACP pilot: «не только на пилоте. в
+дрифтсенс уже есть встроеные решения, которые являются подсказками, и другие клиенты со своими
+запросами. модель должна строиться на них всех. опять же, здесь мы строим не модель дрифтсенс, а
+общие правила, метод как строить модель любого домена или продукта. а валидировать метод мы будем
+через проект дрифтсенс и меня на нем». The draft was amended to it: a model stands on all a
+project holds, and says how it is built. The trial is handed to DriftSense's session with the
+person's words, a document of the project's own that the person found — its account of itself to a
+funder, 2023 — and their reminder of the roadmap and the release notes as input; core waits for
+where the draft broke.
+
+The person, 23:05 the same evening, decided where the model lives and added a consideration:
+«да, модель это отдельная запись, и вероятно большая, так что можно подумать и о под-разделении.
+еще одно общее соображение - если у нас в руках модель реальности и экономики, на ней можно
+отметить кандидаты в точки неэффективности - именно там и находятся боли, не? от трат,
+недополучени прибылей до человеческого фактора». The draft was amended to it: the model is a
+record of its own, a directory once it outgrows a file, divided by the domain's parts and not by
+layer — the cut is the agent's proposal, for the trial to show; its fifth layer is the points of
+inefficiency, candidates until evidence confirms them, and the two paths meet there. The agent's
+two riders: a point is a pain only where someone bears and feels it, and what one business loses
+at a point another may live off.
+
+The person, 23:09: «вопрос О подразделении оставим пока открытым, посмотрим какого размера и какие
+документы реально получаются. по видам решений надо сделать исследование. о том как модель мира и
+экономики взаимодействуют с технологией, в общем виде, а не про погоду». The agent's cut by the
+domain's parts left the draft; how a model is divided is
+[q-4sqr2v](../q-4sqr2v-how-is-a-product-model-divided-once-it-outgrows-one-file.md), open until the
+trial shows it. The kinds of solution are
+[q-dj4rmb](../q-dj4rmb-in-what-kinds-does-a-technological-solution-enter-a-point-of-inefficiency-in-a-model-of-a-domain-and.md),
+with a discovery started; the draft's ladder stands as a straw dog bound to it.
+
+Asked whether they overcomplicate, the agent answered no in substance and named two risks — no
+rule for when a layer is filled enough, and a general method written before one model exists. The
+person, 23:15, to both: «Нет правила остановки - значит есть правило глубины. глубина приносит
+улов в виде точек неэффективности. обобщение из моего опыта а не одного случая. это у нас один
+случай, а что в мире?». The draft took the first as its rule of depth — a layer is dug where
+digging brings up points; the agent's condition that only what the trial used enters the general
+method is withdrawn: the method stands on the person's experience, and the trial tries its wording.
+What the world's practice shows of finding losses on such a model is
+[q-par7jb](../q-par7jb-how-are-the-places-where-a-domain-loses-something-found-on-a-model-of-its-work-and-economy-how-deep-is.md),
+come back and filed there: no practice joins the work, the money between businesses and the human
+load in one map, and nothing measures what depth finds. The discovery on kinds came back and
+stands in q-dj4rmb; on the person's word the draft's section on kinds is questions asked of a
+solution, no ladder.
+
+The person, 23:26: «так как дрифтсенс сделает пробу без нашей новой методологии?». As it stands
+DriftSense's session holds a pointer to the draft in this question's evidence — a blockquote in
+another tree's record, amended five times in the evening — and nothing in its own tree's harness
+reaches it: the trial would try one session's reading of a document, not the method as an agent
+receives it.
+
+The agent put two ways — core lands the draft now as the product skill's file for the model, a
+straw dog, tried first on fresh agents, DriftSense taking it by an update; or the draft goes to
+DriftSense as a file outside the harness. The person, 23:28: «Да, записывай».
+
+It is not landed. Two trials on fresh agents (evidence), each judged by a third that was given no
+conclusion: a model built by the seven-layer format was no better for its reader than one built
+without it — «the instruction bought exactness, a few sharp phrasings and one new question, and
+paid for them with about a third filler»; mended and tried again with the author's own knowledge of
+the domain allowed, the same — «C is not better than D». What traced to the draft and to nothing
+else, in both: a loss that is slack the work needs; who lives off a loss; a person's reserve kept
+apart from money; a point confirmed by the one who bears it; whether the one who does the added
+work is the one who gains; an account written to persuade read with its date. What cost: layers as
+sections to fill, every piece placed, every statement tagged, seven questions asked of every
+solution. The agent without the draft did the rest unaided, from the product format and one
+sentence of task.
+
+The draft is cut to those ideas — what the model is, the two ends it is built from, eight things
+a model does not skip, the rule of depth; 47 lines, no layers to fill — and a third trial is
+started on it. DriftSense's trial moved, on the person's word, to its new Product session.
+
+Asked whether the short form lands in core if the third trial holds, or nothing lands until
+DriftSense has tried it, the person, 23:58: «Нет, сначала DriftSense». Nothing is in core's
+product skill. The short text went whole, in a message, to DriftSense's Product session, the
+seven-layer draft withdrawn, with where the two verdicts stand and what core asks back: what of the
+text was used and what not, a sentence that could not be applied, what it left to decide, whether
+the model changed a pain, an answer or a priority of DriftSense's product document, and what
+documents came out. Core writes the method from that.
+
+The person, a minute later: «так как ты узнаешь, если дрифтсенс получает только короткую форму?».
+It would not be known: a trial of the short text alone says whether the short text works, never
+whether the layers would have paid at DriftSense's size — the one thing the invented half-page
+could not show.
+
+Asked how the two forms are compared there, the person, 2026-12-15 00:01: «Да, двумя врозь». Two
+fresh agents in DriftSense's tree build its model apart on the same material, one by the short
+text, one by the layered — both in the evidence — a third writes where they differ, and the person
+reads the differences and says which are true of the domain. DriftSense's Product session holds
+both texts and that order, builds neither itself, and reports back per form: what was used, what
+could not be applied, what each left to decide, the differences and the person's word on them,
+whether either changed a pain, an answer or a priority of its product document, and what documents
+came out. Core writes the method from that; nothing of it is in core's product skill.
+
+A third trial in core, of the short text on the invented material (evidence): «E is not better than
+D in what it finds; it is a quarter shorter» — clearer on who bears what, on the loss that is a
+buffer and on what could be measured, weaker on mechanism, the text having no sentence for why a
+loss happens. The short text was mended by it and the mended text sent to DriftSense's Product
+session, once.
+
+Here it waits on DriftSense's comparison; nothing waits on the person.
+
+## DriftSense's report on the first pass of the two-arm trial — 2026-12-15
+
+From DriftSense's Product session, received 01:14, sent on the person's word before DriftSense's
+own alignment goes on. It stands as it came, save three kinds of omission, each marked `[…]` with
+what was there: the path of the trial's files, which lies in a home directory; facts of
+DriftSense's product and customers, which are DriftSense's and are kept in its own record, its
+`docs/questions/evidence/q-4zajbq.md`; nothing else. The trial's files — the material both
+builders got, each arm's model and notes, the list of differences — are in DriftSense's
+side-session notes, their path in the message.
+
+> The person, 2026-12-15 01:11: «your task here is less building the comprehensive model from
+> one-shot, and more to probe the product methodology for harness core. you should report to it
+> before we continue aligning on DriftSense-specific parts». They have not yet said which
+> differences are true of the domain, nor which model DriftSense keeps; both wait.
+>
+> All files: […the path] — material.md (what both builders got), arm-layered/ and arm-short/
+> (product-model.md, notes.md each), compare/differences.md (A = layered, B = short), and this
+> report as report-to-core-2026-12-15.md. Recorded in DriftSense's
+> docs/questions/evidence/q-4zajbq.md.
+>
+> 1. HOW IT RAN
+> - Two fresh agents apart, same material file, same brief but for the text. Third fresh agent:
+>   both models as A and B, the material, no conclusion, not told the forms.
+> - The short arm built by the text of 23:59, not the mended one: it had started. So «Why», «by
+>   whom and by how many», and the dropped four kinds are untried here.
+> - Unequal: the short builder's Notion reading was cut by the workspace's query allowance; the
+>   layered builder read all of it.
+> - Decided by me, the texts and your order being silent: builders add domain knowledge from what
+>   they know, no web search; no domain boundary given; both kept from the question's own files;
+>   my first gathering given to both as a map.
+>
+> 2. WHAT CAME OUT, AND AT WHAT SIZE
+> - One file each. Layered: 559 lines, about 7,400 words, the seven layers plus three sections of
+>   its own (what found no place, questions, what the product document could take); 12 named
+>   points; 15 questions. Short: 296 lines, about 7,500 words, ten sections of its own making; 13
+>   numbered points; 16 questions. Same size in words.
+> - Differences: 197 lines, 112 items. 11 agreements; 33 points one holds and the other lacks (15
+>   layered only, 18 short only); 22 matters they state differently; 22 unsupported statements (7
+>   layered, 9 short, 6 both); filler 12–16% of the layered, 10–13% of the short; 21 readings
+>   beyond the material (12 layered, 9 short).
+> - Both, apart, reached the same main readings: […three readings of DriftSense's product].
+> - Layered alone: […four matters, the first a customer's money in figures]. Short alone: […five
+>   matters, among them checks in the product's code, who speaks against who bears, and a
+>   customer's answers read as written to persuade].
+>
+> 3. WHERE BOTH TEXTS BROKE
+> a. The down half was hardly built. The layered model's economy is a table of words, most rows
+> with no footing and three mostly dashes; the short model has no section on a farm's economy.
+> Both texts say «how its businesses earn, spend and depend on one another» and neither says where
+> that comes from when the project does not hold it. My bar on the web made it worse. The points
+> came bottom-up from customers and were then worded generally; their size and rank come from no
+> economy.
+> b. «Confirmed». Both texts make a pain a point, confirmed; both builders had to invent grades.
+> Layered: confirmed on a customer's word relayed by staff, said with each. Short: confirmed /
+> reported / claimed / supposed, relayed being «reported». Also met by both: the one who speaks is
+> often not the one who bears. The person, asked which, 00:56: «both» — read by me as both count
+> and a point says which it stands on.
+> c. Size. The short builder took the person's word of 2026-12-14 (a cost with no size has no
+> place) and wrote no pain at all; the layered one offered four, unsized. The person, 01:01, asked
+> whether a confirmed point with no size in money may stand as a pain: «yes».
+> d. A kind neither text has. The person, same message: «not everything abou the pain, some are
+> about incencitive to use». Both models touch it only where the one who records is not the one
+> who gains. My reading — what brings a person to the product and keeps them in it, apart from a
+> loss felt at the outcome — is mine and not yet confirmed by the person.
+> e. The general point and its cases. Both models word their points of the domain, and I then put
+> to the person «the seven confirmed points» as customers' cases. The person, 01:03: «how are you
+> down to specifics again here? what are those "points"? did you not derive anythig from the
+> generic model?» and 01:11: «the points you specified earlier actually have their place too, but
+> they are specifics or children or instances of more generic points, supporting the parent.»
+> Neither text says a point is stated of the domain with the customers' cases under it as what
+> confirms it; «a pain is such a point, confirmed» let me take what confirms for what is
+> confirmed. Registered in DriftSense's docs/rule-failures.md as a strike of «A product document
+> written with causes and one customer's case as its pains»; the amendment it proposes is to your
+> text.
+> f. One pass. The person, 01:11: «we are inside probe loop right now. and obviously one pass
+> cannot build the entire model. instead it should raise questions to prove hypotheses and drill
+> down investigations, right?» Both texts close on a list of questions, and both frame the output
+> as the model. Neither says a pass ends in hypotheses and the investigations that would prove
+> them, nor what the next pass takes up.
+> g. Depth. The layered builder: its length «is not shallow»; «every piece placed» put the length
+> in layer 5, and the two customers with most evidence brought most of the points. The comparison
+> found each model's top-down tables the larger part of its filler.
+>
+> 4. SENTENCES THE BUILDERS COULD NOT APPLY OR READ TWO WAYS (whole in each notes.md)
+> - Layered: «placed where it is used, and nowhere twice» against «every statement names what it
+>   stands on» (it took: one point per piece); a built solution or roadmap item has no person and
+>   states no need; «who lives off it» and «slack» against «nothing is filled in» (the second
+>   governed); whether […an earlier pilot] is «seen in use» or the project's own account (it took
+>   the second, which leaves that point unconfirmed); «several the served meet as one» could not
+>   be judged; who «those the project serves» are is not said; whether one customer is enough to
+>   confirm; whether the person's own words confirm (it took them as the project's account); layer
+>   6 written by solution, not by point, one solution answering three.
+> - Short (unmended): «confirmed by the one who bears it» against a word relayed by staff; points
+>   reached from one end only; the four kinds — […one built solution] advises and reads as a
+>   decision, and a record is a fifth thing, work now for another's reading later; «answered» as
+>   built for or as a loss shown smaller (it took a middle sense, nothing being measured); who
+>   gains from a loss is almost never in the records; «measured in use» without reach of
+>   production data.
+> - Used: every layer and every question on kinds at least once, the builder says each only where
+>   it decided something; every sentence of the short text but as above. Used thinly in both:
+>   amounts, a person's reserve.
+>
+> 5. THE PRODUCT DOCUMENT
+> Unchanged. Both models read its one pain as […one of their points] seen from inside the
+> product. Neither changed a pain, an answer or a priority yet; what they put to the person is
+> […two matters of DriftSense's product].
+>
+> 6. THE COMPARISON ITSELF
+> A 112-item list was not what the person judged by. They ruled on two definitions and on my
+> slip, and have opened neither arm's detail. The third agent's checks cost as much as a build
+> (about 25 minutes, six checkers).
+>
+> The question to you: does DriftSense's next pass run on changed texts from you, or on these?
+
+Read by core beside the report, in the trial's files: both builders' notes whole, the headings of
+both models, and the opening and first section of the list of differences. The section on the
+domain's economies is 33 lines of 559 in the layered model; the short model's whole top-down
+section is 17 of 296.
+
+## The text after DriftSense's report — 2026-12-15, landed nowhere
+
+The short text, amended by the report; 70 lines against 50. Sent whole to DriftSense's Product
+session for its next pass. What each finding changed:
+
+| the report's finding | what the text now says | on whose word |
+|---|---|---|
+| a. the down half hardly built, with no source named | the down half is drawn from what the builder knows and what is published, looked up, each statement with its source; it gives where such a business loses and how large that is; no row without footing | the agent's, on the person's word of 2026-12-14 that a decision's economics is derived from the domain's |
+| b. «confirmed» had no grades, and who speaks is not who bears | a case says who spoke and how many bear it, each counting as what it is; the project's own account and the builder's knowledge bear out nothing; the one who speaks and the one who bears are kept apart | the person's «both», as DriftSense's session read it |
+| c. a point with no size | a pain may stand before its size is known, the size then a question | the person's «yes» |
+| d. a kind neither text has | what brings a person to use it, written beside the points | the person's «some are about incencitive to use»; the wording stands on DriftSense's reading, not yet confirmed |
+| e. the general point and its cases | a point is stated of the domain, the customers' cases under it as what bears it out; a point no case bears out is a hypothesis | the person's «specifics or children or instances of more generic points, supporting the parent» |
+| f. one pass | a model is built in passes; a pass ends in hypotheses and the investigations that would prove them, the person choosing among them | the person's «one pass cannot build the entire model … raise questions to prove hypotheses and drill down investigations» |
+| g. depth | the rule of depth moved into the pass; the first pass is shallow | — |
+| who «those the project serves» are | the model says whom it takes as served, and whom not | the layered builder's notes |
+
+Left out of the text: the bullet on what is not known and the closing paragraph on depth, both now
+in the pass; the sentence that a point is confirmed by those who bear it, now in the point.
+
+> # Product model
+>
+> The record the product document stands on: what is real for those the project serves, where
+> something is lost there, and which technological solution helps where and how. One record per
+> project, apart from the product document.
+> <straw-dog question="q-4sqr2v">
+> It lives at `docs/product-model.md`, one file.
+> </straw-dog>
+> Its form is the project's: it is as long as what it finds, and nothing is filled in to complete it.
+>
+> ## The two ends, and the point
+>
+> **Down, from the domain.** How the domain's work is done and how its businesses earn, spend and
+> depend on one another, to the processes and decisions inside them and what each costs when it goes
+> wrong. A project's records seldom hold this. It is drawn from what the builder knows and from what
+> is published of the domain, looked up, each statement with its source and how far it is trusted;
+> and it gives where a business of this kind loses, and how large that is among its costs. What it
+> cannot size it asks; it writes no row it has no footing for.
+>
+> **Up, from the project.** Everything the project holds — the solutions already built, each a hint
+> at the need it was built for; every customer, and what each asks, complains of and works around;
+> the roadmap and the release notes; what the project told others of itself; what was measured in
+> use, and what could be and is not.
+>
+> **A point** is where the two meet: a place where a business of this kind loses something — money
+> spent that need not be, profit not earned, a loss risked, time, a person's reserve. It is stated
+> of the domain, not of a customer, and the customers' cases stand under it as what bears it out: a
+> case is one customer's instance, never the point itself. A case says who spoke — the one who bears
+> the loss, another of the customer's people, the project's staff passing a customer's word on — and
+> how many bear it; each counts, said as what it is. The project's own account of itself and the
+> builder's knowledge bear out nothing. A point no case bears out is a hypothesis. A pain of the
+> product document is a point that cases bear out; it may stand before its size is known, the size
+> then being a question.
+>
+> ## A pass
+>
+> A model is built in passes, and no pass finishes it. The first draws the whole shallow from both
+> ends and ends in hypotheses: the points, each with the cases it has and what would bear it out or
+> refute it, and the investigations that would — a question to the person or to a customer, a
+> reading of what the project already stores, a search of what is published — in one list. The
+> person chooses among them; a later pass carries some out and rewrites the model by what they
+> brought. Depth is paid by its catch: a place is dug further only where digging brings up points.
+>
+> ## What a model looks for
+>
+> Each of these is written where it shows something, and left out where it shows nothing.
+>
+> - **Whose word.** What the builder knows of the domain stands in one place, apart from what the
+>   project holds, each with how far it is trusted. An account the project wrote to persuade — an
+>   investor, a funder, a customer — is read with whom it was written for, and when. Where two
+>   pieces disagree, the model says which it stands on.
+> - **Who.** The model says whom it takes as those the project serves, and whom not. Those who carry
+>   the work, those who decide, and those who choose and pay are kept apart; so are the one who
+>   speaks of a loss and the one who bears it.
+> - **Why.** Why the loss happens, down to the mechanism; a solution names the cause it acts on.
+> - **A person's reserve** — where they tire, are worn down, do not cope, what they trust and what
+>   they check again — is counted beside money and never converted into it.
+> - **A loss may be needed.** A buffer or a workaround may be what holds the work up, and another
+>   business may earn from the loss.
+> <straw-dog question="q-dj4rmb">
+> - **What a solution does to the work.** Whether a technology is the answer at that point at all;
+>   what of the work the solution takes, and what that leaves the person; whether the one who does
+>   the added work is the one who gains; whether it removes the loss or leans on someone's constant
+>   right behaviour; which habits must change before the gain arrives.
+> </straw-dog>
+> - **What brings a person to use it.** A loss removed is not the only reason a solution is used:
+>   what gives the one who must use it cause to begin, and to go on, is written beside the points.
+> - **Where the project stands.** The points it has built for, whether anything shows them smaller,
+>   and the points nearest them: the same people, the same process, what is already built.
+> - **What does not fit.** A request with no point behind it, a built solution nobody uses, a point
+>   no solution touches, a solution the points call for that nobody has asked.
