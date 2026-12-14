@@ -1,10 +1,9 @@
-# q-f3mjzr How is a project's account of what it is for found top-down - from those it serves and their world, down to what the product must do - rather than outward from the product?
+# q-f3mjzr What methodology builds a product's model from what the project knows - its users' requests, a model of the customer's reality and of the economies tied to it, where the product sits in them and what lies near, the end user's working day, trust and friction, the decision maker's trust - and joins the path from the customer with the path from the product?
 
 - **record of** what it intends to become
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -32,12 +31,16 @@ product's anchors — the agent's reading, not the passes':
   account is found bottom-up from what was observed and only read top-down; it is kept, not written
   once. No source compares a top-down order against a product-outward one for bias.
 
-Asks the person what is done with it: (a) the format gains a top-down skeleton — those served by
-role, their world and economy, their losses at real size from their own evidence, their next-best
-alternative, then the pains, and the answers where the product changes a decision; (b) the format
-stands and the skill gains how pains are found — from those served, from evidence of past
-specifics, ranked by size; (c) DriftSense first tries the five steps with what is missing, on its
-richest pilot, and core's format follows what the trial shows. Recommended: (c) — no field shows
-the order alone removes the bias, and one tried account weighs more than a skeleton drawn ahead.
+The person, the same evening, on that reading: the direction was never the question — the five
+steps were a sketch of a structure, plainly incomplete; what is gathered is the customer's economy
+and adoption, not the product; both paths are likely needed, and «я затрудняюсь поверить, что
+такая или похожая или лучшая методология еще никем не разработаны». The inputs they name, uneven
+and not whole: users' requests, mostly for a better thing, a button, a report — ACP alone named a
+pain at once; a model of the farm's reality, from the literature; a model of the economies of
+different farm businesses, not one player, all tied to it — a hierarchy of interdependencies;
+where the product already sits in that economy, what is within reach, adjacent, further; the end
+user's trust and friction, which needs a model of their working day; the decision makers' trust,
+in weather data for one. The question is reworded to it. Next: a third discovery, for
+methodologies that join such inputs into one product model.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
