@@ -4,6 +4,7 @@
 - **part of** q-f3mjzr
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
+- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T21:09:55Z
 - **struck** 0, last 2026-12-14T21:09Z
 
