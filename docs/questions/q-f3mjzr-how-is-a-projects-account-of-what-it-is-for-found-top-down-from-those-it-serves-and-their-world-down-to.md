@@ -101,10 +101,27 @@ another tree's record, amended five times in the evening — and nothing in its 
 reaches it: the trial would try one session's reading of a document, not the method as an agent
 receives it.
 
-Asks the person how the method reaches DriftSense for the trial: (a) core lands the draft now as
-the product skill's format file for the model, a straw dog bound to this question, the skill
-naming its use, tried first on fresh agents, and DriftSense takes it by an update of its harness
-copy — recommended; (b) the draft goes to DriftSense as a file of its own, outside the harness,
-core landing nothing until the trial is over.
+The agent put two ways — core lands the draft now as the product skill's file for the model, a
+straw dog, tried first on fresh agents, DriftSense taking it by an update; or the draft goes to
+DriftSense as a file outside the harness. The person, 23:28: «Да, записывай».
+
+It is not landed. Two trials on fresh agents (evidence), each judged by a third that was given no
+conclusion: a model built by the seven-layer format was no better for its reader than one built
+without it — «the instruction bought exactness, a few sharp phrasings and one new question, and
+paid for them with about a third filler»; mended and tried again with the author's own knowledge of
+the domain allowed, the same — «C is not better than D». What traced to the draft and to nothing
+else, in both: a loss that is slack the work needs; who lives off a loss; a person's reserve kept
+apart from money; a point confirmed by the one who bears it; whether the one who does the added
+work is the one who gains; an account written to persuade read with its date. What cost: layers as
+sections to fill, every piece placed, every statement tagged, seven questions asked of every
+solution. The agent without the draft did the rest unaided, from the product format and one
+sentence of task.
+
+The draft is cut to those ideas — what the model is, the two ends it is built from, eight things
+a model does not skip, the rule of depth; 47 lines, no layers to fill — and a third trial is
+started on it. DriftSense's trial moved, on the person's word, to its new Product session.
+
+Asks the person: whether the short form lands in core if the third trial holds, or nothing lands
+until DriftSense's Product session has tried it as a document.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)

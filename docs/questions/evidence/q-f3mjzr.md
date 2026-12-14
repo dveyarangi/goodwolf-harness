@@ -313,108 +313,63 @@ thinking, QFD, Kano, Theory of Change, systems engineering's concept of operatio
 
 ## A draft of the method — 2026-12-14, landed nowhere
 
-Composed by the agent after the person accepted its reading of the task and added two things: the
-people's reserves, and the model as which technological solution, of which kind, helps a real
-problem or process and how. Amended the same evening on the person's word that a model is built on
-all a project holds — its built solutions, every customer, the roadmap, the release notes — and
-that the method is for any domain or product; and again on their word that the model is a
-record of its own, likely large and divided, and that the pains lie at the points of inefficiency
-marked on it; a third time: how a large model is divided is left open until the trial shows
-what documents result, and the kinds of solution wait on a discovery; a fourth: depth is paid by
-its catch; and by two clauses from the discovery of how others find losses — a point names what it
-holds up, the whole is drawn shallow first; and, on the person's word, its section on kinds
-rewritten as questions asked of a solution, from the discovery on kinds. The text a format file
-beside the product skill would hold:
+Composed by the agent after the person accepted its reading of the task, and amended through the
+evening on their word: the people's reserves; the model as which technological solution, of which
+kind, helps a real problem or process and how; a model built on all a project holds; a record of
+its own; the pains at the points of inefficiency; depth paid by its catch; the kinds of solution as
+questions, no ladder. It stood as a format of seven numbered layers and five sections, 89 lines,
+then 92, and was tried twice on fresh agents (below). Both judges found the model built by it no
+better than one built without it: what paid was a handful of ideas, what cost was the form. It was
+cut to those ideas, 47 lines. The text a file beside the product skill would hold, as it stands
+now:
 
-> # Product model format
+> # Product model
 >
-> One record per project, apart from the product document, which stands on it: what is real for
-> those the project serves, and which technological solution, of which kind, helps there and how. It
-> is built from both ends — down from the domain, up from what the project already holds — and the
-> two meet at a point of inefficiency.
->
+> The record the product document stands on: what is real for those the project serves, where
+> something is lost there, and which technological solution helps where and how. One record per
+> project, apart from the product document.
 > <straw-dog question="q-4sqr2v">
 > It lives at `docs/product-model.md`, one file.
 > </straw-dog>
+> Its form is the project's: it is as long as what it finds, and nothing is filled in to complete it.
 >
-> Every statement names what it stands on: the layer it is derived from, or its source outside —
-> the literature, a customer's word, a measurement — and how far that is trusted. What is not known
-> is written as not known, never filled in.
+> It is built from both ends. Down: from how the domain's work is done and how its businesses earn,
+> spend and depend on one another, to the processes and decisions inside them and what each costs
+> when it goes wrong. Up: from everything the project holds — the solutions already built, each a
+> hint at the need it was built for; every customer, and what each asks, complains of and works
+> around; the roadmap and the release notes; what the project told others of itself; what was
+> measured in use, and what could be and is not. The two meet at a point where something is lost —
+> money spent that need not be, profit not earned, a loss risked, time, a person's reserve — and a
+> pain of the product document is such a point, confirmed.
 >
-> ## Layers
+> ## What a model does not skip
 >
-> 1. **The domain** — the system the served work in: what is done, in what order and season, under
->    which rules.
-> 2. **Its economies** — the kinds of business in it and those tied to them, as they depend on one
->    another: where each one's money comes from and goes, at its real size.
-> 3. **Processes and decisions** — from 1 and 2: what is done and decided there, by whom, and what
->    each costs the business that bears it when it fails, runs late or runs badly.
-> 4. **The people** — who carries each process and decision through a working day, and what it costs
->    them: where they tire, where they are worn down, where they do not cope, what they trust and
->    what they check again. A person's reserve is counted beside money and never converted into it.
-> 5. **Points of inefficiency** — marked on 1 to 4 wherever something is lost: money spent that
->    need not be, profit not earned, a loss risked, time, a person's reserve. Each names who bears
->    it, who lives off it and what it holds up — a buffer, a workaround that keeps the work going —
->    and is a candidate until what the project holds, or a customer, confirms it. Ranked by what a
->    change there returns against what is done today without the project.
-> 6. **The solution** — for each point of 5 the project takes: the kind of solution, how exactly it
->    helps there, what that kind asks — of the person, of the data, of the business — and what it
->    cannot do.
-> 7. **The position** — the points the project holds, those within reach of them, the adjacent, the
->    further.
->
-> ## Kinds of solution
->
-> A solution's kind is chosen, and its limits come with it.
+> - **Whose word.** What the builder knows of the domain stands in one place, apart from what the
+>   project holds, each with how far it is trusted. An account the project wrote to persuade — an
+>   investor, a funder, a customer — is read with whom it was written for, and when. Where two
+>   pieces disagree, the model says which it stands on.
+> - **Who.** Those who carry the work, those who decide, and those who choose and pay are kept
+>   apart. A point is confirmed by the one who bears it, never by the project's own account.
+> - **A person's reserve** — where they tire, are worn down, do not cope, what they trust and what
+>   they check again — is counted beside money and never converted into it.
+> - **A loss may be needed.** A buffer or a workaround may be what holds the work up, and someone
+>   may live off the loss: a point says so.
 > <straw-dog question="q-dj4rmb">
-> No one ladder orders the kinds; a solution at a point answers each of these:
->
-> - **Whether a technology is the answer** — or the thing is better not done, the process changed, a
->   missing institution built.
-> - **What of the work it takes** — gathering what is known, reading it, choosing what to do, doing
->   it — and what that leaves the person: one left to watch takes over at the hardest moment.
-> - **What it does to the task, and for whom** — takes it from a person, strengthens them in it,
->   makes a new one, or only moves its cost onto another; and whether the one who does the added
->   work is the one who gains.
-> - **Which limitation it removes**, and which rules and habits built round that limitation must
->   change before the gain arrives.
-> - **How much is rebuilt round it** — dropped into one step, or the process, or the dealings
->   between businesses.
-> - **What it leans on** — it removes the loss, or leaves it and asks a person's constant right
->   behaviour; and what it needs that someone else holds.
-> - **How it reaches the person** — a tool of its own, a part of one they already use, a person who
->   brings it.
+> - **What a solution does to the work.** A solution is of a kind — it informs, advises, decides or
+>   does — and its limits come with the kind: what it leaves the person; whether the one who does
+>   the added work is the one who gains; whether it removes the loss or leans on someone's constant
+>   right behaviour; which habits must change before the gain arrives; whether a technology is the
+>   answer there at all.
 > </straw-dog>
+> - **Where the project stands.** The points it has answered, and those nearest them: the same
+>   people, the same process, what is already built.
+> - **What does not fit.** A request with no point behind it, a built solution nobody uses, a point
+>   no solution touches, a solution the points call for that nobody has asked: each is said.
+> - **What is not known**, where knowing it would change a point, is a question to the person or to
+>   a customer, and the questions stand in one list.
 >
-> ## What the project already holds
->
-> Everything the project holds is evidence, and the model is built on all of it, never on one
-> customer: the solutions already built, each a hint at the place it was built for; every customer,
-> and what each asks, complains of and works around; the roadmap and the release notes — what was
-> promised and what shipped, in their order; the accounts the project gave of itself to others — an
-> investor, a funder, a customer — each read with whom it was written to persuade, and when; what
-> was seen and measured in use.
->
-> Each piece is placed on a process or decision of layer 3, a person of layer 4 and the point of
-> layer 5 it speaks of, as the need behind it; a candidate point it lands on is confirmed by it. A
-> request that finds no place shows a hole in the model, mended before the request is answered. A
-> built solution that finds no place is said so.
->
-> ## Building it
->
-> Gather what the project holds and place it; derive the layers down from the domain and mark the
-> points; where the two do not meet — a candidate nothing confirms, evidence with no point — write
-> what is missing as a question to the person or to a customer. The person reads the model against
-> what they know of the domain; what they correct is evidence like the rest.
->
-> Depth is paid by its catch: the whole is drawn shallow first, a layer is dug further where digging
-> brings up points, and left where it brings none, its depth said.
->
-> ## What the product document takes
->
-> A pain is a confirmed point of layer 5, or several the served meet as one, said as they feel it,
-> at the size layers 3 and 4 give it; a cause comes from layers 1 to 3; an answer is a solution of
-> layer 6.
+> Depth is paid by its catch: the whole is drawn shallow first, and dug further only where digging
+> brings up points.
 
 Where each joint takes its mechanism from, by the discoveries above — the agent's mapping:
 
@@ -429,7 +384,239 @@ Where each joint takes its mechanism from, by the discoveries above — the agen
 | built and not used, as a check on the whole | agricultural decision-support research |
 | the time to trust | ADOPT |
 
-The section on kinds stands on the discovery filed in q-dj4rmb's evidence; its last line, how a
-solution reaches the person, on the third pass above — the advice channel, FARMSCAPE's move from
-software to a facilitated discussion. Layer 4's reserves stand on the person's words, and on the
-one field the discovery in q-par7jb's evidence found that makes strain its centre.
+The lens on what a solution does to the work stands on the discovery filed in q-dj4rmb's evidence.
+A person's reserve stands on the person's words, and on the one field the discovery in q-par7jb's
+evidence found that makes strain its centre. The seven-layer text that was tried is in this
+file's history, commits 7d9838dd and before.
+
+## Two trials of the draft on fresh agents — 2026-12-14
+
+Before landing, on the person's «Да, записывай» to core landing the draft as the product skill's
+file for the model. Each trial: two subagents started inside this tree and told to read nothing of
+it, each given the same 539-word account of an invented company — software for veterinary clinics,
+its built features with their usage, customers' words, release notes, a roadmap, an investor deck,
+a trade survey — with nine things planted for a careful reader; one given the product skill with
+the draft beside it, the other the product skill as it is and the task in one sentence — the record
+the product document stands on, what is real for those the project serves and which technological
+solution helps there and how. A third subagent judged both against the material, then the draft's
+sentences against what its reader made of them; it was given the planted items and no conclusion.
+
+### The first trial — the 89-line format, outside knowledge barred
+
+A is the model built with the draft, B without. The judge's report, whole, its headings set two
+levels down:
+
+**Verdict.** A is not better than B for a founder. A is stricter about what is known; B says more that can be acted on, in 63% of the length. The instruction bought exactness, a few sharp phrasings and one new question, and paid for them with about a third filler.
+
+#### PART 1
+
+##### Model A (6,482 words; the pack is 539)
+
+**a) Inventions, unmarked**
+- "his words", "which he lives" — neither Dr. Okafor's nor the Mill Lane owner's sex is given.
+- "and it works" (holding slots empty without the page).
+- "the recall call is today the only way a vaccination reminder reaches an owner".
+- "the reminder already took what forgetting accounts for".
+- "everything else built reads from it".
+- "the unwritten ones in the receptionist's and the vet's heads — keep the mornings, put the surgery where the theatre is free".
+- "a payment provider — and a rule for refunds"; "and a carrier"; "asks her to label each visit, every time"; "Bears it: the clinic, and the animal".
+- "what is built treats it no differently from a consultation" (hedged elsewhere as Q3).
+
+Numbers: none changed. "about 180" and "four fifths" are derived and marked. Loose: 9% becomes "a tenth", 30% "a third".
+
+**b) Treatment**
+1. Used well: "'30% of revenue' stands on nothing held: the survey gives 9% of visits, not of revenue"; deck written "three months before the reminders shipped".
+2. Used well, though ranked 4th of 7: "made by the project's own solution taking a buffer for idle capacity".
+3. Used well: "The one who does the added work is not the one who gains"; "The project holds a channel to the owner; the list does not use it."
+4. Used well: "said by her employer, not by her"; "does not say one causes the other"; her requests are "a hole in the model, not a point".
+5. Used well, rank 1: the reminder "cannot, at 24 hours, give a clinic time to fill a two-hour theatre block".
+6. Used well: "in money: not known, since nurse pay and theatre cost are not known"; Q18.
+7. Used well: export "three clinics asked; not on the roadmap"; insurance "on the founder's memory alone", form "does not touch the 30 to 60 days".
+8. All four tied or declared hanging: deposits "reaches only visits booked online: 9 clinics of 41"; two-way SMS "adds to I2"; insurance "a candidate nothing confirms"; labels "on no point".
+9. Users kept apart (six persons, decisions assigned). Who chooses Pawline: missed; only "What does a clinic pay Pawline… who pays for each text?"
+
+**c) What a founder learns**
+- Recall should go over the SMS channel already built.
+- The recall list and two-way SMS both load the receptionist who is leaving.
+- Deposits probably miss surgery.
+- One missing fact in the book — what kind of slot or visit — sits behind surgery no-shows, emergency slots and perhaps colour labels.
+- A no-show's empty slot may be where walk-ins are seen (Q15).
+- A fifth of revenue (medicines and food) is untouched.
+- The appointment book has no named loss under it.
+
+**d) Filler: about 35%.** Layers 1–2 are the pack restated plus "not known"; P9–P12 and H3–H5 are empty; "Lives off it: no one known" appears five times; the seven-question lists have empty answers; a 20-row placement table repeats the body.
+
+##### Model B (4,060 words)
+
+**a) Inventions, unmarked**
+- "the owner trains the next".
+- "Three more asked for an export" (assumes they are not the named clinics).
+- "its owner puts it down to the phone" (the owner states no cause).
+- "Pawline has no count of its own of missed visits"; "No rate before and after was measured anywhere" (its own Q2 asks this).
+- "the surgeon", cited to Harbour, who named only theatre and nurse.
+- "Every change to a visit comes in by phone"; "Every free slot is offered".
+- "not Pawline's clinics" (of the survey); "every visit, surgery included"; "every other answer works on the bookings it holds".
+
+Numbers: "about one visit in eight" becomes "12.5%". Its own "about 7%… no more than 9%" of revenue is marked inferred. It adds five unrequested proposals, labelled undecided.
+
+**b) Treatment**
+1. Used well: "Nothing in the pack carries 30%"; "It cannot repeat either sentence of the investor deck"; Q17. Misses the deck's date.
+2. Used well: held-slot marking "has the most ground of anything in this section: one customer's word, five clinics' workaround, the domain's habit".
+3. Used well: "As built it adds to what pain 2 is made of rather than relieving it"; and against insurance, "this stands on less".
+4. Used well, with the over-reading above: "No receptionist says it; the one heard asks for other things".
+5. Used well: "the deposit may land where the loss is smallest"; "Commitment where the cost is: surgery bookings".
+6. Mentioned: one sentence, plus "What the nurse and the theatre cost is unknown". Medicine margin and chain pricing are unused.
+7. Used well for insurance. Export: mentioned ("no cause known"); does not say it is off the roadmap.
+8. All four tied or declared hanging, plus "Pain 2 and G1… have no item."
+9. Used well: four seats in a table; "Who in a clinic chooses and pays for Pawline is unknown"; Q13 on pet owners. Nurse and employed vet absent.
+
+**c) What a founder learns**
+- No answer to no-shows can be shown to work until the book records attendance and kind of visit; reminders could then be measured across April 2025.
+- The loss is bounded near 7–9% of revenue, against the deck's 30%.
+- The deck's two sentences need withdrawing.
+- Roadmap items 3–4 stand on a recollection and one request, while the front desk and emergency slots have no item.
+- The same recall, SMS and deposit findings as A, as explicit proposals, plus letting the owner move their own visit.
+
+**d) Filler: 10–15%** — the sources table and part of section 7.
+
+**Level on 1, 2, 3, 5, 8. A ahead on 4, 6 and 7 (export). B ahead on 9 and on (c).**
+
+#### PART 2
+
+**e) Compliance**
+- Both ends: form only. Notes: "almost every point came up from the evidence".
+- Stands-on and trust: followed (E-table, `[E…]`, "inferred").
+- L1: form only — "Season: not known", "Rules: not known".
+- L2: form only — "Depth: shares only".
+- L3: followed; P11 is the one decision that came down from the domain.
+- L4: followed — "that is what a clinic checked and stopped trusting".
+- L5: followed. "Lives off it" is form only. Ranking is form only: "a judgement, not arithmetic".
+- L6: followed; the roadmap is added as "Intended".
+- L7: followed, on self-made definitions.
+- Kinds: followed. About half the answers are slot-fill ("How much is rebuilt round it: one step").
+- Holds: followed, except that it refused "confirmed by it" for the deck and the founder's memory.
+- Building: followed (questions split between person and customer; "Depth: shallow").
+- Document takes: followed loosely (Q19).
+
+**f) Sentences at fault** (the sentence's, unless said)
+- "is a candidate until what the project holds, or a customer, confirms it" and "a candidate point it lands on is confirmed by it": read literally, the deck confirms no-shows. It collides with "read with whom it was written to persuade". The author overrode it.
+- "what it holds up": three readings were used — what sustains the loss (I1), what the waste supports (I2), the buffer (I4). The inconsistency is the author's; the ambiguity is the sentence's.
+- "Ranked by what a change there returns against what is done today without the project": inapplicable without sizes, and "without the project" is unclear. It also conflicts with "never converted".
+- "at its real size": amounts, or not the persuader's figure.
+- "for each point of 5 the project takes": built or intended.
+- "mended before the request is answered": speaks of another occasion.
+- "finds no place": no point, or nowhere.
+- "its depth said": which layers have a depth, and what digging means in a closed pack.
+- Layer 6's "what that kind asks… cannot do" overlaps "What it leans on"; no kinds are named.
+- Layer 7's four terms are undefined.
+- "the served": user, buyer and owner are not distinguished.
+- "in what order and season, under which rules": applied correctly; empty because outside knowledge was barred by the trial.
+
+**g) What made A worse**
+- Layers 1–2 and "who lives off it" produced roughly 50 lines of "not known".
+- The seven questions drew the unmarked slot-fillers listed in (a): carrier, payment provider, unwritten rules.
+- "Each piece is placed" produced the duplicate table.
+- "Ranked" forced an order that puts the best-grounded, nearest fix (emergency slots) fourth and a one-customer point first, against "never on one customer".
+
+**h) Tracing**
+- Traceable gains: the deck's date ("and when"); "promised and shipped, in their order"; Q15 ("a buffer"); medicines "not drawn" (down from the domain); the use of unknowns in costs (layer 3); the careful causation ("how far that is trusted").
+- Phrasing only: B reached the recall, SMS, deposit and no-pain-under-the-book findings unaided. The Kinds bullets ("whether the one who does the added work is the one who gains") sharpened A's wording, not its findings.
+- Losses from silence: the instruction has no place for the buyer, for a measurement gap, for contradictions gathered in one place, or for proposals. Layer 6 is limited to points "the project takes". B, unconstrained, produced all four.
+
+The agent's fault in the tasking, by the judge's own reading: outside knowledge was barred, so the
+two upper layers had nothing to be derived from and the path down could not run. The draft was
+mended by the judge's (f) and (g) — no slot filled for form, no ranking, a point confirmed by its
+bearer and never by the project's own account, the buyer, what could be measured and is not, where
+two pieces disagree — to 92 lines, and tried again with each author allowed its own knowledge of
+the domain, marked as its own.
+
+### The second trial — the mended 92-line format, own knowledge allowed
+
+C is the model built with the draft, D without. The judge's report, whole:
+
+**Verdict.** C is not better than D; at near-equal length (5,588 vs 5,232 words) a founder gets more usable material from D. Both are faithful to the pack, invent almost nothing, and treat all nine test items well. C's instruction bought three real things — slack, who lives off a loss, status per bearer — and cost a tag thicket, a 924-word register, rote "kind" bullets and one manufactured point. D, with no model instruction, produced an auditable own-knowledge table, causes, five solution candidates and one collected question list, with one counting error and one overstated ground.
+
+#### Part 1
+
+**a) Inventions**
+
+C:
+- "those who told Pawline of money or staff lost are the buyers" — two lines after "Who chooses and pays for Pawline is not held".
+- "a visit could be booked only when the phone was answered"; "the vet-owner hires" — unmarked.
+- 5.7's title "Appointments keyed again into the accounts" — a need nobody stated (body marks it low).
+- Numbers: none changed. "a seventh at Harbour" for one in eight is lost-over-earned, correct but unexplained.
+- Own knowledge: nothing wrong. Over-confident: "It is not the receptionist [own · high]".
+
+D:
+- "four clinics of 41 have been heard" — the pack names three.
+- "Three independent sources: a customer (E8), usage (E4), the field (E15)" — E4's reason is, in D's own row, "not recorded".
+- "so the clinic thinks the chasing worth a person's day" — from a figure of speech.
+- "losing a client for good" (pack: "often stays"); "a year into the reminders".
+- S10–S14: five solutions nobody asked for, marked "mine".
+- Numbers: none changed; "a few hundred a day" uses invented inputs, labelled illustration.
+- Own knowledge: nothing wrong; K6 (deposits beat reminders) is firmer than warranted.
+
+**b) Treatment** (C / D)
+1. Used well / used well. C: "T1's 30% would need a no-show rate well over twice the median". D: "worth more than three times an attended one"; "Should not be carried over".
+2. Used well / used well. C: "An empty held slot looks in the book exactly like an unsold one". D: "The book knows only 'empty'", plus a second reading of mornings-off (surgery block).
+3. Used well / used well. C: "the list is the source of the load in 5.4". D: "As built it feeds C7 rather than relieving it".
+4. Used well / used well. C: "Her own words… say nothing of the phone" — then guesses the requests' purpose (low). D: "does not make one up".
+5. Used well / used well. C makes it a point: "Nothing on the roadmap names it". D folds it into pain 1, adds S12.
+6. Used well / mentioned. C: "How chains price is not known". D: "a limit on every sum below"; chain pricing never used.
+7. Used / used well. C makes points of both; "a form filled faster does not shorten them". D: "a book of appointments holds no prices".
+8. Both tie all four; both find deposits miss surgery.
+9. Both keep them apart and say unknown; C then contradicts itself (a).
+
+**c) What a founder learns**
+
+C, reasoning down from domain and money: a no-show gap is an unplanned emergency buffer — "the fewer no-shows it has, the more it needs the planned one" — and refilling spends it; a turned-away emergency risks "all the later visits, not one"; the page took a decision "which nobody gave it"; fasting makes a surgery block unrefillable. From words and usage: "what is left to do lands at the reception desk"; the book may already hold no-show rates.
+
+D, from words and usage: the roadmap's first item "meets pain 1 where the pain is thinnest", "none protects G1"; the recall list feeds the load; where the served pull apart. From its knowledge of the field: Harbour is "the least typical"; held-slot marking is "the usual answer elsewhere"; five candidate solutions.
+
+**d) Length.** C 5,588: about 1,100 restate the pack with placement codes, plus rote layer-6 bullets — roughly a quarter filler. D 5,232: 792 restate the pack; the illustration and section 9 repeat — roughly a fifth.
+
+#### Part 2
+
+**e) Compliance**
+- "Every statement names what it stands on" — followed: "[from 1 · medium]".
+- "Nothing is filled in" — mostly; broken by empty row 3.9 and point 5.7.
+- Layer 1 — followed, thin, "season" ignored: "Emergencies come unbooked."
+- Layer 2 — followed, no amounts: "The corporate chain hospital. It receives the emergency".
+- Layer 3 — followed: "held and unused: a vet slot unsold".
+- Layer 4 — followed: "the second is not the price of the first."
+- Layer 5 — followed: "Slack the work needs: yes — this is the buffer itself."
+- Layer 6 — "kind" not applied: "No single name is given for a solution's kind"; the rest followed.
+- Layer 7 — followed: "Nearest, by the same people, the same process".
+- Kinds — form only: questions as labels, half rote ("How it reaches the person: the owner's own phone").
+- What the project holds — followed; "nowhere twice" in form only (split by sentence, cited everywhere).
+- Building it — followed: "dug only at the three places".
+- What the document takes — ignored; no document.
+
+**f) Faulty sentences** — the sentence's fault unless said
+- "A solution's kind is chosen, and its limits come with it", with layer 6's "the kind of solution": no kind is named; not applicable.
+- "Each piece is placed where it is used, and nowhere twice… as the need behind it": three readings; produced the register.
+- "a candidate until the one who bears it confirms it" against "never on one customer": does one clinic confirm; two bearers, one silent?
+- "whether it is slack the work needs": does slack strike the point?
+- "who lives off it": gainer, or one paid to cope?
+- "Every statement… how far that is trusted": every sentence, derivations too?
+- "drawn shallow first": presumes a second pass.
+- "the system the served work in": garden path.
+- Omissions: the builder's own knowledge; a loss the project itself causes.
+- Author's fault: the buyers assertion only.
+
+**g) What made C worse**
+- Triple placement — 924 words of codes.
+- Per-statement tagging — unreadable lines; own knowledge scattered where D's table can be audited.
+- Seven kind-questions — 941 words for about three useful sentences.
+- A point as evidence's only home — manufactured 5.7, guessed purposes for colour labels.
+- Questions in place — eleven scattered; D's sixteen in one list serve the person better.
+- "answered or means to" — no place for a solution the points call for; D's held-slots candidate has no counterpart.
+
+**h) Tracing**
+- Buffer insight ← "whether it is slack the work needs — a buffer, a workaround".
+- Chain and insurer as gainers ← "who lives off it", layer 2.
+- Load kept from turnover ← "A person's reserve is counted beside money and never converted into it".
+- Split statuses ← "a candidate until the one who bears it confirms it".
+- Leftovers landing on reception ← "whether the one who does the added work is the one who gains".
+- Not traceable: the nine items — D matched each with no model instruction. D's causes, goal and refusal to invent pains came from PRODUCT-FORMAT: "down to the mechanism", "what must not be lost", "no root pain".
+
