@@ -4,6 +4,7 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
+- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -128,6 +129,15 @@ text was used and what not, a sentence that could not be applied, what it left t
 the model changed a pain, an answer or a priority of DriftSense's product document, and what
 documents came out. Core writes the method from that.
 
-Here it waits on DriftSense's trial; nothing waits on the person.
+The person, a minute later: «так как ты узнаешь, если дрифтсенс получает только короткую форму?».
+It would not be known: a trial of the short text alone says whether the short text works, never
+whether the layers would have paid at DriftSense's size — the one thing the invented half-page
+could not show.
+
+Asks the person how the two forms are compared at DriftSense: (a) two fresh agents there build the
+model apart on the same material, one by the short text, one by the layered, a third digests where
+they differ and the person reads the differences — recommended; (b) one model by the short text,
+then a fresh agent goes over it with the layered text and lists what each layer would add, the
+person saying which additions are real.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
