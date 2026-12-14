@@ -27,3 +27,5 @@ drift's share of the farm's economy and could show nothing outside it — regist
 as *A product account built outward from the product, not from the customer's economy —
 2026-12-14*. Next: a discovery of how others build a customer's world and economy before placing
 a product in it, then whether the five steps hold.
+
+Evidence: [q-umwua5](evidence/q-umwua5.md)
