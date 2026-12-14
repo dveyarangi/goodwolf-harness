@@ -19,6 +19,27 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A skill written for agents outside the harness left out the rules the harness holds for it — 2026-12-14
+
+**Source, no case yet:**
+
+- Grok · unknown · 2026-12-13T23:42Z — an agent outside the harness reading the skill, as DriftSense's register records it; registered there as *A team skill for agents outside the harness did not carry its handling of waits on the person — 2026-12-14*.
+- Grok · unknown · 2026-12-13T23:59Z — the same, a second thread.
+
+**Rules in play:** `/skill-up` — a fact the set already states in one skill is referenced from
+there, not restated; *Two readers* — what a script or the harness already does for the reader stays
+out. Both assume a reader inside the harness.
+
+**What happened.** A skill was written in the tree for agents in other runtimes, which carry no
+entry file. It left out how the harness holds a wait on the person: the wait outlives the chat, is
+put to the person again until answered, and has one owner. The agents reading it lost their waits.
+
+**Proposed amendment**, DriftSense's, a rewording in `/skill-up`, at the dial: *"A skill written
+for a reader without the harness states in its own text the rules it leans on that the harness
+would otherwise install or enforce."* Put to the person 2026-12-14.
+
+**Disposition:** open.
+
 ## A plan older than the decision on its own shape was built as it stood — 2026-12-12
 
 **Source, no case yet:**
@@ -598,6 +619,18 @@ history; and the form is held by a check, `questions.py --check` — the person'
 over this entry's first proposal of no check.
 
 **Disposition:** open; the form and its check land with [q-rslc3e](questions/q-rslc3e-how-is-a-questions-body-kept-serving-whoever-takes-it-up-as-its-argument-grows.md).
+
+**Struck 2026-12-14, in a recipient.** DriftSense's own register holds it as *A question's current
+state kept its history instead of being rewritten — 2026-12-14*, struck twice there: fourteen
+entries carried struck text or dated "superseded" or "amended" notes in `Where it stands`, and one
+had grown into a log of five hundred lines of dated "Decided", "Raised" and "Proposed" paragraphs.
+Its harness session proposes, mechanical: `questions.py --check` finds any of the three forms
+inside that section. The store's; sent to its session 2026-12-14.
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-5 · 2026-12-13T22:07Z — a DriftSense session, as its own register records it; the instant is the registering's.
+- Claude Code · claude-opus-5-5 · 2026-12-13T23:10Z — the same session striking its own entry.
 
 ## A role was born in four exchanges with the person, and without its mechanism — 2026-11-25
 
@@ -2059,6 +2092,18 @@ tracer's ticket for a session that never loaded the skill; a skill loaded and no
 evidence on q-5jcptm, with no answer.
 
 **Disposition:** open again.
+
+**Struck 2026-12-13, in a recipient.** DriftSense's own register holds it as *A skill's text was
+shown as a proposal without being drafted through /skill-up — 2026-12-13*; its harness session sent
+it up on the person's word, 2026-12-14, proposing a host check that refuses a reply carrying a 🧩
+proposal for a skill unless `/skill-up` ran in the same turn — its own limit, that a hook sees the
+skill ran in the turn, not on that skill. No new mechanism: the guard q-5jcptm accepted is the
+answer, and this strike is evidence on the trigger it is Blocked on, that the roles leave the skills
+unread.
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-5 · 2026-12-13T17:58Z — a DriftSense session, as its own register records it; the instant is the registering's.
 
 ## 75. Two sessions numbered one version of the entry contract — 2026-10-25
 
