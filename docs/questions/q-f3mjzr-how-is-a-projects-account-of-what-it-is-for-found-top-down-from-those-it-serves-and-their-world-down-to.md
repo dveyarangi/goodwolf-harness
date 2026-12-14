@@ -4,7 +4,6 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -121,7 +120,14 @@ The draft is cut to those ideas — what the model is, the two ends it is built 
 a model does not skip, the rule of depth; 47 lines, no layers to fill — and a third trial is
 started on it. DriftSense's trial moved, on the person's word, to its new Product session.
 
-Asks the person: whether the short form lands in core if the third trial holds, or nothing lands
-until DriftSense's Product session has tried it as a document.
+Asked whether the short form lands in core if the third trial holds, or nothing lands until
+DriftSense has tried it, the person, 23:58: «Нет, сначала DriftSense». Nothing is in core's
+product skill. The short text went whole, in a message, to DriftSense's Product session, the
+seven-layer draft withdrawn, with where the two verdicts stand and what core asks back: what of the
+text was used and what not, a sentence that could not be applied, what it left to decide, whether
+the model changed a pain, an answer or a priority of DriftSense's product document, and what
+documents came out. Core writes the method from that.
+
+Here it waits on DriftSense's trial; nothing waits on the person.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
