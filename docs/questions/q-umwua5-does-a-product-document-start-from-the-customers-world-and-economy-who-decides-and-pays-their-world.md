@@ -1,0 +1,29 @@
+# q-umwua5 Does a product document start from the customer's world and economy - who decides and pays, their world, where their money comes in and goes out, what moves their margin - before the product's anchors in it, so that its pains come out at their real share?
+
+- **record of** what it intends to become
+- **part of** q-5wbvz6
+- **state** open
+- **rung** development: a product slice, self-improvement: the method
+- **opened** 2026-12-14T20:03:33Z
+- **struck** 0, last 2026-12-14T20:03Z
+
+## Where it stands
+
+The person, 2026-12-14, on DriftSense's product document retested through the format landed the
+same day, relayed by DriftSense's Deployment and Production session: «the product map should start
+with building the world view and economy of the customer. so - customer - his world - his economy
+- his gains and losses and our anchors. What we have now is both too much and too biased», and
+«we need to send this back to the core, and also ask it to run discovery on it». The order as that
+session read it back and the person sent on: the customer — who decides and who pays; their world
+— crops, season, weather, markets and the people around them; their economy — money in and out,
+each at its real size; their gains and losses — what moves their margin, ranked by size, with no
+reference to the product; the product's anchors — where it touches that economy and how much of it
+it can move. Pains come out of the fourth, answers out of the fifth. Kept from the retest: a
+product that only partly reaches the crop is a loss of efficacy too, costing more product and
+labour, not only the product lost.
+
+The case: the second draft, an ROI table built outward from what the product does, never weighed
+drift's share of the farm's economy and could show nothing outside it — registered in DriftSense
+as *A product account built outward from the product, not from the customer's economy —
+2026-12-14*. Next: a discovery of how others build a customer's world and economy before placing
+a product in it, then whether the five steps hold.
