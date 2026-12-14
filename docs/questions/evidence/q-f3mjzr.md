@@ -166,3 +166,147 @@ thinking (into D and E); Lean Startup, customer development and the Mom Test, wh
 hypotheses. Not found: any comparison showing that a top-down order reduces the maker's bias against
 a product-outward one — an absence that is itself a finding; failure literature for J and N; primary
 text for ODI's outcome grammar and Kaufman's levels.
+
+## A discovery: methodologies that join such inputs into one product model — 2026-12-14
+
+After the person's correction the same evening — the direction was never the question; what is
+gathered is the customer's economy and adoption; both paths are likely needed, and a methodology
+surely exists. The pass, a subagent started inside this tree and handed its entry file by the host,
+web only, was given the person's inputs as the situation of a farm spray-weather company, and no
+candidate method. Filed as it came back, condensed; (bk) marks its own background knowledge,
+unchecked; "my mapping" its own reading.
+
+**M1 Outcome-Driven Innovation / Jobs-to-be-Done** (Ulwick). Joins the core job, a job map and
+solution-free desired outcomes rated for importance and satisfaction (high). Keeps three customers
+apart — job executor, purchase decision maker, lifecycle support — and calls defining a B2B market
+around the buyer "the most common mistake" (high). Next: underserved outcomes (medium). Requests are
+solutions; a "disguised feature idea" distorts the scores (medium). Trust only as emotional jobs and
+the purchase job (medium). Fails on a badly defined job, disguised features, small samples (medium).
+The survey is the costly part for a small B2B base (low–medium). No economy, ecosystem or position.
+
+**M2 Wardley mapping.** User needs anchor a dependency chain ranked by visibility, each component on
+an evolution axis, genesis to commodity (high) — a hierarchy anchored on need, one actor's view
+(medium–high). Next from patterns, doctrine and gameplay, e.g. build the custom, buy the commodity
+(medium, bk). Requests and trust not addressed (low–medium). Critiques: movement on the axis is the
+mappers' doing; it can "launder assumptions into facts"; no controlled study (medium). Cheap to
+start. Strongest of the generic methods on position — what to build, what to buy, weather data as a
+commodity; weak on the user's day.
+
+**M3 Ecosystem value blueprint, the "wide lens"** (Adner). End customer, intermediaries, complementors,
+suppliers, each rated for willingness and ability; co-innovation risk and adoption-chain risk (high).
+Next: a minimum viable ecosystem, partners added in stages (medium–high). Adoption as a chain through
+intermediaries — advisers, agronomists, distributors in farming (high; the farm mapping its own). No
+independent critique found (low). Covers reach and adjacency, decision makers against users, the
+interdependency structure; not the user's day or the farm's reality.
+
+**M4 Agricultural decision-support research** — FARMSCAPE's "discussion support" (McCown, Carberry),
+user-centred design (Rose et al.). Joins a biophysical simulation of the farm, the farmer's own soil
+and weather data, and discussion of farmer, adviser and researcher (high). Its founding finding: the
+"implementation problem" — agricultural DSS see little sustained use that changes practice (high);
+FARMSCAPE moved from shipping software to simulation-aided discussion (high). Intuitive farmers came
+to value simulation once their own data were used (high). Rose 2016: 395 tools in the UK, fifteen
+uptake factors, five confirmed — usability, cost-effectiveness, performance, relevance, compatibility
+with compliance (high on those five). Rose 2018: low uptake tied to weak user involvement; a
+"decision support context assessment" before launch, the advice system understood (medium–high). A
+2024 survey: ease of use and price shape pesticide-DSS adoption (medium). No formal method for what
+comes next; co-design over seasons (medium). Covers the farm's reality, trust, advisers, compliance;
+no business economics or position.
+
+**M5 Agricultural innovation systems** — RAAKS, RAAIS, Scaling Readiness (Engel; Schut; Sartas).
+Windows onto the social organisation of innovation — actors' interests and knowledge networks, a menu
+not a recipe (high). Scaling readiness = innovation readiness × use, per component, the weakest the
+bottleneck that sets the next work (medium–high, bottleneck logic medium). Adoption a property of the
+system, not the individual (medium). Requests not addressed; no critique found. Built for R&D
+programmes, not firms (medium). Covers decision makers, the actor network, what blocks adoption.
+
+**M6 ADOPT** (CSIRO; Kuehne 2017). A questionnaire on the innovation, the population, the relative
+advantage and how learnable it is — trialability, observability (high) — predicting peak adoption,
+time to it, a diffusion curve and its sensitivities (high); the most sensitive factor a design lever
+(medium, its inference). Predicts for a population, not an individual; rarely tested against real
+data (high); 22 studies, 117 observations, 43 countries (high). Free; a component, not a whole method.
+
+**M7 The weather and climate services value chain with cost-loss and value-of-information analysis**
+(WMO, Golding 2022; Katz & Murphy; Lazo). Observations → forecast → hazard → impact → message → the
+protective decision, joined by "bridges", designed "first mile" back from the decision maker's needs
+(high). A forecast adds value only if it changes a decision (high). Cost-loss: act when protecting
+costs less than the expected loss; value depends on each user's cost/loss ratio and on hit and
+false-alarm rates, so accuracy is not value, and each kind of user has its own value curve (high).
+Spraying is a protective decision with costs and losses (its mapping); nothing specific to spraying
+found, the nearest frost forecasts for orchards, 1982 (high for the model). Trust as a relationship
+built along the chain: a minimum trust before forecasts enter decisions even when accurate; farmers
+lean on experience and on social groups (medium); credibility, salience, legitimacy (Cash 2003), "not
+sufficient on their own"; co-production hard to evaluate (medium); a CSIRO 2024 study of 43 farmers
+and advisers takes trust as adoption's precondition (medium). Next: the weakest bridge, likely
+communication (medium). Needs each farm type's costs and losses and the forecast's verified skill,
+within a small team's reach (medium). The only method found tying trust in weather data to the
+decision's economics.
+
+**M8 Soft Systems Methodology** (Checkland). Rich picture, CATWOE per worldview, root definitions,
+activity models, comparison, desirable and feasible change (high); used in farm information systems,
+NZ dairy labour, SA sugar, Indonesian beef (medium). One model per worldview (medium). Insensitive to
+power, so paired with Critical Systems Heuristics in agriculture (medium). A facilitator and
+workshops.
+
+**M9 Contextual Design and Cognitive Work Analysis.** Contextual inquiry's five work models — flow,
+sequence, artifact, cultural, physical — consolidated across users keeping detail (high): a model of
+the working day, breakdowns where friction is, the cultural model holding advisers and buyers
+(medium, its mapping); requests traced back to breakdowns (medium, bk). CWA's abstraction hierarchy —
+purposes, values, functions, physical form — and decision ladders, made for decision support in
+complex sociotechnical systems (high); none found for a farm DSS (medium); hard to learn, early work
+untested, the hierarchy criticised (medium). In-season field visits; trained analysts.
+
+**M10 i\*, goal-oriented requirements engineering** (Yu). Actors and their dependencies for goals,
+tasks, resources, softgoals; strategic dependency and rationale models; requirements derived from them
+(high). Trust between actors modelled, qualitatively only (medium–high). Large models, little industry
+use (low).
+
+**M11 Product discovery and request handling.** The opportunity solution tree (Torres): one outcome,
+opportunities in the customer's words, solutions, experiments; requests and "pet features" rewritten
+as the opportunity behind them, not every ticket an opportunity (medium–high); no economic model.
+Customer development (Blank): discovery, validation, creation, company building as hypothesis tests
+(medium); weakly tied to strategy (low–medium). Market-driven requirements engineering and software
+product management (Regnell, Brinkkemper): continuous elicitation and prioritisation of the request
+inflow for release planning (medium–high); known failures, requirements overload and overscoping,
+eased by continuous scope prioritisation (medium). The strongest on the path up from requests.
+
+**M12 Business models and economic networks.** The canvases: customer profile and one firm's model;
+organisation-centric, static, no competition (medium). Value network analysis (Allee): roles linked by
+tangible and intangible exchanges, trust-building among them; reciprocity and weak links (medium).
+Farm typologies (Alvarez 2018): heterogeneous farms summarised into types from a purpose-led
+hypothesis, different hypotheses giving different types (high). Closest for many kinds of farm
+business tied to one structure; neither decides what to build.
+
+**Coverage.** No method covers all six inputs; each documented join covers two or three: Adner with
+Wardley, ecosystem and position; ODI, users, buyers and needs, requests turned into outcomes; the
+meteorological chain with cost-loss, data to decision to value to trust; agricultural DSS research
+with innovation systems, the farm, advisers, trust and the actor system; the opportunity tree with
+market-driven requirements, requests up to an outcome or release. A 2025 review notes how little links
+DSS business models to value chains (medium). The farm economy's interdependencies joined to the
+user's day and the request inflow in one model was found in no field searched.
+
+**Inputs the list lacks, that these methods hold essential:** one outcome or metric the work aims to
+move; the economics of the decision itself — spraying's cost against a missed window's loss per crop
+and farm type, with the forecast's verified skill; intermediaries and the channel — advisers,
+agronomists, distributors, the advice system; regulation and compliance — the EU directive on
+sustainable use asks that farmers' decisions be supported by forecasts or DSS; alternatives and
+non-consumption — calendar spraying, experience, a neighbour's call, noncustomers; co-innovation and
+supply — weather-data providers; how learnable and observable the advantage is, and the time to trust;
+power and conflicting interests; what users do, apart from what they ask; seasonality, capping the
+cycles in a year.
+
+**What the question assumed:** a single product model — several methods give linked views or a
+process, and FARMSCAPE's product became a facilitated discussion; that the two paths are inputs of
+one kind — ODI, OST and Contextual Design translate requests into what the other path yields; that the
+economy is a hierarchy — VNA, i\* and Adner draw networks; that the farm's reality can come from the
+literature — farmers valued simulation on their own data, and types follow purpose; that the split is
+user against decision maker — the adviser is both, beside the regulator and the data provider; that
+trust is the user's property — climate services treat it as a relationship along a chain, with a
+threshold; that a model decides what comes next — discovery decides by experiment; that the product is
+the unit — much of the uptake variance lies in delivery and the advice system; that the method exists
+whole or not at all — what turned up is parts with documented joins, two domain chains (M7, M5)
+joining most.
+
+**Refused as whole methods:** TAM and UTAUT, theories of individual acceptance; Rogers' diffusion,
+with ADOPT its agricultural descendant; Zook and Bain adjacency mapping — about one in four adjacency
+moves succeed; Blue Ocean's noncustomer tiers and utility map. Not researched this pass: design
+thinking, QFD, Kano, Theory of Change, systems engineering's concept of operations.

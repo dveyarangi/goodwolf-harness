@@ -4,6 +4,7 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
+- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -40,7 +41,26 @@ pain at once; a model of the farm's reality, from the literature; a model of the
 different farm businesses, not one player, all tied to it — a hierarchy of interdependencies;
 where the product already sits in that economy, what is within reach, adjacent, further; the end
 user's trust and friction, which needs a model of their working day; the decision makers' trust,
-in weather data for one. The question is reworded to it. Next: a third discovery, for
-methodologies that join such inputs into one product model.
+in weather data for one. The question is reworded to it.
+
+A third discovery, the same evening (evidence): no methodology in any field searched joins all
+those inputs; each documented join covers two or three. Two domain chains join the most — the
+weather and climate services value chain with cost-loss analysis, from data to the protective
+decision, its value per kind of user and trust built along the chain; and agricultural
+decision-support and innovation-systems research, the farm, the advisers, the actor system and the
+long record of tools built and not used. Beside them: Adner's blueprint for intermediaries and the
+adoption chain; Wardley mapping for the product's position; outcome-driven innovation's three
+customers — executor, buyer, support; contextual design for the working day; the opportunity tree
+and market-driven requirements for requests, rewritten as the need behind them. Inputs the person's
+list lacks: the outcome the work moves, the economics of the decision itself, the advice channel,
+compliance, the alternatives and noncustomers, data suppliers, the time to trust, power,
+seasonality.
+
+Asks the person what is done with it: (a) DriftSense composes its product model from the parts
+that join most and tries it on its richest pilot, core's format following the trial; (b) core first
+writes the composed method into the product mechanism, and DriftSense applies it; (c) one more
+discovery over what this one left unread — design thinking, QFD, theory of change, systems
+engineering's concept of operations. Recommended: (a) — the joins are documented, the whole is not,
+and only a tried account shows which joins hold.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
