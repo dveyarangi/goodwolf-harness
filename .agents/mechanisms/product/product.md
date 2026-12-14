@@ -52,12 +52,13 @@ check fails.
 | the document is the purpose root's home, linked to the work through the store | the user, 2026-10-12/13 |
 | a trace link names an answer by id and name | the user, 2026-10-13 |
 | only open and decided questions realize | settled at the plan, 2026-10-13 |
-| U1 — the document is checked by `product.py` | the user, 2026-10-13, owed to `/maintain`'s M1 |
+| U1 — the document is checked by `product.py` | the user, 2026-10-13, owed to `/maintain`'s M1; its repair put to the person, 2026-12-14 |
 | one mechanism tells the account to every reader, shipped with core | the user, 2026-10-13 |
 | U2 — a decided purpose question is allocated in one step, its building question opened under the question it belongs to | the user, 2026-10-13 and 2026-10-14 |
 | U3 — a question opened right under the structure root states its link | the user, 2026-10-13 |
 | the rules carry no condition: installed, the mechanism keeps the document | the user, 2026-10-14 |
 | the install writes the empty document where none is, and leaves and names one in another form, which the check fails | the user, 2026-10-14 |
+| U4 — a change to the product document, by any step, is put to the person | the user, 2026-12-14 |
 
 ## Moments
 
@@ -70,6 +71,7 @@ check fails.
 | saying what the project is, or what sets it apart, by its own account | `.agents/skills/product/SKILL.md` | |
 | checking the document's form | `.agents/scripts/gw/product.py` | |
 | checking the document in a maintenance pass | `.agents/skills/maintain/SKILL.md` | |
+| a change to the document, by any step, put to the person before it is written | `AGENTS.md` | |
 | a purpose decision landing as an answer, its building question opened with a trace link | `.agents/skills/align/SKILL.md` | |
 | a question opened right under the structure root stating its trace link | `.agents/skills/questions/SKILL.md` | |
 | the root README told from the document | — | <straw-dog question="q-kkw47n">not yet</straw-dog> |
@@ -121,8 +123,8 @@ check fails.
   the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow. Its exit status is
   the verdict; its JSON is for the person reading a failure. It writes nothing.
 - **The rules file** — *what must always hold* — read by the installer alone, and by whoever amends
-  a rule of this mechanism that another skill reads. Its blocks sit in `/maintain`, `/align` and
-  the questions skill.
+  a rule of this mechanism that another skill reads. Its blocks sit in `/maintain`, `/align`,
+  the questions skill and the entry file.
 
 Nothing else; no index.
 

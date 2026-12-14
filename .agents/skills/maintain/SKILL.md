@@ -150,7 +150,7 @@ and never rewritten to fit.
 
 <installed by="product">
 **U1** Check the product document with `product.py --check` — form, never content. A diagnostic is a
-finding; repair it at the rung of what it mends.
+finding; its repair, like any change to the document, is put to the person.
 </installed>
 
 <installed by="session">

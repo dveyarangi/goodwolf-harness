@@ -1,10 +1,10 @@
 # q-nukx6m What does the product format say a pain, a goal and a cause are, and whose words a pain comes from, so that a project writes its product document as core's was found?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-5wbvz6
-- **state** open
+- **state** closed:decided
+- **answer** [product.rules.md](../../.agents/mechanisms/product/product.rules.md) U4, [PRODUCT-FORMAT.md](../../.agents/skills/product/PRODUCT-FORMAT.md) — the user, 2026-12-14
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T18:14:35Z
 - **struck** 0, last 2026-12-14T18:14Z
 
@@ -21,18 +21,23 @@ causes and a trouble of the tool itself set apart as no root pain (evidence of
 [q-m6unv4](q-m6unv4-what-is-this-project-for.md), *The pains — 2026-10-08*, *Not a root pain —
 2026-10-08*, *The pains generalized — fourth sorting, 2026-10-09*).
 
-Drafted, not landed: the format gains the opening — what the project is for and, in one line, whom
-it serves and which of their pains it relieves — and says what a pain is against a cause and a case,
-what a goal and a cause are; the skill's first goal says the pains are named by the person, from
-those who feel them, the agent bringing candidates. Tried on two fresh agents, one with the skill
-as it stands, one as drafted, on a farm-spraying case shaped like DriftSense's, 2026-12-14: as it
-stands, the reader made a cause its first pain — a farm cannot tell whether the wind will stay
-within the label — and the customer's lawsuit its second; as drafted, the reader wrote no pain,
-told the person the customer's pain was a case and its wrong hours a cause, and put two candidates
-at the outcome — the spray drifts onto a neighbour's land and the farm answers for it; the farm
-loses days it could have sprayed — its causes the field's wind, each label's limit, the wind's
-change through the day. Both took the same actions on a decided answer and on a sub-question's
-trace link. Both left unsaid where a case of a pain is kept.
+Decided *(the user, 2026-12-14)*, tried on fresh agents each time against the text as it stood:
 
-Asks the person: whether the drafted text lands in the product skill and its format, a rule of the
-method. Recommended: it lands, and DriftSense's document is retested through it.
+- **The format says what each part is.** Above its sections the document says what the project is
+  for and whom it serves with which of their pains relieved; a pain is what goes wrong for those
+  served, as they feel it, at the outcome — a reason is a cause, one user's situation a case, a
+  trouble of the project itself no root pain; a goal is what must not be lost though nothing
+  guarantees it yet; a cause reaches down to the mechanism → [PRODUCT-FORMAT.md](../../.agents/skills/product/PRODUCT-FORMAT.md).
+  On a case shaped like DriftSense's, the reader of the format as it stood made a cause its first
+  pain; the reader of the format as drafted put candidates at the outcome to the person.
+- **Every change to the product document is put to the person** — «I mean when product doc is
+  modified as result of the skill or other process, it should be aligned on», and of where the
+  rule lives, «(a), в файл входа»: installed from the product mechanism into the entry file, U4
+  *a change to the product document is put to the person*, and the maintainer's repair of a
+  finding put to the person with it, U1 → [product.rules.md](../../.agents/mechanisms/product/product.rules.md).
+  Eight maintenance commits had changed the document's content on their own. With the rules as
+  they stood a reader fixed a duplicate id and a renamed script in passing; with U4, it put both
+  to the person.
+
+Left: where a case of a pain is kept, which both readers asked —
+[q-syk7f7](q-syk7f7-where-is-a-case-of-a-pain-kept-one-users-situation-a-product-documents-pain-was-drawn-from.md).

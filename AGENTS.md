@@ -227,6 +227,11 @@ same drift is then sought wherever it can stand. In another session's work it is
 happened does not drift.
 </installed>
 
+<installed by="product">
+**U4** A change to the product document, by `/product` or by any other step, decides what the project is
+for: put it to the person as a draft, and write what they decide.
+</installed>
+
 ## Document load-bearing, code&comment the rest
 
 <straw-dog question="q-ggpx2r">
