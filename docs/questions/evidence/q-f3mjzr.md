@@ -317,15 +317,21 @@ Composed by the agent after the person accepted its reading of the task and adde
 people's reserves, and the model as which technological solution, of which kind, helps a real
 problem or process and how. Amended the same evening on the person's word that a model is built on
 all a project holds — its built solutions, every customer, the roadmap, the release notes — and
-that the method is for any domain or product. The text a format file beside the product skill
-would hold:
+that the method is for any domain or product; and again on their word that the model is a
+record of its own, likely large and divided, and that the pains lie at the points of inefficiency
+marked on it. The text a format file beside the product skill would hold:
 
 > # Product model format
 >
-> One record per project, at `docs/product-model.md`: what is real for those the project serves, and
-> which technological solution, of which kind, helps there and how. The product document stands on
-> it. It is built from both ends — down from the domain, up from what the project already holds —
-> and the two meet at a process or a decision.
+> One record per project, apart from the product document, which stands on it: what is real for
+> those the project serves, and which technological solution, of which kind, helps there and how. It
+> is built from both ends — down from the domain, up from what the project already holds — and the
+> two meet at a point of inefficiency.
+>
+> It lives at `docs/product-model.md`. One that outgrows a file is the directory
+> `docs/product-model/`: its `README.md` holds the domain, the economies and the position, and each
+> part split off is a part of the domain — a kind of business, a process — with its people, points
+> and solutions kept together.
 >
 > Every statement names what it stands on: the layer it is derived from, or its source outside —
 > the literature, a customer's word, a measurement — and how far that is trusted. What is not known
@@ -342,12 +348,15 @@ would hold:
 > 4. **The people** — who carries each process and decision through a working day, and what it costs
 >    them: where they tire, where they are worn down, where they do not cope, what they trust and
 >    what they check again. A person's reserve is counted beside money and never converted into it.
-> 5. **Where help is worth it** — from 3 and 4: the processes and decisions where a change returns
->    most, in money or in reserve, against what is done there today without the project.
-> 6. **The solution** — for each place of 5 the project takes: the kind of solution, how exactly it
+> 5. **Points of inefficiency** — marked on 1 to 4 wherever something is lost: money spent that
+>    need not be, profit not earned, a loss risked, time, a person's reserve. Each names who bears
+>    it and who lives off it, and is a candidate until what the project holds, or a customer,
+>    confirms it. Ranked by what a change there returns against what is done today without the
+>    project.
+> 6. **The solution** — for each point of 5 the project takes: the kind of solution, how exactly it
 >    helps there, what that kind asks — of the person, of the data, of the business — and what it
 >    cannot do.
-> 7. **The position** — the places the project holds, those within reach of them, the adjacent, the
+> 7. **The position** — the points the project holds, those within reach of them, the adjacent, the
 >    further.
 >
 > ## Kinds of solution
@@ -367,20 +376,23 @@ would hold:
 > investor, a funder, a customer — each read with whom it was written to persuade, and when; what
 > was seen and measured in use.
 >
-> Each piece is placed on a process or decision of layer 3 and a person of layer 4, as the need
-> behind it. A request that finds no place shows a hole in the model, mended before the request is
-> answered. A built solution that finds no place is said so.
+> Each piece is placed on a process or decision of layer 3, a person of layer 4 and the point of
+> layer 5 it speaks of, as the need behind it; a candidate point it lands on is confirmed by it. A
+> request that finds no place shows a hole in the model, mended before the request is answered. A
+> built solution that finds no place is said so.
 >
 > ## Building it
 >
-> Gather what the project holds and place it; derive the layers down from the domain; where the two
-> do not meet, write what is missing as a question to the person or to a customer. The person reads
+> Gather what the project holds and place it; derive the layers down from the domain and mark the
+> points; where the two do not meet — a candidate nothing confirms, evidence with no point — write
+> what is missing as a question to the person or to a customer. The person reads
 > the model against what they know of the domain; what they correct is evidence like the rest.
 >
 > ## What the product document takes
 >
-> A pain is a place of layer 5, said as the served feel it, at the size layers 3 and 4 give it; a
-> cause comes from layers 1 to 3; an answer is a solution of layer 6.
+> A pain is a confirmed point of layer 5, or several the served meet as one, said as they feel it,
+> at the size layers 3 and 4 give it; a cause comes from layers 1 to 3; an answer is a solution of
+> layer 6.
 
 Where each joint takes its mechanism from, by the discoveries above — the agent's mapping:
 

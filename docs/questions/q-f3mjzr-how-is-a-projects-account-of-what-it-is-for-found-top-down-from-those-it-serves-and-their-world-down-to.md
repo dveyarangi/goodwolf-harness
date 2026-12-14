@@ -61,8 +61,17 @@ person's words, a document of the project's own that the person found — its ac
 funder, 2023 — and their reminder of the roadmap and the release notes as input; core waits for
 where the draft broke.
 
-Asks the person: whether the model is a record of its own that the product document stands on —
-recommended, and what the trial uses meanwhile — or sections of the product document; whether the
-kinds of solution in the draft are theirs.
+The person, 23:05 the same evening, decided where the model lives and added a consideration:
+«да, модель это отдельная запись, и вероятно большая, так что можно подумать и о под-разделении.
+еще одно общее соображение - если у нас в руках модель реальности и экономики, на ней можно
+отметить кандидаты в точки неэффективности - именно там и находятся боли, не? от трат,
+недополучени прибылей до человеческого фактора». The draft was amended to it: the model is a
+record of its own, a directory once it outgrows a file, divided by the domain's parts and not by
+layer — the cut is the agent's proposal, for the trial to show; its fifth layer is the points of
+inefficiency, candidates until evidence confirms them, and the two paths meet there. The agent's
+two riders: a point is a pain only where someone bears and feels it, and what one business loses
+at a point another may live off.
+
+Asks the person: whether the kinds of solution in the draft are theirs.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
