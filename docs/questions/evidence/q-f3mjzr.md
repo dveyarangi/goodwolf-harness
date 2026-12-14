@@ -319,7 +319,9 @@ problem or process and how. Amended the same evening on the person's word that a
 all a project holds — its built solutions, every customer, the roadmap, the release notes — and
 that the method is for any domain or product; and again on their word that the model is a
 record of its own, likely large and divided, and that the pains lie at the points of inefficiency
-marked on it. The text a format file beside the product skill would hold:
+marked on it; and a third time: how a large model is divided is left open until the trial shows
+what documents result, and the kinds of solution wait on a discovery. The text a format file
+beside the product skill would hold:
 
 > # Product model format
 >
@@ -328,10 +330,9 @@ marked on it. The text a format file beside the product skill would hold:
 > is built from both ends — down from the domain, up from what the project already holds — and the
 > two meet at a point of inefficiency.
 >
-> It lives at `docs/product-model.md`. One that outgrows a file is the directory
-> `docs/product-model/`: its `README.md` holds the domain, the economies and the position, and each
-> part split off is a part of the domain — a kind of business, a process — with its people, points
-> and solutions kept together.
+> <straw-dog question="q-4sqr2v">
+> It lives at `docs/product-model.md`, one file.
+> </straw-dog>
 >
 > Every statement names what it stands on: the layer it is derived from, or its source outside —
 > the literature, a customer's word, a measurement — and how far that is trusted. What is not known
@@ -361,11 +362,14 @@ marked on it. The text a format file beside the product skill would hold:
 >
 > ## Kinds of solution
 >
-> A solution's kind is chosen, and its limits come with it. By how much of the process it carries:
-> a record of what was done; a picture of the state; advice on what to do and when; a decision
-> taken within limits the person sets; the doing itself. Each next kind asks less of the person's
-> reserve and more of their trust, and takes more of the liability. By how it reaches the person: a
-> tool of its own, a part of a tool they already use, a person who brings it.
+> A solution's kind is chosen, and its limits come with it.
+> <straw-dog question="q-dj4rmb">
+> By how much of the process it carries: a record of what was done; a picture of the state; advice
+> on what to do and when; a decision taken within limits the person sets; the doing itself. Each
+> next kind asks less of the person's reserve and more of their trust, and takes more of the
+> liability. By how it reaches the person: a tool of its own, a part of a tool they already use, a
+> person who brings it.
+> </straw-dog>
 >
 > ## What the project already holds
 >

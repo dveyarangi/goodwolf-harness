@@ -4,7 +4,6 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -72,6 +71,15 @@ inefficiency, candidates until evidence confirms them, and the two paths meet th
 two riders: a point is a pain only where someone bears and feels it, and what one business loses
 at a point another may live off.
 
-Asks the person: whether the kinds of solution in the draft are theirs.
+The person, 23:09: «вопрос О подразделении оставим пока открытым, посмотрим какого размера и какие
+документы реально получаются. по видам решений надо сделать исследование. о том как модель мира и
+экономики взаимодействуют с технологией, в общем виде, а не про погоду». The agent's cut by the
+domain's parts left the draft; how a model is divided is
+[q-4sqr2v](q-4sqr2v-how-is-a-product-model-divided-once-it-outgrows-one-file.md), open until the
+trial shows it. The kinds of solution are
+[q-dj4rmb](q-dj4rmb-in-what-kinds-does-a-technological-solution-enter-a-point-of-inefficiency-in-a-model-of-a-domain-and.md),
+with a discovery started; the draft's ladder stands as a straw dog bound to it.
+
+Nothing here waits on the person: it waits on DriftSense's trial and on that discovery.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
