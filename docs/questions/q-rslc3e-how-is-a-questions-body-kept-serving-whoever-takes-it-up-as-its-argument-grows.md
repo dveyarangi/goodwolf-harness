@@ -48,8 +48,20 @@ such an entry is left and named for a run once it is committed, a citation in su
 with where it answers now and re-aimed by that later run. Judged once more and mended.
 
 Open: whether an open question with no body must have one — about 45 have none; the agent's lean, not.
+And whether `--check` reads the history the shelf forbids inside `Where it stands`, which it does not
+hold now: DriftSense's harness session proposed it on its person's word, 2026-12-14, after fourteen
+entries there kept struck text or dated superseded and amended notes and one grew into a 500-line log of
+dated paragraphs; core's register struck *A question's entry kept its history on top and its decisions
+under its evidence — 2026-11-25* with it (7002de7f). Counted over three stores (evidence: *History inside
+Where it stands, counted — 2026-12-14*): struck text stands in none; a paragraph opening on a dated
+*Decided* or *Proposed* stands in 17 entries here and 28 in fimonitor, most of them what holds now with
+who decided it, the form this shelf asks for; a run of three or more paragraphs each opening on a date,
+in 2 here and 3 there. The agent's lean: struck text and such a run reported as findings, which never
+fail a run, so that `/maintain` and the person see them and no recipient's run breaks on a judgement;
+a single dated paragraph not reported.
 
-Next: the bodiless questions are put to the person, and this question closes.
+Next: the bodiless questions and the history check are put to the person, and this question closes
+once both are settled.
 
 ## Decisions
 

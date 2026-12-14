@@ -175,3 +175,21 @@ By zone, as the running sessions and L13 read on that day:
 Drift met: q-7kimiz and q-yyr5br each name the other as what objection 20 waits on; q-sa75ul's body
 quotes the questions skill's passage that bf3c85f1 cut; q-7ebz2f's lean still names the /impact and
 re-cut done 2026-11-09; the RFC of 01-0090.0020 links q-ja5mp4's old sections now in its evidence.
+
+## History inside Where it stands, counted — 2026-12-14
+
+DriftSense's harness session, through Хранитель, 2026-12-14: fourteen entries there carried struck text
+or dated "superseded"/"amended" notes in `Where it stands`, one a 500-line log of dated
+"Decided"/"Raised"/"Proposed" paragraphs; proposed that `questions.py --check` report the three forms.
+Counted by the store's session over `Where it stands` alone, by a scratch script:
+
+| store | entries | struck `~~…~~` | a paragraph opening on Decided/Raised/Proposed/Superseded/Amended/Landed/Refuted/Overturned/Struck and a date within 40 characters | a dated superseded/amended note | a run of three or more paragraphs each with a date in its first 60 characters |
+|---|---|---|---|---|---|
+| agents | 266 | 0 | 17 | 3 | 2 (q-ivco6r, q-hh7trc) |
+| fimonitor | 138 | 0 | 28 | not counted | 3 (q-tolt5d, q-u7acoj, q-7wsme6) |
+| codename_japaka | 19 | not counted | not counted | not counted | 0 |
+
+The opening-verb form, read on eight entries of each store, is mostly what holds now with who decided it
+and when — *Decided (the user, 2026-12-10)* — which the shelf's attribution asks for; one was a false
+match on a count, *struck three times … 2026-12-09*. DriftSense's tree is not on this machine and was not
+counted.

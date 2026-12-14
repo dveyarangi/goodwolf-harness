@@ -4,6 +4,7 @@
 - **part of** q-ja5mp4
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-14
 - **opened** 2026-11-15T19:06:38Z
 - **struck** 1, last 2026-11-16T09:22Z
 
@@ -35,8 +36,17 @@ eighth candidate, left out untried. Which session a message goes to where no row
 of a file, which waits on the record of which session holds which role, the cut's at
 [q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md).
 
-**Next.** Neither point is in work: the first waits on a case that tries it, the second on the
-cut's record; nothing waits on the person.
+**Proposed, waiting on the person.** A message names who acts on it and on what: DriftSense's harness
+session, on its person's words of 2026-12-14 that a message should leave no doubt who is to act and how,
+proposed a line before the wait line naming the actor — the receiver, the sender or the person — and
+what. The wait line says what the sender waits for, not who acts: a change landed that the receiver
+carries further goes with `Waits: nothing` and still asks the receiver to act. The agent's lean: no new
+line; the message's first line, the one a host shows as its preview, says what the receiver is to do —
+answer, act on what, put what to the person — or that it is only to know. Хранитель's lean was to fold
+the actor into the wait line.
+
+**Next.** The two open points are not in work: the first waits on a case that tries it, the second on
+the cut's record. The actor's line waits on the person.
 
 ## Decisions
 
