@@ -620,3 +620,102 @@ D, from words and usage: the roadmap's first item "meets pain 1 where the pain i
 - Leftovers landing on reception ← "whether the one who does the added work is the one who gains".
 - Not traceable: the nine items — D matched each with no model instruction. D's causes, goal and refusal to invent pains came from PRODUCT-FORMAT: "down to the mechanism", "what must not be lost", "no root pain".
 
+## The layered form, the second arm at DriftSense — 2026-12-15
+
+The 92-line text the second trial tried, kept here because the person had both forms compared at
+DriftSense's real size — two fresh agents there building apart on the same material, one by the
+short text above, one by this, a third writing where the two differ, the person reading the
+differences:
+
+> # Product model format
+>
+> One record per project, apart from the product document, which stands on it: what is real for
+> those the project serves, and which technological solution, of which kind, helps there and how. It
+> is built from both ends — down from the domain, up from what the project already holds — and the
+> two meet at a point of inefficiency.
+>
+> <straw-dog question="q-4sqr2v">
+> It lives at `docs/product-model.md`, one file.
+> </straw-dog>
+>
+> Every statement names what it stands on: the layer it is derived from, or its source outside —
+> the literature, a customer's word, a measurement — and how far that is trusted. Nothing is filled
+> in to complete the form: a layer, a part of a point or a question below with nothing to say is left
+> out, and what is not known is written only where knowing it would change a point, as a question to
+> the person or to a customer.
+>
+> ## Layers
+>
+> 1. **The domain** — the system the served work in: what is done, in what order and season, under
+>    which rules.
+> 2. **Its economies** — the kinds of business in it and those tied to them, as they depend on one
+>    another: where each one's money comes from and goes, in amounts where they are known.
+> 3. **Processes and decisions** — from 1 and 2: what is done and decided there, by whom, and what
+>    each costs the business that bears it when it fails, runs late or runs badly.
+> 4. **The people** — who carries each process and decision through a working day, and what it costs
+>    them: where they tire, where they are worn down, where they do not cope, what they trust and
+>    what they check again; and who chooses and pays for a solution, where that is another. A
+>    person's reserve is counted beside money and never converted into it.
+> 5. **Points of inefficiency** — marked on 1 to 4 wherever something is lost: money spent that
+>    need not be, profit not earned, a loss risked, time, a person's reserve. Each names who bears
+>    it and who lives off it, whether it is slack the work needs — a buffer, a workaround — its size
+>    where known, and what would show it changed. It is a candidate until the one who bears it
+>    confirms it — a customer's word, what was seen in use — never the project's own account of
+>    itself.
+> 6. **The solution** — for each point the project has answered or means to: the kind of solution,
+>    how exactly it helps there, and what it cannot do.
+> 7. **The position** — the points the project has answered and those nearest them: the same
+>    people, the same process, what is already built.
+>
+> ## Kinds of solution
+>
+> A solution's kind is chosen, and its limits come with it.
+> <straw-dog question="q-dj4rmb">
+> No one ladder orders the kinds; of these, a solution answers those that decide something for it:
+>
+> - **Whether a technology is the answer** — or the thing is better not done, the process changed, a
+>   missing institution built.
+> - **What of the work it takes** — gathering what is known, reading it, choosing what to do, doing
+>   it — and what that leaves the person: one left to watch takes over at the hardest moment.
+> - **What it does to the task, and for whom** — takes it from a person, strengthens them in it,
+>   makes a new one, or only moves its cost onto another; and whether the one who does the added
+>   work is the one who gains.
+> - **Which limitation it removes**, and which rules and habits built round that limitation must
+>   change before the gain arrives.
+> - **How much is rebuilt round it** — dropped into one step, or the process, or the dealings
+>   between businesses.
+> - **What it leans on** — it removes the loss, or leaves it and asks a person's constant right
+>   behaviour; and what it needs that someone else holds.
+> - **How it reaches the person** — a tool of its own, a part of one they already use, a person who
+>   brings it.
+> </straw-dog>
+>
+> ## What the project already holds
+>
+> Everything the project holds is evidence, and the model is built on all of it, never on one
+> customer: the solutions already built, each a hint at the place it was built for; every customer,
+> and what each asks, complains of and works around; the roadmap and the release notes — what was
+> promised and what shipped, in their order; the accounts the project gave of itself to others — an
+> investor, a funder, a customer — each read with whom it was written to persuade, and when; what
+> was seen and measured in use, and what could be measured and is not.
+>
+> Each piece is placed where it is used, and nowhere twice, on a process or decision of layer 3, a
+> person of layer 4 and the point of layer 5 it speaks of, as the need behind it. A request that
+> finds no point shows a hole in the model. A built solution that finds none is said so. Where two
+> pieces disagree, the model says which it stands on.
+>
+> ## Building it
+>
+> Gather what the project holds and place it; derive the layers down from the domain and mark the
+> points; where the two do not meet — a candidate nothing confirms, evidence with no point — write
+> what is missing as a question. The person reads the model against what they know of the domain;
+> what they correct is evidence like the rest.
+>
+> Depth is paid by its catch: the whole is drawn shallow first, and a layer is dug further only
+> where digging brings up points.
+>
+> ## What the product document takes
+>
+> A pain is a confirmed point of layer 5, or several the served meet as one, said as they feel it,
+> at the size layers 3 and 4 give it; a cause comes from layers 1 to 3; an answer is a solution of
+> layer 6.

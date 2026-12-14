@@ -4,7 +4,6 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -134,10 +133,17 @@ It would not be known: a trial of the short text alone says whether the short te
 whether the layers would have paid at DriftSense's size — the one thing the invented half-page
 could not show.
 
-Asks the person how the two forms are compared at DriftSense: (a) two fresh agents there build the
-model apart on the same material, one by the short text, one by the layered, a third digests where
-they differ and the person reads the differences — recommended; (b) one model by the short text,
-then a fresh agent goes over it with the layered text and lists what each layer would add, the
-person saying which additions are real.
+Asked how the two forms are compared there, the person, 2026-12-15 00:01: «Да, двумя врозь». Two
+fresh agents in DriftSense's tree build its model apart on the same material, one by the short
+text, one by the layered — both in the evidence — a third writes where they differ, and the person
+reads the differences and says which are true of the domain. DriftSense's Product session holds
+both texts and that order, builds neither itself, and reports back per form: what was used, what
+could not be applied, what each left to decide, the differences and the person's word on them,
+whether either changed a pain, an answer or a priority of its product document, and what documents
+came out. Core writes the method from that; nothing of it is in core's product skill.
+
+A third trial in core, of the short text on the invented material, is with its judge.
+
+Here it waits on DriftSense's comparison; nothing waits on the person.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
