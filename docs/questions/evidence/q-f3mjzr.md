@@ -315,14 +315,17 @@ thinking, QFD, Kano, Theory of Change, systems engineering's concept of operatio
 
 Composed by the agent after the person accepted its reading of the task and added two things: the
 people's reserves, and the model as which technological solution, of which kind, helps a real
-problem or process and how. The text a format file beside the product skill would hold:
+problem or process and how. Amended the same evening on the person's word that a model is built on
+all a project holds — its built solutions, every customer, the roadmap, the release notes — and
+that the method is for any domain or product. The text a format file beside the product skill
+would hold:
 
 > # Product model format
 >
 > One record per project, at `docs/product-model.md`: what is real for those the project serves, and
 > which technological solution, of which kind, helps there and how. The product document stands on
-> it. It is built from both ends — down from the domain, up from what the served ask and do — and
-> the two meet at a process or a decision.
+> it. It is built from both ends — down from the domain, up from what the project already holds —
+> and the two meet at a process or a decision.
 >
 > Every statement names what it stands on: the layer it is derived from, or its source outside —
 > the literature, a customer's word, a measurement — and how far that is trusted. What is not known
@@ -355,11 +358,24 @@ problem or process and how. The text a format file beside the product skill woul
 > reserve and more of their trust, and takes more of the liability. By how it reaches the person: a
 > tool of its own, a part of a tool they already use, a person who brings it.
 >
-> ## From below
+> ## What the project already holds
 >
-> A request, a complaint, a workaround seen in use is evidence. It is placed on a process or
-> decision of layer 3 and a person of layer 4, as the need behind it. One that finds no place shows
-> a hole in the model, mended before the request is answered.
+> Everything the project holds is evidence, and the model is built on all of it, never on one
+> customer: the solutions already built, each a hint at the place it was built for; every customer,
+> and what each asks, complains of and works around; the roadmap and the release notes — what was
+> promised and what shipped, in their order; the accounts the project gave of itself to others — an
+> investor, a funder, a customer — each read with whom it was written to persuade, and when; what
+> was seen and measured in use.
+>
+> Each piece is placed on a process or decision of layer 3 and a person of layer 4, as the need
+> behind it. A request that finds no place shows a hole in the model, mended before the request is
+> answered. A built solution that finds no place is said so.
+>
+> ## Building it
+>
+> Gather what the project holds and place it; derive the layers down from the domain; where the two
+> do not meet, write what is missing as a question to the person or to a customer. The person reads
+> the model against what they know of the domain; what they correct is evidence like the rest.
 >
 > ## What the product document takes
 >

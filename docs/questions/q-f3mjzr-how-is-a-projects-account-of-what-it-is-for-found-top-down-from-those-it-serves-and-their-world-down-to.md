@@ -46,12 +46,23 @@ in their words:
 
 A draft of the method stands in the evidence, composed by the agent and landed nowhere: seven
 layers — the domain, its economies, processes and decisions, the people, where help is worth it,
-the solution and its kind, the position — requests placed on them from below, and what the product
-document takes from it. The ladder of kinds is the agent's guess at the person's hierarchy. On a
-person's reserves no pass brought anything: human factors was in none of the three.
+the solution and its kind, the position — what the project already holds placed on them, how the
+model is built, and what the product document takes from it. The ladder of kinds is the agent's
+guess at the person's hierarchy. On a person's reserves no pass brought anything: human factors
+was in none of the three.
 
-Asks the person: whether the layers stand as the base to try on DriftSense's ACP pilot; whether
-the model is a record of its own that the product document stands on — recommended — or sections
-of the product document; whether the kinds of solution in the draft are theirs.
+The person, the same evening, on trying the layers on the ACP pilot: «не только на пилоте. в
+дрифтсенс уже есть встроеные решения, которые являются подсказками, и другие клиенты со своими
+запросами. модель должна строиться на них всех. опять же, здесь мы строим не модель дрифтсенс, а
+общие правила, метод как строить модель любого домена или продукта. а валидировать метод мы будем
+через проект дрифтсенс и меня на нем». The draft was amended to it: a model stands on all a
+project holds, and says how it is built. The trial is handed to DriftSense's session with the
+person's words, a document of the project's own that the person found — its account of itself to a
+funder, 2023 — and their reminder of the roadmap and the release notes as input; core waits for
+where the draft broke.
+
+Asks the person: whether the model is a record of its own that the product document stands on —
+recommended, and what the trial uses meanwhile — or sections of the product document; whether the
+kinds of solution in the draft are theirs.
 
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
