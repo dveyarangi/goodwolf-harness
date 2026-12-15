@@ -7,6 +7,7 @@
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1, no mechanism yet makes a judge happen
+- **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 4, last 2026-12-04T09:20Z
 
@@ -25,6 +26,12 @@ places where the instructions have a thing read, tried or judged, ten kinds of r
 that closes work run by its producer, and the builder not judging written in three homes in
 different words (evidence: *The person, 2026-11-21: a judging mechanism, with its kinds of
 judges*).
+
+Proposed, waiting on the person: the principle's judge only *where it takes a load-bearing decision or
+could break one*, ten words in the entry file's line, landing together with the judge's trigger and
+limit at
+[q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)
+(evidence: *The builder does not judge narrowed to load-bearing work, drafted and tried — 2026-12-15*).
 
 Proposed, for an opinion and not decided: a judging mechanism with kinds of judges, owning the
 principle, how a judge is made to happen, and settings such as the check before a finding that a

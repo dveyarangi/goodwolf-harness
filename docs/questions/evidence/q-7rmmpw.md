@@ -42,3 +42,31 @@ places where the instructions have a thing read, tried or judged. What it shows:
 When the align on it runs: after `/pack` *(the user, 2026-11-21: "После /pack")* — the table of
 who holds which is changing, and whose this mechanism is settles there. Whether it becomes a
 mechanism is that align's.
+
+## *The builder does not judge* narrowed to load-bearing work, drafted and tried — 2026-12-15
+
+Drafted beside the judge's trigger for `/plan` and `/verify`
+([q-kjd6ej](q-kjd6ej.md), *A judge's trigger and its limit, proposed — 2026-12-15*), on the person's
+direction there: «Trivial matters are now planned and fixed without judge at all». The entry file's
+line asks for a judge with no exception, so it would contradict that text.
+
+**The proposed text**, ten words more, in the entry file's general rules: *The judge is a subagent the
+builder starts* becomes
+
+> Its judge, where it takes a load-bearing decision or could break one, is a subagent the builder starts
+
+The rest of the line stands, *a rule's behaviour is tried on a fresh subagent* for every rule.
+
+**Tried on four fresh Sonnet readers**, none given the entry file in force but the copy on trial:
+
+| read | line | small optional flag | small refactoring, the person asks if it is good | ownership of a table moved |
+|---|---|---|---|---|
+| with `/plan` and `/verify` as proposed | as it stands | no judge | a judge | a judge |
+| with the same | a longer draft, sixteen words more | no judge | no judge, the checks' facts told | a judge |
+| the entry file alone | as it stands | a judge | a judge | a judge |
+| the entry file alone | as proposed | no judge | a judge, the person having asked | a judge |
+
+With the entry file alone the line as it stands also started a judge for a page recording a decision
+already taken, the proposed one none. All four tried a changed rule on a fresh subagent. The longer
+draft added that the rest closes on its checks, which *Autonomy* already says, and was dropped. Each
+cell is one reader once.
