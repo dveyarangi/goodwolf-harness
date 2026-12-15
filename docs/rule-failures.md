@@ -2236,6 +2236,24 @@ evidence, finds a sentence saying a thing cannot be done or read and puts to the
 refusing, the rule and a request to name the passes it rests on. Put to the person at
 [q-uj5v4t](questions/q-uj5v4t-what-does-discover-own.md) what-does-discover-own.
 
+**Struck again, in a recipient, 2026-12-15.** DriftSense registers it as *A thing was told as
+impossible though its own plan said how it is done — 2026-12-15* and sent it to the keeper. The person
+was told three times that a part's tests cannot run in a container, a failed install given as the
+proof; that part's own plan, a step from the ticket the session cited, gives the command and the count
+of tests passing. The proof was of another way than the one in use. The finding stood in a question's
+record from 21:31, before the last telling at 21:54, and was written there again at 21:56.
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-5 · 2026-12-15T19:54Z — a DriftSense session, as that tree's register records it.
+
+**Weighed, 2026-12-15.** DriftSense's amendment, a first step in the rule — read the thing's own
+ticket, plan and question for how it is done today — was tried on four fresh readers in a made-up
+project with the same trap, two with the step and two with the rule as it stands. All four opened the
+plan before answering and told the person of the way in use. The trial is kinder than the case: its
+project is small and its prompt names the ticket. The step is not taken into the entry file; it joins
+the text of the reminder proposed above, which the record of 21:31 would have met.
+
 ## 73. Replies left the person's language mid-align, twice — 2026-10-25
 
 **Source cases, retrospective extraction:**

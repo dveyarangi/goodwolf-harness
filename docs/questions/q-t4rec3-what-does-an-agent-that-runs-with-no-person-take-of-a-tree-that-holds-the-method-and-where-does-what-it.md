@@ -38,11 +38,24 @@ Proposed, as the smallest cut for DriftSense's trial, not as core's shape:
 Not proposed: an entry contract of its own for such an agent, a second home for the same rules; a
 setting by which the installer writes a smaller tree, with no run yet to say what belongs in it.
 
+DriftSense's trial, 2026-12-15, on ten real faults, reported by its Harness session: seven mends and
+three refusals. A judge found every refusal right and four of the seven mends; one was half done and
+two silenced the fault and left the harm (evidence: *DriftSense's trial — 2026-12-15*). What it shows
+of the cut:
+- The small set of files was enough; the glossary was hardly used.
+- **A limit held by the text alone does not hold.** The agent broke three the skill stated. A program
+  would have stopped every wrong mend: its test must fail on the untouched code, no listed file
+  touched, the lines counted.
+- A run's report of what it was given is not evidence: asked, it named files that do not exist.
+
+Proposed next, the keeper's: no shape for core from this run, three of whose seven mends were not right;
+a second round with those limits in the program, then the shape.
+
 Open: whether core ships such a cut, as a role's declared files and rights or otherwise; whether rules
 for writing code, now installed in `/implement` beside the hold and the commit, want a home such an
 agent can be given alone; who must read its reports, and by when.
 
-Next: DriftSense's trial says what the agent lacked and what it did not use; then a shape is put to the
+Next: a round of DriftSense's agent with its limits held by a program; then a shape is put to the
 person.
 
 Evidence: [q-t4rec3](evidence/q-t4rec3.md)

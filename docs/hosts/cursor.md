@@ -17,6 +17,9 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
 - Its hook cases in `.agents/scripts/gw/test/test_sessions.py`, its merge in
   `.agents/scripts/gw/test/test_harness.py`.
 - Version in use 2026-10-02: 3.22.7. The host's Hooks output channel is where a hook's run is seen.
+- Its command line, reported by DriftSense from its trial of 2026-12-15, not seen here: it loads the
+  rules of the signed-in account unasked, does not load a nested project's `.cursor/rules/*.md`, and
+  runs its web tools at the vendor's, past a network wall, where a `preToolUse` hook refuses them.
 
 ## Conformance — [Hosts](../edge/hosts.md)
 
