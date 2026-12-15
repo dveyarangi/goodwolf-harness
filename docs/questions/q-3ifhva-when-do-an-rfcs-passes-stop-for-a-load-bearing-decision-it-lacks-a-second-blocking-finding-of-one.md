@@ -26,13 +26,13 @@ breaks another part, stops the passes until the RFC names the load-bearing decis
 decision goes to the person at its rung before another pass; *amend it in place* first names the
 earlier finding a fix is kin to and fixes where the two meet.
 
-Proposed here: the four folded into one rule replacing `/plan`'s oscillation sentence, the family
-written in the verdict the judge leaves in the RFC
-([q-4thgzm](q-4thgzm-how-does-an-rfc-show-that-a-judges-pass-found-nothing-blocking-in-its-present-text-so-that-implement.md)),
-the stop sent to `/align`, which takes a decision to the person at its rung.
+Proposed here: one rule with the limit on passes, in
+[q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)
+— a blocking finding kin to an earlier pass's stops the passes and goes to the person as the decision
+the plan lacks; the earlier findings reach the judge as the RFC's own lines. A fix that breaks another
+part is not named apart.
 
-Next: when passes stop is this question's parent's open point and its rung is the method, above
-this tree's dial: the person decides.
+Next: closes with the person's word on that text.
 
 ## Decisions
 

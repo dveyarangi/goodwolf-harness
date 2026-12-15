@@ -4,8 +4,9 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** self-improvement: the method
+- **asks** the person, 2026-12-15
 - **opened** 2026-10-19T23:47:40Z
-- **struck** 0, last 2026-10-19T23:46Z
+- **struck** 1, last 2026-12-15T09:10Z
 
 ## Where it stands
 
@@ -31,12 +32,27 @@ Agreed so far:
   home — the person, 2026-11-22 (evidence: *Evidence — a repeated verification, carried from
   docs/pacer.md, 2026-11-22*).
 
-Proposed: nothing.
+Proposed, on the person's direction of 2026-12-15, for `/plan` and `/verify`:
+- **A judge starts** only where the work takes a load-bearing decision or could break one, read by the
+  entry file's test from what the work decides, never from its question's rung, which is inherited and
+  stands that high on most open questions. Other work is planned and verified without one.
+- **A finding blocks** only where it breaks a load-bearing decision or an invariant, or leaves a
+  criterion unproven. The rest are notes and reopen nothing.
+- **Three passes at most.** A blocking finding at the third, or sooner one kin to an earlier, goes to
+  the person as the decision the plan lacks, and passes are counted from that decision. This answers
+  [q-3ifhva](q-3ifhva-when-do-an-rfcs-passes-stop-for-a-load-bearing-decision-it-lacks-a-second-blocking-finding-of-one.md).
+- Each pass is a dated line in the RFC, or in the ticket for landed work. The script that would hold
+  `/implement` to the last line is
+  [q-4thgzm](q-4thgzm-how-does-an-rfc-show-that-a-judges-pass-found-nothing-blocking-in-its-present-text-so-that-implement.md)'s.
 
-Open: when a pass repeats and when it stops; what makes the choice at a step's end, and who sees
-it; whether a mechanism drives the ring or each step's skill says its own end.
+Its cost: about 130 words more in the skills, and a stop for a plan that might have ended by itself at
+the fourth pass, as one of four did. The whole text and its trial are in the evidence. The entry file's
+*the builder does not judge* asks for a judge with no exception: Хранитель drafts its narrowing, and the
+two land together.
 
-Next: no ticket carries it; the rung is the method, above the self-improvement dial, so its shape
-waits on the person at an align.
+Open: what makes the choice at a step's end, and who sees it; whether a mechanism drives the ring or
+each step's skill says its own end.
+
+Next: the person's word on the proposed text, its rung the method.
 
 Evidence: [q-kjd6ej](evidence/q-kjd6ej.md)
