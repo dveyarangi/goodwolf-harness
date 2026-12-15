@@ -59,6 +59,7 @@ check fails.
 | the rules carry no condition: installed, the mechanism keeps the document | the user, 2026-10-14 |
 | the install writes the empty document where none is, and leaves and names one in another form, which the check fails | the user, 2026-10-14 |
 | U4 — a change to the product document, by any step, is put to the person | the user, 2026-12-14 |
+| the format says what each part is — the opening, a pain at the outcome those served feel, a reason a cause, one user's situation a case, a trouble of the project itself no root pain — so that a project's own document is written as core's was found | the user, 2026-12-14 |
 
 ## Moments
 
@@ -102,9 +103,10 @@ check fails.
 | the trace link and what a question realizes | `.agents/scripts/gw/questions.py` → "def realizes(" | `questions` |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
-| the pass that checks the document | `.agents/skills/maintain/SKILL.md` | `maintain` |
+| the pass that checks the document, and the heading in it where U1 is installed | `.agents/skills/maintain/SKILL.md` → "## Installed from other mechanisms" | `maintain` |
 | the heading in `/align` where U2 is installed | `.agents/skills/align/SKILL.md` → "### Land resolutions as they are made" | `/align`'s own, its mechanism not yet |
 | the heading in the questions skill where U3 is installed | `.agents/skills/questions/SKILL.md` → "## A raised question" | `questions` |
+| the heading in the entry file where U4 is installed | `AGENTS.md` → "## General rules" | the entry file's own |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it

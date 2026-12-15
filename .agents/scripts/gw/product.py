@@ -3,6 +3,7 @@
 
     uv run --offline --no-project python .agents/scripts/gw/product.py --check
     uv run --offline --no-project python .agents/scripts/gw/product.py --coverage
+    uv run --offline --no-project python .agents/scripts/gw/product.py --tickets
 
 The document is `docs/product.md`, in the product format, `.agents/skills/product/PRODUCT-FORMAT.md`:
 an answer is a row of its answers table whose first cell opens with its bold lead,
@@ -12,9 +13,10 @@ store disagree: what is broken — a malformed row, a link naming no answer or a
 longer has, a row bound where it may not be — fails it; what is missing — an orphan, an unrealized
 answer, a purpose question no row names — is reported and never fails it (the user, 2026-10-13).
 `--coverage` renders, for a person, each answer's coverage — absent, in progress, present — read
-from the questions whose trace links name it, and never written. A tree with no product document
-has nothing to check or render, and passes. A document with no answers heading is not in the
-format, and fails.
+from the questions whose trace links name it, and never written. `--tickets` renders what each
+live ticket realizes and the answers no ticket builds, never written either. A tree with no
+product document has nothing to check or render, and passes. A document with no answers heading
+is not in the format, and fails.
 
 The one write is `seed`, the installer's to call: where no file is at the document's path, the
 empty document its shelf words, `.agents/skills/product/PRODUCT-ARRIVAL.md`. Everything else
