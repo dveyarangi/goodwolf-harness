@@ -38,14 +38,17 @@ Proposed, on the person's direction of 2026-12-15, for `/plan` and `/verify`:
   stands that high on most open questions. Other work is planned and verified without one.
 - **A finding blocks** only where it breaks a load-bearing decision or an invariant, or leaves a
   criterion unproven. The rest are notes and reopen nothing.
-- **Three passes at most.** A blocking finding at the third, or sooner one kin to an earlier, goes to
-  the person as the decision the plan lacks, and passes are counted from that decision. This answers
+- **A breaker trips** on the third blocking pass, or sooner on a blocking finding kin to an earlier one:
+  no other pass starts, and the decision the plan lacks goes to the person, whose answer alone resets
+  it. This answers
   [q-3ifhva](q-3ifhva-when-do-an-rfcs-passes-stop-for-a-load-bearing-decision-it-lacks-a-second-blocking-finding-of-one.md).
-- Each pass is a dated line in the RFC, or in the ticket for landed work. The script that would hold
-  `/implement` to the last line is
-  [q-4thgzm](q-4thgzm-how-does-an-rfc-show-that-a-judges-pass-found-nothing-blocking-in-its-present-text-so-that-implement.md)'s.
+- **A script holds it**, over the dated line each pass leaves in the RFC, or in the ticket for landed
+  work: it refuses a judge while the breaker is tripped, and `/implement` until the last line is
+  *nothing blocking*. It is
+  [q-4thgzm](q-4thgzm-how-does-an-rfc-show-that-a-judges-pass-found-nothing-blocking-in-its-present-text-so-that-implement.md)'s
+  script, widened, so the two are decided together.
 
-Its cost: about 130 words more in the skills, and a stop for a plan that might have ended by itself at
+Its cost: about 160 words more in the skills, a script with its tests, and a stop for a plan that might have ended by itself at
 the fourth pass, as one of four did. The whole text and its trial are in the evidence. The entry file's
 *the builder does not judge* asks for a judge with no exception: Хранитель drafts its narrowing, and the
 two land together.

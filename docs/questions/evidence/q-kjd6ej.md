@@ -69,3 +69,25 @@ pass after notes alone. Reworded after the first: where a verdict on landed work
 that an untested criterion blocks, where the count restarts. Reworded after the second, untried: kin is
 read from the decision on. Left: whether an optional field added to a reply other programs read is
 load-bearing, which the entry file's test leaves to judgement; two sessions could differ.
+
+## The breaker named and held by a script — 2026-12-15
+
+The person, 2026-12-15, on the text above: «where is the circut breaker, though?». It stood there as a
+clause inside the bullet on findings, with nothing to hold it but the agent in the loop. `/plan`'s
+oscillation sentence was such a clause, and did not fire over 01-0370's passes (q-3ifhva). Two more
+holes: "goes to `/align`" does not say whose decision resets the count, and q-4thgzm's gate stands
+before `/implement`, so it would not stop a fourth judge.
+
+The second bullet, from *Mend what blocks*, becomes:
+
+> Mend what blocks and have it judged again.
+>
+> - **The breaker** trips on the third blocking pass, or sooner on a blocking finding kin to an earlier
+>   one, its line naming which. Tripped, start no other pass: the plan lacks a decision, and `/align`
+>   takes it to the person. Only the person's decision, written as the next line, resets it. Run the
+>   script before each judge and before `/implement`; it refuses while the breaker is tripped.
+
+The script is q-4thgzm's, reading the same lines: it refuses a judge while tripped, refuses
+`/implement` unless the last line is *nothing blocking* on the text as it stands, and its check, in the
+verification set, fails on a pass recorded after a trip. It cannot see a judge started without it; the
+check finds that pass once its line is written. Not built, and this wording is untried on a reader.
