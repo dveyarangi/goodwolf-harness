@@ -79,4 +79,11 @@ with the first pass, or both arms go on.
   compared. It keeps the question of form open at DriftSense's real size; the first pass did not
   show the forms to differ in what they find.
 
+Two seams for when the method lands, named by the maintenance pass of 2026-12-15 in its
+[sweep](../mechanisms/sweep-2026-12-15-147b66b39f.md): the product format puts a pain at the
+outcome those served feel and calls why it goes wrong a cause, while a point on the model may be
+where a loss arises as easily as where it is felt — the method says which a point is, by where it
+sits; and decision 2 of q-5wbvz6 makes the product document the home of the purpose root's
+decisions, the model now being a record apart.
+
 Evidence: [q-f3mjzr](evidence/q-f3mjzr.md)
