@@ -73,10 +73,23 @@ recommended and named as core's recommendation too; one model's findings; both a
 names none: it is taken as the recommended one. That the layered arm ends was not said in those
 words; nothing runs on the layered text, and the person overturns the reading by saying so.
 
-The second pass is started there: one fresh builder, given the amended text, both first-pass
-models, their differences and the person's words since, the web allowed for the down half, told to
-end in one list of hypotheses and investigations. Here it waits on that pass's report and on what
-the person chooses from its list; nothing waits on the person.
+The second pass, reported 2026-12-15 09:22 (evidence, DriftSense's facts left out): one fresh
+builder on the amended text, both first-pass models merged, then a second fresh agent checking it,
+which DriftSense's session added. Points stated of the domain held at the parent and slid below
+it; the down half got 68 published sources, sized every point but two and nearly reversed their
+order — and of 29 figures the checker opened, 18 are confirmed, 10 differ or say less, the
+weakened ones carrying the largest moves; the builder had opened no source itself. It ended in one
+list of 21 investigations. The person has not spoken on this pass nor chosen from the list.
+
+The text is amended by that report (evidence, with what each finding changed), none of it on a
+word of the person's: a point is the outcome borne, never a cause and never what a solution
+lacks, and is stated with its condition; a case says whose it is and what it shows — the
+condition, the event or the loss; what is published of other businesses sizes a point and bears
+out nothing among those served; a figure is a footing once its source is opened, and trust
+travels with a statement; a pass is judged by an agent that built none of it before the person
+chooses. 91 lines against 70. It went whole to DriftSense's Product session. Here it waits on
+what the person chooses from the list and on the pass that carries it out; nothing waits on the
+person.
 
 Two seams for when the method lands, named by the maintenance pass of 2026-12-15 in its
 [sweep](../mechanisms/sweep-2026-12-15-147b66b39f.md): the product format puts a pain at the

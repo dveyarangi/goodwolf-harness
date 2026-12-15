@@ -1174,3 +1174,236 @@ Started 08:40: one fresh builder, given the amended text, both first-pass models
 differences, the material index and the person's words since; web search allowed for the down
 half; told to end in one list of hypotheses and investigations; given no list of general points of
 that session's. Nothing runs on the layered text.
+
+## DriftSense's report on the second pass, on the amended text — 2026-12-15
+
+From DriftSense's Product session, received 09:22. It stands as it came, with the same omissions
+as the first report, each marked `[…]` with what was there: the path of the trial's files, and
+facts of DriftSense's product, customers and domain findings, which are DriftSense's. The pass's
+files — the model, the builder's notes, the check — are in DriftSense's side-session notes, beside
+the first pass's.
+
+> ## What ran
+>
+> - **Builder:** one fresh agent, 08:40–09:07 +02:00, given the text, both first-pass models,
+>   their differences, the material index and the person's words since. It started five search
+>   helpers of its own, one per topic. Output: `pass-2/product-model.md` (736 lines, about 12,000
+>   words with a 68-row source table) and `pass-2/notes.md`.
+> - **Checker:** a second fresh agent, 09:08–09:21, not shown the builder's notes. Output:
+>   `pass-2/check.md` (384 lines). The text has no such step; I added it because the builder said
+>   it had not opened its sources.
+> - I built and judged neither.
+>
+> **What my brief added to the text**, so you can tell the text's behaviour from the brief's:
+> start from both models, neither preferred; web search allowed and expected; each list entry to
+> carry what would bear out and what would refute, its kind (person / named customer / stored /
+> published) and a rough cost; the list ordered by what the answer would change most; a notes file
+> for you. It did not give the builder any list of points.
+>
+> ## Your five questions
+>
+> **1. Did points stated of the domain hold, or slide back into cases?**
+>
+> They held at the parent and slid below it.
+> - The builder caught twelve slides and restated each (`notes.md` §2). It reports the slide
+>   commonest where a point has one customer with a vivid case, and in **every size line**: a
+>   customer's own arithmetic is the nearest figure.
+> - The checker: five of seven parents stand as stated of the domain. […two points whose children
+>   or substance are one customer's case or the product's own defect].
+> - **A slide the text has no word for: a point stated as the product's missing feature or
+>   defect** […two examples]. The text guards against the customer standing in for the point; it
+>   does not guard against the solution standing in for it.
+> - With one customer under a point, the domain statement is a generalisation from one. The
+>   builder could write it honestly only with its **condition** […an example], and how common the
+>   condition is became the real unknown — a quantity the text does not name (`notes.md` §1.4).
+>
+> **2. Did the down half get sources and sizes, and did they change a point's rank?**
+>
+> Yes to both, and the rank moved furthest on the weakest footing.
+> - 68 sources; every point but two got a published size; the order by size came out nearly the
+>   reverse of the order by witnesses […which points rose and which fell]. `notes.md` §3 lists each
+>   move.
+> - The checker opened 29 of the figures the rank and list rest on: **18 confirmed, 2 differ, 8 say
+>   less than the model draws from them, 1 unopened.** Both statements that demote the project's
+>   founding claim are among the weakened: […what each source measures against what the model
+>   drew from it].
+> - Sweep: 11 figures with no source or not following from their source; 13 statements put as
+>   certain on a single source not read at source.
+> - **Trust did not travel.** The source table carries how far each source is trusted, as the text
+>   asks; the rank and the summary sentences state the same matter without it. The text says "each
+>   statement with its source and how far it is trusted" and does not say the trust goes wherever
+>   the statement is used.
+> - **Who reads the source.** The builder delegated the search and did not open the sources. The
+>   text says "looked up"; it does not say by whom, or that a figure seen only in a search result
+>   is not yet a footing.
+> - **A case can bear out less than the point's standing reads** — three did: […three cases, one
+>   of the event with its cause open and no loss recorded, one point with no case of its own, one
+>   with no instance of the loss]. The text's "a point that cases bear out" does not separate a
+>   case of the condition, a case of the event, and a case of the loss.
+>
+> **3. Which hypotheses and investigations came out, and which did the person choose?**
+>
+> One list of 21 rows, one row per investigation, each naming the points it serves: 12 to a named
+> customer, 5 readings of what the project stores, 5 searches of what is published, 4 questions to
+> the person (some rows are two kinds). Top of its order: […three investigations, one of each of
+> three kinds]. **The person has not chosen yet.**
+>
+> **4. Sentences that could not be applied or read two ways**
+>
+> Fourteen, quoted with what the builder did: `notes.md` §1. The ones that changed the model most:
+> - *A point* admits a cause as a point whenever the cause costs time or reserve — against the
+>   person's rule that a pain is the outcome, not a cause.
+> - Whether **published evidence of other businesses** bears a point out, sizes it only, or
+>   neither: the text is silent. […Two points] are documented at scale and unwitnessed among the
+>   customers.
+> - The three kinds of speaker are **not exclusive** (a bearer's word relayed by staff is two at
+>   once) and have no place for a bearer's own document or data, a prospect, a government speaking
+>   for growers, one who speaks for another business, or what was measured in use.
+> - "How large among its costs": a risked loss has no share of yearly cost without a frequency;
+>   profit not earned is not among costs; published budgets differ by cost base.
+> - "Depth is paid by its catch": the search caught almost no new points and caught sizes, a
+>   re-ranking and a refutation. Whether those count as catch is not said.
+> - "Beside the points": reasons to use attach to a person in a role across several points, not to
+>   a point.
+> - "In one list": a list of hypotheses with their investigations, or of investigations — both
+>   shapes occurred.
+> - The text does not provide for a pass that merges earlier models, or say what standing an
+>   earlier model's statement has.
+>
+> **5. The person's words on the method since the first pass, verbatim**
+>
+> - 2026-12-15 08:37 +02:00: «incentive to use - as you read it, right» and «lets proceed» (two
+>   lines of one message).
+> - None yet on the second pass itself. They were shown its headline claims at 09:10, marked
+>   unverified.
+>
+> ## Three things you did not ask
+>
+> - **Length.** About 10,000 words of body against 7,400–7,500 in the first pass; the published
+>   half is where it grew. "As long as what it finds" did not hold it.
+> - **The check earned its place.** Without it the person would have chosen investigations on […a
+>   claim about the product's founding advice], stated as certain. The text gives a pass no judge.
+> - **Section "What brings a person to use it" worked** as one section by role, and brought the
+>   one new hypothesis that joins the product's two halves […]. The builder marked reasons with no
+>   case as hypotheses, though the text does not say a reason needs one.
+
+Read by core beside the report: the builder's fourteen sentences whole, its table of restated
+slides in part, and the headings of the check and of the model.
+
+## The text after the second pass — 2026-12-15, landed nowhere
+
+Amended by the second report; 91 lines against 70, and 50 before the first. Sent whole to
+DriftSense's Product session. None of these amendments stands on a word of the person's: each
+closes a sentence a builder could not apply or a checker found broken, and is the agent's.
+
+| the report's finding | what the text now says |
+|---|---|
+| a point stated as the product's missing feature or defect | what a solution lacks or does wrong is never a point |
+| a cause admitted as a point where it costs time or reserve | a point is the outcome borne; what brings the loss about is its cause, though the cause costs someone too |
+| a domain statement from one customer stands only with its condition | a point is stated with the condition under which it holds, and how common the condition is belongs to its size |
+| a case bore out the condition or the event and not the loss | a case says what it shows: the condition, the event, or the loss borne |
+| the kinds of speaker not exclusive, no place for a bearer's document or data | a case says whose it is — word, document or data, or another speaking for them — and how it reached the project |
+| published evidence of other businesses: bears out, sizes, or neither | it shows a point real in the domain and sizes it; among those served, a point no case bears out is a hypothesis |
+| trust did not travel into the rank | a statement carries its source and its trust wherever it is used |
+| the builder opened no source itself | a figure is a footing once the builder has opened its source; one from a search result or a helper is marked so |
+| «among its costs» fits neither a risk nor a profit not earned | a cost against costs, a profit not earned against what is earned, a risk as its size and how often, each on its base |
+| the pass has no judge | before the person chooses, an agent that built none of it opens the sources and reads each point against its cases |
+| one list: of hypotheses or of investigations | one list of investigations, each naming the hypotheses it would settle, ordered by what an answer would change most |
+| what standing an earlier model's statement has | a pointer to its source, never a footing |
+| whether sizes and refutations count as catch | the catch is a point, a size, a rank moved, a hypothesis refuted |
+| reasons to use attach to a role, not to a point | written by the person's role, apart from the points; a reason no case bears out is a hypothesis |
+| the builder's knowledge mostly replaced by sources | it stands in only until looked up |
+
+Not answered in the text: the model's length, 12,000 words on the second pass.
+
+> # Product model
+>
+> The record the product document stands on: what is real for those the project serves, where
+> something is lost there, and which technological solution helps where and how. One record per
+> project, apart from the product document.
+> <straw-dog question="q-4sqr2v">
+> It lives at `docs/product-model.md`, one file.
+> </straw-dog>
+> Its form is the project's: it is as long as what it finds, and nothing is filled in to complete it.
+>
+> ## The two ends, the point and the case
+>
+> **Down, from the domain.** How the domain's work is done and how its businesses earn, spend and
+> depend on one another, to the processes and decisions inside them and what each costs when it goes
+> wrong. A project's records seldom hold this. It is drawn from what is published of the domain,
+> looked up; what the builder knows stands in only until it is. A figure is a footing once the
+> builder has opened its source and read it there — one seen in a search result, or brought by a
+> helper, is marked as that — and a statement carries its source, and how far it is trusted,
+> wherever it is used: in a size, a rank, a summary. The down half gives where a business of this
+> kind loses and how large that is — a cost against its costs, a profit not earned against what it
+> earns, a loss risked as its size and how often — each on the base it was measured on. What it
+> cannot size it asks; it writes no row it has no footing for.
+>
+> **Up, from the project.** Everything the project holds — the solutions already built, each a hint
+> at the need it was built for; every customer, and what each asks, complains of and works around;
+> the roadmap and the release notes; what the project told others of itself; what was measured in
+> use, and what could be and is not.
+>
+> **A point** is where the two meet: a place where a business of this kind bears a loss — money
+> spent that need not be, profit not earned, a loss risked, time, a person's reserve. It is the
+> outcome borne: what brings the loss about is its cause, though the cause costs someone too, and
+> what a solution lacks or does wrong is never a point. It is stated of the domain, not of a
+> customer, with the condition under which it holds — a business that does this, beside that — and
+> how common the condition is belongs to its size.
+>
+> **A case** stands under a point as what bears it out: one customer's instance, never the point
+> itself. It says whose it is — the bearer's own word, document or data, or another speaking for
+> them — how it reached the project, how many bear it, and what it shows: that the condition holds,
+> that the event happened, or that the loss was borne. The project's own account of itself and the
+> builder's knowledge bear out nothing. What is published of other businesses of the kind shows a
+> point real in the domain and sizes it; among those the project serves, a point no case bears out
+> is a hypothesis. A pain of the product document is a point a case bears out; it may stand before
+> its size is known, the size then being a question.
+>
+> ## A pass
+>
+> A model is built in passes, and no pass finishes it. The first draws the whole shallow from both
+> ends. Every pass ends in hypotheses — the points, each with the cases it has and what would bear
+> it out or refute it — and in one list of the investigations that would: a question to the person
+> or to a customer, a reading of what the project already stores, a search of what is published.
+> Each investigation names the hypotheses it would settle, and the list is ordered by what an answer
+> would change most.
+>
+> Before the person chooses, the pass is judged by an agent that built none of it: it opens the
+> sources the rank and the list stand on and reads each point against its cases, and what it finds
+> weaker than written goes to the person with the list.
+>
+> The person chooses among the investigations. A later pass carries some out and rewrites the model
+> by what they brought; an earlier pass's statement is a pointer to its source, never a footing.
+> Depth is paid by its catch — a point, a size, a rank moved, a hypothesis refuted: a place is dug
+> further only where digging brings one up.
+>
+> ## What a model looks for
+>
+> Each of these is written where it shows something, and left out where it shows nothing.
+>
+> - **Whose word.** What the builder knows of the domain stands in one place, apart from what the
+>   project holds, each with how far it is trusted. An account the project wrote to persuade — an
+>   investor, a funder, a customer — is read with whom it was written for, and when. Where two
+>   pieces disagree, the model says which it stands on.
+> - **Who.** The model says whom it takes as those the project serves, and whom not. Those who carry
+>   the work, those who decide, and those who choose and pay are kept apart; so are the one who
+>   speaks of a loss and the one who bears it.
+> - **Why.** Why the loss happens, down to the mechanism; a solution names the cause it acts on.
+> - **A person's reserve** — where they tire, are worn down, do not cope, what they trust and what
+>   they check again — is counted beside money and never converted into it.
+> - **A loss may be needed.** A buffer or a workaround may be what holds the work up, and another
+>   business may earn from the loss.
+> <straw-dog question="q-dj4rmb">
+> - **What a solution does to the work.** Whether a technology is the answer at that point at all;
+>   what of the work the solution takes, and what that leaves the person; whether the one who does
+>   the added work is the one who gains; whether it removes the loss or leans on someone's constant
+>   right behaviour; which habits must change before the gain arrives.
+> </straw-dog>
+> - **What brings a person to use it.** A loss removed is not the only reason a solution is used:
+>   what gives the one who must use it cause to begin, and to go on, is written by the person's
+>   role, apart from the points; a reason no case bears out is a hypothesis.
+> - **Where the project stands.** The points it has built for, whether anything shows them smaller,
+>   and the points nearest them: the same people, the same process, what is already built.
+> - **What does not fit.** A request with no point behind it, a built solution nobody uses, a point
+>   no solution touches, a solution the points call for that nobody has asked.
