@@ -7,7 +7,6 @@
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1, no mechanism yet makes a judge happen
-- **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 4, last 2026-12-04T09:20Z
 
@@ -27,9 +26,9 @@ that closes work run by its producer, and the builder not judging written in thr
 different words (evidence: *The person, 2026-11-21: a judging mechanism, with its kinds of
 judges*).
 
-Proposed, waiting on the person: the principle's judge only *where it takes a load-bearing decision or
-could break one*, ten words in the entry file's line, landing together with the judge's trigger and
-limit at
+Agreed, not landed yet: the principle asks for a judge only *where it takes a load-bearing decision or
+could break one*, ten words in the entry file's line, landing right after the judge's trigger and
+limit *(decision 2)* of
 [q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)
 (evidence: *The builder does not judge narrowed to load-bearing work, drafted and tried — 2026-12-15*).
 
@@ -54,6 +53,11 @@ decisions wait on the person.
    session's unit *(the user, 2026-10-25, at the align of q-psa5ha: a session judge is a
    ceremony that asks the person many acts to close one task)*. Lands as a principle in the entry
    file's general rules, bound to this question, with 01-0070.0020.
+
+2. A judge is asked for only where the work takes a load-bearing decision or could break one; the rest
+   of the principle stands, a rule's behaviour tried on a fresh subagent among it *(the user, 2026-12-15:
+   «agreed», to the whole change shown by Практика, this line in it)*. Lands in the entry file's line
+   after q-kjd6ej what-runs-the-ring's text is in `/plan` and `/verify`.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its
