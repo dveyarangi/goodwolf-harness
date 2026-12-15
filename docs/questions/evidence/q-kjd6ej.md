@@ -91,3 +91,8 @@ The script is q-4thgzm's, reading the same lines: it refuses a judge while tripp
 `/implement` unless the last line is *nothing blocking* on the text as it stands, and its check, in the
 verification set, fails on a pass recorded after a trip. It cannot see a judge started without it; the
 check finds that pass once its line is written. Not built, and this wording is untried on a reader.
+
+## Judge's passes
+
+- 2026-12-15 · pass 1 · blocking — a decision of the same day let a build through; a changed link, code in brackets or text among the passes went unseen; passes under another heading escaped the check; tests missing for these
+- 2026-12-15 · pass 2 · blocking, kin to 1 — what the script takes for the plan's text and for a pass is still guessed: a misread code fence hides every pass, a fence among the passes is unseen, a link turned to a same-named file elsewhere is no change

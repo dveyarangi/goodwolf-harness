@@ -32,7 +32,7 @@ Agreed so far:
   home — the person, 2026-11-22 (evidence: *Evidence — a repeated verification, carried from
   docs/pacer.md, 2026-11-22*).
 
-Proposed, on the person's direction of 2026-12-15, for `/plan` and `/verify`:
+Agreed *(the person, 2026-12-15, «agreed», on the four texts and the script)*, built and not landed:
 - **A judge starts** only where the work takes a load-bearing decision or could break one, read by the
   entry file's test from what the work decides, never from its question's rung, which is inherited and
   stands that high on most open questions. Other work is planned and verified without one.
@@ -56,6 +56,18 @@ two land together.
 Open: what makes the choice at a step's end, and who sees it; whether a mechanism drives the ring or
 each step's skill says its own end.
 
-Next: the person's word on the proposed text, its rung the method.
+The script, `passes.py`, was judged twice by fresh judges, its passes kept in the evidence. The second
+pass blocked on a finding kin to the first, so the breaker tripped on its own making. Each finding was
+one more way the script, reading a record any hand may edit, guessed wrong what is the plan's text and
+what is a pass. The decision lacking: **does it guess at all?**
+1. No: everything in the file counts as the plan's text but the script's own lines, which stand last in
+   it; the one change it forgives is the `done/` a closed record's move adds to a link. Cost: any other
+   edit to a judged plan, a typo too, calls for another judge, and a plan cannot show the form of a pass.
+2. It goes on guessing, each hole found so far closed. Cost: the next one is found by the next judge, or
+   by a plan built past it.
+
+Recommended: 1, the smaller script.
+
+Next: the person's word on that; then the mend, one judge, and the landing with Хранитель's line.
 
 Evidence: [q-kjd6ej](evidence/q-kjd6ej.md)
