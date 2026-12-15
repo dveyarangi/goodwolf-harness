@@ -4,7 +4,6 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-12-14T20:05:11Z
 - **struck** 0, last 2026-12-14T20:05Z
 
@@ -65,19 +64,19 @@ each ending in hypotheses and the investigations that would prove them; what bri
 use a solution. 70 lines against 50. It went whole to DriftSense's Product session for its next
 pass. Nothing of the method is in core's product skill.
 
-It asks the person whether DriftSense's next pass runs on that one text, the layered arm ending
-with the first pass, or both arms go on.
+Asked whether DriftSense's next pass runs on that one text, the layered arm ending with the first
+pass, or both arms go on, the person answered in DriftSense's Product session, 2026-12-15 08:37, as
+that session relays it whole: «incentive to use - as you read it, right / lets proceed». The first
+line confirms the reading the text's bullet on what brings a person to use a solution stands on.
+The second was said to three ways put to them — both models' findings on the one changed text,
+recommended and named as core's recommendation too; one model's findings; both arms kept — and
+names none: it is taken as the recommended one. That the layered arm ends was not said in those
+words; nothing runs on the layered text, and the person overturns the reading by saying so.
 
-- **One text** — the agent's recommendation. Built apart, the two forms came out the same size and
-  reached the same main readings; the layered builder's own notes show its rule of placing every
-  piece put the length into the points and two of its sentences collided; what the layered model
-  alone held — a customer's money in figures — the amended text now asks for in its down half. A
-  next pass is a drilling into hypotheses, not a second building: two arms would cost two of each
-  and a comparison as dear as a build. It closes the comparison without the person's word on the
-  112 differences.
-- **Both arms** — the layered text takes the same amendments and each pass is run twice and
-  compared. It keeps the question of form open at DriftSense's real size; the first pass did not
-  show the forms to differ in what they find.
+The second pass is started there: one fresh builder, given the amended text, both first-pass
+models, their differences and the person's words since, the web allowed for the down half, told to
+end in one list of hypotheses and investigations. Here it waits on that pass's report and on what
+the person chooses from its list; nothing waits on the person.
 
 Two seams for when the method lands, named by the maintenance pass of 2026-12-15 in its
 [sweep](../mechanisms/sweep-2026-12-15-147b66b39f.md): the product format puts a pain at the

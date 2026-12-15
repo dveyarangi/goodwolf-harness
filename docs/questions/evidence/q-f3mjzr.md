@@ -1157,3 +1157,20 @@ in the pass; the sentence that a point is confirmed by those who bear it, now in
 >   and the points nearest them: the same people, the same process, what is already built.
 > - **What does not fit.** A request with no point behind it, a built solution nobody uses, a point
 >   no solution touches, a solution the points call for that nobody has asked.
+
+## The person's word at DriftSense on the amended text — 2026-12-15 08:37
+
+Relayed by DriftSense's Product session, their word whole and verbatim, two lines: «incentive to
+use - as you read it, right / lets proceed».
+
+What it answered, as that session put it to them a minute before: the reading «what brings a
+person to the product and keeps them using it, apart from a loss they feel at the outcome»; and
+what the pass starts from — both models' findings on the one changed text (recommended, and said to
+be core's recommendation too), one model's findings, or both arms kept. «lets proceed» names no
+option; that session took it as the recommended one. They were not asked separately whether the
+layered arm ends, and did not say it in those words.
+
+Started 08:40: one fresh builder, given the amended text, both first-pass models, their
+differences, the material index and the person's words since; web search allowed for the down
+half; told to end in one list of hypotheses and investigations; given no list of general points of
+that session's. Nothing runs on the layered text.
