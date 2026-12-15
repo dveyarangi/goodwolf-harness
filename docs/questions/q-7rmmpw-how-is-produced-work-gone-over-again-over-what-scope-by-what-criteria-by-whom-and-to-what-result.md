@@ -7,8 +7,9 @@
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1, no mechanism yet makes a judge happen
+- **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
-- **struck** 4, last 2026-12-04T09:20Z
+- **struck** 5, last 2026-12-15T14:45Z
 
 ## Where it stands
 
@@ -35,6 +36,14 @@ limit *(decision 2)* of
 Proposed, for an opinion and not decided: a judging mechanism with kinds of judges, owning the
 principle, how a judge is made to happen, and settings such as the check before a finding that a
 thing cannot be done *(the person, 2026-11-21)*.
+
+Waiting on the person: whether core takes DriftSense's `/peer-review`, the review of a page that carries
+a finding by a session holding none of the project's reasoning (evidence: *DriftSense offers its
+`/peer-review` skill to core — 2026-12-15*). One: core keeps it as a case here and takes it when a second
+project has used it and its gaps are answered — what counts as an exhibit, whether the person may
+waive it, where its folder lives; the skill goes on in DriftSense meanwhile. Two: core takes it now, the
+gaps answered first, every project paying for its description in every session. Three: core declines
+it. Leaning to the first: one real use, in one project.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;

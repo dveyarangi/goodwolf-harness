@@ -70,3 +70,28 @@ With the entry file alone the line as it stands also started a judge for a page 
 already taken, the proposed one none. All four tried a changed rule on a fresh subagent. The longer
 draft added that the rest closes on its checks, which *Autonomy* already says, and was dropped. Each
 cell is one reader once.
+
+## DriftSense offers its `/peer-review` skill to core — 2026-12-15
+
+Offered by DriftSense's Harness session, the person having named it a candidate for core on
+2026-12-03 and again on 2026-12-15, as that session relays. The skill stands in DriftSense's tree since
+2026-12-15 and stays there whatever core decides.
+
+**What it does.** A page that carries a finding or a recommendation is reviewed before it reaches its
+readers. The builder makes a folder outside the repository: the page, a reviewer's guide, the raw
+inputs, the inputs the project shaped, marked as such, and a line of origin for each; none of the
+reasoning behind the page. A fresh session there breaks the page into claims, traces each to its
+origin, redoes the calculations, tries each conclusion at the worst ends of its ranges, and writes its
+review. The builder checks the findings, and the page changes on the person's word.
+
+**How it stands to the principle here.** Its judge is a session of its own, not the subagent the
+builder starts: a subagent has the project's instructions loaded, and the person cannot open it.
+
+**What it has shown, as DriftSense reports it, not read here:** one real use, where the page had several
+claims corrected and one withdrawn; a fresh agent in five made-up cases took it up for the page and not
+for a code fix or a status note. That agent was left guessing what counts as an exhibit, whether the
+person may waive the review, where the folder lives and who clears it.
+
+**Beside what core holds.** The front page's review by outside agents, kept at the person's word, has
+the same shape with another guide: there a cold reader's reading, here whether the finding stands.
+The skill's text is neutral save two passages that name the project.
