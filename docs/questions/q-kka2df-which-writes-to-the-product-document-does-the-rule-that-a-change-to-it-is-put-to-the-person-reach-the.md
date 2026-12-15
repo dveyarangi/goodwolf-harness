@@ -27,6 +27,11 @@ does not reach, and five kinds of write reach the document with no draft shown:
 The person's words behind U4: «when product doc is modified as result of the skill or other
 process, it should be aligned on».
 
+The first of these was found a second time the same day, apart: DriftSense's Harness session,
+relayed by Хранитель, read U2 against U4 and reports that a session in `/align` could take the
+decided question for the row's yes; DriftSense shows the row as a draft first. Until this is
+decided that is the reading that holds, here as there: the rule as it reads excepts nothing.
+
 It asks the person which of these the rule reaches. The agent's draft, tried on nobody yet and
 landed nowhere — U4 in the product mechanism's rules file, re-installed into the entry file:
 
