@@ -8,7 +8,7 @@
 - **lean** the user, 2026-10-25: no self-deprecation — a hole that matters is closed, not listed, and what does not work yet stays in the tree's records; the meeting agent brought to a full check of its own project by suggestions through the page, each asking how reliably that thing works there; everything that matters on the page, each with why, and the offer to check one's own project; the strengths first, as outside reviews count them (the user, 2026-10-24); graded by a fresh session in xuanxue-cabinet
 - **asks** the person, 2026-12-04
 - **opened** 2026-10-11T19:36:30Z
-- **struck** 9, last 2026-12-09T15:51Z
+- **struck** 10, last 2026-12-15T08:13Z
 
 ## Where it stands
 
@@ -67,6 +67,16 @@ verdict (evidence: *The records are the first meeting too — 2026-12-09*). Deci
 overturns, or that compared unlike with unlike, is marked so in itself, naming the record that
 stands now; the page says nothing of it — «зачем в ридми писать что где-то есть рисерч, но он
 неправильный, смотри другой». The October study of the context tax is the first.
+
+A third cold reading, 2026-12-15: an agent of the person's in another tree, asked to say the
+harness in one line to a reader with ten seconds, took it from the page's opening as «keeps
+long-running work with an agent coherent». The person, as that session relays it: «seriously, is
+that all it is about?». The opening leads with coherence and memory; the method built on it, the
+instructions amended when they fail, the person's place and the word *metasystem* come after it or
+further down, and a reader who stops at the first sentence takes the memory half for the whole.
+The same lag stands in the product document's «one line», a draft for which waits in
+[q-uop2rk](q-uop2rk-what-of-cores-product-document-and-of-the-product-mechanisms-parts-still-stands-as-before-the-format-of.md):
+the page's opening is told from that line, and is rewritten with it.
 
 Asks the person, two decisions, each answerable alone:
 
