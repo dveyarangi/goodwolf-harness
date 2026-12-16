@@ -50,8 +50,9 @@ Agreed *(the person, 2026-12-15, «agreed», on the four texts and the script)*,
 
 Its cost: about 160 words more in the skills, a script with its tests, and a stop for a plan that might have ended by itself at
 the fourth pass, as one of four did. The whole text and its trial are in the evidence. The entry file's
-*the builder does not judge* asks for a judge with no exception: Хранитель drafts its narrowing, and the
-two land together.
+*the builder does not judge* is narrowed to the same trigger, agreed with this and landing right after
+it ([q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md)
+decision 2).
 
 Open: what makes the choice at a step's end, and who sees it; whether a mechanism drives the ring or
 each step's skill says its own end.
@@ -68,6 +69,12 @@ what is a pass. The decision lacking: **does it guess at all?**
 
 Recommended: 1, the smaller script.
 
-Next: the person's word on that; then the mend, one judge, and the landing with Хранитель's line.
+A plan judged before the script lands carries no line of it, and `--build` then says it was read by no
+judge: such a plan, where its work is load-bearing, is judged once more before it is built. Two stand so,
+[01-0010.0200 a-project-can-remove-the-harness](../tickets/01-0010.0200-a-project-can-remove-the-harness.md)'s and
+[01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)'s;
+the sessions holding them are told at the landing.
+
+Next: the person's word on whether the script guesses; then the mend, one judge, and the landing with Хранитель's line.
 
 Evidence: [q-kjd6ej](evidence/q-kjd6ej.md)

@@ -16,9 +16,12 @@ in code or authoritative sources* was in play. Registered in docs/rule-failures.
 core, 2026-12-08, through the keeper.
 
 Proposed by fimonitor: the judge reads every record section the RFC cites and checks the claim
-against it; a citation the section does not bear out is a blocking finding. Proposed here: that
-said in `/plan`'s validation bullet in place of *verify facts in code or authoritative sources*,
-which it sharpens — about ten words more.
+against it; a citation the section does not bear out is a blocking finding. Since then the person agreed
+what blocks *(2026-12-15, [q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md))*:
+a broken load-bearing decision or invariant, or a criterion left unproven. Proposed here, within that:
+the judge checks every cited section, and a citation not borne out blocks where a load-bearing choice or
+a criterion stands on it, as in fimonitor's case; any other is a note. It is said in `/plan`'s validation
+bullet in place of *verify facts in code or authoritative sources*, about ten words more.
 
 Next: the person's word, at this tree's dial for a rule.
 

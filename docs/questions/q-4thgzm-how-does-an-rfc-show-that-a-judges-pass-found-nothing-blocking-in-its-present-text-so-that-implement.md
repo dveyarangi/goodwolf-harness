@@ -5,7 +5,6 @@
 - **state** open
 - **realizes** derived
 - **rung** self-improvement: a rule
-- **asks** the person, 2026-12-08
 - **opened** 2026-12-08T09:12:19Z
 - **struck** 1, last 2026-12-12T12:37Z
 
@@ -18,23 +17,17 @@ and no evidence of it, so amending to the findings read as reaching it. Register
 docs/rule-failures.md as *An RFC amended to a judge's findings was shown as ready without another
 pass — 2026-12-08*; fimonitor's person passed it to core, 2026-12-08, through the keeper.
 
-fimonitor proposes a mechanical gate: each judge pass writes its verdict into the RFC, *nothing
-blocking* or what blocks; a check refuses the RFC as ready while its last verdict blocks or its text
-changed after it; `/implement` runs the check before it starts.
+Agreed *(the person, 2026-12-15, «agreed»)*, as one script with the breaker of
+[q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md): each pass of the judge
+is a line the script writes into the RFC; `/implement` builds an RFC only where the last line is a clear
+pass, and neither the plan's text nor an answer to the questions it rests on has changed since. That
+covers the second case, 2026-12-12, an RFC judged before a decision on its own shape and built as it
+stood. A decision still in a `## Decisions` list stays outside what the script reads.
 
-A judge's verdict goes into the record it is of *(the user, 2026-10-23, [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md) decision 2)*, so
-fimonitor's shape follows a standing decision. Proposed here: every verdict a line in the RFC, its
-date, *nothing blocking* or what blocks, and a fingerprint of the rest of the text, so an amendment
-after it shows with no date to compare; `/implement` starts only where the last verdict is *nothing
-blocking* and its fingerprint matches, a script checking both. A verdict line carries the family of
-each blocking finding where
-[q-3ifhva](q-3ifhva-when-do-an-rfcs-passes-stop-for-a-load-bearing-decision-it-lacks-a-second-blocking-finding-of-one.md)
-is answered so. Its cost: about twenty words across the two skills, against the person's ask that
-skill texts only shrink *(the user, 2026-12-04)*, and a script with its tests.
+The script is built and not landed: what it counts as a change to the text waits on the person at that
+question.
 
-A second case, 2026-12-12, fails the same gate from the other side: an RFC judged before a decision on its own shape landed was built as it stood, its text unchanged. Proposed here, in the same gate and no further text: the script also refuses where a question the RFC keeps a line of — its ticket's `Answers` question or one under it — was decided after the last verdict, read from the date its **answer** carries. A decision still in a `## Decisions` list carries no date a script reads, so it stays outside the check.
-
-Next: the person's word on the shape, at this tree's dial for a rule; nothing is built before it.
+Next: closes against the delivery mechanism's doc when the script lands.
 
 ## Decisions
 

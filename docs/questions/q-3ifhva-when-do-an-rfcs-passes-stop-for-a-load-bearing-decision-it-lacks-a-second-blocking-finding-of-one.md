@@ -4,7 +4,6 @@
 - **part of** q-kjd6ej
 - **state** open
 - **rung** self-improvement: the method
-- **asks** the person, 2026-12-08
 - **opened** 2026-12-08T17:13:33Z
 - **struck** 0, last 2026-12-08T17:13Z
 
@@ -26,13 +25,13 @@ breaks another part, stops the passes until the RFC names the load-bearing decis
 decision goes to the person at its rung before another pass; *amend it in place* first names the
 earlier finding a fix is kin to and fixes where the two meet.
 
-Proposed here: one rule with the limit on passes, in
-[q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)
-— a blocking finding kin to an earlier pass's stops the passes and goes to the person as the decision
-the plan lacks; the earlier findings reach the judge as the RFC's own lines. A fix that breaks another
-part is not named apart.
+Agreed *(the person, 2026-12-15, «agreed»)*, in one rule with the limit on passes, at
+[q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md): a
+blocking finding the judge calls kin to an earlier one stops the passes and goes to the person as the
+decision the plan lacks; the earlier findings reach the judge as the RFC's own lines. A fix that breaks
+another part is not named apart.
 
-Next: closes with the person's word on that text.
+Next: closes against the delivery mechanism's doc when that rule lands.
 
 ## Decisions
 
