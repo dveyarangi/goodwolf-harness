@@ -6,9 +6,8 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-10-25: no self-deprecation — a hole that matters is closed, not listed, and what does not work yet stays in the tree's records; the meeting agent brought to a full check of its own project by suggestions through the page, each asking how reliably that thing works there; everything that matters on the page, each with why, and the offer to check one's own project; the strengths first, as outside reviews count them (the user, 2026-10-24); graded by a fresh session in xuanxue-cabinet
-- **asks** the person, 2026-12-16
 - **opened** 2026-10-11T19:36:30Z
-- **struck** 10, last 2026-12-15T08:13Z
+- **struck** 11, last 2026-12-16T12:01Z
 
 ## Where it stands
 
@@ -89,27 +88,10 @@ Decided *(the user, 2026-12-16)*:
   the same section says the harness «replaces none of it». Not raised again until the migration is
   worked or the person raises it.
 
-It asks the person for the page's opening, told from the product document's one line as they
-accepted it 2026-12-16. Draft, the page's first paragraph:
-
-*Before*
-
-> Work with an agent comes apart over time: the memory fills with clutter, the instructions stop
-> being followed, the goal slips. GoodWolf keeps that work coherent from its first day: one true
-> memory in your own files, instructions that reach the moment they are for, the goal held while it
-> moves, and you where the work needs you or where you choose to be. On it you build your own
-> method — for code, study, research, a diary. Software development is the first method built on it,
-> and the one it is tested by.
-
-*After*
-
-> GoodWolf develops two things at once: your project, and the way you and your agents work on it.
-> Work with an agent comes apart over time: the memory fills with clutter, the instructions stop
-> being followed, the goal slips. GoodWolf keeps one true memory in your own files, brings each
-> instruction to the moment it is for and amends the ones that fail, holds the goal while it moves,
-> and puts you where the work needs you or where you choose to be. On it you build your own
-> method — for code, study, research, a diary. Software development is the first method built on it,
-> and the one it is tested by.
+- **The page opens with the two things the harness develops** — «Yes, both», to the draft told from
+  the product document's one line: the project and the way of working on it first, the memory and
+  the rest as how it is done. Landed in the [README](../../README.md)'s first paragraph; no cold
+  reader has met it yet.
 
 Open: whether the page's checks are the right ones —
 [q-yagd3j](q-yagd3j-which-checks-does-the-front-page-put-to-the-reader-about-their-own-project-and-are-they-the-ones-that.md);
@@ -118,8 +100,7 @@ the numbers it may tell —
 [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md); whether it
 shows the diagram; and the installing agent's words, not yet graded by a first install.
 
-Next: the page's opening, told from the product document's one line as accepted 2026-12-16, a draft
-put to the person; then a fresh session in xuanxue-cabinet grades the page as it
-stands against these words, a run that is the person's to start.
+Next: a fresh session in xuanxue-cabinet grades the page as it stands against these words, its new
+opening first, a run that is the person's to start.
 
 Evidence: [q-osjub2](evidence/q-osjub2.md)

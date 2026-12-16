@@ -12,12 +12,13 @@
 [![Cursor](https://img.shields.io/badge/Cursor-supported-000000?logo=cursor&logoColor=white)](#use-it-instructions-for-your-agent)
 [![Last commit](https://img.shields.io/github/last-commit/dveyarangi/goodwolf-harness)](https://github.com/dveyarangi/goodwolf-harness/commits/main)
 
+GoodWolf develops two things at once: your project, and the way you and your agents work on it.
 Work with an agent comes apart over time: the memory fills with clutter, the instructions stop
-being followed, the goal slips. GoodWolf keeps that work coherent from its first day: one true
-memory in your own files, instructions that reach the moment they are for, the goal held while it
-moves, and you where the work needs you or where you choose to be. On it you build your own
-method — for code, study, research, a diary. Software development is the first method built on it,
-and the one it is tested by.
+being followed, the goal slips. GoodWolf keeps one true memory in your own files, brings each
+instruction to the moment it is for and amends the ones that fail, holds the goal while it moves,
+and puts you where the work needs you or where you choose to be. On it you build your own method —
+for code, study, research, a diary. Software development is the first method built on it, and the
+one it is tested by.
 
 *The deeper the woods, the meaner the wolves*, says the proverb. Every session makes the woods
 deeper, and an agent walks in cold every time. This is the other wolf, the one that knows the

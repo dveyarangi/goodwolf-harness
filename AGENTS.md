@@ -228,8 +228,11 @@ happened does not drift.
 </installed>
 
 <installed by="product">
-**U4** A change to the product document, by `/product` or by any other step, decides what the project is
-for: put it to the person as a draft, and write what they decide.
+**U4** A change to the product document, by `/product` or by any other step, takes the rung of what it
+decides. Where it changes the meaning of whom the project serves, a pain, a goal, a cause or an
+answer, and the person has not decided that, it is put to them as a draft. What they have decided
+is written in their words and reported; so is what changes no such meaning — a broken link, a
+duplicate id, a name, a stale statement about the work.
 </installed>
 
 ## Document load-bearing, code&comment the rest

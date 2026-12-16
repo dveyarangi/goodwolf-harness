@@ -1,10 +1,10 @@
 # q-kka2df Which writes to the product document does the rule that a change to it is put to the person reach - the row written with the person's decision, the install's empty document, a script re-basing links and ids, a maintenance repair, a straw dog retired - and what does each owe the person?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-5wbvz6
-- **state** open
+- **state** closed:decided
+- **answer** [U4, the product mechanism's rules](../../.agents/mechanisms/product/product.rules.md) — the user, 2026-12-16
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-15
 - **opened** 2026-12-15T04:16:06Z
 - **struck** 1, last 2026-12-16T11:47Z
 
@@ -46,25 +46,7 @@ to what was built. Reworded by that and tried on a third agent with the judge's 
 answer built wider than its row, a decided answer whose cause the person never named — it stopped
 for those two, for whom the project serves and for a pain reworded, and for nothing else.
 
-It asks the person whether this text lands: U4 in the product mechanism's rules file, installed
-into the entry file, and the sentence on a repair in U1, installed into the maintain skill.
-
-*Before*
-
-> A change to the product document, by `/product` or by any other step, decides what the project is
-> for: put it to the person as a draft, and write what they decide.
-
-> A diagnostic is a finding; its repair, like any change to the document, is put to the person.
-
-*After*
-
-> A change to the product document, by `/product` or by any other step, takes the rung of what it
-> decides. Where it changes the meaning of whom the project serves, a pain, a goal, a cause or an
-> answer, and the person has not decided that, it is put to them as a draft. What they have decided
-> is written in their words and reported; so is what changes no such meaning — a broken link, a
-> duplicate id, a name, a stale statement about the work.
-
-> A diagnostic is a finding; its repair takes the rung of what it decides, as any change to the
-> document does.
-
-The skill stays silent and U2 stands as it is: the row it writes is the person's decision written.
+Decided *(the user, 2026-12-16, «Yes, both»)*: the rule's text lands as tried — U4 in
+[the product mechanism's rules](../../.agents/mechanisms/product/product.rules.md), installed into
+the entry file, and the sentence on a repair in U1, installed into the maintain skill. The skill
+stays silent and U2 stands as it is: the row it writes is the person's decision written.
