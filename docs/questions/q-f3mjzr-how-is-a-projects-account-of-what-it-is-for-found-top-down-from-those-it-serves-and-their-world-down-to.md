@@ -87,9 +87,15 @@ lacks, and is stated with its condition; a case says whose it is and what it sho
 condition, the event or the loss; what is published of other businesses sizes a point and bears
 out nothing among those served; a figure is a footing once its source is opened, and trust
 travels with a statement; a pass is judged by an agent that built none of it before the person
-chooses. 91 lines against 70. It went whole to DriftSense's Product session. Here it waits on
-what the person chooses from the list and on the pass that carries it out; nothing waits on the
-person.
+chooses. 91 lines against 70. It went whole to DriftSense's Product session.
+
+What is built and how much it is used is no part of the model, on the person's words in DriftSense's
+session, 2026-12-15: «usage data should go to a separate doc». The text loses its section on where
+the project stands, and its investigations ask only of a loss; where a reason to use a solution is
+investigated is then unsettled (evidence, 2026-12-16).
+
+Here it waits on what the person chooses from the list and on the pass that carries it out; nothing
+waits on the person.
 
 Two seams for when the method lands, named by the maintenance pass of 2026-12-15 in its
 [sweep](../mechanisms/sweep-2026-12-15-147b66b39f.md): the product format puts a pain at the

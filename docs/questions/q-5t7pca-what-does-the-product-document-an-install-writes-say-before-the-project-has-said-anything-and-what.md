@@ -1,0 +1,41 @@
+# q-5t7pca What does the product document an install writes say before the project has said anything, and what takes that away once it has?
+
+- **record of** what it intends to become
+- **part of** q-5wbvz6
+- **state** open
+- **rung** self-improvement: a rule
+- **asks** the person, 2026-12-16
+- **opened** 2026-12-16T17:01:55Z
+- **struck** 0, last 2026-12-16T17:01Z
+
+## Where it stands
+
+An install writes an empty product document where a project has none, in the words of the product
+skill's arrival shelf. Its first paragraph tells how the document is kept, and it outlives the
+emptiness it was written for. The person, reading a project's filled document in DriftSense's
+session, 2026-12-16, asked of «Each answer lands here as a row when a question under *What is this
+project for?* is decided»: «why is it here, why document explains this?»
+
+Four documents on this machine were filled after they were seeded with that paragraph. In all four
+the words that had become false, *Nothing is decided yet*, were cut, and the sentence beside them
+stayed, since it was still true; DriftSense's has since lost it on the person's question. The check
+passed throughout (read 2026-12-16).
+
+Standing from before: the document holds a place for the opening, accepted by the person on
+2026-12-16 ([q-uop2rk](q-uop2rk-what-of-cores-product-document-and-of-the-product-mechanisms-parts-still-stands-as-before-the-format-of.md)).
+
+Proposed, and asked of the person: the seeded document says nothing of how it is kept, which the
+format says, and holds one line in the opening's place that turns false once the opening is
+written:
+
+> *Not yet said: what the project is for and, in one line, whom it serves and which of their pains
+> it relieves.*
+
+Two ways were weighed beside it. No line at all is one part fewer, and takes back the place
+accepted for the opening. A report by the check on a line left in a filled document, which
+DriftSense's session proposed, is one part more, and the four documents show that words grown false
+are cut without it.
+
+Once accepted: the shelf is changed and tried on a fresh agent that fills the document. Documents
+already seeded are their projects' own and no update changes them; their keepers are told through
+the session that keeps core's boundary with the other trees.

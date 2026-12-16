@@ -1407,3 +1407,29 @@ Not answered in the text: the model's length, 12,000 words on the second pass.
 >   and the points nearest them: the same people, the same process, what is already built.
 > - **What does not fit.** A request with no point behind it, a built solution nobody uses, a point
 >   no solution touches, a solution the points call for that nobody has asked.
+
+## Where the project stands leaves the text — 2026-12-16, landed nowhere
+
+From DriftSense's Product session, 2026-12-16 19:00, its product facts left out. The section
+*Where the project stands* drew what is built and how much it is used into that project's model.
+The person there, 2026-12-15: «why do we pollute the product definition with statistics or evolution
+or other data that is not part of product model?», then «usage data should go to a separate doc».
+Carried out there: the section left the model, and with it the investigations that ask about use or
+purchase; they stand in a document of their own. On 2026-12-16 the person there asked that core know
+of it: «ensure core knows».
+
+Changed in the text above, the rest standing as it is:
+
+| passage | before | after |
+|---|---|---|
+| *What a model looks for*, **Where the project stands** | the points it has built for, whether anything shows them smaller, and the points nearest them | removed |
+| *A pass*, what an investigation is | names the hypotheses it would settle | names the hypotheses it would settle, and asks of a loss: whether it is borne, how large it is, how common |
+| *What does not fit* | …a built solution nobody uses… | those words removed |
+| *The two ends*, **Up, from the project** | what was measured in use is among what is read | still read, as a hint at a loss; a sentence added: what is built and how much it is used is never written in the model |
+
+The first two are the finding's proposals and stand on the person's words. The last two are core's
+reading of the same words, and no one has tried them.
+
+Left unsettled: a reason to use a solution that no case bears out is a hypothesis by the text, and
+an investigation that asks only of a loss cannot settle it. Where such a reason is investigated is
+for the next pass to show.
