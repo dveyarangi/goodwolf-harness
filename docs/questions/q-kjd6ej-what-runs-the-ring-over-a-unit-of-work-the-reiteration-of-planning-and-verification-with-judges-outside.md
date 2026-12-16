@@ -11,9 +11,8 @@
 
 The delivery ring's steps are named, and the entry file's loop has `/ticket`⇄`/plan` and
 `/implement`⇄`/verify` iterate as pairs and return to `/align` for a decision; but nothing runs the
-ring over a unit. Nothing says when planning or verification repeats, with judges outside the
-working agent, nor what makes the choice at a step's end — continue, repeat, decompose, return
-upstream, switch, ask.
+ring over a unit. When its judged passes repeat and stop is said; what makes the choice at a step's
+end is not — continue, repeat, decompose, return upstream, switch, ask.
 
 Agreed so far:
 - The pacer that once sequenced the ring is dissolved: the ring's rules are delivery's, which work
@@ -30,7 +29,6 @@ Agreed so far:
   and the evidence that pass established *(the user, 2026-09-06)*; this question is that rule's
   home — the person, 2026-11-22 (evidence: *Evidence — a repeated verification, carried from
   docs/pacer.md, 2026-11-22*).
-
 - When a judge starts, what of its findings blocks, and when its passes stop: decided *(the person,
   2026-12-15 and 2026-12-16)* and landed in `/plan`, `/verify` and `passes.py`, the why in
   [delivery](../../.agents/mechanisms/delivery/delivery.md). The trial, the four judges' passes and the
