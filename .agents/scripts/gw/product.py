@@ -137,7 +137,8 @@ def coverage(root: Path) -> list[str]:
     return [_coverage_line(found, realizing.get(found.identity, [])) for found in answers]
 
 
-# TODO q-2zouxq: tickets beside the product are the method's rendering, not this mechanism's.
+# TODO q-2zouxq: tickets beside the product are the method's rendering, not this mechanism's;
+# `--tickets` goes with it, here, in this file's opening and in the skill's description.
 def tickets_beside(root: Path) -> list[str]:
     """For the person choosing the work: what each live ticket realizes, then the answers no ticket
     realizes — neither present nor realized by a ticket — under every pain and goal their row

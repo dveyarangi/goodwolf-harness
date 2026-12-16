@@ -17,7 +17,7 @@ question that builds an answer carries a trace link to it, by id and name; its s
 it by trace propagation. The store keeps the link as written and never resolves it, so the
 development method knows nothing of the product. An answer's coverage — absent, in progress,
 present — is read from the questions that realize it, never written; the maintainer script renders
-it on request, and the document holds no status of its own.
+it on request and hands it to the wake's path, and the document holds no status of its own.
 
 **The maintainer holds the document and the store to each other.** It finds the purpose root and
 the structure root by their seeded words. What is broken fails the check: a document with no
@@ -103,6 +103,7 @@ check fails.
 | the trace link and what a question realizes | `.agents/scripts/gw/questions.py` → "def realizes(" | `questions` |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
+| citation reader | `.agents/scripts/gw/docs_corpus.py` | `mechanism-shape`, the one that cannot leave |
 | the pass that checks the document, and the heading in it where U1 is installed | `.agents/skills/maintain/SKILL.md` → "## Installed from other mechanisms" | `maintain` |
 | the heading in `/align` where U2 is installed | `.agents/skills/align/SKILL.md` → "### Land resolutions as they are made" | `/align`'s own, its mechanism not yet |
 | the heading in the questions skill where U3 is installed | `.agents/skills/questions/SKILL.md` → "## A raised question" | `questions` |
@@ -113,15 +114,16 @@ check fails.
 
 - **The product document** — *what must always hold* — read by the person deciding what the
   project is for, and by whoever opens a building question for an answer.
-- **The coverage rendering** — *what exists* — read by the person ordering the work, on request;
-  never committed.
+- **The coverage rendering** — *what exists* — read by the person ordering the work, on request,
+  and by the question store's script, which shows it in the path at every wake; never committed.
 <straw-dog question="q-2zouxq">
 - **The tickets rendering** — *what exists* — what each live ticket realizes, read through the
   store's owner part and the trace link, and the answers left out under each pain and goal; read
   by the person choosing the work, on request, written nowhere.
 </straw-dog>
 
-- **The maintainer's report** — *what exists* — read by `/maintain` under U1 and by
+- **The maintainer's report** — *what exists* — read by `/maintain` under U1, by `/verify` through
+  the verification set, and by
   the pre-push check, `harness.py --pre-push`, at a push that carries a file of the method, and by the CI run at every push and pull request where the project holds core's workflow. Its exit status is
   the verdict; its JSON is for the person reading a failure. It writes nothing.
 - **The rules file** — *what must always hold* — read by the installer alone, and by whoever amends
