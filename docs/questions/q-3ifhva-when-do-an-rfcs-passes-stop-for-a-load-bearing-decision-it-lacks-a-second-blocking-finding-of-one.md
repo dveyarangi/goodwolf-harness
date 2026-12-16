@@ -1,8 +1,9 @@
 # q-3ifhva When do an RFC's passes stop for a load-bearing decision it lacks — a second blocking finding of one family, or a fix that breaks another part?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-kjd6ej
-- **state** open
+- **state** closed:decided
+- **answer** [delivery](../../.agents/mechanisms/delivery/delivery.md) — the person, 2026-12-15
 - **rung** self-improvement: the method
 - **opened** 2026-12-08T17:13:33Z
 - **struck** 0, last 2026-12-08T17:13Z
@@ -31,7 +32,7 @@ blocking finding the judge calls kin to an earlier one stops the passes and goes
 decision the plan lacks; the earlier findings reach the judge as the RFC's own lines. A fix that breaks
 another part is not named apart.
 
-Next: closes against the delivery mechanism's doc when that rule lands.
+Landed in `/plan`, 2026-12-16.
 
 ## Decisions
 

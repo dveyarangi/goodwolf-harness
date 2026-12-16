@@ -1,8 +1,9 @@
 # q-4thgzm How does an RFC show that a judge's pass found nothing blocking in its present text, so that /implement starts only on such an RFC?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-kjd6ej
-- **state** open
+- **state** closed:decided
+- **answer** [delivery](../../.agents/mechanisms/delivery/delivery.md) — the person, 2026-12-15, and 2026-12-16 on any edit
 - **realizes** derived
 - **rung** self-improvement: a rule
 - **opened** 2026-12-08T09:12:19Z
@@ -24,10 +25,7 @@ pass, and neither the plan's text nor an answer to the questions it rests on has
 covers the second case, 2026-12-12, an RFC judged before a decision on its own shape and built as it
 stood. A decision still in a `## Decisions` list stays outside what the script reads.
 
-The script is built and not landed: what it counts as a change to the text waits on the person at that
-question.
-
-Next: closes against the delivery mechanism's doc when the script lands.
+Landed as `passes.py`, 2026-12-16, any edit to the text counting as a change *(the person, 2026-12-16)*.
 
 ## Decisions
 
