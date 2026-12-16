@@ -34,8 +34,11 @@ give back; whichever of this ticket and
 lands second owes the other a case.
 
 Planned, 2026-12-09, by the Голос session on work the Хранитель session handed it for the night:
-[the RFC](../rfc/01-0010.0200-a-project-can-remove-the-harness.md), judged three times by a fresh
-subagent, the last pass finding nothing blocking (evidence: *The plan and its judges*). The command
+[the RFC](../rfc/01-0010.0200-a-project-can-remove-the-harness.md), judged three times that night
+(evidence: *The plan and its judges*) and again from 2026-12-16, each pass since a line of the RFC's
+*Judge's passes*. The first of those found that a check, an update and so the removal read the
+announce line as an edit once the installed commit is tagged or another machine shortens hashes
+otherwise, against the mechanism's doc; the plan mends it in the one reading all three share. The command
 is `harness.py <target> --uninstall [--from REPOSITORY]`; it reads the announced ref as an update
 does, refuses before any write, removes the entry file last so a stopped run is finished by running
 again, and takes Python's caches beside core's scripts with it. Nothing is built: the plan waits on
@@ -52,6 +55,11 @@ ticket does not name, each with what the RFC recommends:
    These are shared by every worktree; a line pasted beside another tool's hook is named for the
    person to take out by hand.
 3. The folders the install made to hold a link or a host file: pruned when empty.
-Recommended: the plan as written, with all three. Built after the person's word, tests first.
+And what
+[q-2ehlfq does-removal-take-an-override-for-an-edited-core-file](q-2ehlfq-does-removal-take-an-override-for-an-edited-core-file-or-is-it-always-resolved-by-hand.md)
+asks:
+4. An edited core file: removal takes no override; an update with `--overwrite` at the announced ref
+   puts core's text back, and the removal then runs. It costs a second command.
+Recommended: the plan as written, with all four. Built after the person's word, tests first.
 
 Evidence: [q-a2kdwl](evidence/q-a2kdwl.md)

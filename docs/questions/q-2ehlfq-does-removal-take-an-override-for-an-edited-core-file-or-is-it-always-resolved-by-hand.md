@@ -16,10 +16,12 @@ minted at the front-page align of 2026-09-26. An update, though, takes `--overwr
 edited file and names it. Whether removal takes the like, or an edited core file is always the
 person's to resolve by hand before removing, is this question.
 
-Nothing is agreed and nothing proposed. Removal is not built; the ticket is Ready with no plan, and
-the question was left to its `/plan` (evidence: *As it stood before the form*). Its rung is a
-feature, at the dial: the plan settles it and shows the person before anything is built.
-
-Next: the `/plan` of [01-0010.0200 a-project-can-remove-the-harness](../tickets/01-0010.0200-a-project-can-remove-the-harness.md); nothing waits on the person until then.
+Nothing is agreed. Proposed by
+[the plan](../rfc/01-0010.0200-a-project-can-remove-the-harness.md), 2026-12-16: no override — an
+update with `--overwrite` at the announced ref already puts core's text back and names each file it
+replaced, and the removal then runs; a second way to the same would be one more part. Its cost is a
+second command. Its rung is a feature, at the dial: the person sees it with the plan, where
+[q-a2kdwl how-does-a-project-remove-the-harness](q-a2kdwl-how-does-a-project-remove-the-harness.md)
+asks them, before anything is built.
 
 Evidence: [q-2ehlfq](evidence/q-2ehlfq.md)
