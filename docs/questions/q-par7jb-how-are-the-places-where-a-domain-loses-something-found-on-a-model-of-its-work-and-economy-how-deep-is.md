@@ -37,7 +37,8 @@ The agent's reading, not the pass's:
   observation, and a method stated from it a first step toward a general one. The pass was not
   told that the method here stands on the person's experience of more than this case.
 
-The draft method was amended by two clauses from it, put to the person: a point names what it
-holds up, and the whole is drawn shallow before any layer is dug.
+The draft method was amended by two clauses from it, put to the person. Both stand reworded in the
+last text (q-f3mjzr's evidence, *The text after the second pass*): a loss may be needed, a buffer
+or a workaround being what holds the work up; and the first pass draws the whole shallow.
 
 Evidence: [q-par7jb](evidence/q-par7jb.md)

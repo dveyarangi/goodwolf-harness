@@ -36,7 +36,10 @@ covers the work, the money and the people together, nor a tested way to choose a
 The person, 23:23, on questions asked of a solution in place of the ladder: «Да, перепиши». The
 draft method's section on kinds is rewritten so — whether a technology is the answer, what of the
 work it takes, what it does to the task and for whom, which limitation it removes, how much is
-rebuilt round it, what it leans on, how it reaches the person — and stands in q-f3mjzr's evidence,
-a straw dog bound here until the trial on DriftSense has tried it and the method lands.
+rebuilt round it, what it leans on, how it reaches the person — and was cut by the trials to five:
+whether a technology is the answer, what of the work it takes and leaves, whether the one who does
+the added work gains, whether it removes the loss or leans on constant right behaviour, which
+habits must change first; what brings a person to use it stands apart. The last text is in
+q-f3mjzr's evidence, the five a straw dog bound here until the method lands.
 
 Evidence: [q-dj4rmb](evidence/q-dj4rmb.md)

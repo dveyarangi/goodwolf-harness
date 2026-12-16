@@ -6,7 +6,7 @@
 - **rung** development: a product slice, self-improvement: the method
 - **asks** the person, 2026-12-15
 - **opened** 2026-12-15T04:16:07Z
-- **struck** 0, last 2026-12-15T04:16Z
+- **struck** 1, last 2026-12-16T04:13Z
 
 ## Where it stands
 
@@ -40,6 +40,14 @@ What is left is the person's, and it asks them. Nothing below is written anywher
   empty: the trouble has no cause among the causes, and the format does not say an answer to such
   a trouble names one.
 
+- *Read by column*, pain 3, names one absent answer, «its absent row is a record of where models
+  are weak», where `product.py --coverage` shows four of its answers absent: A15, A51, A52, A55
+  (the pass of 2026-12-16). The count is coverage's and goes stale whenever it is written. Draft:
+  the clause leaves, and the sentence ends «The dial lets the person move where they stand.»
+- Its goals stand under «Goals with no guarantee yet» and its kind as «**Kind:**», where the format
+  says «Goals» and the seeded document «**record of**». No draft: the heading says more than the
+  format's and the check reads neither.
+
 **What the mechanism ships — instructions, each at the dial, tried on fresh agents before it
 lands.**
 
@@ -56,7 +64,17 @@ lands.**
   document passes all of these today. The opening is not checkable by form. Draft: a ticket that
   adds those five to the check, the mechanism's doc saying what fails.
 
-- **All of it** — the agent's recommendation: the document's two drafts written on the person's
-  word, the three instructions tried and landed, the check ticketed.
-- **The document alone** — the two drafts; the mechanism's parts wait for the model's method,
+- The format says how a goal with no column gets one and not how a pain does, and the document an
+  install writes has no pain column (the pass of 2026-12-16). Draft, the format's sentence: «a pain
+  or a goal an answer serves that has no column yet gets one, before *waits on*, with a cell in
+  every row».
+- The skill's first goal, *Keep the document*, and its fourth repeat its description. Draft: the
+  first leaves with the second. The fourth, and the description's clause on tickets, go with
+  `--tickets` under q-2zouxq, decision 2, and are left to it.
+- Three sentences of the format stand beside what the script prints; each guards a harm at the
+  writing, before the script runs, and they stay.
+
+- **All of it** — the agent's recommendation: the document's drafts written on the person's word,
+  the instructions tried and landed, the check ticketed.
+- **The document alone** — its drafts; the mechanism's parts wait for the model's method,
   which will rewrite the skill anyway.
