@@ -11,3 +11,30 @@ entry 3 three times. The register says *nothing here authorises deleting a rule*
 q-clk3dr's lean refuses deletion on repeated failure. *Occam* — remove before you add — is a
 principle the amendments have not applied. A cold reader asked what bounds it, since the pain
 the self-improvement section names is exactly rules that pile up and contradict each other.
+
+## The entry file counted, and its growth read — 2026-12-16
+
+Asked by the person, from an outside page's advice to keep the file under 200 lines: how many rules it
+holds, how many bear on the work at hand, what made it grow, and how it might be split by the roles of
+agents and sessions.
+
+**Rules.** Two fresh readers listed every instruction apart, each with its occasion, from the file as it
+stood (425 lines, 5,038 words), one on Sonnet and one on Opus. They split sentences differently: 231 and 300.
+
+| the work | rules that come into play, of 231 | of 300 |
+|---|---|---|
+| a small bug fixed by a session alone | 64 (28%) | 92 (31%) |
+| a design choice put to the person | 84 (36%) | 121 (40%) |
+| a rule changed, five other sessions running | 157 (68%) | 215 (72%) |
+| a helper sent to search the code | 4 (2%) | 13 (4%) |
+
+By occasion, the two counts: other sessions 50 and 65; changing the method itself 36 and 36; a decision
+put to the person 33 and 35; writing 31 and 43; every reply 25 and 38; the question store 29 and 23; a
+session's start or end 2 and 5; anything else 25 and 55.
+
+**Growth**, 2026-10-09 to 2026-12-16: 244 lines and 2,588 words to 425 and 5,038. 110 commits added
+3,780 words, 30 took out 1,330. The commits that touch the register or name a failure added 1,116 of
+the 3,780, some three words in ten, so amendments after a failure are not the main cause. By part, the
+words gained: general rules 694, most of them how a reply and a proposed text look; sessions working
+side by side 648, and this tree's own block 418, mostly its standing sessions' zones; autonomy 237;
+debugging 227; self-improvement 149; the question store 97; the rest under 100 each.

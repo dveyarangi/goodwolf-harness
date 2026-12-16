@@ -5,8 +5,9 @@
 - **state** open
 - **rung** self-improvement: the method
 - **lean** opened 2026-10-09 from the rule-failure register read entry by entry; evidence in the body and in the inventory, section F
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-09T13:59:00Z
-- **struck** 0, last 2026-10-09T13:58Z
+- **struck** 1, last 2026-12-16T11:28Z
 
 ## Where it stands
 
@@ -21,6 +22,24 @@ In force around it, neither an answer:
 - `/skill-up`: weigh the whole skill on every change, say what the change removes before what it
   adds, compare the body's size before and after, and read a body that has only grown for what
   belongs elsewhere *(the user, 2026-10-15, on a rule failure)* — one skill at a time.
+
+Counted 2026-12-16: the entry file holds between 231 and 300 rules, as two readers split them; some
+three in ten bear on a small bug fix, and a helper sent to search needs a dozen at most. It doubled in
+ten weeks, by new mechanisms more than by amendments after failures (evidence: *The entry file counted,
+and its growth read — 2026-12-16*).
+
+Proposed, waiting on the person: **a rule stands in the entry file only where nothing raises its
+occasion**. Where a script's call, a hook or a skill does, the rule is given there, the entry file
+keeping a line that points to it. By that test:
+- the rules on other sessions go to the calls and refusals that raise them, those no call raises
+  staying;
+- the rules on changing the method go to `/mechanism` and `/skill-up`;
+- a standing session gets its own zone at its start, the rest of the zones as a line each;
+- a helper and a judge start without the entry file, with the few rules they need, where the host can
+  declare them.
+The keeper's estimate: some 1,500 of 5,038 words move. Each move is tried on fresh readers before it
+lands; a host with no hook keeps the pointer alone. The other ways: by role only, which moves the zones
+and little else; or the file as it is.
 
 Open: what bounds the rule set as a whole; whether a rule that keeps failing may be removed rather
 than reworded, which the register now refuses; who reads for what need no longer exist, and when.
