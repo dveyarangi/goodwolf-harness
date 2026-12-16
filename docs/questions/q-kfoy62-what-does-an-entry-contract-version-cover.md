@@ -5,8 +5,9 @@
 - **state** open
 - **rung** self-improvement: a rule
 - **lean** the version names five of the entry file nine sections; take the announce line with it, which the user holds redundant
+- **asks** the person, 2026-12-16
 - **opened** 2026-10-04T20:55:24Z
-- **struck** 0, last 2026-10-04T20:48Z
+- **struck** 1, last 2026-12-16T12:04Z
 
 ## Where it stands
 
@@ -23,13 +24,21 @@ is debugging's D1, shown only while the tree's `debug` setting is on *(the user,
 [q-vckif3](q-vckif3-does-a-session-still-announce-the-entry-contract-version-once-its-delivery-can-be-observed-without-the.md))*.
 The question was worded to the blocks alone at the reading of the open questions, 2026-11-25.
 
-Proposed: nothing. The two readings are the entry file's own sections alone, each installed block
-moving with its mechanism's record; or every change to the file's text but the local block, as the
-practice has run.
+Proposed, 2026-12-16: the entry file's own sections alone move the version; an installed block, the
+local one included, changes without a bump, its rules file and that file's history being its record.
+Five commits changed the file between v157 and that day, every one inside an installed block, and
+none raised the version. The other reading would have each mechanism's session raise a number in a
+file another session keeps, for a change its own commit already records; and a recipient is stamped
+by the commit it holds, so its line tells every change apart without it. What the proposal loses:
+in this tree two sessions may announce one version over different block texts. The bumps made for a
+block, v106, v107 and v156, stay as history.
 
-Open: which, and the record's opening lines rewritten to it.
+In [entry-contract-findings](../research/entry-contract-findings.md) the sentence "The local block's
+values change without a bump." would become "An installed block, the local one included, changes
+without a bump: its rules file says what stands, and that file's history what changed."
 
-Next: an agent settles it and shows the person before the record changes — the rung is a rule, at
-the self-improvement dial.
+Open: the person's word on it; the rung is a rule, at the self-improvement dial.
+
+Next: on a yes, the record's sentence is changed and this closes against it.
 
 Evidence: [q-kfoy62](evidence/q-kfoy62.md)
