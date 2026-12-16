@@ -61,6 +61,8 @@ in this order, and nothing else:
 
 `docs/questions/evidence/<id>.md` holds the dated evidence — the case, a discovery's material, an
 impact, an argument — each under its own heading with its date, appended and never rewritten. It
-opens with `# Evidence of <id>` and `- **record of** what happened`; no script reads its text. What
-the entry says on the strength of one names its heading.
+opens with `# Evidence of <id>` and `- **record of** what happened`. One section is a
+script's: `passes.py` writes and reads `## Judge's passes`, where landed work has no ticket: its
+lines are dated, its heading is not, and `tickets.py --check` refuses a line in a pass's form anywhere
+else in the file. What the entry says on the strength of a piece names its heading.
 
