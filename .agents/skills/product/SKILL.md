@@ -12,16 +12,12 @@ The project's account of what it is for lives in `docs/product.md`, written to
 
 ## Goals
 
-1. **Keep the document.**
-2. **Link the work.** A question that builds an answer carries its trace link:
-   `questions.py realize q-N 'A7 "<name>"' --session <tag>`, or `derived` for one that realizes
-   none. Its sub-questions carry it without writing it.
-3. **See coverage**: `product.py --coverage`.
+1. **See coverage**: `product.py --coverage`.
 <straw-dog question="q-2zouxq">
-4. **See the tickets beside it**: `product.py --tickets` — what each live ticket realizes, and the
+2. **See the tickets beside it**: `product.py --tickets` — what each live ticket realizes, and the
    answers no ticket builds under the pains and goals they serve.
 </straw-dog>
-5. **Tell the project from it**: by the pains it relieves and the answers it gives, never by its
+3. **Tell the project from it**: by the pains it relieves and the answers it gives, never by its
    mechanisms.
 
 After a write, run `product.py --check`.
