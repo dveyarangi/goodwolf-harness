@@ -336,6 +336,66 @@ class ABuild(Records):
         self.assertEqual(2, self.run_passes(TICKET, "--build")[0])
 
 
+class ADecisionElsewhere(Records):
+    """A decision the plan may rest on, made under a question its ticket does not answer."""
+
+    ELSEWHERE = "docs/questions/q-ddddd5-where-is-it-shown.md"
+
+    def decide_elsewhere(self, day: str, under: str = "q-ccccc4") -> None:
+        self.write(
+            self.ELSEWHERE,
+            f"# q-ddddd5 Where is it shown?\n\n- **record of** what happened\n- **part of** {under}\n"
+            f"- **state** closed:decided\n- **answer** [a row](../architecture.md) — the user, {day}\n",
+        )
+
+    def link(self, record: str) -> None:
+        self.write(record, self.text(record) + "\n[how it is shown](../questions/q-ccccc4-how-is-it-shown.md)\n")
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.write("docs/questions/q-ccccc4-how-is-it-shown.md",
+                   "# q-ccccc4 How is it shown?\n\n- **record of** what it intends to become\n- **state** open\n")
+
+    def test_one_under_a_question_the_plan_or_its_ticket_links_is_named_and_the_plan_builds(self) -> None:
+        ticket = self.text(TICKET)
+        for record in (RFC, TICKET):
+            self.write(RFC, PLAN)
+            self.write(TICKET, ticket)
+            self.link(record)
+            self.recorded("--clear")
+            self.decide_elsewhere("2026-12-11")
+
+            status, said = self.run_passes(RFC, "--build")
+
+            self.assertEqual(0, status, said)
+            self.assertIn("q-ddddd5 Where is it shown?", said)
+
+    def test_it_is_named_where_the_plan_is_refused_too(self) -> None:
+        self.link(RFC)
+        self.recorded("--clear")
+        self.decide_elsewhere("2026-12-11")
+        self.amend("The plan.", "Another plan.")
+
+        self.refused("q-ddddd5 Where is it shown?", "--build")
+
+    def test_a_plan_no_judge_read_is_told_what_was_decided_since_it_was_last_amended(self) -> None:
+        self.write(RFC, PLAN + "\n**Authored:** 2026-12-01\n**Last amended:** 2026-12-09 (one stage)\n")
+        self.link(RFC)
+        self.decide_elsewhere("2026-12-08")
+        self.assertNotIn("q-ddddd5", self.run_passes(RFC, "--build")[1])
+
+        self.decide_elsewhere("2026-12-10")
+        self.assertIn("q-ddddd5", self.run_passes(RFC, "--build")[1])
+
+    def test_one_decided_before_the_pass_or_linked_by_neither_is_not_named(self) -> None:
+        self.link(RFC)
+        self.recorded("--clear")
+        for day, under in (("2026-12-09", "q-ccccc4"), ("2026-12-11", "q-fffff6")):
+            self.decide_elsewhere(day, under)
+
+            self.assertNotIn("q-ddddd5", self.run_passes(RFC, "--build")[1])
+
+
 class TheCheck(Records):
     def problems(self, record: str = RFC) -> list[str]:
         return [note.problem for note in tickets.check(self.root).diagnostics if note.record == record]

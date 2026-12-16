@@ -30,10 +30,16 @@ harmless edit from a real one; it forgives the `done/` a closed ticket's or plan
 a checkout's line ends and a blank end, which nobody wrote.
 Not: forgiving what looks harmless, since each such guess hid a real change.
 
+**A decision made elsewhere is named, and refuses nothing.** Before a plan is built the script names
+what was decided since it was cleared, or last written, under any question the plan or its ticket
+links. A plan was once built against a decision on its own shape, made under a question its ticket
+linked and did not answer. A link does not say that the plan rests on it, so whoever builds reads.
+
 What the script cannot see: a judge started without it, work that called for one and had none, whose
 word a recorded decision was, passes rewritten by hand in its own form or taken out whole, what was
 edited or decided between the judge's reading and its clear line, and a decision the plan rests on
-that stands under another question or waits in a question's `## Decisions` list. Nor does it see the
+that stands under a question neither it nor its ticket links, or waits in a question's `## Decisions`
+list. Nor does it see the
 ticket or a governing doc edited since the pass, an answer marked suspect, or landed work changed after its own clear pass.
 
 **The steps are general.** A unit may be code, a document, a rule of the method or anything else

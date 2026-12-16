@@ -17,7 +17,9 @@ since then. Tripped, no judge may start and no pass is written, until a decision
 evidence, which several pieces of work share, a clear pass closes its work and the next is counted
 from it. An RFC is built where its last line is a clear pass, and neither its text nor an answer to the
 questions its ticket answers, and those under them, has changed since that line was written; one no
-judge read is built too, since whether the work called for a judge is nothing a record shows.
+judge read is built too, since whether the work called for a judge is nothing a record shows. Either
+way the call names what was decided since under any question the plan or its ticket links, for the
+builder to read; a name refuses nothing.
 
 Each line stands whole under *Judge's passes*. `tickets.py --check` holds the lines to their form and
 finds a pass written by hand after a trip, until a decision follows it. Exit: 0 allowed, 1 refused, 2
@@ -54,6 +56,9 @@ _LINE = re.compile(
 )
 # The folder a closed ticket or plan is moved to, in a link to it.
 _CLOSED = re.compile(r"(\]\((?:\./|(?:\.\./)+(?:tickets|rfc)/)?)done/(?=[^()/\s]+\))")
+_WRITTEN = re.compile(r"^\*\*(?:Authored|Last amended):\*\* (\d{4}-\d\d-\d\d)", re.MULTILINE)
+_DAY = re.compile(r"\b\d{4}-\d\d-\d\d\b")
+_LINK = re.compile(r"\]\([^)]*\)")
 _ANSWERS = re.compile(r"^- \*\*Answers:\*\*(.*(?:\n[ \t]+\S.*)*)", re.MULTILINE)
 
 
@@ -65,6 +70,7 @@ class Refused(Exception):
 class Line:
     """One line of the section: a pass, or the person's decision, which has no number."""
 
+    day: str
     number: int | None = None
     blocks: bool = False
     kin: int | None = None
@@ -111,7 +117,11 @@ def _answered(root: Path, record: str, said: argparse.Namespace, today: date) ->
         if said.decided is None or not found.past_trip:
             raise Refused(f"{record}:{found.line} {found.problem}")
     if said.build:
-        return _build(root, record, text, lines)
+        since = _decided_since(root, record, text, lines)
+        try:
+            return _build(root, record, text, lines) + since
+        except Refused as refused:
+            raise Refused(f"{refused}{since}") from refused
     if said.decided is not None:
         return _write(path, text, f"decided — {_worded(said.decided)}", today)
     counted = _counted(record, lines)
@@ -173,6 +183,27 @@ def _build(root: Path, record: str, text: str, lines: list[Line]) -> str:
     return f"build: pass {last.number}, nothing blocking, was recorded over the plan as it stands"
 
 
+def _decided_since(root: Path, record: str, text: str, lines: list[Line]) -> str:
+    """The questions the plan and its ticket link, and those under them, decided since the plan was
+    cleared, or since it was last written where no judge cleared it: named, for whoever goes on to
+    read, since a link alone does not say that the plan rests on it."""
+    cleared = [line.day for line in lines if line.number is not None and not line.blocks]
+    written = _WRITTEN.findall(text)
+    if not cleared and not written:
+        return ""
+    since = cleared[-1] if cleared else max(written)
+    ticket = root / TICKETS / posixpath.basename(record)
+    linked = text + (ticket.read_bytes().decode("utf-8", "replace") if ticket.is_file() else "")
+    index = questions.read_store(root).index
+    later = [
+        f"\n- {identity} {index[identity].question}"
+        for identity in sorted(_with_those_under(index, linked) & index.keys())
+        if index[identity].kind == "decided"
+        and max(_DAY.findall(_LINK.sub("", index[identity].parts["answer"].value)), default="") >= since
+    ]
+    return f"\ndecided on or since {since}, read each against the plan:{''.join(later)}" if later else ""
+
+
 def fingerprint(text: str) -> str:
     """What a pass was written over: everything but the passes' own section."""
     lines = _lines(text)
@@ -190,7 +221,16 @@ def _answers(root: Path, record: str) -> list[str]:
     if named is None:
         raise Refused(f"{TICKETS}/{ticket.name} does not say which questions the plan rests on")
     index = questions.read_store(root).index
-    held = set(re.findall(QUESTION_ID, named.group(1)))
+    held = _with_those_under(index, named.group(1))
+    return [
+        f"{identity} {index[identity].parts['answer'].value}"
+        for identity in sorted(held & index.keys())
+        if index[identity].kind == "decided" and "answer" in index[identity].parts
+    ]
+
+
+def _with_those_under(index: dict[str, questions.Entry], naming: str) -> set[str]:
+    held = set(re.findall(QUESTION_ID, naming))
     under = held
     while under:
         under = {
@@ -198,12 +238,8 @@ def _answers(root: Path, record: str) -> list[str]:
             for identity, read in index.items()
             if identity not in held and "part of" in read.parts and read.parts["part of"].value in held
         }
-        held |= under
-    return [
-        f"{identity} {index[identity].parts['answer'].value}"
-        for identity in sorted(held & index.keys())
-        if index[identity].kind == "decided" and "answer" in index[identity].parts
-    ]
+        held = held | under
+    return held
 
 
 def _digest(said: list[str]) -> str:
@@ -257,6 +293,7 @@ def _line(written: str) -> Line | None:
     except ValueError:
         return None
     return Line(
+        found["day"],
         int(found["number"]) if found["number"] else None,
         found["blocks"] is not None,
         int(found["kin"]) if found["kin"] else None,
