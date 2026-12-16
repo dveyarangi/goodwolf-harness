@@ -7,6 +7,7 @@ import contextlib
 import io
 import json
 import unittest
+from pathlib import Path
 
 from repository import RepositoryCase
 
@@ -379,6 +380,133 @@ class TheDocumentsForm(Product):
 
         self.assertEqual(2, status)
         self.assertIn("usage", said)
+
+
+HEADER = "| answer | causes | 1 | G1 | waits on |\n|---|---|---|---|---|\n"
+IN_FORM = {
+    "pains": "1. **It hurts.** Badly.\n",
+    "goals": "None may be lost.\n\n- **G1 Keep it.** Never lose it.\n",
+    "causes": "- **C1** A cause.\n- **C2 A named cause.** Why.\n",
+    "table": HEADER + "| **A group** | | | | |\n| **A1 One** — what it does | C1 | ● | | |\n",
+}
+
+
+def formed(**sections: str) -> str:
+    """A product document in the format, with any section's text replaced by the one given."""
+    said = {**IN_FORM, **sections}
+    return (
+        "# What the project is for\n\n"
+        f"## Pains\n\n{said['pains']}\n## Goals with no guarantee yet\n\n{said['goals']}\n"
+        f"## Causes\n\n{said['causes']}\n## Answers\n\n{said['table']}\n"
+        "## After\n\n- **G1** rests on this.\n- a list of its own\n"
+    )
+
+
+class TheFormOfEachPart(Product):
+    """A pain, a goal, a cause, a column and a row, each held to what the format says of it."""
+
+    def assertPasses(self, text: str) -> None:
+        self.write(DOCUMENT, text)
+        status, report = self.checked()
+        self.assertEqual((0, []), (status, report["diagnostics"]))
+
+    def assertDeparts(self, text: str, at: str, *fragments: str) -> None:
+        """The check fails with one problem, on the line that opens with `at`."""
+        self.write(DOCUMENT, text)
+        status, report = self.checked()
+        self.assertEqual((1, 1), (status, len(report["diagnostics"])), report["diagnostics"])
+        problem = report["diagnostics"][0]
+        self.assertIsNotNone(problem["line"], problem)
+        self.assertTrue(text.splitlines()[problem["line"] - 1].startswith(at), problem)
+        for fragment in fragments:
+            self.assertIn(fragment, problem["problem"])
+
+    def test_a_document_in_the_format_passes(self) -> None:
+        self.assertPasses(formed())
+
+    def test_a_pain_with_no_number_or_no_bold_words(self) -> None:
+        for written in ("- **It costs.** Much.", "2. It costs much.", "2) **It costs.**", "2. **It costs, unclosed"):
+            with self.subTest(written=written):
+                self.assertDeparts(formed(pains=f"{IN_FORM['pains']}{written}\n"), written, "`<n>. **<words>**`")
+
+    def test_a_goal_with_no_id_in_its_bold_lead(self) -> None:
+        for written in ("- **Keep that.** Too.", "- G2 Keep that.", "- **C2 Keep that.**", "- Keep **G2 that.**"):
+            with self.subTest(written=written):
+                self.assertDeparts(formed(goals=f"{IN_FORM['goals']}{written}\n"), written, "`G<n>`")
+
+    def test_a_cause_with_no_id_in_its_bold_lead(self) -> None:
+        for written in ("- Nobody looks.", " * Nobody looks.", "- **Nobody looks.**", "3. C3 Nobody looks."):
+            with self.subTest(written=written):
+                self.assertDeparts(formed(causes=f"{IN_FORM['causes']}{written}\n"), written, "`C<n>`")
+
+    def test_a_column_headed_by_no_pain_or_goal_the_document_holds(self) -> None:
+        for column in ("2", "G2", "C1", "status", ""):
+            with self.subTest(column=column):
+                table = IN_FORM["table"].replace("| G1 |", f"| {column} |")
+                self.assertDeparts(formed(table=table), "| answer", f'"{column}"')
+
+    def test_a_goal_named_outside_its_section_is_not_held(self) -> None:
+        self.assertDeparts(formed(goals="None yet.\n"), "| answer", '"G1"')
+
+    def test_a_goal_the_answers_alone_name_is_not_held(self) -> None:
+        text = formed(goals="None yet.\n").replace("## Goals", "## Kept").replace("## After\n", "")
+
+        self.assertDeparts(text, "| answer", '"G1"')
+
+    def test_a_row_short_of_a_cell_or_with_one_too_many(self) -> None:
+        for written, count in (
+            ("| **A2 Two** | C1 | ● | |", "4 cells"),
+            ("| **A2 Two** |", "1 cell "),
+            ("| **A2 Two** | C1 | ● | | | |", "6 cells"),
+        ):
+            with self.subTest(written=written):
+                table = f"{IN_FORM['table']}{written}\n"
+                self.assertDeparts(formed(table=table), "| **A2 Two**", "A2", count, "5 columns")
+
+    def test_a_link_to_a_short_row_is_not_reported_beside_it(self) -> None:
+        self.place("q-0002", question("q-0002", realizes='A2 "Two"'))
+
+        self.assertDeparts(formed(table=f"{IN_FORM['table']}| **A2 Two** | C1 | ● |\n"), "| **A2 Two**", "A2")
+
+    def test_each_departure_is_named(self) -> None:
+        self.write(DOCUMENT, formed(pains="1. It hurts.\n", causes="- a cause\n"))
+
+        report = self.checked()[1]
+
+        self.assertEqual([5, 15, 19], sorted(note["line"] for note in report["diagnostics"]))
+
+    def test_what_the_format_leaves_free_passes(self) -> None:
+        for said, text in {
+            "words wrapped onto a second line": formed(pains="1. **It hurts\n   a lot.** Badly.\n"),
+            "an emphasis inside the bold": formed(pains="1. **It *really* hurts.** Badly.\n"),
+            "a list inside a pain": formed(pains="1. **It hurts.** Badly:\n   - at night\n   - by day\n"),
+            "an escaped pipe in a cell": formed(table=HEADER + "| **A1 One** — `a \\| b` | C1 | ● | | |\n"),
+            "a row whose last cell holds no space": formed(table=HEADER + "| **A1 One** | C1 | ● |||\n"),
+            "a provisional cause": formed(causes='- <straw-dog question="q-1">**C1** A cause.</straw-dog>\n'),
+            "a provisional pain": formed(pains='<straw-dog question="q-1">\n1. **It hurts.**\n</straw-dog>\n'),
+            "a list inside a cause": formed(causes="- **C1** A cause:\n  - at night\n"),
+            "a list inside a cause, by a tab": formed(causes="- **C1** A cause:\n\t- at night\n"),
+            "a second list nearer the margin": formed(
+                causes="  - **C1** A cause.\n\nThen:\n\n- **C2** Another:\n  - at night\n"
+            ),
+            "a list indented by a space": formed(pains=" 1. **It hurts.** Badly.\n", goals=" * **G1 Keep it.**\n"),
+            "a paragraph opening in bold": formed(goals=f"**None may be lost.** Each is a promise.\n\n{IN_FORM['goals']}"),
+            "a goal written as a paragraph": formed(goals="**G1 Keep it.** Never lose it.\n"),
+            "a provisional column": formed(
+                table=IN_FORM["table"].replace("| G1 |", '| <straw-dog question="q-1">G1</straw-dog> |')
+            ),
+            "other words for a heading": formed().replace("## Pains", "## What hurts"),
+        }.items():
+            with self.subTest(said=said):
+                self.assertPasses(text)
+
+    def test_the_document_an_install_writes_passes(self) -> None:
+        shelf = Path(__file__).resolve().parents[4] / SHELF
+        self.write(SHELF, shelf.read_text(encoding="utf-8"))
+
+        product.seed(self.root)
+
+        self.assertPasses(self.read(DOCUMENT))
 
 
 if __name__ == "__main__":

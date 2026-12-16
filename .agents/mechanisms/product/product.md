@@ -20,11 +20,13 @@ present — is read from the questions that realize it, never written; the maint
 it on request and hands it to the wake's path, and the document holds no status of its own.
 
 **The maintainer holds the document and the store to each other.** It finds the purpose root and
-the structure root by their seeded words. What is broken fails the check: a document with no
-answers heading, not in the format at all; an answer with no id or
-name, an id written twice, a link naming no answer or quoting a name its answer no longer has, an
-undecided row bound to nothing, to a question the store does not hold, or to one outside the
-purpose root. What is missing is
+the structure root by their seeded words. What is broken fails the check: a document with no answers
+heading, not in the format at all; a pain, a goal or a cause, listed under a heading that opens with
+its part's word, that does not open in the form the format gives it; a pain or goal column headed by
+no number or id the document holds; an answer row whose cells are not the header's, short or over;
+an answer with no id or name, an id written twice, a link naming no answer or quoting a name its
+answer no longer has, an undecided row bound to nothing, to a question the store does not hold, or
+to one outside the purpose root. What is missing is
 reported and never fails it: an open structure question with no link and not derived — an orphan
 —, a decided answer nothing realizes, an open purpose question no row names. A tree with no
 product document has nothing to check and passes.

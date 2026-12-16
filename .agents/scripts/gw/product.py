@@ -8,10 +8,13 @@
 The document is `docs/product.md`, in the product format, `.agents/skills/product/PRODUCT-FORMAT.md`:
 an answer is a row of its answers table whose first cell opens with its bold lead,
 `**A<n> <name>**`, and whose last cell, *waits on*, is empty once it is decided and holds a straw
-dog bound to a purpose question while it is not. `--check` reports every way the document and the
-store disagree: what is broken — a malformed row, a link naming no answer or a name its answer no
-longer has, a row bound where it may not be — fails it; what is missing — an orphan, an unrealized
-answer, a purpose question no row names — is reported and never fails it (the user, 2026-10-13).
+dog bound to a purpose question while it is not. `--check` reports every way the document departs
+from its format, and every way it and the store disagree: what is broken — a listed pain, goal
+or cause that does not open in its form, a column headed by no pain or goal the document holds, a
+malformed row or one whose cells are not the header's, a link naming no answer or a name its
+answer no longer has, a row bound where it may not be — fails it; what is missing — an orphan, an
+unrealized answer, a purpose question no row names — is reported and never fails it (the user,
+2026-10-13).
 `--coverage` renders, for a person, each answer's coverage — absent, in progress, present — read
 from the questions whose trace links name it, and never written. `--tickets` renders what each
 live ticket realizes and the answers no ticket builds, never written either. A tree with no
@@ -46,11 +49,30 @@ PURPOSE_ROOT = "What is this project for?"
 STRUCTURE_ROOT = "How is this project built?"
 _USAGE = "usage: product.py --check | --coverage | --tickets"
 _LEAD = re.compile(r"^\*\*(A\d+) +([^*]*[^*\s])\*\*")
-_PAIN = re.compile(r"^(\d+)\. \*\*([^*]+)\*\*", re.M)
-_GOAL = re.compile(r"\*\*(G\d+) ([^*]+)\*\*")
+_LIST_MARKER = re.compile(r"(?:[-*+]|\d+[.)])\s")
+_WRAPPER_TAG = re.compile(r"</?straw-dog\b[^<>]*>")
+_CELL_BORDER = re.compile(r"(?<!\\)\|")
 _OWNER = re.compile(r"\]\((?P<path>[^)]*tickets/(?P<done>done/)?(?P<basename>[^/)]+)\.md)\)")
 _TICKET = re.compile(r"^(\d{2}-\d{4}(?:\.\d{4})*)-(.+)$")
 _SEPARATOR = re.compile(r"^\|[\s:|-]+\|$")
+
+
+@dataclass(frozen=True)
+class Part:
+    """A part of the document written as a list: the word its heading opens with, what one of its
+    entries is called, the form it opens in, and that form as the format states it."""
+
+    heading: str
+    entry: str
+    opening: re.Pattern[str]
+    form: str
+
+
+_BOLD_WORDS = r"(?P<words>(?:(?!\*\*).)*)\*\*"
+_ANY_MARKER = r"(?:(?:[-*+]|\d+[.)]) +)?"
+PAINS = Part("pains", "pain", re.compile(r"(?P<id>\d+)\. +\*\*(?=[^\s*])" + _BOLD_WORDS, re.S), "`<n>. **<words>**`")
+GOALS = Part("goals", "goal", re.compile(_ANY_MARKER + r"\*\*(?P<id>G\d+)\b" + _BOLD_WORDS, re.S), "`G<n>` in its bold lead")
+CAUSES = Part("causes", "cause", re.compile(_ANY_MARKER + r"\*\*(?P<id>C\d+)\b" + _BOLD_WORDS, re.S), "`C<n>` in its bold lead")
 
 
 class Refused(Exception):
@@ -114,7 +136,10 @@ def check(root: Path) -> tuple[list[Note], list[Note], list[Answer]]:
     path = root / DOCUMENT
     if not path.is_file():
         return [], [], []
-    answers, diagnostics = read_answers(path.read_text(encoding="utf-8"))
+    text = path.read_text(encoding="utf-8")
+    answers, diagnostics = read_answers(text)
+    if in_format(text):
+        diagnostics = _entry_problems(text) + _column_problems(text) + diagnostics
     store = questions.read_store(root)
     purpose, structure = _root(store, PURPOSE_ROOT), _root(store, STRUCTURE_ROOT)
     diagnostics += _link_problems(store, answers) + _binding_problems(store, answers, purpose)
@@ -193,6 +218,28 @@ def arrival_document(shelf: str) -> str:
 
 
 # --- what is broken -----------------------------------------------------------------------------
+
+
+def _entry_problems(text: str) -> list[Note]:
+    """Each listed pain, goal and cause that does not open in its form. A part is known by its
+    heading's first word; the format leaves headings free, so under other words its entries are
+    not checked. Nor is a paragraph: it may be an entry or the part's own prose."""
+    return [
+        Note(DOCUMENT, number, f"a {part.entry} that does not open with {part.form}")
+        for part in (PAINS, GOALS, CAUSES)
+        for number, said in _entries(text, part.heading)
+        if _LIST_MARKER.match(said) and part.opening.match(said) is None
+    ]
+
+
+def _column_problems(text: str) -> list[Note]:
+    """Each pain or goal column headed by no pain's number and no goal's id the document holds."""
+    table, held = _answer_table(text), _pains_and_goals(text)
+    return [
+        Note(DOCUMENT, table.line, f'a column headed "{column}", which is no pain or goal the document holds')
+        for column in table.served
+        if column not in held
+    ]
 
 
 def _link_problems(store: questions.Store, answers: list[Answer]) -> list[Note]:
@@ -436,37 +483,100 @@ def _under(index: dict[str, questions.Entry], identity: str, root: str) -> bool:
 
 def read_answers(text: str) -> tuple[list[Answer], list[Note]]:
     """The answers the document's answers table holds, and whatever in it the format does not
-    admit. A row whose first cell alone is filled is a group heading, no answer. A document with no
-    answers heading is not in the format at all: read as holding no answer, it would pass in
-    silence (the user, 2026-10-14)."""
+    admit. A row whose first cell alone is filled is a group heading, no answer. A row whose cells
+    are not the header's is a problem and still an answer, so that a link naming it is not
+    reported beside it. A document with no answers heading is not in the format at all: read as
+    holding no answer, it would pass in silence (the user, 2026-10-14)."""
     if not in_format(text):
         return [], [Note(DOCUMENT, None, f"the document is not in the product format: it has no `{ANSWERS}` heading")]
     answers: list[Answer] = []
     problems: list[Note] = []
-    header, rows = _answer_table(text)
-    for number, cells in rows:
-        if not any(cells[1:]):
-            continue
+    table = _answer_table(text)
+    width = len(table.header)
+    for number, cells in table.rows:
         lead = _LEAD.match(cells[0])
+        if not any(cells[1:]) and (lead is None or len(cells) == width):
+            continue
         if lead is None:
             problems.append(Note(DOCUMENT, number, "an answer row whose first cell does not open with `**A<n> <name>**`"))
             continue
+        if len(cells) != width:
+            counted = f"{len(cells)} cell{'' if len(cells) == 1 else 's'}"
+            problems.append(Note(DOCUMENT, number, f"answer {lead.group(1)} has {counted} for the header's {width} columns"))
         if any(seen.identity == lead.group(1) for seen in answers):
             problems.append(Note(DOCUMENT, number, f"answer {lead.group(1)} is written twice"))
             continue
-        serves = tuple(header[at] for at, cell in enumerate(cells[:len(header)]) if cell == "●")
-        answers.append(Answer(lead.group(1), lead.group(2), number, cells[-1] if len(cells) > 1 else "", serves))
+        waits = cells[width - 1] if 1 < width <= len(cells) else ""
+        serves = tuple(column for column, cell in zip(table.header, cells) if cell == "●")
+        answers.append(Answer(lead.group(1), lead.group(2), number, waits, serves))
     return answers, problems
 
 
 def _served(text: str) -> list[tuple[str, str]]:
     """Each pain and goal column of the answers table in its order, with the words the document
-    gives it: a pain's from the numbered list's bold lead, a goal's from its `G<n>` bold lead. A
-    column the document does not name keeps its header alone."""
-    header, _ = _answer_table(text)
-    named = {number: words for number, words in _PAIN.findall(text)}
-    named.update({identity: words for identity, words in _GOAL.findall(text)})
-    return [(column, named.get(column, "").rstrip(".")) for column in header[2:-1]]
+    gives it. A column the document does not name keeps its header alone."""
+    held = _pains_and_goals(text)
+    return [(column, held.get(column, "")) for column in _answer_table(text).served]
+
+
+def _pains_and_goals(text: str) -> dict[str, str]:
+    """Each pain's number and each goal's id the document holds, with the words of its bold lead.
+    Where no heading opens with the part's word, they are looked for everywhere but among the
+    answers, whose prose may name a goal without holding it."""
+    held = {}
+    for part in (PAINS, GOALS):
+        for _, said in _entries(text, part.heading) if _has_part(text, part) else _entries(text, None):
+            opening = part.opening.match(said)
+            if opening is not None:
+                words = " ".join(opening.group("words").split())
+                held[opening.group("id")] = re.sub(r"^[.:] ", "", words).rstrip(".")
+    return held
+
+
+def _has_part(text: str, part: Part) -> bool:
+    return any(_heading_word(line) == part.heading for line in text.splitlines())
+
+
+def _entries(text: str, heading: str | None) -> list[tuple[int, str]]:
+    """The entries under the headings that open with this word, or with `None` everywhere but
+    among the answers: each list item that stands in no other item, and each paragraph that opens
+    in bold, with its line. An entry is read to the end of its paragraph, its straw-dog tags left
+    out."""
+    entries: list[tuple[int, str]] = []
+    inside = heading is None
+    reading, after_blank = False, True
+    margin: int | None = None
+    unwrapped = _WRAPPER_TAG.sub(lambda tag: "\n" * tag.group().count("\n"), text)
+    for number, line in enumerate(unwrapped.splitlines(), start=1):
+        if line.startswith("## "):
+            inside = _heading_word(line) == heading if heading else line.strip() != ANSWERS
+        if line.startswith("#"):
+            margin = None
+        if not line.strip() or line.startswith("#"):
+            reading, after_blank = False, True
+            continue
+        said = line.lstrip()
+        if _LIST_MARKER.match(said):
+            indent = len(line[: -len(said)].expandtabs(4))
+            margin = indent if margin is None else min(margin, indent)
+            # One space more than the list's own margin still opens an item of that list.
+            opens = indent < margin + 2
+        else:
+            opens = after_blank and line.startswith("**")
+        if opens or _LIST_MARKER.match(said):
+            reading = inside and opens
+            if reading:
+                entries.append((number, said))
+        elif reading:
+            entries[-1] = (entries[-1][0], f"{entries[-1][1]}\n{line}")
+        after_blank = False
+    return entries
+
+
+def _heading_word(line: str) -> str | None:
+    """The first word of a section's heading, in lower case."""
+    said = re.match(r"## +(\w+)", line)
+    return said.group(1).lower() if said else None
 
 
 def in_format(text: str) -> bool:
@@ -474,12 +584,26 @@ def in_format(text: str) -> bool:
     return any(line.strip() == ANSWERS for line in text.splitlines())
 
 
-def _answer_table(text: str) -> tuple[list[str], list[tuple[int, list[str]]]]:
-    """The header cells of the first table under the answers heading, and the cells of each of its
-    body rows with its line."""
+@dataclass(frozen=True)
+class Table:
+    """The answers table: its header's cells and line, and each body row's cells with its line."""
+
+    line: int | None
+    header: list[str]
+    rows: list[tuple[int, list[str]]]
+
+    @property
+    def served(self) -> list[str]:
+        """The pain and goal columns: those between *causes* and *waits on*."""
+        return self.header[2:-1]
+
+
+def _answer_table(text: str) -> Table:
+    """The first table under the answers heading."""
     header: list[str] = []
+    header_line: int | None = None
     rows: list[tuple[int, list[str]]] = []
-    inside = header_read = False
+    inside = False
     for number, line in enumerate(text.splitlines(), start=1):
         if line.startswith("## "):
             if inside:
@@ -490,16 +614,18 @@ def _answer_table(text: str) -> tuple[list[str], list[tuple[int, list[str]]]]:
             if inside and rows and not line.strip():
                 break
             continue
-        if not header_read or _SEPARATOR.match(line.strip()):
-            header = header or _cells(line)
-            header_read = True
-            continue
-        rows.append((number, _cells(line)))
-    return header, rows
+        if header_line is None:
+            header, header_line = _cells(_WRAPPER_TAG.sub("", line)), number
+        elif not _SEPARATOR.match(line.strip()):
+            rows.append((number, _cells(line)))
+    return Table(header_line, header, rows)
 
 
 def _cells(line: str) -> list[str]:
-    return [cell.strip() for cell in line.strip().strip("|").split("|")]
+    """A table line's cells: one border is taken off each end, so that an empty cell beside it is
+    still a cell, and an escaped pipe is a cell's own text."""
+    cells = [cell.strip() for cell in _CELL_BORDER.split(line.strip().removeprefix("|"))]
+    return cells[:-1] if len(cells) > 1 and not cells[-1] else cells
 
 
 if __name__ == "__main__":
