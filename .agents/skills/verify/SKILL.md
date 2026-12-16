@@ -102,5 +102,6 @@ Discrepancies:
 - Do not rewrite a governing rule, weaken a validator or relax acceptance
   criteria to make a violation disappear.
 
-Apply `/plan` rules that help this review. Do not start a whole-tree
-maintenance pass; `/maintain` owns that.
+Apply `/plan` rules that help this review. Where its plan would be judged, the landed work is
+too, by the same passes counted apart, in the ticket, or in the question's evidence where there is
+none. Do not start a whole-tree maintenance pass; `/maintain` owns that.

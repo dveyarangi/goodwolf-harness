@@ -91,7 +91,7 @@ never content *(the user, 2026-09-08)*.
   included — filling the picture by references rather than restating it. A
   decision lands where it is made, the story goes to evidence or a session
   record, and the ticket links them. A checked box with its date is the whole
-  verification record. <straw-dog question="q-q6xwpv">A ticket
+  verification record, beside the judge's passes where there are any. <straw-dog question="q-q6xwpv">A ticket
   minted before 2026-10-11 is held to the required sections and the verification
   box alone, and is brought to this shape at its next touch.</straw-dog>
 
@@ -147,8 +147,9 @@ one-off field anywhere before `Outcome`, `Outcome` last:
   the heading, after a dash, and are firmed in place at the align.
 - `Out of scope` — what a reader expects and won't find, each with its actual
   home; and each criterion the person set aside.
+- `Judge's passes` — where a judge read the landed work, written by `passes.py`.
 
-A ticket holds the four sections named above and nothing else; its
+A ticket holds the sections named above and nothing else; its
 `Acceptance criteria` holds checkbox lines, their continuations and blank
 lines, nothing else.
 
@@ -167,8 +168,8 @@ lines, nothing else.
   who set it aside, the date and what it leaves unconfirmed; the ticket
   closes on the rest.
 <straw-dog question="q-7rmmpw">
-- A criterion on live behaviour names its judge as a role — someone who did not
-  build it — never the person, unless what it asks is their own judgement. A
+- In work a judge reads, a criterion on live behaviour names its judge as a role —
+  someone who did not build it — never the person, unless what it asks is their own judgement. A
   judge's verdict is the box checked with its date and what was seen.
 </straw-dog>
 <straw-dog question="q-hrfk7l">
@@ -180,7 +181,7 @@ lines, nothing else.
 
 For every file under `docs/rfc/` or `docs/rfc/done/`, a ticket with the
 same basename exists under `docs/tickets/` or `docs/tickets/done/`, and both
-sit in the same folder state. Only names are read; nothing inside an RFC is.
+sit in the same folder state. Pairing reads names alone.
 
 ### Conventions
 
@@ -188,5 +189,5 @@ sit in the same folder state. Only names are read; nothing inside an RFC is.
   target completes.
 - Reference the architecture, ADRs, glossary, open questions and edge records;
   never restate them.
-- Date a criterion checked early and a status flip; nothing else accretes.
-- Wrap at ~100 columns.
+- Date a criterion checked early and a status flip; beside the judge's passes, nothing else accretes.
+- Wrap at ~100 columns, a judge's pass aside: it stands on one line.

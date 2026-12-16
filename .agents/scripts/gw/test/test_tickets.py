@@ -362,7 +362,7 @@ class TheSections(Records):
         problems = self.problems()
 
         self.assertEqual(1, len(problems), problems)
-        self.assertIn("`Parent scope addressed` is outside the four sections", problems[0])
+        self.assertIn("`Parent scope addressed` is outside the sections", problems[0])
 
     def test_a_ticket_minted_before_the_format_moved_is_not_reported_for_any_section(self) -> None:
         sections = (

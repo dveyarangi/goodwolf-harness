@@ -54,7 +54,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | P11 — the question's entry and the ticket are swept when the align ends | `/align`'s own text, moved here 2026-09-29; the body, the user, 2026-10-11; the entry alone, the evidence never rewritten, 2026-12-02 |
 | P12 — the live tickets are read from the list | the user, 2026-10-10; before minting alone, the written queue withdrawn, 2026-10-25 |
 | the record's shape — one header form, `Type` required, `Kind` gone, `Outcome` one sentence | the user, 2026-09-08 |
-| the contract; `Minted` required and the shape read from it; the named sections alone, the stage and the narrative gone | the user, 2026-10-11; `Parent scope addressed` gone, four left, 2026-10-15 |
+| the contract; `Minted` required and the shape read from it; the named sections alone, the stage and the narrative gone | the user, 2026-10-11; `Parent scope addressed` gone, four left, 2026-10-15; `Judge's passes` where a judge read the landed work, 2026-12-15 |
 | the status vocabulary, numbering and one basename per work item | with the selected skills, 2026-09-06 |
 | check-only, and nothing retires this | the user, 2026-09-08 |
 | the shelf's *Out of scope* — a criterion the person sets aside leaves the list for it, with who, when and what it leaves unconfirmed | the user, 2026-11-16 |
@@ -110,6 +110,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | the question script, for the store's entries the check and the list read | `.agents/scripts/gw/questions.py` | `questions` |
+| the judge's passes a ticket, a plan or a question's evidence carries, read with the check | `.agents/scripts/gw/passes.py` | `delivery` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it

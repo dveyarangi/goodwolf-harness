@@ -83,11 +83,25 @@ Mechanism: delivery
   - Check that every new promise names how it will be validated, and that
     the stages collectively prove the ticket's acceptance criteria.
 
-- Repeat validation until no load-bearing ambiguity, contradiction, or
-  unverified assumption remains. The RFC may permit multiple equivalent local
-  implementations when they preserve the same documented shape and proof. If
-  passes keep bringing up gaps, find the contradiction in the architecture,
-  ADRs or tickets that causes the oscillation, and `/align` on it.
+- Validate until no load-bearing ambiguity, contradiction, or unverified
+  assumption remains. Then a judge reads the RFC where the work takes a
+  load-bearing decision or could break one, by the entry file's test on what the
+  work decides, never by its question's rung; other work goes to `/implement`
+  unjudged.
+
+- A judge's finding blocks only where it breaks a load-bearing decision or an
+  invariant, or leaves a criterion of the ticket unproven; the rest are notes,
+  and reopen nothing. Brief the judge with this and the earlier passes. Mend what
+  blocks and have it judged again. Write each of the judge's passes into the RFC
+  with `passes.py` (`--help` names its calls), a clear one once its notes are
+  taken: any edit after it has the plan judged again.
+
+- **The breaker** trips on the third blocking pass, or sooner on a blocking
+  finding the judge calls kin to an earlier one. Tripped, start no other judge:
+  the plan lacks a decision, and `/align` takes it to the person. Only the
+  person's decision, written with `passes.py` as the next line, resets it, and
+  passes are counted and compared from there. Run `passes.py <rfc>` before each
+  judge; it refuses while the breaker is tripped.
 
 - Record the plan as an RFC; its name and home are installed below.
 

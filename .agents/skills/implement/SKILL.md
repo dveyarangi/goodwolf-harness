@@ -6,7 +6,8 @@ description: Use when agreed work is to be written into code.
 Mechanism: delivery
 
 Implement the work described by the relevant architecture decisions (the
-question, ticket, RFC, prior discussion).
+question, ticket, RFC, prior discussion). An RFC is built once
+`passes.py <rfc> --build` lets it; what it refuses goes back to `/plan`.
 
 During the work, run the checks in the project's verification set, as
 [`/verify`](../verify/SKILL.md#the-verification-set) defines it.

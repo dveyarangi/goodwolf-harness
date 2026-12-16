@@ -16,6 +16,26 @@ plan and the decisions that govern it, and runs the project's checks. Planning r
 load-bearing doubt is left, doing and verifying repeat until the checks pass, and a discrepancy no
 step may settle alone goes to the person. Work closes with its commit once verification passes.
 
+**A judge reads only load-bearing work, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
+looks always finds: with no condition and no limit a plan grew with every pass and stood no nearer to
+being built. So what starts one is what the work decides, only a broken decision, invariant or
+unproven criterion sends the work back, and a third such pass, or a finding that returns, says that
+the plan lacks a decision, which no pass can supply: it is the person's. The breaker is a script's,
+since the agent in the loop is the one it stops. Where landed work has no unit of its own, several
+share a question's evidence, so there a clear pass closes its work and the next is counted from it.
+
+**Any edit to a cleared plan has it judged again** *(the user, 2026-12-16, «Yes, any edit»)*: a plan is
+edited by the session that builds it, between the judge and the code. The script does not tell a
+harmless edit from a real one; it forgives the `done/` a closed ticket's or plan's move adds to a link,
+a checkout's line ends and a blank end, which nobody wrote.
+Not: forgiving what looks harmless, since each such guess hid a real change.
+
+What the script cannot see: a judge started without it, work that called for one and had none, whose
+word a recorded decision was, passes rewritten by hand in its own form or taken out whole, what was
+edited or decided between the judge's reading and its clear line, and a decision the plan rests on
+that stands under another question or waits in a question's `## Decisions` list. Nor does it see the
+ticket or a governing doc edited since the pass, an answer marked suspect, or landed work changed after its own clear pass.
+
 **The steps are general.** A unit may be code, a document, a rule of the method or anything else
 with an outcome and criteria; a step's own text holds for any of them. How a project
 writes its tests, its code and its comments, and documents its architecture, is its practice — a
@@ -41,6 +61,7 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|
 | the ring's form and its practice are two mechanisms; the steps serve work that is not code | the user, 2026-11-16, revising the one mechanism of 2026-10-25 |
 | the name, delivery | the user, 2026-11-16 |
+| when a judge starts, what blocks, the breaker at three passes held by a script | the user, 2026-12-15 |
 | `/align`, `/maintain` and `/impact` are neither its own nor practice, and the practice may reach them | the user, 2026-11-16 |
 
 ## Moments
@@ -49,6 +70,8 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|---|
 | planning a unit of work against its governing decisions | `.agents/skills/plan/SKILL.md` | |
 | validating a plan again before it is built | `.agents/skills/plan/SKILL.md` | |
+| starting a judge, recording its pass, or taking a tripped breaker to the person | `.agents/skills/plan/SKILL.md` | |
+| asking whether a plan may be built as it stands | `.agents/skills/implement/SKILL.md` | |
 | doing the agreed work | `.agents/skills/implement/SKILL.md` | |
 | verifying landed work against its criteria, its plan and the checks | `.agents/skills/verify/SKILL.md` | |
 | mending a discrepancy, or taking it to the person | `.agents/skills/verify/SKILL.md` | |
@@ -66,6 +89,8 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 | planning | `.agents/skills/plan/SKILL.md` |
 | doing | `.agents/skills/implement/SKILL.md` |
 | verifying | `.agents/skills/verify/SKILL.md` |
+| the judge's passes and their breaker | `.agents/scripts/gw/passes.py` |
+| its tests | `.agents/scripts/gw/test/test_passes.py` |
 | this doc | `.agents/mechanisms/delivery/delivery.md` |
 
 ## Relies on, and does not own
@@ -73,6 +98,9 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 | part | where | owner |
 |---|---|---|
 | the unit's record | `.agents/skills/ticket/TICKET-FORMAT.md` | `ticket` |
+| the check that reads the judge's passes with the tickets | `.agents/scripts/gw/tickets.py` | `ticket` |
+| the questions decided since a plan was judged | `.agents/scripts/gw/questions.py` | `questions` |
+| test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the project's checks, in its local block | `local.rules.md` | the project |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
@@ -83,6 +111,11 @@ where a load-bearing decision lands. They are this mechanism's text and move int
   with its unit by the maintenance pass.
 - **The verified criteria** — *its format's* — the unit's boxes checked with their dates, read by
   the maintenance pass for whether the unit is finished.
+- **The judge's passes** — *what happened* — dated lines in the plan, or for landed work in the unit's
+  record or its question's evidence; read by the next judge for what was found before, by `passes.py`
+  for whether another may start and whether the plan may be built, and by the ticket check for their
+  form while the record that holds them is live. They are read when a judge is started or a plan is
+  built, and leave with that record; their form is `passes.py`'s.
 
 Nothing else. The work itself is the project's, not a record of this mechanism.
 
@@ -111,3 +144,5 @@ project with a ring of its own retires it there by removing it, not by amending 
 2. **The session that declares the practice** grades the line between them: could every rule of
    practice leave the steps without a step's own text changing what it says? A step that had to be
    reworded to let a practice rule out is this doc having drawn the line wrong.
+3. **Whoever decides at a tripped breaker** says whether the plan did lack a decision, or the judge
+   called kin what was not; and a plan built wrong is read for a clear pass that missed it.

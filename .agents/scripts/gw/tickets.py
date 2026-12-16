@@ -14,7 +14,8 @@ The shape is the ticket format shelf's, `TICKET-FORMAT.md`, under *The record*: 
 the ticket is a record of, the header's fields and their order, the sections it admits, the
 acceptance boxes, and the pairing of an RFC with the ticket that shares its basename. Of the question
 store the check reads one thing, that a ticket's `Answers` links an entry the ticket owns, and the
-list one, that entry's name. This script rules on form alone. Whether a ticket should have been
+list one, that entry's name. The judge's passes a ticket, an RFC or a question's evidence carries are
+read by `passes.py`, whose form they are. This script rules on form alone. Whether a ticket should have been
 written, whether its status is true, whether an outcome is any good, are judgments it records and
 never makes.
 
@@ -35,6 +36,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import passes  # noqa: E402  (path set above)
 import questions  # noqa: E402  (path set above)
 from docs_corpus import cited_record, citations, corpus, target_of  # noqa: E402  (path set above)
 
@@ -52,7 +54,7 @@ REQUIRED = ("Status", "Type", "Minted", "Answers", "Outcome")
 FORMAT_MOVED = "2026-10-11"
 RETIRED = ("Kind", "Legacy id", "RFC", "Parent PRD", "User stories addressed")
 # `Parent scope addressed` left with the spec whose stories it counted (the user, 2026-10-15).
-NAMED_SECTIONS = ("Parent", "What to build", "Acceptance criteria", "Out of scope")
+NAMED_SECTIONS = ("Parent", "What to build", "Acceptance criteria", "Out of scope", passes.SECTION)
 # A ticket's open questions are entries of the store under its `Answers` question, each holding
 # its own argument, so a section listing them is a second home (the user, 2026-10-03).
 RETIRED_SECTIONS = ("Open issues",)
@@ -199,7 +201,8 @@ def main(argv: list[str], root: Path) -> int:
 
 
 def check(root: Path) -> Checked:
-    """Every live ticket against the shape, and every RFC against the ticket it is paired with."""
+    """Every live ticket against the shape, every RFC against the ticket it is paired with, and the
+    judge's passes each record carries against theirs."""
     names = corpus(root)
     entries = {read.record: read for read in questions.read_store(root).index.values()}
     records: list[Ticket] = []
@@ -213,6 +216,7 @@ def check(root: Path) -> Checked:
         records.append(read)
         diagnostics += _problems(root, read, names) + _answers_problems(root, read, entries)
     diagnostics += _pairing_problems(names)
+    diagnostics += [Diagnostic(found.record, found.line, found.problem) for found in passes.check(root, names)]
     return Checked(records, diagnostics, skipped)
 
 
@@ -556,7 +560,7 @@ def _titled(section: Section, name: str) -> bool:
 
 
 def _section_problems(read: Ticket) -> list[Diagnostic]:
-    """The required sections; for a narrowed ticket, nothing beyond the four named; the boxes."""
+    """The required sections; for a narrowed ticket, nothing beyond those named; the boxes."""
     notes = []
     last_line = read.header[-1].line if read.header else 1
     for name in REQUIRED_SECTIONS:
@@ -579,7 +583,7 @@ def _section_problems(read: Ticket) -> list[Diagnostic]:
                     Diagnostic(
                         read.record,
                         extra.line,
-                        f"`{extra.title}` is outside the four sections a ticket holds; a decision lands "
+                        f"`{extra.title}` is outside the sections a ticket holds; a decision lands "
                         "where it is made, and the story goes to evidence or a session record",
                     )
                 )

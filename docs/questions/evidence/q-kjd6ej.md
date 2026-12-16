@@ -96,3 +96,6 @@ check finds that pass once its line is written. Not built, and this wording is u
 
 - 2026-12-15 · pass 1 · blocking — a decision of the same day let a build through; a changed link, code in brackets or text among the passes went unseen; passes under another heading escaped the check; tests missing for these
 - 2026-12-15 · pass 2 · blocking, kin to 1 — what the script takes for the plan's text and for a pass is still guessed: a misread code fence hides every pass, a fence among the passes is unseen, a link turned to a same-named file elsewhere is no change
+- 2026-12-16 · decided — the person, 2026-12-16, «Yes, any edit»: the script guesses nothing; whatever is in the plan but its own lines is the plan's text, and the one change forgiven is the done/ a closed record's move adds to a link
+- 2026-12-16 · pass 1 · blocking — no test holds that a moved plan's link, unlike a moved ticket's, is forgiven its done/
+- 2026-12-16 · pass 2 · nothing blocking
