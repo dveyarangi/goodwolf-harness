@@ -49,7 +49,7 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
 - **Edit refusal** — documented: `preToolUse` with the matcher `Write`, which takes Claude Code's
   `Edit`, refuses with `permission: "deny"` and an `agent_message`, or exit code 2; a hook that
   fails lets the edit through unless `failClosed: true`; whether it fires in the CLI agent is not
-  documented ([hooks](https://cursor.com/docs/agent/hooks),
+  documented, though it is reported to for web tools (*Integration*) ([hooks](https://cursor.com/docs/agent/hooks),
   [third-party hooks](https://cursor.com/docs/reference/third-party-hooks), 2026-10-24).
 - **Skill load** — unobserved: how a skill reaches the agent is not documented; one typed as
   `/name` *attaches to one message*, and a Custom Mode keeps it for the session; no hook reports a

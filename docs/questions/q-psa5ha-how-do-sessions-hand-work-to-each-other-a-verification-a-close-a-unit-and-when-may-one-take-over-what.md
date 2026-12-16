@@ -79,6 +79,9 @@ waits on the person.
     running session's unit is dropped, with the handover to close and the holder's release of a
     unit waiting on a judge *(the user, 2026-10-25: the session judge is a ceremony that asks the
     person many acts to close one task)*. Not: a judge session handing its verdict to the holder.
+    When one is asked for, this does not say: [q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md)
+    decision 2 does, only where the work takes a load-bearing decision or could break one *(the user,
+    2026-12-15)*, agreed and not landed yet.
 11. The judge is a meta-rule, the one who built a thing not judging it, not a ticket's rule; its home
     is q-7rmmpw, where the decision stands in its list. The stop is one rule of the session
     mechanism in the entry file, read off the window, not rules installed into the steps

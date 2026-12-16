@@ -21,7 +21,8 @@ given what is to be judged and where its evidence stands, never the builder's co
 builder closes on its verdict *(the user, 2026-10-25, decision 1)*, standing as a straw dog in the
 entry file's general rules.
 
-Not built: nothing makes a judge happen or says when one must. An inventory found thirty-nine
+Not built: nothing landed makes a judge happen or says when one must; when, decision 2 says, below.
+An inventory of 2026-11-21 found thirty-nine
 places where the instructions have a thing read, tried or judged, ten kinds of reader, the step
 that closes work run by its producer, and the builder not judging written in three homes in
 different words (evidence: *The person, 2026-11-21: a judging mechanism, with its kinds of
@@ -48,7 +49,8 @@ it. Leaning to the first: one real use, in one project.
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
 whether the review of the front page by outside agents, kept at the user's word, becomes a skill or
-a case of the pass; when a judge must happen; whether judging is a mechanism, and whose.
+a case of the pass; when a judge must happen outside `/plan` and `/verify`, where no skill asks for
+one yet; whether judging is a mechanism, and whose.
 
 Next: the align on it after `/pack` is built *(the user, 2026-11-21: "После /pack")*; its
 decisions wait on the person.
