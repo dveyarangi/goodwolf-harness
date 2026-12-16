@@ -23,7 +23,12 @@ front-page align of 2026-10-08 every attempt to say what the harness *is* came o
 implementation, until the user named the pains. The argument is in
 [q-m6unv4](questions/q-m6unv4-what-is-this-project-for.md) "What is this project for?".
 
-**What it does, in one line.** Fewer steps, each more precise: at every step the agent knows what
+**What it does, in one line.** For a person steering agents on one project, it develops both the
+work and the method the work is done by, so that the agent reaches what was meant at less cost, the
+person stands where they are needed or choose to be, and what works can be told from what only
+seems to *(the user, 2026-12-16)*.
+
+Fewer steps, each more precise: at every step the agent knows what
 is needed now — which rule, which record, which question — and does that, not the rest. The
 project's own practices stay its own, by its choice; the harness fits into them and replaces none.
 Its memory stays true: one home for every fact, every record knowing which side wins against the
@@ -155,7 +160,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A50 The product document kept in step with the work** — answers numbered, the questions that build each linked to it, drift between them found | C6, C10 | ● |  | ● | | ● |  |  |
 | **A52 The front page tells a newcomer what the harness is for** | C10 |  |  | ● | |  |  | <straw-dog question="q-osjub2">✗</straw-dog> |
 | **Adopting the harness** | | | | | | | | |
-| **A49 Installs and updates without losing the project's own rules** — the answer to the pain below | | | | | | | ● | |
+| **A49 Installs and updates without losing the project's own rules** — the answer to the trouble below | | | | | | | ● | |
 
 <straw-dog question="q-m6unv4">
 Read by column:
@@ -164,8 +169,7 @@ Read by column:
 - **2 Costly or slow** has no session overwriting another's write; it waits most on a lighter path for
   small work, and on its cost counted.
 - **3 Wrong place** rests on the load-bearing test, HITL and the dial, visible footing and the
-  exploration space. The dial lets the person move where they stand; its absent row is a record of
-  where models are weak.
+  exploration space. The dial lets the person move where they stand.
 - **4 Can't tell what works** rests on the checks the front page puts to the reader and the
   study: the page carries the checks and the study's text ships; whether either shows a reader
   what works is not graded yet.
@@ -208,10 +212,10 @@ at once: sessions in one tree and its worktrees see each other's position; the q
 refuses a write on a stale read<straw-dog question="q-qlox7i">, and the host keeps their other writes apart</straw-dog>.
 <straw-dog question="q-37xc3y">Several people sharing one project — their queue, their decisions, their branches — are not served yet.</straw-dog>
 
-## A pain of the harness itself
+## A trouble of the harness itself
 
 **The method doesn't fit the project, and the project's changes are lost on update.** This is a
-pain of adopting a tool, not of developing with agents. The stance behind every answer: the harness
+trouble of adopting a tool, not of developing with agents. The stance behind every answer: the harness
 integrates. A project's practices — its gates, its decision records, its scripts, its coordinators —
 stay as they are, kept by the project's choice; the harness is added beside them, and what it asks
 is counted against what the project's method already asks, so the gain shows as fewer and more

@@ -3,8 +3,8 @@
 - **record of** what it intends to become
 - **part of** q-5wbvz6
 - **state** open
+- **owner** [01-0040.0080 the-check-holds-the-form-the-format-states](../tickets/01-0040.0080-the-check-holds-the-form-the-format-states.md)
 - **rung** development: a product slice, self-improvement: the method
-- **asks** the person, 2026-12-15
 - **opened** 2026-12-15T04:16:07Z
 - **struck** 1, last 2026-12-16T04:13Z
 

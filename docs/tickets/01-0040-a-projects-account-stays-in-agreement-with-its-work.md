@@ -28,6 +28,7 @@ The slices, in the order their dependencies allow:
 - [01-0040.0050 the-queue-shows-what-each-item-realizes](./done/01-0040.0050-the-queue-shows-what-each-item-realizes.md)
 - [01-0040.0060 seeded-roots-come-from-their-mechanisms](./01-0040.0060-seeded-roots-come-from-their-mechanisms.md)
 - [01-0040.0070 the-root-readme-is-told-from-the-product-document](./01-0040.0070-the-root-readme-is-told-from-the-product-document.md)
+- [01-0040.0080 the-check-holds-the-form-the-format-states](./01-0040.0080-the-check-holds-the-form-the-format-states.md), added 2026-12-16
 
 The release note's product half — the coverage that moved since the last release, composed by
 `/product` — is built in [01-0010.0190 core-is-published-as-a-release](./01-0010.0190-core-is-published-as-a-release.md),
