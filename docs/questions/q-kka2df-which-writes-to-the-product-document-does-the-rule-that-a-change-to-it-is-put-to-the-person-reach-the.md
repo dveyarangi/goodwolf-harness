@@ -6,7 +6,7 @@
 - **rung** development: a product slice, self-improvement: the method
 - **asks** the person, 2026-12-15
 - **opened** 2026-12-15T04:16:06Z
-- **struck** 0, last 2026-12-15T04:16Z
+- **struck** 1, last 2026-12-16T11:47Z
 
 ## Where it stands
 
@@ -32,28 +32,39 @@ relayed by Хранитель, read U2 against U4 and reports that a session in 
 decided question for the row's yes; DriftSense shows the row as a draft first. Until this is
 decided that is the reading that holds, here as there: the rule as it reads excepts nothing.
 
-It asks the person which of these the rule reaches. The agent's draft, tried on nobody yet and
-landed nowhere — U4 in the product mechanism's rules file, re-installed into the entry file:
+Asked which of these the rule reaches, the person, 2026-12-16: «мы же говорили что показывать
+только то что на или выше ручки автономии, не?». So the rule makes no list of its own: a change to
+the document takes the rung of what it decides, as any decision does. The agent's three earlier
+options are withdrawn.
+
+Tried on fresh agents the same day, a project invented for it, nine cases in order. By the rule as
+it stands an agent stopped the person six times for nothing — a moved link, a duplicate id, a stale
+count, a name, and two answers the person had just decided; by a first redraft, once; neither let a
+change of what the project is for pass. The judge, given no conclusion, found the first redraft
+loose where it mattered, *a fact brought to what the tree now holds* letting an answer be rewritten
+to what was built. Reworded by that and tried on a third agent with the judge's cases added — an
+answer built wider than its row, a decided answer whose cause the person never named — it stopped
+for those two, for whom the project serves and for a pain reworded, and for nothing else.
+
+It asks the person whether this text lands: U4 in the product mechanism's rules file, installed
+into the entry file, and the sentence on a repair in U1, installed into the maintain skill.
 
 *Before*
 
 > A change to the product document, by `/product` or by any other step, decides what the project is
 > for: put it to the person as a draft, and write what they decide.
 
+> A diagnostic is a finding; its repair, like any change to the document, is put to the person.
+
 *After*
 
-> A change to what the product document says, by `/product` or by any other step, decides what the
-> project is for: put it to the person as a draft, and write what they decide. The row an answer
-> lands as when the person decides its question is that decision written, and is shown as landed.
-> A rewrite that changes nothing the document says — a link or an id re-based by a script, the
-> empty document an install writes where none is — is no such change.
+> A change to the product document, by `/product` or by any other step, takes the rung of what it
+> decides. Where it changes the meaning of whom the project serves, a pain, a goal, a cause or an
+> answer, and the person has not decided that, it is put to them as a draft. What they have decided
+> is written in their words and reported; so is what changes no such meaning — a broken link, a
+> duplicate id, a name, a stale statement about the work.
 
-- **As drafted** — the agent's recommendation. The person's decision at `/align` stays the one stop
-  for an answer; a mechanical rewrite stops nobody; a repair by maintenance and a straw dog retired
-  change what the document says and are put to the person, which the maintain rule under U1
-  already says of its repair. The skill stays silent: the rule reaches every session from the
-  entry file.
-- **The row is a draft too** — the row is shown before it is written, a second stop at every
-  decided answer; U2 and the four places that describe its one step are rewritten.
-- **Nothing excepted** — the rule stays as it reads; each of the five is then a breach whenever it
-  runs, the install's and the scripts' among them.
+> A diagnostic is a finding; its repair takes the rung of what it decides, as any change to the
+> document does.
+
+The skill stays silent and U2 stands as it is: the row it writes is the person's decision written.
