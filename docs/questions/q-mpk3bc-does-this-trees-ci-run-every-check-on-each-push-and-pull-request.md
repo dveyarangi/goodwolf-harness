@@ -35,8 +35,9 @@ the sessions keeping the other mechanisms' docs were sent the same reader line.
 Asks the person: the ticket's second criterion, a pull request carrying a broken record seen red.
 The pre-push hook refuses such a branch before it reaches the remote, so seeing it takes either
 (a) a throwaway branch pushed once with the hook skipped, `--no-verify`, and a pull request opened
-from it, closed and the branch deleted after; or (b) a fork with no hook, whose first run waits for
-the maintainer's approval. Recommended: (a), the branch named for the test and removed within the
+from it, closed and the branch deleted after; or (b) a fork with no hook, under another GitHub account, whose first run waits for
+the maintainer's approval. Either way the closed pull request stays in the public repository's
+list. Recommended: (a), the branch named for the test and removed within the
 hour; skipping a hook is the person's to allow.
 
 Next: the person's word on the red run; then the judge's observation and `/verify`.

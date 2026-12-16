@@ -27,11 +27,14 @@ What is left is the person's, and it asks them. Nothing below is written anywher
 
 - Its «one line» is three sentences and names neither whom the project serves nor a pain; the
   format asks, in one line, whom it serves and which of their pains it relieves. Draft, the three
-  sentences kept beneath it as they are:
+  sentences kept beneath it as they are; redrawn 2026-12-16, the first draft having left out what
+  the person missed in the page's opening, *seriously, is that all it is about?* (q-osjub2), the
+  method developed beside the work:
 
-  > **What it does, in one line.** For a person steering agents on one project, it makes the
-  > agent's work effective and cheap in steps, keeps the person where their decisions are needed,
-  > and lets them tell what works.
+  > **What it does, in one line.** For a person steering agents on one project, it develops both the
+  > work and the method the work is done by, so that the agent reaches what was meant at less cost,
+  > the person stands where they are needed or choose to be, and what works can be told from what
+  > only seems to.
 
 - The trouble set apart is still called a pain, where the format says a trouble of the project
   itself is no root pain. Draft: the heading «A pain of the harness itself» reads «A trouble of the

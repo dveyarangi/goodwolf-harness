@@ -85,7 +85,8 @@ Asks the person, two decisions, each answerable alone:
    not carried. Options: (a) the page offers only *beside* until the migration is carried — true
    today, lists no hole; (b) the migration step is built first, the page unchanged meanwhile — the
    page claims more than the tree does until it lands. Recommended: (a), the page following the
-   tree, and *in its place* returning with the step.
+   tree, and *in its place* returning with the step. The page also disagrees with itself here: the
+   same section opens by saying the harness «replaces none of it».
 2. **The person's places the page leaves out.** The product document's *Where the person stands*
    names where models are weak, where the person wants to learn, where the agent persuades, where
    its picture breaks, and the seams; the page names the decisions that reach far or cannot be
