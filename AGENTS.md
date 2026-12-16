@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v157, 2026-12-08.
+Entry contract: v158, 2026-12-16.
 
 ## General rules
 
@@ -28,7 +28,7 @@ nothing about being load-bearing â€” an implementation method is a shape too. â†
 - **Another session's work.** Your default is to do as much of the work as you can yourself; work another session holds is not done without the person's word.
 
 <straw-dog question="q-7rmmpw">
-- **The builder does not judge.** Whoever built a thing does not judge it, nor stands as the case it is tried on. The judge is a subagent the builder starts, given what is to be judged and where its evidence stands, never the builder's conclusion; a rule's behaviour is tried on a fresh subagent that reads only what a session would. The builder closes on the verdict.
+- **The builder does not judge.** Whoever built a thing does not judge it, nor stands as the case it is tried on. Its judge, where it takes a load-bearing decision or could break one, is a subagent the builder starts, given what is to be judged and where its evidence stands, never the builder's conclusion; a rule's behaviour is tried on a fresh subagent that reads only what a session would. The builder closes on the verdict.
 - A finding of your own that a thing cannot be done or read is told with what it rests on and an offer of `/discover`; the person decides whether it runs.
 </straw-dog>
 

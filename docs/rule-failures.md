@@ -61,7 +61,15 @@ decisions landed on an RFC's questions after its authored date, and an RFC plann
 checked against it before it is built. `/plan` and `/implement` are the practice's; sent to its
 session 2026-12-12.
 
-**Disposition:** open.
+**Disposition:** open. Since 26b6ca4f, 2026-12-16, `passes.py <rfc> --build` refuses a plan where a
+question its ticket answers, or one under it, was decided since its clear pass. Tried against this
+case by the keeper, it would have let the plan through: the ticket answers fimonitor's q-g35lps
+how-is-each-movement-of-the-mouse-derived, and the decision was made at its q-wxrg3l
+where-is-each-kind-of-the-persons-input-shown, on another branch. The ticket did link q-acnph6, the
+parent of that one. Every question the plan and its ticket linked when built, with those under them, is
+seventeen by fimonitor's store of 2026-12-16; two of them were decided in the days between, this one
+among them. Proposed to the practice session 2026-12-16: the check reads every question the two link,
+not the answered one alone.
 
 ## An instruction named an open question outside a straw dog — 2026-12-08
 
@@ -273,7 +281,11 @@ person at its rung before any further pass; and `/plan`'s *amend it in place* fi
 earlier finding a fix is kin to and fixes where the two meet. Sent to the practice session
 2026-12-08.
 
-**Disposition:** open.
+**Disposition:** closed 2026-12-16, the amendment landed in `/plan` and `passes.py` at 26b6ca4f: the
+judge is briefed with the earlier passes, a blocking finding names the pass it is kin to, and one kin to
+an earlier, or the third blocking pass, stops the passes until the person decides. Not landed: that
+*amend it in place* first names the finding a fix is kin to, the stop coming at the second of a family
+without it.
 
 ## An RFC amended to a judge's findings was shown as ready without another pass — 2026-12-08
 
@@ -296,7 +308,9 @@ RFC with its date, *nothing blocking* or what blocks; a check refuses an RFC as 
 `/implement` runs the check before it starts. The plan and implement skills are the practice
 session's; sent to it 2026-12-08.
 
-**Disposition:** open.
+**Disposition:** closed 2026-12-16, the amendment landed as `passes.py` at 26b6ca4f: each pass is
+written into the RFC with its date, and `/implement` builds no plan a judge read whose last pass is not
+clear or whose text changed after it, any edit counting.
 
 ## A list of names was proposed before its consumers were known — 2026-12-06
 

@@ -15,6 +15,16 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v158 — 2026-12-16
+
+**A judge reads only load-bearing work** — *The builder does not judge* asks for a judge where the
+work takes a load-bearing decision or could break one, ten words more; a rule's behaviour is still
+tried on a fresh subagent. The line asked for a judge with no exception, and would have contradicted
+the trigger `/plan` and `/verify` took the same day (26b6ca4f). Tried on four fresh readers,
+[q-7rmmpw's evidence](../questions/evidence/q-7rmmpw.md), *The builder does not judge narrowed*;
+q-7rmmpw how-is-produced-work-gone-over-again decision 2, the person, 2026-12-15, to the Практика
+session: «agreed».
+
 ## v157 — 2026-12-08
 
 **The shape's context asks who consumes a shape** — *The shape's context* asks who consumes it and

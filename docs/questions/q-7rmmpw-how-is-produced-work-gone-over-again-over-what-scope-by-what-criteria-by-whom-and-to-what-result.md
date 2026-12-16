@@ -9,7 +9,7 @@
 - **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1, no mechanism yet makes a judge happen
 - **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
-- **struck** 5, last 2026-12-15T14:45Z
+- **struck** 6, last 2026-12-16T16:01Z
 
 ## Where it stands
 
@@ -21,18 +21,17 @@ given what is to be judged and where its evidence stands, never the builder's co
 builder closes on its verdict *(the user, 2026-10-25, decision 1)*, standing as a straw dog in the
 entry file's general rules.
 
-Not built: nothing landed makes a judge happen or says when one must; when, decision 2 says, below.
-An inventory of 2026-11-21 found thirty-nine
+A judge is asked for only where the work takes a load-bearing decision or could break one *(decision
+2)*: in the entry file's line since v158, and in `/plan` and `/verify` since 26b6ca4f, where
+`passes.py` keeps the passes, stops them at the breaker, and lets `/implement` build no plan edited
+since its judge cleared it.
+
+Not built: nothing sees a judge that was due and never started, and outside `/plan` and `/verify` no
+skill asks for one. An inventory of 2026-11-21 found thirty-nine
 places where the instructions have a thing read, tried or judged, ten kinds of reader, the step
 that closes work run by its producer, and the builder not judging written in three homes in
 different words (evidence: *The person, 2026-11-21: a judging mechanism, with its kinds of
 judges*).
-
-Agreed, not landed yet: the principle asks for a judge only *where it takes a load-bearing decision or
-could break one*, ten words in the entry file's line, landing right after the judge's trigger and
-limit *(decision 2)* of
-[q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)
-(evidence: *The builder does not judge narrowed to load-bearing work, drafted and tried — 2026-12-15*).
 
 Proposed, for an opinion and not decided: a judging mechanism with kinds of judges, owning the
 principle, how a judge is made to happen, and settings such as the check before a finding that a
@@ -67,8 +66,8 @@ decisions wait on the person.
 
 2. A judge is asked for only where the work takes a load-bearing decision or could break one; the rest
    of the principle stands, a rule's behaviour tried on a fresh subagent among it *(the user, 2026-12-15:
-   «agreed», to the whole change shown by Практика, this line in it)*. Lands in the entry file's line
-   after q-kjd6ej what-runs-the-ring's text is in `/plan` and `/verify`.
+   «agreed», to the whole change shown by Практика, this line in it)*. → the entry file's
+   [general rules](../../AGENTS.md#general-rules), v158, 2026-12-16, beside `/plan` and `/verify` at 26b6ca4f.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its
