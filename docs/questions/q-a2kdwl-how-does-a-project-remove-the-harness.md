@@ -38,7 +38,10 @@ Planned, 2026-12-09, by the Голос session on work the Хранитель se
 (evidence: *The plan and its judges*) and again from 2026-12-16, each pass since a line of the RFC's
 *Judge's passes*. The first of those found that a check, an update and so the removal read the
 announce line as an edit once the installed commit is tagged or another machine shortens hashes
-otherwise, against the mechanism's doc; the plan mends it in the one reading all three share. The command
+otherwise, against the mechanism's doc; the plan mends it in the one reading all three share. The
+second found that a link the project had at a loader link's place before the install was taken for
+core's; one Git tracks is now left, or put back where the install repointed it, and one committed
+repointed is left leading nowhere, the report saying so. The third found nothing blocking. The command
 is `harness.py <target> --uninstall [--from REPOSITORY]`; it reads the announced ref as an update
 does, refuses before any write, removes the entry file last so a stopped run is finished by running
 again, and takes Python's caches beside core's scripts with it. Nothing is built: the plan waits on
