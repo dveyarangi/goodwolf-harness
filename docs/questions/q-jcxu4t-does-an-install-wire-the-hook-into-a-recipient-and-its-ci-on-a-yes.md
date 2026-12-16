@@ -29,7 +29,7 @@ Built: the hook and its launcher,
 [01-0010.0240.0010 a-push-with-a-broken-record-stops](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md),
 done 2026-10-29; `harness.py --links` writes it. Not built: the install's sentence, the fourth ask,
 and the workflow file — this tree's own comes first,
-[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready.
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready.
 
 Open, for the ticket's plan: whether a recipient's verification set names the launcher in place of
 its own list of checks; the lowest Python core states.

@@ -31,3 +31,28 @@ under `bash -e` and Python 3.12 (3.13 is not on this machine offline; the hosted
 Two clones of depth one the same night each met a finding on main within minutes of its commit —
 `mechanisms.py` at 037901f9, `tickets.py` on a ticket's plan bullet — both mended by their
 sessions.
+
+## A pull request seen red — 2026-12-16
+
+On the person's word the same day — «хорошо, если считаешь нужным», to a throwaway branch pushed
+once with the hook skipped. One question's parent was changed to `q-zzzzzz` on a branch of its own,
+in a worktree outside the shared checkout. A plain push was refused by the pre-push hook, naming the
+record; the push with `--no-verify` went, and
+[pull request 11](https://github.com/dveyarangi/goodwolf-harness/pull/11) was opened from it,
+closed unmerged and its branch deleted within minutes.
+
+A fresh subagent that built none of it was given the criterion and the pull request's number. What
+it saw:
+
+- **Met.** The run of event `pull_request`, 49787086248, failed at the step *every check*; its log
+  names the record, line 4, "part of is `q-zzzzzz`, not one id", and ends `failed: questions`. It
+  checked out the merge of the branch into main, not the branch head.
+- The seven checks after the failing one ran and printed their output; the workflow file was the
+  same on main, the branch and the merge. Main's run at the same base, 49779038202, was green on the
+  same eight.
+- What weakens it, in its account: the parent was malformed and not a well-formed id that no entry
+  holds, so that check was not the one seen to fire — the pull request's text had said otherwise and
+  was corrected; the finding stands only inside the check's group in the log, the run's annotation
+  naming the failed check alone; one kind of break in one of eight checks was tried on GitHub, the
+  others in the local proof above; main has no branch protection, so a red run blocks no merge,
+  which the ticket leaves to the project's own setting.

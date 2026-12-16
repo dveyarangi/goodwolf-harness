@@ -54,7 +54,7 @@ q-7slcca.
   of 01-0010.0250 and the RFC of 01-0010.0250.0030 and in the RFC of 01-0010.0250.0090; M5 at the
   refusals of the ticket and RFC of 01-0010.0250.0030; M6 in the RFC of 01-0010.0250.0090; M4 and M7
   in q-7slcca's own table. The workflow of
-  [01-0010.0240.0020 this-trees-ci-runs-every-check](../../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md)
+  [01-0010.0240.0020 this-trees-ci-runs-every-check](../../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md)
   waits on q-khalk7, and q-c2qp5n stands changed and uncommitted in
   the working tree.
 

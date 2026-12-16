@@ -1,11 +1,11 @@
 # q-mpk3bc Does this tree's CI run every check on each push and pull request?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-c2qp5n
-- **state** open
-- **owner** [01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md)
+- **state** closed:decided
+- **owner** [01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md)
+- **answer** [01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md) — the user, 2026-10-26; built, seen red 2026-12-16
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-09
 - **opened** 2026-10-29T18:04:49Z
 - **struck** 2, last 2026-12-09T01:18Z
 
@@ -23,7 +23,7 @@ by the person, 2026-11-22)*: once
 lands, CI reads the questions from the fetched store branch.
 
 Built 2026-12-09 by
-[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md),
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md),
 its plan judged by a fresh subagent: the file's source is core's, under the harness skill's shelf,
 and this tree's copy is checked byte for byte against it; Python 3.13; the eight read from the list
 the pre-push hook runs, each run, every finding named (evidence: *Impact and local proof of the
@@ -32,14 +32,10 @@ reader who wrote none of it as claiming more than the run does, say since 657521
 the push's checks without the reading of what is the person's own, and the copy held to its source;
 the sessions keeping the other mechanisms' docs were sent the same reader line.
 
-Asks the person: the ticket's second criterion, a pull request carrying a broken record seen red.
-The pre-push hook refuses such a branch before it reaches the remote, so seeing it takes either
-(a) a throwaway branch pushed once with the hook skipped, `--no-verify`, and a pull request opened
-from it, closed and the branch deleted after; or (b) a fork with no hook, under another GitHub account, whose first run waits for
-the maintainer's approval. Either way the closed pull request stays in the public repository's
-list. Recommended: (a), the branch named for the test and removed within the
-hour; skipping a hook is the person's to allow.
-
-Next: the person's word on the red run; then the judge's observation and `/verify`.
+Seen red 2026-12-16, on the person's word to skip the pre-push hook once: a pull request with one
+broken record failed the run, the record and its line named in the log, the seven checks after the
+failing one run all the same — observed by a fresh subagent (evidence: *A pull request seen red —
+2026-12-16*). A red run blocks no merge here, main having no branch protection; making the check
+required is the project's own setting, outside the ticket.
 
 Evidence: [q-mpk3bc](evidence/q-mpk3bc.md)

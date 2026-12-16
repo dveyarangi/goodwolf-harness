@@ -57,7 +57,7 @@ the hook and the workflow file in the report made before anything is written,
 work.
 
 **Next:** this tree's CI,
-[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready, then the
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready, then the
 install's wiring, [01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md),
 Planned and HITL; nothing waits on the person now.
 
