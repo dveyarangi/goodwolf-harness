@@ -61,15 +61,13 @@ decisions landed on an RFC's questions after its authored date, and an RFC plann
 checked against it before it is built. `/plan` and `/implement` are the practice's; sent to its
 session 2026-12-12.
 
-**Disposition:** open. Since 26b6ca4f, 2026-12-16, `passes.py <rfc> --build` refuses a plan where a
-question its ticket answers, or one under it, was decided since its clear pass. Tried against this
-case by the keeper, it would have let the plan through: the ticket answers fimonitor's q-g35lps
-how-is-each-movement-of-the-mouse-derived, and the decision was made at its q-wxrg3l
-where-is-each-kind-of-the-persons-input-shown, on another branch. The ticket did link q-acnph6, the
-parent of that one. Every question the plan and its ticket linked when built, with those under them, is
-seventeen by fimonitor's store of 2026-12-16; two of them were decided in the days between, this one
-among them. Proposed to the practice session 2026-12-16: the check reads every question the two link,
-not the answered one alone.
+**Disposition:** closed 2026-12-16, the amendment landed as `passes.py <rfc> --build`, which `/implement`
+runs. At 26b6ca4f it refused a plan judged before a decision under the question its ticket answers; that
+would have missed this case, the decision standing under a question the ticket linked and did not answer.
+At 63aa65a8 it also names, refusing nothing, every question decided since under any the plan or its
+ticket links. Run by the keeper on fimonitor's tree at 8fe4f78, the morning of 2026-12-12, it names the
+decision missed, q-wxrg3l where-is-each-kind-of-the-persons-input-shown, and no other. Left to the
+builder: reading what is named; a decision under a question neither links stays unseen.
 
 ## An instruction named an open question outside a straw dog — 2026-12-08
 
