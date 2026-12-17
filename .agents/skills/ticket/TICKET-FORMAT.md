@@ -185,8 +185,6 @@ sit in the same folder state. Pairing reads names alone.
 
 ### Conventions
 
-- Cite by slug through a relative link; add the `done/` segment when the
-  target completes.
 - Reference the architecture, ADRs, glossary, open questions and edge records;
   never restate them.
 - Date a criterion checked early and a status flip; beside the judge's passes, nothing else accretes.

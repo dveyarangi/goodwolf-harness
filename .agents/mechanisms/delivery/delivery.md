@@ -76,7 +76,7 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|---|
 | planning a unit of work against its governing decisions | `.agents/skills/plan/SKILL.md` | |
 | validating a plan again before it is built | `.agents/skills/plan/SKILL.md` | |
-| starting a judge, recording its pass, or taking a tripped breaker to the person | `.agents/skills/plan/SKILL.md` | |
+| starting a judge, recording its pass, or taking a tripped breaker to the person | `.agents/skills/plan/SKILL.md`, `.agents/skills/verify/SKILL.md` | |
 | asking whether a plan may be built as it stands | `.agents/skills/implement/SKILL.md` | |
 | doing the agreed work | `.agents/skills/implement/SKILL.md` | |
 | verifying landed work against its criteria, its plan and the checks | `.agents/skills/verify/SKILL.md` | |
@@ -106,6 +106,7 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 | the unit's record | `.agents/skills/ticket/TICKET-FORMAT.md` | `ticket` |
 | the check that reads the judge's passes with the tickets | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the questions decided since a plan was judged | `.agents/scripts/gw/questions.py` | `questions` |
+| citation reader | `.agents/scripts/gw/docs_corpus.py` | `mechanism-shape`, the one that cannot leave |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the project's checks, in its local block | `local.rules.md` | the project |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |

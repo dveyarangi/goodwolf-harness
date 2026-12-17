@@ -40,10 +40,9 @@ Agreed so far:
 Open: what makes the choice at a step's end, and who sees it; whether a mechanism drives the ring or
 each step's skill says its own end.
 
-Two live plans were judged before the script and carry no line of it, so `--build` takes them for read
-by no judge: [01-0010.0200 a-project-can-remove-the-harness](../tickets/01-0010.0200-a-project-can-remove-the-harness.md)'s and
-[01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)'s.
-Load-bearing, each is judged once more before it is built.
+One live plan was judged before the script and carries no line of it, so `--build` takes it for read by
+no judge: [01-0010.0250.0110 the-questions-live-on-a-branch-of-their-own](../tickets/01-0010.0250.0110-the-questions-live-on-a-branch-of-their-own.md)'s.
+Load-bearing, it is judged once more before it is built.
 
 Next: no ticket carries what is open; its rung is the method, so its shape waits on an align.
 
