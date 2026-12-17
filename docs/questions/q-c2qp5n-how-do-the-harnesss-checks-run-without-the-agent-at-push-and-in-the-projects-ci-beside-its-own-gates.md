@@ -47,7 +47,9 @@ gates and never in their place, over the method's records and never the project'
 
 **Built.** The hook and its launcher,
 [01-0010.0240.0010 a-push-with-a-broken-record-stops](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md); this
-clone pushes through it. Beside it, apart from this question's checks, a `pre-commit` on trial in
+clone pushes through it. This tree's CI,
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md),
+done 2026-12-16. Beside the hook, apart from this question's checks, a `pre-commit` on trial in
 this clone alone stops an agent's commit that names no paths (the person, 2026-11-24, noted under 7).
 
 **Open, left to the build:** whether a recipient's verification set names the launcher in place of
@@ -56,10 +58,8 @@ the hook and the workflow file in the report made before anything is written,
 [q-d73veg](q-d73veg-how-does-the-install-read-a-tree-with-a-method-and-report-what-goodwolf-would-change-there-before.md)'s
 work.
 
-**Next:** this tree's CI,
-[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready, then the
-install's wiring, [01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md),
-Planned and HITL; nothing waits on the person now.
+**Next:** the install's wiring, [01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md),
+Ready and HITL; nothing waits on the person now.
 
 ## Decisions
 

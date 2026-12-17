@@ -12,7 +12,7 @@
 
 The harness's checks of the method's records are to run with no agent, at push and in the
 project's CI. This question is the recipient's side: what an install wires into the tree it lands
-in ([01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md), Planned,
+in ([01-0010.0240.0030 an-install-wires-the-checks](../tickets/01-0010.0240.0030-an-install-wires-the-checks.md), Ready,
 HITL).
 
 Agreed
@@ -27,12 +27,13 @@ that answer; a CI not GitHub's gets the step as a line in the report.
 
 Built: the hook and its launcher,
 [01-0010.0240.0010 a-push-with-a-broken-record-stops](../tickets/done/01-0010.0240.0010-a-push-with-a-broken-record-stops.md),
-done 2026-10-29; `harness.py --links` writes it. Not built: the install's sentence, the fourth ask,
-and the workflow file — this tree's own comes first,
-[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md), Ready.
+done 2026-10-29; `harness.py --links` writes it. Core's workflow file runs in this tree,
+[01-0010.0240.0020 this-trees-ci-runs-every-check](../tickets/done/01-0010.0240.0020-this-trees-ci-runs-every-check.md),
+done 2026-12-16. Not built: the install's sentence, the fourth ask, and the install's writing of
+the workflow file.
 
 Open, for the ticket's plan: whether a recipient's verification set names the launcher in place of
 its own list of checks; the lowest Python core states.
 
-Next: 01-0010.0240.0020, then this ticket's `/plan` and build; nothing waits on the person before
+Next: the `/plan` and build of 01-0010.0240.0030 an-install-wires-the-checks; nothing waits on the person before
 its live check, observed by someone who did not build it.
