@@ -6,7 +6,7 @@
 - **owner** [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md)
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1, no mechanism yet makes a judge happen
+- **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does
 - **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 6, last 2026-12-16T16:01Z
