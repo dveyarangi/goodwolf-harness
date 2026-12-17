@@ -37,7 +37,11 @@ Decided *(the user, 2026-12-14)*, tried on fresh agents each time against the te
   finding put to the person with it, U1 → [product.rules.md](../../.agents/mechanisms/product/product.rules.md).
   Eight maintenance commits had changed the document's content on their own. With the rules as
   they stood a reader fixed a duplicate id and a renamed script in passing; with U4, it put both
-  to the person.
+  to the person. *Narrowed 2026-12-16 by
+  [q-kka2df which-writes-to-the-product-document-does-the-rule-reach](q-kka2df-which-writes-to-the-product-document-does-the-rule-that-a-change-to-it-is-put-to-the-person-reach-the.md):
+  a change, the maintainer's repair included, takes the rung of what it decides; only a change
+  of meaning the person has not decided is put to them as a draft, the rest is written and
+  reported.*
 
 Left: where a case of a pain is kept, which both readers asked —
 [q-syk7f7](q-syk7f7-where-is-a-case-of-a-pain-kept-one-users-situation-a-product-documents-pain-was-drawn-from.md).

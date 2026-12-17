@@ -62,6 +62,8 @@ check fails.
 | the install writes the empty document where none is, and leaves and names one in another form, which the check fails | the user, 2026-10-14 |
 | U4 — a change to the product document, by any step, takes the rung of what it decides: a change of meaning the person has not decided is put to them as a draft, the rest is written and reported | the user, 2026-12-14 and 2026-12-16 |
 | the format says what each part is — the opening, a pain at the outcome those served feel, a reason a cause, one user's situation a case, a trouble of the project itself no root pain — so that a project's own document is written as core's was found | the user, 2026-12-14 |
+| the check fails a document that departs from the format's form: how a pain, a goal and a cause open, what heads a pain or goal column, a cell in every row for every column | the user, 2026-12-16 |
+| the format gives the document's tier and what removes it, and a pain with no column gets one, as a goal does | the user, 2026-12-16 |
 
 ## Moments
 

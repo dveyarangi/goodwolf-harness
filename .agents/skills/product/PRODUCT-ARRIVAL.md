@@ -3,6 +3,7 @@
 Machine input for `product.py`'s seed, read by nobody at session time: the document an install or
 an update writes where no file is at `docs/product.md`, and nowhere else.
 
+<straw-dog question="q-5t7pca">
 ```product-document
 # What this project is for
 
@@ -26,3 +27,4 @@ their pains it relieves — not yet said.
 | answer | causes | waits on |
 |---|---|---|
 ```
+</straw-dog>

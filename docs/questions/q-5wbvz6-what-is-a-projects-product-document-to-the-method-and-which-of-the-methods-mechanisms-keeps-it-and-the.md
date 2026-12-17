@@ -31,7 +31,9 @@ ships in core, and, installed, creates the document.
 **Built**: the trace link and coverage, drift found, allocation, a document for a project that has
 none, this tree's account on the mechanism and the queue's rendering —
 [01-0040.0010 an-answers-coverage-is-read-from-the-questions-that-realize-it](../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md)
-to [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md).
+to [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md);
+the check of the document's form,
+[01-0040.0080 the-check-holds-the-form-the-format-states](../tickets/done/01-0040.0080-the-check-holds-the-form-the-format-states.md).
 
 **Open.** Roots seeded from their mechanisms,
 [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), Ready, on
@@ -44,10 +46,14 @@ underway; an existing account brought into the format,
 waiting on [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md); how a
 pain is measured, [q-ac5jru](q-ac5jru-how-is-a-pain-in-a-projects-product-document-measured-what-is-counted-from-which-record-and-who-takes.md),
 parked by the user on 2026-10-13; the mechanism taken apart from core,
-[q-o3ps2o](q-o3ps2o-how-does-a-project-take-one-of-the-methods-mechanisms-or-go-without-it-instead-of-taking-core-whole.md).
+[q-o3ps2o](q-o3ps2o-how-does-a-project-take-one-of-the-methods-mechanisms-or-go-without-it-instead-of-taking-core-whole.md);
+what the document an install writes says,
+[q-5t7pca what-does-the-product-document-an-install-writes-say](q-5t7pca-what-does-the-product-document-an-install-writes-say-before-the-project-has-said-anything-and-what.md).
 
-Next: build 01-0040.0060; nothing waits on the person in this question itself — the README's
-align is q-kkw47n's.
+Next: build 01-0040.0060 seeded-roots-come-from-their-mechanisms, once the person answers q-52itgx
+how-does-a-store-seed-the-roots-its-installed-mechanisms-declare, asked since 2026-12-09; q-5t7pca
+what-does-the-product-document-an-install-writes-say asks the person too. Nothing waits on the
+person in this question itself — the README's align is q-kkw47n's.
 
 ## Decisions
 

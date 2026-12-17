@@ -94,8 +94,9 @@ session, 2026-12-15: «usage data should go to a separate doc». The text loses 
 the project stands, and its investigations ask only of a loss; where a reason to use a solution is
 investigated is then unsettled (evidence, 2026-12-16).
 
-Here it waits on what the person chooses from the list and on the pass that carries it out; nothing
-waits on the person.
+Here it waits on what the person chooses, in DriftSense's Product session, from that project's list
+of investigations, and on the pass that carries it out; nothing is asked of the person in this
+repository.
 
 Two seams for when the method lands, named by the maintenance pass of 2026-12-15 in its
 [sweep](../mechanisms/sweep-2026-12-15-147b66b39f.md): the product format puts a pain at the
