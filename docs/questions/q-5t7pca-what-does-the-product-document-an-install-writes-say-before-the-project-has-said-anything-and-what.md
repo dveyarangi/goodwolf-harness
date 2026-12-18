@@ -31,6 +31,12 @@ written:
 > *Not yet said: what the project is for and, in one line, whom it serves and which of their pains
 > it relieves.*
 
+The maintenance pass of 2026-12-18, in its
+[sweep](../mechanisms/sweep-2026-12-18-6fe627d7cd.md), had the product skills read by one who wrote
+none of them, and came to the same apart: the sentence on how an answer lands is told where an
+answer lands, the account of what the document holds is the format's, and what is left is *not yet
+said*.
+
 Two ways were weighed beside it. No line at all is one part fewer, and takes back the place
 accepted for the opening. A report by the check on a line left in a filled document, which
 DriftSense's session proposed, is one part more, and the four documents show that words grown false

@@ -1,7 +1,6 @@
 # What the product document says before anything is decided
 
-Machine input for `product.py`'s seed, read by nobody at session time: the document an install or
-an update writes where no file is at `docs/product.md`, and nowhere else.
+Machine input for `product.py`'s seed, read by nobody at session time.
 
 <straw-dog question="q-5t7pca">
 ```product-document
