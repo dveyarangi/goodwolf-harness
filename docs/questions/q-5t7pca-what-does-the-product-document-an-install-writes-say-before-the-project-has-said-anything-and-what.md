@@ -37,11 +37,25 @@ none of them, and came to the same apart: the sentence on how an answer lands is
 answer lands, the account of what the document holds is the format's, and what is left is *not yet
 said*.
 
+The pass of 2026-12-19, in its [sweep](../mechanisms/sweep-2026-12-19-ec5d7725fe.md), read the
+seeded document's line `- **record of** what must always hold` as a mechanism doc's field strayed
+into it. Read against the glossary's *Kind of record*, the line is the mark every record an agent
+edits carries on itself, the product mechanism's doc gives the product document that kind, and the
+seed has written it since 2026-10-14. What disagrees stands around it. The product format, the
+home where a format declares the kind of its records, is silent on it. Core's own product document,
+written before the mark had its form, carries the kind as `**Kind:** what must always hold`,
+followed by an account of what the document holds and of how coverage is read: the same telling of
+how the document is kept that the person asked about. Proposed with the line above, as one
+decision: the seeded document keeps the mark and says nothing else of how it is kept; the format
+says the document carries the mark under its title; core's document takes the mark in the store's
+form and loses the account after it.
+
 Two ways were weighed beside it. No line at all is one part fewer, and takes back the place
 accepted for the opening. A report by the check on a line left in a filled document, which
 DriftSense's session proposed, is one part more, and the four documents show that words grown false
 are cut without it.
 
-Once accepted: the shelf is changed and tried on a fresh agent that fills the document. Documents
+Once accepted: the shelf and the format are changed and tried on a fresh agent that fills the
+document, and core's document is brought to the mark. Documents
 already seeded are their projects' own and no update changes them; their keepers are told through
 the session that keeps core's boundary with the other trees.

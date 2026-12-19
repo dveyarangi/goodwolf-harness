@@ -25,8 +25,8 @@ what the answer is:
 ```
 | answer | causes | 1 | 2 | G1 | waits on |
 |---|---|---|---|---|---|
-| **The shared exploration space** | | | | | |
-| **A1 The question store** — open questions as a tree, each with its lean | C3, C4 | ● | ● | | |
+| **<words>** | | | | | |
+| **A1 <name>** — <what the answer is> | C3, C4 | ● | ● | | |
 ```
 
 - **The id** is `A` and a number, never renumbered and never given twice. Nothing removes an

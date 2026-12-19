@@ -9,12 +9,9 @@ The document is `docs/product.md`, in the product format, `.agents/skills/produc
 an answer is a row of its answers table whose first cell opens with its bold lead,
 `**A<n> <name>**`, and whose last cell, *waits on*, is empty once it is decided and holds a straw
 dog bound to a purpose question while it is not. `--check` reports every way the document departs
-from its format, and every way it and the store disagree: what is broken — a listed pain, goal
-or cause that does not open in its form, a column headed by no pain or goal the document holds, a
-malformed row or one whose cells are not the header's, a link naming no answer or a name its
-answer no longer has, a row bound where it may not be — fails it; what is missing — an orphan, an
-unrealized answer, a purpose question no row names — is reported and never fails it (the user,
-2026-10-13).
+from its format, and every way it and the store disagree: what is broken fails it; what is missing
+is reported and never fails it (the user, 2026-10-13). Which is which, the mechanism's doc lists:
+`.agents/mechanisms/product/product.md`.
 `--coverage` renders, for a person, each answer's coverage — absent, in progress, present — read
 from the questions whose trace links name it, and never written. `--tickets` renders what each
 live ticket realizes and the answers no ticket builds, never written either. A tree with no
