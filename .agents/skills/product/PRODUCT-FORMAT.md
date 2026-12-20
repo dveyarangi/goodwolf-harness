@@ -1,6 +1,6 @@
 # Product document format
 
-One document per project, at `docs/product.md`, read by `product.py`. Tier 2: read when the
+One document per project, at `docs/product.md`. Tier 2: read when the
 project is told from it or an answer lands. Kept by design; its history is git's.
 
 Above its sections it says what the project is for, and in one line what it does: whom it serves
@@ -36,7 +36,8 @@ what the answer is:
 - **A group heading** is a row whose first cell alone is filled; it is no answer.
 - **The pain and goal columns**, each headed by a pain's number or a goal's `G<n>`, mark with `●`
   what the answer serves; a pain or a goal an answer serves that has no column yet gets one,
-  before *waits on*, with a cell in every row. **Causes** names the causes it acts on.
+  before *waits on*, with a cell in every row. **Causes**, the second column, names the causes it
+  acts on.
 - **Waits on**, the last column, is empty once the answer is decided; until then it holds a straw
   dog bound to the purpose question it waits on.
 
