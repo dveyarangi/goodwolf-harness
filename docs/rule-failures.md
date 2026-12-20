@@ -19,6 +19,32 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A document's reader was told as a fact, read off the rules that point agents to it — 2026-12-20
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-20T12:21Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is the report's, the nearest the keeper has; registered in DriftSense's own register the same day.
+
+**Rules in play:** the entry file's *A paragraph shows what it stands on* — every classification
+applied by judgement is named at its authored home.
+
+**What happened.** Asked who reads a process document, a session answered as a fact that agents
+do. No rule names the document's reader: the session read it off the rules that point agents there.
+
+**Why it did not fire.** The rule asks that a classification made by judgement be named at its
+authored home, and says nothing of one that has none; a reading with no home went out as a fact.
+Kin to *A plan said nothing outside the repositories called what it removed, from a search of the
+repositories — 2026-12-20* and *An agent's proposal, agreed to, was recorded as the person's words,
+and a decision was asked on it — 2026-11-24*: in each the agent's own reading passed for more — a
+sourced fact, the person's decision. This is the keeper's reading.
+
+**Proposed amendment**, DriftSense's, a rewording of the rule: "One that has no authored home is
+told as the reply's own reading, with what it rests on, never as a fact." The rule is the voice's;
+sent to the voice's session 2026-12-20, with DriftSense's wider form for the three kin: what is the
+agent's reading is said to be its reading.
+
+**Disposition:** open.
+
 ## A plan said nothing outside the repositories called what it removed, from a search of the repositories — 2026-12-20
 
 **Source, no case yet:**
@@ -878,8 +904,7 @@ first: what follows it reads as that author's.
 **Proposed amendment**, a rewording, where a lean is written: a lean names the person for their
 quoted words alone; what they agreed to is named as the agent's, agreed.
 
-**Disposition:** open — the lean is the store's, whose session drafts it; told with this session's
-next message to it.
+**Disposition:** open; its four occurrences wait on the person in q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide.
 
 **Struck 2026-12-09 — twice, in a recipient.** fimonitor's own register holds both, as *A yes to a
 reply was read as consent to the agent's own recommendation in it — 2026-12-06*, struck 2026-12-08;
@@ -916,6 +941,19 @@ stood forbidden. The shape repeats: the agent's own addition landed on a yes to 
 **Proposed amendment**, fimonitor's, mechanical: `questions.py ask` takes what a yes would stop or
 put off and until when, or that it stops nothing, refuses without it, and the window shows it
 beside the wait. Sent to the store's session 2026-12-11.
+
+**Struck 2026-12-20, in a recipient.** DriftSense's own register holds it. Offered seven kinds of
+notification, a daily summary among them, the person answered "no." and listed three; the agent
+recorded "nothing more, no summary" as the person's decision, and later told them "we decided".
+The shape again, from the other side: a no recorded wider than what it refused.
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-20T12:21Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is the report's, the nearest the keeper has.
+
+**Proposed amendment**, DriftSense's, a rewording of Q6: "A decision landed as the person's quotes
+the words that took it; what those words do not say stays open." Folded into the draft that waits
+in q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide.
 
 ## A shared checkout was stashed whole to push one commit — 2026-11-24
 
