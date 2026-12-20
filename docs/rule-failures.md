@@ -19,6 +19,34 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A plan said nothing outside the repositories called what it removed, from a search of the repositories — 2026-12-20
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-5 · 2026-12-20T12:48Z — a DriftSense deploy to its test server, as DriftSense's Harness session reported it; registered in DriftSense's own register as *A plan said nothing outside the engine used what it removed, without reading the servers' deploy scripts — 2026-12-20*.
+
+**Rules in play:** `/plan`'s adversarial pass — separate sourced facts and existing invariants from
+assumptions; verify facts in code or authoritative sources and surface load-bearing assumptions.
+
+**What happened.** A plan removed an endpoint of a service and said no caller outside the service
+used it, from a search of the repositories. A deploy script kept on the server, in no repository,
+waited on that endpoint: the next deploy hung for its full timeout and the checks after it were
+skipped. The claim stood from 2026-11-27 and passed two plan reviews and a trial.
+
+**Why it did not fire.** A search of every repository reads as a sourced fact, though the claim
+reached past what was searched. Kin to *An RFC cited a record's section for a claim the section
+contradicts, and four judge passes let it through — 2026-12-08*: in both a claim passed as verified
+whose source did not bear it out. This is the keeper's reading.
+
+**Proposed amendment**, DriftSense's, a rewording, no check being able to read what a plan did not
+look at: a plan that removes or changes what a deploy, a server or a job outside the repositories can
+call names, for each such caller, whether it was read or is assumed; an assumed one becomes a step
+before the deploy. The plan skill is the practice session's; sent to it 2026-12-20, with a wider
+form for it to weigh: a fact names where it was read, and a claim reaching past that is an
+assumption.
+
+**Disposition:** open.
+
 ## A skill written for agents outside the harness left out the rules the harness holds for it — 2026-12-14
 
 **Source, no case yet:**
