@@ -72,6 +72,10 @@ is not said of a document; *who reads it* is declared per mechanism and names no
 - A check. The mechanism format's *Records* asks three fields of every record and its two
   diagnostics are not emitted; a search for its phrase finds one format, the ticket's, declaring
   them.
+- The kind mark where *Kind of record* asks it. Core's own register, both glossaries, its
+  architecture and the entry contract's findings carry none, by a search for the mark's forms,
+  2026-12-20; DriftSense found the same of six of its records the same day. Where the mark
+  stands it names neither the footing nor who rewrites by hand.
 
 **Where the person's cut and core's part.** The person sorts documents; in core one file holds
 things of different footing — the entry file is its own sections, the installed blocks and the
@@ -95,3 +99,5 @@ To decide, in this order:
    *Records* fields. (c) Nothing until 2 is planned whole.
 
 Next: the person's answer on 1; then `/impact` on 2.
+
+Evidence: [q-qdydm2](evidence/q-qdydm2.md)
