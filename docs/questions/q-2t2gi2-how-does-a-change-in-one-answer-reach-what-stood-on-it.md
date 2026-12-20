@@ -6,7 +6,7 @@
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** no answer: unfolded into six parts after four drafts were reshaped by the user; the roots no longer wait on it, since only the roots are seeded
 - **opened** 2026-10-13T14:38:27Z
-- **struck** 0, last 2026-10-08T22:15Z
+- **struck** 1, last 2026-12-10T17:00Z
 
 ## Where it stands
 
@@ -35,6 +35,12 @@ what besides a changed answer can unseat it
 ([q-rapq5n](q-rapq5n-what-besides-a-changed-answer-can-unseat-what-stood-on-it.md)), and whether
 the change goes out or is checked on use
 ([q-yola73](q-yola73-does-a-change-go-out-to-what-stood-on-it-or-is-what-stood-on-it-checked-when-next-used.md)).
+
+A neighbour since 2026-12-20:
+[q-qdydm2](q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md)
+proposes that a derived record name its footing and be rewritten when the footing is, down every
+chain, and leaves to this question how a change travels past one link. If its form is decided,
+whether its footing and the proposed *assumes* are one link or two is decided here.
 
 Next: the parts are worked, this question's answer assembled from theirs; nothing waits on the
 person until one of them comes to a decision.
