@@ -24,37 +24,64 @@ they can be built upon just the same as others, and must have all the reader/wri
 all the same. Now I want you to propagate this to harness core and ask it to revise its memory
 keeping rules to make this explicit, precise and "core" by itself."
 
-And to the keeper the same day: "I need you to look wider here, as our rules tiering and probably
-other mechanisms serve the same purpose. we need to distill it".
+To the keeper the same day: "I need you to look wider here, as our rules tiering and probably
+other mechanisms serve the same purpose. we need to distill it". And, on the keeper's first form:
+"the idea here is not to add more rules, but to collapse and generalize existing ones. note: record
+can name who writes it until it is not collaborative - then it cannot really know heads on. there
+still should be a permission structure to it. the basic one - anyone who writes must know the
+metarules. and we cannot always know who exactly reads. document can "declare" itself - what it
+contains - and agents usually reach it by grep or semantic search - unless is tiered explicitly. the
+reach by grep is also kind of a tier, it seems. the point here is that we must make the document
+structure and dependencies and permissions visible and explicit, not just vaguely emerging from
+scattered rules".
 
 What raised it in DriftSense: a user manual planned with nothing keeping it current as features
 change; an instruction nearly drafted into a document no agent reads when it acts. Kin in core's
 register: *A document's reader was told as a fact, read off the rules that point agents to it —
 2026-12-20*.
 
-**The distilled form, proposed, the keeper's wording.** A written thing has two edges and a footing.
-The edges: who writes it and at which moment; who reads it and at which moment — a person, an agent
-at a step, a script, or another written thing built on it. The footing: what it is built on. A
-thing built on nothing written is an origin. A thing built on another is derived: it names its
-footing, has one writer — whoever or whatever rewrites it — and is rewritten when its footing is,
-down every chain. An origin may have several writers, each bound by this. That a thing written by
-several is never derived follows from the one writer; it is not a third kind.
+**Decided, the person, 2026-12-20:** nothing is added beside the existing rules; they are
+collapsed into the form and said as its cases.
+
+**The form, the keeper's wording after the person's notes, proposed.** A written thing shows four
+things on itself, and no party by name:
+
+- **what it is** — what it holds, in the words a search for it would be made in;
+- **built on** — its footing, and which side is right when the two disagree; nothing written, for
+  an origin;
+- **written under** — the rules whoever writes it must have in context, and whether a script alone
+  writes it, one holder, or any who has those rules;
+- **reached by** — put into context, named by an instruction at its occasion, or found by search.
+
+A reader is not named: reach is, and a thing reached by search is as reachable as what it says it
+is. A writer is not named where several write: the rules they write under are. The first form's
+two edges, who writes and who reads, are withdrawn for these.
+
+Already agreed and standing under it: every record an agent edits carries its kind on itself, its
+format the authored home and a check holding the two equal (the user, 2026-10-08,
+[q-7ld3wt](q-7ld3wt-what-kinds-of-written-thing-does-a-tree-hold-and-which-of-them-does-maintain-hold-in-agreement.md));
+each mechanism declares the records it writes and the parts it guards, each with the skill that
+must be loaded before it is changed, and the host refuses the edit made without it (the user,
+2026-10-25,
+[q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md);
+its build waits on a trigger). *Tier* is already defined as reach, in three values, the third
+"reachable only by someone who already knows it exists".
 
 **What core holds of it, read 2026-12-20** from the method glossary, the mechanism format and the
 twelve mechanisms' docs. Each term below was made for its own occasion and is one case of the form:
 
 | of the form | core's term for it | where it reaches |
 |---|---|---|
-| read edge | *Tier*, *Tier 1*, *Tier 2*; a rule's `target`; a skill's description; the entry file's *Tier is paid by every session* and *A document informs* | instructions |
-| read edge | the mechanism doc's *What it produces, and who reads it*, in all twelve; a record's declared `tier`, when it is read | a mechanism's records |
-| read edge | the *Edge* record | readers outside the system |
-| write edge, who | the `Mechanism:` line; *Part*; *Authority* and *Provenance*; the roles' zones; another session's work | files, rules, zones |
-| write edge, when | the *Moments* table; a decision lands as it is made; `Where it stands` rewritten at three moments; the *Mark*; evidence appended and never rewritten | per mechanism |
-| derived, a script rewrites | *Installed block* from its *Rules file*; *Index*; *Due*; the window; the renderings | at install, or at every read |
-| derived, a hand rewrites | *Kind of record*'s *what exists*; an implementation under its *Documentation*; *Derived work*; an RFC under its ticket | noticed by the declared pairs and `passes.py --build` |
-| derived, footing not yet written | *Straw dog* | rewritten when its question is answered |
-| derived across trees | a recipient's copy of core; *Reconciliation* | the harness mechanism's update |
-| origin, several writers | the question store; the session rows | every session, under the installed Q and S rules |
+| reached by | *Tier*, *Tier 1*, *Tier 2*; a rule's `target`; a skill's description; the entry file's *Tier is paid by every session* and *A document informs* | instructions |
+| reached by | the mechanism doc's *What it produces, and who reads it*, in all twelve; a record's declared `tier`, when it is read | a mechanism's records |
+| reached by | the *Edge* record | readers outside the system |
+| written under, who | the `Mechanism:` line; *Part*; *Authority* and *Provenance*; the roles' zones; another session's work | files, rules, zones |
+| written under, when | the *Moments* table; a decision lands as it is made; `Where it stands` rewritten at three moments; the *Mark*; evidence appended and never rewritten | per mechanism |
+| built on, a script rewrites | *Installed block* from its *Rules file*; *Index*; *Due*; the window; the renderings | at install, or at every read |
+| built on, a hand rewrites | *Kind of record*'s *what exists*; an implementation under its *Documentation*; *Derived work*; an RFC under its ticket | noticed by the declared pairs and `passes.py --build` |
+| built on what is not yet written | *Straw dog* | rewritten when its question is answered |
+| built on, across trees | a recipient's copy of core; *Reconciliation* | the harness mechanism's update |
+| written under, by several | the question store; the session rows | every session, under the installed Q and S rules |
 
 What the form does that the terms do not: *Kind of record* says which side is right, and so the
 direction a repair runs, but not who makes it or when; *Tier* says when an instruction is read and
@@ -86,18 +113,15 @@ written before the wider reading; it would have added a fifth home beside the fo
 
 To decide, in this order:
 
-1. **The form.** (a) Two edges and a footing, derived and several-writers as two properties and
-   not two kinds, said of a part — recommended. (b) The person's first cut, documents sorted into
-   derivative and collaborative.
-2. **What it does to the terms that hold its cases.** (a) They are rewritten through it: the
-   glossary defines the form once and *Tier*, *Kind of record*, *Installed block*, *Index*,
-   *Straw dog* and the *Records* fields are each said as its case; the mechanism format's two
-   sections become one declaration, checked — recommended; several mechanisms' work, sized by
-   `/impact` before any ticket. (b) One rule added beside them. (c) A glossary entry alone.
-3. **The first thing built.** (a) The documents under no format, each naming its two edges and its
-   footing on itself, with a check — recommended, both failures stand there. (b) The check of the
-   *Records* fields. (c) Nothing until 2 is planned whole.
+1. **The four.** (a) What it is, built on, written under, reached by — recommended. (b) Other
+   lines, the person's to name.
+2. **Where they are seen.** (a) On the thing itself, a format their authored home for its records,
+   and the whole tree's map drawn by a script on request, never kept — recommended, the decision of
+   2026-10-08 widened from one line to four. (b) One file that lists every written thing.
+3. **The first thing built.** (a) The documents under no format, each carrying the four, with a
+   check — recommended, both failures stand there. (b) Nothing until the collapse is planned whole.
 
-Next: the person's answer on 1; then `/impact` on 2.
+Next: the person's answer on 1 and 2; then `/impact` counts what the collapse removes from the
+glossary, the mechanism format and the entry file.
 
 Evidence: [q-qdydm2](evidence/q-qdydm2.md)
