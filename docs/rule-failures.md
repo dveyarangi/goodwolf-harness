@@ -23,7 +23,7 @@ decision 1, the user, 2026-10-25. The move is
 
 **Source, no case yet:**
 
-- Claude desktop app · unknown · 2026-12-20T12:21Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is the report's, the nearest the keeper has; registered in DriftSense's own register the same day.
+- Claude Code · claude-opus-5-5 · 2026-12-20T12:19Z — a DriftSense session, as DriftSense's Harness session reported it; registered in DriftSense's own register the same day.
 
 **Rules in play:** the entry file's *A paragraph shows what it stands on* — every classification
 applied by judgement is named at its authored home.
@@ -949,7 +949,7 @@ The shape again, from the other side: a no recorded wider than what it refused.
 
 **Source, no case yet:**
 
-- Claude desktop app · unknown · 2026-12-20T12:21Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is the report's, the nearest the keeper has.
+- Claude Code · claude-opus-5-5 · 2026-12-20T11:43Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is when its record was written.
 
 **Proposed amendment**, DriftSense's, a rewording of Q6: "A decision landed as the person's quotes
 the words that took it; what those words do not say stays open." Folded into the draft that waits
