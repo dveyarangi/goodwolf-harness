@@ -24,49 +24,74 @@ they can be built upon just the same as others, and must have all the reader/wri
 all the same. Now I want you to propagate this to harness core and ask it to revise its memory
 keeping rules to make this explicit, precise and "core" by itself."
 
+And to the keeper the same day: "I need you to look wider here, as our rules tiering and probably
+other mechanisms serve the same purpose. we need to distill it".
+
 What raised it in DriftSense: a user manual planned with nothing keeping it current as features
 change; an instruction nearly drafted into a document no agent reads when it acts. Kin in core's
 register: *A document's reader was told as a fact, read off the rules that point agents to it —
 2026-12-20*.
 
-Core holds parts of it, in four homes, none of them the whole:
+**The distilled form, proposed, the keeper's wording.** A written thing has two edges and a footing.
+The edges: who writes it and at which moment; who reads it and at which moment — a person, an agent
+at a step, a script, or another written thing built on it. The footing: what it is built on. A
+thing built on nothing written is an origin. A thing built on another is derived: it names its
+footing, has one writer — whoever or whatever rewrites it — and is rewritten when its footing is,
+down every chain. An origin may have several writers, each bound by this. That a thing written by
+several is never derived follows from the one writer; it is not a third kind.
 
-- [*Kind of record*](../../.agents/glossary.md) sorts a record by which side is right. The person's
-  cut falls along it: a derivative is a record brought to what it is of — the kind *what exists*,
-  its thing possibly another record — and an origin is right by itself — *what it intends to
-  become*, *what must always hold*, *what happened*. A format declares the kind once; a document
-  without one carries it on itself.
-- Every record declares what it is a record of; drift is noticed through declared pairs
-  ([q-7ld3wt](q-7ld3wt-what-kinds-of-written-thing-does-a-tree-hold-and-which-of-them-does-maintain-hold-in-agreement.md),
-  agreed 2026-10-07 to 2026-10-11). A pair is one link; the chain the person names is
-  [q-2t2gi2](q-2t2gi2-how-does-a-change-in-one-answer-reach-what-stood-on-it.md)'s, open.
-- Writers and readers of every skill and durable document: this question's parent, planned as
-  [01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
-  not built; it names mechanisms, never the moment.
-- One home per fact: `/maintain`'s H1 to H4.
+**What core holds of it, read 2026-12-20** from the method glossary, the mechanism format and the
+twelve mechanisms' docs. Each term below was made for its own occasion and is one case of the form:
 
-Not held anywhere: the moment of writing and of reading; a record written by several, and that each
-writer keeps the rule.
+| of the form | core's term for it | where it reaches |
+|---|---|---|
+| read edge | *Tier*, *Tier 1*, *Tier 2*; a rule's `target`; a skill's description; the entry file's *Tier is paid by every session* and *A document informs* | instructions |
+| read edge | the mechanism doc's *What it produces, and who reads it*, in all twelve; a record's declared `tier`, when it is read | a mechanism's records |
+| read edge | the *Edge* record | readers outside the system |
+| write edge, who | the `Mechanism:` line; *Part*; *Authority* and *Provenance*; the roles' zones; another session's work | files, rules, zones |
+| write edge, when | the *Moments* table; a decision lands as it is made; `Where it stands` rewritten at three moments; the *Mark*; evidence appended and never rewritten | per mechanism |
+| derived, a script rewrites | *Installed block* from its *Rules file*; *Index*; *Due*; the window; the renderings | at install, or at every read |
+| derived, a hand rewrites | *Kind of record*'s *what exists*; an implementation under its *Documentation*; *Derived work*; an RFC under its ticket | noticed by the declared pairs and `passes.py --build` |
+| derived, footing not yet written | *Straw dog* | rewritten when its question is answered |
+| derived across trees | a recipient's copy of core; *Reconciliation* | the harness mechanism's update |
+| origin, several writers | the question store; the session rows | every session, under the installed Q and S rules |
 
-The draft, for the entry file's *Document load-bearing* section, the keeper's wording of the
-person's:
+What the form does that the terms do not: *Kind of record* says which side is right, and so the
+direction a repair runs, but not who makes it or when; *Tier* says when an instruction is read and
+is not said of a document; *who reads it* is declared per mechanism and names no moment of writing.
 
-> **A record names its edges.** Every record names who writes it and at which moment, and who reads
-> it and at which moment — a person, an agent at a step, a script, or a record derived from it. A
-> derived record names what it is derived from and is rewritten when that is, down every chain built
-> on it. An origin is right by itself; where several write it, each keeps this rule, a person not
-> relied on to. Either may be built upon. A format declares the edges of its records once; a
-> document without one carries them on itself.
+**What no home holds:**
 
-Two to decide, each answerable on its own:
+- A document under no format names neither edge: `docs/research/`, a README, a manual. The register
+  entry of 2026-12-20 and DriftSense's manual are both this.
+- A derived thing a hand rewrites, outside the declared pairs and `passes.py --build`: nothing
+  notices that its footing moved.
+- A chain past one link:
+  [q-2t2gi2](q-2t2gi2-how-does-a-change-in-one-answer-reach-what-stood-on-it.md), open, another
+  session's.
+- A check. The mechanism format's *Records* asks three fields of every record and its two
+  diagnostics are not emitted; a search for its phrase finds one format, the ticket's, declaring
+  them.
 
-1. **Whether it lands now.** (a) In the entry file now, recommended: what it names exists in four
-   homes, and the person asks for the one that holds them; *Kind of record* and the declared pairs
-   are then rewritten through it. About eight lines every session reads; tried on a fresh reader
-   before it lands. (b) Through 01-0017's align, nothing at tier 1 until it is built. (c) DriftSense's
-   local rule only.
-2. **Where the edges are declared.** (a) Once per kind of record, in each mechanism's table of its
-   records and in a format, a document without one on itself, recommended: as *Kind of record*
-   already is. (b) In every record's head.
+**Where the person's cut and core's part.** The person sorts documents; in core one file holds
+things of different footing — the entry file is its own sections, the installed blocks and the
+straw dogs. The unit the form is said of is a part of a file where a file holds several.
 
-Next: the person's two choices.
+Withdrawn: the keeper's first draft, *A record names its edges*, eight lines for the entry file,
+written before the wider reading; it would have added a fifth home beside the four it named.
+
+To decide, in this order:
+
+1. **The form.** (a) Two edges and a footing, derived and several-writers as two properties and
+   not two kinds, said of a part — recommended. (b) The person's first cut, documents sorted into
+   derivative and collaborative.
+2. **What it does to the terms that hold its cases.** (a) They are rewritten through it: the
+   glossary defines the form once and *Tier*, *Kind of record*, *Installed block*, *Index*,
+   *Straw dog* and the *Records* fields are each said as its case; the mechanism format's two
+   sections become one declaration, checked — recommended; several mechanisms' work, sized by
+   `/impact` before any ticket. (b) One rule added beside them. (c) A glossary entry alone.
+3. **The first thing built.** (a) The documents under no format, each naming its two edges and its
+   footing on itself, with a check — recommended, both failures stand there. (b) The check of the
+   *Records* fields. (c) Nothing until 2 is planned whole.
+
+Next: the person's answer on 1; then `/impact` on 2.
