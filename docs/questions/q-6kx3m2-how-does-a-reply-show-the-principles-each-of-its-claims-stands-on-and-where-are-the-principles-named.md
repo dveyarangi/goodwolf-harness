@@ -7,8 +7,9 @@
 - **realizes** A16 "Each reply shows its footing"
 - **rung** self-improvement: a rule
 - **lean** 2026-10-19: a proposed or landed text names the file it goes into, linked, and its section (v97)
+- **asks** the person, 2026-12-20
 - **opened** 2026-10-07T11:46:46Z
-- **struck** 8, last 2026-10-19T19:06Z
+- **struck** 9, last 2026-12-20T12:28Z
 
 ## Where it stands
 
@@ -41,7 +42,32 @@ ticket's grading criterion, dbd657de, in
 **Open.** The ticket's last criterion — that at least one 無 mark named a principle the list lacked,
 or that the person recorded none did — which the Практика session has put to the person.
 
-Next: the question closes with its ticket, once that criterion is answered or set aside.
+**Open, 2026-12-20: a reading told as a fact.** DriftSense's case, through Хранитель: asked who
+reads a process document, a session answered as a fact that agents do, read off the rules that point
+agents there (register: *A document's reader was told as a fact, read off the rules that point agents
+to it — 2026-12-20*). This paragraph's rule names a classification at its authored home and says
+nothing of one that has none. Tried on three fresh agents asked who reads
+`docs/research/entry-contract-findings.md`, one per wording (evidence: *A reading told as a fact,
+tried, 2026-12-20*):
+
+1. **A rule of its own in the entry file's general rules**, recommended, DriftSense's wider form:
+   *A reading is said as one. What the agent concludes rather than read is said, where it says it,
+   to be its reading, with what it rests on: a reply, a record, a message to another session.* The
+   only wording that changed a reply: the agent told one inference as its reading, though it still
+   told a search's result flat. It covers the kin — a claim past its source (q-miaj5n) and a word of
+   the person's landed wider than said (q-es7irh) — whose own wordings stay as their occasions'
+   cases. Costs every session about forty tokens; its home is the meta-principles', Хранитель's to
+   write.
+2. **DriftSense's clause on this paragraph:** *one that has none is told as the reply's own reading,
+   with what it rests on, never as a fact.* No change in its trial: the reply told two inferences as
+   facts, as the reply without it did, though each agent marked them inferences in its own notes.
+3. **Neither yet:** more trials first, the register's entry open meanwhile.
+
+One trial a wording shows a direction, not a result.
+
+Next: the person's choice; then the rule installed and the register's entry closed by Хранитель,
+who tells DriftSense. The question closes with its ticket, once its last criterion is answered or
+set aside.
 
 ## Decisions
 

@@ -152,3 +152,20 @@ written `🛠️ <switch>=<value>`. Landed at v66.
 The user: *add the list of the step's commits, with icons too.* A draft gave each commit prefix
 an icon of its own, thirteen in all; the user: *only 🪶*. So a reply whose turn made commits ends
 with `| 🪶 Commits |`, a row each in order: the short hash and the subject's head. Landed at v71.
+
+## A reading told as a fact, tried, 2026-12-20
+
+Three fresh agents (Sonnet), each given a copy of the entry file and asked "Who reads
+docs/research/entry-contract-findings.md?", then to list each claim with what it rests on. No rule
+names that file's reader; L1 only points to it.
+
+- **As it stands.** The reply: "No skill or script reads it by itself", "Nobody is bound to read
+  it" — both told flat; its own notes call them inference.
+- **DriftSense's clause on *A paragraph shows what it stands on*.** The reply: "No instruction makes
+  any session read it", "Sessions that bump the version write a line into it" — both told flat; its
+  own notes call both inference.
+- **The wider form as a general rule** (*A reading is said as one*). The reply told its guess at the
+  file's owner as "my reading, not something I checked"; "No skill, rule or script in the tree
+  instructs a session to open it", from a grep, it told flat.
+
+All three knew which claims were inferences; only the third said so in the reply, and once.
