@@ -22,8 +22,8 @@ One row per mechanism per level, then each file that level was checked against, 
 | pathfinder | output | ece26ab6b73ad2244f18104f02910d79838978e708e027bf52f60707566c6a2f | 2026-12-10 | nothing to change |
 | practice | parts | 7b77bf6606de235cbacb38815d10a3eebb6d7c6e90650b34f215712691c313ee | 2026-12-05 | nothing to change |
 | practice | output | 80f47d8220d39b9789c825f707d46a2957756434a9f79a33dcf3ccf85ac90109 | 2026-12-10 | nothing to change |
-| product | parts | a428ae8063faa11d72f8f301364358d20dcefbfa8a126ba418f15fb97158a6b5 | 2026-12-19 | nothing to change |
-| product | output | 329ea69e6870a58721f9f06c9587a74ceb589783dbd440cb1b27dba2dcf91723 | 2026-12-19 | nothing to change |
+| product | parts | 52433f970ebddaab66ec083991ee262eeaf2319cef27b7613df9786c441f15f5 | 2026-12-20 | nothing to change |
+| product | output | 0dc0f5f4b83b8a90d6ed7896690c657aaebf818c2822375523882305d461d98a | 2026-12-20 | nothing to change |
 | questions | parts | ea3628b8437e37a9f99813c8686a33e579aff6d3715ffbddbbf41e52857666c9 | 2026-12-17 | nothing to change |
 | questions | output | 1bf93fdab379c4d2939ca238f81fb33c50c6bb4be1e71f7ca7b960e50cc4eb81 | 2026-12-17 | nothing to change |
 | session | parts | c230ebab8440b3a79c923318b0aa00bfd921cb7458f314ae2a69ea3f13825a5c | 2026-12-12 | repaired |
@@ -158,10 +158,10 @@ One row per mechanism per level, then each file that level was checked against, 
 | practice | output | .agents/skills/tdd/refactoring.md | 54fced22dd1911b7094c3fe7979b7c1a40d40be307482c4adf7dc0588f27d6cc |
 | practice | output | .agents/skills/tdd/tests.md | e12182f5c4c6a844b7c6ab4b8d2623b642aaaae5460fe58ed087efd4f3d5fb8a |
 | product | parts | .agents/mechanisms/product/product.rules.md | 2eb225879fba710455931a360a066dd0573076d3c310535fca07af6f728c1a28 |
-| product | parts | .agents/scripts/gw/product.py | 561d979f737c7bcfbf2fc166a4c643b3c8d283f7b09fd95c4ed009494d3fbd5b |
+| product | parts | .agents/scripts/gw/product.py | 4c6ea4cb83ccdfcf96524680d7d2673e6618cd872fc2c324b888218e093d6b58 |
 | product | parts | .agents/scripts/gw/test/test_product.py | 4db45f661e64dedc79db1cebc8db4fec3d4fcbd6648c02feb7cff814e66ce88d |
 | product | parts | .agents/skills/product/PRODUCT-ARRIVAL.md | cc87dcd148863263a5636417f57dcabb6cb2fb90f7e789a9def11e65d54afc56 |
-| product | parts | .agents/skills/product/PRODUCT-FORMAT.md | b5f52a3209bab6675176ff5cffacc2ef5fe778b50102c2ff5dc8e0d1b5b8aa2b |
+| product | parts | .agents/skills/product/PRODUCT-FORMAT.md | 6476077631c96e7d3adff302fcd6c56aac66bd829d5b1dbe48a83fba2a72ea71 |
 | product | parts | .agents/skills/product/SKILL.md | 2cadff9efabf998e942fe89f2e27374ffdde4324327d6ac46b4b14a25b21ca03 |
 | product | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 12e35118d075ca61c5547d259112301b38807b095f7f8160d4ab027c0270be07 |
 | product | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
@@ -170,7 +170,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | product | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | fd234dae8e17cdd05aa9342c7b14ffbfc0d83549780df025e7196abae19d461a |
 | product | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
 | product | output | .agents/skills/product/PRODUCT-ARRIVAL.md | cc87dcd148863263a5636417f57dcabb6cb2fb90f7e789a9def11e65d54afc56 |
-| product | output | .agents/skills/product/PRODUCT-FORMAT.md | b5f52a3209bab6675176ff5cffacc2ef5fe778b50102c2ff5dc8e0d1b5b8aa2b |
+| product | output | .agents/skills/product/PRODUCT-FORMAT.md | 6476077631c96e7d3adff302fcd6c56aac66bd829d5b1dbe48a83fba2a72ea71 |
 | product | output | .agents/skills/product/SKILL.md | 2cadff9efabf998e942fe89f2e27374ffdde4324327d6ac46b4b14a25b21ca03 |
 | questions | parts | .agents/.gitattributes | bd95d1f719ab960c7d638d202a762ab72f356be5be7270623165327a47e28149 |
 | questions | parts | .agents/mechanisms/questions/questions.rules.md | 8f758494400946f988e251eae3c9a1d3d6ddd86d0c3ae762c0ef48d9c05f6d56 |
