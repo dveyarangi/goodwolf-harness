@@ -1,4 +1,4 @@
-# q-miaj5n Does the judge of an RFC read every record section the RFC cites, and block on a citation the section does not bear out?
+# q-miaj5n Does a fact in a plan name where it was read, so that a citation the source does not bear out, or a claim past what was searched, is an assumption?
 
 - **record of** what it intends to become
 - **part of** q-kjd6ej
@@ -10,18 +10,18 @@
 
 ## Where it stands
 
-In fimonitor a plan cited the architecture's Provenance section for a claim the section
-contradicts; the fifth judge pass let it through and the seventh caught it. `/plan`'s *verify facts
-in code or authoritative sources* was in play. Registered in docs/rule-failures.md; fimonitor's person passed it to
-core, 2026-12-08, through the keeper.
+Two failures share one shape: a claim passed as verified whose source did not bear it out. In
+fimonitor a plan cited the architecture's Provenance section for a claim the section contradicts
+(2026-12-08); in DriftSense a plan said no caller outside a service used an endpoint, from a search of
+the repositories, and a deploy script on the server did (2026-12-20). `/plan`'s *verify facts in code
+or authoritative sources* was in play in both.
 
-Proposed by fimonitor: the judge reads every record section the RFC cites and checks the claim
-against it; a citation the section does not bear out is a blocking finding. Since then the person agreed
-what blocks *(2026-12-15, [q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md))*:
-a broken load-bearing decision or invariant, or a criterion left unproven. Proposed here, within that:
-the judge checks every cited section, and a citation not borne out blocks where a load-bearing choice or
-a criterion stands on it, as in fimonitor's case; any other is a note. It is said in `/plan`'s validation
-bullet in place of *verify facts in code or authoritative sources*, about ten words more.
+Proposed, by the keeper's wider form, in place of `/plan`'s line 78 and no longer than it: *Separate
+facts from assumptions: a fact names where it was read, is verified there, and claims nothing past
+it; surface load-bearing assumptions for `/align`.* A citation not borne out and a claim past its
+search both become assumptions, and the agreed blocking bar decides which block. Tried on four fresh
+judges (evidence): both wordings caught both failures on a short plan, so the trial shows the new
+wording names the shape, not that it catches more.
 
 Next: the person's word, at this tree's dial for a rule.
 
