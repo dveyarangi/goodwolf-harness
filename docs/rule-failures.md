@@ -45,7 +45,10 @@ before the deploy. The plan skill is the practice session's; sent to it 2026-12-
 form for it to weigh: a fact names where it was read, and a claim reaching past that is an
 assumption.
 
-**Disposition:** open.
+**Disposition:** open; both this case and its kin wait on the person in q-miaj5n
+does-the-judge-of-an-rfc-read-every-record-section, where the practice session proposes, in place of
+`/plan`'s line, that a fact names where it was read, is verified there and claims nothing past it
+(233cf1dc, 2026-12-20).
 
 ## A skill written for agents outside the harness left out the rules the harness holds for it — 2026-12-14
 
@@ -276,7 +279,10 @@ check a citation by, so a cited section reads as verified. This is fimonitor's r
 record section the RFC cites and checks the claim against it; a citation the section does not bear
 out is a blocking finding. The plan skill is the practice session's; sent to it 2026-12-08.
 
-**Disposition:** open.
+**Disposition:** open; both this case and its kin wait on the person in q-miaj5n
+does-the-judge-of-an-rfc-read-every-record-section, where the practice session proposes, in place of
+`/plan`'s line, that a fact names where it was read, is verified there and claims nothing past it
+(233cf1dc, 2026-12-20).
 
 ## One family of gaps was patched instance by instance across judge passes, its missing decision found at the tenth — 2026-12-08
 
