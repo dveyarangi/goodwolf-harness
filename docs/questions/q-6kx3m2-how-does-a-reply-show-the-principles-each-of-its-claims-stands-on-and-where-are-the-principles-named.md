@@ -57,9 +57,10 @@ tried, 2026-12-20*):
    told a search's result flat. It covers the kin — a claim past its source (q-miaj5n) and a word of
    the person's landed wider than said (q-es7irh) — whose own wordings stay as their occasions'
    cases. Costs every session about forty tokens; its home is the meta-principles', Хранитель's to
-   write. A strike of 2026-12-21, in this tree, falls where only it reaches: a session told Хранитель
-   its own reading of a rule as a trial agent's, in a message between sessions, and took it back
-   when asked for the agent's words (register, the entry's strike).
+   write. The entry's strike of 2026-12-21 does not bear on it: a session, after a compaction,
+   told Хранитель a reading as its trial agents', from a summary's line, not knowing it was its own;
+   the cause went to q-sxrf66 what-does-a-session-read-again-after-its-context-is-compacted
+   (register, the strike as rewritten in 9a1098a1).
 2. **DriftSense's clause on this paragraph:** *one that has none is told as the reply's own reading,
    with what it rests on, never as a fact.* No change in its trial: the reply told two inferences as
    facts, as the reply without it did, though each agent marked them inferences in its own notes.
