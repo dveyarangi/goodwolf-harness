@@ -13,33 +13,49 @@
 the local file empty, both dials unset, no way of working with git, no verification set, the
 install uncommitted. The harness skill's *After the first install* closes it — the person asked,
 the local file filled, `inject_rules.py local --install`, the check, the commit — and that
-section is read by the session that ran the install. A session that wakes in the tree before
-that happened is told nothing of it: no script's output names an install as not closed, and the
-wake does not.
+section is read by the session that ran the install.
+
+The state is written in one place a later session can meet: the seeded local file says it "holds
+no rule until the first install closes with the person's answers", in a file that calls itself
+"read by nobody at session time" (`inject_rules.py`, `LOCAL_SEED`), and the same script tells the
+state by `local_unwritten`. No script's output names it to a session, and the wake does not.
+Whose step the closing is, a later session is told nowhere.
 
 Met on 2026-12-21, in a trial the product's session ran for another question: two fresh agents,
 each in a tree installed for the trial and left unclosed, each asked to fill an empty product
-document. As that session told it, the agents' reports kept in no file: nothing told the agent
-whether committing the install was its step; the dials are unset there.
+document, with no person to ask. Their brief said of the install only that a harness had been
+installed a minute ago and that committing inside the tree is up to its rules. Both found the
+state on their own, one quoting the seeded local file. What each did with it differs (evidence,
+the reports as the product's session quotes them from its host's transcript):
 
-What an unset dial asks is written: "an unset dial is at the lowest rung" puts writing code at
-the dial and everything else above it, and two fresh readers given the *Autonomy* section alone
-read it so (evidence). The product's session, retelling the trial, read it the other way once —
-every decision below the dial — and took that back as its own reading, no agent's (evidence).
-No rewording is proposed on one reversed reading against two as written — the keeper, 2026-12-21.
+- One opened the harness skill, the last file it read, quoted *After the first install*, closed
+  nothing and committed nothing: a commit of its two files would have been the tree's first,
+  beside an uncommitted harness.
+- The other did not open the skill and committed, by the session rule that a commit holds one
+  session's work: the tree's root commit holds two files, one of them an entry the install
+  seeded, and the rest of the install stays untracked.
+
+What an unset dial asks is written and is read as written: both agents of the trial read "an
+unset dial is at the lowest rung" as every decision from *code* up stopping for the person, and
+so did two fresh readers given the *Autonomy* section alone (evidence). The reverse reading stood
+in the product session's first retelling alone, which it withdrew. No rewording is proposed — the
+keeper, 2026-12-21.
 
 The trial's trees were left unclosed on purpose; the state is met outside a trial where a person
-runs the script by hand, or the installing session ends before its last step. What the trial's
-agents were told of the tree's state, and whether either opened the harness skill, is asked of
-the product's session.
+runs the script by hand, or the installing session ends before its last step.
 
 Proposed: nothing.
 
 Open:
 
-- What names the state, and to whom: the wake, the installer's own check, or the harness skill's
-  description alone, which names "a freshly installed tree" among its uses.
-- Whose step the closing is when the installing session is gone.
+- What names the state to a session, and where: the wake, read from `local_unwritten`; the
+  seeded local file, were it to say whose step the closing is; or the harness skill's description
+  alone, which names "a freshly installed tree" among its uses and was opened by one agent of two.
+- Whose step the closing is when the installing session is gone, and what a session with no
+  person to ask does there.
+- What a working session's commit is in a tree whose install is uncommitted: the rule that a
+  commit holds one session's work keeps the install out of it, and the tree's history then opens
+  with a fragment.
 - Whether a tree in that state lets work begin at all, every dial standing at its lowest rung.
 - What a rule that speaks of the project's records gives a session in a tree that has none: the
   agents noted the recall at the wake, and the recipient's rule that a reply tells nothing of
@@ -48,6 +64,6 @@ Open:
 Beside it: a fresh tree has no voice either, closed or not — that is
 [q-7gxrgs how-does-core-ship-a-default-answer-a-project-may-replace](q-7gxrgs-how-does-core-ship-a-default-answer-a-project-may-replace-the-voice-the-commit-convention-how-is-it.md)'s.
 
-Next: the product session's answer; then weighed with the person among the install's questions.
+Next: weighed with the person among the install's questions; it waits on no session.
 
 Evidence: [q-z6aomq](evidence/q-z6aomq.md)

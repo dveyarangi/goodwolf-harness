@@ -17,6 +17,11 @@ and what other sessions landed meanwhile, and whether the records agree with the
 unread. The user asked, 2026-11-16: "а почему после сжатия нет recall?" (evidence: *As it stood
 before the form — 2026-11-16*).
 
+Met 2026-12-21: a compacted session told another what two subagents had reported, from one line
+of its summary, with a reading neither had made; the reports stood in its host's transcript,
+unread (evidence: *A summary's line retold as another's words — 2026-12-21*). What a compacted
+session reads again before it retells what another said is part of this question.
+
 Agreed: nothing.
 
 Proposed, the keeper's lean: a whole recall after every compaction costs what the compaction

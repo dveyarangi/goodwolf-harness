@@ -99,20 +99,33 @@ agent's reading is said to be its reading.
 **Struck 2026-12-21 — once, in a message between sessions.** The product's session, telling the
 keeper what two fresh agents had met in a trial, wrote that the unset dials put every decision of
 the agent's below the dial, and that one agent had remarked it had therefore nothing to show the
-person. Asked for the agent's words, it took both back within minutes: the reading and the remark
-were its own, and it held no record of either agent saying them. The reading was also the reverse
-of the entry file's, where an unset dial stands at the lowest rung and nothing is below it. The
-keeper had by then written both into a question's entry as the agents', marked *as that session
-told it* (2d533e33), and corrected the entry the same hour.
+person. Asked for the agent's words, it took both back within minutes, then read both reports
+again in its host's transcript: each agent had quoted the entry file's sentence and read it as
+written, every decision from *code* up stopping for the person. The reversal and the remark were
+the session's own. By its account it had written the message after a compaction, from one line of
+the compaction's summary, without reading the reports again. The keeper had by then written both
+into a question's entry as the agents', marked *as that session told it* (2d533e33), and
+corrected the entry the same hour.
 
-**Why it did not fire.** The rewording proposed above speaks of a reply to the person. This went
-in a message to a session, where the session's rule asks that a claim about lines or a commit be
-checked against git and says nothing of a claim about what another said. The wider form sent with
-it — what is the agent's reading is said to be its reading — covers it. The keeper's reading.
+**Rules in play**, as the product's session names them: the local voice — "It invents nothing:
+what it tells is what happened"; the messages shelf's *Before sending* — "A claim about another's
+lines or a commit that neither git nor the record settles goes as a question".
+
+**Why it did not fire.** The record that settles the claim existed — the host's transcript — and
+was not read: the summary's line stood for it, and nothing says a compaction's summary is no
+record of what another said. The rewording proposed above speaks of a reply to the person and
+does not reach a message to a session; the wider form sent with it — what is the agent's reading
+is said to be its reading — reaches this only where the session knows the reading for its own,
+which here it did not. The keeper's reading, in place of its first, which read the session's
+rule as silent on what another said.
+
+**Proposed amendment** for the strike: none new. What a compacted session reads again is
+q-sxrf66 what-does-a-session-read-again-after-its-context-is-compacted, on the method's rung,
+and takes this case.
 
 **Source, no case yet:**
 
-- Claude desktop app · claude-fable-5-2 · 2026-12-21T07:52Z — the product's session in this tree, in a message to the keeper; taken back by it at 07:56Z.
+- Claude desktop app · claude-fable-5-2 · 2026-12-21T07:53Z — the product's session in this tree, in a message to the keeper; withdrawn by it at 07:54Z, both times by its own account.
 
 ## A plan said nothing outside the repositories called what it removed, from a search of the repositories — 2026-12-20
 
