@@ -24,13 +24,15 @@ cannot be reseeded. The one declaration so far is the product mechanism's *What 
 for?*; the other two roots keep their words on the store's shelf until their mechanisms exist.
 
 [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) answers it, by [the ticket's plan](../rfc/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), judged twice by a fresh reader in prose before the judge's passes were
-recorded by script. Amended to decision 1, it was judged on 2026-12-21 and nothing blocked (its
-first recorded pass); the judge's notes were folded in, and a fresh judge reads the plan as
-amended.
+recorded by script; four passes are recorded since, the last on 2026-12-21 over the plan as
+amended, none blocking. Built in three stages, each green: the store reads a `from` line and the
+`root` block it names (ee325889); the product mechanism's shelf declares the purpose root, the
+store's shelf names it and the install's ship check reads it (2d95cef4); the questions and harness
+docs say so (ea4848f3).
 
-Next: that pass written with `passes.py`; then the build — the store's reader first, then in one
-commit the declaration's move with the install's ship check in `harness.py`, the product shelf's
-wordings asked of the Продукт session.
+Next: the product doc's parts row naming the shelf's `root` block, asked of the Продукт session,
+whose uncommitted line stands in that file; then `/verify` by a fresh judge against the ticket, the
+plan and the governing docs.
 
 ## Decisions
 
