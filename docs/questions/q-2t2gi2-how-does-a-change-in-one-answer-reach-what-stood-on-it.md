@@ -41,6 +41,12 @@ A neighbour since 2026-12-20:
 proposes that a derived record name its footing and be rewritten when the footing is, down every
 chain, and leaves to this question how a change travels past one link. If its form is decided,
 whether its footing and the proposed *assumes* are one link or two is decided here.
+The person's direction of 2026-12-21, given there and bearing here, decides nothing yet: a
+derivative becomes due when what it stands on changes, said of a document as of a mechanism; a
+closed question's answer lives in its home, never in the question; many decisions are exploratory,
+and expansion, impact analysis, is to be generalized; every "when" has a "how", preferably
+mechanical (evidence: [q-qdydm2](evidence/q-qdydm2.md), *The person's words — 2026-12-21*). Whether
+the two talks are one waits on the person there.
 
 Next: the parts are worked, this question's answer assembled from theirs; nothing waits on the
 person until one of them comes to a decision.
