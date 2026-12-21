@@ -256,7 +256,7 @@ would otherwise fail the shape check for the same absence the report already nam
 |---|---|---|
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | citation reader | `.agents/scripts/gw/docs_corpus.py` | `mechanism-shape`, the one that cannot leave |
-| the store's seed, its shelf and its reader | `.agents/scripts/gw/questions.py` | `questions`, which owns the store and words its roots |
+| the store's seed, its shelf and its reader | `.agents/scripts/gw/questions.py` | `questions`, which seeds the store's roots: the words its own shelf keeps and those the mechanisms it names declare |
 | the product document's seed, its shelf and the reader of its form | `.agents/scripts/gw/product.py` | `product`, which owns the document and words it |
 | the hook wiring's directory, each file at its host file's path | `.agents/scripts/gw/questions.py` | `questions`, which words the hooks |
 | the shape check | `.agents/scripts/gw/mechanisms.py` | `mechanism-shape` |

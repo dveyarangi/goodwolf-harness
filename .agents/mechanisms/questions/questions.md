@@ -26,7 +26,9 @@ judgement is spent: choosing the goal from the space of ideas; correcting the mo
 ineffective, wasteful or destructive in the structure; and seeing what the model misses in the
 landscape, which can move both the others. *What is this project?* is what the three answer
 together, never an entry. How one root's answers bear on another's is the project's own, so
-nothing fixes it.
+nothing fixes it. A line of the shelf's `roots` block is a root's words, or `from <shelf>`: the
+root that shelf declares, the one line of its `root` block — so a root worded with a leading
+lowercase `from ` is read as a declaration.
 
 **The turn.** Before drafting, the agent reads the window — the path from the root to its session's
 current question, the children along it, how many stand open deeper, which the tree under one
@@ -152,7 +154,7 @@ roles, is an open question of the store.
 | instruction file | `.agents/skills/questions/SKILL.md` |
 | this doc | `.agents/mechanisms/questions/questions.md` |
 | the records' format | `.agents/skills/questions/QUESTION-FORMAT.md` |
-| the shelf of a fresh store's roots | `.agents/skills/questions/STORE-ARRIVAL.md` |
+| the shelf of a fresh store's roots, each a root's words or the mechanism's shelf that declares it | `.agents/skills/questions/STORE-ARRIVAL.md` |
 | its rules file | `.agents/mechanisms/questions/questions.rules.md` |
 | the store's script | `.agents/scripts/gw/questions.py` |
 | its tests | `.agents/scripts/gw/test/test_questions.py`; the marks hook's, `TheMarksAtATurnsEnd` in `.agents/scripts/gw/test/test_sessions.py` |
