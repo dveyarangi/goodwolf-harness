@@ -5,6 +5,7 @@
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** 2026-11-29: a recipient's whole gate on a commit, sent up as its person asked, core's own feedback; nothing decided - core knows a commit's paths and not whose lines are whose
+- **asks** the person, 2026-12-21
 - **opened** 2026-11-28T23:02:19Z
 - **struck** 0, last 2026-11-28T23:02Z
 
@@ -36,6 +37,13 @@ The forms, by what each holds:
   before a tool, which core already wires for secrets (`before_tool.py`). It holds the folder
   alone, at the cost of reading each shell command for `git add` and `git commit`. Not yet weighed
   with the person; the agent's reading, 2026-12-21.
+
+S5 itself cannot be obeyed for a file git does not know yet: `git commit -- <new>` fails on its
+pathspec, so "stage nothing ahead of the commit" is broken at every new file — the product's session
+met it on 2026-12-21, and this session commits new files by `git add -- <file>` just before. The
+rewording put to the person: *stage nothing ahead of the commit, save a file git does not know yet,
+added by its path in the same command: `git add -- <new> && git commit -- <paths>`*. It stands apart
+from the forms above and holds whichever is built.
 
 Open: whether core builds the line gate, or the two narrower checks together, which hold the three
 cases seen and not a file named whole that another wrote in after this session's first edit. The
