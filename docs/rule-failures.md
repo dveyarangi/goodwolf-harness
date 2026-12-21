@@ -4348,6 +4348,32 @@ the question rather than by choosing among its options; its last sentence adds t
 the parent is put to the person as a proposal or a decision until the children close.
 **Landed 2026-10-09.**
 
+**Struck 2026-12-20 — once, the amended rule in place.** On
+[q-qdydm2 does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether](questions/q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md)
+the keeper put a form to the person three writings running — eight lines for the entry file, two
+edges distilled wider, four lines with three choices — each as something to decide, and each of
+the person's answers reshaped the question. The third writing set the person's reshaping down as
+"Decided, the person". The person stopped it: "stop executing and recording decisions for a moment
+, I need a discussion here". The entry was rewritten on 2026-12-21 with nothing decided and its
+parts named.
+
+**Why it did not fire.** The sign *Branching* names since 2026-10-09 was there each time and was
+read as notes on a wording: the answer came as corrections, and the wording was rewritten.
+*Branching* stands in the questions skill's body, read before a closure, a branching or a drop;
+nothing in context when a second form is drafted names it. The keeper's reading.
+
+**Proposed amendment**, the keeper's, for the store's session whose mechanism it is: the sign is
+counted where the store can see it — an entry's `Where it stands` written again while its wait on
+the person stands and no part opened under it since the wait was marked — and the window says so
+at the next turn, naming *Branching*. Its limit: it sees a rewriting, not a refutation. Sent to
+the store's session 2026-12-21.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-fable-5-2 · 2026-12-20T14:03Z — the keeper in this tree; the instant is that of the commit that wrote the third form, 24eef116.
+
+**Disposition:** open.
+
 ## 24. Text just written into the entry file was quoted without its 🧩 — 2026-10-09
 
 **Source cases, retrospective extraction:**
