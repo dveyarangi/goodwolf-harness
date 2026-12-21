@@ -265,6 +265,20 @@ legitimate — a wording below the dial, drift repaired under M2, a link re-aime
 session refused would simply wrap its text as a straw dog and go on, as the case's session could
 have, are put to the person with it.
 
+**Struck 2026-12-20, in a recipient.** fimonitor's own register holds it. A peer session asked a
+session for what its own work needed and left the way to it; the session chose a load-bearing
+contract that crosses zones, promised it to the peer and had a subagent build it on a branch. The
+person stopped it twelve minutes later, and nothing landed. The rung was read from who asked — the
+case the rewording landed at b153b4e9 names; whether the recipient's copy carried that rewording on
+the day, the report does not say. The strike bears on the amendment as proposed, fimonitor's own
+reading: the pre-commit check would not have held, the choice having gone out as a promise to a
+peer and as code on a branch, with no load-bearing record written. Sent up on the person's word
+«Да, перешли», 2026-12-21, as fimonitor's orchestrator reported it.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-20T08:13Z — a fimonitor session, as fimonitor's orchestrator reported it.
+
 **Disposition:** open — waits on the person.
 
 ## A reply bridged its argument into a decision still waiting on the person, as if the decision followed — 2026-12-09
@@ -429,6 +443,24 @@ a whole-file commit of a file already changed at the session's first edit would 
 **Source, no case yet:**
 
 - Claude desktop app · claude-opus-5-5 · 2026-12-09T16:23Z — Практика, as it reported.
+
+**Struck 2026-12-20 — a second time, in a recipient.** fimonitor's own register holds it. A
+session staged a whole folder of question entries in place of its own file, and the commit took
+four lines other hands had left uncommitted in the heads of four other entries; the four lines
+intact, the session reporting it itself. S5 names the paths one by one and bars staging ahead of a
+commit; nothing mechanical stood behind either. The strike bears on the amendment as proposed, the
+keeper's reading: a hook that marks a file shared at a session's first edit of it would not have
+held, the session never having edited the four files; what would is a commit refused where it adds
+or removes a line none of its session's calls did, the form
+[q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote](questions/q-hl5hs3-how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote.md)
+asks about. A second strike: by the register's rule the amendment is a mechanical one, and its
+home is that question, the store's session's, open and waiting on an align with the person. Sent
+up on the person's word «Да, перешли», 2026-12-21, as fimonitor's orchestrator reported it; the
+store's session told the same day.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-20T08:44Z — a fimonitor session, as fimonitor's orchestrator reported it.
 
 **Disposition:** open.
 
