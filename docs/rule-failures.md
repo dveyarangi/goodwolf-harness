@@ -4409,7 +4409,10 @@ nothing in context when a second form is drafted names it. The keeper's reading.
 counted where the store can see it — an entry's `Where it stands` written again while its wait on
 the person stands and no part opened under it since the wait was marked — and the window says so
 at the next turn, naming *Branching*. Its limit: it sees a rewriting, not a refutation. Sent to
-the store's session 2026-12-21.
+the store's session 2026-12-21, which opened it as
+[q-zr5eys does-the-window-name-branching-when-a-questions-where-it-stands-is-written-again-while-its-wait-on-the](questions/q-zr5eys-does-the-window-name-branching-when-a-questions-where-it-stands-is-written-again-while-its-wait-on-the.md),
+leaning to the count read from git, with a rewording that names *Branching* where a decision
+is told out as the other way; it waits on the person.
 
 **Source, no case yet:**
 
