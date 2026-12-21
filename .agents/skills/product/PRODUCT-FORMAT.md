@@ -34,11 +34,11 @@ what the answer is:
 - **The name** is what a trace link quotes, word for word: renaming an answer means re-quoting
   every link that names it.
 - **A group heading** is a row whose first cell alone is filled; it is no answer.
+- **Causes**, the second column, names the causes the answer acts on.
 - **The pain and goal columns**, each headed by a pain's number or a goal's `G<n>`, mark with `●`
   what the answer serves; a pain or a goal an answer serves that has no column yet gets one,
-  before *waits on*, with a cell in every row. **Causes**, the second column, names the causes it
-  acts on.
+  before *waits on*, with a cell in every row.
 - **Waits on**, the last column, is empty once the answer is decided; until then it holds a straw
   dog bound to the purpose question it waits on.
 
-No column holds a status: coverage is rendered by `product.py --coverage`, never written.
+No column holds a status: coverage is never written.
