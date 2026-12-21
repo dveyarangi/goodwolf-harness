@@ -44,6 +44,15 @@ to its new name
 which every run now looks for and nothing retires: its code is bound here by a `TODO`, and its
 account in the harness mechanism's doc and the harness skill as straw dogs.
 
+A second note is owed since 2026-12-21: the product document an install writes where a tree has
+none changed its text (813ba0c1;
+[q-5t7pca](q-5t7pca-what-does-the-product-document-an-install-writes-say-before-the-project-has-said-anything-and-what.md)
+what-does-the-product-document-an-install-writes-say-before-the-project-has-said-anything-and-what,
+decided by the user), and a document seeded before is its project's own, which no update changes.
+What its keeper may take out is told in that question's answer; the two recipients whose keepers
+run a session were told by message, and the trees with no session wait for the note (evidence:
+*The seeded product document's change, told by hand — 2026-12-21*).
+
 Open: the slices' own questions, the first of them decision-bearing.
 
 Next: the first slice's align with the person.
