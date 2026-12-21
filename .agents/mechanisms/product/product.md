@@ -64,6 +64,7 @@ check fails.
 | the format says what each part is — the opening, a pain at the outcome those served feel, a reason a cause, one user's situation a case, a trouble of the project itself no root pain — so that a project's own document is written as core's was found | the user, 2026-12-14 |
 | the check fails a document that departs from the format's form: how a pain, a goal and a cause open, what heads a pain or goal column, a cell in every row for every column | the user, 2026-12-16 |
 | the format gives the document's tier and what removes it, and a pain with no column gets one, as a goal does | the user, 2026-12-16 |
+| the format names the document's kind and its mark; the document an install writes holds the mark and one line in the opening's place, and tells nothing of how it is kept | the user, 2026-12-21 |
 
 ## Moments
 
@@ -95,7 +96,7 @@ check fails.
 |---|---|
 | instruction file | `.agents/skills/product/SKILL.md` |
 | format shelf | `.agents/skills/product/PRODUCT-FORMAT.md` |
-| arrival shelf | `.agents/skills/product/PRODUCT-ARRIVAL.md` |
+| arrival shelf, with the `root` block that declares the purpose root | `.agents/skills/product/PRODUCT-ARRIVAL.md` |
 | this doc | `.agents/mechanisms/product/product.md` |
 | its rules file | `.agents/mechanisms/product/product.rules.md` |
 | the maintainer | `.agents/scripts/gw/product.py` |

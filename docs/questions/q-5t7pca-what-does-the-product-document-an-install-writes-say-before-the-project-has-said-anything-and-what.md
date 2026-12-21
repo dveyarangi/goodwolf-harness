@@ -1,8 +1,9 @@
 # q-5t7pca What does the product document an install writes say before the project has said anything, and what takes that away once it has?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-5wbvz6
-- **state** open
+- **state** closed:decided
+- **answer** [.agents/mechanisms/product/product.md](../../.agents/mechanisms/product/product.md) — the user, 2026-12-21
 - **rung** self-improvement: a rule
 - **opened** 2026-12-16T17:01:55Z
 - **struck** 1, last 2026-12-21T07:26Z
@@ -71,8 +72,7 @@ is written, so that writing the opening replaces it.
 Decided by the person, 2026-12-21, shown the three texts and the straw dog's cost: «Да, простой
 строкой». The paragraph goes from the seeded document and the plain line stands in the opening's
 place; the format says the document carries its kind under its title; core's document takes the
-mark in the store's form. The shelf's head is being rewritten by the session that holds the
-seeding of roots, and the block is changed once that has landed.
+mark in the store's form.
 
 Two ways were weighed beside it. No line at all is one part fewer, and takes back the place
 accepted for the opening. A report by the check on a line left in a filled document, which
@@ -101,11 +101,10 @@ format's own sentence on the opening, so that the opening is worded once:
 > *Not yet said: what the project is for, and in one line what it does — whom it serves and which
 > of their pains it relieves.*
 
-Landed 2026-12-21: the format's sentence and the mark in core's document. Left: the shelf's block,
-the wrapper bound to this question taken off it, and a row in the mechanism's doc for the format
-naming the kind; both stand in files the session seeding the roots has changed and not committed,
-and are written when it has. Documents already seeded are their projects' own and no update changes
-them; their keepers are told through the session that keeps core's boundary with the other trees.
+Landed 2026-12-21: the format's sentence, the mark in core's document, the shelf's block with the
+wrapper bound to this question taken off it, and a row in the mechanism's doc among those that say
+who decided each rule. Documents already seeded are their projects' own and no update changes them;
+their keepers are told through the session that keeps core's boundary with the other trees.
 
 What both agents decided alone outside this change is
 [q-ycdjv3 what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to](q-ycdjv3-what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to.md),

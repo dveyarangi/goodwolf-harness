@@ -8,7 +8,7 @@
 - **rung** development: a product slice, self-improvement: the method
 - **lean** 2026-10-14: [01-0040.0030 a-decided-purpose-question-opens-its-building](../tickets/done/01-0040.0030-a-decided-purpose-question-opens-its-building.md), [01-0040.0035 an-existing-project-gets-a-product-document-the-check-can-read](../tickets/done/01-0040.0035-an-existing-project-gets-a-product-document-the-check-can-read.md) and [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md) done — allocation as U2 and U3, the document written when absent, the queue rendering; [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) and [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left; q-3o5xai open on 01-0010.0175
 - **opened** 2026-10-12T16:04:11Z
-- **struck** 3, last 2026-10-24T23:27Z
+- **struck** 4, last 2026-12-21T08:13Z
 
 ## Where it stands
 

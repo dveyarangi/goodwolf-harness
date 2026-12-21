@@ -7,18 +7,13 @@ mechanism declares, and `product.py`'s seed the document written where a tree ha
 What is this project for?
 ```
 
-<straw-dog question="q-5t7pca">
 ```product-document
 # What this project is for
 
 - **record of** what must always hold
 
-The project's account of what it is for, in the product format: the pains it relieves, the goals
-it must not lose, the causes, and the answers. Nothing is decided yet; each answer lands here as a
-row when a question under *What is this project for?* is decided.
-
-Above its sections it says what the project is for, and in one line whom it serves and which of
-their pains it relieves — not yet said.
+*Not yet said: what the project is for, and in one line what it does — whom it serves and which
+of their pains it relieves.*
 
 ## Pains
 
@@ -31,4 +26,3 @@ their pains it relieves — not yet said.
 | answer | causes | waits on |
 |---|---|---|
 ```
-</straw-dog>
