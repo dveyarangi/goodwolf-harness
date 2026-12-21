@@ -6,7 +6,7 @@
 - **owner** [01-0040 a-projects-account-stays-in-agreement-with-its-work](../tickets/01-0040-a-projects-account-stays-in-agreement-with-its-work.md)
 - **realizes** A50 "The product document kept in step with the work"
 - **rung** development: a product slice, self-improvement: the method
-- **lean** 2026-10-14: [01-0040.0030 a-decided-purpose-question-opens-its-building](../tickets/done/01-0040.0030-a-decided-purpose-question-opens-its-building.md), [01-0040.0035 an-existing-project-gets-a-product-document-the-check-can-read](../tickets/done/01-0040.0035-an-existing-project-gets-a-product-document-the-check-can-read.md) and [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md) done — allocation as U2 and U3, the document written when absent, the queue rendering; [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) and [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left; q-3o5xai open on 01-0010.0175
+- **lean** 2026-10-14: [01-0040.0030 a-decided-purpose-question-opens-its-building](../tickets/done/01-0040.0030-a-decided-purpose-question-opens-its-building.md), [01-0040.0035 an-existing-project-gets-a-product-document-the-check-can-read](../tickets/done/01-0040.0035-an-existing-project-gets-a-product-document-the-check-can-read.md) and [01-0040.0050 the-queue-shows-what-each-item-realizes](../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md) done — allocation as U2 and U3, the document written when absent, the queue rendering; [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) and [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left; q-3o5xai open on 01-0010.0175
 - **opened** 2026-10-12T16:04:11Z
 - **struck** 4, last 2026-12-21T08:13Z
 
@@ -36,7 +36,7 @@ the check of the document's form,
 [01-0040.0080 the-check-holds-the-form-the-format-states](../tickets/done/01-0040.0080-the-check-holds-the-form-the-format-states.md).
 
 **Open.** Roots seeded from their mechanisms,
-[01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), Ready, on
+[01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), Ready, on
 [q-52itgx](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md); the
 root README told from the document,
 [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), its

@@ -2796,6 +2796,16 @@ class DeclaredRoots(RepositoryCase):
         self.assertIn(reason, str(refused.exception))
         self.assertFalse((self.root / STORE).exists())
 
+    def test_a_declared_root_named_between_worded_ones_is_seeded_between_them(self) -> None:
+        self.write(SHELF, shelf(FIXTURE_ROOTS[1], f"from {DECLARING}", FIXTURE_ROOTS[2]))
+
+        self.seeded()
+
+        self.assertEqual(
+            [FIXTURE_ROOTS[1], DECLARED, FIXTURE_ROOTS[2]],
+            [read.question for read in questions.read_store(self.root).roots],
+        )
+
     def test_a_declared_root_is_seeded_in_the_place_the_store_shelf_names_it(self) -> None:
         written = self.seeded()
 

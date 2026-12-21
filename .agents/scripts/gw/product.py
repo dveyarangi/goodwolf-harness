@@ -41,7 +41,7 @@ DOCUMENT = "docs/product.md"
 ANSWERS = "## Answers"
 ARRIVAL = ".agents/skills/product/PRODUCT-ARRIVAL.md"
 _ARRIVAL_BLOCK = re.compile(r"^```product-document\n(?P<said>.*?)^```", re.M | re.S)
-# TODO q-ggpx2r: the store's shelf words the structure root, until the development method
+# TODO q-5wbvz6: the store's shelf words the structure root, until the development method
 # declares the root it owns.
 STRUCTURE_ROOT = "How is this project built?"
 _USAGE = "usage: product.py --check | --coverage | --tickets"

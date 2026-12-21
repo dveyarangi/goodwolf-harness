@@ -27,8 +27,9 @@ ineffective, wasteful or destructive in the structure; and seeing what the model
 landscape, which can move both the others. *What is this project?* is what the three answer
 together, never an entry. How one root's answers bear on another's is the project's own, so
 nothing fixes it. A line of the shelf's `roots` block is a root's words, or `from <shelf>`: the
-root that shelf declares, the one line of its `root` block, a grammar the store owns — so a root
-worded with a leading lowercase `from ` is read as a declaration. <straw-dog question="q-o3ps2o">A
+root that shelf declares, the one line of its `root` block, a grammar the store owns
+*(the person, 2026-12-21)* — so a root worded with a leading lowercase `from ` is read as a
+declaration. <straw-dog question="q-o3ps2o">A
 shelf a line names is always there: a named declaration that is missing is a damaged tree, and the
 seed refuses it rather than seed a store short, which could not be seeded again.</straw-dog>
 
@@ -191,7 +192,7 @@ roles, is an open question of the store.
 
 - **A fresh store's roots** — *what it intends to become* — read by the first session's `/recall`
   and every window after, before the project has written a question of its own; worded on the
-  shelf, written by the script, the project's from then on.
+  shelf or by the mechanism a line of it names, written by the script, the project's from then on.
 - **The entries** — *what it intends to become, what happened once closed* — read by the script at every window, wake, path, call and check, by a
   person through `--tree`, by the product mechanism's script, which asks `realizes` for each
   question's trace link — a part the store keeps as written and never resolves — and by the other

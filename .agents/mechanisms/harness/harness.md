@@ -24,7 +24,8 @@ the whole held to the leak rule the origin's check applies.
 
 **Three things outside the manifest are written, each only when absent**, all read by a fresh
 tree's first session before anything has been written into it: a store's roots, into a store
-holding no entry, which the questions mechanism's script writes from its shelf, the install only
+holding no entry, which the questions mechanism's script writes from its shelf and the declarations
+it names, the install only
 calling it; the product document, which the product mechanism's script writes from its shelf
 the same way; and the local file, holding no rule until the person's answers fill it, which the
 injector writes and reads as nothing to install, so a first install arrives with every gate passed

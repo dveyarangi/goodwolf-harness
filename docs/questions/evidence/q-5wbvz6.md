@@ -105,7 +105,7 @@ Of the draft split of the accepted spec, [01-0040](../../tickets/01-0040-a-proje
 the questions that realize an answer (the trace link, the document's format, the check rendering
 coverage, the mechanism declared with `/product`), [01-0040.0020](../../tickets/done/01-0040.0020-drift-between-the-document-and-the-work-is-found.md) drift found, [01-0040.0030](../../tickets/done/01-0040.0030-a-decided-purpose-question-opens-its-building.md) allocation,
 [01-0040.0040](../../tickets/done/01-0040.0040-this-trees-account-runs-on-the-mechanism.md) this tree's account on the mechanism, [01-0040.0050](../../tickets/done/01-0040.0050-the-queue-shows-what-each-item-realizes.md) the queue shows what each item realizes,
-[01-0040.0060](../../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) seeded roots from their mechanisms, [01-0040.0070](../../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) the README told from the document, 01-0040.0080 a
+[01-0040.0060](../../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) seeded roots from their mechanisms, [01-0040.0070](../../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) the README told from the document, 01-0040.0080 a
 release note says which answers moved; and the re-cut of the release family.
 
 ### Impact
@@ -129,7 +129,7 @@ release note says which answers moved; and the re-cut of the release family.
   shipped the root README as the front page since 2026-10-14, one document; q-kkw47n's
   decision 1.
 - **The harness's doc names who words the roots** — its *Relies on* row says the questions
-  mechanism *owns the store and words its roots*. [01-0040.0060](../../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) changes that row.
+  mechanism *owns the store and words its roots*. [01-0040.0060](../../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) changes that row.
 - **No edge line is written for the store's new part.** The occasion rule is [01-0010.0185](../../tickets/01-0010.0185-an-edge-change-writes-its-line.md)'s, not
   built; the part ships to every recipient as [01-0010.0145](../../tickets/done/01-0010.0145-core-scripts-under-one-directory.md)'s script move did, unannounced. Compatible
   because optional — say so in [01-0040.0010](../../tickets/done/01-0040.0010-an-answers-coverage-is-read-from-the-questions-that-realize-it.md), and let [01-0010.0185](../../tickets/01-0010.0185-an-edge-change-writes-its-line.md) replay it.
@@ -146,7 +146,7 @@ release note says which answers moved; and the re-cut of the release family.
 ### Recommendation
 **Narrow.** 01-0040.0080 builds the coverage that moved since a release before any release exists: its
 only reader is [01-0010.0190](../../tickets/01-0010.0190-core-is-published-as-a-release.md)'s note, still Planned. Fold it into the re-cut [01-0010.0190](../../tickets/01-0010.0190-core-is-published-as-a-release.md), where the
-reader is built. [01-0040.0060](../../tickets/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) generalises seeding with one concrete shape, the product mechanism's root;
+reader is built. [01-0040.0060](../../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) generalises seeding with one concrete shape, the product mechanism's root;
 it is small, so keep it, late. The rest proceeds.
 
 **Second pass, on the narrowed split** (01-0040.0080 folded into [01-0010.0190](../../tickets/01-0010.0190-core-is-published-as-a-release.md)): proceed — every slice's
