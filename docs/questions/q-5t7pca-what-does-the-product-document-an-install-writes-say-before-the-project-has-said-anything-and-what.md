@@ -4,7 +4,6 @@
 - **part of** q-5wbvz6
 - **state** open
 - **rung** self-improvement: a rule
-- **asks** the person, 2026-12-16
 - **opened** 2026-12-16T17:01:55Z
 - **struck** 1, last 2026-12-21T07:26Z
 
@@ -68,6 +67,12 @@ seed binding the wrapper to its id; that seeding falls in
 [q-52itgx how-does-a-store-seed-the-roots-its-installed-mechanisms-declare](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md),
 which another session holds. Recommended as before: the plain line, which stands where the opening
 is written, so that writing the opening replaces it.
+
+Decided by the person, 2026-12-21, shown the three texts and the straw dog's cost: «Да, простой
+строкой». The paragraph goes from the seeded document and the plain line stands in the opening's
+place; the format says the document carries its kind under its title; core's document takes the
+mark in the store's form. The shelf's head is being rewritten by the session that holds the
+seeding of roots, and the block is changed once that has landed.
 
 Two ways were weighed beside it. No line at all is one part fewer, and takes back the place
 accepted for the opening. A report by the check on a line left in a filled document, which
