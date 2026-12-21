@@ -269,8 +269,9 @@ have, are put to the person with it.
 session for what its own work needed and left the way to it; the session chose a load-bearing
 contract that crosses zones, promised it to the peer and had a subagent build it on a branch. The
 person stopped it twelve minutes later, and nothing landed. The rung was read from who asked — the
-case the rewording landed at b153b4e9 names; whether the recipient's copy carried that rewording on
-the day, the report does not say. The strike bears on the amendment as proposed, fimonitor's own
+case the rewording landed at b153b4e9 names, and the recipient's copy carried it on the day, its
+core standing at 6603f023, entry contract v157, as fimonitor's orchestrator told and the entry file
+at that commit shows: the rule was in place and did not fire. The strike bears on the amendment as proposed, fimonitor's own
 reading: the pre-commit check would not have held, the choice having gone out as a promise to a
 peer and as code on a branch, with no load-bearing record written. Sent up on the person's word
 «Да, перешли», 2026-12-21, as fimonitor's orchestrator reported it.
