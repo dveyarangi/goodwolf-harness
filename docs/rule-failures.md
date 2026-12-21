@@ -19,6 +19,49 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A glossary entry grew into an account of its thing, a sentence at a time, and no pass met it — 2026-12-21
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-5 · 2026-12-21T07:14Z — a fimonitor session, as fimonitor's orchestrator reported it; registered in fimonitor's own register as *A glossary entry grew into architecture, a dated sentence at a time — 2026-12-21*.
+
+**Rules in play:** `/maintain`'s *One home per fact* — "Replace a restatement with a pointer";
+the method glossary's *Definition* — "What a word means, held by a glossary"; these two as
+fimonitor names them. The keeper adds two: the glossary format's *Keep definitions tight* — "One
+or two sentences max. Define what it IS, not what it does"; and `/align`'s *Update glossary.md
+inline* — "The glossary holds terms and nothing else".
+
+**What happened.** An entry of a project's glossary had grown, a sentence at a time, into an
+account of its thing: what it does, whose it is and why, what its truth is — most of it restating
+the project's architecture document. A session added one more such sentence. The person stopped
+it — «зачем нам описание архитектуры в словаре» — and asked: «почему maintain этим не
+занимается?». On their word the entry was cut to its meaning; a sweep then cut six more the same
+way, each left pointing to the architecture or to an edge record. The nightly passes with no
+person had run over the whole tree all the while the entries grew.
+
+**Why it did not fire.** The keeper's reading, from core's text; fimonitor sent the case alone.
+
+- At the writing: the bound stands in a format file of `/align`, read when a term is first
+  resolved. A sentence added later, by any step, meets nothing that names it.
+- At the pass: a pass with no person re-checks what `maintain.py --check` reports due and sweeps
+  for text that contradicts the decisions landed since the last sweep. An entry that restates the
+  architecture contradicts no decision. *One home per fact* is applied in a declared scope, and
+  the glossary stands in no mechanism's: what the glossary mechanism owns is
+  [q-pdmw3a what-does-the-glossary-mechanism-own](questions/q-pdmw3a-what-does-the-glossary-mechanism-own.md)'s,
+  open, so nothing reports it due.
+- No script reads a glossary entry. By a rough count on 2026-12-21, 24 of the 70 entries of
+  core's own method glossary run past two sentences.
+
+**Proposed amendment**, the keeper's, for the sessions whose mechanisms these are: a check, the
+bound being countable. A script reads each glossary entry and reports one whose definition runs
+past two sentences; the commit that adds the third sentence meets it, not a pass weeks later. Its
+limit: it counts length, not restatement — a two-sentence entry that restates the architecture
+passes, and stays a reader's under *One home per fact*. Whose the check is waits on q-pdmw3a
+what-does-the-glossary-mechanism-own; the format stands in the practice's skill, the pass is the
+maintenance's. Sent to both sessions 2026-12-21.
+
+**Disposition:** open.
+
 ## A document's reader was told as a fact, read off the rules that point agents to it — 2026-12-20
 
 **Source, no case yet:**
