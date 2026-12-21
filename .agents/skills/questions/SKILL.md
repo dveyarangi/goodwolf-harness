@@ -22,12 +22,15 @@ Asked where things stand mid-session: `questions.py --wake --session <tag>`; it 
 ## The calls
 
 `questions.py <call> … --session <tag>`, one event each, written whole or refused with its reason;
-`--help` lists the calls, and after a call says what it takes. `unask` is called as the decision is
+`--help` lists the calls, and after a call says what it takes. `ask` takes no text: what is asked
+stands in the entry's `Where it stands`, written before the mark. `unask` is called as the decision is
 recorded on the question, or, where nothing else waits on it, as a wait is sent to the session a
 part was cut for. A refused call is fixed and called again in the same turn.
 
 Free text goes in single quotes, which neither bash nor PowerShell expands; a text holding an
-apostrophe goes in double quotes, with no backtick or `$` inside.
+apostrophe goes in double quotes, with no backtick or `$` inside. A text holding both, as a
+`realize` naming an answer whose name has an apostrophe, goes in bash in double quotes, each inner
+double quote escaped: `"A7 \"It's here\""`.
 
 ## A raised question
 
