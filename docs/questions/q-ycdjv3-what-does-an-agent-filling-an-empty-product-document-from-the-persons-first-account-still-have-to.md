@@ -40,4 +40,11 @@ having said. The row the check passes over is its own question,
 [q-kuhq5d is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer](q-kuhq5d-is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer.md).
 
 The agents' reports came back into the session that ran the trial and were kept in no file; what
-is told of them stands here. Nothing is proposed so far.
+is told of them stands here.
+
+The judge of that trial, asked for notes on wording and given no reading of the builder's, offered
+two that fall here, neither weighed so far. For the format's sentence on the opening: «Above its
+sections it opens with two statements: what the project is for; then, in one sentence, what it
+does — whom it serves and which of their pains it relieves. They replace the *Not yet said* line
+an install leaves there.» For the title, which neither format settles: one clause saying whether
+it stays `# What this project is for` or takes the project's name.

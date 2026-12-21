@@ -1,8 +1,6 @@
 # What the harness is for
 
-**Kind:** what must always hold — the pains, the goals, the causes and the answers, in the product
-format. How much of each answer is built is read from the questions that realize it, never
-written here.
+- **record of** what must always hold
 
 **What it is for.** A harness that keeps an agent's work coherent on any task that needs a memory
 of its own and holds a moving target — research, learning, a diary, development. It gives that

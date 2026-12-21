@@ -3,6 +3,9 @@
 One document per project, at `docs/product.md`. Tier 2: read when the
 project is told from it or an answer lands. Kept by design; its history is git's.
 
+Its kind is *what must always hold*; it carries it as `- **record of** what must always hold`,
+the line after its title.
+
 Above its sections it says what the project is for, and in one line what it does: whom it serves
 and which of their pains it relieves.
 

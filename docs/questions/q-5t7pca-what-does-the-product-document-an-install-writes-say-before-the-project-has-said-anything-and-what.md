@@ -79,7 +79,35 @@ accepted for the opening. A report by the check on a line left in a filled docum
 DriftSense's session proposed, is one part more, and the four documents show that words grown false
 are cut without it.
 
-Once accepted: the shelf and the format are changed and tried on a fresh agent that fills the
-document, and core's document is brought to the mark. Documents
-already seeded are their projects' own and no update changes them; their keepers are told through
-the session that keeps core's boundary with the other trees.
+Tried on 2026-12-21, before anything was written into core: two trees installed from core, one as
+it stood and one with the plain line and the format's sentence, each filled by a fresh agent from
+one account of a made-up project. Both documents came out in one shape and passed the check, and
+neither kept a seeded sentence. What differed is what each agent ruled on alone: with the
+paragraph, which of its clauses are placeholders and which stand; with the line, only that the
+line is replaced and not kept beside the opening.
+
+A judge given the two trees and the agents' remarks, and no reading of the builder's, found for the
+line and for the format's sentence. The first it rests on the paragraph restating the skill, the
+mechanism's doc and the rule on how an answer lands, half of one sentence turning false at the
+first row and the other half looser than the format beside it; the second on the glossary's *Kind
+of record*, by which a format declares the kind of its records. It marks the evidence thin: both
+agents were careful, the stale sentence the change is meant to prevent was produced by neither,
+and nothing tells a filler that the line is replaced.
+
+Taken from its notes on wording. The format's sentence names the kind and places the mark as the
+ticket's and the session record's formats do, the line after its title. The plain line mirrors the
+format's own sentence on the opening, so that the opening is worded once:
+
+> *Not yet said: what the project is for, and in one line what it does — whom it serves and which
+> of their pains it relieves.*
+
+Landed 2026-12-21: the format's sentence and the mark in core's document. Left: the shelf's block,
+the wrapper bound to this question taken off it, and a row in the mechanism's doc for the format
+naming the kind; both stand in files the session seeding the roots has changed and not committed,
+and are written when it has. Documents already seeded are their projects' own and no update changes
+them; their keepers are told through the session that keeps core's boundary with the other trees.
+
+What both agents decided alone outside this change is
+[q-ycdjv3 what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to](q-ycdjv3-what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to.md),
+and the row the check passes over is
+[q-kuhq5d is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer](q-kuhq5d-is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer.md).
