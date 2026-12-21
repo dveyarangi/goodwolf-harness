@@ -39,8 +39,8 @@ Each also marked a wait on the purpose root for which pain each answer serves, t
 having said. The row the check passes over is its own question,
 [q-kuhq5d is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer](q-kuhq5d-is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer.md).
 
-The agents' reports came back into the session that ran the trial and were kept in no file; what
-is told of them stands here.
+The agents' reports came back into the session that ran the trial and stand in no file of the
+tree; that session reads them again from its host's transcript. What is told of them stands here.
 
 The judge of that trial, asked for notes on wording and given no reading of the builder's, offered
 two that fall here, neither weighed so far. For the format's sentence on the opening: «Above its
