@@ -22,3 +22,11 @@ the head table, the decisions table, the frames of proposed text, which the entr
 every tree whatever its debug setting — is a default as the voice and the commit convention are. A
 project with a voice of its own (xuanxue-cabinet's `VOICE.md`) replaces it; the replaced default
 leaves, it does not stand beside.
+
+## A fresh tree has no voice — 2026-12-21
+
+From the product's session, by message, 2026-12-21, of a trial it ran with two fresh agents in
+trees freshly installed from core at cd216f5d: no project voice stands in a fresh tree — the entry
+file sends the reply's voice to the local rules, which are empty there. As that session told it;
+the agents' reports were kept in no file. The rest of what the agents met:
+[q-z6aomq what-tells-a-session-that-it-woke-in-a-tree-whose-first-install-was-never-closed](../q-z6aomq-what-tells-a-session-that-it-woke-in-a-tree-whose-first-install-was-never-closed-core-in-place-the.md).
