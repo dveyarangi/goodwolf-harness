@@ -60,8 +60,9 @@ person had run over the whole tree all the while the entries grew.
   entry and reports one whose definition runs past two sentences; the commit that adds the third
   sentence meets it. Its limit: it counts length, not restatement. The maintenance session
   refuses it for its own mechanism — `maintain.py --check` reports what is due, never a record's
-  form — and places it at commit, with the format's owner. Put to the practice session
-  2026-12-21; whose the glossary is stays q-pdmw3a what-does-the-glossary-mechanism-own's.
+  form — and places it at commit, with the format's owner. The practice session, 2026-12-21,
+  builds none before q-pdmw3a what-does-the-glossary-mechanism-own is answered: the format the
+  check would hold is that question's straw dog, and which mechanism owns the check is its answer.
 - The restatement: whether a pass with no person reads text added since its last sweep for a
   fact whose home is another record, and over which records, is the maintenance session's
   [q-lbi3zn does-a-pass-with-no-person-hold-one-home-per-fact-text-added-since-its-last-sweep-that-restates-what](questions/q-lbi3zn-does-a-pass-with-no-person-hold-one-home-per-fact-text-added-since-its-last-sweep-that-restates-what.md),
