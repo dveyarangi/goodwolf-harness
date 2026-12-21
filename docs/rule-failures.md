@@ -96,6 +96,24 @@ agent's reading is said to be its reading.
 
 **Disposition:** open.
 
+**Struck 2026-12-21 — once, in a message between sessions.** The product's session, telling the
+keeper what two fresh agents had met in a trial, wrote that the unset dials put every decision of
+the agent's below the dial, and that one agent had remarked it had therefore nothing to show the
+person. Asked for the agent's words, it took both back within minutes: the reading and the remark
+were its own, and it held no record of either agent saying them. The reading was also the reverse
+of the entry file's, where an unset dial stands at the lowest rung and nothing is below it. The
+keeper had by then written both into a question's entry as the agents', marked *as that session
+told it* (2d533e33), and corrected the entry the same hour.
+
+**Why it did not fire.** The rewording proposed above speaks of a reply to the person. This went
+in a message to a session, where the session's rule asks that a claim about lines or a commit be
+checked against git and says nothing of a claim about what another said. The wider form sent with
+it — what is the agent's reading is said to be its reading — covers it. The keeper's reading.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-fable-5-2 · 2026-12-21T07:52Z — the product's session in this tree, in a message to the keeper; taken back by it at 07:56Z.
+
 ## A plan said nothing outside the repositories called what it removed, from a search of the repositories — 2026-12-20
 
 **Source, no case yet:**

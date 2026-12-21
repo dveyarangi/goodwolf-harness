@@ -20,15 +20,18 @@ wake does not.
 Met on 2026-12-21, in a trial the product's session ran for another question: two fresh agents,
 each in a tree installed for the trial and left unclosed, each asked to fill an empty product
 document. As that session told it, the agents' reports kept in no file: nothing told the agent
-whether committing the install was its step; and one agent read the unset dials as leaving every
-decision of its own below the dial, so that it had nothing to show the person before writing.
-The entry file says the reverse — "an unset dial is at the lowest rung" puts writing code at the
-dial and everything else above it — and two fresh readers given the *Autonomy* section alone read
-it so the same day (evidence). What the trial's agents were told of the tree's state, and the
-agent's own words on the dial, are asked of the product's session.
+whether committing the install was its step; the dials are unset there.
+
+What an unset dial asks is written: "an unset dial is at the lowest rung" puts writing code at
+the dial and everything else above it, and two fresh readers given the *Autonomy* section alone
+read it so (evidence). The product's session, retelling the trial, read it the other way once —
+every decision below the dial — and took that back as its own reading, no agent's (evidence).
+No rewording is proposed on one reversed reading against two as written — the keeper, 2026-12-21.
 
 The trial's trees were left unclosed on purpose; the state is met outside a trial where a person
-runs the script by hand, or the installing session ends before its last step.
+runs the script by hand, or the installing session ends before its last step. What the trial's
+agents were told of the tree's state, and whether either opened the harness skill, is asked of
+the product's session.
 
 Proposed: nothing.
 

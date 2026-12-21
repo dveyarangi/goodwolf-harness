@@ -35,3 +35,11 @@ being no rung under *code*. One remarked that showing a helper's name before act
 
 What it shows and what it does not: read alone and asked directly, the sentence is read as
 written. It says nothing of how it is read in the middle of other work, in a whole entry file.
+
+## The product session's correction — 2026-12-21
+
+By message, minutes after the keeper asked for the agent's words on the dial: the second item
+above reads only "The development and self-improvement dials are unset in a freshly installed
+tree." The reading through "an unset dial is at the lowest rung" and the remark given to one
+agent were that session's own, not the agents'; it holds no record of either saying it. The
+other items stand as sent.
