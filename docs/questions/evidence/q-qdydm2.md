@@ -23,3 +23,192 @@ The keeper's check of the first in core, the same day, by a search for the mark'
 `**record of**`, *Of the kind* — over each file: `docs/rule-failures.md`, `docs/glossary.md`,
 `.agents/glossary.md`, `docs/architecture.md` and `docs/research/entry-contract-findings.md` carry
 none on themselves.
+
+## The person's words — 2026-12-21
+
+Gathered on 2026-12-21 as the entry was rewritten; said on 2026-12-20 and after, in this order.
+Direction and corrections; none decides a form.
+
+Before the talk, as the entry carried them:
+
+The person, 2026-12-20, in DriftSense, relayed word for word by its RnD Envoy and Harness sessions:
+"Anything agent generates or updates have two edges - who and at which moment they are written and
+read. Both must be specified always, in addition to our other doc rules, like single source of truth
+and the split by evidence/history/what is/etc. Those define the reader too. And then the docs can be
+roughly be categorized to derivative and "originatives" (or perhpas "collaborative"). document must
+always specify what it is built upon, if it is derivative. the derivatives are rewriten when their
+origin is rewriten. and it can be chained. so reader of a doc can be a derivative, for example, not
+just other agent or human. And then some docs can be collaborated upon - multiple agents can write -
+in which case all agents/humans (though we should not rely on latter do the right thing always :))
+written must be aware of this metastructure rules, right? such documents are never derivative, but
+they can be built upon just the same as others, and must have all the reader/writer props specified
+all the same. Now I want you to propagate this to harness core and ask it to revise its memory
+keeping rules to make this explicit, precise and "core" by itself."
+
+To the keeper the same day: "I need you to look wider here, as our rules tiering and probably
+other mechanisms serve the same purpose. we need to distill it". And, on the keeper's first form:
+"the idea here is not to add more rules, but to collapse and generalize existing ones. note: record
+can name who writes it until it is not collaborative - then it cannot really know heads on. there
+still should be a permission structure to it. the basic one - anyone who writes must know the
+metarules. and we cannot always know who exactly reads. document can "declare" itself - what it
+contains - and agents usually reach it by grep or semantic search - unless is tiered explicitly. the
+reach by grep is also kind of a tier, it seems. the point here is that we must make the document
+structure and dependencies and permissions visible and explicit, not just vaguely emerging from
+scattered rules".
+
+In the talk, each to the keeper:
+
+1. "stop executing and recording decisions for a moment , I need a discussion here ) please lets
+   discuss this first, share your thoughts and how you see it from the scratch"
+2. "feels like you took the collapse too literally. the idea was to make sure the rules are
+   coherent and in one place. that we do not add more rules over existing ones, but make existing
+   ones derived from higher-order structure."
+3. "before changing X, load Y - looks like it still stands, exactly for the need for the writer to
+   read rules, for example. or for updater of derivative to read the origin. but the rule itself
+   can be generic and wide"
+4. "When you say the structure must be visible - visible for agents, the tree/graph you described
+   being specified - or extractable mechanically from the documents and beall-inclusive, whatever
+   is the best implementation for it. visible - defined WHEN it gets in, when and by whom in must
+   or can be changed, etc"
+5. "description of the life of a written thing - and of the actors around it."
+6. "yes, five questions seem the right basis. all around - looks better, however, every "when" must
+   have a "how", preferably mechanical one :)"
+7. "must change - basically, what becomes "due" perhaps is not a mechanism, but a document?"
+8. On "what exists: rederived, never edited by hand": "that seems to be counterproductive. it means
+   we rederive the architecture from code, for example. but architecture docs are derivative in
+   sense that db index is derivative - it is, but it is not meant to be rederived each request, but
+   maintained. more over, architecture may enclose invariants that guide the code, not just
+   describe it, we should think how we handle this too, perhaps by separation"
+9. "closed question is "what happened" type, no?"
+10. "Due belongs to the document - derivative becomes due when what it stands on changes, as simple
+    as that, no?"
+11. "but the answer of closed question never supposed to live in it, it supposed to be propagated
+    to its home. isn't it now?"
+12. On whether a recorded decision is a thing others stand on: "not really. I make errors. also
+    many decisions are exploratory in nature - feel free to check this out - we make decision to
+    see how things will unfold, when neigher me nor you can forsee the full expanded structure from
+    the point in time the decision is taken. note how it links us back to the "expansion" rule
+    failure. its notion should be incorporated here. the expansion  or impact analysis seem to be
+    cornerstone of the work expressed by those documents. the entire document dynamic is basically
+    "expansion" of initial abstraction. track this down properly, try to generalize"
+
+## What the keeper withdrew, and why — 2026-12-21
+
+- **A direction written as a decision.** The entry of 2026-12-20 read "**Decided, the person,
+  2026-12-20:** nothing is added beside the existing rules; they are collapsed into the form and
+  said as its cases." The person's words were direction. The maintenance sweep of 2026-12-21 found
+  the same, and that no `## Decisions` item held it and two of the three choices stood beside it:
+  [sweep-2026-12-21-1e4f5d4ba2](../../mechanisms/sweep-2026-12-21-1e4f5d4ba2.md).
+- **Three forms in three writings, each put to the person, each reshaped by their answer.**
+  Registered as a strike of *Answers proposed four times on a question whose parts were not
+  unfolded — 2026-10-09* in [the register](../../rule-failures.md). The last of them, as it stood:
+
+**The form, the keeper's wording after the person's notes, proposed.** A written thing shows four
+things on itself, and no party by name:
+
+- **what it is** — what it holds, in the words a search for it would be made in;
+- **built on** — its footing, and which side is right when the two disagree; nothing written, for
+  an origin;
+- **written under** — the rules whoever writes it must have in context, and whether a script alone
+  writes it, one holder, or any who has those rules;
+- **reached by** — put into context, named by an instruction at its occasion, or found by search.
+
+A reader is not named: reach is, and a thing reached by search is as reachable as what it says it
+is. A writer is not named where several write: the rules they write under are. The first form's
+two edges, who writes and who reads, are withdrawn for these.
+
+To decide, in this order:
+
+1. **The four.** (a) What it is, built on, written under, reached by — recommended. (b) Other
+   lines, the person's to name.
+2. **Where they are seen.** (a) On the thing itself, a format their authored home for its records,
+   and the whole tree's map drawn by a script on request, never kept — recommended, the decision of
+   2026-10-08 widened from one line to four. (b) One file that lists every written thing.
+3. **The first thing built.** (a) The documents under no format, each carrying the four, with a
+   check — recommended, both failures stand there. (b) Nothing until the collapse is planned whole.
+
+- **"Collapse" read as reversing "before changing X, load Y"**, so that a document would point at
+  its rules. The person: the rule stands, generic and wide.
+- **"Only two things ever happen to a written thing: it gets into a context, and a context changes
+  it."** The person: a written thing is updated in place, rederived, or changed from outside. A
+  statement about agents said as if about documents.
+- **"What exists: rederived, never edited by hand."** The method glossary's *Kind of record* says
+  otherwise: "regenerated where a script can and rewritten by hand where none can".
+- **"A closed question's answer keeps governing."** The store, read 2026-12-21: 185 questions
+  closed as decided, each carrying an answer link; the first link of 100 goes to a method file, of
+  33 to another question, of 30 to a ticket or an RFC, of 22 to a project document.
+
+## What core holds of it, and what no home holds — 2026-12-20
+
+Moved from the entry as it stood on 2026-12-20. The table's left column speaks in the four lines
+since withdrawn.
+
+**What core holds of it, read 2026-12-20** from the method glossary, the mechanism format and the
+twelve mechanisms' docs. Each term below was made for its own occasion and is one case of the form:
+
+| of the form | core's term for it | where it reaches |
+|---|---|---|
+| reached by | *Tier*, *Tier 1*, *Tier 2*; a rule's `target`; a skill's description; the entry file's *Tier is paid by every session* and *A document informs* | instructions |
+| reached by | the mechanism doc's *What it produces, and who reads it*, in all twelve; a record's declared `tier`, when it is read | a mechanism's records |
+| reached by | the *Edge* record | readers outside the system |
+| written under, who | the `Mechanism:` line; *Part*; *Authority* and *Provenance*; the roles' zones; another session's work | files, rules, zones |
+| written under, when | the *Moments* table; a decision lands as it is made; `Where it stands` rewritten at three moments; the *Mark*; evidence appended and never rewritten | per mechanism |
+| built on, a script rewrites | *Installed block* from its *Rules file*; *Index*; *Due*; the window; the renderings | at install, or at every read |
+| built on, a hand rewrites | *Kind of record*'s *what exists*; an implementation under its *Documentation*; *Derived work*; an RFC under its ticket | noticed by the declared pairs and `passes.py --build` |
+| built on what is not yet written | *Straw dog* | rewritten when its question is answered |
+| built on, across trees | a recipient's copy of core; *Reconciliation* | the harness mechanism's update |
+| written under, by several | the question store; the session rows | every session, under the installed Q and S rules |
+
+What the form does that the terms do not: *Kind of record* says which side is right, and so the
+direction a repair runs, but not who makes it or when; *Tier* says when an instruction is read and
+is not said of a document; *who reads it* is declared per mechanism and names no moment of writing.
+
+**What no home holds:**
+
+- A document under no format names neither edge: `docs/research/`, a README, a manual. The register
+  entry of 2026-12-20 and DriftSense's manual are both this.
+- A derived thing a hand rewrites, outside the declared pairs and `passes.py --build`: nothing
+  notices that its footing moved.
+- A chain past one link:
+  [q-2t2gi2](q-2t2gi2-how-does-a-change-in-one-answer-reach-what-stood-on-it.md), open, another
+  session's.
+- A check. The mechanism format's *Records* asks three fields of every record and its two
+  diagnostics are not emitted; a search for its phrase finds one format, the ticket's, declaring
+  them.
+- The kind mark where *Kind of record* asks it. Core's own register, both glossaries, its
+  architecture and the entry contract's findings carry none, by a search for the mark's forms,
+  2026-12-20; DriftSense found the same of six of its records the same day. Where the mark
+  stands it names neither the footing nor who rewrites by hand.
+
+**Where the person's cut and core's part.** The person sorts documents; in core one file holds
+things of different footing — the entry file is its own sections, the installed blocks and the
+straw dogs. The unit the form is said of is a part of a file where a file holds several.
+
+## A trial on two architecture documents — 2026-12-21
+
+One subagent, reading only, sorted every statement of the architecture document of two recipient
+trees by *Kind of record*, with each tree's code in hand. The counts are its judgement, within
+about five.
+
+| kind | the first, 102 statements | the second, 37 |
+|---|---|---|
+| what must always hold | 73 | 2 |
+| what it intends to become | 10 | 9 |
+| what exists | 3 | 0 |
+| what happened | 0 | 0 |
+| mixed | 10 | 11 |
+| none fits | 6 | 15 |
+
+- The text cannot tell *what must always hold* from *what it intends to become*: the same present
+  tense, only the code decides, and the kind changes with no edit when the code lands. An intent
+  is not spent when reached; it becomes a rule.
+- About 75 of the first document's 102 statements end in the person's word and a date: their
+  footing is that word and other text, not code.
+- Separation by section fails — one section holds 97 of the 102. About 85 in 100 separate at a
+  single statement, and only with the code in hand.
+- No statement names a test. Of seven rules checked in the first tree, three were enforced and
+  tested, two obeyed with nothing mechanical behind them, two violated with nothing to catch it.
+- The second document marks its whole file *what must always hold*; 2 of its 11 principles are
+  built, and the code breaks one.
+- No decision in either is marked exploratory; the nearest are straw dogs and statements carrying
+  several dates.
