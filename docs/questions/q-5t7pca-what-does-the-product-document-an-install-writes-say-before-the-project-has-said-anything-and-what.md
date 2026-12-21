@@ -6,7 +6,7 @@
 - **rung** self-improvement: a rule
 - **asks** the person, 2026-12-16
 - **opened** 2026-12-16T17:01:55Z
-- **struck** 0, last 2026-12-16T17:01Z
+- **struck** 1, last 2026-12-21T07:26Z
 
 ## Where it stands
 
@@ -49,6 +49,25 @@ how the document is kept that the person asked about. Proposed with the line abo
 decision: the seeded document keeps the mark and says nothing else of how it is kept; the format
 says the document carries the mark under its title; core's document takes the mark in the store's
 form and loses the account after it.
+
+The person, 2026-12-21, on the paragraph: «с абзацем о том, как этот документ ведётся - а это
+разве не часть скила продукта? зачем дублировать ? разве что собакой». Read by the agent: the
+telling of how the document is kept is the product skill's and its format's, the seeded document
+does not repeat it, and the one form such text could keep there is a straw dog.
+
+What a straw dog would do there, read from the code on 2026-12-21. In core the shelf's block is
+wrapped already, bound to this question; the wrapper comes off as the shelf ships, so in a project
+the paragraph stands as plain text and nothing marks it provisional. A tag written inside the block
+survives shipping, tried in memory on the installer's shearing, so the seed could write a wrapper
+into the project's document. It has only the roots to bind it to: a seeded store holds its roots
+and nothing under them, their ids minted at the install. A straw dog is due once its question is
+decided or dropped, never while it is open, and the roots are open: bound to one, the wrapper would
+promise a retirement nothing brings. A question of its own for the opening, seeded under the
+purpose root, would bring it, at the cost of one more seeded question in every new tree and the
+seed binding the wrapper to its id; that seeding falls in
+[q-52itgx how-does-a-store-seed-the-roots-its-installed-mechanisms-declare](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md),
+which another session holds. Recommended as before: the plain line, which stands where the opening
+is written, so that writing the opening replaces it.
 
 Two ways were weighed beside it. No line at all is one part fewer, and takes back the place
 accepted for the opening. A report by the check on a line left in a filled document, which
