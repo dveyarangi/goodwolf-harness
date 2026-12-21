@@ -1,6 +1,11 @@
-# What the product document says before anything is decided
+# What the product mechanism gives a tree before anything is decided
 
-Machine input for `product.py`'s seed, read by nobody at session time.
+Machine input for two seeds, read by nobody at session time: the store's seed reads the root this
+mechanism declares, and `product.py`'s seed the document written where a tree has none.
+
+```root
+What is this project for?
+```
 
 <straw-dog question="q-5t7pca">
 ```product-document

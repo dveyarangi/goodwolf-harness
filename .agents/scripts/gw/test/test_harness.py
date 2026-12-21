@@ -60,8 +60,8 @@ PRODUCT_DOCUMENT = "docs/product.md"
 FIXTURE_PRODUCT = "# What the fixture is for\n\n## Answers\n\n| answer | causes | waits on |\n|---|---|---|\n"
 
 
-def product_arrival_text(said: str = FIXTURE_PRODUCT) -> str:
-    return f"# The fixture's empty product document\n\n```product-document\n{said}```\n"
+def product_arrival_text(said: str = FIXTURE_PRODUCT, root: str = "What is the fixture for?") -> str:
+    return f"# The fixture's empty product document\n\n```root\n{root}\n```\n\n```product-document\n{said}```\n"
 # The fixture's own words, never the shipped ones: an install seeding these proves the installer
 # carries no root of its own.
 FIXTURE_ROOTS = ("What is the fixture for?", "How is the fixture built?", "Where does the fixture live?")
@@ -2174,6 +2174,38 @@ class TheRoots(TwoTrees):
 
                 self.assertEqual(1, status)
                 self.assertIn(reason, report["refusals"][0])
+                self.assertEqual(before, self.target_snapshot())
+
+    def test_an_install_seeds_the_root_a_mechanism_declares_in_the_place_the_store_shelf_names_it(self) -> None:
+        declared = "What does the fixture's product mechanism say it is for?"
+        self.write(STORE_ARRIVAL, store_arrival_text(f"from {PRODUCT_ARRIVAL}", *FIXTURE_ROOTS[1:]))
+        self.write(PRODUCT_ARRIVAL, product_arrival_text(root=declared))
+        self.commit("the product mechanism declares its root")
+
+        status, report = self.run_harness("--install")
+
+        self.assertEqual(0, status, report)
+        self.assertEqual([declared, *FIXTURE_ROOTS[1:]], self.seeded_roots())
+
+    def test_a_ref_whose_declaring_shelf_cannot_say_its_root_is_refused_and_nothing_is_written(self) -> None:
+        for said, reason in (
+            (product_arrival_text().replace("```root\n", "```rooted\n"), "no `root` block"),
+            (None, "no shelf"),
+        ):
+            with self.subTest(reason=reason):
+                self.write(STORE_ARRIVAL, store_arrival_text(f"from {PRODUCT_ARRIVAL}", *FIXTURE_ROOTS[1:]))
+                if said is None:
+                    (self.root / PRODUCT_ARRIVAL).unlink(missing_ok=True)
+                else:
+                    self.write(PRODUCT_ARRIVAL, said)
+                self.commit("spoil the declaration")
+                before = self.target_snapshot()
+
+                status, report = self.run_harness("--install")
+
+                self.assertEqual(1, status)
+                self.assertIn(reason, report["refusals"][0])
+                self.assertIn(PRODUCT_ARRIVAL, report["refusals"][0])
                 self.assertEqual(before, self.target_snapshot())
 
 

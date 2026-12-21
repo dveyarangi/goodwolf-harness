@@ -751,12 +751,13 @@ def repository_stamped(text: str, ref: Ref, told: str) -> str:
 def _refuse_unless_the_roots_are_said(files: dict[str, str], ref: Ref) -> None:
     """A ref whose store shelf cannot say a fresh store's roots is refused while the shipment is
     built, before anything is written rather than partway through. Where the shelf sits and how
-    it is read are the questions mechanism's, asked of its script."""
+    it is read are the questions mechanism's, asked of its script; a shelf it names that declares a
+    root is read from the shipment, never from the tree being written into."""
     shelf = files.get(questions.STORE_ARRIVAL)
     if shelf is None:
         raise Refused(f"ship: {ref.announced} has no shelf at {questions.STORE_ARRIVAL}")
     try:
-        questions.arrival_roots(shelf)
+        questions.arrival_roots(shelf, files.get)
     except questions.Refused as refusal:
         raise Refused(f"ship: {ref.announced}: {refusal}") from refusal
 

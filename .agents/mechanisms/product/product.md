@@ -84,6 +84,7 @@ check fails.
 | installing this mechanism into a tree, with the rest of core | `.agents/scripts/gw/harness.py` | |
 | an install into a tree with no product document writing an empty one in the format | `.agents/scripts/gw/product.py` | |
 | wording the empty document an install writes | `.agents/skills/product/PRODUCT-ARRIVAL.md` | |
+| declaring the purpose root a new store is seeded with | `.agents/skills/product/PRODUCT-ARRIVAL.md` | |
 | an install meeting a product document in another form: left as the project's and reported, and the check saying it is not in the format | `.agents/scripts/gw/harness.py` | |
 | a project's existing account of what it is for brought into the format, by the person and the agent | — | <straw-dog question="q-3o5xai">not yet</straw-dog> |
 | removing this mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |

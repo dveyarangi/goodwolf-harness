@@ -20,7 +20,8 @@ is not in the format, and fails.
 
 The one write is `seed`, the installer's to call: where no file is at the document's path, the
 empty document its shelf words, `.agents/skills/product/PRODUCT-ARRIVAL.md`. Everything else
-writes nothing.
+writes nothing. The same shelf declares the purpose root, which the store seeds and `--check`
+finds by the words the shelf declares, read through the store's grammar.
 """
 
 from __future__ import annotations
@@ -40,9 +41,8 @@ DOCUMENT = "docs/product.md"
 ANSWERS = "## Answers"
 ARRIVAL = ".agents/skills/product/PRODUCT-ARRIVAL.md"
 _ARRIVAL_BLOCK = re.compile(r"^```product-document\n(?P<said>.*?)^```", re.M | re.S)
-# TODO q-52itgx: the store's shelf words these roots too, until each mechanism declares the
-# root it owns — the purpose root this one, the structure root the development method.
-PURPOSE_ROOT = "What is this project for?"
+# TODO q-52itgx: the store's shelf words the structure root, until the development method
+# declares the root it owns.
 STRUCTURE_ROOT = "How is this project built?"
 _USAGE = "usage: product.py --check | --coverage | --tickets"
 _LEAD = re.compile(r"^\*\*(A\d+) +([^*]*[^*\s])\*\*")
@@ -138,8 +138,9 @@ def check(root: Path) -> tuple[list[Note], list[Note], list[Answer]]:
     if in_format(text):
         diagnostics = _entry_problems(text) + _column_problems(text) + diagnostics
     store = questions.read_store(root)
-    purpose, structure = _root(store, PURPOSE_ROOT), _root(store, STRUCTURE_ROOT)
-    diagnostics += _link_problems(store, answers) + _binding_problems(store, answers, purpose)
+    words, shelf_problems = _purpose_root_words(root)
+    purpose, structure = _root(store, words) if words else None, _root(store, STRUCTURE_ROOT)
+    diagnostics += shelf_problems + _link_problems(store, answers) + _binding_problems(store, answers, purpose)
     findings = (
         _orphans(store, structure)
         + _unrealized(root, answers)
@@ -442,6 +443,18 @@ def _counts_as_open(read: questions.Entry) -> bool:
 
 
 # --- the store ----------------------------------------------------------------------------------
+
+
+def _purpose_root_words(root: Path) -> tuple[str | None, list[Note]]:
+    """The purpose root's words as this mechanism's shelf declares them, or the problem with the
+    shelf: a tree whose shelf cannot declare the root is damaged, and the check names the shelf."""
+    shelf = root / ARRIVAL
+    if not shelf.is_file():
+        return None, [Note(ARRIVAL, None, f"no shelf at {ARRIVAL} to declare the purpose root")]
+    try:
+        return questions.declared_root(shelf.read_text(encoding="utf-8")), []
+    except questions.Refused as refusal:
+        return None, [Note(ARRIVAL, None, f"{ARRIVAL} {refusal}, so the purpose root is not declared")]
 
 
 def _root(store: questions.Store, words: str) -> str | None:

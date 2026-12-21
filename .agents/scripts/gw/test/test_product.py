@@ -53,6 +53,11 @@ def question(
 
 
 class Product(RepositoryCase):
+    def setUp(self) -> None:
+        super().setUp()
+        # The shelf declares the purpose root a checked tree's store is seeded with.
+        self.write(SHELF, shelf_text())
+
     def run_script(self, *argv: str) -> tuple[int, str]:
         said = io.StringIO()
         with contextlib.redirect_stdout(said):
@@ -90,8 +95,11 @@ SHELF = ".agents/skills/product/PRODUCT-ARRIVAL.md"
 EMPTY = "# What this project is for\n\n## Answers\n\n| answer | causes | waits on |\n|---|---|---|\n"
 
 
-def shelf_text(said: str = EMPTY) -> str:
-    return f"# The document before anything is decided\n\nProse around it.\n\n```product-document\n{said}```\n"
+def shelf_text(said: str = EMPTY, root: str = "What is this project for?") -> str:
+    return (
+        f"# The document before anything is decided\n\nProse around it.\n\n```root\n{root}\n```\n\n"
+        f"```product-document\n{said}```\n"
+    )
 
 
 class TheSeed(Product):
@@ -335,6 +343,27 @@ class Drift(Product):
         self.place("q-0001.0001.0001", question("q-0001.0001.0001", parent="q-0001.0001"))
 
         self.assertMissing("q-0001.0002")
+
+    def test_the_purpose_root_is_the_one_the_product_shelf_declares(self) -> None:
+        self.write(SHELF, shelf_text(root="What is the fixture for?"))
+        self.place("q-0001", question("q-0001", words="What is the fixture for?"))
+        self.place("q-0001.0002", question("q-0001.0002", parent="q-0001"))
+
+        self.assertMissing("q-0001.0002")
+
+    def test_a_tree_whose_product_shelf_cannot_declare_the_purpose_root_fails_naming_the_shelf(self) -> None:
+        for said, reason in ((None, "no shelf"), ("# A shelf\n\nNo block here.\n", "no `root` block")):
+            with self.subTest(reason=reason):
+                if said is None:
+                    (self.root / SHELF).unlink()
+                else:
+                    self.write(SHELF, said)
+                status, problems, _ = self.report()
+
+                self.assertEqual(1, status)
+                self.assertEqual(1, len(problems), problems)
+                self.assertIn(reason, problems[0])
+                self.assertEqual(SHELF, self.checked()[1]["diagnostics"][0]["record"])
 
 
 class TheDocumentsForm(Product):

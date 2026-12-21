@@ -2881,6 +2881,18 @@ class DeclaredRoots(RepositoryCase):
         self.assertEqual([], self.seeded())
         self.assertEqual(untouched, {name: (self.root / name).read_bytes() for name in folder_listing(self.root)})
 
+    def test_the_shipped_shelves_seed_the_three_roots_of_today_in_their_order(self) -> None:
+        core = Path(__file__).resolve().parents[4]
+        for name in (SHELF, ".agents/skills/product/PRODUCT-ARRIVAL.md"):
+            self.write(name, (core / name).read_text(encoding="utf-8"))
+
+        self.seeded()
+
+        self.assertEqual(
+            ["What is this project for?", "How is this project built?", "What landscape does this project evolve in?"],
+            [read.question for read in questions.read_store(self.root).roots],
+        )
+
     def test_the_store_reads_a_declaration_by_its_own_grammar(self) -> None:
         self.assertEqual(DECLARED, questions.declared_root(declaring_shelf(DECLARED)))
         self.assertEqual(DECLARED, questions.declared_root(f"Prose.\r\n\r\n```root\r\n  {DECLARED}  \r\n```\r\n"))
