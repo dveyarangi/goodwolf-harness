@@ -2719,9 +2719,10 @@ def _declared(
 
 
 def seed(root: Path, now: datetime) -> list[str]:
-    """A store that holds no entry, live or archived, opens with the roots its shelf words, in the
-    shelf's order and with nothing under them — the questions mechanism's *Three roots from the
-    start*. A store holding any entry is the project's: nothing is written and nothing returned.
+    """A store that holds no entry, live or archived, opens with the roots its shelf words or names
+    the declaration of, in the shelf's order and with nothing under them — the questions
+    mechanism's *Three roots from the start*. A store holding any entry is the project's: nothing
+    is written and nothing returned.
 
     An install is not a turn, so no session is read or registered, which is why `declare` is not
     the way in; the draft still refuses an id another writer took meanwhile."""

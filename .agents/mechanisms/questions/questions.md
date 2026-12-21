@@ -21,14 +21,16 @@ core's substrate, beneath whatever method a tree runs.
 **Three roots from the start.** <straw-dog question="q-5wbvz6">A store holding no entry, at a first install or an update, is
 seeded with three root questions and nothing else — no parts under them, no links between them:
 the purpose, the structure, and the space of neighbours, history and evolution the project moves
-in, worded on the shelf [`STORE-ARRIVAL.md`](../../skills/questions/STORE-ARRIVAL.md).</straw-dog> Each is where a person's
+in, worded or named on the shelf [`STORE-ARRIVAL.md`](../../skills/questions/STORE-ARRIVAL.md).</straw-dog> Each is where a person's
 judgement is spent: choosing the goal from the space of ideas; correcting the model where it is
 ineffective, wasteful or destructive in the structure; and seeing what the model misses in the
 landscape, which can move both the others. *What is this project?* is what the three answer
 together, never an entry. How one root's answers bear on another's is the project's own, so
 nothing fixes it. A line of the shelf's `roots` block is a root's words, or `from <shelf>`: the
-root that shelf declares, the one line of its `root` block — so a root worded with a leading
-lowercase `from ` is read as a declaration.
+root that shelf declares, the one line of its `root` block, a grammar the store owns — so a root
+worded with a leading lowercase `from ` is read as a declaration. <straw-dog question="q-o3ps2o">A
+shelf a line names is always there: a named declaration that is missing is a damaged tree, and the
+seed refuses it rather than seed a store short, which could not be seeded again.</straw-dog>
 
 **The turn.** Before drafting, the agent reads the window — the path from the root to its session's
 current question, the children along it, how many stand open deeper, which the tree under one

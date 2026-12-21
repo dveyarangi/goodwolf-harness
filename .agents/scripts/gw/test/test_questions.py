@@ -2881,6 +2881,12 @@ class DeclaredRoots(RepositoryCase):
         self.assertEqual([], self.seeded())
         self.assertEqual(untouched, {name: (self.root / name).read_bytes() for name in folder_listing(self.root)})
 
+        # The store is the project's before any shelf is read, so a declaration gone bad is not met.
+        self.write(DECLARING, "# A shelf\n\nNo block.\n")
+        untouched = {name: (self.root / name).read_bytes() for name in folder_listing(self.root)}
+        self.assertEqual([], self.seeded())
+        self.assertEqual(untouched, {name: (self.root / name).read_bytes() for name in folder_listing(self.root)})
+
     def test_the_shipped_shelves_seed_the_three_roots_of_today_in_their_order(self) -> None:
         core = Path(__file__).resolve().parents[4]
         for name in (SHELF, ".agents/skills/product/PRODUCT-ARRIVAL.md"):

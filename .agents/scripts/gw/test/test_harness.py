@@ -377,7 +377,8 @@ class TwoTrees(RepositoryCase):
         self.write(HARNESS_SKILL, HARNESS_SKILL_TEXT)
         self.write(TICKET_SKILL, TICKET_SKILL_TEXT)
         self.write(QUESTIONS_SKILL, QUESTIONS_SKILL_TEXT)
-        self.write(STORE_ARRIVAL, store_arrival_text(*FIXTURE_ROOTS))
+        # The shipped form: the purpose root's line names the product shelf that declares it.
+        self.write(STORE_ARRIVAL, store_arrival_text(f"from {PRODUCT_ARRIVAL}", *FIXTURE_ROOTS[1:]))
         self.write(PRODUCT_SKILL, PRODUCT_SKILL_TEXT)
         self.write(PRODUCT_ARRIVAL, product_arrival_text())
         for host_file, wiring in FIXTURE_WIRING.items():
@@ -2259,7 +2260,7 @@ class TheProductDocument(TwoTrees):
     def test_a_ref_whose_shelf_cannot_say_the_document_is_refused_and_nothing_is_written(self) -> None:
         for spoil, reason in (
             (lambda: (self.root / PRODUCT_ARRIVAL).unlink(), "no shelf"),
-            (lambda: self.write(PRODUCT_ARRIVAL, "# Product\n\nNo block.\n"), "no `product-document` block"),
+            (lambda: self.write(PRODUCT_ARRIVAL, f"# Product\n\n```root\n{FIXTURE_ROOTS[0]}\n```\n\nNo block.\n"), "no `product-document` block"),
         ):
             with self.subTest(reason=reason):
                 self.write(PRODUCT_ARRIVAL, product_arrival_text())
