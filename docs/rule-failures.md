@@ -48,17 +48,24 @@ person had run over the whole tree all the while the entries grew.
   architecture contradicts no decision. *One home per fact* is applied in a declared scope, and
   the glossary stands in no mechanism's: what the glossary mechanism owns is
   [q-pdmw3a what-does-the-glossary-mechanism-own](questions/q-pdmw3a-what-does-the-glossary-mechanism-own.md)'s,
-  open, so nothing reports it due.
+  open, so nothing reports it due. The maintenance session adds, 2026-12-21: `maintain.py --landed`
+  lists the decisions' homes alone — the store, the mechanisms' rules files, the local rules, the
+  entry file — so the sweep never reads a glossary's diff.
 - No script reads a glossary entry. By a rough count on 2026-12-21, 24 of the 70 entries of
   core's own method glossary run past two sentences.
 
-**Proposed amendment**, the keeper's, for the sessions whose mechanisms these are: a check, the
-bound being countable. A script reads each glossary entry and reports one whose definition runs
-past two sentences; the commit that adds the third sentence meets it, not a pass weeks later. Its
-limit: it counts length, not restatement — a two-sentence entry that restates the architecture
-passes, and stays a reader's under *One home per fact*. Whose the check is waits on q-pdmw3a
-what-does-the-glossary-mechanism-own; the format stands in the practice's skill, the pass is the
-maintenance's. Sent to both sessions 2026-12-21.
+**Proposed amendment**, in two parts since the maintenance session's answer of 2026-12-21.
+
+- The length: a check, the keeper's, the bound being countable. A script reads each glossary
+  entry and reports one whose definition runs past two sentences; the commit that adds the third
+  sentence meets it. Its limit: it counts length, not restatement. The maintenance session
+  refuses it for its own mechanism — `maintain.py --check` reports what is due, never a record's
+  form — and places it at commit, with the format's owner. Put to the practice session
+  2026-12-21; whose the glossary is stays q-pdmw3a what-does-the-glossary-mechanism-own's.
+- The restatement: whether a pass with no person reads text added since its last sweep for a
+  fact whose home is another record, and over which records, is the maintenance session's
+  [q-lbi3zn does-a-pass-with-no-person-hold-one-home-per-fact-text-added-since-its-last-sweep-that-restates-what](questions/q-lbi3zn-does-a-pass-with-no-person-hold-one-home-per-fact-text-added-since-its-last-sweep-that-restates-what.md),
+  opened 2026-12-21 and waiting on the person.
 
 **Disposition:** open.
 
