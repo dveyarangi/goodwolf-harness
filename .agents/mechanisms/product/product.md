@@ -19,9 +19,11 @@ development method knows nothing of the product. An answer's coverage — absent
 present — is read from the questions that realize it, never written; the maintainer script renders
 it on request and hands it to the wake's path, and the document holds no status of its own.
 
-**The maintainer holds the document and the store to each other.** It finds the purpose root and
-the structure root by their seeded words. What is broken fails the check: a document with no answers
-heading, not in the format at all; a pain, a goal or a cause, listed under a heading that opens with
+**The maintainer holds the document and the store to each other.** It finds the purpose root by
+the words its arrival shelf declares, and the structure root by its seeded words. What is broken
+fails the check: an arrival shelf that is missing or declares the purpose root in no `root` block of
+one line; a document with no answers heading, not in the format at all; a pain, a goal or a
+cause, listed under a heading that opens with
 its part's word, that does not open in the form the format gives it; a pain or goal column headed by
 no number or id the document holds; an answer row whose cells are not the header's, short or over;
 an answer with no id or name, an id written twice, a link naming no answer or quoting a name its
