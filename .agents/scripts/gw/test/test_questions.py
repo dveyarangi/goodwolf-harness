@@ -2901,10 +2901,6 @@ class DeclaredRoots(RepositoryCase):
                 questions.declared_root(said)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class AQuestionAskingThePerson(Declared):
     """A decision left for the person is an open question carrying `asks`: every wake shows it
     until the person's answer takes its mark off; a close refuses while it stands, save a merge or
@@ -3148,3 +3144,7 @@ class TheBranchAsking(Declared):
         self.called("ask", "q-0004")
 
         self.assertIn("q-0004", self.section(self.drawn(), self.HEADING))
+
+
+if __name__ == "__main__":
+    unittest.main()
