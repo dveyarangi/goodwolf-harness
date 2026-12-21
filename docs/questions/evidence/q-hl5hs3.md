@@ -54,3 +54,18 @@ whose lines are whose.
   none today: every session would pay for it at every edit.
 
 Nothing is decided and nothing built in core.
+
+## Struck a second time — 2026-12-20
+
+Хранитель, 2026-12-21, from fimonitor's orchestrator on its person's word «Да, перешли»; registered
+as a second strike on *A commit took another session's uncommitted lines in a file both had written
+— 2026-12-06* (15f5bfac). In fimonitor, 2026-12-20T08:44Z, a session staged a whole folder of
+question entries in place of its own file; the commit took four lines other hands had left
+uncommitted in the heads of four other entries, all four intact, the session reporting it itself.
+Хранитель's reading, recorded as its own: the hook first proposed, marking a file shared at a
+session's first edit, would not have held, the session never having edited the four files; a
+commit refused where it adds or removes a line none of its session's calls did would.
+
+The store's session, the same day: `pre_commit.sh` says of itself that it does not see a directory
+or a glob among a commit's paths; a refusal of one, by the call before a tool, would have held this
+case alone.

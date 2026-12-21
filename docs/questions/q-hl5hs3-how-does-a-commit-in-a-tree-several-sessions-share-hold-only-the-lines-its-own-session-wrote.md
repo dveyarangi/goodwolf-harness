@@ -12,26 +12,36 @@
 
 In a tree several sessions share, a commit should hold only the lines its own session wrote. Core
 knows a commit's paths — S5 and `pre_commit.sh`, which refuses a commit naming none — and never
-whose lines are whose.
+whose lines are whose; `pre_commit.sh` sees no path, so a directory or a glob named passes too.
 
-game-delta's whole gate on a commit, sent up at its person's word, is held as core's own work:
-what a tree that runs the harness sends up is core's feedback, as the person ruled of the landing
-sent up beside it *(the person, 2026-11-29, at [q-qlox7i](q-qlox7i-how-do-sessions-working-in-one-shared-tree-keep-from-breaking-what-another-has-in-progress.md))*. Nothing of the gate is agreed,
-decided or built in core.
+It has failed three times (the register's *A commit took another session's uncommitted lines in a
+file both had written — 2026-12-06*): twice a file both sessions had written, committed whole by
+`git commit -- <file>`, once here and once in fimonitor; and on 2026-12-20 in fimonitor a whole
+folder of entries staged in place of one file, taking four lines from four entries the session
+never edited (evidence: *Struck a second time — 2026-12-20*). Struck twice, the entry takes a
+mechanical amendment by the register's rule, so a rewording of S5 answers it no longer.
 
-What that tree built (evidence: *As it stood before the form — 2026-11-28*): after each edit, the
-lines a call added and removed kept per session and path in the clone's git folder; before an
-agent's commit, a line none of the session's calls wrote refused; a session declaring lines it
-wrote by a script, its credit moving to a committed set once passed, an ended session's records
-claiming nothing. Its builder names five holes: a declaration takes a whole path, credit is keyed
-by a line's text, lines a shell wrote are declared and never recorded, binary files and mode
-changes are not seen, and its suite hangs on that machine. Proposed there: a declaration takes
-lines, and a wrong claim can be released.
+The forms, by what each holds:
+- **A line no call of the session wrote is refused at its commit** — game-delta's gate, held as
+  core's feedback *(the person, 2026-11-29, at [q-qlox7i](q-qlox7i-how-do-sessions-working-in-one-shared-tree-keep-from-breaking-what-another-has-in-progress.md))*: lines each edit added and removed kept per
+  session and path, checked before an agent's commit. It holds all three cases. Its cost: a hook
+  after every edit, which core wires nowhere today, and the five holes its builder names —
+  declarations take whole paths, credit keyed by a line's text, lines a shell wrote unrecorded,
+  binary files and modes unseen, a suite that hung (evidence: *As it stood before the form —
+  2026-11-28*).
+- **A file already changed at the session's first edit is refused a whole commit** — fimonitor's
+  first proposal. It holds the two cases of a shared file, not the folder: those four files were
+  never edited.
+- **A directory or a glob among a commit's or a staging's paths is refused**, by the host's call
+  before a tool, which core already wires for secrets (`before_tool.py`). It holds the folder
+  alone, at the cost of reading each shell command for `git add` and `git commit`. Not yet weighed
+  with the person; the agent's reading, 2026-12-21.
 
-Open: whether core takes the gate, in what form, and at what cost — recording what each edit wrote
-is a hook after a tool, which core wires nowhere today, paid by every session at every edit. The
+Open: whether core builds the line gate, or the two narrower checks together, which hold the three
+cases seen and not a file named whole that another wrote in after this session's first edit. The
 three questions beside it under [q-qlox7i](q-qlox7i-how-do-sessions-working-in-one-shared-tree-keep-from-breaking-what-another-has-in-progress.md) each lean on knowing whose lines are whose.
 
-Next: [q-qlox7i](q-qlox7i-how-do-sessions-working-in-one-shared-tree-keep-from-breaking-what-another-has-in-progress.md)'s one align with the person on its four parts; it waits on the person.
+Next: [q-qlox7i](q-qlox7i-how-do-sessions-working-in-one-shared-tree-keep-from-breaking-what-another-has-in-progress.md)'s one align with the person on its four parts, this question's forms among them; it
+waits on the person.
 
 Evidence: [q-hl5hs3](evidence/q-hl5hs3.md)
