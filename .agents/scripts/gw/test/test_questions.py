@@ -2767,6 +2767,128 @@ class Seeding(RepositoryCase):
         self.assertIn("refused: seed:", said.getvalue())
 
 
+DECLARING = ".agents/skills/fixture/FIXTURE-ARRIVAL.md"
+# Words found nowhere on the store's shelf, so a seed that kept the shelf's line would be caught.
+DECLARED = "What does the fixture's own mechanism say it is for?"
+
+
+def declaring_shelf(*lines: str) -> str:
+    said = "".join(f"{line}\n" for line in lines)
+    return f"# What the fixture's mechanism puts into a fresh tree\n\nMachine input.\n\n```root\n{said}```\n"
+
+
+class DeclaredRoots(RepositoryCase):
+    """A root a mechanism declares is read from that mechanism's shelf, in the place the store's
+    shelf names it; a declaration that cannot be read is a damaged tree, and nothing is written."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        remember_windows_in_the_case(self)
+        self.write(SHELF, shelf(f"from {DECLARING}", *FIXTURE_ROOTS[1:]))
+        self.write(DECLARING, declaring_shelf(DECLARED))
+
+    def seeded(self) -> list[str]:
+        return questions.seed(self.root, NOW)
+
+    def refused(self, reason: str) -> None:
+        with self.assertRaises(questions.Refused) as refused:
+            self.seeded()
+        self.assertIn(reason, str(refused.exception))
+        self.assertFalse((self.root / STORE).exists())
+
+    def test_a_declared_root_is_seeded_in_the_place_the_store_shelf_names_it(self) -> None:
+        written = self.seeded()
+
+        store = questions.read_store(self.root)
+        self.assertEqual(3, len(written))
+        self.assertEqual([DECLARED, *FIXTURE_ROOTS[1:]], [read.question for read in store.roots])
+        self.assertEqual(["q-open2a", "q-open3a", "q-open4a"], [read.identity for read in store.roots])
+        self.assertEqual([], questions.check(self.root).diagnostics)
+
+    def test_the_command_seeds_a_declared_root(self) -> None:
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said):
+            status = questions.main(["--seed"], root=self.root, today=TODAY, now=NOW)
+
+        self.assertEqual(0, status, said.getvalue())
+        self.assertIn(DECLARED, [read.question for read in questions.read_store(self.root).roots])
+
+    def test_a_declaration_read_with_windows_line_ends_is_its_words(self) -> None:
+        self.write(DECLARING, declaring_shelf(DECLARED).replace("\n", "\r\n"))
+
+        self.seeded()
+
+        self.assertEqual(DECLARED, questions.read_store(self.root).roots[0].question)
+
+    def test_a_declaration_that_cannot_be_read_is_refused_naming_its_shelf(self) -> None:
+        for said, reason in (
+            (None, "no shelf"),
+            ("# A shelf\n\nNo block here.\n", "no `root` block"),
+            ("# A shelf\n\n```roots\nWhat is this for?\n```\n", "no `root` block"),
+            (declaring_shelf(), "exactly one"),
+            (declaring_shelf(DECLARED, "And what else?"), "exactly one"),
+        ):
+            with self.subTest(reason=reason, said=said):
+                if said is None:
+                    (self.root / DECLARING).unlink(missing_ok=True)
+                else:
+                    self.write(DECLARING, said)
+                self.refused(reason)
+                self.refused(DECLARING)
+
+    def test_a_from_line_that_names_no_shelf_under_agents_is_refused_naming_the_line(self) -> None:
+        # Each names a file that is there, so the refusal is the path's form and never a missing shelf.
+        spaced = ".agents/skills/fixture/FIXTURE ARRIVAL.md"
+        self.write(spaced, declaring_shelf(DECLARED))
+        self.write("docs/FIXTURE-ARRIVAL.md", declaring_shelf(DECLARED))
+        for path in (
+            ".agents/skills/../skills/fixture/FIXTURE-ARRIVAL.md",
+            "./.agents/skills/fixture/FIXTURE-ARRIVAL.md",
+            ".agents\\skills\\fixture\\FIXTURE-ARRIVAL.md",
+            spaced,
+            ".agents//skills/fixture/FIXTURE-ARRIVAL.md",
+            "docs/FIXTURE-ARRIVAL.md",
+            "/.agents/skills/fixture/FIXTURE-ARRIVAL.md",
+        ):
+            with self.subTest(path=path):
+                self.write(SHELF, shelf(f"from {path}", *FIXTURE_ROOTS[1:]))
+                self.refused("not a normalised path under `.agents/`")
+                self.refused(f"from {path}")
+
+    def test_two_lines_naming_one_shelf_are_refused(self) -> None:
+        self.write(SHELF, shelf(f"from {DECLARING}", f"from {DECLARING}", FIXTURE_ROOTS[2]))
+
+        self.refused(f"from {DECLARING}")
+
+    def test_a_declared_root_worded_as_another_root_is_refused(self) -> None:
+        self.write(DECLARING, declaring_shelf(FIXTURE_ROOTS[1]))
+
+        self.refused(FIXTURE_ROOTS[1])
+
+    def test_a_from_line_read_with_no_reader_is_refused(self) -> None:
+        with self.assertRaises(questions.Refused) as refused:
+            questions.arrival_roots(shelf(f"from {DECLARING}", *FIXTURE_ROOTS[1:]))
+
+        self.assertIn(f"from {DECLARING}", str(refused.exception))
+
+    def test_a_shelf_of_words_alone_reads_as_its_words_with_no_reader(self) -> None:
+        self.assertEqual(list(FIXTURE_ROOTS), questions.arrival_roots(shelf(*FIXTURE_ROOTS)))
+
+    def test_a_store_holding_an_entry_is_left_though_a_shelf_declares_a_root(self) -> None:
+        self.write(f"{STORE}/q-0001-whose-store-is-this.md", entry("q-0001", "Whose store is this?", {"state": "open"}))
+        untouched = {name: (self.root / name).read_bytes() for name in folder_listing(self.root)}
+
+        self.assertEqual([], self.seeded())
+        self.assertEqual(untouched, {name: (self.root / name).read_bytes() for name in folder_listing(self.root)})
+
+    def test_the_store_reads_a_declaration_by_its_own_grammar(self) -> None:
+        self.assertEqual(DECLARED, questions.declared_root(declaring_shelf(DECLARED)))
+        self.assertEqual(DECLARED, questions.declared_root(f"Prose.\r\n\r\n```root\r\n  {DECLARED}  \r\n```\r\n"))
+        for said in ("No block.\n", "```roots\nWhat?\n```\n", declaring_shelf(), declaring_shelf("One?", "Two?")):
+            with self.subTest(said=said), self.assertRaises(questions.Refused):
+                questions.declared_root(said)
+
+
 if __name__ == "__main__":
     unittest.main()
 

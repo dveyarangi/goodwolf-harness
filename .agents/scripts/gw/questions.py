@@ -174,6 +174,11 @@ _HEADING = re.compile(r"^#{1,6} +(.*?)(?: +#+)? *$")
 _FENCE = re.compile(r"^\s*(```|~~~)")
 _ITEM = re.compile(r"^(?:-|\d+\.) +(\S.*)$")
 _ROOTS_BLOCK = re.compile(r"^```roots\n(?P<said>.*?)^```", re.MULTILINE | re.DOTALL)
+# A mechanism's declaration of its root, on its own arrival shelf: the store's grammar, which every
+# declaring shelf follows. The line end after the info string keeps a `roots` block from reading as one.
+_ROOT_BLOCK = re.compile(r"^```root\n(?P<said>.*?)^```", re.MULTILINE | re.DOTALL)
+# A line of the `roots` block naming the shelf that declares the root standing in its place.
+_DECLARED_BY = re.compile(r"^from (?P<shelf>.*)$")
 
 
 @dataclass(frozen=True)
@@ -2725,24 +2730,78 @@ def seed(root: Path, now: datetime) -> list[str]:
     shelf = root / STORE_ARRIVAL
     if not shelf.is_file():
         raise Refused(f"seed: no shelf at {STORE_ARRIVAL}")
+
+    def read(name: str) -> str | None:
+        found = root / name
+        return found.read_text(encoding="utf-8") if found.is_file() else None
+
     draft = _Draft(root, {}, now)
-    for question in arrival_roots(shelf.read_text(encoding="utf-8")):
+    for question in arrival_roots(shelf.read_text(encoding="utf-8"), read):
         draft.apply(Clause("opens", text=question))
     draft.recheck({})
     return draft.write()
 
 
-def arrival_roots(shelf: str) -> list[str]:
-    """The root questions a shelf's `roots` block words, one to a line. Found by the info string and
-    not by position, so prose may be written around the block; read from text rather than a path,
-    so the installer can ask it of a ref before anything of the ref is written."""
+def arrival_roots(shelf: str, read: Callable[[str], str | None] | None = None) -> list[str]:
+    """The root questions a shelf's `roots` block says, one to a line, in its order: a line's words,
+    or for a line `from <shelf>` the root that shelf declares. Found by the info string and not by
+    position, so prose may be written around the block; read from text rather than a path, so the
+    installer can ask it of a ref before anything of the ref is written.
+
+    `read` answers a repo-relative path with its text, or None where there is no such file: the
+    caller says how it reaches a file, so no path is resolved against the current directory. A
+    declaration that cannot be read is a damaged tree and is refused, never skipped, since a store
+    seeded short cannot be reseeded."""
     said = _ROOTS_BLOCK.search(shelf.replace("\r\n", "\n"))
     if said is None:
         raise Refused(f"seed: {STORE_ARRIVAL} holds no `roots` block")
-    roots = [line.strip() for line in said.group("said").splitlines() if line.strip()]
-    if not roots:
+    lines = [line.strip() for line in said.group("said").splitlines() if line.strip()]
+    if not lines:
         raise Refused(f"seed: {STORE_ARRIVAL}'s `roots` block names no root")
+    roots: list[str] = []
+    named: set[str] = set()
+    for line in lines:
+        declared = _DECLARED_BY.match(line)
+        root = line if declared is None else _declared_by(line, declared.group("shelf"), named, read)
+        if root in roots:
+            raise Refused(f"seed: {STORE_ARRIVAL}'s `roots` block says {root!r} twice")
+        roots.append(root)
     return roots
+
+
+def declared_root(shelf: str) -> str:
+    """The root a mechanism's arrival shelf declares: the one line of its `root` block, read with
+    either line end. The block is the store's grammar; a shelf that does not follow it is refused."""
+    said = _ROOT_BLOCK.search(shelf.replace("\r\n", "\n"))
+    if said is None:
+        raise Refused("holds no `root` block")
+    lines = [line.strip() for line in said.group("said").splitlines() if line.strip()]
+    if len(lines) != 1:
+        raise Refused(f"has a `root` block of {len(lines)} lines, not exactly one")
+    return lines[0]
+
+
+def _declared_by(line: str, shelf: str, named: set[str], read: Callable[[str], str | None] | None) -> str:
+    """The root the shelf a `from` line names declares, or the refusal naming the line."""
+    where = f"seed: {STORE_ARRIVAL}'s line `{line}`"
+    if (
+        not shelf.startswith(".agents/")
+        or posixpath.normpath(shelf) != shelf
+        or any(character in shelf for character in "\\ \t")
+    ):
+        raise Refused(f"{where} is not a normalised path under `.agents/`")
+    if shelf in named:
+        raise Refused(f"{where} names a shelf another line names")
+    named.add(shelf)
+    if read is None:
+        raise Refused(f"{where} cannot be read: no reader was given for a declaring shelf")
+    text = read(shelf)
+    if text is None:
+        raise Refused(f"{where}: no shelf at {shelf}")
+    try:
+        return declared_root(text)
+    except Refused as refusal:
+        raise Refused(f"{where}: {shelf} {refusal}") from None
 
 
 def _records_naming_ids(root: Path) -> list[str]:
