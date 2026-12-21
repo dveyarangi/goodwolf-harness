@@ -44,5 +44,10 @@ writes.
    turn it on.
 3. **Nothing**: the rule as it stands.
 
+The estate the skill was built in, which its evidence file cites without naming, is one of the
+person's own trees on this machine: its session said so on 2026-12-21, and that the two posts the
+evidence cites are its own. The original and its later trials stand there, and that session can be
+asked.
+
 What the question itself asks — whether /discover and /impact are one research mechanism — stands
 as the lean of 2026-11-21 has it.
