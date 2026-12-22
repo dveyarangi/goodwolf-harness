@@ -7,7 +7,7 @@
 - **lean** 2026-11-29: a recipient's whole gate on a commit, sent up as its person asked, core's own feedback; nothing decided - core knows a commit's paths and not whose lines are whose
 - **asks** the person, 2026-12-21
 - **opened** 2026-11-28T23:02:19Z
-- **struck** 0, last 2026-11-28T23:02Z
+- **struck** 1, last 2026-12-22T04:19Z
 
 ## Where it stands
 
