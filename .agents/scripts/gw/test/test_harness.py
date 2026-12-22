@@ -2112,8 +2112,8 @@ class NoQueueIsWritten(TwoTrees):
 
 
 class TheRoots(TwoTrees):
-    """A fresh tree's store opens with the roots the questions mechanism's shelf words, written by
-    the store's script; the installer only calls it."""
+    """A fresh tree's store opens with the roots the store's shelf words or names, written by the
+    store's script; the installer only calls it."""
 
     def seeded_roots(self) -> list[str]:
         return [read.question for read in questions.read_store(self.target).roots]

@@ -37,11 +37,9 @@ interpreter the hooks run under and writes the clone's `pre-push`.
 
 ## What a run does
 
-The report is JSON and says what the run did. `arrived: true` is every gate in `gates`
-passed. Where it is false the failing gate names what
-differs: mend that and run `--check`, and never tell the person an install is done before it
-arrives. The shipped tests are not run; a project that wants them names them in its own
-verification set.
+Where the report's `arrived` is false, the failing gate names what differs: mend that and run
+`--check`, and never tell the person an install is done before it arrives. The shipped tests are
+not run; a project that wants them names them in its own verification set.
 
 ## The tree's settings
 
@@ -83,8 +81,7 @@ written nothing. What its message does not say:
   person's to say, and the two files theirs to open and change.</straw-dog>
 - **A file already under the list's name at an install**, `local.secrets.txt`: it may be a file of
   secret values. Never open it to see; the person says which it is, and renames or moves it.
-- **A list Git ignores** is no refusal, and the run does not arrive: the person changes the ignore
-  rule the note's command shows.
+- **A list Git ignores**: the rule the note's command shows is the person's to change.
 
 ## Friction goes upstream
 
@@ -97,9 +94,8 @@ recipient links the issue. The run's last words to the person name each issue fi
 
 ## A tree that already has a method
 
-The install has refused because the tree already has a method, or the person asks whether the
-harness is needed here. Nothing is written. [MEETING.md](./MEETING.md) is the study's shelf, read
-by the agent that runs the study and not by you; this section is what happens around it.
+Nothing is written. [MEETING.md](./MEETING.md) is the study's shelf, read by the agent that runs
+the study and not by you; this section is what happens around it.
 
 <straw-dog question="q-fw6ac4">
 **The offer.** Say what the read is and what it costs — a study by search and sampling, with a
@@ -125,14 +121,14 @@ and stop; the install is not run again and nothing is moved by hand.
 
 ## After the first install
 
-The tree has core and no answers. Read its entry file now: from here its rules govern this
-session, as they will every next one.
+Read the tree's entry file now: from here its rules govern this session, as they will every next
+one.
 
 Ask the person what the install needs, as *What the person hears* has it. A file they name as
 holding secrets is a line of `local.secrets.txt`;
 <straw-dog question="q-v6bnoz">never open one to see</straw-dog>.
 
-With the answers, fill the `local.rules.md` the install left empty beside the entry file, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
+With the answers, fill the `local.rules.md` the install left empty, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
 project's facts, its dials, its way of working with git, and its verification set — every command
 required of landed work, read off the project's own toolchain, a project without one saying so —
 and beside them the harness's own checks, the ones its `pre-push` runs: `questions.py`,

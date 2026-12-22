@@ -117,6 +117,7 @@ parts; the talk here covers the same ground from the document's side.
 
 Next: the talk goes on with the person; no form is proposed while the parts stand unopened. Waits
 on the person: whether the parts are opened as questions now, and whether this talk and q-2t2gi2's
-are one.
+are one. The question's own words still name the two edges withdrawn above, and "as one core rule"
+where the direction adds none; what they are rewritten to is the person's, with the rest.
 
 Evidence: [q-qdydm2](evidence/q-qdydm2.md)
