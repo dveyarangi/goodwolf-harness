@@ -1266,7 +1266,7 @@ class Store:
             read = waiting.pop()
             found.append(read)
             waiting += self.children.get(read.identity or "", [])
-        return sorted(found, key=_order)
+        return sorted(found, key=tree_order)
 
 
 def draw_id() -> str:
@@ -1307,7 +1307,7 @@ def read_store(root: Path, seen: dict[str, bytes] | None = None) -> Store:
     as it goes, and one that cannot be read at all is left out — the check is what says so."""
     entries, _, _ = _entries(root, seen)
     rows, _, _ = sessions.rows(root)
-    live = sorted((read for read in entries if read.identity and not read.archived), key=_order)
+    live = sorted((read for read in entries if read.identity and not read.archived), key=tree_order)
     children: dict[str, list[Entry]] = {}
     for read in live:
         if read.parent:
@@ -1551,7 +1551,7 @@ def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -
         and _within(store.index, read.identity, current)
         and not _whose(store, read, others, current)
     ]
-    asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), _order(read)))
+    asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), tree_order(read)))
     return asking
 
 
@@ -1593,7 +1593,7 @@ def _wake_read(root: Path, held: sessions.Session, header: str, now: datetime) -
     Its own name, question and unit come first: a host may show an agent the read's head alone, and a
     chat cleared or compacted knows none of them."""
     store = read_store(root)
-    live = sorted((read for read in store.index.values() if not read.archived), key=_order)
+    live = sorted((read for read in store.index.values() if not read.archived), key=tree_order)
     others = [other for other in store.sessions if other.running and other.tag != held.tag]
     deferred = [read for read in live if read.kind == "deferred" and "answer" in read.parts]
     return "\n".join(
@@ -1626,7 +1626,7 @@ def _asking_section(store: Store, live: list[Entry], others: list[sessions.Sessi
     asking = [read for read in live if read.open and "asks" in read.parts and _ASKS.match(read.parts["asks"].value)]
     if not asking:
         return []
-    asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), _order(read)))
+    asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), tree_order(read)))
     return _section(ASKING, [f"  {read.identity} {read.question} ({_ASKS.match(read.parts['asks'].value).group(1)}){_whose(store, read, others, current)}" for read in asking])
 
 
@@ -1658,7 +1658,7 @@ def _most_struck(live: list[Entry]) -> list[Entry]:
     """The open questions that came back most, highest count first and then by id, a few at most,
     so a session sees them before anything else and the read stays bounded (decision 54, the rank shows where a session starts)."""
     struck = [read for read in live if read.open and read.strike and read.strike.count]
-    return sorted(struck, key=lambda read: (-read.strike.count, _order(read)))[:WAKE_STRUCK_LINES]
+    return sorted(struck, key=lambda read: (-read.strike.count, tree_order(read)))[:WAKE_STRUCK_LINES]
 
 
 # --- the path -----------------------------------------------------------------------------------
@@ -1822,7 +1822,7 @@ class _Ahead:
         whenever its tree is — and those already shown as touched lately."""
         shown = {read.identity for read in lately}
         struck = [read for read in self._unowned() if read.strike and read.strike.count and read.identity not in shown]
-        return sorted(struck, key=lambda read: (-read.strike.count, _order(read)))
+        return sorted(struck, key=lambda read: (-read.strike.count, tree_order(read)))
 
     def ticket_lines(self, ticket) -> list[str]:
         question = _answers_of(ticket)
@@ -1884,7 +1884,7 @@ class _Ahead:
         """Each root, its open questions and those with a ticket on them or above them; a root with
         open questions and none with a ticket is thin."""
         lines = []
-        for root in sorted((read for read in self.live.values() if read.parent is None), key=_order):
+        for root in sorted((read for read in self.live.values() if read.parent is None), key=tree_order):
             under = [read for read in self.live.values()
                      if read.open and _within(self.index, read.identity or "", root.identity or "", strictly=True)]
             ticketed = [read for read in under if self._owned(read.identity or "")]
@@ -2467,7 +2467,7 @@ def _section(heading: str, lines: list[str]) -> list[str]:
     return [heading] + (lines or ["  (none)"]) + [""]
 
 
-def _order(read: Entry) -> tuple:
+def tree_order(read: Entry) -> tuple:
     """Tree order: a child after its parent and before the parent's next sibling, siblings by
     when they were opened (docs/architecture.md: "Question store")."""
     return read.walk or (_sibling_key(read),)

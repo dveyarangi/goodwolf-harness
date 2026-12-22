@@ -121,7 +121,7 @@ class AMigratedTree(RepositoryCase):
         self.assertLess(index[self.new("q-0001.0001")].opened, index[self.new("q-0001.0002")].opened)
         self.assertEqual(
             [self.new("q-0001"), self.new("q-0001.0001"), self.new("q-0001.0002")],
-            [read.identity for read in sorted(index.values(), key=questions._order) if read.identity != self.new("q-0002")],
+            [read.identity for read in sorted(index.values(), key=questions.tree_order) if read.identity != self.new("q-0002")],
         )
 
     def test_every_link_resolves_its_fragment_kept(self) -> None:
