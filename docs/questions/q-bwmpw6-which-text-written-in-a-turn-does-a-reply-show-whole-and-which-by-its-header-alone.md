@@ -1,10 +1,10 @@
 # q-bwmpw6 Which text written in a turn does a reply show whole, and which by its header alone?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-6kx3m2
-- **state** open
+- **state** closed:decided
+- **answer** [AGENTS.md](../../AGENTS.md) — the person, 2026-12-23
 - **rung** self-improvement: a rule
-- **asks** the person, 2026-12-22
 - **opened** 2026-12-22T22:54:27Z
 - **struck** 0, last 2026-12-22T22:54Z
 
@@ -60,4 +60,14 @@ a second setting would cut what the dial already cuts.
 3. **A setting of its own**, the person's thought: which parts show as landed. It would cut by a
    second dial what the autonomy dial already cuts, and every tree would carry it.
 
-Next: the person's choice; then the paragraph rewritten, its straw dog bound to q-53jkvy kept.
+**Decided** — option 1, landed in the entry file as v159 (the person, 2026-12-23, to the Голос
+session: «да, решает ступень, и надо убрать повтор»; and «и сделать это не раздувая правил ))» —
+the paragraph came out a line shorter).
+
+## Decisions
+
+1. What a reply shows whole is read from the rung: a text whose decision stands at or above its
+   ladder's dial is shown whole; one below it, or landed as the person saw it proposed, by its
+   header alone, ending with its commit *(the person, 2026-12-23, «да, решает ступень, и надо
+   убрать повтор»)*. Not: only the repeat dropped; nor a setting of its own.
+   → [AGENTS.md](../../AGENTS.md), *A paragraph shows what it stands on*

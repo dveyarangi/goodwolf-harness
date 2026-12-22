@@ -15,6 +15,16 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v159 — 2026-12-23
+
+**The rung chooses what a reply shows whole** — in *A paragraph shows what it stands on*, a text
+whose decision stands at or above its ladder's dial is shown whole, one below it or landed as the
+person saw it proposed by its header alone, with its commit; the list of kinds always shown and
+the landed repeat go, the paragraph a line shorter. A landed block repeated the proposal the
+person had just checked, and a question's change was shown whole beside it. q-bwmpw6
+which-text-written-in-a-turn-does-a-reply-show-whole, the person, 2026-12-23, to the Голос
+session: «да, решает ступень, и надо убрать повтор».
+
 ## v158 — 2026-12-16
 
 **A judge reads only load-bearing work** — *The builder does not judge* asks for a judge where the

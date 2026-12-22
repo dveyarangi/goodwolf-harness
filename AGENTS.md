@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v158, 2026-12-16.
+Entry contract: v159, 2026-12-23.
 
 ## General rules
 
@@ -72,13 +72,12 @@ instruction, drafted through `/skill-up` before the frame is drawn — any text 
 a skill's body and the entry file's included —,
 `⚓ **Proposed invariant — …**` for an invariant, `✏️ **Proposed change — …**` for
 any other text, the file linked by its path from the tree's root, the section named where the
-text has one; `Proposed` read `Landed` once the text is written, never both; always for an
-instruction, an invariant or a load-bearing doc, elsewhere where the reply shows it; the
-blockquote holds the whole text, never a placeholder or a pointer standing for it. A change to
+text has one; `Proposed` read `Landed` once the text is written, never both; the blockquote
+holds the whole text, never a placeholder or a pointer standing for it. A change to
 text already written shows the old passage under *Before* and the new under *After*; every header
-ends with the count of lines removed and added in the file, `−N +M`. Once
-written, the reply reporting it shows it again under its landed header, though a proposal
-earlier in the turn showed it.
+ends with the count of lines removed and added in the file, `−N +M`. A text whose
+decision stands at or above its ladder's dial is shown whole; one below it, or landed as the
+person saw it proposed, by its header alone, ending with its commit.
 
 What waits on the person's decision closes the reply under `⚖️ Decisions`: the waits marked on the
 question the session stands on and on the questions under it<straw-dog question="q-2cbkvs">, read
