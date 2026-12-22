@@ -6,7 +6,7 @@
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: Where it stands accepted 2026-10-21; six slices minted under 01-0019, 01-0019.0020 the tracer on rule failure 53; the product form goes first in the queue
 - **opened** 2026-10-19T20:52:12Z
-- **struck** 2, last 2026-10-26T14:50Z
+- **struck** 3, last 2026-12-22T22:12Z
 
 ## Where it stands
 
@@ -41,7 +41,16 @@ Agreed — the whole shape accepted by the user, 2026-10-21, each point decided 
   2026-10-21).
 
 Built: the tracer, [01-0019.0020 one-amendment-is-tested-end-to-end](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md),
-done 2026-10-26 — rule failure 53's case run on Codex in all three modes, verdict *helped*.
+done 2026-10-26 — rule failure 53's case run on Codex in all three modes, verdict *helped*;
+[01-0019.0080 unfinished-self-correction-is-caught-in-replay](../tickets/done/01-0019.0080-unfinished-self-correction-is-caught-in-replay.md),
+done 2026-10-26; and
+[01-0019.0090 historical-failures-carry-source-grounded-cases](../tickets/done/01-0019.0090-historical-failures-carry-source-grounded-cases.md),
+done 2026-10-27 — 212 case folders in a shape the runner does not consume, so none has a behaviour
+verdict.
+
+Not in use: no run of the bench after the tracer is recorded. Read on 2026-12-23, 213 commits had
+changed an instruction file since 2026-10-27, and 17 of their messages say the change was tried on
+fresh agents, by hand; the rest landed on their builder's checks.
 
 Proposed only: cutting cases by failure types grouped from the register, as the error-analysis
 school does. Open:
@@ -60,8 +69,11 @@ a second host ([q-mky2xr](q-mky2xr-how-does-a-second-host-run-the-same-cases.md)
 a step of every amendment
 ([q-vc6c73](q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md)).
 
-Next: the four Ready slices, 01-0019.0030 to .0060; then 01-0019.0070, which waits on .0040 and
-.0050. Nothing waits on the person at this question.
+Next: 01-0019.0040 and 01-0019.0060, Ready; 01-0019.0050, Planned 2026-12-17; 01-0019.0030,
+planned 2026-12-09, its RFC judged, nothing built; then 01-0019.0070, which waits on .0040 and
+.0050. Waiting on the person under this question: the audit's four choices, on q-gn6qmj
+how-is-the-corpus-audit-run-against-a-change; and whether an executor is ticketed for the shape
+the 212 cases have, on q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test.
 
 ## Decisions
 
