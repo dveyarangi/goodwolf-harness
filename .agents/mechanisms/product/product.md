@@ -24,7 +24,10 @@ the words its arrival shelf declares, and the structure root by its seeded words
 fails the check: an arrival shelf that is missing or declares the purpose root in no `root` block of
 one line; a document with no answers heading, not in the format at all; a pain, a goal or a
 cause, listed under a heading that opens with
-its part's word, that does not open in the form the format gives it; a pain or goal column headed by
+its part's word, that does not open in the form the format gives it; an answers table whose header
+does not open with *answer* and *causes* and close with *waits on*, capitals aside — the table is
+read by position, so its pain and goal columns, what its rows wait on and what is missing by that
+are said only once the header is in its form; a pain or goal column headed by
 no number or id the document holds; an answer row whose cells are not the header's, short or over;
 an answer with no id or name, an id written twice, a link naming no answer or quoting a name its
 answer no longer has, an undecided row bound to nothing, to a question the store does not hold, or
@@ -67,6 +70,7 @@ check fails.
 | the check fails a document that departs from the format's form: how a pain, a goal and a cause open, what heads a pain or goal column, a cell in every row for every column | the user, 2026-12-16 |
 | the format gives the document's tier and what removes it, and a pain with no column gets one, as a goal does | the user, 2026-12-16 |
 | the format names the document's kind and its mark; the document an install writes holds the mark and one line in the opening's place, and tells nothing of how it is kept | the user, 2026-12-21 |
+| the check fails an answers table whose header departs from the format's fixed columns: *answer* first, *causes* second, *waits on* last | the user, 2026-12-23 |
 
 ## Moments
 

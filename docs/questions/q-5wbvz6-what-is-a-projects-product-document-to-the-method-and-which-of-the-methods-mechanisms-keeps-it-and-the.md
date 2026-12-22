@@ -8,7 +8,7 @@
 - **rung** development: a product slice, self-improvement: the method
 - **lean** 2026-12-21: [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) done — the purpose root seeded from the product mechanism's shelf; with it 01-0040.0010 to 01-0040.0050 and 01-0040.0080 are built; [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left, In progress on q-kkw47n; the structure root's words wait on the development method declaring its root; q-3o5xai open on 01-0010.0175
 - **opened** 2026-10-12T16:04:11Z
-- **struck** 4, last 2026-12-21T08:13Z
+- **struck** 5, last 2026-12-22T23:31Z
 
 ## Where it stands
 
@@ -38,7 +38,10 @@ the purpose root seeded from the one line the product mechanism's arrival shelf 
 [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md), done 2026-12-21 with
 [q-52itgx how-does-a-store-seed-the-roots](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md) decided;
 what the document an install writes says — its kind's mark and one line in the opening's place —
-[q-5t7pca what-does-the-product-document-an-install-writes-say](q-5t7pca-what-does-the-product-document-an-install-writes-say-before-the-project-has-said-anything-and-what.md), decided by the user, 2026-12-21.
+[q-5t7pca what-does-the-product-document-an-install-writes-say](q-5t7pca-what-does-the-product-document-an-install-writes-say-before-the-project-has-said-anything-and-what.md), decided by the user, 2026-12-21;
+the check holding the answers table's header to the format's fixed columns — *answer* first,
+*causes* second, *waits on* last —
+[q-to5gbg does-the-product-check-hold-the-answers-tables-header](q-to5gbg-does-the-product-check-hold-the-answers-tables-header-to-the-format-causes-second-waits-on-last-where.md), decided by the user and built, 2026-12-23.
 
 **Open.** The structure root's and the landscape root's words still stand on the store's shelf,
 each until its mechanism declares the root it owns — this question's straw dog in the store's
@@ -53,8 +56,7 @@ pain is measured, [q-ac5jru how-is-a-pain-measured](q-ac5jru-how-is-a-pain-in-a-
 parked by the user on 2026-10-13; where a pain's case is kept,
 [q-syk7f7 where-is-a-case-of-a-pain-kept](q-syk7f7-where-is-a-case-of-a-pain-kept-one-users-situation-a-product-documents-pain-was-drawn-from.md); the mechanism taken apart from core,
 [q-o3ps2o how-does-a-project-take-one-of-the-methods-mechanisms](q-o3ps2o-how-does-a-project-take-one-of-the-methods-mechanisms-or-go-without-it-instead-of-taking-core-whole.md);
-two holes in the check of the answers table — a header it reads by position,
-[q-to5gbg does-the-product-check-hold-the-answers-tables-header](q-to5gbg-does-the-product-check-hold-the-answers-tables-header-to-the-format-causes-second-waits-on-last-where.md), and a row with only an
+a hole in the check of the answers table, a row with only an
 answer's lead, [q-kuhq5d is-a-row-with-only-an-answers-lead-an-answer](q-kuhq5d-is-a-row-of-the-answers-table-that-opens-with-an-answers-lead-and-has-every-other-cell-empty-an-answer.md);
 what a first filling of an empty document leaves the agent to decide alone,
 [q-ycdjv3 what-does-an-agent-filling-an-empty-product-document-decide-alone](q-ycdjv3-what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to.md); the method that builds a
@@ -62,8 +64,8 @@ product's model, [q-f3mjzr what-methodology-builds-a-products-model](q-f3mjzr-ho
 recipient before anything of it lands in core.
 
 Next: nothing of this question is being built by its own session — the README's ticket is
-q-kkw47n's align. The person is asked on q-to5gbg does-the-product-check-hold-the-answers-tables-header,
-since 2026-12-20; q-kuhq5d and q-ycdjv3 are opened and not yet put to them.
+q-kkw47n's align. Nothing under it waits on the person; q-kuhq5d and q-ycdjv3 are opened and not yet
+put to them.
 
 ## Decisions
 
