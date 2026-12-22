@@ -61,7 +61,7 @@ the project is one of four kinds:
 |---|---|---|---|
 | what it intends to become | the document, until the code gets there | the code moves toward it; the document is done once they match | a ticket (one piece of work and its criteria), a plan, an open question |
 | what must always hold | the document, always | the code is fixed; the document changes only by a decision | the architecture, the glossary |
-| what exists | the code | the document is rebuilt from the code, never edited by hand | the ticket list, a check's report |
+| what exists | the code | the document is brought back to the code: rebuilt by a script where one can, rewritten by hand where none can | the ticket list, a check's report |
 | what happened | neither — it is past | nothing is fixed | a session record, a finished ticket |
 
 So an architecture decision binds the code until you decide again: code that drifts is brought

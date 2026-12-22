@@ -40,9 +40,10 @@ the purpose root seeded from the one line the product mechanism's arrival shelf 
 what the document an install writes says — its kind's mark and one line in the opening's place —
 [q-5t7pca what-does-the-product-document-an-install-writes-say](q-5t7pca-what-does-the-product-document-an-install-writes-say-before-the-project-has-said-anything-and-what.md), decided by the user, 2026-12-21.
 
-**Open.** The structure root's words still stand on the store's shelf, until the development
-method declares the root it owns — this question's straw dog in the store's shelf, the questions
-mechanism's doc and `product.py`; the root README told from the document,
+**Open.** The structure root's and the landscape root's words still stand on the store's shelf,
+each until its mechanism declares the root it owns — this question's straw dog in the store's
+shelf and the questions mechanism's doc, and for the structure root in `product.py`; the root
+README told from the document,
 [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), In progress, its
 align on [q-kkw47n is-a-projects-root-readme-generated](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md);
 an existing account brought into the format,
@@ -127,7 +128,11 @@ since 2026-12-20; q-kuhq5d and q-ycdjv3 are opened and not yet put to them.
 9. **A root's words belong to its mechanism** *(the user, 2026-10-13)*: the store only seeds, into
    an empty store, the roots the installed mechanisms declare. Until the product and research
    mechanisms exist, the store's shelf keeps all three words, its sentence of ownership a straw dog
-   bound here.
+   bound here. Since 2026-12-21 the purpose root is declared by the product mechanism's arrival
+   shelf, which the store's shelf names in its place — decision 1, *A mechanism declares its root
+   in its own arrival shelf*, of
+   [q-52itgx how-does-a-store-seed-the-roots](q-52itgx-how-does-a-store-seed-the-roots-its-installed-mechanisms-declare.md);
+   the store's shelf still words the other two, the structure and the landscape.
 10. **One mechanism, `product`, tells the project's account to each of its readers** *(the user,
     2026-10-13, at the spec)*: the product document inside, the root README to a reader arriving
     cold, the release note to one updating — the README derived from the document, the note's

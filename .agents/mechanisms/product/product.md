@@ -109,6 +109,8 @@ check fails.
 | part | where | owner |
 |---|---|---|
 | the trace link and what a question realizes | `.agents/scripts/gw/questions.py` → "def realizes(" | `questions` |
+| the reader of the root a shelf declares, and the grammar of the `root` block the arrival shelf follows | `.agents/scripts/gw/questions.py` → "def declared_root(" | `questions` |
+| the store's entries the check and the renderings read | `.agents/scripts/gw/questions.py` → "def read_store(" | `questions` |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | citation reader | `.agents/scripts/gw/docs_corpus.py` | `mechanism-shape`, the one that cannot leave |
