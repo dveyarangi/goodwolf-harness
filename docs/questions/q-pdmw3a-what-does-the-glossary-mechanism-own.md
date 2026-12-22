@@ -13,10 +13,10 @@ The glossary's format is `/align`'s GLOSSARY-FORMAT.md, held as a straw dog boun
 reads an entry. In fimonitor, 2026-12-21, an entry grew a sentence at a time past the format's
 *one or two sentences* into an account of its thing, and the person cut seven entries by hand
 (docs/rule-failures.md, *A glossary entry grew into an account of its thing* — 2026-12-21). The keeper
-proposed a check that reports an entry past two sentences; maintenance will not carry it in
-`maintain.py --check` and places it in the pre-commit set with the format's owner (Аудит и
-обслуживание, 2026-12-21). 24 of the 70 entries of `.agents/glossary.md` run past the bound today,
-by the keeper's count.
+proposed a check that reports an entry past two sentences; maintenance declined it for
+`maintain.py --check`, which reports what is due and never a record's form (Аудит и обслуживание,
+2026-12-21). By the keeper's count, 24 of the 70 entries of `.agents/glossary.md` run past the bound
+today. No check is built until this question says which mechanism owns it (Decisions).
 
 ## Decisions
 
