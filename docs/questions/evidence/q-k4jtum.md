@@ -42,3 +42,33 @@ what-does-the-window-show-once-the-open-questions-outgrow), the agent's reading 
 **Zones left to themselves.** Of 171 commits landed from 2026-12-11 to 2026-12-22, one names in its subject a question that leads to the
 first milestone; the entry file went from 28,987 to 29,535 characters. Work on tokens that names none of those
 questions is not counted.
+
+## The crossing drawn by hand, 2026-12-23
+
+Read: `Where it stands` of the questions leading to the first milestone and of those each session stands on or holds, and
+the live tickets' status and *Depends on*. Which zone a piece falls in is the agent's reading of L13; the picture stood in a temporary
+folder and is not kept.
+
+| session | moves the milestone | a neighbour needs | its own |
+|---|---|---|---|
+| Хранитель | q-s6ngtr what-keeps-the-rules-from-only-growing, asks the person | 01-0017.0040 the-entry-file-has-a-section-per-owner, Ready, before five slices of three zones | q-pbm36t where-does-whoever-sets-up-or-reads-a-tree-see-everything, asks |
+| Голос | q-u3466q how-many-tokens-does-the-replys-form-cost, asks | none | q-a2kdwl how-does-a-project-remove-the-harness, asks |
+| Хранилище | q-dhrg3r what-does-the-window-show-once-the-open-questions-outgrow, free | the `name` mark, not yet sent | q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share, asks |
+| Практика | q-p2tgdv how-does-the-method-lighten-for-small-work, free, hardly moving the number | q-p4sdnv what-is-an-agent-role, asks | q-kjd6ej what-runs-the-ring-over-a-unit-of-work, free |
+| Путь | the measure again, after Хранитель and Голос | the milestones after the first, q-ojs4jd what-is-the-harnesss-product-roadmap, asks | the board's script, after the `name` mark |
+| Аудит и обслуживание | none | q-gn6qmj how-is-the-corpus-audit-run-against-a-change, asks | q-hh7trc how-does-a-pass-with-no-person-sweep-the-tree, in work |
+| Продукт | none | none | q-osjub2 what-is-the-harness-said-to-a-reader-who-arrives-cold, in work |
+| Философ | none | none | q-2t2gi2 how-does-a-change-in-one-answer-reach-what-stood-on-it, in work |
+
+**The number.** The milestone counts characters a turn: 37,900 at the baseline, 30,300 to reach. On 2026-12-23 the entry file is
+about 29,300 and the skill descriptions 5,982, counted; the window about 2,480, as measured 2026-12-09 and not again: about 37,800.
+The keeper's 1,500 of 5,038 words, at the file's average, are some 8,700 characters, which would leave about 29,100 if
+what moves is not read at every turn elsewhere. An estimate, the keeper's count of words and the agent's arithmetic.
+
+**Found while drawing.** The slices that hand each mechanism its text of the entry file leave it there as an installed
+block, so they do not lighten it; first drawn as moving the milestone, they were taken out of that column.
+
+**A fresh reader**, given the picture alone, said what it shows, that the two large cuts wait on the person, and what three
+sessions do next. It stumbled on a first cell that waits while the second is free, on a card free to take and not yet
+handed over, on settings said to wait on the person alone, and on *participants*; each was mended, the mend read by its
+maker only. A session takes the first cell that waits on nothing: the rule the picture lacked.

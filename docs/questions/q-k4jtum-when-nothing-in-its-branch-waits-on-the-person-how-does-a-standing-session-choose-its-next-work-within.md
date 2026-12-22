@@ -54,9 +54,14 @@ agent's reading: a session keeps the table, writing who joins and leaves, and th
 
 Open: whether the crossing is the shape; how far down the dial lets a session take its next piece unasked.
 
-Next: on the person's word, the crossing drawn once by hand for the current milestone and the eight sessions and judged by
-them, before any rule or script. The board's `name` mark
-([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md), decision 5) comes before the derivation.
+Tried, 2026-12-23, on the person's word «да, рисуй картинку по восьми сессиям»: the crossing drawn by hand for the first
+milestone and the eight standing sessions, three columns a session reads left to right, what moves the milestone,
+what a neighbour needs, its own (evidence: *The crossing drawn by hand, 2026-12-23*). Three sessions of eight
+have nothing in the milestone. What moves its number most waits on the person, not on a session: the keeper's
+proposal to take some 1,500 words out of the entry file, by the agent's estimate enough alone to reach it.
+
+Next: the person says whether the picture is true to the work. If it is, a zone for each box of the board and the board's
+`name` mark come before a script draws it, and a rule for a session taking its next piece is drafted.
 
 ## Decisions
 
