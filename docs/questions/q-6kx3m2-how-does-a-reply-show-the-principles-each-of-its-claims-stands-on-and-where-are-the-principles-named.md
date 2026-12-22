@@ -9,7 +9,7 @@
 - **lean** 2026-10-19: a proposed or landed text names the file it goes into, linked, and its section (v97)
 - **asks** the person, 2026-12-20
 - **opened** 2026-10-07T11:46:46Z
-- **struck** 9, last 2026-12-20T12:28Z
+- **struck** 10, last 2026-12-22T22:58Z
 
 ## Where it stands
 
@@ -76,5 +76,9 @@ set aside.
 
 1. The 💡 marks are graded and kept for now: the person's "Пометки 💡 в ответах оценил, оставляем
    пока" *(the person, 2026-12-04, to the Голос session)*. Not: the criteria dropped.
+2. The 💡 mark keeps its link to the home's line: the desktop app shows a link into a file as its
+   path, not its text, and a web link to the remote opens the file at its head, not the line; a
+   host's limit, left as it is *(the person, 2026-12-23, to the Голос session: «ну ок, если это
+   ограничение хоста, наверное не надо менять»)*.
 
 Evidence: [q-6kx3m2](evidence/q-6kx3m2.md)
