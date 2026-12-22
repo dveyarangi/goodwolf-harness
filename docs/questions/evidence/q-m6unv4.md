@@ -395,3 +395,20 @@ the first applied product of a wider system *(evidence of q-osjub2, 2026-12-09)*
 means: this tree develops the harness with the harness, and a project that takes it develops its
 own code with it, each amending its own method as it goes. Said against the product session's
 draft, which kept the word out because no method other than software development is built.
+
+## The settings in a store of their own, set on a page — 2026-12-23
+
+Said to the practice session, which sent the words on the same day; a thought put as a question,
+not a decision: «возможно настройки надо удалить из локальных правил, разделяя некоторые из них по
+типам сессий, и выделить в отдельный хранилище, который в распределенной форме харнесса будет
+управляться визуально, что думаешь?» *(the user, 2026-12-23, as the practice session relayed it)*.
+Three things in it: the settings out of the local rules into a store of their own; some of them
+set per kind of session; and that store, where the harness runs distributed, managed on a page.
+Against G3, by which the person steers the project, settings included, through the agent and never
+needs to open a file: a page the settings are set on is a second way in beside the agent, and G3
+says nothing of one. Beside
+[q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work-at-a-glance](../q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
+whose page shows the work and, later, writes to the sessions: the settings would be set on the same
+kind of surface. The form of the settings is worked at
+[q-pbm36t where-does-whoever-sets-up-or-reads-a-tree-see-everything-a-project-may-set](../q-pbm36t-where-does-whoever-sets-up-or-reads-a-tree-see-everything-a-project-may-set-or-answer-of-its-harness.md).
+Nothing in the product document is changed by it: no goal is reworded on a thought.
