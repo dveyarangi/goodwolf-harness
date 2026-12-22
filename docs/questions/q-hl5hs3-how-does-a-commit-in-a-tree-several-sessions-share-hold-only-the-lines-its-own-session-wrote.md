@@ -38,12 +38,9 @@ The forms, by what each holds:
   alone, at the cost of reading each shell command for `git add` and `git commit`. Not yet weighed
   with the person; the agent's reading, 2026-12-21.
 
-S5 itself cannot be obeyed for a file git does not know yet: `git commit -- <new>` fails on its
-pathspec, so "stage nothing ahead of the commit" is broken at every new file — the product's session
-met it on 2026-12-21, and this session commits new files by `git add -- <file>` just before. The
-rewording put to the person: *stage nothing ahead of the commit, save a file git does not know yet,
-added by its path in the same command: `git add -- <new> && git commit -- <paths>`*. It stands apart
-from the forms above and holds whichever is built.
+S5 could not be obeyed for a file git does not know yet — `git commit -- <new>` fails on its
+pathspec; it now adds a new file in the commit's own command, and was written shorter (decision 1).
+That stands apart from the forms above and holds whichever is built.
 
 Open: whether core builds the line gate, or the two narrower checks together, which hold the three
 cases seen and not a file named whole that another wrote in after this session's first edit. The
@@ -51,5 +48,13 @@ three questions beside it under [q-qlox7i](q-qlox7i-how-do-sessions-working-in-o
 
 Next: [q-qlox7i](q-qlox7i-how-do-sessions-working-in-one-shared-tree-keep-from-breaking-what-another-has-in-progress.md)'s one align with the person on its four parts, this question's forms among them; it
 waits on the person.
+
+## Decisions
+
+1. S5 names each path, a new file added in the same command, `git add -- <new> &&`, and drops
+   "stage nothing ahead of the commit" with the reasons a capable model needs no telling — the
+   person, 2026-12-23, «давай сжатый». Not: the exception alone added to the rule as it stood,
+   two lines longer.
+   → [the session mechanism's rules file, S5](../../.agents/mechanisms/session/session.rules.md)
 
 Evidence: [q-hl5hs3](evidence/q-hl5hs3.md)
