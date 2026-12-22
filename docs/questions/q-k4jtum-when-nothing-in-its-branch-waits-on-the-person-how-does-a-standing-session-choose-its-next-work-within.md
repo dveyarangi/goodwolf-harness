@@ -51,10 +51,12 @@ Proposed by the agent, not decided:
 A trial of deriving zones from what the tree holds covers 188 of 285 open questions, 61 of them in more than one zone
 and 138 in one, so no zone's road can be derived yet (evidence: *Zones derived from the tree, 2026-12-23*).
 
-Open: whether the crossing is the shape; what *a common orchestrator* means, a script that keeps the table or a
-session that directs, the second against [q-ja5mp4 does-the-method-have-one-session-direct-the-others](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md), its agreed *No session directs the
-others*; how far down
-the dial lets a session take its next piece unasked.
+The person, 2026-12-23, of the orchestrator: «общий оркестратор это либо сессия либо сервер с этой сессией )». The
+agent's reading: a session keeps the table, writing who joins and leaves, and the server holds it once built, as
+Хранилище does the server's work today; whether it also hands out work is not said, and
+[q-ja5mp4 does-the-method-have-one-session-direct-the-others](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md) agreed that no session directs the others.
+
+Open: whether the crossing is the shape; how far down the dial lets a session take its next piece unasked.
 
 Next: on the person's word, the crossing drawn once by hand for the current milestone and the eight sessions and judged by
 them, before any rule or script. The board's `name` mark
