@@ -2674,8 +2674,8 @@ def shelf(*roots: str) -> str:
 
 
 class Seeding(RepositoryCase):
-    """A store that holds no entry opens with the roots its shelf words; one that holds any is
-    the project's and is left."""
+    """A store that holds no entry opens with the roots its shelf words or names the declaration of;
+    one that holds any is the project's and is left."""
 
     def setUp(self) -> None:
         super().setUp()

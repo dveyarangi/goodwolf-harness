@@ -70,8 +70,9 @@ from docs_corpus import (  # noqa: E402  (path set above)
 )
 
 STORE = "docs/questions"
-# The questions mechanism's shelf of the words a fresh store opens with; this script reads it and
-# the installer holds none of it (the user, 2026-10-09).
+# The questions mechanism's shelf of the roots a fresh store opens with, each its words or a `from`
+# line naming the shelf that declares it; this script reads it and the installer holds none of it
+# (the user, 2026-10-09).
 STORE_ARRIVAL = ".agents/skills/questions/STORE-ARRIVAL.md"
 # The mechanism's hook wiring, one file per host file at that file's own path beneath this
 # directory; the installer merges each into the host file it names and holds no path of its own.

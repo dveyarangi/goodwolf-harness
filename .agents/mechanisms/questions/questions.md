@@ -186,6 +186,7 @@ roles, is an open question of the store.
 | the product document's reader, for how much of each answer is built, which the path shows | `.agents/scripts/gw/product.py` | `product` |
 | the roadmap's keeper — its rows the path prints first, once the person has ordered the work | `.agents/skills/pathfinder/SKILL.md` | `pathfinder` |
 | <straw-dog question="q-ubd6uz">the mover, which the migration moves the entries with</straw-dog> | `.agents/scripts/gw/move_doc.py` | `ticket` |
+| the shelf that declares the purpose root, which the store's shelf names and the seed refuses to go without | `.agents/skills/product/PRODUCT-ARRIVAL.md` | `product` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it
