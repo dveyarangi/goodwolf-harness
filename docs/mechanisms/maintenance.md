@@ -13,7 +13,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | edge | parts | d58940faf672bc1789b50fd988d7fb2f54ad4269205100e1ff2e96d57ee46e4c | 2026-12-10 | nothing to change |
 | edge | output | 1df1b10873d565564bfd43a11f878232da23bacf237e02022458856c96780c0a | 2026-12-10 | amended |
 | harness | parts | 009fe0f8b8875fba2ba8856ecbd59aa724e59bc6c610a95a436891347d1868b2 | 2026-12-17 | nothing to change |
-| harness | output | f285ac7c11b4da9d4606591a87c4f8b17ab6fa6de1afd967dc9fa784dca9de5f | 2026-12-12 | nothing to change |
+| harness | output | 2468b78b525e26c7987db2f0c1e4139a8be7e16e866092959073be088df5cbf1 | 2026-12-22 | nothing to change |
 | maintain | parts | 19e13a5b8d75cf7e0f276770b1e3a5b7b335e355284c3130b3eac7a212682f30 | 2026-12-10 | amended |
 | maintain | output | b621d35fddf1db94db31f0e5dc037e392bf1b165e2d865e377284612a4a1f011 | 2026-12-10 | nothing to change |
 | mechanism-shape | parts | a59282714b0fca17777b1ca750ba202a815e9a1864b14e0a73b5e0d8c4a84e4f | 2026-12-10 | nothing to change |
@@ -25,12 +25,12 @@ One row per mechanism per level, then each file that level was checked against, 
 | product | parts | 52433f970ebddaab66ec083991ee262eeaf2319cef27b7613df9786c441f15f5 | 2026-12-20 | nothing to change |
 | product | output | 0dc0f5f4b83b8a90d6ed7896690c657aaebf818c2822375523882305d461d98a | 2026-12-20 | nothing to change |
 | questions | parts | ea3628b8437e37a9f99813c8686a33e579aff6d3715ffbddbbf41e52857666c9 | 2026-12-17 | nothing to change |
-| questions | output | 1bf93fdab379c4d2939ca238f81fb33c50c6bb4be1e71f7ca7b960e50cc4eb81 | 2026-12-17 | nothing to change |
+| questions | output | ca055fbf9c6dbb4c3c7dbf84b0e691db4056c65add0f18c7f490720d01fd5a18 | 2026-12-22 | nothing to change |
 | session | parts | c230ebab8440b3a79c923318b0aa00bfd921cb7458f314ae2a69ea3f13825a5c | 2026-12-12 | repaired |
 | session | output | 3ed3838c44afd363071c07bd60109f3b019fa0e89382315ceb9e44420eb38a2b | 2026-12-12 | nothing to change |
 | ticket | parts | aacf2c395b1feb62c2d1c128e21ab79c423e29d5739c7041ec6d3ece2278ba50 | 2026-12-17 | amended |
 | ticket | output | 5fc79fae1224a5d09eaae2bcea6377baf1dba8dc7702ad8ad9b5ab09874a2468 | 2026-12-17 | amended |
-| * | decisions | 1e4f5d4ba2921ba451bdd0dafc6777398d669f97 | 2026-12-21 | nothing to change |
+| * | decisions | be4c2fd8042c1e7a5f455a746ab6cdad6e3ede77 | 2026-12-22 | nothing to change |
 
 | mechanism | level | file | fingerprint |
 |---|---|---|---|
@@ -81,7 +81,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | parts | .agents/skills/harness/hooks/.claude/settings.json | 090f9c74f4c0190c6104dfebd19a3932088cfbf2d4cf2b8fd4baa2fe73b13c99 |
 | harness | parts | AGENTS.md | daf9156d5a22b9960ffc208b345d52cfdef61c22fdef5588a38d387543b126f2 |
 | harness | parts | CLAUDE.md | 336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49 |
-| harness | output | .agents/mechanisms/harness/harness.md | 49a86ff32c0344871c106ee27acc968c2bf44ea5ffc7b5d14db9f5c9a1339210 |
+| harness | output | .agents/mechanisms/harness/harness.md | 455416eab838266d46adf7f73836ed7500b8b5c8124c64d3afa1f40b9ff271ec |
 | harness | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 12e35118d075ca61c5547d259112301b38807b095f7f8160d4ab027c0270be07 |
 | harness | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
 | harness | output | .agents/skills/harness/MEETING.md | 6735a2f30c0dc9908b37465632d7c4bfe74f7bc6986b670124314ee66a528e0d |
@@ -188,13 +188,13 @@ One row per mechanism per level, then each file that level was checked against, 
 | questions | parts | .agents/skills/questions/hooks/.cursor/hooks.json | f26fb2ace2e616e7b5902c57a63489fde425ac411a5f54284f30bd67cbc99e6e |
 | questions | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 12e35118d075ca61c5547d259112301b38807b095f7f8160d4ab027c0270be07 |
 | questions | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| questions | output | .agents/mechanisms/questions/questions.md | d71e2d61eaf6a156be02d401183748d784a5ad303969cdca551055b90c4f5913 |
+| questions | output | .agents/mechanisms/questions/questions.md | 989a858661acec095918f42f8dd92a6e296148ce1bd5feeb0a575f442cd70281 |
 | questions | output | .agents/mechanisms/questions/questions.rules.md | 8f758494400946f988e251eae3c9a1d3d6ddd86d0c3ae762c0ef48d9c05f6d56 |
 | questions | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | fd234dae8e17cdd05aa9342c7b14ffbfc0d83549780df025e7196abae19d461a |
 | questions | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
 | questions | output | .agents/skills/questions/QUESTION-FORMAT.md | 877d7eae597d2cedd82802c22db679f7c9be553ab3fb8a6ec6e5e4825eb17955 |
-| questions | output | .agents/skills/questions/SKILL.md | f488602d781e449834abd26f46ee3085a3843a35f17ea5325cea560f4be7e8bd |
-| questions | output | .agents/skills/questions/STORE-ARRIVAL.md | d5a88149eaffede34f1b7867f8b7e5c64b061466a6ee7f6938445e40bcd22e05 |
+| questions | output | .agents/skills/questions/SKILL.md | 9f55cfead8453628174fbfc02821bd5be86cfa7da7f4bb197cd8f0396c7cc0c0 |
+| questions | output | .agents/skills/questions/STORE-ARRIVAL.md | 93b7ca193849dba5a02cadb51e796601f61f2de83b09aa0344100072a90f0a27 |
 | questions | output | .agents/skills/questions/hooks/.claude/settings.json | 0e5dfec272d2be8e3c14aff51caed99417c68d9bc289484557160c02f40144dd |
 | questions | output | .agents/skills/questions/hooks/.codex/hooks.json | dee1313d892392fe04424e44608c4f5c7d44f608dbf80cc7822afa43b6f37ca4 |
 | questions | output | .agents/skills/questions/hooks/.cursor/hooks.json | f26fb2ace2e616e7b5902c57a63489fde425ac411a5f54284f30bd67cbc99e6e |
