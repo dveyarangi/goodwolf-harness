@@ -40,13 +40,9 @@ Proposed by the agent, not decided:
   stores and does not direct.
 - Several people are not several sessions: whose order and whose dial is
   [q-37xc3y how-does-the-harness-serve-several-people](q-37xc3y-how-does-the-harness-serve-several-people-steering-agents-in-one-project.md)'s; one person's sessions first, the zone's holder able to name a person later.
-- The table of zones and a table of what each player may do list the same players, so they are one table, a row to a
-  player; one with no zone, such as the nightly pass, leaves that cell empty. Its cells are written by different hands: a zone moves
-  at a re-cut, a player's dial by the person alone. The person, to the Практика session, 2026-12-23, of the settings, a thought and not a
-  decision: «страница настроек в таком виде показывает как настроена или какие разрешения есть у каждого игрока в
-  коллаборации». The settings' form is
-  [q-pbm36t where-does-whoever-sets-up-or-reads-a-tree-see-everything](q-pbm36t-where-does-whoever-sets-up-or-reads-a-tree-see-everything-a-project-may-set-or-answer-of-its-harness.md)'s, the page
-  [q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work-at-a-glance](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)'s.
+- The table of zones holds zones and who answers for each, and no permission: a dial and permissions stand on the kind of
+  player, not on the player, as [q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) proposes on the person's word
+  of 2026-12-23. The two meet where a running session is shown.
 
 A trial of deriving zones from what the tree holds covers 188 of 285 open questions, 61 of them in more than one zone
 and 138 in one, so no zone's road can be derived yet (evidence: *Zones derived from the tree, 2026-12-23*).

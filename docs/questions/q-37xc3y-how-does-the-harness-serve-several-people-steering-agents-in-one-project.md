@@ -17,9 +17,14 @@ whom a decision reaching the other's area is put to.
 Agreed: one person's several sessions are one judge; a team is several, and that is what is open (the user, 2026-10-11,
 the lean above).
 
-Proposed by the agent, 2026-12-23, not decided: the common milestones have one named person whose order stands; the
-order inside an area is that area's person's; the dial is each player's own, on the one table of players
-([q-k4jtum how-is-what-each-player-takes-next-derived](q-k4jtum-when-nothing-in-its-branch-waits-on-the-person-how-does-a-standing-session-choose-its-next-work-within.md)); a decision reaching another's area is put to
-that area's person, by the stricter of the two dials.
+The person, 2026-12-23, to the Практика session: «игроки это еще и сессии других операторов. в идеале, не должно быть
+различия при работе из другой сессии или с другой машины другого человека в своей сессии. список что ты вывел
+это архетипы а не инстансы и они должны быть упорядоченнее».
+
+Proposed by the agent on it, 2026-12-23, not decided: the common milestones have one named person whose order stands; the
+order inside an area is that of the person answering for the area; a decision reaching another's area is put to that area's
+person. The dial is one for the kind of player, whoever the operator
+([q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md)), so who may change it is asked there. Withdrawn: a dial of
+each player's own, and the stricter of two dials at a crossing, the agent's of the same day.
 
 Next: one person's sessions first, at that question; nothing waits on the person here.
