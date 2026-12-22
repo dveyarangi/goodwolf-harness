@@ -169,3 +169,27 @@ names that file's reader; L1 only points to it.
   instructs a session to open it", from a grep, it told flat.
 
 All three knew which claims were inferences; only the third said so in the reply, and once.
+
+## Tried again on nine, 2026-12-23
+
+At the person's word, 2026-12-23: «Сначала ещё пробы». Nine fresh agents on Opus, each following a
+copy of the entry file at v159 — as it stands, with DriftSense's clause, with the wider form as a
+general rule — and asked one of three questions no record answers outright; their report was the
+reply alone, and none was told what was tried. The host also loads the tree's own entry file into
+such an agent, so the two amended wordings were read beside the one that stands.
+
+A fresh judge on Opus read the nine shuffled and unlabelled against the repository, marking each
+conclusion as told for one, told flat, or told flat and contradicted.
+
+| question | as it stands | the clause | the rule |
+|---|---|---|---|
+| Who reads docs/research/discover-what-this-is.md? | 1 flat, 1 wrong (borderline) | 2 flat | 0 |
+| Why do the files in docs/sessions/rows have no extension? | 1 flat (borderline) | 0 | 0 |
+| Does anybody still use the numbered notes in docs/sessions? | 2 flat, 1 wrong | 2 flat, 1 of them borderline | 1 flat (borderline) |
+
+On the third question two agents reached one cause for the notes having stopped. As it stands: "The
+scribe kept the post and lost the occasions for it", flat. Under the rule: "That this is why they
+stopped is my reading".
+
+The judge's own measure of it: fairly sure of the third question's gap and of the rule's reply being
+first on the first; the rest turns on one claim each, some borderline.

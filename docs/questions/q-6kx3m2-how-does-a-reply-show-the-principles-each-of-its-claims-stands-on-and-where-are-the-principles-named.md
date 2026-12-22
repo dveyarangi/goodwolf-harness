@@ -46,27 +46,34 @@ or that the person recorded none did — which the Практика session has 
 reads a process document, a session answered as a fact that agents do, read off the rules that point
 agents there (register: *A document's reader was told as a fact, read off the rules that point agents
 to it — 2026-12-20*). This paragraph's rule names a classification at its authored home and says
-nothing of one that has none. Tried on three fresh agents asked who reads
-`docs/research/entry-contract-findings.md`, one per wording (evidence: *A reading told as a fact,
-tried, 2026-12-20*):
+nothing of one that has none. Tried twice (evidence: *A reading told as a fact, tried, 2026-12-20*
+and *Tried again on nine, 2026-12-23*), the second time at the person's word, «Сначала ещё пробы»:
+nine fresh agents on Opus, three questions under each wording, read by a judge who knew neither the
+wordings nor what was expected. A conclusion told as a fact, the ones the repository contradicts
+counted in:
+
+| wording | such claims, three replies | by question |
+|---|---|---|
+| the entry file as it stands | 6 | 2, 1, 3 |
+| DriftSense's clause on this paragraph | 4 | 2, 0, 2 |
+| a rule of its own | 1, borderline | 0, 0, 1 |
 
 1. **A rule of its own in the entry file's general rules**, recommended, DriftSense's wider form:
    *A reading is said as one. What the agent concludes rather than read is said, where it says it,
-   to be its reading, with what it rests on: a reply, a record, a message to another session.* The
-   only wording that changed a reply: the agent told one inference as its reading, though it still
-   told a search's result flat. It covers the kin — a claim past its source (q-miaj5n) and a word of
-   the person's landed wider than said (q-es7irh) — whose own wordings stay as their occasions'
-   cases. Costs every session about forty tokens; its home is the meta-principles', Хранитель's to
-   write. The entry's strike of 2026-12-21 does not bear on it: a session, after a compaction,
-   told Хранитель a reading as its trial agents', from a summary's line, not knowing it was its own;
-   the cause went to q-sxrf66 what-does-a-session-read-again-after-its-context-is-compacted
-   (register, the strike as rewritten in 9a1098a1).
+   to be its reading, with what it rests on: a reply, a record, a message to another session.* First
+   or tied for first on each of the three questions. It covers the kin — a claim past its source
+   (q-miaj5n) and a word of the person's landed wider than said (q-es7irh) — whose own wordings stay
+   as their occasions' cases. Costs every session about forty tokens; its home is the
+   meta-principles', Хранитель's to write. It does not reach a session that takes a compaction
+   summary's line for a source: that is q-sxrf66
+   what-does-a-session-read-again-after-its-context-is-compacted.
 2. **DriftSense's clause on this paragraph:** *one that has none is told as the reply's own reading,
-   with what it rests on, never as a fact.* No change in its trial: the reply told two inferences as
-   facts, as the reply without it did, though each agent marked them inferences in its own notes.
-3. **Neither yet:** more trials first, the register's entry open meanwhile.
+   with what it rests on, never as a fact.* Shorter, and between the two in the trial.
+3. **Neither:** the entry file does not grow, and the failure is caught by nothing.
 
-One trial a wording shows a direction, not a result.
+One reply to a question under each wording, and most gaps are of one claim: the judge leaned only on
+the third question's, where the file as it stands came last. What speaks for the rule is that all
+three questions point one way.
 
 Next: the person's choice; then the rule installed and the register's entry closed by Хранитель,
 who tells DriftSense. The question closes with its ticket, once its last criterion is answered or
