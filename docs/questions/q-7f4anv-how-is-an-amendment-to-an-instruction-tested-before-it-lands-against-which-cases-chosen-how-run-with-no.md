@@ -72,8 +72,10 @@ a step of every amendment
 Next: 01-0019.0040 and 01-0019.0060, Ready; 01-0019.0050, Planned 2026-12-17; 01-0019.0030,
 planned 2026-12-09, its RFC judged, nothing built; then 01-0019.0070, which waits on .0040 and
 .0050. Waiting on the person under this question: the audit's four choices, on q-gn6qmj
-how-is-the-corpus-audit-run-against-a-change; and whether an executor is ticketed for the shape
-the 212 cases have, on q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test.
+how-is-the-corpus-audit-run-against-a-change; what a keep case is and what reuse reads as the
+standing text unchanged, on q-b6pwxy which-cases-does-an-amendment-run-on-and-what-does-the-run-cost,
+before 01-0019.0050 is planned; and whether an executor is ticketed for the shape the 212 cases
+have, on q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test.
 
 ## Decisions
 
