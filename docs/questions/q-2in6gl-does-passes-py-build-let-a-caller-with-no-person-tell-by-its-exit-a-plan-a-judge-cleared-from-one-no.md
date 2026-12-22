@@ -17,9 +17,14 @@ it as it stands and for one no judge read: since no record shows whether the wor
 judge, the second is built on the builder's word, and only the printed sentence differs. A caller
 with no person can tell them apart only by reading those words or the section.
 
-Proposed: `--build --judged`, which refuses, exit 1, a plan no judge read, and is otherwise
-`--build`; the plain call, which `/implement` uses, is unchanged. About five lines, a test, and a
-sentence each in the docstring and in the delivery mechanism's doc. Not doing it leaves such a
-caller to read the section's last line itself.
+The person, 2026-12-22: «yes, if judge requirement is configured so. means we need to be able to
+configure it». So a setting, not an option of the call: `judge`, `load-bearing` by default or
+`every-plan`, declared by the delivery mechanism and set by the person. At `every-plan`, `--build`
+refuses a plan no judge read, and `/plan` receives a rule that has every RFC judged; landed work is
+judged only where it is load-bearing, as before. A `judge` row the installer passes over refuses
+too, since the default in its place would be a yes nobody gave: a judge of the first draft found five
+such rows that built, and a second pass found nothing blocking.
 
-Next: the person's word.
+Built and tested in a scratch copy, not landed.
+
+Next: the person's word on its text, at this tree's dial for a rule.
