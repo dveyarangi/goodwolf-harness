@@ -74,7 +74,7 @@ absence is honestly classified, are judgements it records and never makes.
 | checking that a declaration is true | `.agents/scripts/gw/mechanisms.py` | |
 | refusing an edit to a file a mechanism declares while the skill it names is not loaded — this mechanism's, since the declarations it holds the edit to and the hooks' wrapper that launches it are, the host's row read from `HOSTS` | — | <straw-dog question="q-qd74xu">not yet</straw-dog> |
 | installing a mechanism's rules into skills, its own included, and the project's local file after every mechanism's | `.agents/scripts/gw/inject_rules.py` | |
-| writing a tree's empty local file where none stands, called by the install; a local file with no rule is nothing to install and nothing to refuse | `.agents/scripts/gw/inject_rules.py` | |
+| writing a tree's empty local file where none stands, called by the install; a local file with no rule is nothing to install and its rules nothing to refuse, the values it sets read and refused as any are | `.agents/scripts/gw/inject_rules.py` | |
 | retracting them | `.agents/scripts/gw/inject_rules.py` | |
 | running the installer over every source under the tree's settings, so a changed setting brings the tree to match | `.agents/scripts/gw/inject_rules.py` | |
 | changing one of the tree's settings and bringing the tree to match | `.agents/scripts/gw/inject_rules.py` | |

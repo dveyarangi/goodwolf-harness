@@ -18,8 +18,8 @@ settings, never the file ([product](../product.md), G3).
   `inject_rules.py --settings` and shown by the agent when a setting is changed or the harness's
   set-up is asked about; the table is never committed;
 - a change by one call, `inject_rules.py --set <setting>=<value>`, which refuses an unknown name
-  or value before writing, writes the local file's row, runs the installer and reports what the
-  tree now carries;
+  or value, or a local file the row would not be read back from, before writing, writes the
+  local file's row, runs the installer and reports what the tree now carries;
 - a setting the local file leaves unset standing at its default;
 - a hand edit of the local file, allowed and rare, brought to match by the next session before its
   first reply, which says so.
@@ -38,6 +38,10 @@ rule stands in the agent's hands</straw-dog>.
 - A condition or a local value naming an undeclared setting or value is refused and writes
   nothing, and a block out of step with the settings is a diagnostic of the check — *validated
   by:* `.agents/scripts/gw/test/test_inject_rules.py`
+- A value the local file sets is in force whatever its rule sections hold — none yet, or one
+  that refuses — and a values table that cannot be read refuses every run before anything is
+  written, said under the settings table and by the check — *validated by:*
+  `.agents/scripts/gw/test/test_inject_rules.py`, the settings cases
 - The settings table is rendered on request and never committed — *validated by:*
   `.agents/scripts/gw/test/test_inject_rules.py`, the `--settings` case
 - A tree whose installed blocks are out of step with its rules files and settings is told so at a

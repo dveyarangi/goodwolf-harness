@@ -467,8 +467,8 @@ def settings_resolved(root: Path) -> Settings:
 def read_settings(root: Path) -> tuple[Settings, list[str]]:
     """Every declaration across the mechanisms' rules files and the values the local file sets,
     with what is wrong among them: a setting declared by two mechanisms, a value set for a
-    setting nobody declares, a value no declaration holds. A rules file that cannot be read is
-    its own diagnostic elsewhere and declares nothing here."""
+    setting nobody declares, a value no declaration holds, a values table that cannot be read. A
+    rules file that cannot be read is its own diagnostic elsewhere and declares nothing here."""
     declared: dict[str, Setting] = {}
     problems: list[str] = []
     for slug, rules in _sources_read(root).items():
@@ -482,8 +482,9 @@ def read_settings(root: Path) -> tuple[Settings, list[str]]:
                 continue
             declared[setting.name] = setting
     values: dict[str, str] = {}
-    local = _sources_read(root).get(LOCAL)
-    for name, value in (local.values if local else {}).items():
+    set_locally, unread = _local_values(root)
+    problems.extend(unread)
+    for name, value in set_locally.items():
         if name not in declared:
             problems.append(f"{LOCAL_FILE} sets {name}, which no mechanism declares")
         elif value not in declared[name].values:
@@ -494,6 +495,34 @@ def read_settings(root: Path) -> tuple[Settings, list[str]]:
         else:
             values[name] = value
     return Settings(declared, values), problems
+
+
+def _local_values(root: Path) -> tuple[dict[str, str], list[str]]:
+    """The values the local file sets, read from its preamble whatever its rule sections hold —
+    none yet, or one that refuses — so a value written there is a value read. A values table
+    that cannot be read is said, and never passed over with every setting at its default."""
+    path = root / LOCAL_FILE
+    if not path.is_file():
+        return {}, []
+    try:
+        return _values_in(_read(path)), []
+    except Refused as refusal:
+        return {}, [f"{LOCAL}: settings are not read: {refusal}"]
+
+
+def _preamble(text: str) -> list[tuple[str, str]]:
+    """A rules file's lines before its first `## ` line, each raw and with its code blanked — the
+    one cut of the preamble, which the values' reader and their writer share."""
+    preamble: list[tuple[str, str]] = []
+    for line in zip(text.splitlines(keepends=True), without_code(text).splitlines(keepends=True)):
+        if line[1].startswith("## "):
+            break
+        preamble.append(line)
+    return preamble
+
+
+def _values_in(text: str) -> dict[str, str]:
+    return _values(LOCAL, _tables(_preamble(text)).get(_VALUE_HEADER, []))
 
 
 def _sources_read(root: Path) -> dict[str, RulesFile | None]:
@@ -509,9 +538,10 @@ def _sources_read(root: Path) -> dict[str, RulesFile | None]:
             files[slug] = read_rules_file(root, slug)
         except Refused:
             files[slug] = None
-    if (root / LOCAL_FILE).is_file() and not local_unwritten(root):
+    if (root / LOCAL_FILE).is_file():
         try:
-            files[LOCAL] = read_rules_file(root, LOCAL)
+            if not local_unwritten(root):
+                files[LOCAL] = read_rules_file(root, LOCAL)
         except Refused:
             files[LOCAL] = None
     return files
@@ -519,7 +549,8 @@ def _sources_read(root: Path) -> dict[str, RulesFile | None]:
 
 def local_unwritten(root: Path) -> bool:
     """The local file as an install seeds it, or any that holds no rule section yet: the
-    project's answers not yet given, which installs nothing and refuses nothing."""
+    project's answers not yet given, which installs nothing and whose rules refuse nothing. The
+    values it sets are read all the same, and refused as any are."""
     text = _read(root / LOCAL_FILE)
     return not _section_starts(list(zip(text.splitlines(keepends=True), without_code(text).splitlines(keepends=True))))
 
@@ -574,7 +605,8 @@ def settings_table(root: Path) -> str:
 
 def set_value(root: Path, said: str | None) -> dict:
     """One setting changed in the local file, then the run, so the tree matches at once. Refuses an
-    undeclared name or value before writing; who may run it is not the script's to tell."""
+    undeclared name or value before writing, and a file the row would not be read back from; who
+    may run it is not the script's to tell."""
     name, apart, value = (said or "").partition("=")
     report: dict = {"mode": "set", "setting": name, "value": value, "refusals": []}
     if not apart or not name or not value:
@@ -593,7 +625,16 @@ def set_value(root: Path, said: str | None) -> dict:
     if not path.is_file():
         report["refusals"].append(f"no {LOCAL_FILE} to set it in")
         return report
-    _write(path, _with_value(_read(path), name, value))
+    changed = _with_value(_read(path), name, value)
+    try:
+        read_back = _values_in(changed).get(name)
+    except Refused as refusal:
+        report["refusals"].append(f"{LOCAL}: settings are not read: {refusal}")
+        return report
+    if read_back != value:
+        report["refusals"].append(f"{LOCAL}: the row for {name} would not be read back from {LOCAL_FILE}")
+        return report
+    _write(path, changed)
     report["written"] = LOCAL_FILE
     run = install_every(root, overwrite=False)
     report["installed"] = run["sources"]
@@ -604,17 +645,17 @@ def set_value(root: Path, said: str | None) -> dict:
 def _with_value(text: str, name: str, value: str) -> str:
     """The local file with the setting's row holding the value: the row rewritten where it is,
     appended to the table where the setting had none, the table opened after the anchor table
-    where the file has none. Everything else stays byte for byte."""
+    where the file has none, and where it has neither, closing the preamble. Everything else
+    stays byte for byte. The lines are cut as the reader cuts them, so the row lands where it is
+    read whatever line endings the file mixes."""
     newline = "\r\n" if "\r\n" in text else "\n"
-    lines = text.split(newline)
-    seen = without_code(text).split(newline)
+    lines = text.splitlines(keepends=True)
     header: tuple[str, ...] | None = None
     value_rows: list[int] = []
     anchor_rows: list[int] = []
     value_header: int | None = None
-    for index, (raw, blank) in enumerate(zip(lines, seen)):
-        if blank.startswith("## "):
-            break
+    preamble = _preamble(text)
+    for index, (raw, blank) in enumerate(preamble):
         if not blank.lstrip().startswith("|"):
             header = None
             continue
@@ -630,18 +671,34 @@ def _with_value(text: str, name: str, value: str) -> str:
             value_rows.append(index)
         elif header == _ANCHOR_HEADER:
             anchor_rows.append(index)
+
+    def ended(index: int) -> None:
+        if index >= 0 and not lines[index].endswith(("\n", "\r")):
+            lines[index] += newline
+
     row = f"| `{name}` | `{value}` |"
     for index in value_rows:
-        if lines[index].strip().startswith(f"| `{name}` |"):
-            lines[index] = row
-            return newline.join(lines)
+        if lines[index].strip().strip("|").split("|")[0].strip() == f"`{name}`":
+            ending = lines[index][len(lines[index].rstrip("\r\n")) :]
+            lines[index] = row + ending
+            return "".join(lines)
     if value_header is not None:
-        last = value_rows[-1] if value_rows else value_header + 1
-        lines.insert(last + 1, row)
-        return newline.join(lines)
-    after = anchor_rows[-1] if anchor_rows else -1
-    lines[after + 1 : after + 1] = ["", "| setting | value |", "|---|---|", row]
-    return newline.join(lines)
+        last = min(value_rows[-1] if value_rows else value_header + 1, len(lines) - 1)
+        ended(last)
+        lines.insert(last + 1, row + newline)
+        return "".join(lines)
+    if anchor_rows:
+        after = anchor_rows[-1]
+    else:
+        after = max((index for index in range(len(preamble)) if lines[index].strip()), default=-1)
+    ended(after)
+    table = ["| setting | value |" + newline, "|---|---|" + newline, row + newline]
+    if after >= 0:
+        table.insert(0, newline)
+    if after + 1 < len(lines) and lines[after + 1].strip():
+        table.append(newline)
+    lines[after + 1 : after + 1] = table
+    return "".join(lines)
 
 
 def _body_problems(rule_id: str, body: str) -> None:
@@ -1058,12 +1115,14 @@ def check(root: Path) -> dict:
         except Refused as refusal:
             files[slug] = None
             diagnostics.append(f"{slug}: {refusal}")
-    if (root / LOCAL_FILE).is_file() and not local_unwritten(root):
+    if (root / LOCAL_FILE).is_file():
         try:
-            files[LOCAL] = read_rules_file(root, LOCAL)
+            if not local_unwritten(root):
+                files[LOCAL] = read_rules_file(root, LOCAL)
         except Refused as refusal:
             files[LOCAL] = None
-            diagnostics.append(f"{LOCAL}: {refusal}")
+            if not any(problem.endswith(f": {refusal}") for problem in problems):
+                diagnostics.append(f"{LOCAL}: {refusal}")
     reach: dict[str, set[str] | None] = {}
     listed = corpus(root)
     for slug, rules in files.items():

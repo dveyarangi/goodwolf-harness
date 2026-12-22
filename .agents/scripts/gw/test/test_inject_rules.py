@@ -1377,6 +1377,170 @@ class TheSettings(RepositoryCase):
                 self.assertIn(refusal, report["refusals"][0])
                 self.assertEqual(before, self.snapshot())
 
+    def test_set_on_a_local_file_holding_no_rule_yet_is_read_back(self) -> None:
+        self.write(LOCAL_FILE, inject_rules.LOCAL_SEED)
+        self.run_installer("--install")
+        self.assertIn(BLOCK_OFF, self.read(TARGET))
+
+        status, report = self.run_installer("--set", "debug=on")
+
+        self.assertEqual(0, status, report)
+        self.assertTrue(self.read(LOCAL_FILE).startswith(inject_rules.LOCAL_SEED.rstrip("\n")))
+        self.assertIn(BLOCK_ON, self.read(TARGET), "a value set is a value read, whatever else the file holds")
+        _, table = self.run_installer("--settings")
+        self.assertIn("| `off` | `on` | a wording |", table)
+        _, checked = self.run_installer("--check")
+        self.assertEqual([], checked["diagnostics"])
+
+    def test_a_local_file_whose_rules_refuse_still_sets_its_values(self) -> None:
+        self.run_installer("--install")
+        self.assertIn(BLOCK_ON, self.read(TARGET))
+        self.write(LOCAL_FILE, local_with_value("on") + "\n## L1 — twice\n\n<rule>\nAgain.\n</rule>\n")
+
+        status, report = self.run_installer("--install")
+
+        self.assertEqual(1, status)
+        self.assertTrue(report["refusals"][0].startswith(f"{LOCAL}: "), report["refusals"])
+        self.assertIn(BLOCK_ON, self.read(TARGET), "no mechanism is re-rendered at the defaults on the way to the refusal")
+        _, table = self.run_installer("--settings")
+        self.assertIn("| `off` | `on` | a wording |", table)
+
+    def test_a_values_table_that_cannot_be_read_refuses_the_run_and_the_settings_say_so(self) -> None:
+        self.run_installer("--install")
+        self.write(LOCAL_FILE, local_with_value("on").replace("| `debug` | `on` |", "| debug | on |"))
+        before = self.snapshot()
+
+        status, report = self.run_installer("--install")
+
+        self.assertEqual(1, status)
+        self.assertIn("settings are not read", report["refusals"][0])
+        self.assertEqual(before, self.snapshot())
+        _, table = self.run_installer("--settings")
+        self.assertIn("settings are not read", table)
+        _, checked = self.run_installer("--check")
+        self.assertTrue(any("settings are not read" in one for one in checked["diagnostics"]), checked["diagnostics"])
+
+    def test_a_local_file_with_a_heading_inside_a_rule_is_a_diagnostic_and_no_crash(self) -> None:
+        self.write(LOCAL_FILE, "# local\n\n<rule>\n## not a section\n</rule>\n")
+
+        status, checked = self.run_installer("--check")
+
+        self.assertEqual(1, status)
+        self.assertTrue(any("holds a heading line" in one for one in checked["diagnostics"]), checked["diagnostics"])
+
+    def test_set_lands_where_it_is_read_whatever_line_endings_the_file_mixes(self) -> None:
+        for name, text in (
+            ("one CRLF after the title", local_file().replace("\n", "\r\n", 1)),
+            ("a CRLF closing the file", local_with_value("on")[:-1] + "\r\n"),
+            ("CRLF throughout", local_with_value("on").replace("\n", "\r\n")),
+        ):
+            with self.subTest(name):
+                (self.root / LOCAL_FILE).write_bytes(text.encode("utf-8"))
+                self.run_installer("--install")
+
+                status, report = self.run_installer("--set", "debug=off")
+
+                self.assertEqual(0, status, report)
+                written = (self.root / LOCAL_FILE).read_bytes().decode("utf-8")
+                self.assertEqual(1, written.count("| setting | value |"))
+                self.assertLess(written.index("| `debug` | `off` |"), written.index("## L1"))
+                self.assertIn(BLOCK_OFF, self.read(TARGET))
+                _, table = self.run_installer("--settings")
+                self.assertIn("| `off` | `off` | a wording |", table)
+
+    def test_set_opens_its_table_apart_from_a_section_the_preamble_runs_into(self) -> None:
+        sections = local_file().split("## L1", 1)[1]
+        self.write(LOCAL_FILE, f"# {LOCAL}\n## L1{sections}")
+
+        self.run_installer("--set", "debug=off")  # its rule has no anchor row now and refuses: the row is what is tried
+
+        self.assertTrue(
+            self.read(LOCAL_FILE).startswith(
+                f"# {LOCAL}\n\n| setting | value |\n|---|---|\n| `debug` | `off` |\n\n## L1"
+            ),
+            self.read(LOCAL_FILE),
+        )
+
+    def test_set_rewrites_a_row_however_its_cells_are_spaced(self) -> None:
+        self.write(LOCAL_FILE, local_with_value("on").replace("| `debug` | `on` |", "|`debug`|`on`|"))
+
+        status, report = self.run_installer("--set", "debug=off")
+
+        self.assertEqual(0, status, report)
+        self.assertEqual(1, self.read(LOCAL_FILE).count("`debug`"))
+        self.assertIn(BLOCK_OFF, self.read(TARGET))
+
+    def test_set_into_a_values_table_that_cannot_be_read_refuses_and_writes_nothing(self) -> None:
+        self.run_installer("--install")
+        self.write(
+            LOCAL_FILE,
+            local_with_value("on").replace("| `debug` | `on` |", "| `debug` | `on` |\n| `debug` | `on` |"),
+        )
+        before = self.snapshot()
+
+        status, report = self.run_installer("--set", "debug=off")
+
+        self.assertEqual(1, status)
+        self.assertIn("settings are not read", report["refusals"][0])
+        self.assertNotIn("written", report)
+        self.assertEqual(before, self.snapshot())
+
+    def test_set_refuses_a_table_its_row_would_not_be_read_back_from_and_writes_nothing(self) -> None:
+        self.run_installer("--install")
+        self.write(
+            LOCAL_FILE,
+            local_with_value("on").replace("| setting | value |\n|---|---|\n| `debug` | `on` |\n", "| setting | value |\n"),
+        )
+        before = self.snapshot()
+
+        status, report = self.run_installer("--set", "debug=off")
+
+        self.assertEqual(1, status)
+        self.assertIn("would not be read back", report["refusals"][0])
+        self.assertNotIn("written", report)
+        self.assertEqual(before, self.snapshot())
+
+    def test_set_adds_its_row_under_the_rows_a_values_table_already_holds(self) -> None:
+        self.write(
+            DECLARING_RULES,
+            declaring_file(DECLARATION + "| `tone` | `plain` · `warm` | `plain` | a wording |\n"),
+        )
+        held = "| setting | value |\n|---|---|\n| `tone` | `warm` |"
+        for name, text in (
+            ("a table before the rules", local_with_value("on").replace("| `debug` | `on` |", "| `tone` | `warm` |")),
+            ("a table closing a file with no last newline", f"# {LOCAL}\n\n{held}"),
+        ):
+            with self.subTest(name):
+                (self.root / LOCAL_FILE).write_bytes(text.encode("utf-8"))
+
+                status, report = self.run_installer("--set", "debug=on")
+
+                self.assertEqual(0, status, report)
+                self.assertIn(f"{held}\n| `debug` | `on` |\n", (self.root / LOCAL_FILE).read_bytes().decode("utf-8"))
+                self.assertIn(BLOCK_ON, self.read(TARGET))
+
+    def test_a_values_table_that_cannot_be_read_refuses_one_mechanisms_run_as_it_does_every_run(self) -> None:
+        self.run_installer("--install")
+        self.write(LOCAL_FILE, local_with_value("on").replace("| `debug` | `on` |", "| debug | on |"))
+        before = self.snapshot()
+
+        for mode in ("--install", "--retract"):
+            with self.subTest(mode):
+                status, report = self.run_installer(DECLARING, mode)
+
+                self.assertEqual(1, status)
+                self.assertIn("settings are not read", report["refusals"][0])
+                self.assertEqual(before, self.snapshot())
+
+    def test_a_values_table_that_cannot_be_read_is_one_diagnostic_named_as_the_local_files(self) -> None:
+        self.write(LOCAL_FILE, local_with_value("on").replace("| `debug` | `on` |", "| debug | on |"))
+
+        _, checked = self.run_installer("--check")
+
+        named = [one for one in checked["diagnostics"] if "a value row is" in one]
+        self.assertEqual(1, len(named), checked["diagnostics"])
+        self.assertTrue(named[0].startswith(f"{LOCAL}: settings are not read: "), named)
+
     def test_settings_renders_the_table_and_writes_nothing(self) -> None:
         before = self.snapshot()
 
