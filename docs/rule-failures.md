@@ -4080,6 +4080,38 @@ header. The window is the store's; at the dial, so the person's.
 - Claude Code · claude-opus-5-5 · 2026-12-09T16:26Z — Продукт, as it reported.
 - Claude desktop app · claude-opus-5-5 · 2026-12-09T16:31Z — Хранитель, its own.
 
+**Struck 2026-12-23 — a third time, by the reply that landed the rule's own rewording.** Голос
+landed entry contract v159 (d4149d58): the rung decides which text a reply shows whole, and a
+text *landed as the person saw it proposed* stands by its header alone. Its reply reported that
+change by its header alone, as one the person had seen proposed. They had not: the reply before
+had told the option in the session's own words, and the text stood only in the entry of q-bwmpw6
+which-text-written-in-a-turn-does-a-reply-show-whole. The person: «а почему теперь ты не показал
+мне изменения правила на прием?» The text was then shown whole. As Голос reported it to the
+keeper the same day; the person's words read in its host's transcript.
+
+**Rules in play**, as Голос names them: the entry file's *A paragraph shows what it stands on*,
+as it was and as v159 has it; each asked for the whole text here, a rule standing at the
+self-improvement dial.
+
+**Why it did not fire.** Голос's reading: a paraphrase of the option was taken for the proposed
+text. The keeper's, beside it: the leave to show a header alone rests on what the session
+remembers its earlier reply to have shown, and nothing reads that reply again. The window's
+listing proposed at the strike of 2026-12-09 would not have held this one: a header alone would
+have answered it.
+
+**Proposed amendment** for the strike, in two parts, both Голос's to weigh and put to the person,
+neither put yet.
+
+- The wording, Голос's: *landed as the person saw its text proposed*.
+- A hook, the keeper's, a third strike taking a mechanical form: at a reply's end, where the host
+  hands its hook the conversation, a `Landed` header that carries no text is refused unless an
+  earlier reply of the conversation holds a `Proposed` header for the same file with its text
+  under it. Its limit: it holds that a text was shown, not that it is the text landed.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-5 · 2026-12-22T23:09Z — Голос, as it reported; the time is the person's message.
+
 ## 35. Running sessions' questions were named in words the window never wrote — 2026-10-11
 
 **Source cases, retrospective extraction:**
