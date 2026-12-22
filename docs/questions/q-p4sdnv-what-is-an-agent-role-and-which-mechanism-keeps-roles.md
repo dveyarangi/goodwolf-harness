@@ -52,8 +52,14 @@ instance, the archetypes want an order, and `judge` is ideally a part of an arch
   person stands from its turns:
   1. a session with its operator — a stop goes to that operator;
   2. a pass on a schedule, over the whole tree — a stop is a question marked for the person;
-  3. a program's agent, one job at a time — a stop is a report to the role that takes it;
-  4. a subagent, a judge among them — a stop goes back to who started it, whose rights bound its own.
+  3. a program's agent, one job at a time — a stop is a report to the role that takes it.
+
+  A subagent is no archetype: it has no settings, works by the brief and within the rights of the player that
+  started it, and what it made is judged as that player's work. So nobody judges a judge or a trial
+  reader; the person doubted that one is a thing, 2026-12-23: «не уверен, что судья судьи или пробного
+  читателя is a thing». A judge is trusted by being shown to fail a wrong result
+  ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md)),
+  and one that will not converge goes to the person by the breaker.
 - *A standing role* is a zone laid over the first archetype: what the session answers for, and at
   most an act kept to it alone, such as the push. It sets no dial and no judge.
 - *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.
@@ -62,7 +68,7 @@ instance, the archetypes want an order, and `judge` is ideally a part of an arch
 What an instance cannot help differing in: what its host can refuse. So a permission shown says
 whether a program or the text alone holds it.
 
-**Open**: whether these layers and these four archetypes are the shape; whether any operator may
+**Open**: whether these layers and these three archetypes are the shape; whether any operator may
 change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
