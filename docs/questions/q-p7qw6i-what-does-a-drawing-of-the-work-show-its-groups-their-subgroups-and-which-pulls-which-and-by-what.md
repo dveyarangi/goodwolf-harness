@@ -63,7 +63,8 @@ said.
 Next: the name is Хранилище's to add to the entry; the script with its tests, BOARD.md's new text and
 the roadmap's link to a milestone's question are the path's, once the person has said which
 milestones stand. Until then two texts contradict decision 5, a milestone's work still read there from the answers
-it serves: the pathfinder skill's *The roadmap* and its document's *How it works*.
+it serves: the pathfinder skill's *The roadmap* and its document's *How it works*. The trial script stood in a
+temporary folder and is gone, 2026-12-23: the script is written anew from the evidence.
 
 ## Decisions
 
