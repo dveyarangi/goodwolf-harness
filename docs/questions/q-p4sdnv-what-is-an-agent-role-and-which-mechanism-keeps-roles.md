@@ -47,7 +47,8 @@ instance, the archetypes want an order, and `judge` is ideally a part of an arch
 (evidence: *The person, 2026-12-23: archetypes, not instances*).
 
 **Proposed by the agent on it, not decided: the two accounts are two layers, and an instance is a third.**
-- *An archetype* is what a player starts with: its dial, when its work needs a judge, what it may read, write and
+- *An archetype* is what a player starts with: its dial, when its work needs a judge, how many
+  blocking passes trip the breaker, what it may read, write and
   send, where what it may not settle goes. The settings stand here. In order of how far the
   person stands from its turns:
   1. a session with its operator — a stop goes to that operator;
@@ -60,6 +61,11 @@ instance, the archetypes want an order, and `judge` is ideally a part of an arch
   читателя is a thing». A judge is trusted by being shown to fail a wrong result
   ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md)),
   and one that will not converge goes to the person by the breaker.
+
+  The breaker's count is the archetype's, the person's thought of 2026-12-23: «после какого прохода это как
+  раз кажется настройка архетипа, не?» It is one number for all today, `LIMIT = 3` in `passes.py`, and
+  DriftSense's mends already hold another, a single no handing the fault over. What trips it at
+  once in any archetype, a finding kin to an earlier one, is no setting: it says that a decision is missing.
 - *A standing role* is a zone laid over the first archetype: what the session answers for, and at
   most an act kept to it alone, such as the push. It sets no dial and no judge.
 - *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.
