@@ -40,13 +40,15 @@ Options:
    a sentence in G1, a trial; the nightly cost grows with the diff, not with the tree.
 2. **Glossaries only.** The same, over a glossary's files alone, and its format's bound read with
    it. Smaller; the same growth in an architecture document or an ADR stays unmet.
-3. **Refuse.** The pass stays on contradiction; one home per fact is held by the length check the
-   register proposes at commit, the glossary format's owner's, and by the check
+3. **Refuse.** The pass stays on contradiction. One home per fact is then held by no pass, only
+   by checks not yet built: the length check the register proposes, whose owner and moment wait on
+   q-pdmw3a, and the check
    [q-a4fszy how-are-one-home-per-rule-and-per-fact-and-instructions-kept-out-of-documents-and-documents-out-of](q-a4fszy-how-are-one-home-per-rule-and-per-fact-and-instructions-kept-out-of-documents-and-documents-out-of.md)
-   builds. A restatement within two sentences then passes for good.
+   would build. Even with both, a restatement within two sentences passes for good.
 
 Recommended: 1. The fault is the same in every record of that kind, and the sweep's shape takes
 it with one list and one sentence.
 
 Not maintenance's whichever is chosen: the length check itself. `maintain.py --check` reports what
-is due, never a record's form; a bound the format states is held at commit by the format's owner.
+is due, never a record's form (Аудит и обслуживание, 2026-12-21). Which mechanism holds the check,
+and at what moment, is q-pdmw3a's to answer; no such check exists in the tree today.
