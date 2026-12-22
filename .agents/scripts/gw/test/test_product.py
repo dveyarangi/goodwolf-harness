@@ -344,6 +344,15 @@ class Drift(Product):
 
         self.assertMissing("q-0001.0002")
 
+    def test_under_a_header_that_departs_nothing_read_by_its_columns_is_reported(self) -> None:
+        rows = [f"{answer('A1', 'One')} later |", f"{answer('A2', 'Two', waiting_on('q-0001.0001'))} |"]
+        self.write(DOCUMENT, document(*rows).replace("| waits on |\n|---|", "| waits on | notes |\n|---|---|"))
+
+        status, problems, findings = self.report()
+
+        self.assertEqual((1, 1, []), (status, len(problems), findings), problems)
+        self.assertIn('last column "notes", where the format puts "waits on"', problems[0])
+
     def test_the_purpose_root_is_the_one_the_product_shelf_declares(self) -> None:
         self.write(SHELF, shelf_text(root="What is the fixture for?"))
         self.place("q-0001", question("q-0001", words="What is the fixture for?"))
@@ -432,7 +441,8 @@ def formed(**sections: str) -> str:
 
 
 class TheFormOfEachPart(Product):
-    """A pain, a goal, a cause, a column and a row, each held to what the format says of it."""
+    """A pain, a goal, a cause, the table's header, a column and a row, each held to what the format
+    says of it."""
 
     def assertPasses(self, text: str) -> None:
         self.write(DOCUMENT, text)
@@ -473,6 +483,51 @@ class TheFormOfEachPart(Product):
             with self.subTest(column=column):
                 table = IN_FORM["table"].replace("| G1 |", f"| {column} |")
                 self.assertDeparts(formed(table=table), "| answer", f'"{column}"')
+
+    def test_a_table_with_no_causes_column(self) -> None:
+        table = "| answer | 1 | G1 | waits on |\n|---|---|---|---|\n| **A1 One** | ● | | |\n"
+
+        self.assertDeparts(formed(table=table), "| answer", 'second column "1"', '"causes"')
+
+    def test_a_causes_column_that_is_not_the_second_is_named_once_by_its_place(self) -> None:
+        table = "| answer | 1 | causes | G1 | waits on |\n|---|---|---|---|---|\n| **A1 One** | ● | C1 | | |\n"
+
+        self.assertDeparts(formed(table=table), "| answer", 'second column "1"', '"causes"')
+
+    def test_a_first_or_a_last_column_headed_by_another_word(self) -> None:
+        for place, written, word, at in (
+            ("first", "| what we do |", "answer", "| what we do"),
+            ("last", "| undecided |", "waits on", "| answer"),
+        ):
+            with self.subTest(place=place):
+                table = IN_FORM["table"].replace(f"| {word} |", written)
+                self.assertDeparts(formed(table=table), at, f'{place} column "{written[2:-2]}"', f'"{word}"')
+
+    def test_a_header_of_the_first_column_alone(self) -> None:
+        self.write(DOCUMENT, formed(table="| answer |\n|---|\n| **A group** |\n"))
+
+        said = [note["problem"] for note in self.checked()[1]["diagnostics"]]
+
+        self.assertEqual(2, len(said), said)
+        self.assertIn('has no second column, where the format puts "causes"', said[0])
+
+    def test_a_column_and_a_row_wait_for_a_header_in_its_form(self) -> None:
+        table = IN_FORM["table"].replace("| answer |", "| what we do |").replace("| G1 |", "| G9 |")
+
+        self.assertDeparts(formed(table=f"{table}| **A2 Two** | C1 | ● | | someday |\n"), "| what we do", "first column")
+
+    def test_a_causes_column_after_waits_on_departs_in_two_places(self) -> None:
+        table = "| answer | 1 | G1 | waits on | causes |\n|---|---|---|---|---|\n| **A1 One** | ● | | | C1 |\n"
+        self.write(DOCUMENT, formed(table=table))
+
+        said = [note["problem"] for note in self.checked()[1]["diagnostics"]]
+
+        self.assertEqual(2, len(said), said)
+        self.assertIn('second column "1"', said[0])
+        self.assertIn('last column "causes", where the format puts "waits on"', said[1])
+
+    def test_a_header_in_other_capitals_passes(self) -> None:
+        self.assertPasses(formed(table=IN_FORM["table"].replace("| answer | causes |", "| Answer | Causes |")))
 
     def test_a_goal_named_outside_its_section_is_not_held(self) -> None:
         self.assertDeparts(formed(goals="None yet.\n"), "| answer", '"G1"')

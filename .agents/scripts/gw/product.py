@@ -52,6 +52,7 @@ _CELL_BORDER = re.compile(r"(?<!\\)\|")
 _OWNER = re.compile(r"\]\((?P<path>[^)]*tickets/(?P<done>done/)?(?P<basename>[^/)]+)\.md)\)")
 _TICKET = re.compile(r"^(\d{2}-\d{4}(?:\.\d{4})*)-(.+)$")
 _SEPARATOR = re.compile(r"^\|[\s:|-]+\|$")
+_FIXED_COLUMNS = (("first", 0, "answer"), ("second", 1, "causes"), ("last", -1, "waits on"))
 
 
 @dataclass(frozen=True)
@@ -135,17 +136,20 @@ def check(root: Path) -> tuple[list[Note], list[Note], list[Answer]]:
         return [], [], []
     text = path.read_text(encoding="utf-8")
     answers, diagnostics = read_answers(text)
+    # The table is read by position, so under a header that departs nothing read through its
+    # columns is said: its pain and goal columns, what a row waits on, and what is missing by
+    # that, wait for a header in its form.
+    departures = _header_problems(text)
     if in_format(text):
-        diagnostics = _entry_problems(text) + _column_problems(text) + diagnostics
+        diagnostics = _entry_problems(text) + (departures or _column_problems(text)) + diagnostics
     store = questions.read_store(root)
     words, shelf_problems = _purpose_root_words(root)
     purpose, structure = _root(store, words) if words else None, _root(store, STRUCTURE_ROOT)
-    diagnostics += shelf_problems + _link_problems(store, answers) + _binding_problems(store, answers, purpose)
-    findings = (
-        _orphans(store, structure)
-        + _unrealized(root, answers)
-        + _unnamed_purpose_questions(store, answers, purpose)
-    )
+    diagnostics += shelf_problems + _link_problems(store, answers)
+    findings = _orphans(store, structure)
+    if not departures:
+        diagnostics += _binding_problems(store, answers, purpose)
+        findings += _unrealized(root, answers) + _unnamed_purpose_questions(store, answers, purpose)
     return diagnostics, findings, answers
 
 
@@ -228,6 +232,22 @@ def _entry_problems(text: str) -> list[Note]:
         for number, said in _entries(text, part.heading)
         if _LIST_MARKER.match(said) and part.opening.match(said) is None
     ]
+
+
+def _header_problems(text: str) -> list[Note]:
+    """Each fixed column of the answers table headed by another word than the format puts there,
+    its capitals aside."""
+    table = _answer_table(text)
+    if table.line is None:
+        return []
+    problems = []
+    for place, at, word in _FIXED_COLUMNS:
+        found = table.header[at] if at < len(table.header) else None
+        if found is not None and found.casefold() == word:
+            continue
+        seen = f"has no {place} column" if found is None else f'heads its {place} column "{found}"'
+        problems.append(Note(DOCUMENT, table.line, f'the answers table {seen}, where the format puts "{word}"'))
+    return problems
 
 
 def _column_problems(text: str) -> list[Note]:
