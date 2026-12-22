@@ -38,10 +38,10 @@ the change goes out or is checked on use
 
 A neighbour since 2026-12-20:
 [q-qdydm2](q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md)
-proposes that a derived record name its footing and be rewritten when the footing is, down every
-chain, and leaves to this question how a change travels past one link. If its form is decided,
-whether its footing and the proposed *assumes* are one link or two is decided here.
-The person's direction of 2026-12-21, given there and bearing here, decides nothing yet: a
+asks whether every record names who writes and reads it, and whether a derived one is rewritten
+when what it stands on is; it proposes no form and has decided nothing. Should it come to a link
+for what a record stands on, whether that link and the proposed *assumes* are one link or two is
+decided here. The person's direction of 2026-12-21, given there and bearing here, decides nothing yet: a
 derivative becomes due when what it stands on changes, said of a document as of a mechanism; a
 closed question's answer lives in its home, never in the question; many decisions are exploratory,
 and expansion, impact analysis, is to be generalized; every "when" has a "how", preferably
