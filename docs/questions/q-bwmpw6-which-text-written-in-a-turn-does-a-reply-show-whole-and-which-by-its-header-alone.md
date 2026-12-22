@@ -70,4 +70,6 @@ the paragraph came out a line shorter).
    ladder's dial is shown whole; one below it, or landed as the person saw it proposed, by its
    header alone, ending with its commit *(the person, 2026-12-23, «да, решает ступень, и надо
    убрать повтор»)*. Not: only the repeat dropped; nor a setting of its own.
+   The text, landed before the person had seen it, was shown whole afterwards and accepted *(the
+   person, 2026-12-23, «Принимаю»)*.
    → [AGENTS.md](../../AGENTS.md), *A paragraph shows what it stands on*
