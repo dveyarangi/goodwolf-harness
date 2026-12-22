@@ -2,9 +2,9 @@
 
 - **record of** what it intends to become
 - **part of** q-kjd6ej
+- **depends on** q-p4sdnv
 - **state** open
 - **rung** self-improvement: the method
-- **asks** the person, 2026-12-22
 - **opened** 2026-12-22T15:06:50Z
 - **struck** 0, last 2026-12-22T15:06Z
 
@@ -25,6 +25,11 @@ judged only where it is load-bearing, as before. A `judge` row the installer pas
 too, since the default in its place would be a yes nobody gave: a judge of the first draft found five
 such rows that built, and a second pass found nothing blocking.
 
-Built and tested in a scratch copy, not landed.
+Built and tested in a scratch copy, for one value to a whole tree, and not landed. The person,
+2026-12-23: «в идеале, не judge-plan а judge как часть настроек архетипа». One value to a tree would
+have every session with a person judge every plan for the sake of one program, so it is held back
+*(the agent, 2026-12-23)*. Meanwhile a program tells the two plans apart by the sentence `--build` prints.
 
-Next: the person's word on its text, at this tree's dial for a rule.
+Next: once [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) says what an archetype is
+and where its settings stand, `judge` is set there, and the caller names its archetype to `--build`.
+Nothing here waits on the person.

@@ -6,7 +6,9 @@
 - **realizes** A47 "Agent roles"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** a role is set when an agent starts and grants its permissions, its rights over the store and their scope, and its skill set
+- **asks** the person, 2026-12-22
 - **opened** 2026-10-02T16:26:21Z
+- **struck** 0, last 2026-12-22T23:06Z
 
 ## Where it stands
 
@@ -38,10 +40,34 @@ The person's thought, not a decision: the role is what lasts and owns its mechan
 questions and mailbox, a short run taking on one role or several (evidence: *The person,
 2026-11-22: the role lasts, the session does not*).
 
-**Open**: whether the two accounts are one shape; where a role's rights are declared and what checks
+**The person, 2026-12-23**, to Практика, of the settings and permissions of each player: a player is also
+another operator's session, and ideally it makes no difference whether the work goes on from another
+session or from another person's on another machine; what differs is the archetype and not the
+instance, the archetypes want an order, and `judge` is ideally a part of an archetype's settings
+(evidence: *The person, 2026-12-23: archetypes, not instances*).
+
+**Proposed by the agent on it, not decided: the two accounts are two layers, and an instance is a third.**
+- *An archetype* is what a player starts with: its dial, when its work needs a judge, what it may read, write and
+  send, where what it may not settle goes. The settings stand here. In order of how far the
+  person stands from its turns:
+  1. a session with its operator — a stop goes to that operator;
+  2. a pass on a schedule, over the whole tree — a stop is a question marked for the person;
+  3. a program's agent, one job at a time — a stop is a report to the role that takes it;
+  4. a subagent, a judge among them — a stop goes back to who started it, whose rights bound its own.
+- *A standing role* is a zone laid over the first archetype: what the session answers for, and at
+  most an act kept to it alone, such as the push. It sets no dial and no judge.
+- *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.
+  Its operator is whom it asks and whose name stands under a decision.
+
+What an instance cannot help differing in: what its host can refuse. So a permission shown says
+whether a program or the text alone holds it.
+
+**Open**: whether these layers and these four archetypes are the shape; whether any operator may
+change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
-Next: an align on the shape, best once q-mvd4pi's whole is settled — its first trial of a role
-taken up by a fresh session ran on 2026-11-25, a second is owed; it waits on the person.
+Next: asks the person whether the layers and the archetypes above are the shape. How a standing role is
+taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
+on 2026-11-25, a second is owed.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)

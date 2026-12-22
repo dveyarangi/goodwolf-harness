@@ -75,3 +75,16 @@ person's word, relayed by this tree's dashboard session, 2026-12-07. What it bri
 of a role as what an agent starts with — its rights and its skill — met in a recipient's own
 work, with the rights declared beside the skill and checked by the host, not by the store.
 Nothing is decided by it.
+
+## The person, 2026-12-23: archetypes, not instances
+
+To Практика, first: «страница настроек в таком виде показывает как настроена или какие разрешения
+есть у каждого игрока в коллаборации». Then, on a list of seven players read in three trees — two
+programs' agents, a pass on a schedule, three standing roles, a pair of hosts: «игроки это еще и
+сессии других операторов. в идеале, не должно быть различия при работе из другой сессии или с другой
+машины другого человека в своей сессии. список что ты вывел это архетипы а не инстансы и они должны
+быть упорядоченнее. то есть в идеале, не judge-plan а judge как часть настроек архетипа».
+
+How the seven fall under the layers proposed: the two programs' agents under the third archetype, the pass
+under the second, the three roles as zones of the first; the pair of hosts is no player, a host being
+what an instance runs under.
