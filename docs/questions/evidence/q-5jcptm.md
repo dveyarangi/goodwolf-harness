@@ -149,3 +149,13 @@ against its base of 2026-11-25, once the roles' cut is built.
 The entry's *Where it stands* before 2026-11-30 said, beside what its decisions hold: register
 entry 50 had been struck three times, each amendment a rewording; and git's own pre-commit, on
 trial in this clone since 2026-11-24, looked at an agent's commits alone.
+
+## A second case the test passes, a recipient's, 2026-12-23
+
+A recipient's session showed a skill's text as a proposal without drafting it through `/skill-up`,
+2026-12-13 — the register's entry *76. Rules were proposed in a reply without `/skill-up`, one of
+them a placeholder*, its strike of that day. Its harness session told the keeper on 2026-12-23: the
+skill had been loaded earlier in that session and its rules were carried from memory, so a test of
+the skill loaded in the session's context lets the case by, and a test of the skill run in the same
+turn would have held it; the recipient builds no guard of its own and leaves it to core. With the
+case of 2026-11-24 above, two on decision 3.

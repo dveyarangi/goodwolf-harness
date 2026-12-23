@@ -39,9 +39,10 @@ taken once the roles are built — and its four slices wait with it.
 **Open, for the build.** The person's two points against holding the reply: the frame becomes a
 part the guard stands on, and a proposal the person passes over is held for nothing (evidence:
 *The person on holding the reply, 2026-11-24*). A rule drawn from the memory of a loaded skill
-passes the test (evidence: *A case the test passes, 2026-11-24*). Whether a subagent's hook
-carries its own id on Claude Code; whether git's pre-commit holds a commit made outside any agent;
-Cursor's skill load, observed live.
+passes the test (evidence: *A case the test passes, 2026-11-24*), and so does a recipient's
+case of 2026-12-13 (evidence: *A second case the test passes, a recipient's, 2026-12-23*).
+Whether a subagent's hook carries its own id on Claude Code; whether git's pre-commit holds a
+commit made outside any agent; Cursor's skill load, observed live.
 
 Next: nothing is built until q-b4um7c's second reading shows sessions still acting without their
 skill; nothing waits on the person until then.

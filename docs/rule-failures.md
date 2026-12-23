@@ -2304,6 +2304,15 @@ unread.
 
 - Claude Code · claude-opus-5-5 · 2026-12-13T17:58Z — a DriftSense session, as its own register records it; the instant is the registering's.
 
+**2026-12-23.** The recipient builds no guard of its own and leaves it to core, as its harness
+session told the keeper. Of its case it adds that the skill had been loaded earlier in the session
+and its rules were carried from memory: the test q-5jcptm's third decision accepted — the skill
+loaded in the session's context — would have let it by, as it would the keeper's own of
+2026-11-24, and a test of the same turn would have held it. The line above that names the accepted
+guard as the answer does not hold for this case. It is a second case on that decision, recorded on
+q-5jcptm which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the-act-made-without-it,
+with no answer; nothing is built before the guard's trigger.
+
 ## 75. Two sessions numbered one version of the entry contract — 2026-10-25
 
 **Source cases, retrospective extraction:**
