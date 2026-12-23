@@ -208,6 +208,38 @@ ticket links. Run by the keeper on fimonitor's tree at 8fe4f78, the morning of 2
 decision missed, q-wxrg3l where-is-each-kind-of-the-persons-input-shown, and no other. Left to the
 builder: reading what is named; a decision under a question neither links stays unseen.
 
+## A day a record set for a look came and nobody took it — 2026-12-08
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-08T00:00Z — the keeper's session in this tree, which keeps the register; the instant is the day's start, the slip being an act not taken; found on 2026-12-23 by a recipient's harness session reading the entry for evidence of its own.
+
+**Rules in play:** the entry file's *Straw dogs* — *"Treat *not yet*, *until*, *once it exists*,
+*for now*, *untested* in your own text, or in a reply about it, as the same signal: find the
+question, or open one."*
+
+**What happened.** The entry *56. A directory-wide add committed another session's work in
+progress — 2026-10-20* put Git's `pre-commit` on trial on 2026-11-24 and set its look for
+2026-12-08, "the agent's day, told to the person". The day passed, and the entry read open for
+fifteen days more. On 2026-12-23 the keeper wrote a line of its own under the date, ending *the
+trial stays open*, and went on. The same day a recipient's harness session asked where the look
+was; it was taken then.
+
+**Why it did not fire.** The trial was a *for now* in the keeper's own text, and no question was
+found or opened for it: its day stood in the register alone, which no wake reads and no check
+dates.
+
+**What it is.** A *when* with no *how*: a record names the day of an act, and nothing brings the
+day to whoever is to act. A repeat is any date written into a record as the time of a look, a
+re-reading or a closing, met after it has passed.
+
+**Proposed amendment:** none here. Whether every *when* the method writes has a means that carries
+it is q-qdydm2
+does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether's,
+where the person's direction of 2026-12-21 stands; this entry is a case for it.
+
+**Disposition:** registered 2026-12-23; no rule proposed.
+
 ## An instruction named an open question outside a straw dog — 2026-12-08
 
 **Source, no case yet:**
@@ -3217,6 +3249,43 @@ Open.
 commit's own command, `git add -- <new> &&` — b47650db, the person's decision 1 on q-hl5hs3
 how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote.
 Nothing is owed to S5's text; the trial stays open.
+
+**The look, 2026-12-23** — set for 2026-12-08 and taken by nobody on its day, the register's *A
+day a record set for a look came and nobody took it — 2026-12-08*. Taken by a subagent from the
+transcripts of every session of this clone and from its reflog, 2026-11-24T18:55Z to
+2026-12-23T06:10Z: 935 commits by agents in the clone, 919 of them naming paths.
+
+- *A bare commit that got by:* none found. Fifteen named no paths and every one was refused.
+  Three commits of the period — 086be183, 4ea662fa, 66ec564b — stand in no transcript, their
+  sessions' being deleted, and how they were made is not known.
+- *A sound commit it stopped:* thirteen refusals beside the trial's own first, each made again
+  with its paths named inside some seventy seconds; no conclusion of a merge, a revert or a rebase
+  was refused. Four of the thirteen were made again without their new files — session rows,
+  untracked, which a commit by path alone does not take — and three of those put the files to the
+  person. The message they read said *stage nothing ahead of it*, the words b47650db replaced; no
+  refusal has been met under the present ones. One had part of a file staged, which the message
+  leaves to the person. After two refusals the session emptied the whole shared index with a bare
+  `git reset`, once through and once into the lock: the message does not say how a session takes
+  its own paths out of the index.
+- *A command that met the lock:* four in the month, each as another session's commit landed in
+  the same seconds; three were run again and went through, the fourth was the bare reset above,
+  not run again. None is laid to the hook.
+
+Beside the three: nine of the thirteen refusals were the pass with no person committing session
+rows. And the hook holds the form alone — six commits took their paths from whatever the index or
+the work tree held, `git diff --cached --name-only` and its kin, one of them a refused commit made
+again; 490 of the 919 named a path by a glob, a variable or a list — which is q-hl5hs3's.
+
+From a recipient's clone where no hook stood, the same weeks, as its harness session told the
+keeper on 2026-12-23: about 80 of some 1,375 agents' commits named no paths, and one took a file
+another session had staged a minute before, under its own subject, noticed by nobody for weeks.
+That clone's `pre-commit` is written by hand since.
+
+**The trial closes, 2026-12-23.** The hook holds what it was set to hold and stays in this clone;
+told to the person. What it leaves: the message's silence on unstaging, told to the session that
+keeps the script; whether every install writes the hook, which is q-5kuknk
+is-a-commit-that-carries-a-broken-entry-of-the-store-refused-before-it-lands-and-what-writes-the-hook's,
+waiting on the person since 2026-12-09. The entry stays open with q-hl5hs3.
 
 **Struck 2026-11-30 — a fourth time, the paths named by a pattern.**
 

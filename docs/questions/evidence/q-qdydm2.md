@@ -212,3 +212,9 @@ about five.
   built, and the code breaks one.
 - No decision in either is marked exploratory; the nearest are straw dogs and statements carrying
   several dates.
+
+## A case: a day set in a record, carried by nothing — 2026-12-23
+
+The register's *A day a record set for a look came and nobody took it — 2026-12-08*: a trial's look
+was written into a register entry with its day, and the day reached nobody; a recipient's harness
+session found it fifteen days late. A *when* with no *how*, in core's own records.
