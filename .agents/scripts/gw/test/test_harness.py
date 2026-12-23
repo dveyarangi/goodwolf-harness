@@ -1887,7 +1887,7 @@ class AnUpdate(TwoTrees):
 
         self.assertEqual(1, status)
         self.assertIn(
-            "; fix local.rules.md, run inject_rules.py local --install, then harness.py . --check",
+            "; fix local.rules.md, run inject_rules.py --install, then harness.py . --check",
             report["refusals"][0],
         )
         self.assertIn("Keep more things.", self.target_text(KEEPER), "the run has written")

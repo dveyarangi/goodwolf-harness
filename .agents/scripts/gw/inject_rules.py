@@ -464,11 +464,14 @@ def settings_resolved(root: Path) -> Settings:
     return settings
 
 
-def read_settings(root: Path) -> tuple[Settings, list[str]]:
+def read_settings(root: Path, local: str | None = None) -> tuple[Settings, list[str]]:
     """Every declaration across the mechanisms' rules files and the values the local file sets,
-    with what is wrong among them: a setting declared by two mechanisms, a value set for a
-    setting nobody declares, a value no declaration holds, a values table that cannot be read. A
-    rules file that cannot be read is its own diagnostic elsewhere and declares nothing here."""
+    with what is wrong among them, each opening with its source — the local file, or the later of
+    two mechanisms declaring one setting: a setting declared twice, a value set for a setting
+    nobody declares, a value no declaration holds, a values table that cannot be read. A rules
+    file that cannot be read is its own
+    diagnostic elsewhere and declares nothing here. `local` is the local file's text as a change
+    would leave it, read in the file's place before the change is written."""
     declared: dict[str, Setting] = {}
     problems: list[str] = []
     for slug, rules in _sources_read(root).items():
@@ -477,19 +480,19 @@ def read_settings(root: Path) -> tuple[Settings, list[str]]:
         for setting in rules.settings:
             if setting.name in declared:
                 problems.append(
-                    f"setting {setting.name} is declared by {declared[setting.name].owner} and by {slug}"
+                    f"{slug}: setting {setting.name} is declared by {declared[setting.name].owner} and by {slug}"
                 )
                 continue
             declared[setting.name] = setting
     values: dict[str, str] = {}
-    set_locally, unread = _local_values(root)
+    set_locally, unread = _local_values(root, local)
     problems.extend(unread)
     for name, value in set_locally.items():
         if name not in declared:
-            problems.append(f"{LOCAL_FILE} sets {name}, which no mechanism declares")
+            problems.append(f"{LOCAL}: {LOCAL_FILE} sets {name}, which no mechanism declares")
         elif value not in declared[name].values:
             problems.append(
-                f"{LOCAL_FILE} sets {name} to `{value}`, which is none of "
+                f"{LOCAL}: {LOCAL_FILE} sets {name} to `{value}`, which is none of "
                 + ", ".join(f"`{one}`" for one in declared[name].values)
             )
         else:
@@ -497,15 +500,17 @@ def read_settings(root: Path) -> tuple[Settings, list[str]]:
     return Settings(declared, values), problems
 
 
-def _local_values(root: Path) -> tuple[dict[str, str], list[str]]:
+def _local_values(root: Path, text: str | None = None) -> tuple[dict[str, str], list[str]]:
     """The values the local file sets, read from its preamble whatever its rule sections hold —
     none yet, or one that refuses — so a value written there is a value read. A values table
     that cannot be read is said, and never passed over with every setting at its default."""
     path = root / LOCAL_FILE
-    if not path.is_file():
-        return {}, []
+    if text is None:
+        if not path.is_file():
+            return {}, []
+        text = _read(path)
     try:
-        return _values_in(_read(path)), []
+        return _values_in(text), []
     except Refused as refusal:
         return {}, [f"{LOCAL}: settings are not read: {refusal}"]
 
@@ -586,6 +591,17 @@ def condition_problems(rules: RulesFile, settings: Settings) -> list[str]:
     return problems
 
 
+def _condition_refusal(root: Path, settings: Settings) -> str | None:
+    """The first condition, across every source that reads, naming a setting or a value no
+    declaration holds — looked for before any source is written, so its refusal lands nothing.
+    A source's other faults stay its own: the sources before it land."""
+    for slug, rules in _sources_read(root).items():
+        if rules is not None:
+            for problem in condition_problems(rules, settings):
+                return f"{slug}: {problem}"
+    return None
+
+
 def settings_table(root: Path) -> str:
     """The tree's settings as one table, rendered on request and never committed: an index of the
     declarations and the local file, each entry at its authored home."""
@@ -604,15 +620,16 @@ def settings_table(root: Path) -> str:
 
 
 def set_value(root: Path, said: str | None) -> dict:
-    """One setting changed in the local file, then the run, so the tree matches at once. Refuses an
-    undeclared name or value before writing, and a file the row would not be read back from; who
-    may run it is not the script's to tell."""
+    """One setting changed in the local file, then the run, so the tree matches at once. Refuses
+    before writing: an undeclared name or value, a file the row would not be read back from, and
+    what the run would refuse of the settings as the change leaves them — another row's, or a
+    condition's. Who may run it is not the script's to tell."""
     name, apart, value = (said or "").partition("=")
     report: dict = {"mode": "set", "setting": name, "value": value, "refusals": []}
     if not apart or not name or not value:
         report["refusals"].append(f"not `<setting>=<value>`: {said!r}")
         return report
-    settings, problems = read_settings(root)
+    settings, _ = read_settings(root)
     if name not in settings.declared:
         report["refusals"].append(f"no mechanism declares {name}")
     elif value not in settings.declared[name].values:
@@ -626,13 +643,13 @@ def set_value(root: Path, said: str | None) -> dict:
         report["refusals"].append(f"no {LOCAL_FILE} to set it in")
         return report
     changed = _with_value(_read(path), name, value)
-    try:
-        read_back = _values_in(changed).get(name)
-    except Refused as refusal:
-        report["refusals"].append(f"{LOCAL}: settings are not read: {refusal}")
-        return report
-    if read_back != value:
-        report["refusals"].append(f"{LOCAL}: the row for {name} would not be read back from {LOCAL_FILE}")
+    would, problems = read_settings(root, changed)
+    if not problems and would.values.get(name) != value:
+        problems = [f"{LOCAL}: the row for {name} would not be read back from {LOCAL_FILE}"]
+    if not problems and (refusal := _condition_refusal(root, would)):
+        problems = [refusal]
+    if problems:
+        report["refusals"].append(problems[0])
         return report
     _write(path, changed)
     report["written"] = LOCAL_FILE
@@ -917,19 +934,22 @@ def retract(root: Path, rules: RulesFile, settings: Settings = NO_SETTINGS) -> d
 def install_every(root: Path, overwrite: bool) -> dict:
     """The installer's run: every source in the harness's order, the mechanisms then the local
     file, each installed under the tree's settings; the first refusal ends it, and the report
-    says which source and why. Run twice, the second run changes nothing."""
+    says which source and why. What the settings or a condition refuse is refused before the
+    first source is written. Run twice, the second run changes nothing."""
     report: dict = {"mode": "install", "sources": [], "refusals": []}
     try:
         settings = settings_resolved(root)
     except Refused as refusal:
         report["refusals"].append(str(refusal))
         return report
+    if refusal := _condition_refusal(root, settings):
+        report["refusals"].append(refusal)
+        return report
     for slug in _sources_read(root):
         try:
             rules = read_rules_file(root, slug)
             if slug == LOCAL:
                 overrides_resolve(root, rules)
-            conditions_resolve(rules, settings)
             outcome = install(root, rules, overwrite, settings)
         except Refused as refusal:
             report["refusals"].append(f"{slug}: {refusal}")

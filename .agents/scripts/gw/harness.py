@@ -1572,7 +1572,7 @@ def _inject(target: Path, report: Report) -> None:
     if refused:
         slug, reason = refused
         raise Refused(
-            f"inject: {slug}: {reason}; fix {LOCAL_FILE}, run inject_rules.py {slug} --install, "
+            f"inject: {slug}: {reason}; fix {LOCAL_FILE}, run inject_rules.py --install, "
             "then harness.py . --check"
         )
 

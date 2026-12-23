@@ -101,11 +101,19 @@ and the run re-rendered the mechanisms' blocks at the defaults before it refused
 now read from the local file's preamble whatever its sections hold, and a values table that cannot
 be read refuses the run before anything is written.
 
-Two more its judge named, as they were before the mend and left so, a script's fix each: `--set`
-writes its row and then refuses where another row of the values table names a setting no
-mechanism declares, against the settings edge's *refused and writes nothing*; and two older
-refusals of the settings read carry no source before their colon, so the update's message built
-from them reads broken and would advise a command that does not exist.
+Three more, mended on 2026-12-23, a script's fix each — two its judge named, the third found by
+the maintenance pass in its sweep through a05ac097: `--set` wrote its row and then refused where
+another row of the values table, or a condition, named a setting no mechanism declares; the run
+over every source wrote an earlier mechanism's block before a later source's condition refused,
+both against the settings edge's *refused and writes nothing*; and the refusals of the settings
+read carried no source before their colon, so the update's message built from them read broken.
+Now the run refuses what the settings or a condition refuse before its first source is written,
+`--set` before its row is, and each such refusal opens with the source it is mended in. A
+source's other faults — a rules file that does not read, a local override of nothing — stay its
+own, and the sources before it land. Judged by one that did not write it: pass. Left, small, and
+as it was before the mend in other orders: where the rules file of the mechanism declaring a
+setting does not read, the refusal names the condition or the local row that leans on the
+declaration, not that file; the check lists both.
 
 Open: whether an answer whose home is a file of its own — the files closed to agents — is a row;
 who declares the dials and the verification set

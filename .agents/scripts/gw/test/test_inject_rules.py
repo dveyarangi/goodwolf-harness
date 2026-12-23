@@ -1532,6 +1532,117 @@ class TheSettings(RepositoryCase):
                 self.assertIn("settings are not read", report["refusals"][0])
                 self.assertEqual(before, self.snapshot())
 
+    def test_a_condition_refused_in_a_later_source_writes_nothing_of_an_earlier_one(self) -> None:
+        self.write(
+            RULES,
+            rules_file(
+                sections=(
+                    "## R1 — never called for\n\n"
+                    f"- **target** `{TARGET}`\n"
+                    "- **when** verbose=on\n"
+                    "- **authority** the user, 2026-09-07\n\n"
+                    "<rule>\nNever here.\n</rule>\n"
+                )
+            ),
+        )
+        before = self.snapshot()
+
+        status, report = self.run_installer("--install")
+
+        self.assertEqual(1, status)
+        self.assertTrue(report["refusals"][0].startswith(f"{SLUG}: "), report["refusals"])
+        self.assertIn("verbose, which no mechanism declares", report["refusals"][0])
+        self.assertEqual([], report["sources"])
+        self.assertEqual(before, self.snapshot())
+
+    LOCAL_CONDITIONED = local_file(
+        table="| target | anchor |\n|---|---|\n" f"| `{TARGET}` | `{ANCHOR}` |\n" + values_table("on"),
+        sections=(
+            "## L1 — never called for\n\n"
+            f"- **target** `{TARGET}`\n"
+            "- **when** ghost=on\n"
+            "- **authority** the user, 2026-09-21\n\n"
+            "<rule>\nNever here.\n</rule>\n"
+        ),
+    )
+
+    def test_a_condition_refused_in_the_local_file_writes_nothing_of_the_mechanisms(self) -> None:
+        self.write(LOCAL_FILE, self.LOCAL_CONDITIONED)
+        before = self.snapshot()
+
+        status, report = self.run_installer("--install")
+
+        self.assertEqual(1, status)
+        self.assertTrue(report["refusals"][0].startswith(f"{LOCAL}: "), report["refusals"])
+        self.assertIn("ghost, which no mechanism declares", report["refusals"][0])
+        self.assertEqual([], report["sources"])
+        self.assertEqual(before, self.snapshot())
+
+    def test_set_refuses_before_writing_what_the_run_after_it_would_refuse_of_the_settings(self) -> None:
+        self.run_installer("--install")
+        anchors = "| target | anchor |\n|---|---|\n" f"| `{TARGET}` | `{ANCHOR}` |\n\n"
+        ghost = local_with_value("on").replace("| `debug` | `on` |", "| `debug` | `on` |\n| `ghost` | `x` |")
+        loud = local_with_value("on").replace("| `debug` | `on` |", "| `debug` | `on` |\n| `verbose` | `loud` |")
+        verbose = DECLARATION.replace("`debug`", "`verbose`")
+        for name, local, declaring, second, said in (
+            ("another row names a setting nobody declares", ghost, declaring_file(), None, "sets ghost, which no mechanism declares"),
+            ("another row holds a value its declaration lacks", loud, declaring_file(), rules_file(table=anchors + verbose), "sets verbose to `loud`"),
+            ("a setting is declared twice", local_with_value("on"), declaring_file(), rules_file(table=anchors + DECLARATION), "is declared by"),
+            (
+                "a condition names a setting nobody declares",
+                local_with_value("on"),
+                declaring_file(when="- **when** verbose=on\n"),
+                None,
+                "verbose, which no mechanism declares",
+            ),
+            ("the local file's condition does", self.LOCAL_CONDITIONED, declaring_file(), None, "ghost, which no mechanism declares"),
+        ):
+            with self.subTest(name):
+                self.write(LOCAL_FILE, local)
+                self.write(DECLARING_RULES, declaring)
+                if second is not None:
+                    self.write(RULES, second)
+                elif (self.root / RULES).is_file():
+                    (self.root / RULES).unlink()
+                before = self.snapshot()
+
+                status, report = self.run_installer("--set", "debug=off")
+
+                self.assertEqual(1, status)
+                self.assertIn(said, report["refusals"][0])
+                self.assertNotIn("written", report)
+                self.assertEqual(before, self.snapshot())
+
+    def test_set_mends_the_row_whose_value_no_declaration_holds(self) -> None:
+        self.write(LOCAL_FILE, local_with_value("loud"))
+
+        status, report = self.run_installer("--set", "debug=off")
+
+        self.assertEqual(0, status, report)
+        self.assertIn("| `debug` | `off` |", self.read(LOCAL_FILE))
+        self.assertIn(BLOCK_OFF, self.read(TARGET))
+
+    def test_every_refusal_of_the_settings_opens_with_the_source_it_is_mended_in(self) -> None:
+        for name, local, second, source in (
+            ("a value for a setting nobody declares", local_with_value("on").replace("`debug` | `on`", "`ghost` | `x`"), None, LOCAL),
+            ("a value its declaration lacks", local_with_value("loud"), None, LOCAL),
+            (
+                "a setting declared twice",
+                local_with_value("on"),
+                rules_file(table="| target | anchor |\n|---|---|\n" f"| `{TARGET}` | `{ANCHOR}` |\n\n{DECLARATION}"),
+                SLUG,
+            ),
+        ):
+            with self.subTest(name):
+                self.write(LOCAL_FILE, local)
+                if second is not None:
+                    self.write(RULES, second)
+
+                status, report = self.run_installer("--install")
+
+                self.assertEqual(1, status)
+                self.assertEqual(source, report["refusals"][0].partition(": ")[0], report["refusals"])
+
     def test_a_values_table_that_cannot_be_read_is_one_diagnostic_named_as_the_local_files(self) -> None:
         self.write(LOCAL_FILE, local_with_value("on").replace("| `debug` | `on` |", "| debug | on |"))
 
