@@ -320,3 +320,25 @@ counts in the body, the ledger's table and a recap of it in the body, a second r
 the first, the project asking why it was counted, a tree with no entry file. Six alike. One
 differed: the reader of the cut shelf would let a recap of the ledger stand in section 3, the other
 would not; "the body argues from its counts and never restates it" is put back. The rest stands.
+
+## The mechanism skill's and the harness skill's repeats drafted and tried on a fresh agent, 2026-12-23
+
+The maintenance pass of 2026-12-23, in its sweep through a05ac097, found against *Two readers*: the
+mechanism skill's *What it produces*, the sentence of its *Records* and the first sentence of its
+*Moments* restating MECHANISM-FORMAT.md, and the harness skill's bullet on a link the platform
+refused repeating part of the note `harness.py` prints with the `pending` lines. Drafted by the
+keeper in a copy of the skills, nothing landed: the mechanism skill 1294 words to 1212, its shelf
+3066 to 3072 with the two stamps *(the user, 2026-09-07)* moved to its lines, the harness skill
+1773 to 1764.
+
+Tried, each on one fresh subagent reading the skill as cut — no second reader of the skill as it
+stands, as the trials of 2026-12-10 had. The harness skill: given a report with three hosts' links
+pending and a person working in two, the reader gave those two hosts' commands verbatim, left the
+third's out, took "once" and "an elevated prompt" from the script's note, and ran `--links` itself
+after. The mechanism skill: a mechanism that emits a digest file and a JSON report and writes a
+record a run, in four questions — what its doc must say of the two outputs, where the record's
+format is declared, its moments table row by row, how it is judged — the first three answered from
+the shelf, the stamped lines among those acted on, the fourth from the skill's remaining line on
+the verdict. What the readers named as missing stands missing in the skills as they are: what the
+exit code means and a report without `arrived`; the kinds of absence listed and not defined, and
+what "the verdict" is, said in neither file.

@@ -34,7 +34,25 @@ a rule of the maintain skill (decision 3).
 Open, the keeper's and listed in that evidence: what the reads found that is code, or a dated
 rule of the person's, or another question's — none of it a cut.
 
-Next: those, each brought to the person in its turn. Nothing waits on the person here.
+Waits on the person, 2026-12-23: two cuts in the keeper's skills, found by the maintenance pass in
+its sweep through a05ac097, drafted and each tried on a fresh agent, neither landed (evidence:
+*The mechanism skill's and the harness skill's repeats drafted and tried on a fresh agent,
+2026-12-23*).
+
+1. **The mechanism skill.** Its section *What it produces* goes whole, *Records* keeps its heading
+   and its installed block and loses its sentence, *Moments* keeps "The verdict is per moment,
+   never per mechanism." — each restating the format shelf beside it, MECHANISM-FORMAT.md, read at
+   the same occasion. The two sentences that go are the person's of 2026-09-07, so their stamps
+   move to the shelf's lines that say the same. Take it; or keep the two dated sentences in the
+   skill and cut the *Moments* clause alone; or leave it.
+2. **The harness skill**, *Refusals, and what to do*. The bullet on a link the platform refused
+   loses what `harness.py`'s note beside the `pending` lines already tells its reader — that they
+   are the exact commands, run once in an elevated prompt. Take it, or leave it.
+
+The keeper recommends both taken.
+
+Next: the person's answer; then what the reads found that is no cut, each brought to the person in
+its turn.
 
 ## Decisions
 
