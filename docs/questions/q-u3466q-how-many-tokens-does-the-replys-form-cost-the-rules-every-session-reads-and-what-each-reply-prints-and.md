@@ -48,7 +48,13 @@ fewer tokens; link targets fell from 20.0% of a reply to 5.4%. The entry file di
 4,924 words at v144, 4,963 at v157. What a turn spends on tools, the window and hooks is not
 counted.
 
-Waits on the person — what to cut next. Found: in the replies in Russian, the person's, the frame
+Landed since: a text landed as the person saw it proposed is named by its header and commit, not
+shown again,
+[q-bwmpw6 which-text-written-in-a-turn-does-a-reply-show-whole](q-bwmpw6-which-text-written-in-a-turn-does-a-reply-show-whole-and-which-by-its-header-alone.md)
+decision 1 (the person, 2026-12-23; v159, d4149d58) — put here on 2026-12-09 as the second of two cuts.
+What it saves is not counted.
+
+Waits on the person — whether the rules side is cut next. Found, 2026-12-09: in the replies in Russian, the person's, the frame
 left without the decision told out is about 9%: the ⚖️ table 4.8%, commits and counters 3.1%,
 proposed and landed frames 0.6%; the reply side is mostly cut. Proposed and landed frames are 25%
 of the replies not in Russian, other trees' sessions; how much of them is a landed text shown
@@ -56,10 +62,7 @@ again was not counted. The rules every session reads did not shrink.
 1. The entry file's reply-form passages are shortened, the rules side of the milestone, which
    every session pays at every start. Costs a pass over some 940 words, each cut put to the
    person as a rule.
-2. A landed text is shown again only where it changed since it was shown proposed, one landed as
-   shown named by its header and commit — the open point of q-2cbkvs
-   what-must-a-decision-put-to-the-person-carry. Costs a reader the text in that reply; saves
-   little in this tree's replies, more in other trees'.
+2. They stay as they are: no pass, and every session goes on paying for them.
 Recommended: 1 — the reply side of this tree is mostly cut, the rules side is untouched.
 
 ## Decisions

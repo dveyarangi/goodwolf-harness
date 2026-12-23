@@ -33,8 +33,12 @@ told-out decision names, and changes nothing when a reply has no ⚖️ heading.
 reply takes a mark off, a question no longer named keeping its mark; only the person's answer
 does, by the `unask` that records it, or the question's close (decision 8, a61743c5).
 
-Open: whether a landed text is shown again or only pointed to, which the entry file asks the former
-of; which rule carries `/align`'s part; whether the form holds in every kind of conversation — the
+Settled elsewhere: a text landed as the person saw it proposed is not shown again but named by its
+header and commit,
+[q-bwmpw6 which-text-written-in-a-turn-does-a-reply-show-whole](q-bwmpw6-which-text-written-in-a-turn-does-a-reply-show-whole-and-which-by-its-header-alone.md)
+decision 1 (the person, 2026-12-23; the entry file since v159, d4149d58).
+
+Open: which rule carries `/align`'s part; whether the form holds in every kind of conversation — the
 Голос session's view, that the block stands wherever something waits and every wait is told out
 when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
 L6.
