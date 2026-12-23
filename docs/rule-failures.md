@@ -3285,7 +3285,10 @@ That clone's `pre-commit` is written by hand since.
 told to the person. What it leaves: the message's silence on unstaging, told to the session that
 keeps the script; whether every install writes the hook, which is q-5kuknk
 is-a-commit-that-carries-a-broken-entry-of-the-store-refused-before-it-lands-and-what-writes-the-hook's,
-waiting on the person since 2026-12-09. The entry stays open with q-hl5hs3.
+waiting on the person since 2026-12-09. The silence was mended the same day by that session, in
+0521ab43: the refusal says how a session takes its own paths out of the index, `git restore
+--staged -- <file>...`, and never to empty or rebuild the shared one. The entry stays open with
+q-hl5hs3.
 
 **Struck 2026-11-30 — a fourth time, the paths named by a pattern.**
 
