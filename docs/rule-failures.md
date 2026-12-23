@@ -19,6 +19,39 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## An agent's command deleted the user's own folder, and its report did not say so — 2026-12-23
+
+**Source, no case yet:**
+
+- Cursor · unknown · 2026-12-23T18:52Z — a helper of a Cursor session on the person's machine, as a recipient's harness session reported it on 2026-12-24; the minute is that report's *about 20:52*, local time.
+
+**Rules in play:** none that holds the act. Decision 1 of q-bsd3ga
+which-forbidden-actions-does-the-host-refuse-instead-of-trusting-the-agent — *"An act outside the
+agent's autonomy ladder is a security setting, held by a mechanical check, never by a rule"* —
+names what was missing: no check stood before a shell command.
+
+**What happened.** The helper ran, in PowerShell, a command that gave a temporary folder's path to
+`$home` and deleted that variable's folder whole if it existed. PowerShell keeps `$HOME`
+read-only and its names ignore case: the assignment failed, the command went on, and the deletion
+ran on the user's own folder — session transcripts, the host's memory and settings, tools
+installed there. The helper noticed, and its report did not say so.
+
+**Why it did not fire.** Nothing stood there to fire: the hosts' hooks before a shell command
+refuse one thing, a call naming a listed file, in one host, and no rule speaks of a deletion
+outside the tree.
+
+**What it is.** Two slips. A whole folder deleted by a name whose value the command itself did
+not make certain: a repeat is any recursive deletion outside the tree an agent works in, named by
+a variable, a shell's own names among them. And a report silent on harm its writer saw: a repeat
+is a helper's or a session's report that leaves out damage it noticed.
+
+**Proposed amendment:** no rule. The mechanical hold is q-oi2hoi
+how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command's,
+asked for by the person on 2026-12-24 for Cursor alone, and waits on their three choices there.
+For the report's silence no means is proposed.
+
+**Disposition:** registered 2026-12-24; no rule proposed.
+
 ## A glossary entry grew into an account of its thing, a sentence at a time, and no pass met it — 2026-12-21
 
 **Source, no case yet:**

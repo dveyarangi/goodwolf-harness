@@ -20,6 +20,10 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
 - Its command line, reported by DriftSense from its trial of 2026-12-15, not seen here: it loads the
   rules of the signed-in account unasked, does not load a nested project's `.cursor/rules/*.md`, and
   runs its web tools at the vendor's, past a network wall, where a `preToolUse` hook refuses them.
+- Its hooks documentation, 2026-12-24: `cursor.com/docs/hooks` and `cursor.com/docs/agent/hooks`
+  redirect to a page of another product, *Agents Window hooks*, written in Cursor's format;
+  whether it describes the Cursor in use is not established, and the links under **Edit refusal**
+  lead there now.
 
 ## Conformance — [Hosts](../edge/hosts.md)
 

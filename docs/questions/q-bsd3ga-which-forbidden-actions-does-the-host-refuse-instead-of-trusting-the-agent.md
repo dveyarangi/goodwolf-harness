@@ -31,6 +31,10 @@ closed 2026-11-30, under [q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-
 
 Open: which acts off the ladder the host refuses, on which hosts, and where the hook's
 configuration stands beside a project's own.
+Named by the person, 2026-12-24, one act on one host: a deletion outside the project, in
+Cursor —
+[q-oi2hoi how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command](q-oi2hoi-how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command.md),
+which waits on their three choices.
 
 Next: the list of acts the host refuses, a load-bearing decision, which waits on the person; the
 guard waits on its trigger.
