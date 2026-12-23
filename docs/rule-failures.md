@@ -3204,6 +3204,11 @@ It is looked at on 2026-12-08, the agent's day, told to the person. S5's text ow
 shown before it lands: a new file is declared with `git add -N`, or the pathed commit does not see it.
 Open.
 
+**2026-12-23.** The sentence S5 owed has landed, in another form: a new file is added in the
+commit's own command, `git add -- <new> &&` — b47650db, the person's decision 1 on q-hl5hs3
+how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote.
+Nothing is owed to S5's text; the trial stays open.
+
 **Struck 2026-11-30 — a fourth time, the paths named by a pattern.**
 
 **Source**

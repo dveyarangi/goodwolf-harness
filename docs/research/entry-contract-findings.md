@@ -23,7 +23,9 @@ person saw it proposed by its header alone, with its commit; the list of kinds a
 the landed repeat go, the paragraph a line shorter. A landed block repeated the proposal the
 person had just checked, and a question's change was shown whole beside it. q-bwmpw6
 which-text-written-in-a-turn-does-a-reply-show-whole, the person, 2026-12-23, to the Голос
-session: «да, решает ступень, и надо убрать повтор».
+session: «да, решает ступень, и надо убрать повтор». The repeat it removes was v70's, below — the
+user, 2026-10-11, rule failure *36. Landed changes were retold in prose, and instructions framed
+as other text*; v70's other half, an instruction is any text an agent acts by, stands.
 
 ## v158 — 2026-12-16
 
