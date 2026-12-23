@@ -13,9 +13,6 @@ only when nothing is in flight.
   for *whether* something is still open. `git status` and the recent log are part of the state.
 - An open ticket whose work has landed but whose criteria are not all checked is unfinished: the
   still-open ticket is the evidence, never a session record. It is a candidate like any other.
-- Every question you surface as open cites its entry in the store; one with no entry is opened
-  there. Otherwise it is settled: cite the record that settled it, the code included where the
-  code did.
 - The candidates for what is next are the path's; recommend one and say why. A last session's
   handoff is a list of candidates, not an order.
 
