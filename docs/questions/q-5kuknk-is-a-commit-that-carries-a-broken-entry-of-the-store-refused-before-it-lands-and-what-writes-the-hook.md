@@ -32,7 +32,12 @@ The options:
    shared tree it breaks the check for every session until mended, as in fimonitor.
 
 Recommended: 1. In a tree where sessions share the working copy, a broken commit is everyone's
-break at once; the push comes too late for them.
+break at once; the push comes too late for them. A recipient's clone with no `pre-commit` in the
+same weeks shows what a commit unchecked as it lands costs there (evidence: *A clone with no
+hook — 2026-12-23*); that clone's hook is now written by hand, so an install that writes it meets
+one there.
 
 Next: the person chooses; on 1, the store's side built test-first, the hook's install sent to
 Хранитель. Waits on the person.
+
+Evidence: [q-5kuknk](evidence/q-5kuknk.md)

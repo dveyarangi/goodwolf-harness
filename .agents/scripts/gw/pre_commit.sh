@@ -31,7 +31,9 @@ esac
 cat >&2 <<'WHY'
 S5: in a tree where other sessions run, the index is shared, and a commit that names no paths takes
 whatever it holds. Commit with the paths named, `git commit -- <file>...`, a new file added in the
-same command, `git add -- <new> &&`; to reword, `git commit --amend --only -m <message>`.
+same command, `git add -- <new> &&`; to reword, `git commit --amend --only -m <message>`. To take
+your own paths out of the index, `git restore --staged -- <file>...`. Never empty or rebuild the
+shared index - no bare `git reset`, no `git stash`, no paths read from `git diff --cached`.
 To conclude a merge or a cherry-pick, stage its files and commit without `-a` and without paths. A
 change that named paths cannot carry - a mode, a rename of case alone, a file untracked and kept, a
 part of a file - is the person's to allow.

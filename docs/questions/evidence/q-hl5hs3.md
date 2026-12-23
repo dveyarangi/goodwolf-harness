@@ -69,3 +69,21 @@ commit refused where it adds or removes a line none of its session's calls did w
 The store's session, the same day: `pre_commit.sh` says of itself that it does not see a directory
 or a glob among a commit's paths; a refusal of one, by the call before a tool, would have held this
 case alone.
+
+## The look at the hook's trial — 2026-12-23
+
+Sent by Хранитель, 2026-12-23, from a subagent's look at this clone's transcripts and reflog,
+2026-11-24 to 2026-12-23 (the register, *A directory-wide add committed another session's work in
+progress — 2026-10-20*, under *The look, 2026-12-23*, b93fa075): 935 agents' commits, 919 naming
+paths; the 15 that named none were all refused, and none was found getting by; three commits stand
+in no transcript.
+
+- Six commits took their paths from whatever the index or the work tree held — `git diff --cached
+  --name-only` and its kin; fe62bf91 is one, a refused commit made again.
+- 490 of the 919 named a path by a glob, a variable or a list, most of them a glob anchored on one
+  record's id.
+- After two refusals a session emptied the whole shared index with a bare `git reset` (2026-12-06
+  04:13Z, and through the lock 2026-12-07 04:12Z): the hook's message said how to commit, not how
+  a session takes its own paths out of the index. It says so since this day.
+- Four of thirteen commits made again after a refusal left their new files out, under the words
+  S5 held before its decision 1; none has been refused under the words it holds now.

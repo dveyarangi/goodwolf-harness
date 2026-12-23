@@ -35,8 +35,14 @@ The forms, by what each holds:
   never edited.
 - **A directory or a glob among a commit's or a staging's paths is refused**, by the host's call
   before a tool, which core already wires for secrets (`before_tool.py`). It holds the folder
-  alone, at the cost of reading each shell command for `git add` and `git commit`. Not yet weighed
-  with the person; the agent's reading, 2026-12-21.
+  alone, at the cost of reading each shell command for `git add` and `git commit`, and of refusing
+  much of what agents do now: 490 of 919 commits that named paths here in a month named one by a
+  glob, a variable or a list, most a glob anchored on one record's id (evidence: *The look at the
+  hook's trial — 2026-12-23*). Not yet weighed with the person; the agent's reading, 2026-12-21.
+
+Six commits in that month named paths read from what the index or the work tree held — `git diff
+--cached --name-only` and its kin; a refused commit made again was one — and so took another
+session's staged files past the hook; no form above but the line gate holds that case.
 
 S5 could not be obeyed for a file git does not know yet — `git commit -- <new>` fails on its
 pathspec; it now adds a new file in the commit's own command, and was written shorter (decision 1).
