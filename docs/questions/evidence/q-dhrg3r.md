@@ -52,3 +52,27 @@ own `open` (5), `--tree` (4). The wake is mostly saved to a file by the host, wh
 its first 2 KB: its path ahead, asking and sessions sections were seen at no move. Caveats: an id in
 the window is matched as text, not shown to have led the agent; 115 moves is a small sample. The
 script and its tables stay on the person's machine, outside the tree.
+
+## The wake cut in a recipient, as its keeper counted it — 2026-12-25
+
+Sent up by the session that keeps the harness in DriftSense, through Хранитель; the counts are theirs
+and were not run again here. Claude Code showed the first 2,000 characters of a hook's output that was
+too long and saved the whole to a file. 60 of 195 session starts were cut so, median length 14,500
+characters, and 22 windows. Of the 82 saved files 5 were opened. The cut fell inside the list of what
+asks the person, 6 of 20 shown at that tree's last wake; the other sessions, the deferred, the straw
+dogs due, the suspect and the path came after it. So what a session is told to take from the wake it
+takes from a part, and nothing tells it so. Хранитель's own count for its session here: 19 outputs saved,
+10 wakes and 9 windows, its last wake 11.1 KB with 2 KB shown.
+
+Their proposal: a wake under the host's limit, what must be acted on first, and one line saying where
+the rest stands.
+
+What it adds: the cut wake was known from this tree alone, and a second tree now shows it; and the saved
+file is no remedy, being opened in 5 cases of 82. The proposal is the form agreed for the window
+([q-7akriw](../q-7akriw-who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.md#decisions)
+decision 5), asked of the wake.
+
+The order, the store keeper's: the wake is drawn beside the window under
+[01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../../tickets/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
+so that the person sees both forms at once; its building is a ticket of its own, proposed with that
+drawing. The path ahead within it is Путь's, asked before the drawing.
