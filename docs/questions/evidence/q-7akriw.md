@@ -131,3 +131,25 @@ that day, its log deleted on 2026-12-23 and rebuilt without commands or outputs:
   rows, for ids and who holds what. The children of its current question: no act it can point to. The children of the other
   questions on the path: none.
 - Outside the window: three questions a message of the maintenance pass named, read from their files; earlier searches lost with the log.
+
+**Продукт**, 2026-12-24, from what its context holds — its work of 2026-10-25 whole, the two months between compacted and not
+searched — and the window as drawn that day:
+- No case. Its window: a path of two, 7 children of its current question and 20 of the root, the other zones' heads. Two cases the
+  other way, where a neighbour's matter stood in those 20 lines and reached it by another road: a decision under q-huss2x
+  how-is-the-path-ahead-found-and-shown it learned from Путь's message, after a commit of its own had gone against it; and another
+  session's work colliding with its own in one file it found from the tickets' list and git, the window's row placing that session
+  on another question.
+- Used: the current question's line and its lean, every turn; the children of the current question, a few; the other sessions' rows;
+  the waits, more from the session's start than from the turn's window; the counters. Not the children of the other questions on the
+  path. Most turns the hook says the window is unchanged and nothing is drawn.
+- Outside the window: the bodies of its own question and its parent, the tickets' list, mechanisms' docs and code, git. What it
+  lacked was never another zone's question; it was the text under its own.
+
+**From other trees**, asked by Хранитель on the person's words of 2026-12-24, «у дрифтсенс тоже спроси» and «и у других проектов»: the
+keeper of DriftSense's tree, answering; fimonitor's, its delivery not confirmed; eight more role sessions of DriftSense's asked.
+
+**A recipient's keeper**, DriftSense's harness role, as Хранитель passed it, 2026-12-24, from one conversation of some 25 turns:
+- No case. The root's children, some 40 lines, were in nearly every window, and it can name no act that came from one.
+- Used: its own question; the other sessions' rows; once, the wait marked on its own branch.
+- Outside the window: the one question of another zone that mattered to it, two levels under another role's branch, found only by a
+  search for a rule's id — its parent was in the window, itself was not.
