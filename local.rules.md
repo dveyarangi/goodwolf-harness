@@ -80,7 +80,7 @@ One prefix per commit; where the work spans two steps, take the dominant one and
 the message.
 </rule>
 
-<straw-dog question="q-7gxrgs">
+<straw-dog question="q-53jkvy">
 ## L9 — the voice
 
 - **target** `AGENTS.md`
