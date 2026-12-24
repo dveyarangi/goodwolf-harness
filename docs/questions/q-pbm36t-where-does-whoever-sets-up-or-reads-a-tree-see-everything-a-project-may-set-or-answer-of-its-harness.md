@@ -148,10 +148,11 @@ The person, 2026-12-23, to Практика, a thought put as a question and no 
     program with no person may mend, read and write — in a local rule of roles, in a host's
     scheduled task, in the command a program is started with. A row for a permission would say
     what holds it, text or a program.
-  - What an archetype is, which there are and in what order is proposed and put to the person in
-    [q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md);
-    where an archetype's values stand, and how the table shows them, is this question's once that
-    is answered.
+  - What an archetype is, and its values with their home — the local rules beside the dial — are
+    settled in
+    [q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md),
+    decisions 5 and 6 (the person, 2026-12-25); whether the values later leave that file, and how
+    the table shows them, is this question's.
 - **The voice is no listed setting for now**: «Лема ползунком пока не будем» (the person,
   2026-12-23, to Практика). It stays a local rule.
 - **Managed by sight.** A page over the store, writing by the same call and never a second home;
@@ -165,4 +166,6 @@ Next: asks the person — whether the settings table takes open answers in this 
 document is kept, or nothing is built; and whether the values leave the local rules file for a
 store of their own now, or when a page or an archetype's own values are built over them. On the
 first, Хранитель drafts the format shelf's text and the edge's contract and puts them to the
-person before anything is written. The archetypes' values wait on what an archetype is.
+person before anything is written. The archetypes' values have their home, the local rules beside
+the dial, by q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles, decision 6; their
+line there waits on the form the script that counts a judge's passes reads it in.
