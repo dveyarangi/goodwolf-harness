@@ -59,13 +59,13 @@ reads, so reaching it would save some 1 to 2% of the cost; helpers take some 38%
 list price.
 
 The person, 2026-12-25, on the 20%: «это же костыль. улучшать надо эффективность работы в пересчете на токены». The first
-milestone is to be worded anew by what efficiency is, which is put to them at
-[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md);
-the agent's earlier proposal, the whole spend for one piece of work, gives way to that. The roadmap's row stands until then,
-and nothing more is cut for its sake.
+milestone is to be worded anew by the efficiency of work, settled the same day at
+[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
+decision 1, The efficiency of work is the share of the spend that went into results the person accepted and that still
+stood a month later. The roadmap's row stands until the new wording is decided, and nothing more is cut for its sake.
 
-Next: the person's word at q-pkpo3l what-does-the-harness-cost-and-save, then the first milestone worded and its baseline
-counted. Waits on the person here: which of the six stand, and their order.
+Next: the baseline read at q-pkpo3l what-does-the-harness-cost-and-save, then the first milestone worded and put to the
+person. Waits on the person here: which of the six stand, and their order.
 
 ## Decisions
 

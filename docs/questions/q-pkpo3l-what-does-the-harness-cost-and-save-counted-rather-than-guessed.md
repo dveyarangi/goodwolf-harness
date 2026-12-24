@@ -53,20 +53,11 @@ Counting output does not answer it. Kilobytes, changed lines and ticked criteria
 their units differ in size, so each followed what was worked on, and each grows by writing more or
 slicing finer.
 
-**Proposed by the agent, not decided**: efficiency is the share of the spend that went into results
-the person accepted and that still stood a month later, tokens weighed by price. Both halves are
-spend, so no unit of work has to be sized. A no that settled a question is a result; work redone,
-context re-established and a helper's report nobody used are not. Beside it stand the person's
-corrections of the agent, which may not rise, since tokens are saved most cheaply by asking the
-person more. It does not see a result that was needed and cost too much, it is known a month late,
-and it takes a reader: by the state of the question alone four days of this tree show 13 % spent on
-a settled one and 85 % on open ones, which says nothing yet of either (evidence: *Efficiency as a
-share of the spend, tried on four days, 2026-12-25*).
-
-The other ways: the price of an accepted result, compared between results of like size, which sees
-the dear one and needs the sizes judged; or the same tasks done with the harness and without it
-([q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)),
-the most honest and the dearest.
+**Agreed** *(the person, 2026-12-25, «Да, берём»)*: decision 1, one account whose main number is the
+share of the spend that went into results accepted and still standing a month later. It does not
+see a result that was needed and cost too much, it is known a month late, and it takes a reader of
+each piece: a question's state says nothing of the spend under it (evidence: *Efficiency as a share of the
+spend, tried on four days, 2026-12-25*).
 
 **The person's candidates**, 2026-12-25: «во первых - и грубых - это созданный код и конечные артефакты
 (например вики в дрифтсенс)»; «количество конструктивных изменений инвариант или правил харнеса»;
@@ -75,7 +66,7 @@ the most honest and the dearest.
 без. не уверен как это лучше организовать». They read as parts of the share, not rivals to it: the
 first two say what the spend bought, the third what it was lost on.
 
-The agent's reading of each, not decided: code and artifacts count when somebody uses them, else
+The agent's reading of each, taken with the account: code and artifacts count when somebody uses them, else
 bulk is rewarded, and stand as the background; a changed rule or invariant counts by the failure
 that did not come back, since a tool changed often may be a tool that does not hold; the third is
 the strongest and has been judged once, a rewrite with nothing changed in substance being 29 of a
@@ -91,8 +82,24 @@ of Cursor's chats. The transcripts themselves begin at 2026-12-22 (evidence: *Wh
 candidates counted from git, 2026-12-25*). Proposed: the day's numbers, no text of any session, are
 kept in git from now on, so that the next loss takes no measurement with it.
 
-Next: the person's word on what efficiency is, and on keeping the day's numbers. On the share, a sample of about twenty finished pieces of work
-in DriftSense's `agents`, where four days spent four times what this tree did, is judged by a fresh reader for the
-baseline, and the roadmap's first milestone is worded by it. The rest of the ticket's align waits on the person.
+The baseline comes in two halves, as the transcripts begin at 2026-12-22: which finished works held, by
+count, read back from git and the records; and the spend each took, forward from that day, so that the
+first share weighed by tokens is known a month after it.
+
+Next: two fresh readers judge the 23 works DriftSense's `agents` had finished before this week, whether each was
+accepted and held; then the roadmap's first milestone is worded by the account and put to the person.
+Waits on the person: whether the day's numbers are kept in git. The rest of the ticket's align waits too.
+
+## Decisions
+
+1. **The efficiency of work is the share of the spend that went into results the person accepted and
+   that still stood a month later** *(the person, 2026-12-25, «Да, берём», of the agent's proposal
+   built on their candidates)*, tokens weighed by price. A no that settled a question is a result.
+   What loses it: work rewritten with nothing
+   changed in substance, and defects found after the work was called done. Beside it stand the
+   person's corrections of the agent, which may not rise; code and artifacts somebody uses are the
+   background, never the aim. Not: output counted per token, whose units differ in size and grow by
+   bulk; nor empty rework alone, which does not see work delivered on time that does not work; nor
+   20% less of the harness's own text, a crutch by the person's word.
 
 Evidence: [q-pkpo3l](evidence/q-pkpo3l.md)
