@@ -55,7 +55,7 @@ count). Options:
    one line more per reply; the layout decided here (table above the decision told out) kept.
    Recommended.
 2. The hook reads a table's ⚖️ header row as a heading again — the fault 38e46f8e fixed comes
-   back: a mark taken off in a turn put back by the same reply; Хранилище's script.
+   back: a mark taken off in a turn put back by the same reply; Лесник's script.
 3. The decision told out above the table — overturns this question's layout, decided by the
    person on 2026-12-02.
 

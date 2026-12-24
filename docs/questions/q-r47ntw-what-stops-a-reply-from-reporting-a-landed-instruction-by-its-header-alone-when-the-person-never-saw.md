@@ -38,4 +38,4 @@ refused needlessly, at the cost of one passage shown.
    struck three times after it.
 3. **Neither.** The strike is refused with its reason, and the entry closes.
 
-Next: the person's choice; on the first, a ticket for the hook, the script being Хранилище's zone.
+Next: the person's choice; on the first, a ticket for the hook, the script being Лесник's zone.
