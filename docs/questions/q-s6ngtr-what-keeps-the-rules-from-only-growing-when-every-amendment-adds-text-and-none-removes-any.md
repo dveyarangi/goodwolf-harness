@@ -47,6 +47,15 @@ found; a text only shown is context, followed no more surely than the entry file
 host's cap is mostly never read. So a rule that can be tested moves as a refusal, any other as one short
 line at its act, never as a long text.
 
+**The aim, the person's, 2026-12-25**: a session's instructions hold only the rules it really needs, a role
+being mechanisms and a session holding several. Read against it, the proposal takes a second part, waiting
+on the person with the first: **each rule says who needs it and at what act, and a program lays it out**
+from that — known at a start (the archetype, the role), by the start hook; known at an act, by a refusal, a
+script's answer or a skill; needed by all at every turn, by the entry file. Choosing the two words is
+judgement, once a rule; the rest is mechanical. Holding a mechanism does not say which of its rules a
+session needs: the holder writes them, every session follows them, so by role alone some 300 of 5,303 words
+go, by act up to some 1,150 (evidence: *Whether the rules a session needs can be laid out by a program*).
+
 Open: what bounds the rule set as a whole; whether a rule that keeps failing may be removed rather
 than reworded, which the register now refuses; who reads for what need no longer exist, and when.
 

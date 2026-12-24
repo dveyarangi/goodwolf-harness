@@ -64,3 +64,31 @@ the defences against injected prompts. [Its memory page](https://code.claude.com
 [Codex's hooks page](https://learn.chatgpt.com/docs/hooks): about 2,500 tokens by default, settable — read
 through a fetcher's summary, its wording not checked. Cursor's page was not read; that its message hook
 brings the agent nothing is the register's, 2026-10-10.
+
+## Whether the rules a session needs can be laid out by a program — 2026-12-25
+
+The person: «конечная цель это загружать в контекст инструкций сессии только те правила что ей действительно
+нужны - а раньше мы уже говорили что роль сессии это механизм, и их может быть несколько. вопрос подходит ли
+хук для этих целей и насколько это можно сделать механически».
+
+**The entry file by what decides the need**, 5,303 words, counted by script, sorted by the agent alone:
+- *the role*: the zones' table in L13, 450 of its 621 words. With its own row whole and the others a line
+  each, some 300 go. No other rule in the file is one role's.
+- *an act*: S9, S10 and S12 on other sessions, 616; *Self-improvement* 255; R7 102; M2 96; U4 88 — 1,157.
+- *the archetype*: a helper or a judge needs a dozen rules of the whole file.
+- *every turn*: the rest, Q1's 460 and D3's 211 among it.
+
+**What is ready.** A rule in a rules file has an id, a target and may have a condition, `when
+<setting>=<value>`; `inject_rules.py` lays it into its targets. A session's row bears its name, by which L13
+gives its role. **What is not**: 2,592 words stand in the entry file under no mechanism and are not cut into
+rules; L13 gives a zone in prose, not as a list of mechanisms; the role is unknown at a first start, until
+the session writes its name, so there the script that writes it would answer with the role's rules.
+
+**The hook's bounds**, Claude Code's pages read through a fetcher, *s* where only its summary gave it:
+- a hook adds and cannot stop `CLAUDE.md` from loading (*s*), so a rule must leave the file first;
+- several hooks' texts for one event all arrive (*s*), each under its own 10,000 characters;
+- a start hook runs again after a compaction and its text is added to the compacted context;
+- a text shown by the hook before a tool stands beside the tool's result, after the act: only a refusal comes
+  before it;
+- a subagent's definition may set `omitClaudeMd`, and `skills` puts a skill's whole text in its context.
+Cursor's start hook brings the agent nothing (`docs/hosts/cursor.md`): there the pointer alone remains.
