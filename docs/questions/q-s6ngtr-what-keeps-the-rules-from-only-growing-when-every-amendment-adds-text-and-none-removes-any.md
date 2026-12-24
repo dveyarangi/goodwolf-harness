@@ -7,7 +7,7 @@
 - **lean** opened 2026-10-09 from the rule-failure register read entry by entry; evidence in the body and in the inventory, section F
 - **asks** the person, 2026-12-09
 - **opened** 2026-10-09T13:59:00Z
-- **struck** 1, last 2026-12-16T11:28Z
+- **struck** 2, last 2026-12-24T22:44Z
 
 ## Where it stands
 
@@ -26,7 +26,7 @@ In force around it, neither an answer:
 Counted 2026-12-16: the entry file holds between 231 and 300 rules, as two readers split them; some
 three in ten bear on a small bug fix, and a helper sent to search needs a dozen at most. It doubled in
 ten weeks, by new mechanisms more than by amendments after failures (evidence: *The entry file counted,
-and its growth read — 2026-12-16*).
+and its growth read — 2026-12-16*). By 2026-12-25 it stands at 5,267 words, from 5,038.
 
 Proposed, waiting on the person: **a rule stands in the entry file only where nothing raises its
 occasion**. Where a script's call, a hook or a skill does, the rule is given there, the entry file
