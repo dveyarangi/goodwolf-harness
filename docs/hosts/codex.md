@@ -64,3 +64,5 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in fu
   not documented, and the line takes it so, as it does where that is documented.
 - **Call refusal** — unobserved; what its hook before a shell command and a patch is documented to
   refuse stands under **Edit refusal**.
+- **Deletion refusal** — absent: the guard answers Cursor's call alone; the host's own sandbox
+  and its asking before a command stand in.

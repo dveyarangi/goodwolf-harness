@@ -163,3 +163,5 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in fu
   commands it recognises ([hooks](https://code.claude.com/docs/en/hooks),
   [permissions](https://code.claude.com/docs/en/permissions),
   [sub-agents](https://code.claude.com/docs/en/sub-agents)).
+- **Deletion refusal** — absent: the guard answers Cursor's call alone; the host's own asking
+  before a command, by its permission mode, stands in.

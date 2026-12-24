@@ -3,8 +3,9 @@
 - **record of** what it intends to become
 - **part of** q-bsd3ga
 - **state** open
+- **owner** [01-0010.0125.0050 cursor-refuses-a-deletion-outside-its-project](../tickets/01-0010.0125.0050-cursor-refuses-a-deletion-outside-its-project.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-23
+- **asks** the person, 2026-12-24
 - **opened** 2026-12-23T23:48:15Z
 - **struck** 0, last 2026-12-23T23:48Z
 
@@ -35,34 +36,66 @@ the two share the hook, what a failing hook does, and the unknown about a helper
 call before a tool, `.agents/scripts/gw/before_tool.py`, holds one refusal and no table of them,
 is wired only in a tree that lists files closed to agents, and runs from the tree's own hook file.
 
-Waits on the person, 2026-12-24: three choices, each answerable alone.
+Decided by the person, 2026-12-24, on the keeper's three recommendations — *"Take all three"*
+(decisions 1 to 3): the guard stands for the whole machine, in the place Cursor reads for it, and
+is turned on by the person's own command; where it cannot decide it refuses; it reads narrowly, by
+a rule a person can read whole.
 
-1. **Where the guard stands.** For the whole machine, in the place Cursor reads for it: it holds
-   every Cursor project on the computer, a tree without the harness included, and outlives a
-   deleted user folder; it is an install outside every tree, turned on by the person's own
-   command, and the page lists that place for managed installs, so that this Cursor reads it is
-   to be seen. Or in each harness tree's own hook file, merged by the install as the other hooks
-   are: nothing outside the tree, and no hold on a Cursor session opened anywhere else. Or both.
-2. **What it does where it cannot decide** — a path it cannot read, a fault of its own, a timeout.
-   Refuse: a broken guard stops every shell command in Cursor until the person mends or removes
-   it, the hosts edge's second hook that may stop a host's work. Or let through: the edge's
-   promise stands, and the guard is silent exactly where it is blind.
-3. **How much the guard reads.** Narrow, a rule a person can read whole: an assignment to `$home`
-   is refused; a recursive deletion passes only where every target is a full path written out in
-   the command, under the open project or a temporary folder; every other recursive deletion is
-   refused, and the agent told to write the path out. It costs refusals of sound commands that
-   name their folder by a variable. Or wide, as the draft: the command read with PowerShell's own
-   parser and its variables followed, so fewer sound commands are refused; the rules are then a
-   program of some 410 lines nobody can be shown exactly, in a language core has none of, and by
-   its builder's count about 1.2 s on every command.
+Built, 2026-12-24, and turned on nowhere: `.agents/scripts/gw/delete_guard.py` with its tests, its
+install tried in a folder standing in for the machine's place, and the records of the hosts edge
+and of the harness mechanism. The rule stands whole at the script's head. Its own tests and the
+whole suite pass.
 
-The keeper recommends the whole machine, refusing, and the narrow rule. After the person's word: a
-ticket; the script in core with its tests, judged by a subagent; a trial in Cursor with a command
-that deletes nothing real, a helper's among them; the rules shown to the person, whose word alone
-turns the guard on. The plan settles the language and how a hook outside every tree finds its
-interpreter.
+Judged twice by a subagent and blocked twice (the ticket's *Judge's passes*; evidence: *The two
+judges, 2026-12-24*). The first pass found the sign of recursion read only beside its remover, and
+the guard was rebuilt to take a sign anywhere in the command. The second found the first's kin:
+recursive deletions written in forms the rule's lists do not name. The breaker is tripped, and no
+third judge starts before the person decides.
+
+What the two passes show: the rule knows a recursive deletion by lists — of removers, of signs of
+recursion, of deleting calls of other languages — and what stands on no list passes; and what a
+script file deletes when a command runs it is never read, so no reading of a command's text holds
+every deletion. Decision 3 gave the rule its form and did not say what the guard is promised to
+hold; each judge tried it as holding every recursive deletion however written.
+
+Waits on the person:
+
+- What the guard is promised to hold. (a) The forms its rule names and no more: the lists are the
+  promise, a form on no list is not held and joins the list when met, and what holds the rest is
+  a sandbox. (b) Every deletion, recursive or not: a command that names a remover passes only as a
+  statement of its own with every target written out inside; the list of signs goes, the list of
+  removers stays, and `Remove-Item $file` is refused. (c) No guard that reads commands: Cursor
+  runs commands only in a sandbox, and the script leaves the tree. Recommended: (a).
+- Whether the guard refuses a command that names its own files — rule 4 at the script's head, the
+  keeper's addition, not among the person's three — and with it the guard's own `--install` and
+  `--remove` run by an agent, which pass today. Recommended: keep it, and hold the two commands.
+
+Open besides: that this Cursor reads the machine's place, which the page lists for managed
+installs; how Cursor starts a hook there; whether the hook fires for a helper's command. Each is
+seen at the trial, or the guard's record says what was not seen.
+
+Next, once decided: the rule and its records worded to the promise chosen; what the second pass
+found within that promise closed; a judge briefed with the promise; the rule shown whole to the
+person, whose word alone turns the guard on; the trial in Cursor with a command that deletes
+nothing real, a helper's among them.
 
 Not asked for and not built: the same hold in Claude Code and Codex, where the same command does
 the same. The seam is kept: nothing in the rules is Cursor's own but the form of the answer.
+
+## Decisions
+
+1. The guard stands for the whole machine, in the place Cursor reads for it: it holds every Cursor
+   project on the computer and outlives a deleted user folder; it is an install outside every
+   tree, turned on by the person's own command *(the user, 2026-12-24)*. Not: each harness tree's
+   own hook file, nor both.
+2. Where the guard cannot decide — a path it cannot read, a fault of its own, a timeout — it
+   refuses *(the user, 2026-12-24)*. Not: the call let through, the guard silent where it is
+   blind.
+3. The guard reads narrowly, by a rule a person can read whole: an assignment to `$home` is
+   refused; a recursive deletion passes only where every target is a full path written out in the
+   command, under the open project or a temporary folder; every other recursive deletion is
+   refused, and the agent told to write the path out *(the user, 2026-12-24)*. Not: the command
+   read with PowerShell's own parser and its variables followed, as the recipient's draft reads
+   it.
 
 Evidence: [q-oi2hoi](evidence/q-oi2hoi.md)

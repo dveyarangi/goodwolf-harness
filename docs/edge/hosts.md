@@ -54,6 +54,23 @@ mends it: in a tree that keeps a list this is the one hook that may stop the hos
 every other hook's problem becomes a line of context.</straw-dog> A hook the host cannot start
 lets the call through.
 
+<straw-dog question="q-oi2hoi">
+**Promised to a machine whose owner turned the deletion guard on**: in a host that reads a hook
+file for the whole machine, an agent's shell command that gives a value to PowerShell's `$home`,
+or deletes a folder whole anywhere but strictly inside the open project's folders or a temporary
+folder, is refused before it runs, and the agent reads why and what to write instead — in each
+host whose own document says the refusal was seen there. The guard reads narrowly: a recursive
+deletion passes only as a command of its own whose every target is a full path written out; one
+inside a string, handed to another shell or written in another language is refused, and so are a
+command that names the guard's own files and a call the guard cannot read. It asks of a host a hook before a shell command, read from a place
+outside every tree, that can refuse the command and tell the agent why. It is the machine's hook
+and no tree's: its owner's own command turns it on and off,
+`.agents/scripts/gw/delete_guard.py --install` and `--remove`, and where it fails every shell
+command in the host is refused until it is removed. Not promised: a deletion with no recursion,
+what a script file deletes when a command runs it, another program's own deletion, the host's own
+tool for deleting a file, and a command written to hide what it does.
+</straw-dog>
+
 <straw-dog question="q-5jcptm">
 **Required of a host, to guard the files a mechanism controls** — an edit to such a file refused
 while the skill the mechanism names is not loaded in the session:
@@ -135,6 +152,10 @@ Each host's own document names its own parts.
   decide — no interpreter recorded, a fault of its own — every call is refused, and the reason
   names the step the person runs — *validated by:*
   `.agents/scripts/gw/test/test_before_tool.py`</straw-dog>
+- <straw-dog question="q-oi2hoi">On a machine whose owner turned the deletion guard on, an agent's shell
+  command that gives a value to `$home`, or deletes a folder whole outside the open project and
+  the temporary folders, is refused before it runs — *validated by:*
+  `.agents/scripts/gw/test/test_delete_guard.py`; live — **Deletion refusal**</straw-dog>
 
 ## Extending
 
@@ -175,6 +196,10 @@ Each host's own document names its own parts.
     the hook or, where one stands beside it, by a rule of the host's own, and the agent reads the
     host's own words or the reason; a helper's call is refused the same, seen or, where the person
     so decided, taken on the host's documentation; a call that names none passes.
+18. **Deletion refusal** — on a machine whose owner turned the deletion guard on, the host refuses
+    an agent's shell command that deletes a folder whole outside the open project, and one that
+    gives a value to `$home`, before it runs, and the agent reads why; a helper's command is
+    refused the same; a recursive deletion written out in full inside the project passes.
 
 ## Concerns
 
@@ -189,6 +214,9 @@ Each host's own document names its own parts.
 - [q-5jcptm which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the](../questions/q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md)
   — the guard on the files a mechanism controls; here, how each host loads and keeps a skill, read
   from **Skill load** and **Skill lifetime**, and which hosts can refuse an edit at all.
+- [q-oi2hoi how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command](../questions/q-oi2hoi-how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command.md)
+  — the deletion guard; here, what **Deletion refusal** can claim of a host before it is seen to
+  read the machine's hook file and to call the hook for a helper's command.
 
 ## Roadmap
 
@@ -197,3 +225,4 @@ Each host's own document names its own parts.
 - A file that holds secrets closed to agents, host by host: [01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md).
 - The guard on the files a mechanism controls, once the `Where it stands` of
   [q-5jcptm which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the](../questions/q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md) is accepted: [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md).
+- A deletion outside the project refused, in Cursor first: [01-0010.0125.0050 cursor-refuses-a-deletion-outside-its-project](../tickets/01-0010.0125.0050-cursor-refuses-a-deletion-outside-its-project.md).

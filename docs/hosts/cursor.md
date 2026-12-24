@@ -20,6 +20,9 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
 - Its command line, reported by DriftSense from its trial of 2026-12-15, not seen here: it loads the
   rules of the signed-in account unasked, does not load a nested project's `.cursor/rules/*.md`, and
   runs its web tools at the vendor's, past a network wall, where a `preToolUse` hook refuses them.
+- The deletion guard, `.agents/scripts/gw/delete_guard.py`: its copy and its entry under
+  `beforeShellExecution` stand in the hook file the host reads for the whole machine, written
+  there by the owner's `--install`, and in no tree's hook file.
 - Its hooks documentation, 2026-12-24: `cursor.com/docs/hooks` and `cursor.com/docs/agent/hooks`
   redirect to a page of another product, *Agents Window hooks*, written in Cursor's format;
   whether it describes the Cursor in use is not established, and the links under **Edit refusal**
@@ -68,3 +71,6 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
   stands in, and a session reasons from the text it loaded until its next start.
 - **Call refusal** — unobserved; what its hooks before a tool and before a file is read are
   documented to refuse stands under **Edit refusal**.
+- **Deletion refusal** — unobserved; the call's and the answer's form are known from a page that
+  documents another product in this host's format (*Integration*), and whether the hook is
+  called for a helper's command is stated nowhere.

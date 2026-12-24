@@ -66,3 +66,111 @@ folders, one whose path it cannot read, and any assignment to `$home`. By its bu
 60 of 61 trial commands answered right, the miss — a splatted call — mended after and the tests
 not run again; about 1.2 s added to every command; empty input let through; no sight into a
 script file a command runs, nor of the `Delete` tool; its judge stopped before it reported.
+
+## The ticket and its impact, 2026-12-24
+
+One slice, [01-0010.0125.0050 cursor-refuses-a-deletion-outside-its-project](../../tickets/01-0010.0125.0050-cursor-refuses-a-deletion-outside-its-project.md):
+the guard's script in core with its tests, its install into the machine's place and its removal,
+the records, and the trial in Cursor as a criterion of its own.
+
+### Impact
+
+Must change: the harness mechanism gains a script and its tests — the guard, which answers
+Cursor's call before a shell command and installs and removes its own entry in the machine's
+place — and its doc gains the rows; the hosts edge gains what is promised to a machine whose owner
+turned the guard on, its invariant, and a check a host's document answers; Cursor's own document
+gains that check's line, unobserved until the trial. Must verify: `mechanisms.py --check`, which
+holds every script to a mechanism; `edges.py --check`; the verification set, whose discovery takes
+the new test file. Every recipient receives the script at its next update, inert until its person
+turns it on.
+
+### Hidden edges
+
+- **The machine's place is listed for managed installs.** A Cursor that does not read it leaves
+  the guard installed and silent: the install claims nothing until a refusal is seen.
+- **A guard that refuses on failure, and an interpreter that moves.** The entry names the
+  interpreter by its full path on one machine; once that path is gone the hook fails, and every
+  shell command in every Cursor project is refused until the person removes the entry. Whether
+  Cursor shows a failing hook's reason is not seen.
+- **The copy outside the tree goes stale.** Nothing carries a mend of core's script to the
+  machine's place; the script's own report says whether the installed copy is core's.
+- **Text that mentions a deletion.** A rule that reads no shell grammar refuses a commit message
+  or a here-document that writes one out, and sessions in a harness tree write their commit
+  messages through the shell.
+- **The edge's promise of a hook that never fails the host** is a tree's promise of its own
+  hooks. This hook is the machine's, turned on by its owner; the edge says whose it is.
+- **How Cursor starts a hook on Windows.** Through PowerShell, where a quoted path needs the call
+  operator, with input the console's code page could not read on 2026-10-03.
+- **The kin ticket**, Cursor's refusal of a call naming a listed file, wires the tree's own hook
+  file; the two share no file, only what the trial shows of a helper's calls.
+
+### Leave alone
+
+`before_tool.py`, which holds one refusal and stays so, the guard standing alone because it must
+run outside every tree; the hooks' wrapper and the tree's `.cursor/hooks.json`; the recipient's
+draft; Claude Code and Codex.
+
+### Recommendation
+
+Proceed, as one ticket. The script, its install and its records are verified offline together;
+the trial stays a criterion of its own, since only a refusal seen in Cursor lets a record claim
+the hold.
+
+## The two judges, 2026-12-24
+
+Each a subagent given the script, its tests, the rule at the script's head, the ticket's criteria
+and the earlier pass, and none of the builder's conclusions. Folders in the examples are invented.
+
+**The first pass: blocked**, seventeen findings. A sign of recursion was read only beside its
+remover, so it passed when parted from it — by a bracket, by a line a comma carries over, by
+another statement. Passing besides: a deletion inside quotes inside quotes, or in backticks; cmd's
+switches joined (`/s/q`); a long dash for a hyphen; a splat; a listing's recursion read only as a
+command's first word; `find` behind a runner; an encoded command named anywhere but first; `-rfP`;
+several ways of giving `$home` a value; another language's call in other letter case; `..` after a
+wildcard. A payload of undecodable bytes was read, a deeply nested one left unanswered. The
+ticket's first criterion stood unproven, and the rule's *Not held* did not own the holes. 50 of
+122 mutants of the script outlived its tests.
+
+Rebuilt after it: a sign of recursion anywhere in the command holds every remover named in it; the
+remover names found in the command are counted against those accounted for, and a remainder is
+refused as unreadable; a payload is decoded strictly, and every fault of the guard's own refuses.
+
+**The second pass: blocked, its findings called kin to the first's.** Closed as the first pass
+wrote them: eleven of its findings. Criteria 2 and 3 met. 171 of 230 mutants killed. Passing
+still, each deleting outside the project:
+
+1. `rimraf` named with a version behind a runner: `npx rimraf@5 C:\Users\ann`, `pnpm dlx rimraf@4`,
+   `bunx rimraf@5`.
+2. `-s`, the listing's short name for `-Recurse` (`dir C:\Users\ann -s | del -Force`, `gci -s … |
+   ri`), and shortenings of `-Depth`.
+3. `$home` given a value by `Set-Variable -Scope Local home (…)`, `Set-Variable -Value x home`,
+   `New-Variable -Force home x`, `sv -n home -va x`, `-OutVar home`, `Tee-Object -var home`,
+   `($home) = …`, `$home, $a.b = 1, 2`.
+4. cmd's `/s` joined to a switch that carries a value: `del /s/q/a:h C:\Users\ann\*`.
+5. The word `recursive` before a colon (`{recursive:true}`), and deleting calls on no list:
+   `[IO.File]::Delete(` in a recursive pipe, `.Delete(1)`, `Scripting.FileSystemObject`'s
+   `DeleteFolder`, fs-extra's `remove(` and `emptyDirSync(`, `Deno.remove(`, Ruby's `remove_dir(`,
+   Perl's `rmtree "…"`, `deleteRecursively()`, `deleteDir()`.
+6. A remover's arguments taken wrongly: a piped remover whose `-Exclude` value reads as a path
+   inside; `rm -r -iv build /tmp/x`, `rm -rf -- -build /tmp/x`, where a relative target is taken
+   for a parameter's value.
+7. Words after a closing bracket or brace, never judged: `rm -rf /tmp/x} /home/ann`,
+   `rd /s /q D:\work\project\(old) C:\Users\ann`.
+8. The guard's own turning off, run by an agent: `python .agents/scripts/gw/delete_guard.py
+   --remove`, which names neither the copy nor the machine's folder.
+9. On a POSIX machine, `..` after a link: the path is shortened before its links are resolved.
+
+Its notes, blocking nothing: rule 4 misses the machine's folder named in pieces or through a
+variable and takes its neighbours for it (`/etc/cursor-server`), and refuses a read or a mention;
+refusals of what deletes nothing (`Get-Variable home`, `if [ $HOME = /root ]`); no deadline of the
+guard's own — a command of 200,000 targets runs past a minute, resting on Cursor's timeout, which
+nobody has observed; a refusal repeats the whole statement, however long; `--remove --place` with
+the folder in other letter case would leave the entry and delete the copy; a remote shell's or
+`Invoke-Command`'s body is not read; 59 mutants outlive the tests.
+
+**What the two passes show.** Each closed finding was a form added to a list, and each pass found
+forms on no list. The rule is a list of what it knows as a recursive deletion; a judge asked
+whether any recursive deletion outside passes will find one while a shell, a second shell, cmd and
+every language an agent can call offer forms the list lacks. *Not held* already says the last of
+it: what a script file deletes is not read. What the guard is promised to hold was never decided
+apart from the form of its rule.
