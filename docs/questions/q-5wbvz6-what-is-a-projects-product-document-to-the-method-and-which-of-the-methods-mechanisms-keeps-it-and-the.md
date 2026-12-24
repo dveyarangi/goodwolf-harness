@@ -7,6 +7,7 @@
 - **realizes** A50 "The product document kept in step with the work"
 - **rung** development: a product slice, self-improvement: the method
 - **lean** 2026-12-21: [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) done — the purpose root seeded from the product mechanism's shelf; with it 01-0040.0010 to 01-0040.0050 and 01-0040.0080 are built; [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left, In progress on q-kkw47n; the structure root's words wait on the development method declaring its root; q-3o5xai open on 01-0010.0175
+- **asks** the person, 2026-12-24
 - **opened** 2026-10-12T16:04:11Z
 - **struck** 5, last 2026-12-22T23:31Z
 
@@ -64,8 +65,15 @@ product's model, [q-f3mjzr what-methodology-builds-a-products-model](q-f3mjzr-ho
 recipient before anything of it lands in core.
 
 Next: nothing of this question is being built by its own session — the README's ticket is
-q-kkw47n's align. Nothing under it waits on the person; q-kuhq5d and q-ycdjv3 are opened and not yet
-put to them.
+q-kkw47n's align. q-kuhq5d and q-ycdjv3 are opened and not yet put to the person.
+
+**Asked of the person**, 2026-12-25: whether pain 2, The agent is costly or slow, and the one line's
+*at less cost* are said anew now that the efficiency of work is decided
+([q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
+decision 1, The efficiency of work is the share of the spend). The answer that counts the cost
+already carries the measure. Three ways: the pain keeps its name and gains a line saying what
+relieves it, the one line reworded with it — recommended; the pain renamed The agent is wasteful
+or slow; or both left as they stand.
 
 ## Decisions
 

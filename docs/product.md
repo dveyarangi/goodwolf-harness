@@ -137,7 +137,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A36 The rule-failure register** — rules that were in place and did not fire; the next occurrence grades the rewording | C7, C1 | ● |  |  | | ● |  |  |
 | **A37 Failures replayed as tests** — against the amended rule | C7, C1 | ● |  |  | | ● |  |  |
 | **A38 The method measured against none** — on the same tasks, with and without it | C7 | ● |  |  | | ● |  |  |
-| **A39 Its cost counted** — and what it saves | C7, C8 |  | ● |  | | ● |  |  |
+| **A39 Its cost counted** — what it saves, and the share of the spend that went into results the person accepted and that still stood a month later | C7, C8 |  | ● |  | | ● |  |  |
 | **A40 A free reading of the record** — for what is missing, redundant or out of balance (`/dream`, `/advise`) | C7 |  |  |  | | ● |  |  |
 | **Coordination between sessions** | | | | | | | | |
 | **A41 Sessions collaborate** — each, in the tree or a worktree of it, sees where the others stand; a commit holds only its own session's work<straw-dog question="q-ja5mp4">; standing sessions each answer for an area of the tree and hand the rest to its holder</straw-dog> | C5, C12 | ● | ● |  | |  | ● |  |
