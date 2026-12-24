@@ -78,3 +78,11 @@ what it used is its own recollection, as far as its context still holds it.
 - Looked up outside it: every neighbour's question it needed — q-jz3mlm how-does-a-project-cut-its-work-into-standing-sessions,
   q-mro2st how-is-a-question-split-into-the-sub-questions-it-needs, q-dhrg3r what-does-the-window-show-once-the-open-questions-outgrow,
   q-ziw66h how-is-a-trees-cut-read-against-its-work — by a search of the store, none of them among the lines the window showed.
+
+**Хранилище**, 2026-12-24, read from its transcript since its last compactions, the older part held as a summary:
+- No case: no question outside its zone, seen among the children of a question on its path, changed what it did.
+- Used: the current question and the path, to place a turn; the waits on its branch; the other sessions' rows, for who stands or
+  holds where. The children of the current question, when placing a turn lower. The children of the other questions on the path:
+  never acted on.
+- Outside the window: no `--tree` call in the transcript; some four searches of the store for a slug or a word; whose uncommitted
+  lines stand in a file, from git.
