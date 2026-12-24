@@ -93,10 +93,27 @@ works held, DriftSense, 2026-12-25*). Among finished tickets there is little lef
 loss, if there is one, lies in work with no ticket and in spend that reaches no finished work, which
 the second half has to count.
 
-Next: the week of 2026-12-22 to 2026-12-28 is the baseline's second half, each piece of its spend
-judged after 2027-01-28. The milestone worded by it is proposed at
-[q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md).
-Waits on the person: whether the day's numbers are kept in git. The rest of the ticket's align waits too.
+**How it is read, asked by the person** 2026-12-25: «недели нам не хватит. можно мерять еженедельно например,
+вероятно календарным пробегом со своим скилом? или как? и хотелось бы чтобы мерять можно было как в проекте с
+харнессом так и без него».
+
+Proposed by the agent, not decided: a private repository of its own beside the projects, holding the script, the
+instruction of the weekly pass as its one skill, the list of projects and the numbers. The pass reads two things every
+project has, the host's transcripts and git, and never the harness's records, so a project without it is measured the same way
+by adding its folder to the list. Its week: the script cuts each session's spend at its commits and saves the numbers; a fresh
+reader takes the dearest pieces and a few of the rest, says what each gave and whether the person's next words accepted or corrected
+it; and looks again at the pieces a month old. Not a skill of core: every session of every project would pay for its
+description, and a project without the harness would not hold it. The calendar's entry only points at the instruction in git, since
+the entries stand in the same folder of the host that was lost once.
+
+Tried, without the harness's records: in DriftSense 94 % of the spend of 2026-12-22 to 2026-12-25 ends in a commit, 80 % of
+that in 117 pieces; GoodWolf Monitor and game-delta spent 4.6 and 0.9 M units with no commit, so a week says nothing of them and
+they are read over four (evidence: *The spend cut at commits, from transcripts and git alone, 2026-12-25*). It measures a
+project the same way with the harness and without; it does not make two different projects comparable, which is
+[q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)'s.
+
+Next: the person's word on where the measure lives; then the ticket is rewritten to it and handed to the session that builds.
+Waits on the person: that word, which also settles whether and where the numbers are kept.
 
 ## Decisions
 

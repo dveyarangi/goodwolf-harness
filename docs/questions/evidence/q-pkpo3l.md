@@ -136,3 +136,18 @@ Read: among finished tickets 16 of the 17 old enough held, so there is little le
 seven works with the harness against ten without it tell the two apart in nothing. What the spend is
 lost on, if it is, lies outside this list: in work with no ticket, and in spend that reaches no
 finished work.
+
+## The spend cut at commits, from transcripts and git alone, 2026-12-25
+
+A one-off script of the Путь session, not kept: each session's units, its helpers' included, summed up to each `git
+commit` it called, no record of the harness read. 2026-12-22 to 2026-12-25, about ten seconds for the three.
+
+| project | units | sessions | ending in a commit | after the last one | sessions with none | helpers |
+|---|---|---|---|---|---|---|
+| DriftSense | 179.6 M | 18 | 94 %, 325 commits, 80 % of it in 117 | 4 % | 5, 3 % | 20 % |
+| GoodWolf Monitor | 4.6 M | 9 | none | none | 9, all | 24 % |
+| game-delta | 0.9 M | 3 | none | none | 3, all | none |
+
+Read: the cut works with no harness. A commit is no result by itself: many of DriftSense's write a question or a record, and
+a failed call is counted as one. The judging of the 23 works took two readers about 305 thousand tokens, the nearest there is to
+the price of a week's reading of some twenty pieces.

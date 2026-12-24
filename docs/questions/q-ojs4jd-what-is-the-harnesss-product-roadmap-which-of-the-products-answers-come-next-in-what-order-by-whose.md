@@ -59,25 +59,13 @@ reads, so reaching it would save some 1 to 2% of the cost; helpers take some 38%
 list price.
 
 The person, 2026-12-25, on the 20%: «это же костыль. улучшать надо эффективность работы в пересчете на токены». The first
-milestone is to be worded anew by the efficiency of work, settled the same day at
-[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
-decision 1, The efficiency of work is the share of the spend that went into results the person accepted and that still
-stood a month later. The roadmap's row stands until the new wording is decided. That
-nothing more is worth cutting for its sake meanwhile is the agent's reading, not the person's word.
+milestone is now the efficiency of work, over three projects, decision 6; what efficiency is and how it is read stand at
+[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md). It has no target yet, and says so: 16 of the 17 finished works old
+enough held, so a target on finished work alone would already be met. The four weeks of its baseline are the agent's reading of
+the person's «недели нам не хватит».
 
-Proposed by the agent, 2026-12-25, not decided, the first milestone's new row:
-
-- **milestone**: more of what the work spends ends in a result the person accepted and that still stands a month later;
-- **measured by**: that share of the spend, tokens weighed by price, in DriftSense's `agents`, judged piece by piece by a
-  fresh reader, work with no ticket included; beside it the person's corrections of the agent, which may not rise; baseline
-  the week of 2026-12-22 to 2026-12-28, read after 2027-01-28, and the target set by the person then;
-- **serves**: pain 1 and pain 2.
-
-It has no target yet, and says so: 16 of the 17 finished works old enough held, so a target
-on finished work alone would already be met.
-
-Next: the person's word on that row, then it is written into the roadmap. Waits on the person: the row; which of the six
-stand, and their order.
+Next: the baseline, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
+person: which of the six stand, and their order.
 
 ## Decisions
 
@@ -101,11 +89,16 @@ stand, and their order.
    повторяющие документ продукта". → [the pathfinder skill](../../.agents/skills/pathfinder/SKILL.md). Not:
    a row that names a pain alone — the product document's pains reordered, no road.
 4. The first milestone: at least 20% fewer tokens a turn on the harness's own text, measured again after —
-   the user, 2026-12-04: "цель хотябы на 20% меньше, потом перемер". → [the roadmap](../roadmap.md). To be
-   worded anew: the person called it a crutch, 2026-12-25; the new row is proposed above and waits on them.
+   the user, 2026-12-04: "цель хотябы на 20% меньше, потом перемер". → [the roadmap](../roadmap.md). Overturned
+   by decision 6.
 5. The number of open questions is no milestone *(the person, 2026-12-10, «Твоего слова ждёт не больше
    десяти вопросов - нет. вопросов может быть больше, это нормально»)*; why is
    [q-ye6gr6 what-does-an-open-question-wait-for](q-ye6gr6-what-does-an-open-question-wait-for-if-it-is-an-idea-or-a-plan-to-be-unfolded-rather-than-a-ticket-to.md), decision 1, Open questions are an open space of
    ideas. Not: the agent's proposed milestone of at most ten waiting on the person.
+6. **The first milestone: more of what the work spends ends in a result the person accepted and that still stands a
+   month later** *(the person, 2026-12-25, «да, только по всем трем - DriftSense, fimonitor/goodwolf monitor и
+   game-delta», of the agent's row for DriftSense alone)*, its target the person's once the baseline is read → [the
+   roadmap](../roadmap.md). Not: decision 4's 20% less of the harness's own text, a crutch by the person's word; nor a
+   baseline of one week, «недели нам не хватит».
 
 Evidence: [q-ojs4jd](evidence/q-ojs4jd.md)
