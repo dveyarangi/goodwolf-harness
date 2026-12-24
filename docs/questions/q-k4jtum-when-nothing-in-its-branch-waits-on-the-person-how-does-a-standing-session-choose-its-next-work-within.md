@@ -44,8 +44,14 @@ Proposed by the agent, not decided:
   player, not on the player, as [q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) proposes on the person's word
   of 2026-12-23. The two meet where a running session is shown.
 
-A trial of deriving zones from what the tree holds covers 188 of 285 open questions, 61 of them in more than one zone
-and 138 in one, so no zone's road can be derived yet (evidence: *Zones derived from the tree, 2026-12-23*).
+Zones derived from the files they hold cover 188 of 285 open questions, 61 of them in more than one zone (evidence:
+*Zones derived from the tree, 2026-12-23*). Named by hand, as
+[q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md)
+proposes, ten branches hold 187 of 267 with one overlap, so a zone's road can be read from the tree once the branches
+are right. They are not yet: of the 16 questions the hand-drawn crossing gives to seven zones, the branches put 6 in
+the same zone, 2 in another and 8 in none, three of the milestone's five among those 8 (evidence: *The named branches against the
+crossing, 2026-12-24*). Proposed: each role names its own branches, a branch as low as it needs, the lowest named one above a
+question deciding its zone; and the crossing is the check, a milestone's question in no zone being a gap to mend.
 
 The person, 2026-12-23, of the orchestrator: «общий оркестратор это либо сессия либо сервер с этой сессией )». The
 agent's reading: a session keeps the table, writing who joins and leaves, and the server holds it once built, as
@@ -60,8 +66,8 @@ what a neighbour needs, its own (evidence: *The crossing drawn by hand, 2026-12-
 have nothing in the milestone. What moves its number most waits on the person, not on a session: the keeper's
 proposal to take some 1,500 words out of the entry file, by the agent's estimate enough alone to reach it.
 
-Next: the person says whether the picture is true to the work. If it is, a zone for each box of the board and the board's
-`name` mark come before a script draws it, and a rule for a session taking its next piece is drafted.
+Next: the person says whether the picture is true to the work. If it is, each zone's branches, which wait on the person at
+q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles, and the board's `name` mark come before a script draws it, and a rule for a session taking its next piece is drafted.
 
 ## Decisions
 

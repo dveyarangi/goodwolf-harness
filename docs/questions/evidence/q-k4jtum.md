@@ -72,3 +72,21 @@ block, so they do not lighten it; first drawn as moving the milestone, they were
 sessions do next. It stumbled on a first cell that waits while the second is free, on a card free to take and not yet
 handed over, on settings said to wait on the person alone, and on *participants*; each was mended, the mend read by its
 maker only. A session takes the first cell that waits on nothing: the rule the picture lacked.
+
+## The named branches against the crossing, 2026-12-24
+
+The ten branches are Практика's, by its own reading, no role asked (evidence of q-p4sdnv what-is-an-agent-role, *Branches named by
+hand, 2026-12-24*). Counted again by a script outside the tree: 287 open, 267 under q-fjlob4 how-is-this-project-built, 187 of them
+under a named branch, two questions under two roles, as reported. Then each question the crossing of 2026-12-23 or
+its milestone gives to a zone was placed by the lowest named branch above it:
+
+| outcome | questions |
+|---|---|
+| the same zone, 6 | q-s6ngtr what-keeps-the-rules-from-only-growing, q-pbm36t where-does-whoever-sets-up-or-reads-a-tree-see-everything, q-dhrg3r what-does-the-window-show-once-the-open-questions-outgrow, q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share, q-kjd6ej what-runs-the-ring-over-a-unit-of-work, q-k4jtum how-is-what-each-player-takes-next-derived |
+| another zone, 2 | q-a2kdwl how-does-a-project-remove-the-harness, Голос's in the crossing and Хранитель's by branch; q-gn6qmj how-is-the-corpus-audit-run-against-a-change, Аудит's and Хранитель's |
+| no zone, 8 | q-f6r3xb how-is-the-entry-file-laid-out, q-53jkvy is-the-voice-a-reply-speaks-in-its-own-mechanism, q-u3466q how-many-tokens-does-the-replys-form-cost, q-p2tgdv how-does-the-method-lighten-for-small-work, q-p4sdnv what-is-an-agent-role, q-hh7trc how-does-a-pass-with-no-person-sweep-the-tree, q-ojs4jd what-is-the-harnesss-product-roadmap, q-osjub2 what-is-the-harness-said-to-a-reader-who-arrives-cold |
+
+The first three of the eight are the milestone's. The last two stand under q-m6unv4 what-is-this-project-for, outside the root the
+branches were counted under. Голос's branch, two questions, holds none of what the crossing gives Голос. q-2t2gi2
+how-does-a-change-in-one-answer-reach-what-stood-on-it, Философ's, is left out: that session has no zone. The crossing is itself the
+agent's reading, so a mismatch says that two readings differ, not which is wrong.
