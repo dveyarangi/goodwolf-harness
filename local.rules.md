@@ -175,35 +175,31 @@ straw dog's binding or a `TODO q-N`; a ticket never.
   is the audit session's, 2026-11-27: "pass it to her", and written here 2026-11-28: "допиши
   зоны сессий"; a role of its own, Метод, for the questions no role held, taking from the keeper
   the rules no zone's mechanism owns, 2026-12-24: «Своя роль - метод», and its line as put to
-  them: «Записать»
+  them: «Записать»; the roles as a table, a row to a role with the session that holds it,
+  written by the keeper of the local rules, 2026-12-24, in the store's session: «давай, таблицу
+  сейчас и все семь тикетов», and the table as put to them, 2026-12-25: «Записать таблицу»;
+  the text of a skill no mechanism claims stays the keeper's to edit, as decided 2026-11-21,
+  2026-12-25: «Хранитель»
 
 <rule>
-This tree keeps standing sessions, each titled `🐺 <role> — <its area>`. A session works its
-title's area and hands what falls in another's to that session; one with no such title asks the
-person for its role.
+This tree keeps standing sessions, each titled `🐺 <role> — <its area>`. A session holds the role
+whose row names it, works that role's zone and hands what falls in another's to the session that
+holds it; one no row names asks the person for its role.
 
-- **Хранитель**: core's boundary with the other trees — their updates, what their keepers send
-  up, what core carries down — the entry file, the local rules, the rule-failure register and the
-  journal of the way of working.
-- **Метод**: how the way of working is formed — how a rule, a skill and a mechanism are made,
-  owned and tried, what a host refuses of an agent, and what a role is; and the rules no zone's
-  mechanism owns.
-- **Голос**: how the person is spoken to — the voice, a reply's form, and the debugging mechanism.
-- **Практика**: the tickets, and the skills of the delivery ring from `/align` to `/verify`.
-- **Аудит и обслуживание**: the audits — an outside review kept as given, and core's own audit
-  of the harness in another tree, each finding given its home — and the maintenance: the records
-  held in agreement and the pass with no person.
-- **Путь**: what the work does next and why — how the path ahead is found and shown at a wake,
-  and the product's roadmap. It weighs the work, keeps the roadmap, and corrects the questions
-  and tickets its weighing meets; the product document it reads and never writes. It builds
-  nothing and starts no work, its own mechanism's text aside: what it opens it hands to the
-  session whose zone holds it.
-- **Продукт**: the product mechanism and `docs/product.md`. Every session sends it what the
-  person says of what the project is for, in the person's words, dated.
-- **Хранилище**: the shared state and its coordination — the question store and its push,
-  copies that diverge, the links a record's move breaks, where each session stands, what it
-  holds and where two collide. A collision that repeats it hands to Хранитель as a rule's failure.
-- **Слияние**: the landing on main. Not opened while every session commits to main itself.
+Each role stands once in the table, with the session that holds it — by the name that session's
+row bears, `—` where none does — and its zone.
+
+| role | session | zone |
+|---|---|---|
+| Хранитель | Хранитель | core's boundary with the other trees — their updates, what their keepers send up, what core carries down — the entry file, the local rules, the rule-failure register and the journal of the way of working; and the text of a skill no mechanism claims. |
+| Метод | Метод | how the way of working is formed — how a rule, a skill and a mechanism are made, owned and tried, what a host refuses of an agent, and what a role is; and the rules no zone's mechanism owns. |
+| Голос | Голос | how the person is spoken to — the voice, a reply's form, and the debugging mechanism. |
+| Практика | Практика | the tickets, and the skills of the delivery ring from `/align` to `/verify`. |
+| Аудит и обслуживание | Аудит и обслуживание | the audits — an outside review kept as given, and core's own audit of the harness in another tree, each finding given its home — and the maintenance: the records held in agreement and the pass with no person. |
+| Путь | Путь | what the work does next and why — how the path ahead is found and shown at a wake, and the product's roadmap. It weighs the work, keeps the roadmap, and corrects the questions and tickets its weighing meets; the product document it reads and never writes. It builds nothing and starts no work, its own mechanism's text aside: what it opens it hands to the session whose zone holds it. |
+| Продукт | Продукт | the product mechanism and `docs/product.md`. Every session sends it what the person says of what the project is for, in the person's words, dated. |
+| Хранилище | Хранилище | the shared state and its coordination — the question store and its push, copies that diverge, the links a record's move breaks, where each session stands, what it holds and where two collide. A collision that repeats it hands to Хранитель as a rule's failure. |
+| Слияние | — | the landing on main. Not opened while every session commits to main itself. |
 
 A mechanism's rules, skills and scripts are written, and put to the person, by the session whose
 zone holds it; a session that needs a change in another's asks that session, never the person.
