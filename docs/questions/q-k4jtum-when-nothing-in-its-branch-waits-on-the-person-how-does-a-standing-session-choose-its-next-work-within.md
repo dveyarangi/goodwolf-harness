@@ -54,7 +54,7 @@ road is read off the marks once they stand.
 
 The person, 2026-12-23, of the orchestrator: «общий оркестратор это либо сессия либо сервер с этой сессией )». The
 agent's reading: a session keeps the table, writing who joins and leaves, and the server holds it once built, as
-Хранилище does the server's work today; whether it also hands out work is not said, and
+Лесник does the server's work today; whether it also hands out work is not said, and
 [q-ja5mp4 does-the-method-have-one-session-direct-the-others](q-ja5mp4-does-the-method-have-one-session-direct-the-others-an-orchestrator-and-what-does-it-owe-the-sessions-it.md) agreed that no session directs the others.
 
 Open: whether the crossing is the shape; how far down the dial lets a session take its next piece unasked.

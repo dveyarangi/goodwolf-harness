@@ -43,7 +43,7 @@ does, one reading for both, the questions leading to no milestone staying counte
 The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 
-**Next.** The window is drawn again only when what it shows moved, landed 2026-12-04; what more of it goes waits on the person at the question store's keeper, Хранилище. Then Хранилище builds the path's view, once the person has said how it finds a milestone's work.
+**Next.** The window is drawn again only when what it shows moved, landed 2026-12-04; what more of it goes waits on the person at the question store's keeper, Лесник. Then Лесник builds the path's view, once the person has said how it finds a milestone's work.
 
 
 ## Decisions

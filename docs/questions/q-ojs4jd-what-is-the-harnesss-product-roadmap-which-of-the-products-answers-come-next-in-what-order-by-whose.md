@@ -62,7 +62,8 @@ The person, 2026-12-25, on the 20%: «это же костыль. улучшат
 milestone is to be worded anew by the efficiency of work, settled the same day at
 [q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
 decision 1, The efficiency of work is the share of the spend that went into results the person accepted and that still
-stood a month later. The roadmap's row stands until the new wording is decided, and nothing more is cut for its sake.
+stood a month later. The roadmap's row stands until the new wording is decided. That
+nothing more is worth cutting for its sake meanwhile is the agent's reading, not the person's word.
 
 Proposed by the agent, 2026-12-25, not decided, the first milestone's new row:
 
@@ -100,7 +101,8 @@ stand, and their order.
    повторяющие документ продукта". → [the pathfinder skill](../../.agents/skills/pathfinder/SKILL.md). Not:
    a row that names a pain alone — the product document's pains reordered, no road.
 4. The first milestone: at least 20% fewer tokens a turn on the harness's own text, measured again after —
-   the user, 2026-12-04: "цель хотябы на 20% меньше, потом перемер". → [the roadmap](../roadmap.md).
+   the user, 2026-12-04: "цель хотябы на 20% меньше, потом перемер". → [the roadmap](../roadmap.md). To be
+   worded anew: the person called it a crutch, 2026-12-25; the new row is proposed above and waits on them.
 5. The number of open questions is no milestone *(the person, 2026-12-10, «Твоего слова ждёт не больше
    десяти вопросов - нет. вопросов может быть больше, это нормально»)*; why is
    [q-ye6gr6 what-does-an-open-question-wait-for](q-ye6gr6-what-does-an-open-question-wait-for-if-it-is-an-idea-or-a-plan-to-be-unfolded-rather-than-a-ticket-to.md), decision 1, Open questions are an open space of

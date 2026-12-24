@@ -105,7 +105,9 @@ whose slope is the yield, and as criteria a hundred million units over a thirty-
 first, a month at a time: this tree met 208 criteria in September at 70 a hundred million units,
 315 in October at 30, 68 in November at 14, 11 in December's first four days at 9.5; game-delta
 18.8 in November, fimonitor 28.5, DriftSense's `agents` 24.2. A criterion is not a fixed size of
-work, and this tree's September tickets were its smallest.
+work, and this tree's September tickets were its smallest. The slope is a reading of ticketed delivery,
+not of efficiency, which is a share of the spend and never output per token (the person, 2026-12-25,
+[q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md) what-does-the-harness-cost-and-save, decision 1, The efficiency of work is the share of the spend).
 
 Why it fell, read on the person's «Yes, dig in» (evidence: *Why this tree's yield fell*): a request
 costs about what it did; the requests a criterion takes rose nine-fold, as the work turned from
