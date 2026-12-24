@@ -53,7 +53,7 @@ exact form:
 the store's to bring to the person. Whether any session re-marks a question or only the two roles it passes
 between. What a tree with no table of zones does, which has no marks.
 
-The mark, its call, its check and the window are the store's, Хранилище's to plan and write; it stands on
+The mark, its call, its check and the window are the store's, Лесник's to plan and write; it stands on
 this question too. The mark comes first, the window's second and third lines needing it.
 
 Minted 2026-12-24 as seven tickets under
