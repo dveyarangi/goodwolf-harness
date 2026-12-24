@@ -108,9 +108,13 @@ The ten branches the agent had named for the zones, which held 126 of the 182 qu
 to a role, are withdrawn. Who marks a question and when, what a recut of the roles does to the marks, and
 whether questions are split otherwise: [q-7akriw](q-7akriw-who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.md).
 
+**Decided: the questions no role holds get a role of their own, Метод** *(the user, 2026-12-24, decision
+2)*: a new standing session takes them, and the keeper keeps core's boundary with the other trees, the
+entry file and the register. Not written yet: the role's line in L13, the keeper's to put to the person;
+no such session is opened. The 77 were read against a table that lacked this role, so at the first
+marking they are read again against the table that has it.
+
 **Proposed by the agent, not decided:**
-- *The 77 are given a role first*: one of their own for how the method is formed, or Хранитель by name and
-  no longer by its last clause.
 - *The window shows a role's session its own questions whole and the rest short*: the form is
   [q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s.
 - *Neither makes a zone's rules read.* In the recipient's case the question that led to them was in the
@@ -118,12 +122,12 @@ whether questions are split otherwise: [q-7akriw](q-7akriw-who-marks-a-questions
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
 
-**Open**: whether these layers and these four archetypes are the shape; who answers for the 77; whether any operator may
+**Open**: whether these layers and these four archetypes are the shape; whether any operator may
 change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
-Next: asks the person whether the layers and the archetypes above are the shape, and who answers for
-the 77. How a standing role is
+Next: asks the person whether the layers and the archetypes above are the shape; the keeper puts
+Метод's line in L13 to them. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
 
@@ -133,5 +137,11 @@ on 2026-11-25, a second is owed.
    asked whether the role is to stand on the question itself with the tree left as it is: «думаю что надо
    помечать вопросы, да». Not: the tree rehung by role; nor branches named in the table of zones. How it
    is marked is open at q-7akriw who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.
+2. The questions no role holds are answered for by a role of its own, Метод — the user, 2026-12-24, asked
+   by the keeper who answers for the 77 questions no role holds, of three ways put to them — the keeper
+   named outright; a role of its own for how the method is formed, whose new standing session takes them
+   while the keeper keeps the boundary with the other trees, the entry file and the register; or left
+   with no role: «Своя роль - метод». Not: the keeper by name; nor left with no role. Which areas the
+   role's line names is not in those words: the line is put to them apart.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)
