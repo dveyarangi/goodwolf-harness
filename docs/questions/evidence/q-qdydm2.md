@@ -249,5 +249,62 @@ Brought by the same session with the words above; the counts read here in the tr
 
 A *who* planned and never checked: the form was chosen before its reader could say what it reads.
 
+Not a record without a reader, by the person's words of the same day: *The person narrows it*,
+below.
+
 Named with it, a means that stands in a recipient's tree: a hook that sorts an instrument's output
 by who reads it. Not read here.
+
+## The person narrows it, and takes up a test — 2026-12-25
+
+Said to the session that holds the role Философ after the words above, and sent on by it word for
+word; read here in that session's transcript:
+
+> Архив провалов это то на чем мы строим потом правила, то есть читатель в перспективе все же есть.
+> ну и другие закрытые записи наверное не считаются как записи без читателя, так же как файлы
+> эволюции - по ним мы в теории можем анализировать работу харнесс. я скорее про файлы для которых
+> читатель как-будто намечался, в них есть польза, но читателя нет. или, что еще сложнее
+> определить - читателю они нужны на одном уровне, а попадают на другом
+
+> должен ли чей-то следующий шаг пройти через эту запись - интересная мысль
+
+The second is interest in a test a recipient's keeper brought, and no decision.
+
+What the first changes: a record with a reader in prospect — the archive of failures, a closed
+record, a file of the method's history — is not a record without a reader. The recorded cases of
+the section above are therefore no example. Two kinds are meant.
+
+**A reader was meant, there is use in it, and none comes.** Read here: 26 session records, 0039 of
+2026-10-07 to 0079 of 2026-10-29, carry a section headed as principles with no home yet. The
+conclude skill orders the section written; the recall skill has session records read *for why*; no
+instruction sends anyone to the section. By the sender's count, not repeated here: 57 items; of 13
+phrases searched word for word, 12 stand nowhere else in the entry file, the shipped parts or the
+records, the recorded cases left out; a few say themselves that they landed, and some may have
+landed in other words. One stands in session record 0056 of 2026-10-13, from the person's own
+turns of that day, and nowhere else in the tree: «Ask who reads it before asking what it is
+called» — this question's principle, written once into a record nobody is sent to. What becomes of
+the items:
+[q-5llfax](../q-5llfax-what-becomes-of-the-principles-the-session-records-hold-as-having-no-home-yet-a-section-nobody-is-sent.md)
+what-becomes-of-the-principles-the-session-records-hold-as-having-no-home-yet-a-section-nobody-is-sent.
+
+**Needed at one level, delivered at another.** The register holds the kind as three entries: *63.
+A hand-edited setting was received on wake, and two thirds of its rule stayed in a skill nobody
+opened — 2026-10-23*; *66. The queue grew its history back in fourteen days, its format's rule
+read by no one who wrote it — 2026-10-24*; *A day a record set for a look came and nobody took it —
+2026-12-08*.
+
+The sender's reading, proposed and nothing decided: the mechanism's format asks an output for its
+reader, and a reader can be named truthfully and never come. Asked instead for the act that cannot
+be done without the record, and for what the actor has open at that act, both kinds show: no such
+act is the first, an act at which something else is open is the second. The session mechanism's
+doc, naming the next session's wake as the reader of session records, passes today's question and
+fails that one.
+
+From three recipients' trees, their own accounts, checked by nobody here:
+
+- Writer and reader joined only by prose part when one side changes; what lives has a reading
+  script written with it. Its check: the place a record says it is read holds a read of it.
+- Writing is tied to an event, reading to a condition. Its test: would anyone notice were the
+  record empty tomorrow.
+- A check that reads presence keeps a report being written that nobody reads; and a start text cut
+  by the host lets a part pass for the whole.
