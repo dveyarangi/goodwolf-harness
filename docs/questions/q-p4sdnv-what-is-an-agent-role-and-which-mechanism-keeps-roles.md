@@ -6,7 +6,6 @@
 - **realizes** A47 "Agent roles"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** a role is set when an agent starts and grants its permissions, its rights over the store and their scope, and its skill set
-- **asks** the person, 2026-12-22
 - **opened** 2026-10-02T16:26:21Z
 - **struck** 1, last 2026-12-24T20:44Z
 
@@ -56,16 +55,21 @@ whose whole, accepted by the user on 2026-11-25 and in doubt since the same day,
 person's session holding every right; a session's row admits a role as a seam, which nothing writes
 *(the user, 2026-10-22)*.
 
-**Proposed, waiting on the person: the values.** In force today: a session settles below its tree's dial;
-a pass on a schedule does too, brings records to decisions already taken, commits, pushes and leaves the
-rest as questions (`/maintain`, G1 to G3); a judge is called where a decision is load-bearing or could break
-one; the breaker is one number for all, `LIMIT = 3` in `passes.py`. Proposed to differ:
-- *the breaker*: a session 3, a pass and a program's agent 1, no person standing by to turn the work
-  between passes; DriftSense's mends already hand the fault over on a single no;
-- *the judge*: a session and a pass as today; a program's agent always, three of the seven mends of
-  DriftSense's trial being not right
-  ([q-t4rec3](q-t4rec3-what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method-and-where-does-what-it.md));
-- *who changes a value*: the person, in the tree's local block beside the dial, never the agent.
+**Decided: the values** *(the user, 2026-12-25, decision 6)*. Two settings differ by archetype, the judge
+having neither:
+
+| | a session with its operator | a pass on a schedule | a program's agent |
+|---|---|---|---|
+| blocking passes that trip the breaker | 3 | 1 | 1 |
+| when its work needs a judge | a decision is load-bearing or could break one | the same | always |
+
+One pass where no person stands by to turn the work between passes; a judge always for a program's agent,
+three of the seven mends of DriftSense's trial being not right
+([q-t4rec3](q-t4rec3-what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method-and-where-does-what-it.md)).
+The person alone changes a value, in the tree's local block beside the dial. The rest stands as it was: a
+session and a pass settle below their tree's dial, and a pass leaves what is above it as questions
+(`/maintain`, G1 to G3). Not built: `passes.py` holds one number for all, `LIMIT = 3`, and the local
+block holds no values.
 
 What a program's agent may write and settle waits on the second round of that trial, at q-t4rec3
 what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method.
@@ -120,8 +124,8 @@ on 2026-11-21; the questions on such a skill are Метод's, which asks the ke
 **Open**: where a role's rights are declared and what checks them; which mechanism keeps the roles an
 agent starts with.
 
-Next: asks the person the values above, and who changes them; then `passes.py` reads its limit by
-archetype, which is Практика's to write. How a standing role is
+Next: the values are written into the local rules, which is Хранитель's, and `passes.py` reads its limit by
+archetype, which is Практика's; then where a role's rights are declared is worked here. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
 
@@ -154,5 +158,9 @@ on 2026-11-25, a second is owed.
    trip the breaker are the archetype's settings, one list with values of each its own, the values decided
    apart — the user, 2026-12-25, asked whether to take the layers and the four archetypes with the values
    to follow: «Принимаю». Not: the layers alone; nor the values first; nor two senses of one word left.
+6. The archetypes' values: three blocking passes trip the breaker for a session with its operator, one for
+   a pass on a schedule and for a program's agent; a judge is needed as before for the first two, always
+   for a program's agent; the person alone changes a value, in the local rules beside the dial — the user,
+   2026-12-25, to the table of values as put: «Принимаю». Not: three passes for all until cases gather.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)
