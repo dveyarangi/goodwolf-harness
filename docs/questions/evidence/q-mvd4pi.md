@@ -684,3 +684,19 @@ or message another."* Its "the row bearing the role's word" stands against S11 a
 bears the name the person gave the session, never one of its roles' in its place (the user,
 2026-11-21) — and goes with this question's whole, in doubt, which would have a row bear its role.
 The store's session's draft keeps S11's row and takes the rest.
+
+## Two parts of the session record that no instruction reads — 2026-12-25
+
+Found by the session Философ. `/conclude` has the record hold the principles that have no home yet and
+the first step of the next session. `/recall` opens session records for why, never for what is open, and
+nothing else sends a session to them. Read again here: `/recall` does say what to make of a last session's
+handoff, a list of candidates and no order, but not to go and read it; to the principles nothing leads at
+all. Философ counts 26 records with such principles, 57 items by a script's split, not counted again
+here; what becomes of those went to Хранитель as a case for
+[q-qdydm2](../q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md).
+
+It stands on the side of decision 4, by which a session leaves its lessons in their homes and no note of
+hand-over: both parts are such a note. When `/conclude` is rewritten with the whole, both go: a principle
+is written to the question it serves, one opened where none does, and what continues is that question's
+*Where it stands* and its lean, which the wake and the window already bring. Until then the skill keeps
+them, bound to this question, and the session mechanism's document says who reads the record in fact.

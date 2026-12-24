@@ -26,11 +26,12 @@ its decisions rather than its commits. It opens with
   correction that turned the answer, in the user's words where the wording carried the point. The
   decision's home holds the result and who decided it; the reasoning stays here unless an
   evidence file or an ADR took it.
-- General principles the session derived that have no home yet, each named as such.
+- <straw-dog question="q-mvd4pi">General principles the session derived that have no home yet, each
+  named as such.</straw-dog>
 - What was done, linked where another record holds it.
 - What was refuted or went wrong, and what it taught.
 - The open questions the session touched, each with where it stands and what it waits on.
-- What continues, and the first step of the next session.
+- <straw-dog question="q-mvd4pi">What continues, and the first step of the next session.</straw-dog>
 
 The session's other record is its row, `docs/sessions/rows/<tag>`, one line that `sessions.py`
 alone writes: `<tag> running|ended <YYYY-MM-DDTHH:MMZ> <q-id>|- [<q-id>,… up to four] [holds <q-id> | taken <q-id> by <tag>] [as <name>]`,

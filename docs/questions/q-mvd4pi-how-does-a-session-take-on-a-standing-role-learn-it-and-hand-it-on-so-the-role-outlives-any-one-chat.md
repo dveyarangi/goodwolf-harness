@@ -7,7 +7,7 @@
 - **rung** development: load-bearing, self-improvement: the method
 - **asks** the person, 2026-12-04
 - **opened** 2026-11-15T00:43:21Z
-- **struck** 2, last 2026-12-09T00:05Z
+- **struck** 3, last 2026-12-24T23:32Z
 
 ## Where it stands
 

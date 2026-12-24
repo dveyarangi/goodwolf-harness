@@ -166,8 +166,11 @@ before a send to another session, which `before_send.py` answers.
 - **The rows** — *what exists* — read by the script for every window and wake, so each session
   sees where the others stand; by the rows' check at the maintain pass; by the id migration, for
   the old ids a row names.
-- **The session record** — *what happened* — read by the next session's `/recall` and by a person
-  reading what a session did; the account of a session, where the row is only its position.
+- **The session record** — *what happened* — read for *why*, never for what is still open: by
+  `/recall` where the item in flight leads to it, which takes its first step for the next session as
+  a candidate and no order, and by a person reading what a session did; the account of a session,
+  where the row is only its position. <straw-dog question="q-mvd4pi">Nothing sends a session to the
+  principles with no home that it names.</straw-dog>
 - **The wake's lines on sessions** — *what exists* — read by the agent at session start, through
   the hook or `/recall`, for its own name, question and unit, which come first, and for who else is
   where and which unit each holds; the window carries the same, and when each other session was
