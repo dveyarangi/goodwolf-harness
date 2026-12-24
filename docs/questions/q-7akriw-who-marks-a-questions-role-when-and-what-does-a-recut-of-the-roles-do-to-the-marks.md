@@ -4,6 +4,7 @@
 - **part of** q-p4sdnv
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-24
 - **opened** 2026-12-24T20:56:43Z
 - **struck** 0, last 2026-12-24T20:56Z
 
@@ -56,9 +57,33 @@ between. What a tree with no table of zones does, which has no marks.
 The mark, its call, its check and the window are the store's, Хранилище's to plan and write; it stands on
 this question too. The mark comes first, the window's second and third lines needing it.
 
-Next: Хранилище plans the mark, then the window. The first marks are the reading of 2026-12-24, each role's
-session confirming its own list. Nothing waits on the person here.
+Proposed by the store's session, 2026-12-24, as tickets under
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md),
+not minted (impact: evidence, *Impact of the split, 2026-12-24*):
 
+1. *A question says the role that answers for it*: the `role` part, inherited; `open --role` and `role`;
+   `move` printing the roles it changes; the check refusing a role the list lacks and listing questions no
+   role holds; part-or-dependency asked at `open`. AFK. Depends on the list of roles.
+2. *A recut rewrites a role's marks in one call*. AFK. Depends on 1.
+3. *The first marks*: the reading of 2026-12-24 written, each role's session confirming its list. HITL.
+   Depends on 1.
+4. *The window shows first what is acted on*: the rows and the branch's waits inside the first 2,000
+   characters, the notice lines counted; a unit held off the path with its parent. AFK. Needs no mark.
+5. *A wait says whether it wants an answer or a closure*. AFK. Needs no mark.
+6. *The window shows the session's own role*: its lines marked, its role's waits wherever it stands. AFK.
+   Depends on 1, 3 and on knowing which role a session holds.
+7. *A role's heads tried on one role*. HITL. Depends on 6.
+
+What the split needs that the store does not own: a list of roles a script reads, each with the session
+that holds it. None exists: the roles stand in the local rules' prose, a session's row bears its own name
+and never a role's, and a recipient gets the store's script unchanged, so the list is the tree's own. It is
+[01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)'s
+table, which waits on `/pack`; decision 3 has the table's keeper write it by hand until `/pack` stands.
+Proposed: that table written by hand now, in the local rules, the keeper of the local rules writing it.
+Not: the store's own list of roles, a second home.
+
+Next: the person on the split and on the table; then the tickets are minted and the fourth and fifth,
+which need no mark, can go first.
 ## Decisions
 
 1. The mark: a question has its parent's role unless it says another; the agent that opens it marks it;

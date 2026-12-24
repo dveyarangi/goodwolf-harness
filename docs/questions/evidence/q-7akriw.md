@@ -223,3 +223,26 @@ say their log was deleted on 2026-12-23 and only partly rebuilt, so their none i
 **The count, complete, 2026-12-24**: 26 sessions of three trees answered — this tree's eight, the first recipient's nine, the second's
 nine. Two show a case, both in the first recipient; one harm, there too. No other tree was asked, Хранитель knowing none with a
 running keeper.
+
+**Impact of the split, 2026-12-24**, by the store's session with a reading subagent, on the seven slices in
+the entry's `Where it stands`.
+
+*Impact.* The entry's parts are one tuple in `questions.py` that refuses any other part and fixes the
+written order; `migrate_ids.py` writes entries through it; several tests build entries in that order, and
+`QUESTION-FORMAT.md` lists the parts. The window is ordered in `questions.py` (`_drawn`,
+`_without_position`), the rows drawn last; the hook's notice lines stand before it and count against what the
+host shows. The `asks` line is one pattern read by the check, the window, the wake, `close`, `merge`, `ask`,
+`unask` and `sessions.py --cut`; a word added to it changes all of them at once.
+
+*Hidden edges.* No list of roles exists that a script reads: the roles stand in the local rules' prose. A
+session's row bears its own name, never a role's (S11): names match roles here by chance, so the window
+cannot tell a session's role until a table says which session holds which. A recipient gets `questions.py`
+unchanged and no core script reads a per-tree list today, so the list is the tree's, outside core. The
+window's tests read sections by heading and cap the window at 10,000 characters; a reorder moves them.
+
+*Leave alone.* The splitting; the tree; the readers of `owner`, `realizes` and `part of`; the wake's order,
+save where the window's order is shared.
+
+*Recommendation.* Proceed, narrowed: the reorder of the window and the wait's kind need no mark and meet the
+case seen (a keeper shown 2,000 of 11,234 characters, the rows past the cut), so they can go first; the mark
+waits on the table of roles, which is not the store's to write.
