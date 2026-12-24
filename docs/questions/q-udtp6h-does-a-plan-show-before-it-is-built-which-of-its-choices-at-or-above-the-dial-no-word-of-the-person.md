@@ -21,35 +21,49 @@ That plan had such a table, fifteen choices each beside the line it kept, and th
 told there as choices: its writer had not seen them as such (evidence: *The plan had a table —
 2026-12-24*). So the table is not proposed.
 
-Proposed by the agent, not decided: the judge says it. What blocks a plan gains a third kind, a
-choice at or above the dial that no word of the person decides. The refusal is `passes.py`'s as it
-stands: it builds nothing whose last line is a blocking pass, and the person's answer is written
-there with `--decided`, a judge reading the plan again after. Tried on three fresh judges (evidence:
-*A trial of the judge's third kind — 2026-12-24*): both readers of DriftSense's plan as it stood
-when cleared blocked it, one naming two of the seven and the other three, three between them; the
-one reader of a plan nobody had complained of blocked that too, on one choice that holds up. No
-reader named who posts to Slack.
+Proposed by the agent: the judge says it. What blocks a plan gains a third kind, a choice at or above
+the dial that no word of the person decides. The refusal is `passes.py`'s as it stands: it builds
+nothing whose last line is a blocking pass, and the person's answer is written there with `--decided`,
+a judge reading the plan again after. `/verify` judges landed work by the same passes, so the kind
+reaches it with no edit; the delivery mechanism's doc takes the reason.
 
-The text, in `/plan`, −4 +7:
+The user, 2026-12-25, asked whether to add the judge's third blocking kind to `/plan`, the agent
+recommending it on condition that the final wording be tried first: "Add it". The wording did not hold
+its trial, so nothing is landed and the changed text goes back to the person.
+
+Three trials, nine fresh judges (evidence: *A trial of the judge's third kind — 2026-12-24*, *A trial
+of two wordings, the rule alone in the brief — 2026-12-25*). Asked beside the rule for the choices
+nobody decided, both readers of DriftSense's plan blocked it, three of the seven named between them.
+Briefed with the rule alone, as `/plan` briefs a judge, one reader of two blocks under each wording,
+and of the seven one is named as blocking, once. No control was blocked on 2026-12-25. Five of the
+seven no reader of any trial names.
+
+The text as reworded, the judge listing the choices so that its grounds can be read, in `/plan`,
+−4 +9:
 
 > - A judge's finding blocks only where the RFC breaks a load-bearing decision or an
->   invariant, leaves a criterion of the ticket unproven, or takes, in silence or in
->   passing too, a choice at or above the dial that no word of the person decides: its
->   own claim that the choice follows from a decided line is not that word. The rest
->   are notes, and reopen nothing. Brief the judge with this and the earlier passes.
->   Take such choices to the person together, mend what else blocks, and have it
->   judged again.
+>   invariant, leaves a criterion of the ticket unproven, or takes a choice at or above
+>   the dial that no word of the person decides. The judge lists the choices the RFC
+>   takes at or above the dial, those taken in silence or in passing too, each with
+>   the person's word that decides it or *none*: the RFC's own claim that a choice
+>   follows from a decided line is not that word. The rest are notes, and reopen
+>   nothing. Brief the judge with this and the earlier passes. Take such choices to
+>   the person together, mend what else blocks, and have it judged again.
 
-`/verify` judges landed work by the same passes, so the kind reaches it with no edit; the delivery
-mechanism's doc takes the reason. What it does not hold: a choice no judge names, and a plan no judge
-reads, its work not load-bearing, though it may take a choice at the dial.
+What it holds: a choice with no word that a judge both sees and places at the dial — two real ones
+were named so on 2026-12-25. What it does not: a choice the judge counts under a wide word of the
+person or places below the dial itself, which is most of the seven; a choice no judge names; and a
+plan no judge reads, its work not load-bearing, though it may take a choice at the dial. Not tried:
+the list shown to the person with each plan, each choice beside the word it is counted under, for them
+to strike what they never decided.
 
-What counts as the person's word is
+What counts as the person's word, and how wide it reaches, is
 q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide's. The text's
 neighbour, `/plan`'s sentence on facts, waits on the person at
 q-miaj5n does-the-judge-of-an-rfc-read-every-record-section-the-rfc-cites-and-block-on-a-citation-the-section.
 
-Next: the person's word on the text; then it lands with the doc, and the keeper closes the register's
-entry and tells the recipient.
+Next: the person's word on the reworded text — land it as it stands, add the list to what the person
+is shown and try that, or leave `/plan` as it is; on a landing the doc lands with it, and the keeper
+closes the register's entry and tells the recipient.
 
 Evidence: [q-udtp6h](evidence/q-udtp6h.md)
