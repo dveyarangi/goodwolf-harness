@@ -44,7 +44,8 @@ and little else; or the file as it is.
 Open: what bounds the rule set as a whole; whether a rule that keeps failing may be removed rather
 than reworded, which the register now refuses; who reads for what need no longer exist, and when.
 
-Next: an align, at the method's rung, in Хранитель's zone, the rule-failure register's keeper; the
-decision waits on the person.
+Next: an align, at the method's rung, in Метод's zone since 2026-12-24; the decision waits on the
+person. A move out of the entry file is written by Хранитель, whose the entry file and the
+rule-failure register stay; one into `/mechanism` or `/skill-up`, by Метод.
 
 Evidence: [q-s6ngtr](evidence/q-s6ngtr.md)
