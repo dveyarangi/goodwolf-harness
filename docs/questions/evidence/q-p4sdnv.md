@@ -88,3 +88,44 @@ programs' agents, a pass on a schedule, three standing roles, a pair of hosts: �
 How the seven fall under the layers proposed: the two programs' agents under the third archetype, the pass
 under the second, the three roles as zones of the first; the pair of hosts is no player, a host being
 what an instance runs under.
+
+## The person, 2026-12-24: a zone and its questions support each other
+
+Said to a session that holds a role in a recipient's tree, read there by the keeper and passed on the same
+day: «ah, so basically in ideal world, session roles are very much related to question grouping, so
+that session the holds a zone and questions related  to zone are supporting each other? I think this is
+something to take to harness core, with this example».
+
+The example, as that session drew it. The window shows the path and the children of each question on it;
+of 70 open questions 40 are direct children of one root, so every session under it is shown the same
+40, whatever its role. The session's own zone lay spread: four questions under the root, others a level
+down, others shared with another role. Asked whether it follows its zone's rules, it answered that it had
+none written; they stood in a document one of the 40 points to, and the same day it proposed something
+that broke one. Of the 40 against nine roles, by wording alone: 19 fit one zone, 5 two, 16 none; one role
+has its zone as a branch of its own.
+
+That session's views, not the person's: a role names the questions whose branches it holds; the tree does
+not copy the roles; it reads both ways. The recipient's harness session adds that this moves no question, so it
+can be tried before any regrouping.
+
+## Branches named by hand, 2026-12-24
+
+A script outside the tree read the store: 287 questions open, 267 of them under q-fjlob4
+how-is-this-project-built. The agent gave each role of L13 its likely branches by their wording, and counted
+the open questions at and under each:
+
+| role | branches | open |
+|---|---|---|
+| Хранитель | q-veooj7 how-do-projects-share-one-development-method, q-tt733j how-does-the-harness-amend-its-own-rules | 76, 16 |
+| Хранилище | q-dmvmf2 how-are-the-open-questions-of-this-tree-kept, q-zxnc6y what-is-a-session-to-the-harness | 22, 38 |
+| Продукт | q-5wbvz6 what-is-a-projects-product-document-to-the-method | 13 |
+| Практика | q-ggpx2r what-does-the-practice-mechanism-own | 9 |
+| Аудит и обслуживание | q-7rmmpw how-is-produced-work-gone-over-again, q-2iboch how-does-the-harness-fare-in-a-project-that-runs-it | 7, 2 |
+| Путь | q-huss2x how-is-the-path-ahead-found-and-shown | 4 |
+| Голос | q-6kx3m2 how-does-a-reply-show-the-principles | 2 |
+
+The second of Аудит's lies inside the first of Хранитель's, the one overlap. Outside all ten, 80: 33 under q-g6624x
+who-produces-and-who-consumes-each-skill-and-document, 20 under q-gbt7cy does-each-skill-state-only-what-it-owns,
+12 under q-p4mcme how-does-each-turn-know-its-next-step, 15 elsewhere. Which branch is whose is
+the agent's reading; no role was asked. The derivation from the zones' files it is set against is in the evidence
+of q-k4jtum how-is-what-each-player-takes-next-derived, *Zones derived from the tree, 2026-12-23*.

@@ -8,7 +8,7 @@
 - **lean** a role is set when an agent starts and grants its permissions, its rights over the store and their scope, and its skill set
 - **asks** the person, 2026-12-22
 - **opened** 2026-10-02T16:26:21Z
-- **struck** 0, last 2026-12-22T23:06Z
+- **struck** 1, last 2026-12-24T20:44Z
 
 ## Where it stands
 
@@ -67,18 +67,45 @@ instance, the archetypes want an order, and `judge` is ideally a part of an arch
   DriftSense's mends already hold another, a single no handing the fault over. What trips it at
   once in any archetype, a finding kin to an earlier one, is no setting: it says that a decision is missing.
 - *A standing role* is a zone laid over the first archetype: what the session answers for, and at
-  most an act kept to it alone, such as the push. It sets no dial and no judge.
+  most an act kept to it alone, such as the push. It sets no dial and no judge. It names the
+  branches of questions it holds, below.
 - *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.
   Its operator is whom it asks and whose name stands under a decision.
 
 What an instance cannot help differing in: what its host can refuse. So a permission shown says
 whether a program or the text alone holds it.
 
-**Open**: whether these layers and these three archetypes are the shape; whether any operator may
+**The person, 2026-12-24**, in a recipient's tree: in an ideal world roles are very much related to the
+grouping of questions, a session that holds a zone and the questions of that zone supporting each other
+(evidence: *The person, 2026-12-24: a zone and its questions support each other*). It goes with their thought
+of 2026-11-22, that the role owns its questions.
+
+**Proposed by the agent on it, not decided.**
+- *A zone names the questions whose branches it holds*, in the table of zones beside its mechanisms; no
+  question moves for it. A question's home is read from what it asks
+  ([q-dmvmf2](q-dmvmf2-how-are-the-open-questions-of-this-tree-kept-so-that-none-is-lost.md)), it has one
+  parent and may serve two zones, and zones are recut more often than questions should move.
+- *Named, not derived.* Here ten branches named by hand for seven roles hold 187 of the 267 open
+  questions of how the project is built; derived from the zones' files, 188 of 285 fell to a zone, 61 of
+  them to two or more (evidence: *Branches named by hand, 2026-12-24*).
+- *It is read both ways.* An open question under no zone's branch shows a gap in the zones, or a question
+  hung wrong; a zone with no branch, a gap in the tree. Here most of those outside stand under two questions
+  of what each skill and document owns, which every zone shares.
+- *The window shows a role's session its own branches whole and the rest short*: the form is
+  [q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s.
+- *Grouping does not make a zone's rules read.* In the recipient's case the question that led to them was in the
+  window all along. So a zone also names where its standing rules stand, and a session reads them on
+  taking the role, which is
+  [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
+
+**Open**: whether these layers and these three archetypes are the shape; whether a zone names its
+branches and where its rules stand; whether any operator may
 change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
-Next: asks the person whether the layers and the archetypes above are the shape. How a standing role is
+Next: asks the person whether the layers and the archetypes above are the shape, and whether a zone
+names its branches; on that yes, the keeper writes them into L13's table and one role's session is
+tried with them before the window changes. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
 
