@@ -201,3 +201,25 @@ looked at a day or two of its own log. Two show a case, six none.
 
 **The count, 2026-12-24**: this tree, eight sessions, no case; the first recipient, nine, two cases; the second, two answered and no
 case, seven more asked.
+
+**The second recipient's seven other sessions**, fimonitor's, asked by its keeper and passed by Хранитель, 2026-12-24, five in a file
+Практика read and two in messages; roles are named by kind, that project's detail left out. Two more of its sessions had ended. Most
+say their log was deleted on 2026-12-23 and only partly rebuilt, so their none is none found. All seven show no case.
+- What reached each from another zone came by a message of that zone's session or of the maintenance pass, a ticket's link, or the
+  person's word; two were shaped by a child or a sibling of their own zone.
+- Used: the current question and the unit held, by all; the waits, by most, two of them to keep other sessions' waits out of their
+  replies; the other sessions' rows, by five, for whose uncommitted files to leave alone and whom to write to. The children of the
+  other questions on the path: none of the seven.
+- A unit held on another branch than the position: the window names the unit without its parent or its siblings, and two sessions
+  looked those up, one by drawing the tree; the order of its next work stood in that parent.
+- No owner on a line: the service's zone took a question for another zone's because a message framed it so; it was its own, and
+  the window, showing no owner for a child, would not have told it otherwise.
+- Deeper than the window: of 38 notes in the page's code that name a question, 35 name two questions of a neighbouring zone, one and
+  two levels below a question its window shows; the window shows neither.
+- A row held a closed question until a maintenance pass told its session.
+- Outside the window: the store searched by word, for the question a note in the code or a straw dog should name, the most frequent
+  look-up of two; questions read by an id a message, a ticket or the code gave; tickets, plans and the edge's record.
+
+**The count, complete, 2026-12-24**: 26 sessions of three trees answered — this tree's eight, the first recipient's nine, the second's
+nine. Two show a case, both in the first recipient; one harm, there too. No other tree was asked, Хранитель knowing none with a
+running keeper.
