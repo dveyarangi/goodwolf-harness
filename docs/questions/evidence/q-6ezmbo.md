@@ -136,3 +136,29 @@ It would measure seven things:
 It would measure them over several weeks of one project's development, never over separate tasks,
 or the harness's supposed advantage does not enter the experiment. The design already holds weeks
 in the twins. The assembled stack as a second baseline, and the seven measures, are not yet in it.
+
+## The pet project, and a rehearsal before it — 2026-12-25
+
+The person's words, 2026-12-25, as the Путь session relayed them: «во вторых третих это задачи с
+харнессом и без него. проблема в том что мы потеряли данные сессий и не можем восстановить их.
+значит надо будет на каком-то этапе просто вести параллельно пет-проект и продвигать его как с
+харнесом так и без. не уверен как это лучше организовать.»
+
+Путь proposed two steps: finished pieces of frost_map or DriftSense replayed from git by fresh agents
+with the harness and without, judged blind against what was accepted; then the pet project. The
+Философ session's weighing, tried on nothing:
+
+- **The replay is a rehearsal, not a measure.** The accepted result was itself made under the
+  harness, so a judge holding the outcome to it favours the harnessed arm; it is judged by the
+  piece's own acceptance tests instead. Taking the harness out of such a tree takes out what its
+  records know, so the other arm needs the same facts written plainly. The history after the
+  starting commit must be out of both arms' reach. And separate tasks do not reach decisions holding
+  over weeks, as the outside review of 2026-12-04 says. What it can show, cheaply, before weeks are
+  spent: whether the blind judge tells two results apart, and whether the counting works.
+- **One sheet of answers** meets the open point of one person carrying decisions between the twins:
+  what the person answers one twin is written down, and reaches the other only when it asks. What a
+  twin never asked is itself a finding.
+- **Milestones with tests written beforehand, the first twin alternating**, keep the tasks matching
+  and spread what the person learns on the first pass over both twins.
+- **What it does not solve:** the person's time is paid twice, and one pair of twins shows no
+  difference of a few points.

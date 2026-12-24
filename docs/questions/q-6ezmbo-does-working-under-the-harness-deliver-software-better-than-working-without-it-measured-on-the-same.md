@@ -7,7 +7,7 @@
 - **rung** development: the whole product, self-improvement: the method
 - **lean** the user, 2026-10-23: point 1 taken on xuanxue-cabinet, 11/11 at 151,675 tokens; the sample gains two groups — questions resting on contradictory or incomplete records, scored on whether the reader notices and says so, and hidden invariants the code holds — by a supplementary run before point 2; point 2 optional; what the method asks of a change a counted column
 - **opened** 2026-10-02T23:39:51Z
-- **struck** 3, last 2026-10-22T20:09Z
+- **struck** 4, last 2026-12-24T23:27Z
 
 ## Where it stands
 
@@ -39,10 +39,24 @@ the form — 2026-11-11*); from an outside review, a lighter stack assembled fro
 baseline beside the unharnessed twin, and seven measures (evidence: *2026-12-04 — an outside
 review's baseline and measures*).
 
-Open: points 2 and 3, which wait on a migration in a tree with a method; and the twins' design —
-one person carrying decisions between them, and the twins drifting apart so that tasks stop
-matching.
+The person's direction for the twins, 2026-12-25: a pet project run in parallel, with the harness and
+without it, at some stage; how it is best organized is open. The sessions' data that would have let
+past work be compared is lost.
 
-Next: point 2 follows a migration into xuanxue-cabinet; nothing waits on the person now.
+Proposed for them, decided by nobody (evidence: *The pet project, and a rehearsal before it —
+2026-12-25*):
+
+- A rehearsal first: finished pieces of a project replayed from the commit before each, by fresh
+  agents with the harness and without. It tries the judge and the counting, and says nothing of the
+  harness's worth.
+- Then the pet project: one spec, milestones with acceptance tests written beforehand, the twin that
+  goes first alternating by milestone, and the person's answers kept on one sheet, each given to a
+  twin only when it asks.
+
+Open: points 2 and 3, which wait on a migration in a tree with a method; which pet project, when it
+starts, and how much of the person's time each twin may take.
+
+Next: the twins' design is put to the person when they come to it; point 2 follows a migration into
+xuanxue-cabinet. Nothing waits on the person now.
 
 Evidence: [q-6ezmbo](evidence/q-6ezmbo.md)
