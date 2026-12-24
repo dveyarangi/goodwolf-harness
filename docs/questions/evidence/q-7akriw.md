@@ -61,3 +61,20 @@ Counted over the two readings above: a head is a question whose role its nearest
 such ancestor. In core, questions and heads: Хранилище 54 and 18, Хранитель 54 and 9, Практика 29 and 11, Аудит и обслуживание 17 and 8,
 Продукт 14 and 2, Голос 8 and 4, Путь 5 and 3, no zone 77 and 31. The longest list of heads, 18, is some 2,000 characters of titles; a
 host's hook shows about 10,000. In the recipient no role of the nine has more than 5 heads.
+
+## What the sessions say of the window, asked 2026-12-24
+
+The person: «сначало надо спросить у сессиий была ли для них польза видеть вопросы соседних зон в окне». Asked of the seven other running
+sessions of this tree — Хранитель, Хранилище, Путь, Голос, Продукт, Аудит и обслуживание, Философ — in the same words: a case where a
+question of another zone, shown in the window among the children of the questions on its path, changed what the session did, named
+with something to point to, or *none*; which parts of the window it uses; what it looked up outside the window. A session's account of
+what it used is its own recollection, as far as its context still holds it.
+
+**Практика**, its own answer, from the part of its chat it still holds, 2026-12-23 and 24:
+- No case. The window showed it the twenty children of q-fjlob4 how-is-this-project-built at every message; it can point to no act
+  those lines changed.
+- Used: its current question and path; the waits on its branch, for the reply's decisions; the rows of the other running sessions,
+  from which it took the id it wrote to Хранилище by.
+- Looked up outside it: every neighbour's question it needed — q-jz3mlm how-does-a-project-cut-its-work-into-standing-sessions,
+  q-mro2st how-is-a-question-split-into-the-sub-questions-it-needs, q-dhrg3r what-does-the-window-show-once-the-open-questions-outgrow,
+  q-ziw66h how-is-a-trees-cut-read-against-its-work — by a search of the store, none of them among the lines the window showed.

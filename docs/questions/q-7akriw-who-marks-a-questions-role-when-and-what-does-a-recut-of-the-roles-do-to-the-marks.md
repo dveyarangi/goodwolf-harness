@@ -77,6 +77,11 @@ is drawn whole at nearly every message, some 1.8 thousand tokens, since any entr
 fingerprint; fingerprinted over the role's part alone, it is drawn again only when that part changes. A role here has at most 18 heads, some 2,000 characters; in the recipient at
 most 5, where every session is now shown the same 40 (evidence: *The heads of each role, 2026-12-24*).
 
+The person, 2026-12-24, before the window is touched: «сначало надо спросить у сессиий была ли для них польза
+видеть вопросы соседних зон в окне». The seven other running sessions of this tree were asked that day for
+a case each can point to, not an impression; their answers are gathered in the evidence, *What the sessions
+say of the window*, and the window's part waits on them.
+
 *How a question is split.* Not changed: a question's home stays read from what it asks. Of 231 open
 questions with a placed ancestor 59 differ from it in role; 44 of those have no role at one end, and 15
 lie between two roles (evidence: *Where a child's role differs from its parent's, 2026-12-24*). The
