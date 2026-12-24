@@ -84,10 +84,10 @@ Mechanism: delivery
     the stages collectively prove the ticket's acceptance criteria.
 
 - Validate until no load-bearing ambiguity, contradiction, or unverified
-  assumption remains. Then a judge reads the RFC where the work takes a
+  assumption remains. <straw-dog question="q-jmphl2">Then a judge reads the RFC where the work takes a
   load-bearing decision or could break one, by the entry file's test on what the
   work decides, never by its question's rung; other work goes to `/implement`
-  unjudged.
+  unjudged.</straw-dog>
 
 - A judge's finding blocks only where it breaks a load-bearing decision or an
   invariant, or leaves a criterion of the ticket unproven; the rest are notes,
@@ -96,8 +96,8 @@ Mechanism: delivery
   with `passes.py` (`--help` names its calls), a clear one once its notes are
   taken: any edit after it has the plan judged again.
 
-- **The breaker** trips on the third blocking pass, or sooner on a blocking
-  finding the judge calls kin to an earlier one. Tripped, start no other judge:
+- <straw-dog question="q-jmphl2">**The breaker** trips on the third blocking pass, or sooner on a blocking
+  finding the judge calls kin to an earlier one.</straw-dog> Tripped, start no other judge:
   the plan lacks a decision, and `/align` takes it to the person. Only the
   person's decision, written with `passes.py` as the next line, resets it, and
   passes are counted and compared from there. Run `passes.py <rfc>` before each

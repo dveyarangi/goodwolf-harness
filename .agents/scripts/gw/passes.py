@@ -46,6 +46,7 @@ RFCS = "docs/rfc"
 TICKETS = "docs/tickets"
 EVIDENCE = "docs/questions/evidence"
 SECTION = "Judge's passes"
+# TODO q-jmphl2: one limit whoever calls; the caller's archetype is not read.
 LIMIT = 3
 _HEADING = re.compile(r"^## ")
 _LINE = re.compile(

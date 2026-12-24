@@ -16,13 +16,13 @@ plan and the decisions that govern it, and runs the project's checks. Planning r
 load-bearing doubt is left, doing and verifying repeat until the checks pass, and a discrepancy no
 step may settle alone goes to the person. Work closes with its commit once verification passes.
 
-**A judge reads only load-bearing work, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
+<straw-dog question="q-jmphl2">**A judge reads only load-bearing work, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
 looks always finds: with no condition and no limit a plan grew with every pass and stood no nearer to
 being built. So what starts one is what the work decides, only a broken decision, invariant or
 unproven criterion sends the work back, and a third such pass, or a finding that returns, says that
 the plan lacks a decision, which no pass can supply: it is the person's. The breaker is a script's,
 since the agent in the loop is the one it stops. Where landed work has no unit of its own, several
-share a question's evidence, so there a clear pass closes its work and the next is counted from it.
+share a question's evidence, so there a clear pass closes its work and the next is counted from it.</straw-dog>
 
 **Any edit to a cleared plan has it judged again** *(the user, 2026-12-16, «Yes, any edit»)*: a plan is
 edited by the session that builds it, between the judge and the code. The script does not tell a
@@ -67,7 +67,7 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|
 | the ring's form and its practice are two mechanisms; the steps serve work that is not code | the user, 2026-11-16, revising the one mechanism of 2026-10-25 |
 | the name, delivery | the user, 2026-11-16 |
-| when a judge starts, what blocks, the breaker at three passes held by a script | the user, 2026-12-15 |
+| <straw-dog question="q-jmphl2">when a judge starts, what blocks, the breaker at three passes held by a script</straw-dog> | the user, 2026-12-15 |
 | `/align`, `/maintain` and `/impact` are neither its own nor practice, and the practice may reach them | the user, 2026-11-16 |
 
 ## Moments

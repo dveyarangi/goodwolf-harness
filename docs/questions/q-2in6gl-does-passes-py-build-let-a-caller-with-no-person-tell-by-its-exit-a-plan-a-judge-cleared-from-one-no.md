@@ -30,6 +30,12 @@ Built and tested in a scratch copy, for one value to a whole tree, and not lande
 have every session with a person judge every plan for the sake of one program, so it is held back
 *(the agent, 2026-12-23)*. Meanwhile a program tells the two plans apart by the sentence `--build` prints.
 
-Next: once [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) says what an archetype is
-and where its settings stand, `judge` is set there, and the caller names its archetype to `--build`.
+Next: [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) what-is-an-agent-role-and-which-mechanism-keeps-roles
+said both on 2026-12-25: decision 6 has a judge called as today for a session and a pass on a schedule,
+and always for a program's agent, where the draft here had landed work judged only where it is
+load-bearing. How
+`passes.py` learns the caller's archetype and reads its line is
+[q-jmphl2](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md)
+how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes's;
+`judge` is read there by the same means as the breaker's count.
 Nothing here waits on the person.
