@@ -110,9 +110,11 @@ whether questions are split otherwise: [q-7akriw](q-7akriw-who-marks-a-questions
 
 **Decided: the questions no role holds get a role of their own, Метод** *(the user, 2026-12-24, decision
 2)*: a new standing session takes them, and the keeper keeps core's boundary with the other trees, the
-entry file and the register. Not written yet: the role's line in L13, the keeper's to put to the person;
-no such session is opened. The 77 were read against a table that lacked this role, so at the first
-marking they are read again against the table that has it.
+entry file and the register. Its line stands in the local rules' L13 as the person saw it put
+(2026-12-24, «Записать»): how a rule, a skill and a mechanism are made, owned and tried, what a host
+refuses of an agent, what a role is, and the rules no zone's mechanism owns. No such session is opened
+yet; once one is, this question falls in its area. The 77 were read against a table that lacked this
+role, so at the first marking they are read again against the table that has it.
 
 **Proposed by the agent, not decided:**
 - *The window shows a role's session its own questions whole and the rest short*: the form is
@@ -126,8 +128,7 @@ marking they are read again against the table that has it.
 change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
-Next: asks the person whether the layers and the archetypes above are the shape; the keeper puts
-Метод's line in L13 to them. How a standing role is
+Next: asks the person whether the layers and the archetypes above are the shape. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
 
@@ -142,6 +143,8 @@ on 2026-11-25, a second is owed.
    named outright; a role of its own for how the method is formed, whose new standing session takes them
    while the keeper keeps the boundary with the other trees, the entry file and the register; or left
    with no role: «Своя роль - метод». Not: the keeper by name; nor left with no role. Which areas the
-   role's line names is not in those words: the line is put to them apart.
+   role's line names was not in those words: the line was put to them apart, with what follows from it
+   — two mechanisms pass to the role, and what a role is with them — and taken as put: «Записать».
+   → [local.rules.md](../../local.rules.md), L13 — this tree's standing sessions.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)

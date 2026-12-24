@@ -382,7 +382,9 @@ person for its role.
 
 - **Хранитель**: core's boundary with the other trees — their updates, what their keepers send
   up, what core carries down — the entry file, the local rules, the rule-failure register and the
-  journal of the way of working; and, until a session is cut off for them, the rules no zone's
+  journal of the way of working.
+- **Метод**: how the way of working is formed — how a rule, a skill and a mechanism are made,
+  owned and tried, what a host refuses of an agent, and what a role is; and the rules no zone's
   mechanism owns.
 - **Голос**: how the person is spoken to — the voice, a reply's form, and the debugging mechanism.
 - **Практика**: the tickets, and the skills of the delivery ring from `/align` to `/verify`.
