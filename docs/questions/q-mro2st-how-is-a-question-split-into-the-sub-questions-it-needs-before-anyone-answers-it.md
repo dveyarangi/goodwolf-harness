@@ -37,4 +37,10 @@ judges had run *(2026-10-12)*; where the draft is held and whether a `fork` help
 plan's. Two straw dogs wait on it: `/align`'s *decomposing is `/ticket`'s* and the store's *not
 yet* for a shape that hides children.
 
+Read against the roles, 2026-12-24: a question's home stays read from what it asks, the splitting
+unchanged; proposed in
+[q-7akriw](q-7akriw-who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.md),
+not decided, that `open` asks of a child whose role differs from its parent's whether it is a part
+or a dependency.
+
 Next: the ticket's align, which firms its criteria; it waits on the person.
