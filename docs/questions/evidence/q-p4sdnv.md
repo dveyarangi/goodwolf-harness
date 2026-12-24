@@ -129,3 +129,36 @@ who-produces-and-who-consumes-each-skill-and-document, 20 under q-gbt7cy does-ea
 12 under q-p4mcme how-does-each-turn-know-its-next-step, 15 elsewhere. Which branch is whose is
 the agent's reading; no role was asked. The derivation from the zones' files it is set against is in the evidence
 of q-k4jtum how-is-what-each-player-takes-next-derived, *Zones derived from the tree, 2026-12-23*.
+
+## The branches are not cut by role, 2026-12-24
+
+The person, on the ten branches above: «но проблема еще и в том что ветки сами не организованы по ролям, проверь». That count
+said how much stands under a named branch, never whose it is; and that branches do not overlap is
+the tree's own form, one parent to a question, and shows nothing.
+
+The 266 open questions under q-fjlob4 how-is-this-project-built were shuffled and given, without their place, to fresh subagents:
+the question, the opening of its text, and L13's zones. Each question was read twice, by two readers who did not see each
+other. They gave the same role to 259. They are one model, so agreement shows that the wording is clear to it, not that
+the role is right; at least one looks wrong, q-gn6qmj how-is-the-corpus-audit-run-against-a-change, which Аудит holds and both gave to no zone.
+
+Over the 259, with the branches the root's own children:
+
+| role | its questions | branches they stand in | under the branches named for it above |
+|---|---|---|---|
+| Хранитель | 54 | 5 | 49, beside 34 of no zone |
+| Хранилище | 54 | 7 | 47 |
+| Практика | 29 | 6 | 9 |
+| Аудит и обслуживание | 17 | 6 | 3 |
+| Продукт | 14 | 2 | 13, and no other's among them |
+| Голос | 8 | 4 | 2 |
+| Путь | 5 | 3 | 3 |
+| Слияние | 1 | 1 | none was named |
+| no zone | 77 | 13 | — |
+
+The branch most mixed is q-g6624x who-produces-and-who-consumes-each-skill-and-document: 40 questions, 14 Практика's, 11 Аудит's, 8 no zone's, 7 of
+three other roles. Of 231 questions with an ancestor both readers placed, 172 have the nearest one's role. If the lowest
+named branch above a question gives its role, or a question takes its parent's unless marked, the fewest names or marks that
+put all 259 right are 73, no zone counted as a role; 49 if what no zone holds is read as Хранитель's.
+
+Путь set the ten branches against its own crossing the same day and found 6 of 16 questions in the zone it had given them: the evidence of
+q-k4jtum how-is-what-each-player-takes-next-derived, *The named branches against the crossing, 2026-12-24*.
