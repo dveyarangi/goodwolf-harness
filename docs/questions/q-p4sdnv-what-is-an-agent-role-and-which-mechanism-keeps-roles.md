@@ -6,6 +6,7 @@
 - **realizes** A47 "Agent roles"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** a role is set when an agent starts and grants its permissions, its rights over the store and their scope, and its skill set
+- **asks** the person, 2026-12-24
 - **opened** 2026-10-02T16:26:21Z
 - **struck** 1, last 2026-12-24T20:44Z
 
@@ -110,8 +111,12 @@ role, so at the first marking they are read again against the table that has it.
 **Decided: a skill no mechanism claims is edited by the keeper** *(the user, 2026-12-25, decision 3)*, as
 on 2026-11-21; the questions on such a skill are Метод's, which asks the keeper for a change to its text.
 
-**Decided: Философ is a role of its own, its zone the landscape the project evolves in** *(the user,
-2026-12-25, decision 4)*; it gathers and adopts nothing, handing what it finds to the zones.
+**Decided: Философ is a role of its own** *(the user, 2026-12-25, decision 4)*, **its zone the landscape the
+project evolves in and what the work stands on that nobody has named** *(the user, the same day, decision 7)*:
+an assumption, a principle, an invariant with no home. In another's zone it names what it finds and hands
+it over, deciding and landing nothing there. So a zone may cross the others by the kind of finding and not by
+a mechanism; what is found is still settled by the one session whose zone holds it. What sets such a role to
+work the person left unsettled, to be seen as it works.
 
 **Proposed by the agent, not decided:**
 - *The window shows a role's session its own questions whole and the rest short*: the form is
@@ -162,5 +167,12 @@ on 2026-11-25, a second is owed.
    a pass on a schedule and for a program's agent; a judge is needed as before for the first two, always
    for a program's agent; the person alone changes a value, in the local rules beside the dial — the user,
    2026-12-25, to the table of values as put: «Принимаю». Not: three passes for all until cases gather.
+7. Философ's zone is the landscape and also what the work stands on that nobody has named — an assumption
+   it holds true, a principle it chooses by, an invariant it relies on; in another's zone it names and hands
+   over, deciding and landing nothing there; amends decision 4's zone — the user, 2026-12-25, in Философ's
+   session: «но не только ландшафт же?», «неназванные инварианты?», «я думаю у-вей тоже твой тогда?
+   неназваные принципы?»; then to the keeper, on the row as shown: «Записать строку». Not settled, what sets
+   the role to work: «ладно. это странно как-то но может по ходу работы поймем лучше».
+   → [local.rules.md](../../local.rules.md), L13 — this tree's standing sessions.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)
