@@ -47,7 +47,8 @@ is a helper's or a session's report that leaves out damage it noticed.
 
 **Proposed amendment:** no rule. The mechanical hold is q-oi2hoi
 how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command's,
-asked for by the person on 2026-12-24 for Cursor alone, and waits on their three choices there.
+asked for by the person on 2026-12-24 for Cursor alone; their choices are taken there, its
+decisions 1 to 5 of 2026-12-24 and 2026-12-25, and the guard is turned on nowhere yet.
 For the report's silence no means is proposed.
 
 **Disposition:** registered 2026-12-24; no rule proposed.

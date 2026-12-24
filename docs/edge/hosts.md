@@ -14,7 +14,9 @@ with a message, where the host carries it, the passages of the entry file that c
 session since its context took the file in, once, or a request to read it again where they are
 too many; and a hook that never fails the host, so a problem becomes a line of context
 — save, in a tree that lists files closed to agents, the one
-before its tools, below ([architecture](../architecture.md), *the store*).
+before its tools, below, <straw-dog question="q-oi2hoi">and, on a machine whose owner turned it
+on, the deletion guard, the machine's hook and no tree's, below</straw-dog>
+([architecture](../architecture.md), *the store*).
 
 **Required of a host, to be reached in full:**
 
@@ -50,7 +52,7 @@ read that never names the file to the host, a copy in a file the list does not n
 already printed, and a file the person hands the agent. <straw-dog question="q-hqk736">Where the
 check is reached and cannot
 decide — no interpreter recorded, a fault of its own — every call is refused until the person
-mends it: in a tree that keeps a list this is the one hook that may stop the host's work, where
+mends it: in a tree that keeps a list this is the one hook of the tree's that may stop the host's work, where
 every other hook's problem becomes a line of context.</straw-dog> A hook the host cannot start
 lets the call through.
 
@@ -91,7 +93,7 @@ A host lacking one is guarded in part, and the commit's check stands in for the 
 refuse. A skill counts as loaded as the host keeps it, never by a lifetime the harness invents:
 the host's row in `HOSTS` declares the events that load a skill and its lifetime rule, and the
 check reads them there. A guard that cannot read what it checks lets the edit through and says so
-in the agent's context, as no hook here fails the host, the one before a tool aside; a session
+in the agent's context, as no hook of the tree's fails the host, the one before a tool aside; a session
 with no load recorded has nothing loaded, and its edit is refused.
 </straw-dog>
 
