@@ -67,10 +67,14 @@ the store.
 *The window.* The person, 2026-12-24: «но тогда надо перестроить и окно попадающее в контекст сессии?» Yes,
 and its form is
 [q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s,
-the store's. Proposed for it: a session that holds a role is shown, where it is now shown the children of
-every question on its path, the heads of its role — each question of its role whose parent is not — with
-what stands under each counted, and what of its role asks the person; the other roles a line each; a
-session with no role as now. A role here has at most 18 heads, some 2,000 characters; in the recipient at
+the store's. Proposed for it, as Хранилище amended it the same day: a session that holds a role keeps its
+path and the children of the question it stands on, which Q1 needs to place a message; the children of
+every other question on the path, the part that grows, give way to the heads of its role — each question
+of its role whose parent is not — with what stands under each counted, and what of its role asks the
+person; the other roles a line each; a session with no role as now. With an inherited mark the heads are
+the questions marked with the role and its roots, read off the marks. Хранилище's gain to name: the window
+is drawn whole at nearly every message, some 1.8 thousand tokens, since any entry's change moves its
+fingerprint; fingerprinted over the role's part alone, it is drawn again only when that part changes. A role here has at most 18 heads, some 2,000 characters; in the recipient at
 most 5, where every session is now shown the same 40 (evidence: *The heads of each role, 2026-12-24*).
 
 *How a question is split.* Not changed: a question's home stays read from what it asks. Of 231 open
