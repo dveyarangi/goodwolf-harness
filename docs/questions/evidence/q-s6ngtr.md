@@ -92,3 +92,24 @@ the session writes its name, so there the script that writes it would answer wit
   before it;
 - a subagent's definition may set `omitClaudeMd`, and `skills` puts a skill's whole text in its context.
 Cursor's start hook brings the agent nothing (`docs/hosts/cursor.md`): there the pointer alone remains.
+
+## What a refusal costs against what it saves — 2026-12-25
+
+The person: «блокировать письма другим сессиям хуком и посылать их еще раз - не факт что экономит токены».
+Counted from this machine's transcripts at the list prices of Claude Opus 5.6
+([pricing](https://platform.claude.com/docs/en/about-claude/pricing): a cached read $0.20, a cache write $5
+or $8, output $20, a million tokens), by a one-off script not kept, unjudged; a subscription may count
+otherwise.
+
+| | tokens | cost |
+|---|---|---|
+| the request after a refusal, three cases | 142 to 217 thousand read, 1 to 5 thousand written, 438 to 711 out | $0.06 to $0.08 |
+| S9, S10 and S12 held, 3,324 characters | some 1,000 read at each request | $0.0002 a request |
+
+So one refusal is some 300 to 400 requests of holding the three rules; a session's median is 75 requests.
+The refusal in force (q-2imbl7 does-a-message-to-another-session-meet-the-messages-shelf-at-the-moment-it-is-sent)
+struck 3 of some 80 messages and is there for the wait line, not to save; its decision had already refused
+to stop the first message of each turn, for the message written twice.
+
+By the same prices a helper that loads the entry file, some 9,000 tokens, writes it once for $0.05 to $0.07
+and reads it at each request. What a shorter file gives in rules better followed is not measured.
