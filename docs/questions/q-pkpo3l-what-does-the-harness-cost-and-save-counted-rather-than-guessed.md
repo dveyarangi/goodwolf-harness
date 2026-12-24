@@ -68,7 +68,30 @@ the dear one and needs the sizes judged; or the same tasks done with the harness
 ([q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)),
 the most honest and the dearest.
 
-Next: the person's word on what efficiency is. On the share, a sample of about twenty finished pieces of work
+**The person's candidates**, 2026-12-25: «во первых - и грубых - это созданный код и конечные артефакты
+(например вики в дрифтсенс)»; «количество конструктивных изменений инвариант или правил харнеса»;
+«отсуттвие неконструктивных рефакторингов инвариант или кода»; «задачи с харнессом и без него … надо
+будет на каком-то этапе просто вести параллельно пет-проект и продвигать его как с харнесом так и
+без. не уверен как это лучше организовать». They read as parts of the share, not rivals to it: the
+first two say what the spend bought, the third what it was lost on.
+
+The agent's reading of each, not decided: code and artifacts count when somebody uses them, else
+bulk is rewarded, and stand as the background; a changed rule or invariant counts by the failure
+that did not come back, since a tool changed often may be a tool that does not hold; the third is
+the strongest and has been judged once, a rewrite with nothing changed in substance being 29 of a
+hundred reworks without the harness and 10 with it in DriftSense's `agents`, 21 and 17 in frost_map,
+commits coming far oftener with it. Added by the agent: a defect found after the work was called
+done, which is pain 1 and which none of the candidates sees; the person's corrections; and what a
+fresh session spends to pick the work up. The tasks with and without the harness are
+[q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)'s.
+
+What survives the loss of the transcripts: git whole, so all three can be counted backwards; this
+tree's tokens by month, September to 2026-12-04, and the October reading of two product trees; part
+of Cursor's chats. The transcripts themselves begin at 2026-12-22 (evidence: *What survives, and the
+candidates counted from git, 2026-12-25*). Proposed: the day's numbers, no text of any session, are
+kept in git from now on, so that the next loss takes no measurement with it.
+
+Next: the person's word on what efficiency is, and on keeping the day's numbers. On the share, a sample of about twenty finished pieces of work
 in DriftSense's `agents`, where four days spent four times what this tree did, is judged by a fresh reader for the
 baseline, and the roadmap's first milestone is worded by it. The rest of the ticket's align waits on the person.
 

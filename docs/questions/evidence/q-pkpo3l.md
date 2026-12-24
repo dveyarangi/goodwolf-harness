@@ -86,3 +86,23 @@ does-a-plan-show-before-it-is-built, whose rule was tried on fresh judges and di
 Read: a question's state is no judge of the spend under it. An open question holds landed work, as
 the tickets done under open ones show, and a rule tried and refused may have been worth its price.
 Whether a result was accepted and stood takes a reader of each piece, and a month.
+
+## What survives, and the candidates counted from git, 2026-12-25
+
+Read by the Путь session. Claude Code's transcripts on this machine begin at 2026-12-22; Codex's
+folder of sessions is gone. Cursor's database still lists 1,439 chats, and of sixty drawn at random
+34 hold messages; whether the rest were ever more than empty is not known. Git is whole: DriftSense's `agents`
+1,799 commits, its `admin` 2,047, `forecast_collector` 255, frost_map 226.
+
+This tree, the units from [q-vb4cfy](q-vb4cfy.md)'s table, the changes from git without merges, a
+file one commit changed by over 5,000 lines left out:
+
+| month | units | commits touching a rule or a skill | the same a hundred million units | code lines added | the same a million units |
+|---|---|---|---|---|---|
+| 2026-09 | 294 M | 76 | 26 | 13,340 | 45 |
+| 2026-10 | 958 M | 308 | 32 | 36,890 | 39 |
+| 2026-11 | 469 M | 82 | 17 | 8,485 | 18 |
+
+Read: it can be counted, and says little unread. October leads on rule changes with 115 versions of
+the entry contract in the month, and nothing in the count tells a rule that helped from one written
+over the next day.
