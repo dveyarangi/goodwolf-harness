@@ -183,7 +183,9 @@ straw dog's binding or a `TODO q-N`; a ticket never.
   ландшафт, не?», and its row as put to them: «Да, ландшафт»; its zone widened to what the work
   stands on unnamed, and 🐢 kept in its title, 2026-12-25, in that session: «но не только ландшафт
   же?», «неназванные инварианты?», «я думаю у-вей тоже твой тогда? неназваные принципы?», and
-  «да» to passing both to the keeper; the row as put to them: «Записать строку»
+  «да» to passing both to the keeper; the row as put to them: «Записать строку»; the store's
+  role called Лесник, no longer Хранилище, 2026-12-25, in the store's session: «Лесник так
+  Лесник ))»
 
 <rule>
 This tree keeps standing sessions, each titled `🐺 <role> — <its area>`, Философ's bearing 🐢 for
@@ -202,7 +204,7 @@ row bears, `—` where none does — and its zone.
 | Аудит и обслуживание | Аудит и обслуживание | the audits — an outside review kept as given, and core's own audit of the harness in another tree, each finding given its home — and the maintenance: the records held in agreement and the pass with no person. |
 | Путь | Путь | what the work does next and why — how the path ahead is found and shown at a wake, and the product's roadmap. It weighs the work, keeps the roadmap, and corrects the questions and tickets its weighing meets; the product document it reads and never writes. It builds nothing and starts no work, its own mechanism's text aside: what it opens it hands to the session whose zone holds it. |
 | Продукт | Продукт | the product mechanism and `docs/product.md`. Every session sends it what the person says of what the project is for, in the person's words, dated. |
-| Хранилище | Хранилище | the shared state and its coordination — the question store and its push, copies that diverge, the links a record's move breaks, where each session stands, what it holds and where two collide. A collision that repeats it hands to Хранитель as a rule's failure. |
+| Лесник | Лесник | the shared state and its coordination — the question store and its push, copies that diverge, the links a record's move breaks, where each session stands, what it holds and where two collide. A collision that repeats it hands to Хранитель as a rule's failure. |
 | Философ | Философ | the landscape the project evolves in — its neighbours and peers, its own history, and whether working under the harness is better at all — and what the work stands on that nobody has named: an assumption it holds true, a principle it chooses by, an invariant it relies on. What a finding bears on in another's zone it names and hands to the session that holds it, deciding and landing nothing there. |
 | Слияние | — | the landing on main. Not opened while every session commits to main itself. |
 
