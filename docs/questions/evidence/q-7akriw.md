@@ -86,3 +86,38 @@ what it used is its own recollection, as far as its context still holds it.
   never acted on.
 - Outside the window: no `--tree` call in the transcript; some four searches of the store for a slug or a word; whose uncommitted
   lines stand in a file, from git.
+
+**Путь**, 2026-12-24; its chat's log was deleted on 2026-12-23 and rebuilt in part, so it answers for two days and for the subjects
+of its zone's commits since 2026-12-04:
+- No case. The nearest, q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles, stands among the children its window lists
+  and changed its question twice, and both times a message brought it there, not the window's line.
+- Used: the current question and its place; the wait on its branch. Not the children of the other questions on the path; the other
+  sessions' rows it read from the store by a script.
+- Outside the window: the parent, state and standing of other zones' questions, by scripts over the whole store. Its work needs
+  neighbours' questions more than most roles' does, but not those shown: of 15 questions of other roles in its crossing of
+  2026-12-23, one is among the children its window lists.
+
+**Хранитель**, 2026-12-24, from its transcript since 2026-12-23T23:43Z, 275 tool calls, the earlier part gone with the deleted folder:
+- No case. The questions outside its zone it acted on were found by a search of the store's file names or named in the message
+  that began the turn. One doubt: placing q-oi2hoi how-does-cursor-refuse-an-agents-command-that-deletes-a-folder it ran both a
+  search and the window whole, and the record does not show which found the parent.
+- A fact that bears on it: its window is 11,234 characters, 44 lines of children among them, and the host hands it the first 2,000
+  with a file's path. The head holds its position, its unit, the waits on its branch, the path and one or two lines of children;
+  the rest, the sessions' rows among it, reaches it only if it opens the file, which it did once.
+- Used: the position and the unit, the waits, the path, the counters. The other sessions' rows it needs, and reads from their files,
+  the window's copy lying past the cut.
+- Outside the window: questions by a search, 17 calls of the 275; the rows; some dozen waits on the person in its zone that stand
+  off its branch, which the window does not show. `--tree` and `--path` never.
+
+**Аудит и обслуживание**, 2026-12-24, from git and the messages it still sees, its transcript deleted on 2026-12-23:
+- No case. What moved its work came by messages from three sessions, by the sweep's own reading of git, and by the register's cases.
+  Its window lists 20 children under one question of its path and 8 under another; nothing in its commits or messages traces to them.
+- Used: the current question; the other sessions' rows, at every sweep, for whose uncommitted file a thing is and whom to tell; the
+  waits; at times the lists of what is in work and lately touched. Not the children of the other questions on the path.
+- Outside the window: git since the last sweep, the register, question files opened by an id a message or a commit gave, the rows.
+
+**Философ**, which holds no zone, 2026-12-24, from git and its records, its log deleted on 2026-12-23 and rebuilt from a summary:
+- No case. Every outside question that changed its work reached it by a message.
+- Used: the current question; the waits on the person, from the wake's list. Not the children of the other questions on the path,
+  nor the other sessions' rows.
+- Outside the window: searches of the store and of other trees' local rules, and entries read after a message named them.
