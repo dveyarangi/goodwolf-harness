@@ -58,10 +58,16 @@ role than its parent's is asked whether it is a part or a dependency, `depends o
 open questions. How a question branches before it is answered stays
 [q-mro2st](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md)'s.
 
-Open: whether the mark is inherited or copied; whether any session re-marks or only the two roles it
-passes between; a tree with no table of zones, which has no marks.
+Weighed by Хранилище, 2026-12-24, on inherited against copied: `move` re-parents a question with all
+under it, so an inherited role changes with the new parent, in silence unless `move` prints each role it
+changes and the receiving role's session is told; a copied one survives a move, but every question then
+carries a mark and a recut rewrites them all. Its recommendation is inherited, `move` printing what it
+changes, the calls as the rung's: `open … --role <role>`, and `role q-N <role>` to re-mark.
 
-The mark, its call and its check are the store's, Хранилище's to write; told 2026-12-24.
+Open: whether any session re-marks or only the two roles it passes between; a tree with no table of
+zones, which has no marks.
+
+The mark, its call and its check are the store's, Хранилище's to write; it stands on this question too.
 
 Next: the person's word on the three; then the store's session plans the mark.
 
