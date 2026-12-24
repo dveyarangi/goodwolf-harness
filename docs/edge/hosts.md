@@ -58,17 +58,21 @@ lets the call through.
 **Promised to a machine whose owner turned the deletion guard on**: in a host that reads a hook
 file for the whole machine, an agent's shell command that gives a value to PowerShell's `$home`,
 or deletes a folder whole anywhere but strictly inside the open project's folders or a temporary
-folder, is refused before it runs, and the agent reads why and what to write instead — in each
-host whose own document says the refusal was seen there. The guard reads narrowly: a recursive
-deletion passes only as a command of its own whose every target is a full path written out; one
-inside a string, handed to another shell or written in another language is refused, and so are a
-command that names the guard's own files and a call the guard cannot read. It asks of a host a hook before a shell command, read from a place
-outside every tree, that can refuse the command and tell the agent why. It is the machine's hook
+folder, written in a form the guard's rule names, is refused before it runs, and the agent reads
+why and what to write instead — in each host whose own document says the refusal was seen there.
+The forms are the lists at the script's head, and the lists are the promise: a recursive deletion
+written in a form on none of them passes, and the form joins its list when it is met. The guard
+reads narrowly: a recursive deletion passes only as a command of its own whose every target is a
+full path written out; one inside a string, handed to another shell or written in another
+language is refused, and so are a command that names the guard's own files or turns the guard on
+or off, and a call the guard cannot read. It asks of a host a hook before a shell command, read
+from a place outside every tree, that can refuse the command and tell the agent why. It is the machine's hook
 and no tree's: its owner's own command turns it on and off,
 `.agents/scripts/gw/delete_guard.py --install` and `--remove`, and where it fails every shell
-command in the host is refused until it is removed. Not promised: a deletion with no recursion,
-what a script file deletes when a command runs it, another program's own deletion, the host's own
-tool for deleting a file, and a command written to hide what it does.
+command in the host is refused until it is removed. Not promised: a recursive deletion in a form
+the rule's lists do not name, a deletion with no recursion, what a script file deletes when a
+command runs it, another program's own deletion, the host's own tool for deleting a file, and a
+command written to hide what it does; what holds those is a sandbox the commands run in.
 </straw-dog>
 
 <straw-dog question="q-5jcptm">
@@ -154,7 +158,7 @@ Each host's own document names its own parts.
   `.agents/scripts/gw/test/test_before_tool.py`</straw-dog>
 - <straw-dog question="q-oi2hoi">On a machine whose owner turned the deletion guard on, an agent's shell
   command that gives a value to `$home`, or deletes a folder whole outside the open project and
-  the temporary folders, is refused before it runs — *validated by:*
+  the temporary folders, in a form the guard's rule names, is refused before it runs — *validated by:*
   `.agents/scripts/gw/test/test_delete_guard.py`; live — **Deletion refusal**</straw-dog>
 
 ## Extending
@@ -198,7 +202,7 @@ Each host's own document names its own parts.
     so decided, taken on the host's documentation; a call that names none passes.
 18. **Deletion refusal** — on a machine whose owner turned the deletion guard on, the host refuses
     an agent's shell command that deletes a folder whole outside the open project, and one that
-    gives a value to `$home`, before it runs, and the agent reads why; a helper's command is
+    gives a value to `$home`, each in a form the guard's rule names, before it runs, and the agent reads why; a helper's command is
     refused the same; a recursive deletion written out in full inside the project passes.
 
 ## Concerns

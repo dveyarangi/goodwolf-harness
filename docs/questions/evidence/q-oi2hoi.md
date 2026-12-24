@@ -174,3 +174,57 @@ whether any recursive deletion outside passes will find one while a shell, a sec
 every language an agent can call offer forms the list lacks. *Not held* already says the last of
 it: what a script file deletes is not read. What the guard is promised to hold was never decided
 apart from the form of its rule.
+
+## The decision and the mending, 2026-12-25
+
+**The person's words**, 2026-12-25, to the two decisions as the keeper put them with its advice:
+*«согласем с советом»*. Asked: what the guard is promised to hold — (a) the forms its rule names
+and no more, (b) every deletion, recursive or not, (c) no guard that reads commands — advised (a);
+and whether rule 4 stays, with the guard's own `--install` and `--remove` held from an agent —
+advised to keep it and hold the two.
+
+**Before the mending**, the second pass's findings tried against the script as it stood: of 35
+commands, 34 passed and one was refused. None had been mended.
+
+**Mended, each form a test first and seen failing** (48 failures of the guard's tests, every one a
+new case), by the second pass's numbers:
+
+1. A remover's name loses an `@version` behind it.
+2. `-s` beside a listing is a sign of recursion; `-Depth` is read shortened to three letters or
+   more. `-De` passes: PowerShell itself refuses it as ambiguous.
+3. `$home` bracketed; a list whose other names carry a member or an index; beside `Set-Variable`,
+   `New-Variable`, `sv` or `nv` the word `home` on its own anywhere, no parameter read, so that
+   `Set-Variable -Name x -Value home` is refused too; a parameter that writes a variable read
+   short and shortened.
+4. cmd's `/s` in a run of switches that carry values.
+5. `recursive` before a colon; `::Delete(` as a remover; the calls named: `DeleteFolder(`,
+   fs-extra's `remove(` and `emptyDir(`, `Deno.remove(`, `remove_dir`, `rmtree "`,
+   `deleteRecursively(`, `deleteDir(`, `.Delete(` with any argument.
+6. A dash word made of `rm`'s flags takes no value; after `--` every word is a target; a
+   parameter's value that could be a path is judged as a target and names none, so a piped
+   remover with `-Exclude` alone is refused as naming no target.
+7. Words after the bracket that closes a deletion refuse it, a redirection and what carries a
+   block on (`catch`, `finally`, `else`, `elseif`) aside.
+8. The script named with `--install` or `--remove` is refused; the machine's folder is matched
+   with a boundary, so `/etc/cursor-server` passes.
+9. A path's `..` and links are resolved by the disk where the paths are the machine's own.
+
+Besides, from the pass's notes: an install's entry is known by its folder in other letter case on
+Windows. A loss met in the mending and mended with a test: `set -Value x -Name home` had begun to
+pass.
+
+**Not taken, from the pass's notes**: the machine's folder named in pieces or through a variable,
+written into *Not held*; refusals of what deletes nothing (`Get-Variable home`); a deadline of the
+guard's own; a refusal that repeats a long statement; a remote shell's body; the mutants that
+outlive the tests.
+
+**Run**: the guard's tests on this machine, Windows, 48 with one skipped — `..` after a link is
+tried only where the paths are POSIX; the same tests on Linux, in a container with no network and
+the scripts mounted for reading only, 48 with the three of Windows skipped, the link's test among
+those that ran and passed; the whole suite, 1749 tests, none failing.
+
+**Tried besides**, by hand, the forms an agent writes daily: a deletion inside `if (...) { ... }`
+with `; echo done`, a new line or an `else` after it, inside `ForEach-Object { ... }` with a pipe
+after, inside `try { ... } catch { ... }`, and POSIX's `( ... ) && echo ok`, `{ ...; } && ...`
+and `if ...; then ...; fi` pass. Refused as unreadable: `(Remove-Item ...) -and (echo ok)` and
+`x=$(rm -rf /tmp/x) y`.

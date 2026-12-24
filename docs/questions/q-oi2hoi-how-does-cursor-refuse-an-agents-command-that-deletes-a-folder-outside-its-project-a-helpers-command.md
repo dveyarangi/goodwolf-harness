@@ -5,7 +5,6 @@
 - **state** open
 - **owner** [01-0010.0125.0050 cursor-refuses-a-deletion-outside-its-project](../tickets/01-0010.0125.0050-cursor-refuses-a-deletion-outside-its-project.md)
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-24
 - **opened** 2026-12-23T23:48:15Z
 - **struck** 0, last 2026-12-23T23:48Z
 
@@ -49,35 +48,33 @@ whole suite pass.
 Judged twice by a subagent and blocked twice (the ticket's *Judge's passes*; evidence: *The two
 judges, 2026-12-24*). The first pass found the sign of recursion read only beside its remover, and
 the guard was rebuilt to take a sign anywhere in the command. The second found the first's kin:
-recursive deletions written in forms the rule's lists do not name. The breaker is tripped, and no
-third judge starts before the person decides.
-
-What the two passes show: the rule knows a recursive deletion by lists — of removers, of signs of
-recursion, of deleting calls of other languages — and what stands on no list passes; and what a
+recursive deletions written in forms the rule's lists do not name, and the breaker tripped. What
+the two passes showed: the rule knows a recursive deletion by lists — of removers, of signs of
+recursion, of deleting calls of other languages — and what stands on no list passes; what a
 script file deletes when a command runs it is never read, so no reading of a command's text holds
-every deletion. Decision 3 gave the rule its form and did not say what the guard is promised to
-hold; each judge tried it as holding every recursive deletion however written.
+every deletion. Decision 3 had given the rule its form and not said what the guard is promised to
+hold.
 
-Waits on the person:
+Decided by the person, 2026-12-25 — *«согласем с советом»*, to the two decisions as put with the
+keeper's advice (decisions 4 and 5): the guard is promised to hold the forms its rule names and
+no more; and it refuses a command that names its own files, its own `--install` and `--remove`
+with them.
 
-- What the guard is promised to hold. (a) The forms its rule names and no more: the lists are the
-  promise, a form on no list is not held and joins the list when met, and what holds the rest is
-  a sandbox. (b) Every deletion, recursive or not: a command that names a remover passes only as a
-  statement of its own with every target written out inside; the list of signs goes, the list of
-  removers stays, and `Remove-Item $file` is refused. (c) No guard that reads commands: Cursor
-  runs commands only in a sandbox, and the script leaves the tree. Recommended: (a).
-- Whether the guard refuses a command that names its own files — rule 4 at the script's head, the
-  keeper's addition, not among the person's three — and with it the guard's own `--install` and
-  `--remove` run by an agent, which pass today. Recommended: keep it, and hold the two commands.
+Mended to that, 2026-12-25, and turned on nowhere: every form the second pass found is named in
+the rule at the script's head and held by a test written before its code; the promise stands at
+the script's head beside what is not held, and in the hosts edge and the harness mechanism's doc.
+The guard's tests pass on this machine and, in a container, on Linux, where `..` after a link is
+tried (evidence: *The decision and the mending, 2026-12-25*). The install into the machine's own
+place still refuses, no judge having passed the guard.
 
 Open besides: that this Cursor reads the machine's place, which the page lists for managed
 installs; how Cursor starts a hook there; whether the hook fires for a helper's command. Each is
 seen at the trial, or the guard's record says what was not seen.
 
-Next, once decided: the rule and its records worded to the promise chosen; what the second pass
-found within that promise closed; a judge briefed with the promise; the rule shown whole to the
-person, whose word alone turns the guard on; the trial in Cursor with a command that deletes
-nothing real, a helper's among them.
+Next: a third judge, briefed with the promise and the two earlier passes; once one passes, the
+install's hold is taken off and the rule shown whole to the person, whose word alone turns the
+guard on; then the trial in Cursor with a command that deletes nothing real, a helper's among
+them.
 
 Not asked for and not built: the same hold in Claude Code and Codex, where the same command does
 the same. The seam is kept: nothing in the rules is Cursor's own but the form of the answer.
@@ -97,5 +94,15 @@ the same. The seam is kept: nothing in the rules is Cursor's own but the form of
    refused, and the agent told to write the path out *(the user, 2026-12-24)*. Not: the command
    read with PowerShell's own parser and its variables followed, as the recipient's draft reads
    it.
+4. The guard is promised to hold the forms its rule names and no more: the lists at the script's
+   head are the promise, a recursive deletion written in a form on none of them is not held, and
+   the form joins its list when it is met; what holds the rest is a sandbox the commands run in
+   *(the user, 2026-12-25: «согласем с советом», to the decision as put with the keeper's
+   advice)*. Not: every deletion, recursive or not, refused unless written out; nor no guard that
+   reads commands.
+5. The guard refuses a command that names its own files, and its own `--install` and `--remove`
+   run by an agent: it is the owner's to turn on and off *(the user, 2026-12-25: «согласем с
+   советом», to the decision as put with the keeper's advice)*. Not: rule 4 dropped as the
+   keeper's addition, the two commands passing.
 
 Evidence: [q-oi2hoi](evidence/q-oi2hoi.md)

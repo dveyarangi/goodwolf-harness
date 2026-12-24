@@ -192,8 +192,11 @@ command can delete outside the tree it works in. One script, standing alone so t
 outside every tree, answers Cursor's call before a shell command: it refuses a value given to
 PowerShell's `$home`, and a recursive deletion unless it stands as a command of its own with every
 target a full path written out, strictly inside the open project or a temporary folder; a command
-that names the guard's own files, and what it cannot read, it refuses. The rule is narrow so that the person reads it whole before turning it on,
-and the script's head states it. The guard stands for the whole machine, in the place the host
+that names the guard's own files or turns the guard on or off, and what it cannot read, it
+refuses. The rule is narrow so that the person reads it whole before turning it on, and the
+script's head states it. It is promised to hold the forms that rule names and no more: a
+recursive deletion written in a form on none of its lists passes, the form joins its list when it
+is met, and what holds the rest is a sandbox the commands run in *(the user, 2026-12-25)*. The guard stands for the whole machine, in the place the host
 reads for it, so that it holds a project without the harness and outlives a deleted user folder:
 the owner's own command installs the copy and its entry there, another removes them, and no
 install of the harness does either *(the user, 2026-12-24)*. It ships as core, inert until then;
@@ -232,7 +235,7 @@ its own.
 | wiring a host's call before a tool, and its own rule for every listed file, where the tree lists files closed to agents | `.agents/scripts/gw/harness.py` | |
 | answering a host's call before a tool: refusing one that names a listed file, with the reason | `.agents/scripts/gw/before_tool.py` | |
 | telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule<straw-dog question="q-j2ryiq">; and that a list stands under the list's former name, which no call reads</straw-dog> | `.agents/scripts/gw/before_tool.py` | |
-| answering Cursor's call before a shell command, on a machine whose owner turned the deletion guard on: refusing a value given to `$home` and a deletion of a folder whole outside the open project, with the reason | `.agents/scripts/gw/delete_guard.py` | |
+| answering Cursor's call before a shell command, on a machine whose owner turned the deletion guard on: refusing a value given to `$home` and a deletion of a folder whole outside the open project, in the forms its rule names, with the reason | `.agents/scripts/gw/delete_guard.py` | |
 | installing the deletion guard into the place a host reads for the whole machine, removing it, and saying whether the copy there is core's, each at the owner's own command | `.agents/scripts/gw/delete_guard.py` | |
 | recording, per clone, the interpreter the hooks run under | `.agents/scripts/gw/harness.py` | |
 | writing the clone's `pre-push` inside the project, or giving the line beside another's hook | `.agents/scripts/gw/harness.py` | |
