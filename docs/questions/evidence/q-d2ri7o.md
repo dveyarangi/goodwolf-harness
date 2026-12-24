@@ -24,3 +24,20 @@ holds would add 296 to the check of this tree until the first marking is done.
 is answered); who may re-mark.
 
 *Recommendation.* Proceed.
+
+## The build judged and the instruction tried — 2026-12-25
+
+*The code.* A fresh subagent drove 1,920 random calls over 48 stores against a model of its own: every change
+of role told, no new repeat left, refused calls writing nothing, and with no table the same output as before
+the change. Nothing blocked. Taken of its notes: a mark in a cycle of *part of* is kept; no call is advised on
+a mark the table lacks; three behaviours no test caught are now tested. Left: a blank line ends the table.
+
+*The instruction.* Two fresh subagents, each in a copy of this tree. One opened a question on the reply's form
+with the role Голос and named its holder to be told. Its second message had an answer from the person already,
+so it opened nothing and tried nothing. The other opened the question a current one waits on beside it, with
+`depend` and the role Путь. A second judge read both stores: they pass. The paragraph was then cut of what
+*Where to open it* and the script's line already say, and its last clause reworded; that shorter text was not
+run again, which the judge did not ask.
+
+*The suite.* One whole run failed 66 of the installer's 273 tests, each on a copied `.git` that did not work;
+the same code passed twice since, by groups and whole. The cause was not found.

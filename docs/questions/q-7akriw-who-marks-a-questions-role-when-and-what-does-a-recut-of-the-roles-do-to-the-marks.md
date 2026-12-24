@@ -14,7 +14,7 @@ A question says which role answers for it
 branches are not cut by role: here one role of seven has a branch of its own, and a recipient's tree is flat
 (evidence: *A recipient's tree by its own roles*, *Why the recipient's tree is flat*). How the mark is kept,
 what a recut does to it and what the window shows by it were put to the person as five parts and accepted
-whole (the user, 2026-12-24, decisions 1 to 5). Nothing is built.
+whole (the user, 2026-12-24, decisions 1 to 5). The mark is built; the rest is not.
 
 **Accepted.**
 
@@ -59,7 +59,7 @@ this question too. The mark comes first, the window's second and third lines nee
 Minted 2026-12-24 as seven tickets under
 [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
 (decision 6; impact: evidence, *Impact of the split, 2026-12-24*). The mark:
-[01-0011.0100.0070 a-question-says-which-role-answers-for-it](../tickets/01-0011.0100.0070-a-question-says-which-role-answers-for-it.md),
+[01-0011.0100.0070 a-question-says-which-role-answers-for-it](../tickets/done/01-0011.0100.0070-a-question-says-which-role-answers-for-it.md),
 [01-0011.0100.0080 one-call-carries-a-renamed-roles-marks](../tickets/01-0011.0100.0080-one-call-carries-a-renamed-roles-marks.md),
 [01-0011.0100.0090 every-open-question-is-read-for-its-role](../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md).
 The window:
@@ -71,9 +71,10 @@ The window:
 The first two of the window's need no mark and go first,
 which departs from the order agreed before, the mark and then the window, and was told to the person before
 their word. The table of roles the mark is checked against stands in the local rules *(the user,
-2026-12-25)*, and [the mark is planned](../rfc/01-0011.0100.0070-a-question-says-which-role-answers-for-it.md).
+2026-12-25)*.
 
-Next: the mark built; the window's form drawn and brought to the person.
+Next: the call that carries a renamed role's marks; the questions already held read for their roles; the
+window's form drawn and brought to the person.
 
 ## Decisions
 
