@@ -58,13 +58,14 @@ Against the whole spend the milestone is small: the entry file and the skill des
 reads, so reaching it would save some 1 to 2% of the cost; helpers take some 38% of it. Three days of partly lost logs, at one model's
 list price.
 
-Proposed by the agent, not decided: the first milestone keeps its 20% and its pain, and is measured by the whole spend, a
-request's tokens weighed by price, for one piece of work; the helpers are looked at first, how many start, with what
-context and on what model. The other way: the characters stay the measure, and the rules every session needs are shortened where they
-stand. Shorter rules may also be followed better, which nobody has measured.
+The person, 2026-12-25, on the 20%: «это же костыль. улучшать надо эффективность работы в пересчете на токены». The first
+milestone is to be worded anew by what efficiency is, which is put to them at
+[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md);
+the agent's earlier proposal, the whole spend for one piece of work, gives way to that. The roadmap's row stands until then,
+and nothing more is cut for its sake.
 
-Next: the person's word on the measure. On the first way, a baseline for a piece of work is counted before anything is
-cut. Waits on the person: the measure; which of the six stand, and their order.
+Next: the person's word at q-pkpo3l what-does-the-harness-cost-and-save, then the first milestone worded and its baseline
+counted. Waits on the person here: which of the six stand, and their order.
 
 ## Decisions
 

@@ -62,3 +62,27 @@ peers 350–4,300, adding little once in use. October's direction holds and the 
 entry file from 16,812 characters to 23,009 fresh and 28,638 here. What the context buys is still
 measured nowhere; the per-step comparison, where October found the harness mid-pack over a whole
 ring, was not redone.
+
+## Efficiency as a share of the spend, tried on four days, 2026-12-25
+
+Read by the Путь session with [bound.py](../../research/measures-2026-12-04/bound.py), `--since
+2026-12-01`, each request's units bound to the question its session stood on. The transcripts before
+2026-12-22 are gone from this machine, so four days came back, 2026-12-22 to 2026-12-25, the last
+barely begun.
+
+| tree | units | settled question | open question | of them its ticket done | unplaced |
+|---|---|---|---|---|---|
+| this tree | 43.8 M | 12.6 % | 85.5 % | — | 1.9 % |
+| DriftSense's `agents` | 175.5 M | — | 99.5 % | 12.7 % | 0.6 % |
+| fimonitor | 2.8 M | — | 78.9 % | 9.3 % | 21.1 % |
+| frost_map | 2.3 M | — | 100 % | — | — |
+
+In this tree the settled one is
+[q-d2ri7o](../q-d2ri7o-how-does-a-question-say-which-role-answers-for-it.md) how-does-a-question-say-which-role-answers-for-it,
+landed with its ticket. 15.5 % went where the session stood on
+[q-udtp6h](../q-udtp6h-does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person.md)
+does-a-plan-show-before-it-is-built, whose rule was tried on fresh judges and did not land.
+
+Read: a question's state is no judge of the spend under it. An open question holds landed work, as
+the tickets done under open ones show, and a rule tried and refused may have been worth its price.
+Whether a result was accepted and stood takes a reader of each piece, and a month.

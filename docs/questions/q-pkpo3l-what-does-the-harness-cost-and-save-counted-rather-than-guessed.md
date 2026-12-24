@@ -6,8 +6,9 @@
 - **owner** [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)
 - **realizes** A39 "Its cost counted"
 - **rung** development: a product slice
+- **asks** the person, 2026-12-24
 - **opened** 2026-10-03T10:08:00Z
-- **struck** 2, last 2026-10-11T12:14Z
+- **struck** 3, last 2026-12-24T23:16Z
 
 ## Where it stands
 
@@ -43,6 +44,32 @@ harness and without it, and a rework counted on a unit of output, judged by read
 Whether sessions load the skill their act needs is counted at
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md).
 
-Next: the ticket's align, which waits on the person to hold it.
+**Asked by the person**, 2026-12-25, on the roadmap's first milestone: «я думаю что вот это сокращение
+на 20 процентов это же костыль. улучшать надо эффективность работы в пересчете на токены. вопрос
+только что называть эффективностью работы».
+
+Counting output does not answer it. Kilobytes, changed lines and ticked criteria were each tried at
+[q-vb4cfy what-did-each-day-cost-in-tokens](q-vb4cfy-what-did-each-day-cost-in-tokens-and-what-did-it-produce-by-kind-of-output-drawn-as-charts-one-above.md):
+their units differ in size, so each followed what was worked on, and each grows by writing more or
+slicing finer.
+
+**Proposed by the agent, not decided**: efficiency is the share of the spend that went into results
+the person accepted and that still stood a month later, tokens weighed by price. Both halves are
+spend, so no unit of work has to be sized. A no that settled a question is a result; work redone,
+context re-established and a helper's report nobody used are not. Beside it stand the person's
+corrections of the agent, which may not rise, since tokens are saved most cheaply by asking the
+person more. It does not see a result that was needed and cost too much, it is known a month late,
+and it takes a reader: by the state of the question alone four days of this tree show 13 % spent on
+a settled one and 85 % on open ones, which says nothing yet of either (evidence: *Efficiency as a
+share of the spend, tried on four days, 2026-12-25*).
+
+The other ways: the price of an accepted result, compared between results of like size, which sees
+the dear one and needs the sizes judged; or the same tasks done with the harness and without it
+([q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)),
+the most honest and the dearest.
+
+Next: the person's word on what efficiency is. On the share, a sample of about twenty finished pieces of work
+in DriftSense's `agents`, where four days spent four times what this tree did, is judged by a fresh reader for the
+baseline, and the roadmap's first milestone is worded by it. The rest of the ticket's align waits on the person.
 
 Evidence: [q-pkpo3l](evidence/q-pkpo3l.md)
