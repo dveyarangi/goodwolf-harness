@@ -64,6 +64,14 @@ changes and the receiving role's session is told; a copied one survives a move, 
 carries a mark and a recut rewrites them all. Its recommendation is inherited, `move` printing what it
 changes, the calls as the rung's: `open … --role <role>`, and `role q-N <role>` to re-mark.
 
+**A recipient's tree read the same way**, on the person's word, 2026-12-24 (evidence: *A recipient's tree by
+its own roles, 2026-12-24*): its tree is flat, not mixed. Of 66 open questions two readers placed alike, 42
+hang directly under a root; where a branch exists it is one role's, 20 children of 21 having their parent's
+role. So there the parent's role saves little, 23 marks for 66 questions, and the mark does the work no
+branch does. The largest group, 26, is no role's, and by that tree's own rule: a role is cut for a body of
+context, and a question of how the product itself behaves earns none. So *no role* is an ordinary value
+of the mark, which the check lists and never refuses; whether such questions are a gap is each tree's to say.
+
 Open: whether any session re-marks or only the two roles it passes between; a tree with no table of
 zones, which has no marks.
 

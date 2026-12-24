@@ -17,3 +17,23 @@ against its nearest ancestor so placed; 231 have one.
 
 `depends on` stands on 6 of the 287 open questions. Opened by month: 347 in October, 100 in November, 64 in December to the
 24th. The roles are the readers' and one model's, so the counts say how the tree reads, not whose each question is.
+
+## A recipient's tree by its own roles, 2026-12-24
+
+The person, of the reading of core's tree: «а в дереве дрифтсенс? можешь его проанализировать по его же ролям?» Read only,
+nothing written there. DriftSense's 70 open questions, its three roots among them, were shuffled and given without their place to two
+fresh subagents with the table of nine roles from its local rules; a question no zone's text covers was to be given to none, never
+to its harness role or its product role as a remainder. They agreed on 66. Counts alone are kept here, the tree being another project's.
+
+- Depth: 3 roots, 42 direct children of a root, 19 a level down, 2 below that. One root holds 37 of the 42.
+- By role: 11, 7, 5, 4, 4, 3, 2, 2 and 2 for the nine, and 26 for none.
+- The nine roles' 40 questions: 25 hang directly under a root. Four roles have a parent of their own holding two to four of their
+  questions; five have none.
+- Of 21 questions with a placed parent below a root, 20 have its role.
+- The 26 of no role: 2 are roots; 4 stand under the root of what the project is for, which that tree's rule gives its product role by
+  their place; 20 stand under the root of how it is built, 15 of them directly, and ask how the product itself behaves or why it
+  fails. Seven of the 20 ask of a part of the engine that one role's zone names as not its own.
+- Fewest marks that put all 66 right, a question taking its parent's: 31 with none counted as a role, 23 with what no role holds left unmarked.
+
+The session of that tree that drew the example the person sent up had counted, of 40 children of the one root, 16 fitting no zone; the
+readers give 15 of the 37 they agreed on.
