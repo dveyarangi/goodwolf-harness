@@ -55,12 +55,26 @@ instance, the archetypes want an order, and `judge` is ideally a part of an arch
   2. a pass on a schedule, over the whole tree — a stop is a question marked for the person;
   3. a program's agent, one job at a time — a stop is a report to the role that takes it.
 
-  A subagent is no archetype: it has no settings, works by the brief and within the rights of the player that
-  started it, and what it made is judged as that player's work. So nobody judges a judge or a trial
-  reader; the person doubted that one is a thing, 2026-12-23: «не уверен, что судья судьи или пробного
-  читателя is a thing». A judge is trusted by being shown to fail a wrong result
+  4. a judge, or a reader a rule is tried on — started by another player, shown what is to be judged and
+     never its builder's conclusion; it settles nothing, writes nothing and returns a verdict, and a stop
+     goes to the player that started it.
+
+  The fourth is put back on the person's question of 2026-12-24, «так судья это не архетип?» The agent had
+  taken it out with every subagent, as a hand of the player that started it; but what a judge starts with
+  is narrower than that player's rights and fixed by the method, not by the brief, which is what keeps it
+  apart from the builder: *the judge is a role* (the user, 2026-10-23,
+  [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md)
+  decision 2), and A47 bounds what an agent starts with, a subagent included. It has settings a project may
+  want to set: whether it may run what it judges, how many read apart, which model reads. What does not
+  apply to it is the `judge` setting itself: nobody judges a judge or a trial reader, which the person
+  doubted is a thing, 2026-12-23: «не уверен, что судья судьи или пробного читателя is a thing». A judge is
+  trusted by being shown to fail a wrong result
   ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md)),
   and one that will not converge goes to the person by the breaker.
+
+  A subagent that does a part of its starter's work is no archetype: it has no settings, works by the
+  brief and within the rights of the player that started it, and what it made is judged as that player's
+  work.
 
   The breaker's count is the archetype's, the person's thought of 2026-12-23: «после какого прохода это как
   раз кажется настройка архетипа, не?» It is one number for all today, `LIMIT = 3` in `passes.py`, and
@@ -104,7 +118,7 @@ whether questions are split otherwise: [q-7akriw](q-7akriw-who-marks-a-questions
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
 
-**Open**: whether these layers and these three archetypes are the shape; who answers for the 77; whether any operator may
+**Open**: whether these layers and these four archetypes are the shape; who answers for the 77; whether any operator may
 change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
