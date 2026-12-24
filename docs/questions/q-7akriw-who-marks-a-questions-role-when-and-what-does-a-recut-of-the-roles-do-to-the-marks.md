@@ -65,7 +65,9 @@ not minted (impact: evidence, *Impact of the split, 2026-12-24*):
    `move` printing the roles it changes; the check refusing a role the list lacks and listing questions no
    role holds; part-or-dependency asked at `open`. AFK. Depends on the list of roles.
 2. *A recut rewrites a role's marks in one call*. AFK. Depends on 1.
-3. *The first marks*: the reading of 2026-12-24 written, each role's session confirming its list. HITL.
+3. *The first marks*: the reading of 2026-12-24 written, each role's session confirming its list; the 77
+   questions it gave no zone read again against the table that gains Метод, the role the person gave them
+   ([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 2). HITL.
    Depends on 1.
 4. *The window shows first what is acted on*: the rows and the branch's waits inside the first 2,000
    characters, the notice lines counted; a unit held off the path with its parent. AFK. Needs no mark.
