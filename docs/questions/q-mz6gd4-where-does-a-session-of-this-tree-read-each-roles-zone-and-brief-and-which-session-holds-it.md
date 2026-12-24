@@ -14,11 +14,12 @@ A session of this tree needs one place to read each role's zone and which named 
 
 **Agreed.** The first cut, five roles on four sessions as reading 9 of
 [the plan of 01-0090.0010](../rfc/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
-lists them (the user, 2026-11-20), grown since to eight roles on seven sessions: Аудит и
+lists them (the user, 2026-11-20), grown since to ten roles, nine of them held: Аудит и
 обслуживание (the user, 2026-11-20 and 2026-11-21), Путь (2026-11-21, narrowed on 2026-11-22 to
-weighing and handing on), Голос (2026-11-25) — each written in L13 of the local rules until the
-cut's own record holds it. The cut is never written by hand: `/pack`'s rules derive it, and
-`/pack` says where it is written, in what form, who reads it and when (the user, 2026-11-20). A
+weighing and handing on), Голос (2026-11-25), Метод, Философ and Слияние, the last held by none —
+each a row of L13's table. The cut is never written by hand: `/pack`'s rules derive it, and
+`/pack` says where it is written, in what form, who reads it and when (the user, 2026-11-20); until
+`/pack` stands, the keeper of the local rules writes the table by hand (the user, 2026-12-24). A
 session has one name and a list of the roles it holds (the user, 2026-11-21); S11 has its row bear
 the session's own name. A role is the mechanisms a session holds, so no mechanism is written for a
 role and who holds which is one table in the local rules, a session by its name; a skill every
@@ -31,12 +32,13 @@ whole, accepted by the user on 2026-11-25 and in doubt since the same day, has a
 took and the table hold roles rather than sessions; by its judge's marks it would overturn decision 5
 here, and S11 with it. It waits on the person; until then both stand.
 
-**Today.** L13 lists the roles in prose; neither the table nor `/pack` exists.
+**Today.** Who holds which is a table in L13, a row to a role: the role, its session, its zone (the
+user, 2026-12-25, to the keeper: «Записать таблицу»); the session script reads it. `/pack` does not
+exist.
 [01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)'s
-premise, a mechanism for each role, no longer stands: the slice shrinks to the table and what
-reads it, planned anew once
-[01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md)
-sets the table's form.
+premise, a mechanism for each role, no longer stands: the table and its reader
+stand, and what is left of the slice is planned anew after
+[01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md).
 
 **Open.** The roles are to be looked at again (the person, 2026-11-22: "надо пересмотреть роли"),
 as material for `/pack`'s reading, with the records the pass found lagging the decisions of
@@ -55,7 +57,10 @@ here beyond q-mvd4pi's whole.
    [the first slice's plan](../rfc/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
    lists them, put to the person alone and in plain words.
 2. **The cut is never written by hand: it is derived by `/pack`'s own rules** *(the user,
-   2026-11-20: "да, но не ручками. это должно выводиться из метаправил pack")*.
+   2026-11-20: "да, но не ручками. это должно выводиться из метаправил pack")*. *(Narrowed 2026-12-24
+   by [q-7akriw](q-7akriw-who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.md)
+   decisions 3 and 6: until `/pack` stands, the keeper of the local rules writes this tree's table by
+   hand.)*
 3. **`/pack` answers for the cut's record**: it says where the cut is written, in what form, who
    reads it and at which moment *(the user, 2026-11-20: "pack ответственный и должен указывать
    куда это вообще записывается и как, и кто читатель, где момент чтения")*.
@@ -68,6 +73,8 @@ here beyond q-mvd4pi's whole.
    список ролей")* — of a session that holds several roles, asked as one name or a name to each
    role. The keeper's reading: who holds which is written session by session, a name and its
    roles; a row bears the session's name, never one of its roles' in its place.
+   *(The table is written role by role since 2026-12-25, a row to a role, on the person's word to
+   the keeper; a session holding several stands on several rows.)*
 6. **A seventh role, on a sixth session: Путь** — what the work does next and why: how the path
    ahead is found and shown at a wake, and the product's roadmap; it reads the product document,
    the tickets and the store and writes none of them *(the user, 2026-11-21, to that session; to
