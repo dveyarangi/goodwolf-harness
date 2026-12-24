@@ -34,7 +34,7 @@ configuration stands beside a project's own.
 Named by the person, 2026-12-24, one act on one host: a deletion outside the project, in
 Cursor —
 [q-oi2hoi how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command](q-oi2hoi-how-does-cursor-refuse-an-agents-command-that-deletes-a-folder-outside-its-project-a-helpers-command.md),
-which waits on their three choices.
+decided by them 2026-12-24 and 2026-12-25 (its decisions 1 to 5), built, and turned on nowhere yet.
 
 Next: the list of acts the host refuses, a load-bearing decision, which waits on the person; the
 guard waits on its trigger.
