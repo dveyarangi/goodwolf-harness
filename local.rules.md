@@ -180,12 +180,15 @@ straw dog's binding or a `TODO q-N`; a ticket never.
   сейчас и все семь тикетов», and the table as put to them, 2026-12-25: «Записать таблицу»;
   the text of a skill no mechanism claims stays the keeper's to edit, as decided 2026-11-21,
   2026-12-25: «Хранитель»; a role for the landscape, Философ, 2026-12-25: «Философ изучает
-  ландшафт, не?», and its row as put to them: «Да, ландшафт»
+  ландшафт, не?», and its row as put to them: «Да, ландшафт»; its zone widened to what the work
+  stands on unnamed, and 🐢 kept in its title, 2026-12-25, in that session: «но не только ландшафт
+  же?», «неназванные инварианты?», «я думаю у-вей тоже твой тогда? неназваные принципы?», and
+  «да» to passing both to the keeper; the row as put to them: «Записать строку»
 
 <rule>
-This tree keeps standing sessions, each titled `🐺 <role> — <its area>`. A session holds the role
-whose row names it, works that role's zone and hands what falls in another's to the session that
-holds it; one no row names asks the person for its role.
+This tree keeps standing sessions, each titled `🐺 <role> — <its area>`, Философ's bearing 🐢 for
+the wolf. A session holds the role whose row names it, works that role's zone and hands what falls
+in another's to the session that holds it; one no row names asks the person for its role.
 
 Each role stands once in the table, with the session that holds it — by the name that session's
 row bears, `—` where none does — and its zone.
@@ -200,7 +203,7 @@ row bears, `—` where none does — and its zone.
 | Путь | Путь | what the work does next and why — how the path ahead is found and shown at a wake, and the product's roadmap. It weighs the work, keeps the roadmap, and corrects the questions and tickets its weighing meets; the product document it reads and never writes. It builds nothing and starts no work, its own mechanism's text aside: what it opens it hands to the session whose zone holds it. |
 | Продукт | Продукт | the product mechanism and `docs/product.md`. Every session sends it what the person says of what the project is for, in the person's words, dated. |
 | Хранилище | Хранилище | the shared state and its coordination — the question store and its push, copies that diverge, the links a record's move breaks, where each session stands, what it holds and where two collide. A collision that repeats it hands to Хранитель as a rule's failure. |
-| Философ | Философ | the landscape the project evolves in — its neighbours and peers, its own history, and whether working under the harness is better at all. It gathers and adopts nothing: what a finding bears on it hands to the session whose zone holds it. |
+| Философ | Философ | the landscape the project evolves in — its neighbours and peers, its own history, and whether working under the harness is better at all — and what the work stands on that nobody has named: an assumption it holds true, a principle it chooses by, an invariant it relies on. What a finding bears on in another's zone it names and hands to the session that holds it, deciding and landing nothing there. |
 | Слияние | — | the landing on main. Not opened while every session commits to main itself. |
 
 A mechanism's rules, skills and scripts are written, and put to the person, by the session whose

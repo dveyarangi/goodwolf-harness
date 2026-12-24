@@ -376,9 +376,9 @@ forms ask.
 **L12** At most 8 open questions are in work at once — a running session in the ring on one or under it, or
 its owner ticket In progress. The ninth is opened and placed, and waits until one leaves work.
 
-**L13** This tree keeps standing sessions, each titled `🐺 <role> — <its area>`. A session holds the role
-whose row names it, works that role's zone and hands what falls in another's to the session that
-holds it; one no row names asks the person for its role.
+**L13** This tree keeps standing sessions, each titled `🐺 <role> — <its area>`, Философ's bearing 🐢 for
+the wolf. A session holds the role whose row names it, works that role's zone and hands what falls
+in another's to the session that holds it; one no row names asks the person for its role.
 
 Each role stands once in the table, with the session that holds it — by the name that session's
 row bears, `—` where none does — and its zone.
@@ -393,7 +393,7 @@ row bears, `—` where none does — and its zone.
 | Путь | Путь | what the work does next and why — how the path ahead is found and shown at a wake, and the product's roadmap. It weighs the work, keeps the roadmap, and corrects the questions and tickets its weighing meets; the product document it reads and never writes. It builds nothing and starts no work, its own mechanism's text aside: what it opens it hands to the session whose zone holds it. |
 | Продукт | Продукт | the product mechanism and `docs/product.md`. Every session sends it what the person says of what the project is for, in the person's words, dated. |
 | Хранилище | Хранилище | the shared state and its coordination — the question store and its push, copies that diverge, the links a record's move breaks, where each session stands, what it holds and where two collide. A collision that repeats it hands to Хранитель as a rule's failure. |
-| Философ | Философ | the landscape the project evolves in — its neighbours and peers, its own history, and whether working under the harness is better at all. It gathers and adopts nothing: what a finding bears on it hands to the session whose zone holds it. |
+| Философ | Философ | the landscape the project evolves in — its neighbours and peers, its own history, and whether working under the harness is better at all — and what the work stands on that nobody has named: an assumption it holds true, a principle it chooses by, an invariant it relies on. What a finding bears on in another's zone it names and hands to the session that holds it, deciding and landing nothing there. |
 | Слияние | — | the landing on main. Not opened while every session commits to main itself. |
 
 A mechanism's rules, skills and scripts are written, and put to the person, by the session whose
