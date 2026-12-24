@@ -38,3 +38,29 @@ the 3,780, some three words in ten, so amendments after a failure are not the ma
 words gained: general rules 694, most of them how a reply and a proposed text look; sessions working
 side by side 648, and this tree's own block 418, mostly its standing sessions' zones; autonomy 237;
 debugging 227; self-improvement 149; the question store 97; the rest under 100 each.
+
+## Whether text a hook brings is followed, and how long it may be — 2026-12-25
+
+Asked by the person of the proposal to move rules out of the entry file: «следует ли модель инструкциям
+пришедщим через скрипт или хук, и какой длинны они могут быть».
+
+**Followed.** Counted from the 69 Claude Code transcripts this machine keeps for this tree, by a one-off
+script not kept, unjudged:
+- *a refusal with its reason*, `before_send.py`'s on a message with no `Waits:` line: three refusals in
+  three sessions, each message sent again with the line at the next try;
+- *a text over the cap*, the wake at a session's start or after a compaction: cut 21 times, the saved file
+  opened in 5. One more session ran the wake again, which was not looked into.
+
+Too few to give a rate. Nothing here counts how often a short line shown by a hook is followed, nor sets it
+beside the same rule in the entry file. The register holds one case of it: *A session stopped placing its
+messages once the window said nothing moved* — the hook's line outweighed the entry file's rule, and the
+amendment put the act into the line.
+
+**Length.** [Claude Code's hooks page](https://code.claude.com/docs/en/hooks): 10,000 characters for each
+string; past it the text is saved to a file, a preview of up to 2,000 stands in context, and Claude is not
+asked to read the file. It advises factual statements over imperative system instructions, which can trigger
+the defences against injected prompts. [Its memory page](https://code.claude.com/docs/en/memory):
+`CLAUDE.md` under 200 lines, longer files reduce adherence, and it is context, not enforced configuration.
+[Codex's hooks page](https://learn.chatgpt.com/docs/hooks): about 2,500 tokens by default, settable — read
+through a fetcher's summary, its wording not checked. Cursor's page was not read; that its message hook
+brings the agent nothing is the register's, 2026-10-10.

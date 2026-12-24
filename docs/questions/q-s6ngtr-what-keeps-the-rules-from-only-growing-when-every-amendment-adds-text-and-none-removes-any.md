@@ -41,6 +41,12 @@ The keeper's estimate: some 1,500 of 5,038 words move. Each move is tried on fre
 lands; a host with no hook keeps the pointer alone. The other ways: by role only, which moves the zones
 and little else; or the file as it is.
 
+What a rule moved to a hook can count on, read 2026-12-25 (evidence: *Whether text a hook brings is
+followed, and how long it may be*): a refusal before the act was mended at the next try in all three cases
+found; a text only shown is context, followed no more surely than the entry file; and what passes the
+host's cap is mostly never read. So a rule that can be tested moves as a refusal, any other as one short
+line at its act, never as a long text.
+
 Open: what bounds the rule set as a whole; whether a rule that keeps failing may be removed rather
 than reworded, which the register now refuses; who reads for what need no longer exist, and when.
 
