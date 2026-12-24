@@ -78,24 +78,35 @@ fingerprint; fingerprinted over the role's part alone, it is drawn again only wh
 most 5, where every session is now shown the same 40 (evidence: *The heads of each role, 2026-12-24*).
 
 The person, 2026-12-24, before the window is touched: «сначало надо спросить у сессиий была ли для них польза
-видеть вопросы соседних зон в окне». Asked that day, each for a case it can point to (evidence: *What the
-sessions say of the window*): the eight running sessions of this tree and the keeper of a recipient's
-answered, and none names an act that a neighbour's question shown in its window changed. What they add:
-- a neighbour's matter reaches a session by a message or by a search of the store, and the question that
-  mattered stood deeper than the lines shown — for Путь one of fifteen was among them, for the recipient's
-  keeper the one that mattered was not;
-- every session acts on its position, its path and the waits on its branch, most on the other sessions' rows,
-  two on the children of the question they stand on, none on the children of the other questions on the path;
-- the host hands a session the first 2,000 characters of a window of some 11,000, so the rows, which they
-  need, lie past the cut, and three sessions read them from their files;
-- Хранитель carries by its own notes a dozen waits on the person in its zone that stand off its branch.
-Most logs were deleted on 2026-12-23, so each answers for a day or two: no case in that stretch is weak, the
-cut is a fact. Eight more sessions of the recipient's are asked.
+видеть вопросы соседних зон в окне», then «у дрифтсенс тоже спроси» and «и у других проектов». Asked that day,
+each for a case it can point to (evidence: *What the sessions say of the window*). Of nineteen sessions
+that answered, two show a case, both in the first recipient: one opened another role's question it knew
+only from the root's list; one doubted a sentence because a child of its own question stood open with a
+wait. This tree's eight show none, nor do the second recipient's two; seven more of its sessions are asked.
+What the answers add:
+- every session acts on its position and the waits on its branch, most of all on the other sessions' rows;
+  few on the children of the question they stand on; on the children of the other questions on the path,
+  the longest part, one session of nineteen, and two more only to see that no question covers a finding
+  before they open one;
+- a neighbour's matter reaches a session by a message or a search, and what it then needs stands inside
+  the question or deeper than the lines shown;
+- a title in a long list goes unread even where it is the session's own: one told the person it had no
+  written rules while the question holding them stood among forty titles;
+- the host hands a session the first 2,000 characters of a window of some 11,000, the rows past the cut;
+- a wait does not say whether it wants the answer or only the person's word to close, and one session told
+  the person three times that work was blocked on an answer that had stood nine days;
+- one session drew the waits on the root's other children into its own decisions for the person;
+- named as missing by sessions of both trees: which listed questions are of the session's own zone, and
+  that zone's questions and waits wherever the session stands.
+Most logs were deleted on 2026-12-23, so each answers for a day or two, and a title that kept a session
+from a mistake leaves no trace.
 
-So proposed for the window, in place of the above where they differ: the children of the other questions
-on the path go, nothing observed being lost with them; the rows, and what of the session's role asks the
-person wherever it stands, come inside what the host shows; and the heads of the role are not added until a
-trial shows a session acting on them, the answers giving no sign that a list of titles is acted on at all.
+So proposed for the window, in place of the above where they differ, and of the agent's first reading of
+these answers, which had the neighbours' lines go: the lines of other zones stay and are shortened, a
+title each, since one did serve; a question of the session's own role is marked as such, and its role's
+waits are shown wherever they stand; a wait says whether it wants the answer or the closure; the rows and
+those waits come inside what the host shows; and the heads of the role are tried on one role before they
+are added, one session asking for them and another leaving its own zone's title unread.
 
 *How a question is split.* Not changed: a question's home stays read from what it asks. Of 231 open
 questions with a placed ancestor 59 differ from it in role; 44 of those have no role at one end, and 15
