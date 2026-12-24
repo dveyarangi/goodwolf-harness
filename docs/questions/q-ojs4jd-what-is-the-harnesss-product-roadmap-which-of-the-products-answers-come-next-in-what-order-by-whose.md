@@ -48,18 +48,23 @@ owns. No milestone hangs on the person's discipline, and none counts questions (
 
 Open: which of the six stand and in what order, asked of the person.
 
-Measured between, 2026-12-09: the window, now drawn again only when what it shows moved, fell from
-about 4,000 to about 2,480 characters a message; the entry file grew from 27,184 to 28,797; the skill
-descriptions are unchanged. The turn's own text is about 1% lighter, not 20% (evidence: *The first
-milestone measured between, 2026-12-09*). The 20% asks some 7,000 characters more off a turn, more than
-the whole window now prints: the entry file is where the milestone is reached or not.
+Measured again, 2026-12-25: about 38,000 characters a turn against the baseline's 37,900, so nothing is gained; the window
+fell to about 1,830 a message and the entry file grew to 30,068. Some 7,700 are left to cut, and what is proposed does not
+reach it: about 320 words in [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md), whose
+larger cut was withdrawn on 2026-12-25, and part of 940 words in [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
+(evidence: *The first milestone measured again, and against the spend, 2026-12-25*).
 
-Next: the entry file's weight, under the first milestone — what of it every session reads that a skill
-or a script could carry, which [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md) asks
-whole, linked to no product answer, so no reading of the path puts it under the milestone; the reply's
-form, part of it, is
-[q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md). The milestone is measured again when that
-work lands. Waits on the person: which of the six stand, and their order.
+Against the whole spend the milestone is small: the entry file and the skill descriptions are about a tenth of what a request
+reads, so reaching it would save some 1 to 2% of the cost; helpers take some 38% of it. Three days of partly lost logs, at one model's
+list price.
+
+Proposed by the agent, not decided: the first milestone keeps its 20% and its pain, and is measured by the whole spend, a
+request's tokens weighed by price, for one piece of work; the helpers are looked at first, how many start, with what
+context and on what model. The other way: the characters stay the measure, and the rules every session needs are shortened where they
+stand. Shorter rules may also be followed better, which nobody has measured.
+
+Next: the person's word on the measure. On the first way, a baseline for a piece of work is counted before anything is
+cut. Waits on the person: the measure; which of the six stand, and their order.
 
 ## Decisions
 

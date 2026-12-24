@@ -166,3 +166,25 @@ Drawn with all ten, thirty-six boxes led to a goal, and what leads to *a night*,
 *not development* was nearly all boxes with no ticket and no wait, so those three were set apart as
 directions to unfold; their tickets lead elsewhere first. With the seven it is
 twenty-five, the three directions, and eleven boxes that lead to no goal.
+
+## The first milestone measured again, and against the spend, 2026-12-25
+
+By one-off scripts outside the tree, not kept, unjudged.
+
+**The milestone's count.** Entry file 30,068 characters, 5,303 words; the harness's skill descriptions 6,118; the hook's text before a message,
+1,828 on average over 162 messages since 2026-12-23 22:00 UTC, 34 of them a window drawn whole, 6,255 each. Sum 38,014. On
+2026-12-09 the descriptions were counted another way, 3,060, and the sum given as about 37,500; the baseline's own is about 6,200,
+which this count follows.
+
+**The spend.** The host's logs of this tree that are left, 2026-12-22 to 24, a part having been deleted on 2026-12-23; each reply counted once by its
+id; every model at the list price of Claude Opus 5.6 as q-s6ngtr what-keeps-the-rules-from-only-growing's evidence gives it, a cache write at $5,
+though half the requests ran on others; a subscription may count otherwise.
+
+| | requests | context of a request, median | read | written | output | all |
+|---|---|---|---|---|---|---|
+| sessions | 1,313 in 9 logs | 109,000 tokens | $27.3 | $27.1 | $19.9 | $74.3 |
+| helpers | 288 in 27 logs | 118,000 tokens | $6.8 | $20.5 | $18.4 | $45.7 |
+
+At 3,324 characters to some 1,000 tokens, the same evidence's figure, the entry file and descriptions are some 10,900 tokens, a tenth of the median
+request. The 7,700 characters the milestone still asks are some 2,300 tokens, 2% of it; context being some two thirds of the cost,
+1 to 2% of the whole. Earlier windows, which stay in the context, are not in the tenth.

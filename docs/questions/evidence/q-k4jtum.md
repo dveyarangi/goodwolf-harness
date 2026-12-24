@@ -90,3 +90,21 @@ The first three of the eight are the milestone's. The last two stand under q-m6u
 branches were counted under. Голос's branch, two questions, holds none of what the crossing gives Голос. q-2t2gi2
 how-does-a-change-in-one-answer-reach-what-stood-on-it, Философ's, is left out: that session has no zone. The crossing is itself the
 agent's reading, so a mismatch says that two readings differ, not which is wrong.
+
+## The crossing drawn again, 2026-12-25
+
+Read at 01:10 from the same places as on 2026-12-23. A card is free, waits on the person (*asks*), or as said.
+
+| session | moves the milestone | a neighbour needs | its own |
+|---|---|---|---|
+| Метод | q-s6ngtr what-keeps-the-rules-from-only-growing, asks | none | q-p4sdnv what-is-an-agent-role, where a role's rights are declared, free |
+| Хранитель | the entry file rewritten, after Метод | [01-0017.0040 the-entry-file-has-a-section-per-owner](../../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md), free | q-oi2hoi how-does-cursor-refuse-an-agents-command-that-deletes-a-folder, asks |
+| Голос | q-u3466q how-many-tokens-does-the-replys-form-cost, asks | none | q-a2kdwl how-does-a-project-remove-the-harness, asks |
+| Хранилище | q-dhrg3r what-does-the-window-show-once-the-open-questions-outgrow, free | [01-0011.0100.0090 every-open-question-is-read-for-its-role](../../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md), free | q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share, asks |
+| Практика | q-p2tgdv how-does-the-method-lighten-for-small-work, free | q-udtp6h does-a-plan-show-before-it-is-built, asks | q-kjd6ej what-runs-the-ring-over-a-unit-of-work, free |
+| Путь | measured again, done | q-ojs4jd what-is-the-harnesss-product-roadmap, asks | q-k4jtum how-is-what-each-player-takes-next-derived, asks |
+| Аудит и обслуживание | none | q-gn6qmj how-is-the-corpus-audit-run-against-a-change, asks | q-hh7trc how-does-a-pass-with-no-person-sweep-the-tree, asks |
+| Продукт | none | none | q-osjub2 what-is-the-harness-said-to-a-reader-who-arrives-cold, the person starts its trial |
+| Философ | none | none | q-qdydm2 does-every-record-name-as-one-core-rule-who-writes-it, asks |
+
+Only these cards are counted: a session may hold other free questions.
