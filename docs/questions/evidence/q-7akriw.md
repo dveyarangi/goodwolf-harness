@@ -37,3 +37,20 @@ to its harness role or its product role as a remainder. They agreed on 66. Count
 
 The session of that tree that drew the example the person sent up had counted, of 40 children of the one root, 16 fitting no zone; the
 readers give 15 of the 37 they agreed on.
+
+## Why the recipient's tree is flat, 2026-12-24
+
+The person: «а как вышло что там плоское дерево?» Read from that tree's store and its history, nothing written there.
+
+- It was flat from the start and stays so: of the questions opened in November 37 of 61 hang directly under a root, of December's
+  15 of 28. Of the 45 children of the root of how the project is built, 44 were opened there and one was moved there.
+- 28 of that root's 40 open children were opened in its store's first four days, 2026-11-23 to 26: what was already known of the
+  project, entered as a list.
+- 30 of the 40 have no child. Each asks of one feature, one fault or one part of the system; 14 of the 45 carry a ticket as owner.
+- A local rule of that tree, the user's of 2026-11-24, over Q1: a question is opened in the store only where its answer is
+  load-bearing or it is an investigation, and any other is settled in the alignment. It holds 89 questions below its roots, where
+  core holds some 500.
+- By their titles several of the root's children resemble each other, three asking why a part does not answer among them, the last
+  opened beside the other two a month later. Q1 has a question that would go up past two that resemble it open the one they jointly
+  serve; none was opened. Read from titles alone, the sessions' transcripts not looked at.
+- `depends on` stands on one question.

@@ -72,6 +72,12 @@ branch does. The largest group, 26, is no role's, and by that tree's own rule: a
 context, and a question of how the product itself behaves earns none. So *no role* is an ordinary value
 of the mark, which the check lists and never refuses; whether such questions are a gap is each tree's to say.
 
+Why it is flat (evidence: *Why the recipient's tree is flat, 2026-12-24*): its questions are each a feature, a
+fault or a part of the system, opened where the root alone contains them; a local rule keeps the small
+ones, which would stand under them, out of the store; and no question between the root and them is ever
+asked, so Q1's *the question they jointly serve is missing* opened none. So the splitting left as it is
+does not give such a tree branches: there the mark stands in their place.
+
 Open: whether any session re-marks or only the two roles it passes between; a tree with no table of
 zones, which has no marks.
 
