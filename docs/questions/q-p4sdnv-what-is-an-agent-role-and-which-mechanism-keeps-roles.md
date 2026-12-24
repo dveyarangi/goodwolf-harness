@@ -116,6 +116,9 @@ refuses of an agent, what a role is, and the rules no zone's mechanism owns. The
 2026-12-24, taken on the person's word, and this question falls in its area. The 77 were read against a table that lacked this
 role, so at the first marking they are read again against the table that has it.
 
+**Decided: a skill no mechanism claims is edited by the keeper** *(the user, 2026-12-25, decision 3)*, as
+on 2026-11-21; the questions on such a skill are Метод's, which asks the keeper for a change to its text.
+
 **Proposed by the agent, not decided:**
 - *The window shows a role's session its own questions whole and the rest short*: the form is
   [q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s.
@@ -146,5 +149,9 @@ on 2026-11-25, a second is owed.
    role's line names was not in those words: the line was put to them apart, with what follows from it
    — two mechanisms pass to the role, and what a role is with them — and taken as put: «Записать».
    → [local.rules.md](../../local.rules.md), L13 — this tree's standing sessions.
+3. The text of a skill no mechanism claims is edited by the keeper, as decided on 2026-11-21
+   ([the plan of 01-0090.0020](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md#decided-by-the-person),
+   *Decided by the person*) — the user, 2026-12-25, to the keeper, asked who edits a skill no mechanism
+   owns: «Хранитель». Not: Метод, which the keeper recommended.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)
