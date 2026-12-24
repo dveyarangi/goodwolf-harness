@@ -22,7 +22,7 @@ silent, and reads where the work stands; `--tree` draws the live tree for a pers
 opens the roots of a store that holds no entry, as the install does, and is how a person resumes
 an install that stopped there. Each
 event of a turn is its own call — `at`, `open`, `move`, `reword`, `depend`, `undepend`, `close`,
-`suspect`, `clear`, `lean`, `assign`, `realize`, `rung`, `ask`, `unask` — validated and written whole (decision 56, the agent calls a subcommand per event); `--help`
+`suspect`, `clear`, `lean`, `assign`, `realize`, `rung`, `role`, `ask`, `unask` — validated and written whole (decision 56, the agent calls a subcommand per event); `--help`
 after any of them says what it takes.
 
 `realizes` answers what a question realizes, for whichever mechanism keeps the answers: the store
@@ -103,7 +103,11 @@ ID_ALPHABET = "abcdefghijklmnopqrstuvwxyz234567"
 # (q-re6h4k how-does-what-a-pass-leaves-for-the-person-wait-in-the-wake-until-it-is-settled, the
 # user, 2026-10-25) — on the person's answer, or as its wait is sent at a cut where nothing else waits on it (S12 a part
 # cut for a session takes what the others carry for it); a close other than a merge or a supersession waits for it.
-PARTS = ("record of", "part of", "depends on", "state", "owner", "answer", "realizes", "rung", "lean", "asks", "opened", "struck")
+PARTS = ("record of", "part of", "depends on", "state", "role", "owner", "answer", "realizes", "rung", "lean", "asks", "opened", "struck")
+# A question's own role, written only where it differs from its parent's; this word where the
+# parent has a role and the question has none (docs/architecture.md: "Question store").
+ROLE = "role"
+NO_ROLE = "none"
 _ASKS = re.compile(r"^the person, (\d{4}-\d{2}-\d{2})$")
 # A trace link names each answer by its reference and its name, as a ticket is named by id and
 # slug, or states that the question realizes none (the user, 2026-10-13).
@@ -133,7 +137,7 @@ NOT_HOMES = (f"{STORE}/", "docs/tickets/", "docs/rfc/")
 _USAGE = (
     "usage: questions.py --check | --window --session <tag> | --wake [--session <tag>] | --path "
     "| --tree [<q-id>] | --seed | <event> ... --session <tag>, the events "
-    "at, open, move, reword, depend, undepend, close, suspect, clear, lean, assign, realize, rung, ask, unask"
+    "at, open, move, reword, depend, undepend, close, suspect, clear, lean, assign, realize, rung, role, ask, unask"
 )
 # How many times an `open` draws an id again when another session took the one it drew.
 OPEN_ATTEMPTS = 3
@@ -262,6 +266,13 @@ class Entry:
         what it realizes through an ancestor is `realizes`'s."""
         said = self.parts.get("realizes")
         return _trace_link(said.value) if said else None
+
+    @property
+    def role_mark(self) -> str | None:
+        """The role it writes itself, `none` included, or `None` when it writes none or writes it
+        empty; the role it has is `role_of`'s."""
+        said = self.parts.get(ROLE)
+        return said.value or None if said else None
 
     @property
     def opened(self) -> datetime | None:
@@ -427,11 +438,15 @@ def check(root: Path) -> Checked:
     row_problems, row_findings, unreadable = sessions.check(root, index)
     diagnostics += _identity_problems(entries) + _relation_problems(entries, index) + row_problems
     diagnostics += _form_problems(root, entries)
+    table = sessions.roles(root)
+    diagnostics += _role_problems(entries, table)
     findings = (
         row_findings
         + _likely_twins(entries)
         + _unstated(entries, index)
         + _unrunged(entries)
+        + _repeating_marks(entries, index, table)
+        + (_held_by_no_role(entries, index) if table is not None else [])
         + _former_ids_named(root, entries)
         + _owners_named_alone(entries)
     )
@@ -629,6 +644,7 @@ def _read(name: str, text: str) -> tuple[Entry, list[Diagnostic]]:
         + _strike_problems(read)
         + _opened_problems(read)
         + _asks_problems(read)
+        + _role_form_problems(read)
     )
 
 
@@ -718,6 +734,13 @@ def _asks_problems(read: Entry) -> list[Diagnostic]:
     if read.state is not None and not read.open:
         return [Diagnostic(read.record, said.line, "asks the person and is closed; a closed question asks nobody")]
     return []
+
+
+def _role_form_problems(read: Entry) -> list[Diagnostic]:
+    said = read.parts.get(ROLE)
+    if said is None or said.value:
+        return []
+    return [Diagnostic(read.record, said.line, f"role is empty, not a role or `{NO_ROLE}`")]
 
 
 def _relation_form_problems(read: Entry) -> list[Diagnostic]:
@@ -1198,6 +1221,79 @@ def _unrunged(entries: list[Entry]) -> list[Finding]:
     ]
 
 
+def _role_problems(entries: list[Entry], table: sessions.RolesTable | None) -> list[Diagnostic]:
+    """Each mark, on a closed question too, naming a role the tree's table lacks, or standing in a
+    tree with no table. A table whose file cannot be read judges no mark: that it cannot is the
+    one fault told."""
+    if table is not None and not table.readable:
+        return []
+    return [
+        Diagnostic(read.record, read.parts[ROLE].line, f"role is `{read.role_mark}`, {_NO_TABLE if table is None else _NOT_NAMED}")
+        for read in entries
+        if read.role_mark and not _in_the_table(read.role_mark, table)
+    ]
+
+
+def _in_the_table(mark: str, table: sessions.RolesTable | None) -> bool:
+    return table is not None and mark in (*table.held, NO_ROLE)
+
+
+_NOT_NAMED = f"which the table of roles in {sessions.LOCAL_RULES} does not name"
+_NO_TABLE = (
+    f"and {sessions.LOCAL_RULES} holds no table of roles, a table headed `| role | session | zone |` "
+    "with a row to a role; marks left from one that is gone are taken off with it put back"
+)
+
+
+def _repeats(index: dict[str, Entry], read: Entry) -> bool:
+    """Whether its mark says what it would have without one: its parent's role, or for a root none.
+    In a cycle, which the check refuses, the parent's role may be this mark itself, so it repeats
+    nothing."""
+    if read.role_mark is None or read.identity in [above.identity for above in _ancestry(index, read.parent or "")]:
+        return False
+    said = None if read.role_mark == NO_ROLE else read.role_mark
+    return said == role_of(index, read.parent or "")
+
+
+def _repeating_marks(entries: list[Entry], index: dict[str, Entry], table: sessions.RolesTable | None) -> list[Finding]:
+    """Each mark that repeats its parent's role, which two sessions writing at once or a hand
+    leave. A finding: the role is right today, and stays behind when the parent's changes. A mark
+    the table refuses is told as that alone, since the call named here would be refused too."""
+    return [
+        Finding(
+            read.record, read.parts[ROLE].line,
+            f"{_named(index, read.identity or '')} has the role {read.role_mark}, which repeats its parent's; "
+            f"`role {read.identity} {read.role_mark}` takes the mark off",
+        )
+        for read in entries
+        if _repeats(index, read) and _in_the_table(read.role_mark or "", table)
+    ]
+
+
+def _held_by_no_role(entries: list[Entry], index: dict[str, Entry]) -> list[Finding]:
+    """The open questions no role answers for, by the topmost question of each stretch, since one
+    mark on it serves the stretch. A stretch runs through closed questions, which it does not
+    count."""
+    open_under: Counter[str] = Counter()
+    for read in entries:
+        if not read.open or role_of(index, read.identity or "") is not None:
+            continue
+        topmost = read
+        for above in _ancestry(index, read.identity or ""):
+            if role_of(index, above.identity or "") is not None:
+                break
+            topmost = above
+        open_under[topmost.identity or ""] += 1
+    return [
+        Finding(
+            index[identity].record, 1,
+            f"{_named(index, identity)}: {count} open question{'' if count == 1 else 's'} from it down with no role; "
+            f"`--tree {identity}` draws them",
+        )
+        for identity, count in sorted(open_under.items())
+    ]
+
+
 def _owner(read: Entry) -> str | None:
     """The file an entry's owner links, from the tree's root, so links written from different
     depths name one owner alike."""
@@ -1300,6 +1396,15 @@ def realizes(index: dict[str, Entry], identity: str) -> TraceLink | None:
     2026-10-13).
     A link whose form cannot be read is the check's to report, and is passed over here."""
     return next((carrier.trace_link for carrier in _ancestry(index, identity) if carrier.trace_link), None)
+
+
+def role_of(index: dict[str, Entry], identity: str) -> str | None:
+    """The role that answers for a question: its own mark's, else its nearest marked ancestor's,
+    else `None` — computed when read and never copied into a child
+    (docs/architecture.md: "Question store"). Whether the tree's table names the role is the
+    check's to say."""
+    mark = next((carrier.role_mark for carrier in _ancestry(index, identity) if carrier.role_mark), None)
+    return None if mark == NO_ROLE else mark
 
 
 def read_store(root: Path, seen: dict[str, bytes] | None = None) -> Store:
@@ -2290,7 +2395,9 @@ def _started(root: Path, tag: str, source: str | None, now: datetime) -> str:
 
 def tree(root: Path, identity: str | None = None) -> str:
     """The live tree, whole or under one question: the index derived from the parent lines, for a
-    person, rendered at every call and never committed (decision 34, the store, physically)."""
+    person, rendered at every call and never committed (decision 34, the store, physically). A role
+    is said on the question drawn from and where a mark stands; a line between has the role of the
+    one above it."""
     if not (root / STORE).is_dir():
         return f"no store at {STORE}/"
     store = read_store(root)
@@ -2304,7 +2411,8 @@ def tree(root: Path, identity: str | None = None) -> str:
     lines: list[str] = []
 
     def draw(read: Entry, depth: int) -> None:
-        lines.append(f"{'  ' * depth}{_line(read)}")
+        said = read.role_mark or (role_of(store.index, read.identity or "") if depth == 0 else None)
+        lines.append(f"{'  ' * depth}{_line(read)}" + (f"  (role: {said})" if said else ""))
         for child in store.children.get(read.identity or "", []):
             draw(child, depth + 1)
 
@@ -2504,6 +2612,8 @@ class Clause:
     other: str | None = None
     lower: str | None = None
     text: str | None = None
+    # The role an `opens` gives the question it opens, `none` included; `None` where it says none.
+    role: str | None = None
 
 
 # A record named by its id, `01-0090.0030` of a ticket's file name, is labelled by that id and its
@@ -2511,7 +2621,7 @@ class Clause:
 _RECORD_ID = re.compile(r"^(\d{2}-\d{4}(?:\.\d{4})*)-(.+)$")
 EVENTS = (
     "at", "open", "move", "reword", "depend", "undepend", "close", "suspect", "clear", "lean", "assign", "realize",
-    "rung", "ask", "unask",
+    "rung", "role", "ask", "unask",
 )
 
 
@@ -2528,6 +2638,8 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
         print(f"{said.question} already asks the person; nothing written")
     if said.event == "unask" and not written.entries:
         print(f"{said.question} asks nobody; nothing written")
+    if said.event == "role" and not written.entries:
+        print(f"{said.question} already has the role {said.text}; nothing written")
     for record in written.entries:
         print(f"wrote {record}")
     index = read_store(root).index if written.opened or written.reworded else {}
@@ -2535,9 +2647,82 @@ def _called(root: Path, argv: list[str], today: date, now: datetime) -> int:
         print(f"opened {_named(index, identity)}")
     for identity in written.reworded:
         print(f"reworded {identity} {index[identity].question}")
+    for line in _said_of_roles(root, said, written):
+        print(line)
     if written.session is not None:
         print(_landed(root, written.session.current, left))
     return 0
+
+
+def _said_of_roles(root: Path, said: argparse.Namespace, written: Written) -> list[str]:
+    """What a call tells of roles: each one it changed, each mark it took off a question it did not
+    name, and for a question it opened or gave a role, whom to tell and what to ask."""
+    if not (written.roles or written.unmarked or said.event in ("open", "role")):
+        return []
+    index = read_store(root).index
+    lines = [
+        f"role changed: {_named(index, identity)} — {before or NO_ROLE} → {after or NO_ROLE}"
+        for identity, (before, after) in written.roles.items()
+    ]
+    lines += [
+        f"mark taken off: {_named(index, identity)}, whose parent now has its role, {role_of(index, identity) or NO_ROLE}"
+        for identity in written.unmarked
+    ]
+    table = sessions.roles(root)
+    if table is None or not written.entries:
+        return lines
+    if said.event == "role":
+        lines += _on_a_role_given(root, index, said.question, said.text, said.session, table)
+    for identity in written.opened:
+        if said.role is None:
+            lines.append(_the_role_asked(index, identity, table))
+        else:
+            lines += _on_a_role_given(root, index, identity, said.role, said.session, table)
+    return lines
+
+
+def _on_a_role_given(
+    root: Path, index: dict[str, Entry], identity: str, role: str, tag: str, table: sessions.RolesTable
+) -> list[str]:
+    """The session that holds the role, to be told of a question marked with it unless it is the
+    caller's own; and, where the parent answers to another role, whether the question is a part of
+    it at all."""
+    if role == NO_ROLE:
+        return []
+    lines = []
+    holder = table.held.get(role)
+    if holder is None:
+        lines.append(f"{role} is held by no session")
+    elif holder != sessions.held(root, tag).name:
+        running = next((row for row in sessions.rows(root)[0] if row.running and row.name == holder), None)
+        lines.append(
+            f"tell session {sessions.session_named(running)}: {role} is the role it holds" if running
+            else f"{role} is held by session {holder}, and no running session bears that name"
+        )
+    parent = index[identity].parent
+    above = role_of(index, parent or "")
+    if above is not None and above != role:
+        lines.append(
+            f"{identity} is under {_named(index, parent or '')}, which answers to {above}: is it a part of it, or something "
+            "it waits on? One waited on stands beside it — the questions skill, *Where to open it*"
+        )
+    return lines
+
+
+def _the_role_asked(index: dict[str, Entry], identity: str, table: sessions.RolesTable) -> str:
+    """For a question opened with no role said, in a tree whose roles the table names."""
+    if table.faults:
+        return f"{identity} was given no role: {_what_is_wrong(table)}"
+    role = role_of(index, identity)
+    if role is None:
+        return f"{identity} has no role; `role {identity} <role>` gives one, of {', '.join(table.held)}"
+    return f"{identity} has its parent's role, {role}; where another role answers for it, `role {identity} <role>`"
+
+
+def _what_is_wrong(table: sessions.RolesTable) -> str:
+    return f"the table of roles in {sessions.LOCAL_RULES} is wrong — " + "; ".join(
+        f"line {line}: {fault}" if line else fault for line, fault in table.faults
+    )
 
 
 def _compacted(root: Path, current: str | None) -> str:
@@ -2576,14 +2761,14 @@ def _clause(said: argparse.Namespace) -> Clause:
     """The writer's clause for one call."""
     if said.event == "open":
         upper, lower = said.between or (said.under, None)
-        return Clause("opens", other=upper, lower=lower, text=said.text)
+        return Clause("opens", other=upper, lower=lower, text=said.text, role=said.role)
     if said.event == "move":
         return Clause("moves", said.question, other=said.under)
     if said.event in ("depend", "undepend"):
         return Clause(f"{said.event}s", said.question, other=said.on)
     if said.event == "close":
         return Clause("closes", said.question, other=said.kind, text=said.pointer)
-    if said.event in ("lean", "assign", "reword", "realize", "rung"):
+    if said.event in ("lean", "assign", "reword", "realize", "rung", "role"):
         return Clause(f"{said.event}s", said.question, text=said.text)
     return Clause({"at": "at", "suspect": "suspects", "clear": "clears", "ask": "asks", "unask": "unasks"}[said.event], said.question)
 
@@ -2610,6 +2795,7 @@ def _calls() -> argparse.ArgumentParser:
     where.add_argument("--under", type=_question_id, help="its parent")
     where.add_argument("--between", nargs=2, type=_question_id, metavar=("UPPER", "LOWER"),
                        help="its parent, and a child of that parent moved under it")
+    opening.add_argument("--role", help=f"the role that answers for it, one the tree's table of roles names, or `{NO_ROLE}`; its parent's when not said")
     moving = of_question("move", "give a question a new parent, or none")
     to = moving.add_mutually_exclusive_group(required=True)
     to.add_argument("--under", type=_question_id)
@@ -2632,6 +2818,9 @@ def _calls() -> argparse.ArgumentParser:
     of_question("rung", "write a question's highest rung on each ladder it touches, `<ladder>: <rung>, ...`").add_argument(
         "text", metavar="rungs"
     )
+    of_question(
+        "role", f"give a question the role that answers for it, one the tree's table of roles names, or `{NO_ROLE}`; its parent's role takes its mark off"
+    ).add_argument("text", metavar="role")
     return calls
 
 
@@ -2645,12 +2834,15 @@ def _question_id(given: str) -> str:
 class Written:
     """What one declaration wrote: the entries, in the order written, so a session commits by path
     what it is told it wrote; the session's row it moved; the ids it opened; the ids whose
-    questions it reworded."""
+    questions it reworded; for each question the store held before whose role changed, the role
+    before and after; and each question it did not name whose mark it took off, its role unchanged."""
 
     entries: list[str]
     session: sessions.Session | None
     opened: list[str]
     reworded: list[str] = field(default_factory=list)
+    roles: dict[str, tuple[str | None, str | None]] = field(default_factory=dict)
+    unmarked: list[str] = field(default_factory=list)
 
 
 class Taken(Refused):
@@ -2699,12 +2891,15 @@ def _declared(
     seen: dict[str, bytes] = {}
     entries, _, _ = _entries(root, seen)
     held = sessions.held(root, tag)
-    draft = _Draft(root, {read.identity: read for read in entries if read.identity}, now)
+    before = {read.identity: read for read in entries if read.identity}
+    draft = _Draft(root, before, now)
     for clause in clauses:
         draft.apply(clause)
     position = next((clause.question for clause in clauses if clause.verb == "at"), None)
     if position is not None:
         draft.place(position)
+    unmarked = draft.take_off_repeats(before, {clause.question for clause in clauses})
+    roles = {identity: (role_of(before, identity), role_of(draft.index, identity)) for identity in sorted(before)}
     if between is not None:
         between()
     draft.recheck(seen)
@@ -2716,7 +2911,8 @@ def _declared(
         except OSError as error:
             raise WriteInterrupted(written, sessions.ROWS, error) from error
     opened = [identity for identity in draft.changed if identity in draft.new]
-    return Written(written, moved, opened, list(draft.reworded))
+    changed = {identity: (was, now_has) for identity, (was, now_has) in roles.items() if was != now_has}
+    return Written(written, moved, opened, list(draft.reworded), changed, unmarked)
 
 
 def seed(root: Path, now: datetime) -> list[str]:
@@ -2886,6 +3082,8 @@ class _Draft:
         parts = {"state": "open", "opened": self._opened_under(clause.other), "struck": Strike(0, self.now).text}
         if parent is not None and "rung" in parent.parts and _rung(parent.parts["rung"].value) is not None:
             parts["rung"] = parent.parts["rung"].value
+        if clause.role is not None:
+            parts[ROLE] = self._admitted(clause.role, f"open --role {clause.role}")
         if clause.other:
             parts = {"part of": clause.other} | parts
         record = f"{STORE}/{entry_name(self.root, identity, clause.text or '')}"
@@ -3080,6 +3278,48 @@ class _Draft:
         if _rung(rungs) is None:
             raise Refused(f"`rung {read.identity} {rungs}`: {_NOT_A_RUNG}")
         self._put(_with(read, rung=rungs))
+
+    def _roles(self, clause: Clause) -> None:
+        """The role replaces whatever mark the question carried, open or closed, so a mark the
+        check refuses can always be mended; its parent's role leaves no mark."""
+        read = self._existing(clause.question or "")
+        role = self._admitted(clause.text or "", f"role {read.identity} {clause.text}")
+        said = read.parts.get(ROLE)
+        marked = _with(read, role=role)
+        if _repeats(self.index, marked):
+            marked = _with(read, role=None)
+        if marked.role_mark != (said.value if said else None):
+            self._put(marked)
+
+    def _admitted(self, role: str, call: str) -> str:
+        """The role as the tree's table names it, or `none`; else the call is refused. `none` names
+        no row, so a wrong table does not stop it."""
+        table = sessions.roles(self.root)
+        if table is None:
+            raise Refused(f"`{call}`: this tree has no roles, {_NO_TABLE}")
+        if role == NO_ROLE:
+            return role
+        if table.faults:
+            raise Refused(f"`{call}`: {_what_is_wrong(table)}")
+        if role not in table.held:
+            raise Refused(f"`{call}`: `{role}` is a role {_NOT_NAMED}; it names {', '.join(table.held)}")
+        return role
+
+    def take_off_repeats(self, before: dict[str, Entry], named: set[str | None]) -> list[str]:
+        """Every mark the clauses left repeating its parent's role is taken off, so only a
+        difference is ever written (docs/architecture.md: "Question store"). One that repeated
+        before them is no work of theirs, and stays unless they named its question. Taking one off
+        changes no role, so one pass is enough. Returns the ids the clauses did not name."""
+        unnamed = []
+        for identity, read in list(self.index.items()):
+            if not _repeats(self.index, read):
+                continue
+            if identity in before and identity not in named:
+                if _repeats(before, before[identity]):
+                    continue
+                unnamed.append(identity)
+            self._put(_with(read, role=None))
+        return unnamed
 
     def _awaited_by(self, identity: str) -> set[str]:
         """Every question this one waits on, directly or through another."""

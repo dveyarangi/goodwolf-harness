@@ -56,6 +56,17 @@ the count shows on its window line and ranks it where a session starts. The time
 return from a stay without telling sessions apart, so a resumed conversation's new id changes
 nothing; a question worked for days strikes too, so the count ranks time spent as well as returns.
 
+**Which role answers.** In a tree whose local rules hold a table of roles, a question answers to its
+parent's role unless it carries a mark of its own, `none` included; the role is computed at each
+reading and only a difference is written, so a call takes off each mark it made repeat the parent's.
+The agent gives it at `open` or by the `role` call; a call that changes roles — a move and an
+`open --between` too — names each question whose role changed, the session that holds the role given, and,
+for a role other than the parent's, asks whether the question is a part of the parent at all. The
+table is read by the session script; a role it lacks is refused at the call and fails the check,
+which finds, and refuses none of, the open questions no role holds. In a tree with no table every
+mark is refused and nothing else changes. <straw-dog question="q-kp6t2g">The
+window shows no role; `--tree` does.</straw-dog>
+
 **Delivery.** Where a host's hooks can add context, the window comes from them, and the session
 mechanism's registration with it; the rule stays the floor every host reads. Claude Code
 and Codex take context at session start and before every message; Cursor's hooks put none in front
@@ -125,6 +136,8 @@ roles, is an open question of the store.
 | rewriting a question's `Where it stands` whole as the session leaves it by an `at` on another, before it clears its context, and after a compaction | `AGENTS.md` | |
 | reminding a session of that rewrite, at an `at` off an open question and in the window after a compaction | `.agents/scripts/gw/questions.py` | |
 | closing, branching or dropping a question | `.agents/skills/questions/SKILL.md` | |
+| giving a question the role that answers for it, at its opening or later | `.agents/skills/questions/SKILL.md` | |
+| naming the roles a call changed and the session to tell, and asking for the role at an `open` that gave none | `.agents/scripts/gw/questions.py` | |
 | re-parenting, merging or pruning by hand | `.agents/skills/questions/SKILL.md` | |
 | drawing the window | `.agents/scripts/gw/questions.py` | |
 | delivering a session's window through a host's hook | `.agents/scripts/gw/questions.py` | |
@@ -181,7 +194,7 @@ roles, is an open question of the store.
 | the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — which runs the store's hook and hands it what the other mechanisms' hook lines print: the installer's, the harness mechanism's; and, last, its own line, the local time with its offset | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
 | the refusal of a message to another session without its wait line, which Claude Code's shelf here wires before a send | `.agents/scripts/gw/before_send.py` | `session` |
 | the interpreter record the wrapper reads, made by the link step | `.agents/scripts/gw/harness.py` | `harness` |
-| the rows' script, for each session's row | `.agents/scripts/gw/sessions.py` | `session` |
+| the rows' script, for each session's row and the table of the tree's roles | `.agents/scripts/gw/sessions.py` | `session` |
 | <straw-dog question="q-2zouxq">the ticket maintainer, for the live tickets the counters count and the path reads</straw-dog> | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the product document's reader, for how much of each answer is built, which the path shows | `.agents/scripts/gw/product.py` | `product` |
 | the roadmap's keeper — its rows the path prints first, once the person has ordered the work | `.agents/skills/pathfinder/SKILL.md` | `pathfinder` |

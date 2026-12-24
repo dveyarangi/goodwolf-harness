@@ -16,6 +16,7 @@ It stays where it is, closed or not, and is never deleted.
 - **part of** q-m4x2pq
 - **depends on** q-c3vn5h, q-r2zt6k
 - **state** closed:decided, suspect
+- **role** Storage
 - **owner** [01-0090.0030 the-outcome-it-names](../tickets/01-0090.0030-the-outcome-it-names.md)
 - **answer** [the ADR](../adr/0009-the-decision-it-records.md) — the user, 2026-09-28
 - **realizes** A7 "The question store"
@@ -31,7 +32,9 @@ It stays where it is, closed or not, and is never deleted.
 
 **The parts** are the script's to write, never a hand's. Every part but **state** is optional, and
 a closed entry carries its **answer**. **realizes** is the trace link, kept as written and never
-resolved; a question without one carries its nearest ancestor's. **rung** is the question's
+resolved; a question without one carries its nearest ancestor's. **role** is the role that answers
+for the question, one the tree's table of roles names, written only where it differs from the
+parent's; `none` where the parent has a role and the question has none. **rung** is the question's
 highest rung on each ladder it touches, `<ladder>: <rung>`, comma-separated, each ladder once; the
 rungs' names and order are each ladder's. **asks** is `the person, <date>`: an open question
 waiting on the person's decision, shown by every wake until it is answered or its wait is

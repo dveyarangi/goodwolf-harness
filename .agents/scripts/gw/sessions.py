@@ -31,7 +31,8 @@ with its answer — the store may stand without this script, the row on the stor
 answers; `--name` writes the name of a session that holds a role on its row, and `--drop-name`
 wipes it, on the person's word; `--cut` lists, for a part about to be cut at a question, what
 every running session carries — its position, its unit, each wait its window marks — and writes
-nothing; `--check` is the rows' maintainer, format never content.
+nothing; `--check` is the rows' maintainer, format never content, and that of the table of the
+tree's roles, which `roles` reads for the question script and for the check.
 """
 
 from __future__ import annotations
@@ -761,6 +762,101 @@ def records(root: Path) -> list[str]:
     return named
 
 
+# --- the roles ----------------------------------------------------------------------------------
+
+# The tree's own rules, beside its entry file, which hold the table of its roles where it has any.
+LOCAL_RULES = "local.rules.md"
+_ROLES_HEAD = ["role", "session", "zone"]
+# What the session cell of a role no session holds says.
+_NO_SESSION = "—"
+_DASHES = re.compile(r"^:?-+:?$")
+
+
+@dataclass(frozen=True)
+class RolesTable:
+    """The roles of a tree, each with the session its row names, or `None` where none holds it;
+    and what is wrong with the table, each fault with its line. A row that is wrong is still read
+    for its role; a file that cannot be read holds no role and one fault."""
+
+    held: dict[str, str | None]
+    faults: list[tuple[int | None, str]]
+
+    @property
+    def readable(self) -> bool:
+        return bool(self.held) or not self.faults
+
+
+def roles(root: Path) -> RolesTable | None:
+    """The table of the tree's roles, or `None` where its local rules hold none. A rule's number
+    and title are each tree's own, so the table is found by its header alone, outside a fenced
+    block; the first line that is not a row ends it (docs/architecture.md: "Question store"). A
+    fault is returned and never raised: a call reads the table after its write too."""
+    path = root / LOCAL_RULES
+    if not path.is_file():
+        return None
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except UnicodeDecodeError:
+        return RolesTable({}, [(None, "is not UTF-8, so the table of roles cannot be read")])
+    except OSError as error:
+        return RolesTable({}, [(None, f"cannot be read for the table of roles: {error}")])
+    heads = [at for at, cells in _table_rows(lines) if cells == _ROLES_HEAD]
+    if not heads:
+        return None
+    held: dict[str, str | None] = {}
+    faults: list[tuple[int | None, str]] = [
+        (at, f"holds a second table of roles, the first at line {heads[0]}") for at in heads[1:]
+    ]
+    for at, cells in _under_head(lines, heads[0]):
+        role, session = (cells + ["", ""])[:2]
+        if len(cells) != len(_ROLES_HEAD):
+            faults.append((at, f"the row of {role or 'a role'} has {len(cells)} cells, not {len(_ROLES_HEAD)}"))
+        elif not role:
+            faults.append((at, "a row of the table of roles names no role"))
+        elif role in held:
+            faults.append((at, f"the role {role} stands on two rows"))
+        elif role == "none":
+            faults.append((at, "a role is called `none`, and `none` says that a question has no role"))
+        elif not session:
+            faults.append((at, f"the row of {role} names no session; `{_NO_SESSION}` where none holds it"))
+        if role and role != "none":
+            held.setdefault(role, None if session in ("", _NO_SESSION) else session)
+    return RolesTable(held, sorted(faults, key=lambda fault: fault[0] or 0))
+
+
+def _table_rows(lines: list[str]) -> list[tuple[int, list[str]]]:
+    """Every line outside a fenced block that is a table's row, with its number and its cells. An
+    escaped bar ends no cell."""
+    from questions import _CELL_END, _FENCE  # noqa: PLC0415
+
+    rows_found = []
+    fenced = False
+    for at, line in enumerate(lines, 1):
+        if _FENCE.match(line):
+            fenced = not fenced
+        elif not fenced and line.strip().startswith("|"):
+            cells = _CELL_END.split(line.strip()[1:])
+            if not cells[-1].strip():
+                cells.pop()
+            rows_found.append((at, [cell.strip().replace("\\|", "|") for cell in cells]))
+    return rows_found
+
+
+def _under_head(lines: list[str], head: int) -> list[tuple[int, list[str]]]:
+    """The rows standing unbroken under a header, the line of dashes below it aside, up to the
+    next header."""
+    found = []
+    for at, cells in _table_rows(lines):
+        if at <= head:
+            continue
+        if at != head + 1 + len(found) or cells == _ROLES_HEAD:
+            break
+        found.append((at, cells))
+    if found and found[0][1] and all(_DASHES.match(cell) for cell in found[0][1]):
+        found = found[1:]
+    return found
+
+
 # --- the check ----------------------------------------------------------------------------------
 
 
@@ -769,9 +865,8 @@ def check(root: Path, index: dict) -> tuple[list, list, list]:
     diagnostic; a running session whose question closed under it is a finding, shown in that
     session's next window. A silent session is no finding — the next wake ends it, or it bears a
     name and sleeps. One name borne
-    by two rows is a diagnostic.
-    TODO q-jz3mlm: once the table of which session holds which role exists, a named row the table
-    does not name is reported too."""
+    by two rows is a diagnostic, and so is each fault of the table of roles.
+    TODO q-jz3mlm: a named row the table of roles does not name is reported too, read by `roles`."""
     from questions import Diagnostic, Finding  # noqa: PLC0415
 
     sessions, problems, unreadable = rows(root)
@@ -786,6 +881,8 @@ def check(root: Path, index: dict) -> tuple[list, list, list]:
         for held_row in sessions
         if held_row.name and (others := [other.tag for other in sessions if other.name == held_row.name and other.tag != held_row.tag])
     ]
+    table = roles(root)
+    problems += [Diagnostic(LOCAL_RULES, line, fault) for line, fault in (table.faults if table else [])]
     findings = [
         Finding(held_row.record, held_row.line, f"{held_row.tag} stands at {question_named(index, held_row.current)}, which is closed")
         for held_row in sessions

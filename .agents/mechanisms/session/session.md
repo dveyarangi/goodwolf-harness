@@ -73,6 +73,14 @@ beyond what they are used for below.</straw-dog>
 running sessions, their positions and the unit each holds. <straw-dog question="q-2gw24v">A host may let one session message another; the method uses it to tell a holder its unit was taken, a session what another found or opened in the subtree of the question it stands on or in the unit it holds *(the user, 2026-10-25)*, and a session a question or what it must act on or would go wrong without, as S10 (what one session writes to another) lists them, a session that holds a role written to asleep *(the user, 2026-11-16)*. It relies on it for nothing.</straw-dog> One folder in
 the working tree is how they see each other, so sessions that do not share the directory do not.
 
+**The table of roles.** A tree that has roles holds them in its `local.rules.md`, in one table
+headed `| role | session | zone |`, a row to a role: the session by the name its row bears, `—` where
+none holds the role, and the zone in the project's words. `roles` in the session script is its one
+reader, finding it by the header outside any fenced block, since the rule it stands in is numbered
+and titled by the project; what is wrong with the table — a second one, a row of other than three
+cells, an empty role or session, a role on two rows or called `none`, a file that cannot be read —
+fails the rows' check. A tree with no table has no roles, and nothing here asks for one.
+
 **Free unless locked.** A session is not of one method: the question it stands on names its root,
 the root its method, and a free session runs whichever ring that is. A setting at its start may
 lock it to one method, and <straw-dog question="q-p4sdnv">a role may grant its skill set and rights; the row admits both as a
@@ -116,7 +124,7 @@ before a send to another session, which `before_send.py` answers.
 | a recall re-ranks nothing another running session is on | `.agents/skills/recall/SKILL.md` | |
 | a commit holds one session's work alone | `.agents/skills/commit/SKILL.md` | |
 | an agent's commit that names no paths is stopped by Git, in a clone whose `pre-commit` calls the script | `.agents/scripts/gw/pre_commit.sh` | |
-| checking the rows | `.agents/scripts/gw/sessions.py` | |
+| checking the rows and the table of roles | `.agents/scripts/gw/sessions.py` | |
 | a chat resumed under a new id its host does not keep steady | — | <straw-dog question="q-ou6kps">not yet</straw-dog> |
 | sessions reaching each other beyond one working directory | — | <straw-dog question="q-2gw24v">not yet</straw-dog> |
 | a session locked to one method, or started with a role | — | <straw-dog question="q-p4sdnv">not yet</straw-dog> |
@@ -168,6 +176,8 @@ before a send to another session, which `before_send.py` answers.
   cutting a part, at S12 (a part cut for a session takes what the others carry for it): every
   running session's position, its unit and the waits its window marks, those inside the part
   marked so. It writes nothing.
+- **The reading of the table of roles**, `roles` — *what exists* — read by the question script, which
+  admits a question's role by it and names the session that holds one, and by the rows' check.
 - **The sign of life**, outside the tree — *what exists* — its time read by the rows' script alone, to
   tell a silent session from a quiet one, and for the window to say when another was last seen; a
   start or a compaction empties it, itself a sign of life. Its file holds the question script's

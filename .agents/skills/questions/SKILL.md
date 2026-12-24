@@ -40,6 +40,11 @@ lists of the questions' entries, where a decision sits until it has a home.
 **A question's rung.** `questions.py rung q-N '<ladder>: <rung>, ...' --session <tag>`; raise it
 when a higher decision turns up, never lower it — the person may.
 
+**A question's role**, where the tree's local rules hold a table of roles: the role whose zone the
+answer falls in, read from what the question decides, never from who raised it; `none` where no
+zone takes it. One other than its parent's is given at `open`, `--role <role>`, or later by
+`role q-N <role>`; where the call says to tell a session, tell it the question and its record.
+
 **A request** to build X: open *how to build X?* under the question X answers once X is accepted;
 the ticket's plan answers it. A trivial request is settled by doing it.
 

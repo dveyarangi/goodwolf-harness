@@ -22,6 +22,8 @@ import sessions
 
 STORE = "docs/questions"
 DESKTOP_ID = "CLAUDE_CODE_HOST_SESSION_ID"
+LOCAL_RULES = "local.rules.md"
+ROLES_HEAD = "| role | session | zone |"
 
 
 def remember_windows_in_the_case(case: unittest.TestCase) -> None:
@@ -2496,6 +2498,573 @@ class TheRung(Declared):
 
         self.assertEqual(1, len(problems), problems)
         self.assertIn("not a rung", problems[0])
+
+
+class Roles(Declared):
+    """The fixed store in a tree whose local rules hold the table of roles, for the roles' tests."""
+
+    HELD = (("Keeper", "Keeper"), ("Method", "Method"), ("Landing", "—"))
+
+    def table(self, *held: tuple[str, str]) -> None:
+        rows = [f"| {role} | {session} | what it works |" for role, session in held]
+        self.write(LOCAL_RULES, "\n".join(["# Local", "", "Each role stands once.", "", ROLES_HEAD, "|---|---|---|", *rows, "", "After it."]) + "\n")
+
+    def mark(self, stem: str, role: str) -> None:
+        """Writes the mark by hand, as the store's own writer would leave it."""
+        text = self.entry_text(stem)
+        state = next(line for line in text.splitlines() if line.startswith("- **state** "))
+        self.write(f"{STORE}/{stem}.md", text.replace(state, f"{state}\n- **role** {role}"))
+
+    def role(self, identity: str) -> str | None:
+        return questions.role_of(questions.read_store(self.root).index, identity)
+
+
+class TheRoleRead(Roles):
+    """A question answers to its parent's role unless it carries its own, and only the difference
+    is written (docs/architecture.md: "Question store")."""
+
+    def test_a_question_without_a_mark_has_its_parents_role_and_the_nearer_mark_wins(self) -> None:
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0002-what-an-entry-holds", "Method")
+
+        self.assertEqual(
+            ["Keeper", "Method", "Keeper", "Method", "Method", None],
+            [self.role(each) for each in ("q-0001", "q-0002", "q-0003", "q-0004", "q-0008", "q-0010")],
+        )
+
+    def test_none_written_under_a_role_is_no_role_for_it_and_its_children(self) -> None:
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0002-what-an-entry-holds", "none")
+
+        self.assertEqual([None, None, "Keeper"], [self.role(each) for each in ("q-0002", "q-0004", "q-0003")])
+
+    def test_a_mark_written_empty_is_passed_over(self) -> None:
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0002-what-an-entry-holds", "")
+
+        self.assertEqual("Keeper", self.role("q-0004"))
+
+    def test_a_cycle_in_part_of_ends_with_no_role(self) -> None:
+        self.question("q-0014-one-way", "One way?", "q-0015")
+        self.question("q-0015-and-back", "And back?", "q-0014")
+
+        self.assertIsNone(self.role("q-0014"))
+
+    def test_another_call_leaves_the_mark_as_it_was(self) -> None:
+        self.mark("q-0004-which-parts-are-optional", "Method")
+        self.called("lean", "q-0004", "eight")
+        written = self.entry_text("q-0004-which-parts-are-optional")
+
+        self.called("lean", "q-0004", "nine")
+
+        self.assertEqual(written.replace("eight", "nine"), self.entry_text("q-0004-which-parts-are-optional"))
+        self.assertEqual("Method", self.part("q-0004-which-parts-are-optional", "role"))
+
+    def test_the_tree_says_the_role_where_it_is_drawn_from_and_where_a_mark_stands(self) -> None:
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0004-which-parts-are-optional", "Method")
+        self.mark("q-0003-how-is-a-subtree-archived", "none")
+
+        _, whole = self.said("--tree")
+        _, under = self.said("--tree", "q-0002")
+
+        self.assertEqual(
+            [
+                "q-0001 [open] Which store holds the questions?  (role: Keeper)",
+                "  q-0002 [open] What an entry holds?  ~ eight parts",
+                "    q-0004 [open] Which parts are optional?  (role: Method)",
+            ],
+            whole.splitlines()[:3],
+        )
+        self.assertIn("  q-0003 [open] How is a subtree archived?  (role: none)", whole.splitlines())
+        self.assertEqual("q-0010 [open] How do sessions reach each other?", whole.splitlines()[-1])
+        self.assertEqual("q-0002 [open] What an entry holds?  ~ eight parts  (role: Keeper)", under.splitlines()[0])
+
+    def test_the_window_and_the_wake_draw_as_without_marks(self) -> None:
+        def drawn() -> list[str]:
+            return [self.said("--window", "--session", "s-alpha", "--full")[1], self.said("--wake", "--session", "s-alpha")[1]]
+
+        plain = drawn()
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0004-which-parts-are-optional", "Method")
+
+        self.assertEqual(plain, drawn())
+
+
+class TheRolesTable(Roles):
+    """The table of a tree's roles, found in its local rules by its header alone
+    (docs/architecture.md: "Question store")."""
+
+    def faults(self) -> list[str]:
+        return [fault for _, fault in sessions.roles(self.root).faults]
+
+    def rows(self, *rows: str) -> None:
+        self.write(LOCAL_RULES, "\n".join(["Prose before.", ROLES_HEAD, "|---|---|---|", *rows, "Prose after.", "| not | a | role |"]) + "\n")
+
+    def test_a_tree_with_no_local_rules_or_no_table_in_them_has_none(self) -> None:
+        self.assertIsNone(sessions.roles(self.root))
+        self.write(LOCAL_RULES, "# Local\n\n| rung | a decision |\n|---|---|\n| code | writing |\n")
+        self.assertIsNone(sessions.roles(self.root))
+
+    def test_each_role_with_the_session_that_holds_it_from_between_a_rules_prose(self) -> None:
+        self.write(
+            LOCAL_RULES,
+            '<rule id="L13">\nEach role stands once.\n\n|role |  session| zone |\n| --- | :-: | ---: |\n'
+            "| Keeper | Kay | the store, `a \\| b` |\n| Landing | — | main |\nMore prose.\n| Third | row | outside |\n</rule>\n",
+        )
+
+        table = sessions.roles(self.root)
+
+        self.assertEqual({"Keeper": "Kay", "Landing": None}, table.held)
+        self.assertEqual([], table.faults)
+
+    def test_a_table_whose_first_column_alone_is_role_is_another_table(self) -> None:
+        self.write(LOCAL_RULES, "| role | rights | zone |\n|---|---|---|\n| Keeper | all | the store |\n")
+
+        self.assertIsNone(sessions.roles(self.root))
+
+    def test_a_file_the_system_will_not_open_is_one_fault_and_no_role(self) -> None:
+        self.rows("| Keeper | Kay | the store |")
+
+        with mock.patch.object(Path, "read_text", side_effect=PermissionError("held by another program")):
+            table = sessions.roles(self.root)
+
+        self.assertEqual(({}, False), (table.held, table.readable))
+        self.assertIn("held by another program", table.faults[0][1])
+
+    def test_a_table_in_a_fence_is_a_sample(self) -> None:
+        self.write(LOCAL_RULES, f"```\n{ROLES_HEAD}\n|---|---|---|\n| Keeper | Kay | the store |\n```\n")
+
+        self.assertIsNone(sessions.roles(self.root))
+
+    def test_each_fault_is_said_with_its_line_and_the_rows_are_still_read(self) -> None:
+        for row, fault in (
+            ("| Method | Mia |", "2 cells, not 3"),
+            ("| Method | Mia | rules | more |", "4 cells, not 3"),
+            ("| | Mia | rules |", "names no role"),
+            ("| Method | | rules |", "Method names no session"),
+            ("| Keeper | Mia | rules |", "Keeper stands on two rows"),
+            ("| none | Mia | rules |", "`none` says that a question has no role"),
+            (ROLES_HEAD, "a second table of roles"),
+        ):
+            with self.subTest(row=row):
+                self.rows("| Keeper | Kay | the store |", row)
+
+                table = sessions.roles(self.root)
+
+                self.assertEqual("Kay", table.held["Keeper"])
+                self.assertEqual([4 + 1], [line for line, _ in table.faults])
+                self.assertIn(fault, self.faults()[0])
+
+    def test_a_second_table_further_down_is_a_fault(self) -> None:
+        self.rows("| Keeper | Kay | the store |", "", ROLES_HEAD, "|---|---|---|", "| Method | Mia | rules |")
+
+        self.assertEqual(1, len(self.faults()), self.faults())
+        self.assertIn("a second table of roles", self.faults()[0])
+
+    def test_a_fault_fails_the_check_and_a_file_not_in_utf_8_is_one(self) -> None:
+        self.rows("| Keeper | Kay |")
+        status, report = self.run_check()
+        self.assertEqual(1, status)
+        self.assertEqual([(LOCAL_RULES, 4)], [(note["record"], note["line"]) for note in report["diagnostics"]])
+
+        (self.root / LOCAL_RULES).write_bytes(ROLES_HEAD.encode() + b"\n| \xff | Kay | the store |\n")
+        self.mark("q-0004-which-parts-are-optional", "Keeper")
+        status, report = self.run_check()
+        self.assertEqual(1, status)
+        self.assertEqual([LOCAL_RULES], [note["record"] for note in report["diagnostics"]])
+        self.assertIn("not UTF-8", report["diagnostics"][0]["problem"])
+
+
+class TheRolesChecked(Roles):
+    """The check refuses a mark the table lacks, and finds the open questions no role holds."""
+
+    def said_of(self, word: str) -> list[str]:
+        return [note.finding for note in self.checked().findings if word in note.finding]
+
+    def test_a_mark_the_table_lacks_fails_until_the_row_is_there_on_a_closed_question_too(self) -> None:
+        for stem in ("q-0004-which-parts-are-optional", "q-0005-is-the-id-a-path"):
+            self.mark(stem, "Method")
+        self.table(("Keeper", "Keeper"))
+
+        status, report = self.run_check()
+
+        self.assertEqual(1, status)
+        self.assertEqual(2, len(report["diagnostics"]), report["diagnostics"])
+        for note in report["diagnostics"]:
+            self.assertIn("role is `Method`, which the table of roles in local.rules.md does not name", note["problem"])
+
+        self.table(*self.HELD)
+        self.assertEqual([], self.problems())
+        self.assertEqual(0, self.run_check()[0])
+
+    def test_a_mark_in_a_tree_with_no_table_fails(self) -> None:
+        for role in ("Method", "none"):
+            with self.subTest(role=role):
+                self.seed()
+                self.mark("q-0004-which-parts-are-optional", role)
+
+                self.assertEqual(1, len(self.problems()), self.problems())
+                self.assertIn("holds no table of roles", self.problems()[0])
+
+    def test_an_empty_mark_is_a_diagnostic_and_none_is_not(self) -> None:
+        self.table(*self.HELD)
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0002-what-an-entry-holds", "none")
+        self.assertEqual([], self.problems())
+
+        self.mark("q-0004-which-parts-are-optional", "")
+
+        self.assertEqual(1, len(self.problems()), self.problems())
+        self.assertIn("role is empty", self.problems()[0])
+
+    def test_a_mark_that_repeats_its_parents_role_is_found(self) -> None:
+        self.table(*self.HELD)
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0004-which-parts-are-optional", "Keeper")
+        self.mark("q-0010-how-do-sessions-reach-each-other", "none")
+        self.mark("q-0003-how-is-a-subtree-archived", "Method")
+
+        found = self.said_of("repeats")
+
+        self.assertEqual(["q-0004", "q-0010"], [line.split()[0] for line in found])
+        self.assertEqual(0, self.run_check()[0])
+
+    def test_a_mark_the_table_lacks_is_never_advised_a_call_that_would_be_refused(self) -> None:
+        self.table(*self.HELD)
+        self.mark("q-0001-which-store-holds-the-questions", "Gone")
+        self.mark("q-0004-which-parts-are-optional", "Gone")
+
+        self.assertEqual(2, len(self.problems()), self.problems())
+        self.assertEqual([], self.said_of("repeats"))
+
+    def test_the_open_questions_no_role_holds_are_found_by_the_topmost_of_each_stretch(self) -> None:
+        self.table(*self.HELD)
+
+        self.assertEqual([("q-0001", "5 open questions"), ("q-0010", "1 open question")], self.stretches())
+
+        self.mark("q-0002-what-an-entry-holds", "Keeper")
+        self.assertEqual([("q-0001", "3 open questions"), ("q-0010", "1 open question")], self.stretches())
+
+        self.mark("q-0001-which-store-holds-the-questions", "Method")
+        self.mark("q-0010-how-do-sessions-reach-each-other", "Method")
+        self.assertEqual([], self.stretches())
+
+        self.mark("q-0003-how-is-a-subtree-archived", "none")
+        self.assertEqual([("q-0003", "2 open questions")], self.stretches())
+
+    def stretches(self) -> list[tuple[str, str]]:
+        found = [re.match(r"(\S+) .*: (\d+ open questions?)", line) for line in self.said_of("no role")]
+        return [(each.group(1), each.group(2)) for each in found]
+
+    def test_a_stretch_runs_through_a_closed_question_it_does_not_count(self) -> None:
+        self.table(*self.HELD)
+        self.mark("q-0001-which-store-holds-the-questions", "Keeper")
+        self.mark("q-0008-is-the-lean-optional", "none")
+        self.question("q-0014-still-open-below", "Still open below?", "q-0008")
+
+        self.assertEqual([("q-0008", "1 open question"), ("q-0010", "1 open question")], self.stretches())
+
+    def test_a_tree_with_no_table_is_told_of_no_role(self) -> None:
+        self.assertEqual([], self.said_of("role"))
+
+
+Q1, Q2, Q3, Q4, Q7, Q10 = (
+    "q-0001-which-store-holds-the-questions",
+    "q-0002-what-an-entry-holds",
+    "q-0003-how-is-a-subtree-archived",
+    "q-0004-which-parts-are-optional",
+    "q-0007-who-moves-a-subtree",
+    "q-0010-how-do-sessions-reach-each-other",
+)
+
+
+class TheRoleGiven(Roles):
+    """`open --role` and `role` write a question's role, and no call leaves a mark repeating the
+    parent's role (docs/architecture.md: "Question store")."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.table(*self.HELD)
+        self.mark(Q1, "Keeper")
+
+    def marks(self, *stems: str) -> list[str | None]:
+        return [self.part(stem, "role") for stem in stems]
+
+    def test_role_writes_a_mark_only_where_it_differs_from_the_parents_role(self) -> None:
+        self.called("role", "q-0004", "Method")
+        self.assertEqual("Method", self.part(Q4, "role"))
+        self.assertEqual("Method", self.role("q-0008"))
+
+        self.called("role", "q-0004", "Keeper")
+        self.assertIsNone(self.part(Q4, "role"))
+        self.assertEqual("Keeper", self.role("q-0008"))
+
+    def test_role_none_is_written_under_a_role_and_taken_off_a_root(self) -> None:
+        self.called("role", "q-0004", "none")
+        self.assertEqual("none", self.part(Q4, "role"))
+        self.assertIsNone(self.role("q-0004"))
+
+        self.called("role", "q-0001", "none")
+        self.assertEqual([None, None], self.marks(Q1, Q4))
+
+    def test_a_question_that_already_has_the_role_is_said_to_and_nothing_is_written(self) -> None:
+        self.mark(Q4, "Method")
+        for identity, role in (("q-0002", "Keeper"), ("q-0004", "Method"), ("q-0010", "none")):
+            with self.subTest(identity=identity):
+                untouched = self.snapshot()
+
+                said = self.called("role", identity, role)
+
+                self.assertEqual(untouched, self.snapshot())
+                self.assertIn("nothing written", said)
+                self.assertEqual(1, len(said.splitlines()), said)
+
+    def test_a_closed_question_takes_a_role_and_loses_a_bad_mark(self) -> None:
+        self.mark("q-0005-is-the-id-a-path", "Gone")
+        self.assertEqual(1, self.run_check()[0])
+
+        self.called("role", "q-0005", "Keeper")
+
+        self.assertIsNone(self.part("q-0005-is-the-id-a-path", "role"))
+        self.assertEqual(0, self.run_check()[0])
+
+    def test_an_empty_mark_is_taken_off_by_the_parents_role(self) -> None:
+        self.mark(Q4, "")
+
+        self.called("role", "q-0004", "Keeper")
+
+        self.assertIsNone(self.part(Q4, "role"))
+
+    def test_open_writes_the_role_given_only_where_it_differs(self) -> None:
+        self.called("open", "Another roles?", "--under", "q-0004", "--role", "Method")
+        self.called("open", "The parents own?", "--under", "q-0004", "--role", "Keeper")
+        self.called("open", "Said nothing?", "--under", "q-0004")
+        self.called("open", "Nobodys?", "--under", "q-0004", "--role", "none")
+        self.called("open", "A root with a role?", "--role", "Method")
+
+        self.assertEqual(
+            ["Method", None, None, "none", "Method"],
+            self.marks("q-open2a-another-roles", "q-open3a-the-parents-own", "q-open4a-said-nothing",
+                       "q-open5a-nobodys", "q-open6a-a-root-with-a-role"),
+        )
+
+    def test_a_parents_role_moves_unmarked_children_and_leaves_a_marked_one_its_role(self) -> None:
+        self.mark(Q4, "Method")
+
+        self.called("role", "q-0002", "Landing")
+
+        self.assertEqual(["Landing", "Method"], [self.role("q-0002"), self.role("q-0004")])
+        self.assertEqual("Method", self.part(Q4, "role"))
+
+    def test_a_mark_the_parents_new_role_repeats_is_taken_off(self) -> None:
+        self.mark(Q4, "Method")
+
+        self.called("role", "q-0002", "Method")
+
+        self.assertEqual(["Method", None], self.marks(Q2, Q4))
+        self.assertEqual("Method", self.role("q-0004"))
+
+    def test_a_mark_the_new_parent_repeats_is_taken_off_at_a_move(self) -> None:
+        self.mark(Q4, "Method")
+        self.mark(Q3, "Method")
+
+        self.called("move", "q-0004", "--under", "q-0003")
+
+        self.assertIsNone(self.part(Q4, "role"))
+        self.assertEqual("Method", self.role("q-0004"))
+
+    def test_a_mark_the_question_opened_between_repeats_is_taken_off(self) -> None:
+        self.mark(Q4, "Method")
+
+        self.called("open", "Between them?", "--between", "q-0002", "q-0004", "--role", "Method")
+
+        self.assertEqual(["Method", None], self.marks("q-open2a-between-them", Q4))
+        self.assertEqual("Method", self.role("q-0004"))
+
+    def test_a_mark_that_repeated_before_the_call_is_left_until_the_call_names_it(self) -> None:
+        self.mark(Q4, "Keeper")
+
+        self.called("role", "q-0003", "Method")
+        self.assertEqual("Keeper", self.part(Q4, "role"))
+
+        self.called("role", "q-0004", "Keeper")
+        self.assertIsNone(self.part(Q4, "role"))
+
+        self.mark(Q4, "Keeper")
+        self.called("lean", "q-0004", "eight")
+        self.assertIsNone(self.part(Q4, "role"))
+
+    def test_a_child_changed_meanwhile_refuses_the_call_with_its_parent_unwritten(self) -> None:
+        self.mark(Q4, "Method")
+        parent = self.entry_text(Q2)
+        theirs = self.entry_text(Q4).replace("optional?", "mandatory?")
+
+        with self.assertRaises(questions.Refused):
+            questions.declare(
+                self.root, "s-alpha", [questions.Clause("roles", "q-0002", text="Method")], TODAY,
+                between=lambda: self.write(f"{STORE}/{Q4}.md", theirs), now=NOW,
+            )
+
+        self.assertEqual([parent, theirs], [self.entry_text(Q2), self.entry_text(Q4)])
+
+    def test_a_role_the_table_lacks_is_refused_naming_those_it_has(self) -> None:
+        for argv in (("role", "q-0004", "Metod"), ("open", "Another?", "--under", "q-0004", "--role", "Metod"), ("role", "q-0004", "")):
+            with self.subTest(argv=argv):
+                self.assertRefused("names Keeper, Method, Landing", *argv)
+
+    def test_a_wrong_table_refuses_a_role_and_not_none(self) -> None:
+        self.table(("Keeper", "Keeper"), ("Method", "Method"), ("Method", "Mia"))
+
+        self.assertRefused("line 9: the role Method stands on two rows", "role", "q-0004", "Method")
+        self.called("role", "q-0004", "none")
+
+        self.assertEqual("none", self.part(Q4, "role"))
+
+    def test_a_tree_with_no_table_refuses_every_role_and_says_what_makes_one(self) -> None:
+        (self.root / LOCAL_RULES).unlink()
+
+        for role in ("Method", "none"):
+            for argv in (("role", "q-0004", role), ("open", "Another?", "--under", "q-0004", "--role", role)):
+                with self.subTest(argv=argv):
+                    self.assertRefused("a table headed `| role | session | zone |`", *argv)
+
+
+class WhatARoleSays(Roles):
+    """A call says each role it changed, whom to tell, and asks where the role or the place is in doubt."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.table(*self.HELD)
+        self.mark(Q1, "Keeper")
+
+    def said_of_roles(self, *argv: str) -> list[str]:
+        return [line for line in self.called(*argv).splitlines() if not line.startswith(("wrote ", "opened "))]
+
+    def bearing(self, tag: str, name: str) -> None:
+        sessions.take_name(self.root, tag, name, NOW)
+
+    def test_a_move_across_roles_names_the_moved_and_the_unmarked_under_it(self) -> None:
+        self.mark(Q10, "Method")
+        self.mark("q-0013-does-the-mover-repair-links", "Landing")
+
+        self.assertEqual(
+            ["role changed: q-0003 How is a subtree archived? — Keeper → Method",
+             "role changed: q-0007 Who moves a subtree? — Keeper → Method",
+             "role changed: q-0009 Are twins found by embeddings? — Keeper → Method"],
+            self.said_of_roles("move", "q-0003", "--under", "q-0010"),
+        )
+
+    def test_a_move_within_one_role_says_nothing_of_roles(self) -> None:
+        self.assertEqual([], self.said_of_roles("move", "q-0007", "--under", "q-0002"))
+
+    def test_a_move_to_the_root_leaves_no_role(self) -> None:
+        self.assertEqual(
+            ["role changed: q-0007 Who moves a subtree? — Keeper → none",
+             "role changed: q-0013 Does the mover repair links? — Keeper → none"],
+            self.said_of_roles("move", "q-0007", "--to-root"),
+        )
+
+    def test_open_between_names_the_child_it_seated_under_another_role(self) -> None:
+        said = self.said_of_roles("open", "Between them?", "--between", "q-0002", "q-0004", "--role", "Method")
+
+        self.assertEqual(
+            ["role changed: q-0004 Which parts are optional? — Keeper → Method",
+             "role changed: q-0008 Is the lean optional? — Keeper → Method"],
+            said[:2],
+        )
+
+    def test_a_mark_taken_off_a_question_the_call_did_not_name_is_said(self) -> None:
+        self.mark(Q4, "Method")
+
+        said = self.said_of_roles("role", "q-0002", "Method")
+
+        self.assertIn("mark taken off: q-0004 Which parts are optional?, whose parent now has its role, Method", said)
+        self.assertNotIn("role changed: q-0004", "\n".join(said))
+
+        self.assertNotIn("mark taken off", "\n".join(self.said_of_roles("role", "q-0002", "Keeper")))
+
+    def test_the_holder_of_the_role_given_is_named_to_be_told(self) -> None:
+        self.bearing("s-beta", "Method")
+
+        for argv in (("role", "q-0004", "Method"), ("open", "Another?", "--under", "q-0002", "--role", "Method")):
+            with self.subTest(argv=argv):
+                self.assertIn("tell session Method s-beta: Method is the role it holds", self.said_of_roles(*argv))
+
+    def test_a_holder_not_running_and_a_role_no_session_holds_are_said_so(self) -> None:
+        self.assertIn(
+            "Method is held by session Method, and no running session bears that name", self.said_of_roles("role", "q-0004", "Method")
+        )
+        self.assertIn("Landing is held by no session", self.said_of_roles("role", "q-0003", "Landing"))
+
+    def test_a_holder_whose_session_ended_is_not_told(self) -> None:
+        self.bearing("s-beta", "Method")
+        row = next(each.record for each in sessions.rows(self.root)[0] if each.tag == "s-beta")
+        self.write(row, self.read(row).replace("running", "ended", 1))
+
+        self.assertIn(
+            "Method is held by session Method, and no running session bears that name", self.said_of_roles("role", "q-0004", "Method")
+        )
+
+    def test_a_mark_in_a_cycle_is_kept_since_the_parents_role_is_its_own(self) -> None:
+        self.write(f"{STORE}/{Q1}.md", self.entry_text(Q1).replace("- **state** ", "- **part of** q-0002\n- **state** ", 1))
+
+        self.assertEqual([], self.said_of_roles("lean", "q-0001", "a lean"))
+
+        self.assertEqual("Keeper", self.part(Q1, "role"))
+
+    def test_the_callers_own_role_is_told_to_nobody(self) -> None:
+        self.bearing("s-alpha", "Method")
+
+        self.assertEqual([], [line for line in self.said_of_roles("role", "q-0004", "Method") if "held" in line or "tell" in line])
+
+    def test_a_role_other_than_the_parents_asks_whether_it_is_a_part_or_a_dependency(self) -> None:
+        asked = "a part of it, or something it waits on"
+
+        def asks(*argv: str) -> list[str]:
+            return [line for line in self.said_of_roles(*argv) if asked in line]
+
+        self.assertEqual(1, len(asks("role", "q-0004", "Method")))
+        under = asks("open", "Another?", "--under", "q-0002", "--role", "Method")
+        self.assertEqual(1, len(under))
+        self.assertIn("q-0002 What an entry holds?", under[0])
+        self.assertIn("Keeper", under[0])
+        for argv in (
+            ("open", "Same?", "--under", "q-0002", "--role", "Keeper"),
+            ("open", "Nobodys?", "--under", "q-0002", "--role", "none"),
+            ("open", "Under no role?", "--under", "q-0010", "--role", "Method"),
+            ("open", "A root?", "--role", "Method"),
+            ("open", "Said nothing?", "--under", "q-0002"),
+        ):
+            with self.subTest(argv=argv):
+                self.assertEqual([], asks(*argv))
+
+    def test_open_with_no_role_says_the_one_it_has_and_how_to_give_another(self) -> None:
+        self.assertEqual(
+            ["q-open2a has its parent's role, Keeper; where another role answers for it, `role q-open2a <role>`"],
+            self.said_of_roles("open", "Said nothing?", "--under", "q-0002"),
+        )
+        self.assertEqual(
+            ["q-open3a has no role; `role q-open3a <role>` gives one, of Keeper, Method, Landing"],
+            self.said_of_roles("open", "A root?"),
+        )
+
+    def test_open_over_a_wrong_table_writes_and_says_the_table_is_wrong(self) -> None:
+        self.table(("Method", "Method"), ("Method", "Mia"))
+
+        said = self.said_of_roles("open", "Said nothing?", "--under", "q-0002")
+
+        self.assertTrue((self.root / STORE / "q-open2a-said-nothing.md").is_file())
+        self.assertEqual(1, len(said), said)
+        self.assertIn("line 8: the role Method stands on two rows", said[0])
+
+    def test_a_tree_with_no_table_hears_nothing_of_roles(self) -> None:
+        self.seed()
+        (self.root / LOCAL_RULES).unlink()
+
+        for argv in (("open", "Said nothing?", "--under", "q-0002"), ("move", "q-0007", "--under", "q-0002")):
+            with self.subTest(argv=argv):
+                self.assertEqual([], self.said_of_roles(*argv))
 
 
 class Refusals(Declared):
