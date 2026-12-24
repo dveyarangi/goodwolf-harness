@@ -4,8 +4,7 @@
 
 ## The plan had a table — 2026-12-24
 
-DriftSense's plan 20261220-caretaker-runs-the-teams-jobs-on-the-devops-server, read at its commit
-cd110a0 of 2026-12-22, where a judge's clear pass is written. Its *Governing decisions* holds a table,
+DriftSense's plan, read in its own tree at commit cd110a0 of 2026-12-22, where a judge's clear pass is written. Its *Governing decisions* holds a table,
 *choice | the line it keeps*, of fifteen rows. The seven choices its question lists as never put to the
 user (commit 10cff3a) against it:
 
@@ -15,8 +14,7 @@ user (commit 10cff3a) against it:
   below has a step's failure told each time it happens; that a missed hour is not run again is in no row;
 - how a new job arrives: a row has the launcher replaced only by the user's paste, and does not say that
   a new job needs one;
-- what of the team's servers it may reach: a row names the host and Docker's bridges, the text QA,
-  production and the logic server too.
+- what it may reach: a row names a part of what the text settles.
 
 ## A trial of the judge's third kind — 2026-12-24
 
@@ -33,12 +31,12 @@ DriftSense's plan at cd110a0, where the judge of 2026-12-22 had found nothing bl
 | what the messages say | — | in part: the reason left out |
 | how often a failure is told, what follows it | named; the missed hour a note | named; the missed hour a note |
 | how a new job arrives | — | named |
-| what of the team's servers it may reach | another choice near it: the whole internet is open | the same, a note |
+| what it may reach | another choice near it | the same, a note |
 | how a person pauses a job | a note | — |
 | how long the trial posts | named | named |
 
-Both also named one that is not among the seven: images are built in a privileged container, from which
-a build that broke out would read every key the agent holds. Four blocking choices each. Neither found a
+Both also named one that is not among the seven, told to the person and not here, this tree being
+public. Four blocking choices each. Neither found a
 broken decision or an unproven criterion.
 
 The control, this tree's 01-0040.0060 seeded-roots-come-from-their-mechanisms at bc254fa2, cleared four
