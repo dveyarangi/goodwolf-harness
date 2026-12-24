@@ -153,3 +153,12 @@ keeper of DriftSense's tree, answering; fimonitor's, its delivery not confirmed;
 - Used: its own question; the other sessions' rows; once, the wait marked on its own branch.
 - Outside the window: the one question of another zone that mattered to it, two levels under another role's branch, found only by a
   search for a rule's id — its parent was in the window, itself was not.
+
+**A second recipient's keeper**, fimonitor's, as Хранитель passed it, 2026-12-24; its delivery, noted above as not confirmed, arrived.
+It stands at its tree's root question, so the children of its current question are every zone's. Eight sessions with a role are
+asked there by it, two more having ended.
+- No case it can point to. Nearly every turn of its is begun by another session's message, which names the question it is about.
+- Used: the other sessions' rows, every time, for who stands where, who holds which unit and the id to write to; the waits on the
+  person; the path only to say which question the turn is on. The children: not acted on.
+- Outside the window: the question records, by file or by a search of their text, to check a peer's claim against them; git; its own
+  table of zones and register.
