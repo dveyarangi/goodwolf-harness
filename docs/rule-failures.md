@@ -1967,6 +1967,34 @@ The rollback passed 1007 tests and all eight project checks; it was independentl
 the prior state. **Disposition after this repeat:** open, struck once. A replacement preventive
 control has not been selected with the person; none is introduced by this record.
 
+**Struck 2026-12-24, in a recipient.** The plan of a load-bearing piece of work settled seven
+choices at or above the dial, and its record called them consequences of what the person had
+accepted. It passed its judges and was built. The person found the first by asking what one part
+was for. The judges read whether the work keeps the recorded decisions; none asked which of its
+choices no decision covers. The recipient names an earlier case of its own, 2026-12-14, in its own
+register: a mechanism went through sixteen review passes, and its code was written, before its
+shape reached the person.
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-6 · 2026-12-24T11:32Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is when its report reached core.
+
+**Why it did not fire.** `/plan`'s rule has each choice name the line it keeps, and the plan did:
+it named an accepted line for each and called the choice that line's consequence. Whether a
+consequence follows is the writer's own reading, and the judge is briefed to find a decision
+broken, never a choice without one.
+
+**Proposed amendment**, mechanical, the entry struck a second time — the recipient session's: a
+plan ends with a table of its choices at or above the dial, each with the person's own words and
+their date, or the word *undecided*; `passes.py --build` refuses a plan that lacks the table or
+holds an undecided row. Weighed by DriftSense's Harness session: a table cannot show a choice its
+writer did not see as one, so the judge's brief has to ask which choices are missing from it; and
+work that takes no decision at or above the dial owes no table. `/plan` and `passes.py` are the
+practice's; sent to its session 2026-12-24, and held in q-udtp6h
+does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person.
+
+**Disposition after this repeat:** open, struck twice.
+
 ## A rule was drafted into the entry file's own text, its mechanism never looked for — 2026-10-25
 
 **Source cases, retrospective extraction:**
