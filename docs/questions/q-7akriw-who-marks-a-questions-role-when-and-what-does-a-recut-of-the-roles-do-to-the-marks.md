@@ -70,10 +70,10 @@ The window:
 
 The first two of the window's need no mark and go first,
 which departs from the order agreed before, the mark and then the window, and was told to the person before
-their word. The mark waits on the table of roles, which the keeper of the local rules writes by hand now,
-its text shown to the person; asked of Хранитель 2026-12-24.
+their word. The table of roles the mark is checked against stands in the local rules *(the user,
+2026-12-25)*, and [the mark is planned](../rfc/01-0011.0100.0070-a-question-says-which-role-answers-for-it.md).
 
-Next: the window's form drawn and brought to the person; the mark planned once the table lands.
+Next: the mark built; the window's form drawn and brought to the person.
 
 ## Decisions
 
@@ -81,6 +81,7 @@ Next: the window's form drawn and brought to the person; the mark planned once t
    *no role* is an ordinary value; a mark naming another role is told, a `move` prints the roles it
    changes, the check refuses a role the table lacks — the user, 2026-12-24, asked whether the five parts
    as restated to them are accepted, together or one by one: «принимаю».
+   → [the architecture, Question store](../architecture.md#question-store)
 2. A recut: one call for a role passed whole, a blind reading of its own questions for a role split, a
    refusal for a role removed while a mark names it — the same word. Not: the whole tree read again at
    every recut.

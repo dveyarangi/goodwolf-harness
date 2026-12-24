@@ -137,6 +137,11 @@ path says what the question is about; its place in the tree is its `part of` hea
 so a move rewrites that one line and no link anywhere. The tree's structure is drawn from those
 headers wherever the store is shown, siblings in the order they were opened; no address is kept
 ([decision 6](questions/q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md#decisions)).
+<straw-dog question="q-d2ri7o">A question answers to its parent's role unless it carries a mark of its own, and only that
+difference is written, so a mark serves everything under it and a move changes the role of what it
+carries. The roles are the tree's own, one table in its local rules file; a tree without the table has
+no marks
+([decision 1](questions/q-7akriw-who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.md#decisions)).</straw-dog>
 A session's row is [the session mechanism](../.agents/mechanisms/session/session.md)'s, and the
 mechanism manages every session from any one of them: any session writes any row through the
 session script *(the user, 2026-10-25)*. <straw-dog question="q-pl3fwk">A clone's rows are one set, kept in its
