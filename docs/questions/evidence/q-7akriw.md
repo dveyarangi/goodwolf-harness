@@ -162,3 +162,42 @@ asked there by it, two more having ended.
   person; the path only to say which question the turn is on. The children: not acted on.
 - Outside the window: the question records, by file or by a search of their text, to check a peer's claim against them; git; its own
   table of zones and register.
+
+**A recipient's role sessions**, DriftSense's eight besides its keeper, asked by that keeper and passed by Хранитель, 2026-12-24. Their
+texts stand whole in that keeper's notes, outside this repository, where Практика read them; roles are named here by kind. Each
+looked at a day or two of its own log. Two show a case, six none.
+- A case from the root's long list: a security role opened another role's question whose id had reached it only through the window,
+  shown 12 times; its plan, not committed, cites it twice.
+- A case from the children of the current question: a role for one domain of the product's rules saw a child of its question, on a
+  matter outside its zone, open and carrying a wait, read its entry, and corrected a sentence another session was writing as a
+  settled fact; shown by its message.
+- Of the six: one opened a listed sibling once, of its own zone; two use the root's children to see that no question covers a
+  finding before they open one, and one of those searched every title all the same, the list holding only the path's children.
+- The other way: a question of the security role's own zone stood among some 40 titles when it told the person it had no written
+  rules, and it opened it only when asked again.
+- A harm: a role twice drew the waits on the root's other children into its own decisions for the person.
+- A wait's kind: a role took a child that had stood asking the person since 2026-12-15 for unanswered, and told the person three
+  times that work was blocked on it; its body had read answered for nine days, only the person's word to close it waiting. The
+  window does not say whether a wait wants the answer or the closure.
+- Named as missing: which of the listed questions are of the session's own zone, which the table of zones says and the window does
+  not; its zone's whole branch and its waits wherever it stands; a question's verdict beside its title. Named as worth keeping, by
+  the security role: other zones' titles, short.
+- The line of recently attached questions served two, once as the only thing that showed a question of the session's own zone
+  standing under another branch.
+- The other sessions' rows: for several the part most acted on; one read the row files directly.
+- Outside the window: searches of the store's text, 104 commands in a day for one session and some 60 for another, mostly for what
+  stands inside a question or its evidence and for questions two or more levels down.
+- A limit they state: a title that kept a session from a mistake leaves no trace.
+
+**A second recipient's publishing role**, fimonitor's, as given to Хранитель, 2026-12-24, its log rebuilt after the deletion of
+2026-12-23 and keeping no tool output:
+- No case it can point to. Other zones' questions reached it by a message, three times a closed question making a straw dog in its
+  documents due, or by a subagent's finding.
+- Used: the path and the unit held, every turn; the waits, for its replies' decisions, its own and other zones' that touch the
+  release; the other sessions' rows, as its address book. The children, of its question or of the others on the path: nothing it
+  can point to.
+- Outside the window: the question each straw dog is bound to and its state, by a search; one question found by a search of the
+  store when the person asked, standing under no question on its path.
+
+**The count, 2026-12-24**: this tree, eight sessions, no case; the first recipient, nine, two cases; the second, two answered and no
+case, seven more asked.
