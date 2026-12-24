@@ -162,3 +162,14 @@ put all 259 right are 73, no zone counted as a role; 49 if what no zone holds is
 
 Путь set the ten branches against its own crossing the same day and found 6 of 16 questions in the zone it had given them: the evidence of
 q-k4jtum how-is-what-each-player-takes-next-derived, *The named branches against the crossing, 2026-12-24*.
+
+## The person on the judge as an archetype, before decision 5
+
+- 2026-12-23, of the breaker's count: «после какого прохода это как раз кажется настройка архетипа, не?»
+- 2026-12-23, of the `judge` setting on a judge: «не уверен, что судья судьи или пробного читателя is a
+  thing».
+- 2026-12-24, when the agent had taken the judge out with every subagent, as a hand of the player that
+  started it: «так судья это не архетип?» It was put back: what a judge starts with is narrower than its
+  starter's rights and fixed by the method, not by the brief.
+- 2026-12-25: «а наличие судьи и максимум итераций с судьей это не часть архетипа?», then «то есть у всех
+  архетипов одинаковые настройки?» — answered: one list of settings, values each archetype's own.

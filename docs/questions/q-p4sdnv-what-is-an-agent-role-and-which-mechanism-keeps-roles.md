@@ -12,11 +12,34 @@
 
 ## Where it stands
 
-Two accounts of a role stand side by side. One is what an agent, a subagent included, starts with:
-its permissions, its rights over the store and their scope, and its skill set, as A47 and decision 2
-of [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md)
-have it. The other is a tree's standing role — the keeper, the store's session — answered for
-across chats. Whether they are one shape, and which mechanism keeps roles, is this question's.
+**Decided: a role is three layers, and there are four archetypes** *(the user, 2026-12-25, decision 5)*.
+What an agent starts with, as A47 and decision 2 of [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md) have it, is one layer; a tree's standing role,
+answered for across chats, is another; who is working is the third.
+
+- *An archetype* is what a player starts with, and the one layer that holds settings: what it settles
+  itself, when its work needs a judge, how many blocking passes trip the breaker, what it may read, write
+  and send, where what it may not settle goes. The list of settings is one, the values each archetype's
+  own. In order of how far the person stands from its turns, the judge apart:
+  1. a session with its operator — a stop goes to that operator;
+  2. a pass on a schedule, over the whole tree — a stop is a question marked for the person;
+  3. a program's agent, one job at a time — a stop is a report to the role that takes it;
+  4. a judge, or a reader a rule is tried on — started by another player, shown what is to be judged and
+     never its builder's conclusion; it settles nothing, writes nothing and returns a verdict, and a stop
+     goes to the player that started it. Its own settings: whether it may run what it judges, how many
+     read apart. Nobody judges it; it is trusted by being shown to fail a wrong result
+     ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md)).
+- *A standing role* is a zone laid over the first archetype: what the session answers for, and at
+  most an act kept to it alone, such as the push. It sets no dial and no judge.
+- *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.
+  Its operator is whom it asks and whose name stands under a decision. It differs in what its host can
+  refuse, so a permission shown says whether a program or the text alone holds it.
+
+A subagent that does a part of its starter's work is no archetype: it works by the brief, within the
+rights of the player that started it, and what it made is judged as that player's work. A finding kin to an
+earlier one trips the breaker at once in any archetype and is no setting: a decision is missing. How strong
+a model is needed is set on the kind of work, not on the archetype
+([q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md)
+decision 1).
 
 **Agreed, at its neighbours.** What every session needs stays in the entry file; what one role
 needs travels with that role *(the user, 2026-11-15)* — its "perhaps as its skill" narrowed since: a
@@ -33,60 +56,24 @@ whose whole, accepted by the user on 2026-11-25 and in doubt since the same day,
 person's session holding every right; a session's row admits a role as a seam, which nothing writes
 *(the user, 2026-10-22)*.
 
-**Proposed only.** The lean: a role is set when an agent starts and grants its permissions, its
-rights over the store and their scope, and its skill set; a starting agent's area is part of that
-scope, at [q-4fj72c](q-4fj72c-how-does-a-starting-agent-pick-an-area-that-does-not-overlap-another-sessions.md).
-The person's thought, not a decision: the role is what lasts and owns its mechanisms, permissions,
-questions and mailbox, a short run taking on one role or several (evidence: *The person,
-2026-11-22: the role lasts, the session does not*).
+**Proposed, waiting on the person: the values.** In force today: a session settles below its tree's dial;
+a pass on a schedule does too, brings records to decisions already taken, commits, pushes and leaves the
+rest as questions (`/maintain`, G1 to G3); a judge is called where a decision is load-bearing or could break
+one; the breaker is one number for all, `LIMIT = 3` in `passes.py`. Proposed to differ:
+- *the breaker*: a session 3, a pass and a program's agent 1, no person standing by to turn the work
+  between passes; DriftSense's mends already hand the fault over on a single no;
+- *the judge*: a session and a pass as today; a program's agent always, three of the seven mends of
+  DriftSense's trial being not right
+  ([q-t4rec3](q-t4rec3-what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method-and-where-does-what-it.md));
+- *who changes a value*: the person, in the tree's local block beside the dial, never the agent.
 
-**The person, 2026-12-23**, to Практика, of the settings and permissions of each player: a player is also
-another operator's session, and ideally it makes no difference whether the work goes on from another
-session or from another person's on another machine; what differs is the archetype and not the
-instance, the archetypes want an order, and `judge` is ideally a part of an archetype's settings
-(evidence: *The person, 2026-12-23: archetypes, not instances*).
+What a program's agent may write and settle waits on the second round of that trial, at q-t4rec3
+what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method.
 
-**Proposed by the agent on it, not decided: the two accounts are two layers, and an instance is a third.**
-- *An archetype* is what a player starts with: its dial, when its work needs a judge, how many
-  blocking passes trip the breaker, what it may read, write and
-  send, where what it may not settle goes. The settings stand here. In order of how far the
-  person stands from its turns:
-  1. a session with its operator — a stop goes to that operator;
-  2. a pass on a schedule, over the whole tree — a stop is a question marked for the person;
-  3. a program's agent, one job at a time — a stop is a report to the role that takes it.
-
-  4. a judge, or a reader a rule is tried on — started by another player, shown what is to be judged and
-     never its builder's conclusion; it settles nothing, writes nothing and returns a verdict, and a stop
-     goes to the player that started it.
-
-  The fourth is put back on the person's question of 2026-12-24, «так судья это не архетип?» The agent had
-  taken it out with every subagent, as a hand of the player that started it; but what a judge starts with
-  is narrower than that player's rights and fixed by the method, not by the brief, which is what keeps it
-  apart from the builder: *the judge is a role* (the user, 2026-10-23,
-  [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md)
-  decision 2), and A47 bounds what an agent starts with, a subagent included. It has settings a project may
-  want to set: whether it may run what it judges, how many read apart, which model reads. What does not
-  apply to it is the `judge` setting itself: nobody judges a judge or a trial reader, which the person
-  doubted is a thing, 2026-12-23: «не уверен, что судья судьи или пробного читателя is a thing». A judge is
-  trusted by being shown to fail a wrong result
-  ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md)),
-  and one that will not converge goes to the person by the breaker.
-
-  A subagent that does a part of its starter's work is no archetype: it has no settings, works by the
-  brief and within the rights of the player that started it, and what it made is judged as that player's
-  work.
-
-  The breaker's count is the archetype's, the person's thought of 2026-12-23: «после какого прохода это как
-  раз кажется настройка архетипа, не?» It is one number for all today, `LIMIT = 3` in `passes.py`, and
-  DriftSense's mends already hold another, a single no handing the fault over. What trips it at
-  once in any archetype, a finding kin to an earlier one, is no setting: it says that a decision is missing.
-- *A standing role* is a zone laid over the first archetype: what the session answers for, and at
-  most an act kept to it alone, such as the push. It sets no dial and no judge.
-- *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.
-  Its operator is whom it asks and whose name stands under a decision.
-
-What an instance cannot help differing in: what its host can refuse. So a permission shown says
-whether a program or the text alone holds it.
+**The person's thought, not a decision**, 2026-11-22: the role is what lasts and owns its mechanisms,
+permissions, questions and mailbox, a short run taking on one role or several (evidence: *The person,
+2026-11-22: the role lasts, the session does not*). A starting agent's area is
+[q-4fj72c](q-4fj72c-how-does-a-starting-agent-pick-an-area-that-does-not-overlap-another-sessions.md)'s.
 
 **The person, 2026-12-24**, in a recipient's tree: in an ideal world roles are very much related to the
 grouping of questions, a session that holds a zone and the questions of that zone supporting each other
@@ -130,11 +117,11 @@ on 2026-11-21; the questions on such a skill are Метод's, which asks the ke
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
 
-**Open**: whether these layers and these four archetypes are the shape; whether any operator may
-change an archetype's settings, or a named one; where a role's rights are declared and what checks
-them; which mechanism keeps the roles an agent starts with.
+**Open**: where a role's rights are declared and what checks them; which mechanism keeps the roles an
+agent starts with.
 
-Next: asks the person whether the layers and the archetypes above are the shape. How a standing role is
+Next: asks the person the values above, and who changes them; then `passes.py` reads its limit by
+archetype, which is Практика's to write. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
 
@@ -161,5 +148,11 @@ on 2026-11-25, a second is owed.
    «Философ изучает ландшафт, не?», then, to the row as put, «Да, ландшафт». Not: a standing session with
    no zone and no row, which the keeper and Метод had leaned to.
    → [local.rules.md](../../local.rules.md), L13 — this tree's standing sessions.
+5. A role is three layers — the archetype, which alone holds settings, the standing role, a zone over the
+   first archetype, and the instance, which is only shown — and the archetypes are four: a session with its
+   operator, a pass on a schedule, a program's agent, a judge. When a judge is needed and how many passes
+   trip the breaker are the archetype's settings, one list with values of each its own, the values decided
+   apart — the user, 2026-12-25, asked whether to take the layers and the four archetypes with the values
+   to follow: «Принимаю». Not: the layers alone; nor the values first; nor two senses of one word left.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)
