@@ -3,6 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-7akriw
 - **state** open
+- **role** Лесник
 - **rung** development: load-bearing, self-improvement: the method
 - **asks** the person, 2026-12-24
 - **opened** 2026-12-24T23:12:45Z
