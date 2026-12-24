@@ -78,9 +78,24 @@ fingerprint; fingerprinted over the role's part alone, it is drawn again only wh
 most 5, where every session is now shown the same 40 (evidence: *The heads of each role, 2026-12-24*).
 
 The person, 2026-12-24, before the window is touched: «сначало надо спросить у сессиий была ли для них польза
-видеть вопросы соседних зон в окне». The seven other running sessions of this tree were asked that day for
-a case each can point to, not an impression; their answers are gathered in the evidence, *What the sessions
-say of the window*, and the window's part waits on them.
+видеть вопросы соседних зон в окне». Asked that day, each for a case it can point to (evidence: *What the
+sessions say of the window*): the eight running sessions of this tree and the keeper of a recipient's
+answered, and none names an act that a neighbour's question shown in its window changed. What they add:
+- a neighbour's matter reaches a session by a message or by a search of the store, and the question that
+  mattered stood deeper than the lines shown — for Путь one of fifteen was among them, for the recipient's
+  keeper the one that mattered was not;
+- every session acts on its position, its path and the waits on its branch, most on the other sessions' rows,
+  two on the children of the question they stand on, none on the children of the other questions on the path;
+- the host hands a session the first 2,000 characters of a window of some 11,000, so the rows, which they
+  need, lie past the cut, and three sessions read them from their files;
+- Хранитель carries by its own notes a dozen waits on the person in its zone that stand off its branch.
+Most logs were deleted on 2026-12-23, so each answers for a day or two: no case in that stretch is weak, the
+cut is a fact. Eight more sessions of the recipient's are asked.
+
+So proposed for the window, in place of the above where they differ: the children of the other questions
+on the path go, nothing observed being lost with them; the rows, and what of the session's role asks the
+person wherever it stands, come inside what the host shows; and the heads of the role are not added until a
+trial shows a session acting on them, the answers giving no sign that a list of titles is acted on at all.
 
 *How a question is split.* Not changed: a question's home stays read from what it asks. Of 231 open
 questions with a placed ancestor 59 differ from it in role; 44 of those have no role at one end, and 15
