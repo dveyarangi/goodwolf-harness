@@ -88,13 +88,13 @@ role, 2026-12-24*): two fresh readers gave 259 of 266 open questions the same ro
 - 77 questions fall in no role's zone: most ask how rules and skills are formed, owned and tested, what a
   host refuses, and what a role is. That gap is in the roles, and no order of the tree mends it.
 
-**Proposed by the agent on it, not decided**, in place of the ten branches it had named for the zones, which held 126 of
-the 182 questions both readers gave to a role:
-- *A question says its role, taken from its parent unless it says another.* The tree stays cut by what is
-  asked, as decided ([q-dmvmf2](q-dmvmf2-how-are-the-open-questions-of-this-tree-kept-so-that-none-is-lost.md));
-  a role's list is a second view of it. By the readers' account it takes some seventy marks. Not: the tree
-  rehung by role, about as many moves, against that decision, and made again whenever the roles are recut. Not: the
-  branches named in the table of zones, as many names in a text every session reads.
+**Decided: a question says which role answers for it** *(the user, 2026-12-24, decision 1)*, the tree left
+cut by what is asked ([q-dmvmf2](q-dmvmf2-how-are-the-open-questions-of-this-tree-kept-so-that-none-is-lost.md)).
+The ten branches the agent had named for the zones, which held 126 of the 182 questions both readers gave
+to a role, are withdrawn. Who marks a question and when, what a recut of the roles does to the marks, and
+whether questions are split otherwise: [q-7akriw](q-7akriw-who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.md).
+
+**Proposed by the agent, not decided:**
 - *The 77 are given a role first*: one of their own for how the method is formed, or Хранитель by name and
   no longer by its last clause.
 - *The window shows a role's session its own questions whole and the rest short*: the form is
@@ -104,15 +104,20 @@ the 182 questions both readers gave to a role:
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
 
-**Open**: whether these layers and these three archetypes are the shape; whether a question says its
-role; who answers for the 77; whether any operator may
+**Open**: whether these layers and these three archetypes are the shape; who answers for the 77; whether any operator may
 change an archetype's settings, or a named one; where a role's rights are declared and what checks
 them; which mechanism keeps the roles an agent starts with.
 
-Next: asks the person whether the layers and the archetypes above are the shape, and whether a question
-says its role; on that yes, the mark is the store's to build, and one role's session is tried with it before
-the window changes for all. How a standing role is
+Next: asks the person whether the layers and the archetypes above are the shape, and who answers for
+the 77. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
+
+## Decisions
+
+1. A question says which role answers for it, and the tree is not rehung by role — the user, 2026-12-24,
+   asked whether the role is to stand on the question itself with the tree left as it is: «думаю что надо
+   помечать вопросы, да». Not: the tree rehung by role; nor branches named in the table of zones. How it
+   is marked is open at q-7akriw who-marks-a-questions-role-when-and-what-does-a-recut-of-the-roles-do-to-the-marks.
 
 Evidence: [q-p4sdnv](evidence/q-p4sdnv.md)
