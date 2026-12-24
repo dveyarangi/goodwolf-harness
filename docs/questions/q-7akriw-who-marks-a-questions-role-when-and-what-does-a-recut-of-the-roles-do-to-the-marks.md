@@ -79,14 +79,14 @@ most 5, where every session is now shown the same 40 (evidence: *The heads of ea
 
 The person, 2026-12-24, before the window is touched: «сначало надо спросить у сессиий была ли для них польза
 видеть вопросы соседних зон в окне», then «у дрифтсенс тоже спроси» and «и у других проектов». Asked that day,
-each for a case it can point to (evidence: *What the sessions say of the window*). Of nineteen sessions
-that answered, two show a case, both in the first recipient: one opened another role's question it knew
-only from the root's list; one doubted a sentence because a child of its own question stood open with a
-wait. This tree's eight show none, nor do the second recipient's two; seven more of its sessions are asked.
+each for a case it can point to (evidence: *What the sessions say of the window*). The asking is
+complete: of 26 sessions of three trees, two show a case, both in the first recipient: one opened another
+role's question it knew only from the root's list; one doubted a sentence because a child of its own
+question stood open with a wait. This tree's eight show none, nor do the second recipient's nine.
 What the answers add:
 - every session acts on its position and the waits on its branch, most of all on the other sessions' rows;
   few on the children of the question they stand on; on the children of the other questions on the path,
-  the longest part, one session of nineteen, and two more only to see that no question covers a finding
+  the longest part, one session of 26, and two more only to see that no question covers a finding
   before they open one;
 - a neighbour's matter reaches a session by a message or a search, and what it then needs stands inside
   the question or deeper than the lines shown;
@@ -96,8 +96,11 @@ What the answers add:
 - a wait does not say whether it wants the answer or only the person's word to close, and one session told
   the person three times that work was blocked on an answer that had stood nine days;
 - one session drew the waits on the root's other children into its own decisions for the person;
-- named as missing by sessions of both trees: which listed questions are of the session's own zone, and
-  that zone's questions and waits wherever the session stands.
+- named as missing by sessions of both recipients: which listed questions are of the session's own zone —
+  one took its own question for another zone's on a message's word, the window showing no owner — and that
+  zone's questions and waits wherever the session stands;
+- a unit held on another branch than the position is named without its parent or its siblings, where the
+  order of its next work stood.
 Most logs were deleted on 2026-12-23, so each answers for a day or two, and a title that kept a session
 from a mistake leaves no trace.
 
@@ -105,7 +108,7 @@ So proposed for the window, in place of the above where they differ, and of the 
 these answers, which had the neighbours' lines go: the lines of other zones stay and are shortened, a
 title each, since one did serve; a question of the session's own role is marked as such, and its role's
 waits are shown wherever they stand; a wait says whether it wants the answer or the closure; the rows and
-those waits come inside what the host shows; and the heads of the role are tried on one role before they
+those waits come inside what the host shows; a unit held off the path is shown with its parent; and the heads of the role are tried on one role before they
 are added, one session asking for them and another leaving its own zone's title unread.
 
 *How a question is split.* Not changed: a question's home stays read from what it asks. Of 231 open
