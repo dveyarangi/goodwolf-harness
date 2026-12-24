@@ -21,7 +21,7 @@ how a question is told from a decision that holds work up, which does wait on a 
 each the wake and the window show. Near it:
 [q-mro2st how-is-a-question-split-into-the-sub-questions-it-needs](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md).
 
-Next: the question store's keeper, Хранилище, takes it up; nothing waits on the person here yet.
+Next: the question store's keeper, Лесник, takes it up; nothing waits on the person here yet.
 
 ## Decisions
 

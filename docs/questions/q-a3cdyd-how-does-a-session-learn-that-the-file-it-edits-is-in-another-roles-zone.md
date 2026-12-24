@@ -28,13 +28,14 @@ its name and the mechanisms it holds; a shared skill no mechanism claims is in n
 records are no one's.
 
 [01-0090.0030 a-session-crossing-into-anothers-zone-is-told-whose-it-is](../tickets/01-0090.0030-a-session-crossing-into-anothers-zone-is-told-whose-it-is.md),
-Planned, answers it, and is to be rewritten once the table's form stands in that plan. One reader
+Planned, answers it, and is to be rewritten: the table's form stands since 2026-12-25, a row to a
+role with its session and its zone in the project's words, which names no paths. One reader
 of whose a path is serves both this telling and the edit that waits for its skill
 ([01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md),
 Blocked), built by whichever lands first.
 
-Open: the table's form; this tree's host settings carry no hook on a file edit, so here it would
-be said at the commit.
+Open: how a path is read from a zone told in words; this tree's host settings carry no hook on a
+file edit, so here it would be said at the commit.
 
 Next: [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Ready, and
 [01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)

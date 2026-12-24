@@ -122,10 +122,10 @@ and judges nothing; placing the turn after it waits on the judge. Whether a ques
 judge, since the agent fails at both; without a judge the instruction stands where the agent reads
 it, and the agent tries.
 
-**Rights.** An agent's rights over the store come from the role it starts with, which also grants
-its permissions and its skill set. <straw-dog question="q-p4sdnv">The harness has one role, the HITL session, driven by a person
-and holding every right, so the store checks none.</straw-dog> What a role is, and which mechanism keeps
-roles, is an open question of the store.
+**Rights.** An agent's rights over the store come from the archetype it starts with.
+<straw-dog question="q-p4sdnv">The harness runs one archetype against the store, the session with its
+operator, holding every right, so the store checks none; whether an archetype also grants a skill set,
+and which mechanism keeps archetypes and roles, is not settled.</straw-dog>
 
 ## Moments
 

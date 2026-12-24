@@ -36,7 +36,7 @@ resolved; a question without one carries its nearest ancestor's. **role** is the
 for the question, one the tree's table of roles names, written only where it differs from the
 parent's; `none` where the parent has a role and the question has none. **rung** is the question's
 highest rung on each ladder it touches, `<ladder>: <rung>`, comma-separated, each ladder once; the
-rungs' names and order are each ladder's. **asks** is `the person, <date>`: an open question
+rungs' names and order are each ladder's. <straw-dog question="q-wraf5s">**asks** is `the person, <date>`</straw-dog>: an open question
 waiting on the person's decision, shown by every wake until it is answered or its wait is
 sent at a cut where nothing else waits on it (S12 a part cut for a session takes what the others carry for it); a close refuses while it
 stands, save a merge or a supersession, which carries it to its open target. **opened** is the

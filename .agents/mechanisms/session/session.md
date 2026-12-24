@@ -79,7 +79,8 @@ none holds the role, and the zone in the project's words. `roles` in the session
 reader, finding it by the header outside any fenced block, since the rule it stands in is numbered
 and titled by the project; what is wrong with the table — a second one, a row of other than three
 cells, an empty role or session, a role on two rows or called `none`, a file that cannot be read —
-fails the rows' check. A tree with no table has no roles, and nothing here asks for one.
+fails the rows' check. A tree with no table has no roles, <straw-dog question="q-2besbt">and nothing here
+asks for one, nor says that a table under another header is not read</straw-dog>.
 
 **Free unless locked.** A session is not of one method: the question it stands on names its root,
 the root its method, and a free session runs whichever ring that is. A setting at its start may
@@ -140,7 +141,7 @@ before a send to another session, which `before_send.py` answers.
 | this doc | `.agents/mechanisms/session/session.md` |
 | its rules file | `.agents/mechanisms/session/session.rules.md` |
 | the rows' script | `.agents/scripts/gw/sessions.py` |
-| its tests | `.agents/scripts/gw/test/test_sessions.py` |
+| its tests | `.agents/scripts/gw/test/test_sessions.py`; the table of roles', `TheRolesTable` in `.agents/scripts/gw/test/test_questions.py` |
 | the refusal of a message without its wait line | `.agents/scripts/gw/before_send.py` |
 | its tests | `.agents/scripts/gw/test/test_before_send.py` |
 | the commit that names no paths, stopped by Git | `.agents/scripts/gw/pre_commit.sh` |
@@ -159,6 +160,7 @@ before a send to another session, which `before_send.py` answers.
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | its tests' fixtures | `.agents/scripts/gw/test/test_questions.py` | `questions` |
+| the project's local rules, for the table of the tree's roles | `local.rules.md` | the project |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it

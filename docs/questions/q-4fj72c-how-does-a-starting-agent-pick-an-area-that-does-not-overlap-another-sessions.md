@@ -22,11 +22,11 @@ Agreed around it:
 - A role is understood from the task, never named by the person *(the user, 2026-11-24,
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)
   decision 2)*.
-- In this tree, the local rule L13: standing sessions are titled by role and each works its title's
-  area; one with no title asks the person for its role.
+- In this tree, the local rule L13: a session holds the role whose row in the table of roles names
+  it and works that role's zone; one no row names asks the person for its role.
 
 The last two pull against each other: by q-mvd4pi decision 2 the person never names a role, while L13
-has a session with no title ask the person for one. No record says which yields.
+has a session no row names ask the person for one. No record says which yields.
 
 Proposed: an agent's area is part of the scope its role grants at its start (this question's lean).
 q-mvd4pi's whole, accepted by the user on 2026-11-25 and in doubt since the same day, reads the zone

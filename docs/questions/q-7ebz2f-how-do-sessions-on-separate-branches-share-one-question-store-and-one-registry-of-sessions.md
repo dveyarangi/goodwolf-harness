@@ -177,6 +177,7 @@ history at a8923621.*
     session that built the store's ids, local_641bd2e2)*. Narrowed the same day by L13 (75659e76): a mechanism's rules,
     skills and scripts are the session's whose zone holds it, so the session and question
     mechanisms' rules are this role's; the keeper keeps the rules no zone's mechanism owns.
+    *(Those pass to Метод, the user, 2026-12-24, [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 2.)*
 18. **A record's move repairs the links in the questions through the store's writer** *(1.2, 3;
     the user, 2026-11-16)*: the mover finds which links in the store a move breaks — an `owner` or
     `answer` to a ticket going to `done/` — and the writer rewrites and commits them, so the

@@ -17,7 +17,7 @@ saw each other and the person saw them, and agents no longer confuse one another
 leaves open is a collision itself — one session's work or claim meeting another's, unresolved:
 whether a reply still tells the person of it, and how. Still in force: S9 and S10, by which a
 session tells the other session of what falls in its work and writes nothing there, and L13's
-Хранилище, which hands a collision that repeats to the keeper as a rule's failure.
+Лесник, which hands a collision that repeats to the keeper as a rule's failure.
 
 Next: the person says whether a collision is still told to them, and in what form — a row among the
 reply's decisions, a line where it is met, or only between the sessions.
