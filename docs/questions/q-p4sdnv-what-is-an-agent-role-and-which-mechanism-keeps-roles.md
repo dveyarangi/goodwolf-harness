@@ -112,8 +112,8 @@ whether questions are split otherwise: [q-7akriw](q-7akriw-who-marks-a-questions
 2)*: a new standing session takes them, and the keeper keeps core's boundary with the other trees, the
 entry file and the register. Its line stands in the local rules' L13 as the person saw it put
 (2026-12-24, «Записать»): how a rule, a skill and a mechanism are made, owned and tried, what a host
-refuses of an agent, what a role is, and the rules no zone's mechanism owns. No such session is opened
-yet; once one is, this question falls in its area. The 77 were read against a table that lacked this
+refuses of an agent, what a role is, and the rules no zone's mechanism owns. The role is held since
+2026-12-24, taken on the person's word, and this question falls in its area. The 77 were read against a table that lacked this
 role, so at the first marking they are read again against the table that has it.
 
 **Proposed by the agent, not decided:**
