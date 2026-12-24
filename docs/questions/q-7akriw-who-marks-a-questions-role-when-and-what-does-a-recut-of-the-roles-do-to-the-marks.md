@@ -49,6 +49,30 @@ the store.
   ([q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md), its
   ticket Ready and not built).
 
+*What does the binding.* Asked again by the person, 2026-12-24: «и что будет делать привязку ролей и менять ее
+при перекройке». Three hands, each with one part:
+- the store's script holds the mark and computes it: the parent's role, the call that marks, the roles a
+  `move` changes, the check;
+- the agent that opens a question says its role where it differs, the one judgement in it;
+- `/pack` binds at the first marking and at a recut. It is already the skill a cut is derived by and a
+  change to it proposed, the person deciding (the user, 2026-11-17 and 20,
+  [q-ziw66h](q-ziw66h-how-is-a-trees-cut-read-against-its-work-and-who-proposes-changing-it.md)); it is
+  not built, its plan waiting on
+  [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s
+  whole. On the person's new table it has the store rewrite the marks of a role passed whole, starts the
+  fresh readers on a split role's questions, puts their reading to the two roles' sessions, and runs the
+  check. Until it stands, the session that keeps the table of roles does these steps by hand, so the mark
+  does not wait on `/pack`.
+
+*The window.* The person, 2026-12-24: «но тогда надо перестроить и окно попадающее в контекст сессии?» Yes,
+and its form is
+[q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s,
+the store's. Proposed for it: a session that holds a role is shown, where it is now shown the children of
+every question on its path, the heads of its role — each question of its role whose parent is not — with
+what stands under each counted, and what of its role asks the person; the other roles a line each; a
+session with no role as now. A role here has at most 18 heads, some 2,000 characters; in the recipient at
+most 5, where every session is now shown the same 40 (evidence: *The heads of each role, 2026-12-24*).
+
 *How a question is split.* Not changed: a question's home stays read from what it asks. Of 231 open
 questions with a placed ancestor 59 differ from it in role; 44 of those have no role at one end, and 15
 lie between two roles (evidence: *Where a child's role differs from its parent's, 2026-12-24*). The

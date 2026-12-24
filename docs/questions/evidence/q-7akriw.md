@@ -54,3 +54,10 @@ The person: «а как вышло что там плоское дерево?» 
   opened beside the other two a month later. Q1 has a question that would go up past two that resemble it open the one they jointly
   serve; none was opened. Read from titles alone, the sessions' transcripts not looked at.
 - `depends on` stands on one question.
+
+## The heads of each role, 2026-12-24
+
+Counted over the two readings above: a head is a question whose role its nearest placed ancestor does not have, or that has no
+such ancestor. In core, questions and heads: Хранилище 54 and 18, Хранитель 54 and 9, Практика 29 and 11, Аудит и обслуживание 17 and 8,
+Продукт 14 and 2, Голос 8 and 4, Путь 5 and 3, no zone 77 and 31. The longest list of heads, 18, is some 2,000 characters of titles; a
+host's hook shows about 10,000. In the recipient no role of the nine has more than 5 heads.
