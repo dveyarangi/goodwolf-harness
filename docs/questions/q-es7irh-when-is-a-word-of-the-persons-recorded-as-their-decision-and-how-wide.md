@@ -18,7 +18,10 @@ when the person said they had asked, not decided (fimonitor, 2026-12-08); a ban 
 by the agent inside the option to accept an order, landed as the person's word on «принимаю
 порядок», and held tickets back until the person asked why (fimonitor, 2026-12-11); a "no." with
 three of seven kinds of notification listed, recorded as "nothing more, no summary" and later told
-the person as "we decided" (DriftSense, 2026-12-20). The rule-failure
+the person as "we decided" (DriftSense, 2026-12-20); a yes to one narrow question, asked at the end
+of a reply that described a whole design, recorded as agreement to the design, a ticket written on
+it and its plan begun, until the person asked why nothing had been aligned with them (DriftSense,
+2026-12-24). The rule-failure
 register holds them as one entry, *An agent's proposal, agreed to, was recorded as the person's
 words, and a decision was asked on it — 2026-11-24*. Q6, a decision lands as it is made, lands one
 with its provenance and does not say what makes one. No amendment has landed: the one of
@@ -41,11 +44,19 @@ its third sentence is this session's, for the case of 2026-12-11, which the word
 reach — the yes there did answer the option the ban stood in. DriftSense's rewording of 2026-12-20,
 "A decision landed as the person's quotes the words that took it; what those words do not say stays
 open.", is folded into its first: the quote puts the person's words beside what was landed from
-them, where a reader sees the gap, and a script can see whether a quote is there:
+them, where a reader sees the gap, and a script can see whether a quote is there. DriftSense's case of
+2026-12-24 shows a quote alone too little — the words were quoted right and their reach misread —
+so the first sentence takes what was asked beside the quote. Its other half is the asking side,
+which DriftSense words as "an answer decides the question it was asked, and nothing else the reply
+described; what a reply describes and has not asked is listed as undecided."; the first clause the
+draft's *a yes lands no wider than what it answered* says already, and the second is left out of
+the draft, since the entry file has a reply close on what waits on the person and has a decision at
+or above the dial shown or put to them before it is acted on — the keeper's reading, the person's
+to overturn:
 
 > **Q8** Record as the person's decision only a choice they said as one, quoting the words that
-> said it; what those words do not say stays open: a yes lands no wider than what it answered, nor a
-> no than what it refused; a question back or a hedge lands as nothing; what they agreed to of the
+> said it and, where they answer, what was asked; what those words do not say stays open: a yes
+> lands no wider than what it answered, nor a no than what it refused; a question back or a hedge lands as nothing; what they agreed to of the
 > agent's proposal is the agent's, agreed. What would stop or put off other work is put to them as a
 > decision of its own, never inside an option. What the agent takes on its own it records as its own
 > taking.

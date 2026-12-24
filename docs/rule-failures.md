@@ -1084,7 +1084,7 @@ first: what follows it reads as that author's.
 **Proposed amendment**, a rewording, where a lean is written: a lean names the person for their
 quoted words alone; what they agreed to is named as the agent's, agreed.
 
-**Disposition:** open; its four occurrences wait on the person in q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide.
+**Disposition:** open; its occurrences wait on the person in q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide.
 
 **Struck 2026-12-09 — twice, in a recipient.** fimonitor's own register holds both, as *A yes to a
 reply was read as consent to the agent's own recommendation in it — 2026-12-06*, struck 2026-12-08;
@@ -1134,6 +1134,23 @@ The shape again, from the other side: a no recorded wider than what it refused.
 **Proposed amendment**, DriftSense's, a rewording of Q6: "A decision landed as the person's quotes
 the words that took it; what those words do not say stays open." Folded into the draft that waits
 in q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide.
+
+**Struck 2026-12-24, in a recipient.** The person floated an idea for a screen. The reply described
+a whole design for it and asked one narrower question; their yes to that question was recorded as
+agreement to the design, a ticket was written on it and its plan begun, and the person asked why
+nothing had been aligned with them. The shape again, and what quoting would not have caught: the
+words were quoted right, and only their reach was misread. The reply had also described an
+undecided choice as made and listed it among no decisions.
+
+**Source, no case yet:**
+
+- Claude Code · claude-opus-5-6 · 2026-12-24T06:39Z — a DriftSense session, as DriftSense's Harness session reported it; the instant is when its report reached core.
+
+**Proposed amendment**, DriftSense's, a rewording: "an answer decides the question it was asked, and
+nothing else the reply described; what a reply describes and has not asked is listed as undecided."
+Its first half is folded into the draft that waits in q-es7irh
+when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide, as what was asked standing
+beside the quote; its second is weighed there and left out.
 
 ## A shared checkout was stashed whole to push one commit — 2026-11-24
 
