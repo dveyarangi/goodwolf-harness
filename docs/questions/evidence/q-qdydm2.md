@@ -218,3 +218,36 @@ about five.
 The register's *A day a record set for a look came and nobody took it — 2026-12-08*: a trial's look
 was written into a register entry with its day, and the day reached nobody; a recipient's harness
 session found it fifteen days late. A *when* with no *how*, in core's own records.
+
+## The person's words — 2026-12-25
+
+Said to the session that holds the role Философ, 00:59 +02:00, and sent on by it word for word;
+read here in that session's transcript:
+
+> кстати у нас есть важное скрытое допущение, которая делает каждый агент, который что-то куда-то
+> записывает - что это кто то прочитает. и мы уже обсуждали, что читателя надо всегда проверять на
+> наличие ну или хотябы иметь на него планы - иначе запись бессмысленна и форма ее - как вздумается.
+> как-то так. интересно было бы продвинуть эту работу
+
+A direction, and no decision on a form: a record's reader is checked to exist, or at least
+planned, before the record is written; a record with neither is without meaning, and its form is
+arbitrary — so the form is taken from the reader. It names the assumption every writing agent
+makes: that someone will read.
+
+## A case: records written for a reader planned later — 2026-12-25
+
+Brought by the same session with the words above; the counts read here in the tree.
+
+- `docs/cases` holds 220 folders, 218 of them with a `case.json`, added between 2026-10-26 and
+  2026-11-10.
+- Their planned reader was the run of an amendment on recorded cases. When that run was planned
+  out, on 2026-12-09, it could take one case of the 218 — the evidence of
+  [q-b6pwxy](../q-b6pwxy-which-cases-does-an-amendment-run-on-and-what-does-the-run-cost.md)
+  which-cases-does-an-amendment-run-on-and-what-does-the-run-cost.
+- No mechanism's doc names `docs/cases` among what it produces.
+- `rule_failures.py --check` opens each `case.json` only to hold its link to the register.
+
+A *who* planned and never checked: the form was chosen before its reader could say what it reads.
+
+Named with it, a means that stands in a recipient's tree: a hook that sorts an instrument's output
+by who reads it. Not read here.
