@@ -4,7 +4,6 @@
 - **part of** q-p4sdnv
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-24
 - **opened** 2026-12-24T20:56:43Z
 - **struck** 0, last 2026-12-24T20:56Z
 
@@ -57,35 +56,25 @@ between. What a tree with no table of zones does, which has no marks.
 The mark, its call, its check and the window are the store's, Хранилище's to plan and write; it stands on
 this question too. The mark comes first, the window's second and third lines needing it.
 
-Proposed by the store's session, 2026-12-24, as tickets under
-[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md),
-not minted (impact: evidence, *Impact of the split, 2026-12-24*):
+Minted 2026-12-24 as seven tickets under
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
+(decision 6; impact: evidence, *Impact of the split, 2026-12-24*). The mark:
+[01-0011.0100.0070 a-question-says-which-role-answers-for-it](../tickets/01-0011.0100.0070-a-question-says-which-role-answers-for-it.md),
+[01-0011.0100.0080 one-call-carries-a-renamed-roles-marks](../tickets/01-0011.0100.0080-one-call-carries-a-renamed-roles-marks.md),
+[01-0011.0100.0090 every-open-question-is-read-for-its-role](../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md).
+The window:
+[01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../tickets/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
+[01-0011.0100.0110 a-wait-says-an-answer-or-a-closure](../tickets/01-0011.0100.0110-a-wait-says-an-answer-or-a-closure.md),
+[01-0011.0100.0120 the-window-shows-a-session-its-own-role](../tickets/01-0011.0100.0120-the-window-shows-a-session-its-own-role.md),
+[01-0011.0100.0130 a-roles-heads-are-tried-on-one-role](../tickets/01-0011.0100.0130-a-roles-heads-are-tried-on-one-role.md).
 
-1. *A question says the role that answers for it*: the `role` part, inherited; `open --role` and `role`;
-   `move` printing the roles it changes; the check refusing a role the list lacks and listing questions no
-   role holds; part-or-dependency asked at `open`. AFK. Depends on the list of roles.
-2. *A recut rewrites a role's marks in one call*. AFK. Depends on 1.
-3. *The first marks*: the reading of 2026-12-24 written, each role's session confirming its list; the 77
-   questions it gave no zone read again against the table that gains Метод, the role the person gave them
-   ([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 2). HITL.
-   Depends on 1.
-4. *The window shows first what is acted on*: the rows and the branch's waits inside the first 2,000
-   characters, the notice lines counted; a unit held off the path with its parent. AFK. Needs no mark.
-5. *A wait says whether it wants an answer or a closure*. AFK. Needs no mark.
-6. *The window shows the session's own role*: its lines marked, its role's waits wherever it stands. AFK.
-   Depends on 1, 3 and on knowing which role a session holds.
-7. *A role's heads tried on one role*. HITL. Depends on 6.
+The first two of the window's need no mark and go first,
+which departs from the order agreed before, the mark and then the window, and was told to the person before
+their word. The mark waits on the table of roles, which the keeper of the local rules writes by hand now,
+its text shown to the person; asked of Хранитель 2026-12-24.
 
-What the split needs that the store does not own: a list of roles a script reads, each with the session
-that holds it. None exists: the roles stand in the local rules' prose, a session's row bears its own name
-and never a role's, and a recipient gets the store's script unchanged, so the list is the tree's own. It is
-[01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)'s
-table, which waits on `/pack`; decision 3 has the table's keeper write it by hand until `/pack` stands.
-Proposed: that table written by hand now, in the local rules, the keeper of the local rules writing it.
-Not: the store's own list of roles, a second home.
+Next: the window's form drawn and brought to the person; the mark planned once the table lands.
 
-Next: the person on the split and on the table; then the tickets are minted and the fourth and fifth,
-which need no mark, can go first.
 ## Decisions
 
 1. The mark: a question has its parent's role unless it says another; the agent that opens it marks it;
@@ -105,5 +94,8 @@ which need no mark, can go first.
    shows; a unit off the path with its parent; a role's heads tried on one role first — the same word. Not:
    other zones' lines taken out, the agent's first reading of the sessions' answers; nor every question of
    a role shown whole.
+6. The work is seven tickets, and the table of roles is written now, by the keeper of the local rules, not
+   once `/pack` stands — the user, 2026-12-24: «давай, таблицу сейчас и все семь тикетов». Not: the
+   window's tickets alone, the mark waiting for `/pack`; nor a list of roles of the store's own.
 
 Evidence: [q-7akriw](evidence/q-7akriw.md)
