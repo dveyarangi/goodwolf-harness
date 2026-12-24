@@ -36,7 +36,7 @@ who holds it — that part a judge's mark; the whole and its marks wait on the p
 Open: whether a session with no role has an area at all; how overlap is found where sessions are not
 standing roles; which of decision 2 and L13 yields.
 
-Next: settled with q-mvd4pi's whole, which is the store keeper's (Хранилище) and waits on the person;
+Next: settled with q-mvd4pi's whole, which is Лесник's and waits on the person;
 nothing more waits on the person here.
 
 Evidence: [q-4fj72c](evidence/q-4fj72c.md)

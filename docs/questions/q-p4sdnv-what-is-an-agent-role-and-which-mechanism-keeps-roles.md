@@ -5,7 +5,7 @@
 - **state** open
 - **realizes** A47 "Agent roles"
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** a role is set when an agent starts and grants its permissions, its rights over the store and their scope, and its skill set
+- **lean** a role is three layers: an archetype, which alone holds settings; a standing role, a zone laid over the first archetype; and an instance, which is only shown
 - **asks** the person, 2026-12-24
 - **opened** 2026-10-02T16:26:21Z
 - **struck** 1, last 2026-12-24T20:44Z
@@ -88,7 +88,7 @@ of 2026-11-22, that the role owns its questions.
 The person, the same day, on the agent's proposal that a zone name the branches it holds: «но проблема еще и
 в том что ветки сами не организованы по ролям, проверь». Checked, and so it is (evidence: *The branches are not cut by
 role, 2026-12-24*): two fresh readers gave 259 of 266 open questions the same role from their words alone, and
-- only Продукт's questions stand as one branch of their own; Хранилище's stand in two, with others' among them, and
+- only Продукт's questions stand as one branch of their own; Лесник's stand in two, with others' among them, and
   Хранитель's in two, beside 34 that no role answers for; Практика's 29 are spread over six branches of
   the root, Аудит's 17 over six, Голос's 8 over four;
 - 77 questions fall in no role's zone: most ask how rules and skills are formed, owned and tested, what a
@@ -126,8 +126,21 @@ work the person left unsettled, to be seen as it works.
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
 
+**Asked of the person: does a session's lock to one method survive decision 5?** On 2026-10-22 they
+settled that a setting at a session's start may lock it to one method
+([q-zxnc6y](q-zxnc6y-what-is-a-session-to-the-harness-and-which-mechanism-keeps-its-lifecycle.md) decision
+3); by decision 5 the archetype alone holds settings, and its list has no such lock. Nothing builds the
+lock. Either
+- it goes: a session works the method its question names, and one that must keep to a method is a new
+  setting to ask for when a case brings it — recommended, no case having come since it was settled; or
+- it stays, as one more setting of the archetype, its value *free* for a session with its operator.
+
+The words to change stand in the session mechanism's doc, *Free unless locked*, which is Лесник's.
+
 **Open**: where a role's rights are declared and what checks them; which mechanism keeps the roles an
-agent starts with.
+agent starts with; whether a skill set is granted with them, as
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
+decision 49 has it and decision 5's list of settings does not say.
 
 Next: the values are written into the local rules, which is Хранитель's, and `passes.py` reads its limit by
 archetype, which is Практика's; then where a role's rights are declared is worked here. How a standing role is

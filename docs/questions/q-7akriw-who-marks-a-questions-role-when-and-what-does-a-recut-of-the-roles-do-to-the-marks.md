@@ -47,7 +47,7 @@ question of the role whose parent is not — are tried on one role before they a
 sessions of three trees asked on the person's word, two of which show a case where a neighbour's line
 served (evidence: *What the sessions say of the window*, *The heads of each role*).
 
-**Not settled by it.** Who answers for the questions no role holds in this tree: q-p4sdnv's. The window's
+**Not settled by it.** The window's
 exact form:
 [q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s,
 the store's to bring to the person. Whether any session re-marks a question or only the two roles it passes

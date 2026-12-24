@@ -19,8 +19,9 @@ The case has come from three projects: one asks for the cut, two run such an age
 of which one names the narrowing as unsettled (evidence: *Three projects' agents with no person —
 2026-12-15*).
 
-Agreed: nothing here. The parent, [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md), holds the lean it stands on: a role is set when an
-agent starts and grants its permissions, its rights over the store and its skill set.
+Agreed: nothing here. It stands on the parent, [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md):
+such an agent is an archetype of its own, which holds its settings — one blocking pass trips the breaker
+and its work is always judged (the user, 2026-12-25, decisions 5 and 6 there).
 
 Proposed, as the smallest cut for DriftSense's trial, not as core's shape:
 - **One skill is the agent's whole instruction**, named by the script's prompt. It states in its own
