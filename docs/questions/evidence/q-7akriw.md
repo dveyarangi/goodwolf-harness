@@ -121,3 +121,13 @@ of its zone's commits since 2026-12-04:
 - Used: the current question; the waits on the person, from the wake's list. Not the children of the other questions on the path,
   nor the other sessions' rows.
 - Outside the window: searches of the store and of other trees' local rules, and entries read after a message named them.
+
+**Голос**, 2026-12-24, from twelve commits on its zone's questions of 2026-12-16 to 23, its compaction summary and the window as drawn
+that day, its log deleted on 2026-12-23 and rebuilt without commands or outputs:
+- No case. Its window shows twenty children of q-fjlob4 how-is-this-project-built; none is named in a line those commits added. The
+  commits name four questions of other zones, none among the twenty: two stand in the wake's list of what asks the person, one came
+  by a message, one from a source it cannot tell. It did not check the lists the window showed while it stood on other questions.
+- Used, from recollection: the current question and what it holds; the waits on its branch; the counters line; the other sessions'
+  rows, for ids and who holds what. The children of its current question: no act it can point to. The children of the other
+  questions on the path: none.
+- Outside the window: three questions a message of the maintenance pass named, read from their files; earlier searches lost with the log.
