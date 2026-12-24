@@ -186,6 +186,20 @@ the read. A context that took the file in anew, and a session whose start no hoo
 nothing. The line never fails the host and never speaks of its own trouble. It ships as core, to
 every tree *(the user, 2026-11-24: "хук во всех проектах")*.
 
+<straw-dog question="q-oi2hoi">
+**A machine's owner can have Cursor refuse a deletion outside the project.** An agent's shell
+command can delete outside the tree it works in. One script, standing alone so that its copy runs
+outside every tree, answers Cursor's call before a shell command: it refuses a value given to
+PowerShell's `$home`, and a recursive deletion unless it stands as a command of its own with every
+target a full path written out, strictly inside the open project or a temporary folder; a command
+that names the guard's own files, and what it cannot read, it refuses. The rule is narrow so that the person reads it whole before turning it on,
+and the script's head states it. The guard stands for the whole machine, in the place the host
+reads for it, so that it holds a project without the harness and outlives a deleted user folder:
+the owner's own command installs the copy and its entry there, another removes them, and no
+install of the harness does either *(the user, 2026-12-24)*. It ships as core, inert until then;
+and until a judge has passed it, its install into the machine's own place refuses.
+</straw-dog>
+
 It is **installed**; a tree without it holds no core at all. The repository's root `README.md`
 is not a part: it ships as the front page beside the harness skill, and a recipient's root has
 its own.
@@ -218,6 +232,8 @@ its own.
 | wiring a host's call before a tool, and its own rule for every listed file, where the tree lists files closed to agents | `.agents/scripts/gw/harness.py` | |
 | answering a host's call before a tool: refusing one that names a listed file, with the reason | `.agents/scripts/gw/before_tool.py` | |
 | telling a session at its start that its host is not set to hold the tree's list of closed files: no call before a tool wired, or a listed line without the host's rule<straw-dog question="q-j2ryiq">; and that a list stands under the list's former name, which no call reads</straw-dog> | `.agents/scripts/gw/before_tool.py` | |
+| answering Cursor's call before a shell command, on a machine whose owner turned the deletion guard on: refusing a value given to `$home` and a deletion of a folder whole outside the open project, with the reason | `.agents/scripts/gw/delete_guard.py` | |
+| installing the deletion guard into the place a host reads for the whole machine, removing it, and saying whether the copy there is core's, each at the owner's own command | `.agents/scripts/gw/delete_guard.py` | |
 | recording, per clone, the interpreter the hooks run under | `.agents/scripts/gw/harness.py` | |
 | writing the clone's `pre-push` inside the project, or giving the line beside another's hook | `.agents/scripts/gw/harness.py` | |
 | checking a push in a copy of what it sends, and each commit it sends for what is the person's own, and refusing it on a finding | `.agents/scripts/gw/harness.py` | |
@@ -242,6 +258,8 @@ its own.
 | the script that answers a host's call before a tool, in a tree that lists files closed to agents | `.agents/scripts/gw/before_tool.py` |
 | that script's tests | `.agents/scripts/gw/test/test_before_tool.py` |
 | the shelf of the call before a tool, wired only where a tree lists files closed to agents | `.agents/skills/harness/hooks/.claude/settings.json` |
+| the deletion guard, which answers Cursor's call before a shell command from the machine's own hook file | `.agents/scripts/gw/delete_guard.py` |
+| the guard's tests | `.agents/scripts/gw/test/test_delete_guard.py` |
 | the entry file | `AGENTS.md` |
 | the host stub | `CLAUDE.md` |
 
@@ -310,6 +328,13 @@ would otherwise fail the shape check for the same absence the report already nam
   made by the link step, so `--links` is the one step a fresh clone runs, and a worktree of the
   clone runs none: its links are made, or their command given, at its session's start.
 - **The pending command** — *what exists* — read by a person, once, in an elevated prompt.
+<straw-dog question="q-oi2hoi">
+- **The deletion guard's copy and its entry in the machine's hook file**, outside every tree — *what exists* —
+  read by Cursor before every shell command, and by the script's own `--status`, which says
+  whether the copy is core's.
+- **The refusal of a deletion** — *what happened* — read by the agent whose command it was, with
+  what to write instead, and by the person in the host's own notice.
+</straw-dog>
 - **The notice of a changed entry file** — *what happened* — read by a running session with its
   next message, once.
 - **The entry file's text as each session's context holds it**, outside the tree — *what exists*
