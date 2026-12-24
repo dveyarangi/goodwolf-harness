@@ -106,3 +106,33 @@ file one commit changed by over 5,000 lines left out:
 Read: it can be counted, and says little unread. October leads on rule changes with 115 versions of
 the entry contract in the month, and nothing in the count tells a rule that helped from one written
 over the next day.
+
+## Which finished works held, DriftSense, 2026-12-25
+
+All 23 tickets DriftSense's `agents` keeps as done, save the one closed on 2026-12-24, judged by two
+fresh readers from the records and the diffs, given no expected result. Held: accepted, and no defect
+and no empty rework of it within 30 days. The person wanting another thing afterwards is not a loss.
+
+| delivered | works | held | did not hold | too young |
+|---|---|---|---|---|
+| before the harness reached the tree, 2026-08-13 to 2026-09-22 | 10 | 9 | 1 | — |
+| with it, over a month ago, 2026-09-27 to 2026-11-22 | 7 | 7 | — | — |
+| with it, under a month ago, 2026-11-27 to 2026-12-03 | 6 | — | 1 | 5 |
+
+The two, their commits read again by the Путь session: ibm-forecast-uses-corrected-t-and-rh, a host
+named without http never opened a socket and the miss looked like success, mended the same afternoon
+(`wrf_coordinator` 8de7d8c); admin-tests-run-in-throwaway-containers, two runs at once removed each
+other's containers and edits to tracked files were dropped, mended five days later (`admin` 447554e).
+No empty rework was found.
+
+What it does not see. Acceptance rests mostly on criteria the builder ticked, with the person's own
+word on record for a few. Nothing was run; the fault monitor, the board and the chats were not read.
+And work that never had a ticket is not in the list: `admin` 5fd9370, 2026-11-23, made in Cursor,
+changed how an imported plot is saved, and two commits of 2026-11-26 (ce2a517, 9f70737) put back what
+it had changed. Of the 111 product commits since 2026-09-27, 16 are marked CODE and 15 carry no
+mark.
+
+Read: among finished tickets 16 of the 17 old enough held, so there is little left to raise there, and
+seven works with the harness against ten without it tell the two apart in nothing. What the spend is
+lost on, if it is, lies outside this list: in work with no ticket, and in spend that reaches no
+finished work.

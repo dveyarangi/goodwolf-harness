@@ -86,8 +86,15 @@ The baseline comes in two halves, as the transcripts begin at 2026-12-22: which 
 count, read back from git and the records; and the spend each took, forward from that day, so that the
 first share weighed by tokens is known a month after it.
 
-Next: two fresh readers judge the 23 works DriftSense's `agents` had finished before this week, whether each was
-accepted and held; then the roadmap's first milestone is worded by the account and put to the person.
+**The first half, read** 2026-12-25: of the 23 works DriftSense's `agents` had finished, 17 are over a
+month old and 16 of them held; of the six younger one has already failed (evidence: *Which finished
+works held, DriftSense, 2026-12-25*). Among finished tickets there is little left to raise, and the
+loss, if there is one, lies in work with no ticket and in spend that reaches no finished work, which
+the second half has to count.
+
+Next: the week of 2026-12-22 to 2026-12-28 is the baseline's second half, each piece of its spend
+judged after 2027-01-28. The milestone worded by it is proposed at
+[q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md).
 Waits on the person: whether the day's numbers are kept in git. The rest of the ticket's align waits too.
 
 ## Decisions
@@ -95,8 +102,7 @@ Waits on the person: whether the day's numbers are kept in git. The rest of the 
 1. **The efficiency of work is the share of the spend that went into results the person accepted and
    that still stood a month later** *(the person, 2026-12-25, «Да, берём», of the agent's proposal
    built on their candidates)*, tokens weighed by price. A no that settled a question is a result.
-   What loses it: work rewritten with nothing
-   changed in substance, and defects found after the work was called done. Beside it stand the
+   What loses it: work rewritten with nothing changed in substance, and defects found after the work was called done. Beside it stand the
    person's corrections of the agent, which may not rise; code and artifacts somebody uses are the
    background, never the aim. Not: output counted per token, whose units differ in size and grow by
    bulk; nor empty rework alone, which does not see work delivered on time that does not work; nor

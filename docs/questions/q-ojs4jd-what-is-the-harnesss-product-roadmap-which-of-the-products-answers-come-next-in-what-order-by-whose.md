@@ -64,8 +64,19 @@ milestone is to be worded anew by the efficiency of work, settled the same day a
 decision 1, The efficiency of work is the share of the spend that went into results the person accepted and that still
 stood a month later. The roadmap's row stands until the new wording is decided, and nothing more is cut for its sake.
 
-Next: the baseline read at q-pkpo3l what-does-the-harness-cost-and-save, then the first milestone worded and put to the
-person. Waits on the person here: which of the six stand, and their order.
+Proposed by the agent, 2026-12-25, not decided, the first milestone's new row:
+
+- **milestone**: more of what the work spends ends in a result the person accepted and that still stands a month later;
+- **measured by**: that share of the spend, tokens weighed by price, in DriftSense's `agents`, judged piece by piece by a
+  fresh reader, work with no ticket included; beside it the person's corrections of the agent, which may not rise; baseline
+  the week of 2026-12-22 to 2026-12-28, read after 2027-01-28, and the target set by the person then;
+- **serves**: pain 1 and pain 2.
+
+It has no target yet, and says so: 16 of the 17 finished works old enough held, so a target
+on finished work alone would already be met.
+
+Next: the person's word on that row, then it is written into the roadmap. Waits on the person: the row; which of the six
+stand, and their order.
 
 ## Decisions
 
