@@ -119,7 +119,7 @@ A named mode or a refusal; every target validated before anything is written; re
 leaves the target byte-identical; a differing block refuses until the caller says overwrite,
 and then the block is replaced whole and the report carries what it replaced; a matching block
 outside its anchor's section refuses until it is retracted and installed again. The contract is
-the architecture's; the entry file owns the prohibition on editing a block in place.
+the architecture's.
 
 **The project's own rules file is one more source.** `local.rules.md` sits beside the entry
 file, outside the core directory, in this same grammar, and is read as the slug `local` — a
@@ -183,8 +183,7 @@ implementation changed.
   a reader which way to read the parts table.
 - **record of** — `what must always hold`, and nothing else: the doc is the record its
   instruction is repaired to. This format is the kind's authored home; the bullet is the kind
-  where an agent editing the doc meets it, and the check holds the two equal. The bullet's
-  earlier name, `kind`, is reported.
+  where an agent editing the doc meets it, and the check holds the two equal.
 - **owner** — `core` or `local`, and nothing else. Required: a doc that names no owner is a
   diagnostic, never read as core's. `core` ships with the harness. A `local` mechanism is the
   project's own: it ships nowhere, the tree that holds it maintains it, and what its files name
@@ -193,11 +192,10 @@ implementation changed.
   the core directory that is none of these is a diagnostic, and so is a core mechanism naming
   a file of a local one. <straw-dog question="q-4xda6k">A mechanism is declared `local` before
   it first ships, never after.</straw-dog>
-- There is no evidence bullet. The evidence is a record declared under [Records](#the-evidence-is-a-record-of-the-shape)
+- No bullet names the evidence. It is a record declared under [Records](#the-evidence-is-a-record-of-the-shape)
   below and found by the slug; the doc never names it, since it is the instance's and a recipient
   does not have it. Which ticket declared the mechanism is the evidence's first paragraph *(the
-  user, 2026-09-09)*: the one check that read such a bullet is replaced by the rule that a
-  `not yet` row may not wait on a question already answered, which needs no field.
+  user, 2026-09-09)*.
 
 ## Moments
 

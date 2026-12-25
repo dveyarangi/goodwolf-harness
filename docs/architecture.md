@@ -174,7 +174,7 @@ runs to the next heading of the anchor's level or higher. A mechanism has one pl
 a file its own row names and a group of the same source also reaches holds one block, at the named
 row's anchor, carrying both rows' rules; a file two groups reach is refused *(the user,
 2026-10-25)*.
-The entry file owns the prohibition on editing a block in place. The project's own rules file,
+The mechanism skill owns the prohibition on editing a block in place. The project's own rules file,
 `local.rules.md` beside the entry file, is one more source: its block lands last in its section
 and after every mechanism's in a target, and a rule in it may name the core rule it overrides,
 which is rendered where the reader meets it.
