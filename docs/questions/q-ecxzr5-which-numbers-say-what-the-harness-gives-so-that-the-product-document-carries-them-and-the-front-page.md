@@ -5,7 +5,7 @@
 - **state** open
 - **realizes** A39 "Its cost counted"
 - **rung** development: the whole product
-- **lean** the user, 2026-10-24: the front page carries main numbers or none — not ad-hoc technical facts; which numbers they are is open; candidates the cost of recovering a project's state cold, its before and after (q-6ezmbo does-working-under-the-harness-deliver-software-better), and the efficiency of work, the share of the spend that went into accepted results still standing a month later (q-pkpo3l what-does-the-harness-cost-and-save, decision 1, the user, 2026-12-25), its first figure due after 2027-01-28
+- **lean** the user, 2026-10-24: the front page carries main numbers or none — not ad-hoc technical facts; which numbers they are is open; candidates the cost of recovering a project's state cold, its before and after (q-6ezmbo does-working-under-the-harness-deliver-software-better), and the efficiency of work, the share of the spend that went into accepted results still standing a month later (q-pkpo3l what-does-the-harness-cost-and-save, decisions 1 and 2, the user, 2026-12-25), read every week, the first reading after a week, its projects' numbers kept in a private repository alone
 - **opened** 2026-10-24T11:57:35Z
 - **struck** 0, last 2026-10-24T11:57Z
 
@@ -29,9 +29,11 @@ The product document's answer Its cost counted names that measure since 2026-12-
 Open: which numbers the front page tells. That the cost account has its main number does not make it
 the front page's: that choice is the person's, and is not made. Neither candidate yields a comparable
 figure yet — q-6ezmbo does-working-under-the-harness-deliver-software-better has its first point taken
-and waits for the points after a migration; q-pkpo3l what-does-the-harness-cost-and-save has half its
-baseline read, which finished works held, by count, and its first share weighed by tokens is known
-after 2027-01-28.
+and waits for the points after a migration; q-pkpo3l what-does-the-harness-cost-and-save is read every
+week by the content of the work, the first reading after a week (the user, 2026-12-25, its
+decision 2), and none is taken yet. By the same decision the measured projects' names and numbers
+stand in a private repository alone: what of that number a public front page may tell is not said,
+and is the person's with the choice.
 
 Next: nothing to choose among until one of the two yields a figure; then the choice is the person's,
 at the rung of the whole product.
