@@ -38,6 +38,10 @@ Agreed so far:
   not judge* is narrowed to the same trigger
   ([q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md)
   decision 2).
+- Whether every plan is judged, and how many blocking passes stop the work, is set by what started
+  the agent *(the person, 2026-12-25,
+  [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decisions 5 and 6)*, and
+  built in `passes.py`.
 
 Open: what makes the choice at a step's end, and who sees it; whether a mechanism drives the ring or
 each step's skill says its own end.
