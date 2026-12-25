@@ -2199,6 +2199,29 @@ The person: *what is D2 and the rest?*
 - [Claude Code · claude-opus-5-5 · 2026-10-25T16:29:39.924Z](cases/rf-the-person-was-asked-to-choose-a-6a4e1c3f6d/case.json).
 - [Claude Code · claude-opus-5-5 · 2026-10-25T18:40:55.479Z](cases/rf-the-person-was-asked-to-choose-a-6a4e1c3f6d-peer-message/case.json).
 
+**Struck 2026-12-25 — a pain by its number, a line by the agent's own label.** The product
+session's reply closed with *«Боль 2 и строка о назначении ждут вашего слова»*: a pain of the
+product document named by its number, and the document's opening line by a label the agent gave
+it, neither said. The decision had been told out in full one reply earlier, and the short reply
+leaned on that one. The person: *«Боль 2 и строка о назначении - это о чем?»* In play, loaded: the
+entry file's *A reply speaks the method* — *"It says what a thing is, never an id in its place"* —
+and *Never an id alone*. Why it did not fire: the rule forbids leaning on an earlier reply for a
+question alone — *"No word stands in for a question a reader has not been shown"* — and says
+nothing of a pain, a goal, an answer or a line of a document; told once, the thing read to the
+agent as known.
+
+**Source**
+
+- Claude Code · claude-fable-5-2 · 2026-12-24T23:52Z
+
+**Proposed amendment**, mechanical, the entry being struck after its rewording landed: a check of
+a reply as the turn ends, which reads the product document's rows and refuses a reply that names
+one by its kind and number — a pain, a goal, a cause, an answer — with its name nowhere in the
+same reply. Whether a host lets a hook hold a reply back, and on which hosts, is not established;
+where none does, the same check reads the reply after the fact and the wake reports what it
+found. The reply's form is another role's zone, and the check goes there by message; put to the
+person before it is built, at the dial.
+
 ## 80. A rule landed the same day read as leave to commit other sessions' work — 2026-10-25
 
 **Source cases, retrospective extraction:**
