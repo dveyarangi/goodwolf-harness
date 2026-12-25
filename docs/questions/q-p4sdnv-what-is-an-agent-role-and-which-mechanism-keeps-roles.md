@@ -137,7 +137,16 @@ lock. Either
 
 The words to change stand in the session mechanism's doc, *Free unless locked*, which is Лесник's.
 
-**Open**: where a role's rights are declared and what checks them; which mechanism keeps the roles an
+**What a script can know of the archetype that calls it** (Практика's reading, 2026-12-25,
+[q-jmphl2](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md)):
+only a program that starts its agent can set it from outside; for a pass on a schedule the agent's own
+word says it, this host's scheduler giving a pass no environment. So a right checked by a script is held
+there by a text alone. The way is put to the person at q-jmphl2. The archetypes' short names, where a
+script or the local rules need one, say what starts the player: `session`, `schedule`, `program` — not
+*pass*, which in `passes.py` is a judge's, nor *agent*, which all of them are. A judge has none.
+
+**Open**: where a role's rights are declared and what checks them, and whether a host's hook is shown a
+scheduled start apart from an operator's; which mechanism keeps the roles an
 agent starts with; whether a skill set is granted with them, as
 [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
 decision 49 has it and decision 5's list of settings does not say.
