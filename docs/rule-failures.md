@@ -1994,7 +1994,19 @@ work that takes no decision at or above the dial owes no table. `/plan` and `pas
 practice's; sent to its session 2026-12-24, and held in q-udtp6h
 does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person.
 
-**Disposition after this repeat:** open, struck twice.
+**Disposition:** closed 2026-12-25 — a clause landed in `/plan`'s rule for the judge and in the
+delivery mechanism's doc, commit 8f5dbf30: a judge's finding blocks, as a third kind, where the
+plan takes a choice at or above the dial that no word of the person decides. The person's, to the
+practice's session, 2026-12-25: *"Add it"*, then *«проверку все же запусти»*. The mechanical
+amendment proposed above is refused with its reason: the recipient's plan had such a table of its
+choices, and was built.
+
+What the clause holds, by the practice's trial, whose record is its question's evidence: under the
+rule alone three of six fresh judges blocked the recipient's plan, each on a real choice with no
+word of the person, and no control plan was blocked. Of that plan's seven choices one was named
+as blocking, once; the judges counted the rest under a wide word of the person or placed them
+below the dial. The clause narrows the failure and does not close it: a repeat strikes this entry
+again.
 
 ## A rule was drafted into the entry file's own text, its mechanism never looked for — 2026-10-25
 
