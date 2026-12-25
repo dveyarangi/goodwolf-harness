@@ -117,6 +117,54 @@ class AValueGivenToHome(Commands):
             [],
         )
 
+    def test_home_anywhere_on_the_left_of_a_list_is_refused(self) -> None:
+        self.each(
+            (
+                "($home, $a) = 1, 2",
+                "$home, ($b) = 1, 2",
+                "$home, $b[$c[0]] = 1, 2",
+                "$a, $home, ${b} = 1, 2, 3",
+                "$a, ($home), $b = 1, 2, 3",
+                "[int]$home, [string]$b = 1, 2",
+            ),
+            ["home"],
+        )
+        self.each(
+            ("Write-Host $home, $x; $y = 1", "if ($home, $x -contains 1) { $y = 2 }", "Write-Host $home, $x\n$y = 1"),
+            [],
+        )
+
+    def test_home_stepped_up_or_down_or_given_a_value_where_it_has_none_is_refused(self) -> None:
+        self.each(("++$home", "--$home", "$x = ++$home", "$home--", "$home ??= 'D:\\x'"), ["home"])
+
+    def test_home_in_every_scope_is_refused(self) -> None:
+        for scope in ("global", "script", "local", "private"):
+            with self.subTest(scope=scope):
+                self.assertEqual(kinds(f"${scope}:home = 1"), ["home"])
+                self.assertEqual(kinds(f"Set-Variable -Name {scope}:home -Value 1"), ["home"])
+                self.assertEqual(kinds(f"Get-Item D:\\x -OutVariable {scope}:home"), ["home"])
+
+    def test_home_as_the_variable_of_a_foreach_is_refused_however_it_is_written(self) -> None:
+        self.each(
+            ("foreach (${home} in $x) {}", "foreach ($global:home in $x) {}", "foreach($HOME in $x) {}"),
+            ["home"],
+        )
+        self.each(("foreach ($homes in $x) {}", "foreach ($f in $home) {}"), [])
+
+    def test_set_with_home_alone_is_refused(self) -> None:
+        self.each(("set home", "set home; echo done", "set 'home' 1", "Set-Item variable:\\home D:\\x"), ["home"])
+        self.each(("set homedir", "set home.page 1"), [])
+
+    def test_every_parameter_that_writes_a_variable_is_refused_with_home(self) -> None:
+        for parameter in (
+            "-ErrorVariable", "-WarningVariable", "-InformationVariable", "-PipelineVariable", "-OutVariable",
+            "-ev", "-wv", "-iv", "-pv", "-ov", "-SessionVariable", "-sv", "-StatusCodeVariable",
+            "-ResponseHeadersVariable", "-BindingVariable", "-ses", "-ErrorVar", "-AnyVar",
+        ):  # fmt: skip
+            with self.subTest(parameter=parameter):
+                self.assertEqual(kinds(f"Invoke-WebRequest https://example.org {parameter} home"), ["home"])
+        self.each(("Invoke-WebRequest https://example.org -Method home", "Get-Item D:\\x -e home"), [])
+
 
 class ARecursiveDeletionOfItsOwn(Commands):
     def test_targets_written_out_in_full_inside_the_project_or_a_temporary_folder_pass(self) -> None:
@@ -159,6 +207,7 @@ class ARecursiveDeletionOfItsOwn(Commands):
         for sign in (
             "-r", "-R", "-rf", "-fR", "-Rfv", "-rfi", "-rd", "-rI", "-rfP", "-rfx", "--recursive", "--rec",
             "-Recurse", "-rec", "-RECURSE", "-Recurse:$true", "\u2013Recurse", "\u2014Recurse",
+            "\u2015Recurse", "\u2212rf",
         ):  # fmt: skip
             with self.subTest(sign=sign):
                 self.assertEqual(kinds(rf"rm {sign} C:\Users\ann\Documents"), ["outside"])
@@ -170,11 +219,38 @@ class ARecursiveDeletionOfItsOwn(Commands):
         self.assertEqual(kinds(r"del /s/q/a:h C:\Users\ann\*"), ["outside"])
         self.assertEqual(kinds(r"del /q/a:h/s C:\Users\ann\*"), ["outside"])
 
+    def test_cmds_sign_of_recursion_is_held_wherever_a_word_holds_it(self) -> None:
+        for switches in ("/s/q/ah", "/ah/s", "/s/a-h", "/q /a:h /s", "/a:-h/s", "/AH/S"):
+            with self.subTest(switches=switches):
+                self.assertEqual(kinds(rf"del {switches} C:\Users\ann\*"), ["outside"])
+                self.assertEqual(kinds(rf"del {switches} D:\work\project\build\*"), [])
+        self.assertEqual(kinds(r"erase /ah/s C:\Users\ann\*"), ["outside"])
+        self.assertEqual(kinds(r"del/ah/s C:\Users\ann\*"), ["outside"])
+        self.assertEqual(kinds('cmd /c "del /ah/s/q C:\\Users\\ann\\*"'), ["unreadable"])
+        self.assertEqual(kinds("del /ah old.log"), [], "an attribute is no sign")
+
+    def test_cmds_switches_glued_behind_a_target_leave_the_target_judged_without_them(self) -> None:
+        self.assertEqual(kinds(r"rd C:\Users\ann/s/q"), ["outside"])
+        self.assertEqual(kinds(r"rd D:\work\project/s/q"), ["outside"], "the project itself")
+        self.assertEqual(kinds(r"rd /s D:\work\project/q"), ["outside"], "the project itself")
+        self.assertEqual(kinds(r"rd D:\work\project\out/s/q"), [])
+
+    def test_a_switch_cmd_does_not_know_is_judged_as_a_target(self) -> None:
+        self.assertEqual(kinds(r"rd /s /zz D:\work\project\out"), ["not written out"])
+        self.assertEqual(kinds(r"del /s/zz D:\work\project\out\*"), ["outside"])
+
+    def test_the_word_recurse_alone_and_a_splat_alone_are_each_a_sign(self) -> None:
+        self.assertEqual(kinds("$o = @{ Recurse = $true }; Remove-Item C:\\Users\\ann -Force"), ["outside"])
+        self.assertEqual(kinds("Remove-Item C:\\Users\\ann -Force; 'recursive'"), ["outside"])
+        self.assertEqual(kinds("Remove-Item @gone"), ["not written out"])
+        self.assertEqual(kinds("Remove-Item C:\\Users\\ann -Force; $o = @{ Force = $true }"), [])
+
     def test_a_listings_own_signs_of_recursion_hold_the_remover_it_feeds(self) -> None:
         self.each(
             (
                 r"dir C:\Users\ann -s | del -Force",
                 r"gci -s C:\Users\ann | ri",
+                r"ls -s C:\Users\ann | rm",
                 r"Get-ChildItem C:\Users\ann -s:$true | Remove-Item -Force",
                 r"gci C:\Users\ann -Dep 3 | ri",
                 r"gci C:\Users\ann -Dept:3 | ri -Force",
@@ -223,6 +299,9 @@ class ARecursiveDeletionOfItsOwn(Commands):
                 r"rm -rf D:\work\project\$x",
                 "rm -rf D:\\work\\project\\a`b",
                 r"rm -rf D:\work\project\a<b",
+                r"rd /s /q D:\work\project\a^b",
+                r"rd /s /q D:\work\project\a>b",
+                r"rm -rf D:\work\project\a#b",
                 r'rm -rf "D:\work\project\.. "',
                 r"rm -rf D:\work\project\x...",
                 r"Remove-Item -Recurse -Force D:\work\project\sub\*\..\..\..\..",
@@ -417,11 +496,53 @@ class ARecursiveDeletionThatIsNoCommandOfItsOwn(Commands):
                 r"rd /s /q D:\work\project\a;C:\Users\ann",
                 r"rd /s /q D:\work\project\(old) C:\Users\ann",
                 r"if ($x) { Remove-Item -Recurse D:\work\project\a } C:\Users\ann",
+                r"rd /s /q D:\work\project\(old) 2>nul C:\Users\ann",
+                r"rd /s /q D:\work\project\(old) catch C:\Users\ann",
+                r"rd /s /q D:\work\project\(old)(2) C:\Users\ann",
+                r"rd /s /q D:\work\project\(old)) C:\Users\ann",
+                r"Remove-Item -Recurse D:\work\project\(old)",
+                r"(Remove-Item -Recurse D:\work\project\a) 2>$null C:\Users\ann",
+                r"((Remove-Item -Recurse D:\work\project\a)) C:\Users\ann",
+                r"try { Remove-Item -Recurse D:\work\project\a } catch C:\Users\ann",
+                r"try { Remove-Item -Recurse D:\work\project\a } catch C:\Users\ann { 1 }",
+                r"try { Remove-Item -Recurse D:\work\project\a } catch [IOException] C:\Users\ann { 1 }",
+                r"if ($a) { Remove-Item -Recurse D:\work\project\a } else C:\Users\ann",
+                r"if ($a) { Remove-Item -Recurse D:\work\project\a } { C:\Users\ann }",
+                r"{ Remove-Item -Recurse D:\work\project\a ) C:\Users\ann",
             ),
             ["unreadable"],
         )
         self.assertEqual(elsewhere("rm -rf /tmp/x} /home/ann"), ["unreadable"])
         self.assertEqual(elsewhere("(rm -rf /tmp/x) /home/ann"), ["unreadable"])
+        for command in (
+            "rm -rf /tmp/x} 2>/dev/null /home/ann",
+            "rm -rf /tmp/x}} /home/ann",
+            "(rm -rf /tmp/x) 2>/dev/null /home/ann",
+            "{ rm -rf /tmp/x } > /tmp/log /home/ann",
+            "( (rm -rf /tmp/x) ) /home/ann",
+        ):
+            with self.subTest(command=command):
+                self.assertEqual(elsewhere(command), ["unreadable"])
+
+    def test_cmds_own_remover_ended_by_a_semicolon_is_refused_where_cmds_sign_stands(self) -> None:
+        self.each(
+            (
+                r"rd /s /q D:\work\project\x ; C:\Users\ann",
+                r"rd /s /q D:\work\project\x; C:\Users\ann",
+                r"del /s /q D:\work\project\x\* ; C:\Users\ann\*",
+                r"rd /s /q D:\work\project\x; echo done",
+                r"rd D:\work\project\x; C:\Users\ann /s",
+            ),
+            ["unreadable"],
+        )
+        self.each(
+            (
+                "rm -rf D:/work/project/a;echo done",
+                r"Remove-Item -Recurse D:\work\project\a;Write-Host done",
+                r"rd -Recurse D:\work\project\x; echo done",
+            ),
+            [],
+        )
 
     def test_what_closes_a_block_after_a_deletion_of_its_own_passes(self) -> None:
         self.each(
@@ -432,6 +553,12 @@ class ARecursiveDeletionThatIsNoCommandOfItsOwn(Commands):
                 r"if ($a) { Remove-Item -Recurse D:\work\project\a } else { Remove-Item -Recurse D:\work\project\b }",
                 r"(Remove-Item -Recurse D:\work\project\a) 2>$null",
                 "(rm -rf D:/work/project/a) > D:/work/project/log.txt; echo done",
+                r"do { Remove-Item -Recurse D:\work\project\a } while ($more)",
+                r"if exist D:\work\project\out (rd /s /q D:\work\project\out) else (echo none)",
+                r"((Remove-Item -Recurse D:\work\project\a))",
+                r"(Remove-Item -Recurse D:\work\project\a) 2>&1 | Out-Null",
+                r"& { Remove-Item -Recurse D:\work\project\a } *> D:\work\project\log.txt",
+                r"try { Remove-Item -Recurse D:\work\project\a } catch [IOException], [ArgumentException] { 1 }",
             ),
             [],
         )
@@ -454,6 +581,10 @@ class ARecursiveDeletionThatIsNoCommandOfItsOwn(Commands):
                 "pnpm add -D rimraf del",
                 "npm rm rimraf",
                 "npm install rimraf@5 --save-dev",
+                "podman volume rm -f data --recursive",
+                "gsutil rm -r gs://bucket/x",
+                "yarn add rimraf",
+                "bun add rimraf",
             ),
             [],
         )
@@ -492,6 +623,9 @@ class ATreeDeletedByOtherMeans(Commands):
                 "cmd /c powershell -enc AAAA",
                 "start powershell -EncodedCommand AAAA",
                 "powershell /e AAAA",
+                "powershell -ec AAAA",
+                "pwsh -enco AAAA",
+                "powershell -encoded AAAA",
             ),
             ["unreadable"],
         )
@@ -505,7 +639,7 @@ class ATreeDeletedByOtherMeans(Commands):
             "[Microsoft.VisualBasic.FileIO.FileSystem]::DeleteDirectory($p, 'DeleteAllContents')",
             "(Get-Item C:\\Users\\ann).Delete($true)", "(Get-Item C:\\Users\\ann).Delete(1)",
             "$fso.DeleteFolder('C:\\Users\\ann')", "fse.remove('x')", "fs.remove('x')",
-            "require('fs-extra').remove('x')", "fs.emptyDirSync('x')", "fse.emptyDir('x')",
+            "require('fs-extra').remove('x')", "require(\\\"fs-extra\\\").remove('x')", "fs.emptyDirSync('x')", "fse.emptyDir('x')",
             "Deno.remove('x', {recursive: true})", "FileUtils.remove_dir('x')", "FileUtils.remove_dir 'x'",
             "rmtree \"x\"", "rmtree \\\"x\\\"", "File(p).deleteRecursively()", "new File(p).deleteDir()",
         ):  # fmt: skip
@@ -526,6 +660,22 @@ class TheGuardsOwnFiles(Commands):
                 "python .agents/scripts/gw/delete_guard.py --remove",
                 "python .agents/scripts/gw/delete_guard.py --install",
                 r"py D:\core\.agents\scripts\gw\Delete_Guard.py --install --place D:\x",
+                r"del D:\x\hooks\gw_delete_guard.py",
+                "Remove-Item gw_delete_guard.py",
+                "type GW_DELETE_GUARD.PY",
+                "cat /Library/Application\\ Support/Cursor/hooks.json",
+                "cat '/Library/Application Support/Cursor/hooks.json'",
+                "cat /Library/Application' 'Support/Cursor/hooks.json",
+                "python -c \"open('C:\\\\ProgramData\\\\Cursor\\\\hooks.json','w')\"",
+                "node -e \"fs.writeFileSync('C:\\\\ProgramData\\\\Cursor\\\\hooks.json','')\"",
+                r"type %ProgramData%\Cursor\hooks.json",
+                r"type ${env:ProgramData}\Cursor\hooks.json",
+                r"type $env:ALLUSERSPROFILE\Cursor\hooks.json",
+                r"type C:\ProgramData\.\Cursor\hooks.json",
+                "cat /etc//cursor/hooks.json",
+                "cat /etc/./cursor/hooks.json",
+                'python -c "import delete_guard as g; g.remove(p)"',
+                'python -c "import delete_guard; delete_guard.install (p)"',
             ),
             ["the guard"],
         )
@@ -538,6 +688,9 @@ class TheGuardsOwnFiles(Commands):
                 "cat /etc/cursor-server/settings.json",
                 r"dir C:\ProgramData\CursorBackup",
                 "pip install --remove-orphans x",
+                "ls /etc; cursor --version",
+                r"dir C:\ProgramData; cursor .",
+                "python -c \"import delete_guard; print(delete_guard.USAGE)\"",
             ),
             [],
         )
@@ -604,6 +757,17 @@ class CursorsCall(unittest.TestCase):
         self.assertNotIn("--remove", answer["agent_message"])
         self.assertIn("--remove", answer["user_message"])
 
+    def test_whatever_breaks_the_call_it_is_answered_with_a_refusal_and_exits_clean(self) -> None:
+        with (
+            mock.patch.object(delete_guard, "_the_payload", return_value="{}"),
+            mock.patch.object(delete_guard, "answer_to", side_effect=KeyboardInterrupt),
+            mock.patch("sys.stdout") as said,
+        ):
+            self.assertEqual(delete_guard.main([]), 0)
+        answer = json.loads("".join(written.args[0] for written in said.write.call_args_list))
+        self.assertEqual(answer["permission"], "deny")
+        self.assertIn("KeyboardInterrupt", answer["agent_message"])
+
     def test_open_folders_that_are_no_list_of_texts_are_refused_or_count_for_nothing(self) -> None:
         self.assertEqual(call(self.payload("git status", workspace_roots=7))[1]["permission"], "deny")
         answer = call(self.payload(f'rm -rf "{PROJECT}/build"', workspace_roots=[7, None]))[1]
@@ -647,9 +811,24 @@ class TheMachinesPlace(unittest.TestCase):
         self.assertEqual(self.copy.read_bytes(), GUARD.read_bytes())
         (entry,) = self.entries()
         self.assertIs(entry["failClosed"], True)
+        self.assertEqual(entry["timeout"], 30)
         self.assertIn(sys.executable, entry["command"])
         self.assertIn(str(self.copy), entry["command"])
         self.assertEqual(self.held()["version"], 1)
+
+    def test_an_install_says_how_to_turn_the_guard_off_in_the_place_it_was_given(self) -> None:
+        said = self.run_guard("--install").stdout
+        self.assertIn(f'--remove --place "{self.place}"', said)
+        with mock.patch.object(delete_guard, "_the_machines_place", return_value=self.place):
+            self.assertNotIn("--place", delete_guard.install(self.place))
+
+    def test_a_hook_file_written_with_a_mark_is_read_and_what_it_holds_is_left(self) -> None:
+        self.place.mkdir()
+        held = json.dumps({"hooks": {"stop": [{"command": "bell.sh"}]}}).encode("utf-8")
+        self.hooks.write_bytes(codecs.BOM_UTF8 + held)
+        self.assertEqual(self.run_guard("--install").returncode, 0)
+        self.assertEqual(self.held()["hooks"]["stop"], [{"command": "bell.sh"}])
+        self.assertEqual(len(self.entries()), 1)
 
     def test_an_install_leaves_what_the_file_already_holds(self) -> None:
         mentions = {"command": f'python wrapper.py --log "{self.copy}.log"'}

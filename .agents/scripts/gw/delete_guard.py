@@ -9,14 +9,21 @@ whose owner turned the guard on.
 
 The rule, whole. A command is refused when it
 
-1. gives a value to PowerShell's `$home`: by an assignment, alone, bracketed or in a list
-   (`$home = ...`, `($home) = ...`, `$home, $x.y = ...`), in any case and scope; by
-   `Set-Variable`, `New-Variable`, `sv` or `nv` with the word `home` standing on its own anywhere
-   in the command, no parameter of theirs read; by `set home`, or `set` with `-Name home`; by a
-   parameter that writes a variable, whole, short or shortened to three letters or more
-   (`-OutVariable home`, `-ov home`, `-var home`); through the `variable:` drive; or as the
-   variable of a `foreach`. PowerShell keeps that name for the user's own folder and refuses the
-   value, and what follows runs on that folder. `$env:HOME` is another variable and passes.
+1. gives a value to PowerShell's `$home`: by an assignment, alone or bracketed (`$home = ...`,
+   `($home) = ...`, `$home ??= ...`); anywhere on the left of a list, which is `$home`, a comma
+   and an `=` further on with no statement's end, brace or quote between them
+   (`$home, $x.y = ...`, `($home, $a) = ...`); by `++` or `--` before it or behind it; in any
+   case and scope; by `Set-Variable`, `New-Variable`, `sv` or `nv` with the word `home` standing
+   on its own anywhere in the command, a scope before it or not, no parameter of theirs read; by
+   `set home`, or `set` with `-Name home`; by a parameter that writes a variable, which is any
+   whose name holds `var` (`-OutVariable home`, `-SessionVariable home`, `-var home`), the short
+   names `-ov`, `-ev`, `-wv`, `-iv`, `-pv` and `-sv`, and a shortening to three letters or more
+   of `-OutVariable`, `-ErrorVariable`, `-WarningVariable`, `-InformationVariable`,
+   `-PipelineVariable`, `-SessionVariable`, `-StatusCodeVariable`, `-ResponseHeadersVariable`
+   or `-BindingVariable`; through the `variable:` drive; or as the variable of a `foreach`.
+   PowerShell keeps that name for the user's own folder and refuses the value, and what follows
+   runs on that folder. `$env:HOME` is another variable and passes, and so does cmd's
+   `set HOME=...`.
 
 2. deletes recursively, unless every deletion in it stands as a command of its own with every
    target written out in full inside the open project or a temporary folder.
@@ -25,21 +32,34 @@ The rule, whole. A command is refused when it
      `.Delete(` or `::Delete(` call.
    - A sign of recursion anywhere in the command holds every remover in it to this: `-Recurse`
      or a shortening of it, with a value or without (`-Recurse:$true`); `--recursive` or a
-     shortening; cmd's `/s`, alone or in a run of switches (`/s/q`, `/q/a:h/s`); a cluster of
-     flags holding `r` or `R`, which is any dash word with an `r` that the guard does not know as
-     a parameter or an operator of PowerShell's; `-Depth` or a shortening of three letters or
-     more; `-s` beside a listing (`Get-ChildItem`, `gci`, `dir`, `ls`), where it is the listing's
-     `-Recurse`; a splat (`@name`); `find`; `rimraf`; the words `recurse` and `recursive`, a
-     colon and a value behind them or not. A command with a remover and no such sign passes.
+     shortening; cmd's `/s`, in a word that opens with a slash (`/s`, `/s/q`, `/q/ah/s`) or in
+     the run of cmd's switches that closes a word (`C:\x/s/q`); a cluster of flags holding `r`
+     or `R`, which is any dash word with an `r` that the guard does not know as a parameter or an
+     operator of PowerShell's; `-Depth` or a shortening of three letters or more; `-s` beside a
+     listing (`Get-ChildItem`, `gci`, `dir`, `ls`), where it is the listing's `-Recurse`; a
+     splat (`@name`); `find`; `rimraf`; the words `recurse` and `recursive`, a colon and a value
+     behind them or not. A command with a remover and no such sign passes.
+   - cmd's switches: `/p`, `/f`, `/s`, `/q`, and `/a` with its attributes (`/a:h`, `/ah`,
+     `/a-h`); a remover of cmd's — `del`, `erase`, `rd`, `rmdir` — is read with them glued to
+     its name (`rd/s/q`).
    - A command of its own: the remover is the first word of a statement — not inside quotes or
      backticks, not after another program — with none of its arguments bracketed, braced or
-     carried over a line by a comma, and nothing written after a bracket that closes it but a
-     redirection or the word that carries its block on (`catch`, `finally`, `else`, `elseif`).
-     For `find`: `-delete`, or `-exec rm` with flags, `{}` and its end, and nothing else run.
+     carried over a line by a comma. A bracket that ends it closes one the command opened, and
+     from that bracket to the command's next end — a `;`, a `|`, an `&`, a line's end — nothing
+     stands but brackets closing likewise, a redirection with where it leads, and after those a
+     word that carries a block on (`catch`, `finally`, `else`, `elseif`, `while`, `until`), a
+     type or several behind it (`catch [System.IO.IOException]`), straight before the bracket
+     that opens its block. Where cmd's `/s` stands in the command, a remover of cmd's is not
+     ended by a `;`, which cmd reads as a space between two targets. For `find`: `-delete`, or
+     `-exec rm` with flags, `{}` and its end, and nothing else run.
    - Its targets: every word that is no parameter. A dash word made only of `rm`'s flags takes no
      value, so the word after it is a target; after `--` every word is one; the value of a
-     parameter that could be a path is judged as a target.
-   - Written out: no variable, no `~`, no `%NAME%`, no substitution, none of `` $ ` ^ ! = < > ``.
+     parameter that could be a path is judged as a target. For a remover of cmd's, a word made
+     only of cmd's switches is no target and any other slash word is one; where cmd's `/s`
+     stands in the command, a target with cmd's switches glued behind it is judged as written
+     and again without them (`rd D:\x/s/q` deletes `D:\x`).
+   - Written out: no variable, no `~`, no `%NAME%`, no substitution, none of
+     `` $ ` ^ ! = < > # ; `` or a quote.
    - In full: `C:\...` or `C:/...`, or Git Bash's `/c/...`, on Windows; from `/` elsewhere.
    - Inside: strictly under one of the folders Cursor has open or a temporary folder, once `..`
      and the links the disk holds are resolved; never one of those folders itself. With a
@@ -54,14 +74,18 @@ The rule, whole. A command is refused when it
 3. deletes a tree by a means the guard cannot read: PowerShell given an encoded command; or a
    tree-deleting call of another language or of .NET written in the command (`rmtree(`,
    `rmtree "`, `rmSync(`, `rmdirSync(`, `removeSync(`, `fs.rm(`, `fs.rmdir(`, `promises.rm(`,
-   `fs.remove(`, `fse.remove(`, `'fs-extra').remove(`, `emptyDir(`, `emptyDirSync(`,
-   `Deno.remove(`, `remove_tree(`, `remove_dir_all(`, `remove_dir`, `RemoveAll(`, `rm_rf`,
-   `rm_r`, `deleteRecursively(`, `deleteDir(`, `DeleteFolder(`, `Directory]::Delete(`,
-   `DeleteDirectory(`, `.Delete(` given an argument).
+   `fs.remove(`, `fse.remove(`, `'fs-extra').remove(` with its quote escaped or not,
+   `emptyDir(`, `emptyDirSync(`, `Deno.remove(`, `remove_tree(`, `remove_dir_all(`,
+   `remove_dir`, `RemoveAll(`, `rm_rf`, `rm_r`, `deleteRecursively(`, `deleteDir(`,
+   `DeleteFolder(`, `Directory]::Delete(`, `DeleteDirectory(`, `.Delete(` given an argument).
 
-4. names the guard's own copy, or the folder the machine's hook file stands in, or this script
-   with `--install` or `--remove`: the guard is the owner's to turn on and off, from a terminal
-   of their own.
+4. names the guard's own copy; or the folder the machine's hook file stands in — `ProgramData`
+   or `ALLUSERSPROFILE`, `/etc`, or `/Library/Application Support`, and then `Cursor`, with
+   nothing between the names but separators, quotes, escapes, dots and what closes a variable
+   (`C:\ProgramData\Cursor`, `%ProgramData%\Cursor`, `C:\\ProgramData\\Cursor`,
+   `/Library/Application\ Support/Cursor`); or this script with `--install` or `--remove`, or
+   with a call of its `install(` or `remove(`: the guard is the owner's to turn on and off, from
+   a terminal of their own.
 
 Text that only mentions such a thing — a commit message, a search for it, a comment after a
 deletion — is refused the same: the guard reads no shell's grammar. A call the guard cannot read
@@ -76,9 +100,14 @@ recursion, PowerShell's own asking before it deletes a folder with children stan
 carried in a variable (`rm $flags x`); what a script file deletes when a command runs it; another
 program's own deletion (`git clean`, `robocopy /MIR`, a package manager's script); a link inside
 a deleted folder that leads out of it; a folder moved into a temporary folder and deleted there;
-the folder the machine's hook file stands in, named in pieces or through a variable; Cursor's own
-tool for deleting a file; a command written to hide what it does. The guard reads what an agent
-writes by mistake.
+a block carried on after a deletion's closing brace under a shell that takes that brace for a
+letter (`{ rm -r a } else { b; }` under bash, where `b` is a target); a parameter that writes a
+variable, of a name on no list here, shortened until it holds no `var`; a parameter or a sign
+shortened below the letters the rule names; a call of another language under a name of the
+caller's own; the folder the machine's hook file stands in, named in pieces, through a variable
+of the caller's own or by the short name a disk gives it (`PROGRA~3`); the guard turned off by
+its own code read under another name; Cursor's own tool for deleting a file; a command written
+to hide what it does. The guard reads what an agent writes by mistake.
 
 The script stands alone and imports nothing of core: its installed copy runs outside every tree.
 """
@@ -245,9 +274,14 @@ def _as_a_shell_takes_it(command: str) -> str:
     backslash or a caret is one line; cmd takes its switches glued to a remover's name."""
     text = command.translate(_READ_ALIKE)
     text = re.sub(r"[`\\^]\r?\n", " ", text)
-    return re.sub(r"(?i)(?<![\w.\\/-])(rd|rmdir|del|erase)(?=/[a-z?](?:[/\s]|$))", r"\1 ", text)
+    return _A_REMOVER_OF_CMD_GLUED_TO_ITS_SWITCHES.sub(r"\1 ", text)
 
 
+# cmd's switches for its removers: `/p`, `/f`, `/s`, `/q`, and `/a` with its attributes.
+_A_SWITCH_OF_CMD = r"/(?:[pfsq?]|a:?[rhsaoil-]*)"
+_A_REMOVER_OF_CMD_GLUED_TO_ITS_SWITCHES = re.compile(
+    rf"(?<![\w.\\/-])(rd|rmdir|del|erase)(?=(?:/[a-z?]|{_A_SWITCH_OF_CMD})(?:[/\s]|$))", re.IGNORECASE
+)
 _READ_ALIKE = {
     0x2013: "-", 0x2014: "-", 0x2015: "-", 0x2212: "-", 0x00A0: " ",
     0x201C: '"', 0x201D: '"', 0x201E: '"', 0x2018: "'", 0x2019: "'", 0x201A: "'", 0x201B: "'",
@@ -262,13 +296,18 @@ def _every_word(text: str) -> list[str]:
 
 
 class _Statement(NamedTuple):
-    """One statement of the command: its words, their quotes taken off and a shell's keyword or a
-    `NAME=value` before its command dropped; the character that ended it; and whether a `;` ended
-    it with no space after, which cmd reads as a separator inside one command's arguments."""
+    """One statement of the command: its words as written, their quotes taken off; the character
+    that ended it; and, where that is a closing bracket, whether it closes one the command
+    opened."""
 
-    words: list[str]
+    written: list[str]
     ended_by: str
-    glued: bool
+    closes: bool
+
+    @property
+    def words(self) -> list[str]:
+        """Its words from its command on: a shell's keyword or a `NAME=value` before it dropped."""
+        return _from_its_command(self.written)
 
 
 def _statements(text: str) -> list[_Statement]:
@@ -277,6 +316,7 @@ def _statements(text: str) -> list[_Statement]:
     redirection are words' own. A quote one shell escapes ends the quoted text early, which only
     makes the guard refuse more."""
     statements: list[_Statement] = []
+    opened: list[str] = []
     words: list[str] = []
     word: list[str] | None = None
     quote = ""
@@ -305,17 +345,23 @@ def _statements(text: str) -> list[_Statement]:
                 words.append("".join(word))
                 word = None
             if ends:
-                statements.append(_Statement(_from_its_command(words), char, char == ";" and after.strip() != ""))
+                closes = bool(opened) and opened[-1] == _WHAT_IT_CLOSES.get(char)
+                if closes:
+                    opened.pop()
+                elif char in _WHAT_IT_CLOSES.values():
+                    opened.append(char)
+                statements.append(_Statement(words, char, closes))
                 words = []
             continue
         word = word if word is not None else []
         word.append(char)
     if word is not None:
         words.append("".join(word))
-    statements.append(_Statement(_from_its_command(words), "", False))
+    statements.append(_Statement(words, "", False))
     return statements
 
 
+_WHAT_IT_CLOSES = {")": "(", "}": "{"}
 _KEYWORDS = frozenset({"then", "do", "else", "elif", "if", "while", "until", "!"})
 
 
@@ -336,25 +382,30 @@ def _name(word: str) -> str:
 # --- rule 1: a value given to `$home`
 
 _A_HOME = r"\$\{?(?:(?:global|script|local|private|variable):)?home\}?"
-_A_VARIABLE = r"(?:\[[^\]\n]+\]\s*)?\$\{?[\w:]+\}?(?:\.\w+|\[[^\]\n]*\])*"
+_A_SCOPE = r"(?:(?:global|script|local|private):)?"
+# In a list `$home` is given a value wherever it stands on the left: last, it is followed by the
+# `=`; before that, by a comma and an `=` further on in the same statement.
 _HOME_GIVEN_A_VALUE = re.compile(
     rf"""{_A_HOME}[\s)]*(?:[-+*/%]|\?\?)?=(?!=)"""
+    rf"""|{_A_HOME}[\s)]*,(?:[^=;|&\n{{}}'"]|\$\{{[\w:]+\}})*=(?!=)"""
     rf"""|{_A_HOME}(?:\+\+|--)(?![\w-])"""
-    rf"""|{_A_HOME}\s*(?:,\s*{_A_VARIABLE}\s*)+=(?!=)"""
-    rf"""|{_A_VARIABLE}\s*,\s*(?:{_A_VARIABLE}\s*,\s*)*{_A_HOME}\s*(?:,\s*{_A_VARIABLE}\s*)*=(?!=)"""
-    r"""|\bset\s+['"]?home['"]?(?=\s)"""
+    rf"""|(?<![\w-])(?:\+\+|--){_A_HOME}(?![\w.:])"""
+    r"""|\bset\s+['"]?home['"]?(?![\w.=-])"""
     r"""|\bvariable:[\\/]?home(?![\w.])"""
-    r"""|\bforeach\s*\(\s*\$home\b""",
+    rf"""|\bforeach\s*\(\s*{_A_HOME}(?![\w.])""",
     re.IGNORECASE,
 )
-_HOME_AFTER_A_PARAMETER = re.compile(r"""-([a-z]+)(?::|\s)\s*['"]?\+?home['"]?(?![\w.])""", re.IGNORECASE)
+_HOME_AFTER_A_PARAMETER = re.compile(
+    rf"""-([a-z]+)(?::|\s)\s*['"]?\+?{_A_SCOPE}home['"]?(?![\w.])""", re.IGNORECASE
+)
 _WRITE_A_VARIABLE = (
     "variable", "outvariable", "errorvariable", "warningvariable", "informationvariable", "pipelinevariable",
+    "sessionvariable", "statuscodevariable", "responseheadersvariable", "bindingvariable",
 )  # fmt: skip
-_THEIR_SHORT_NAMES = frozenset({"ov", "ev", "wv", "iv", "pv"})
+_THEIR_SHORT_NAMES = frozenset({"ov", "ev", "wv", "iv", "pv", "sv"})
 _GIVE_A_VARIABLE_A_VALUE = frozenset({"set-variable", "new-variable", "sv", "nv"})
 _BETWEEN_WORDS_OF_POWERSHELL = re.compile(r"[\s;|&(){}\[\]'\"`,]+")
-_HOME_ON_ITS_OWN = re.compile(r"(?:-[a-z]+:)?home", re.IGNORECASE)
+_HOME_ON_ITS_OWN = re.compile(rf"(?:-[a-z]+:)?{_A_SCOPE}home", re.IGNORECASE)
 
 
 def _values_given_to_home(text: str) -> list[Refusal]:
@@ -375,22 +426,29 @@ def _values_given_to_home(text: str) -> list[Refusal]:
 
 
 def _writes_a_variable(written: str) -> bool:
-    """A parameter that writes a variable, by its short name or shortened as PowerShell lets it be."""
-    return written in _THEIR_SHORT_NAMES or (
-        len(written) >= 3 and any(name.startswith(written) for name in _WRITE_A_VARIABLE)
+    """A parameter that writes a variable: by what its name says, by its short name, or
+    shortened as PowerShell lets it be."""
+    return (
+        "var" in written
+        or written in _THEIR_SHORT_NAMES
+        or (len(written) >= 3 and any(name.startswith(written) for name in _WRITE_A_VARIABLE))
     )
 
 
 # --- rule 2: a recursive deletion
 
 _REMOVERS = frozenset({"remove-item", "rm", "ri", "del", "erase", "rd", "rmdir", "rimraf"})
-_SWITCHES_OF_CMD = frozenset({"del", "erase", "rd", "rmdir"})
+_REMOVERS_OF_CMD = frozenset({"del", "erase", "rd", "rmdir"})
+_ONLY_SWITCHES_OF_CMD = re.compile(rf"(?:{_A_SWITCH_OF_CMD})+", re.IGNORECASE)
+_SWITCHES_OF_CMD_BEHIND_A_WORD = re.compile(rf"(.*?)((?:{_A_SWITCH_OF_CMD})+)", re.IGNORECASE)
+_THE_SIGN_OF_CMD = re.compile(r"/s(?=[/:]|$)", re.IGNORECASE)
 _A_METHODS_DELETE = re.compile(r"(?:\.|::)delete\s*\(", re.IGNORECASE)
 _LISTINGS = frozenset({"get-childitem", "gci", "dir", "ls"})
 _A_LISTINGS_OWN_SIGN = re.compile(r"-s(?::.*)?", re.IGNORECASE)
-# What may follow a bracket that closes a deletion of its own, besides a redirection: the words
-# that carry a block on. `else`, `while` and their like are dropped as keywords before this is asked.
-_CARRIES_A_BLOCK_ON = frozenset({"catch", "finally", "elseif"})
+# What may follow a bracket that closes a deletion of its own, besides a redirection: a word that
+# carries a block on, a type or several behind it, straight before the bracket that opens the block.
+_CARRIES_A_BLOCK_ON = frozenset({"catch", "finally", "elseif", "else", "while", "until"})
+_A_TYPE = re.compile(r"\[[\w.]+\],?")
 _REDIRECTION = re.compile(r"(?:&|\d|\*)?(?:>{1,2}|<)(.*)")
 # The parameters a PowerShell command is given, by what follows each: a target, another value, or
 # nothing. A shortening is read as PowerShell reads it, by the one name it opens.
@@ -443,16 +501,24 @@ def _recursive_deletions(text: str, places: _Places) -> list[Refusal]:
     signed = any(_is_a_sign_of_recursion(word) or (lists and _A_LISTINGS_OWN_SIGN.fullmatch(word)) for word in words)
     if not (rimraf_runs or signed):
         return []
+    read_by_cmd = any(map(_is_the_sign_of_cmd, words))
     found = []
     for at, statement in enumerate(statements):
         program = _name(statement.words[0]) if statement.words else ""
         if statement.words in a_programs_own or not (program in _REMOVERS or program == "find"):
             continue
-        judge = _what_find_deletes if program == "find" else _a_deletion_of_its_own
-        refusal, it_accounts_for = judge(statement, places)
-        after = statements[at + 1].words if at + 1 < len(statements) else []
-        if not refusal and statement.ended_by in (")", "}") and _is_written_after_a_bracket(after):
-            refusal = Refusal("unreadable", f"{' '.join(statement.words)} {statement.ended_by} {' '.join(after)}")
+        if program == "find":
+            refusal, it_accounts_for = _what_find_deletes(statement, places)
+        else:
+            refusal, it_accounts_for = _a_deletion_of_its_own(statement, places, read_by_cmd)
+        following = statements[at + 1 :]
+        if (
+            not refusal
+            and statement.ended_by in _WHAT_IT_CLOSES
+            and not (statement.closes and _only_what_may_follow_a_bracket(following))
+        ):
+            after = " ".join(following[0].written) if following else ""
+            refusal = Refusal("unreadable", f"{' '.join(statement.words)} {statement.ended_by} {after}".strip())
         if refusal:
             found.append(refusal)
         accounted += it_accounts_for
@@ -461,10 +527,29 @@ def _recursive_deletions(text: str, places: _Places) -> list[Refusal]:
     return found
 
 
-def _is_written_after_a_bracket(words: list[str]) -> bool:
-    """Words after the bracket that closed a deletion, which nothing judges: anything but what
-    carries a block on or sends its output somewhere."""
-    return bool(words) and words[0].lower() not in _CARRIES_A_BLOCK_ON and not _REDIRECTION.fullmatch(words[0])
+def _only_what_may_follow_a_bracket(following: list[_Statement]) -> bool:
+    """Whether, from the bracket that closed a deletion to the command's next end, nothing stands
+    that a shell could hand the remover as a target: only brackets closing what the command
+    opened, a redirection with where it leads, and after those a word that carries a block on, a
+    type or several behind it, straight before the bracket that opens its block."""
+    for statement in following:
+        rest = _past_its_redirections(statement.written)
+        if rest:
+            carries_a_block_on = rest[0].lower() in _CARRIES_A_BLOCK_ON and all(map(_A_TYPE.fullmatch, rest[1:]))
+            return carries_a_block_on and statement.ended_by in _WHAT_IT_CLOSES.values()
+        if statement.ended_by not in _WHAT_IT_CLOSES:
+            return statement.ended_by not in _WHAT_IT_CLOSES.values()
+        if not statement.closes:
+            return False
+    return True
+
+
+def _past_its_redirections(words: list[str]) -> list[str]:
+    """The words left once the redirections they open with are passed, each with where it leads."""
+    at = 0
+    while at < len(words) and (redirected := _REDIRECTION.fullmatch(words[at])):
+        at += 1 if redirected.group(1) else 2
+    return words[at:]
 
 
 def _deletes(word: str) -> bool:
@@ -478,8 +563,8 @@ def _is_a_sign_of_recursion(word: str) -> bool:
         return True
     if re.fullmatch(r"@[a-z_]\w*", low):
         return True
-    if re.fullmatch(r"(?:/[a-z?](?::[\w+-]*)?)+", low):
-        return re.search(r"/s(?=[/:]|$)", low) is not None
+    if _is_the_sign_of_cmd(word):
+        return True
     if low.startswith("--"):
         return len(low) > 2 and "--recursive".startswith(low.split("=")[0])
     flag = re.fullmatch(r"-([A-Za-z]+)(?::.*)?", word)
@@ -494,6 +579,14 @@ def _is_a_sign_of_recursion(word: str) -> bool:
     if parameter:
         return parameter == "recurse"
     return "r" in name and name not in NO_SIGN_OF_RECURSION
+
+
+def _is_the_sign_of_cmd(word: str) -> bool:
+    """cmd's `/s`: in a word that opens with a slash, or in the run of cmd's switches that closes
+    a word."""
+    behind = _SWITCHES_OF_CMD_BEHIND_A_WORD.fullmatch(word)
+    read = word if word.startswith("/") else behind.group(2) if behind else ""
+    return _THE_SIGN_OF_CMD.search(read) is not None
 
 
 def _the_parameter(written: str) -> str:
@@ -519,22 +612,33 @@ def _is_a_programs_own(words: list[str]) -> bool:
     return program in _PACKAGE_MANAGERS and second in _TAKES_PACKAGES
 
 
-def _a_deletion_of_its_own(statement: _Statement, places: _Places) -> tuple[Refusal | None, int]:
+def _a_deletion_of_its_own(statement: _Statement, places: _Places, read_by_cmd: bool) -> tuple[Refusal | None, int]:
     """One statement that opens with a remover: why it is refused, or nothing and the removers'
-    names it accounts for — its own, and a target's that bears one."""
-    said = " ".join(statement.words)
-    if statement.ended_by in ("(", "{") or statement.glued:
+    names it accounts for — its own, and a target's that bears one. `read_by_cmd` says cmd's
+    sign of recursion stands in the command: a remover of cmd's is then read as cmd reads it,
+    a `;` a space between two targets and a switch glued behind a target no part of it."""
+    said, remover = " ".join(statement.words), _name(statement.words[0])
+    as_cmd_reads_it = read_by_cmd and remover in _REMOVERS_OF_CMD
+    if statement.ended_by in _WHAT_IT_CLOSES.values() or (as_cmd_reads_it and statement.ended_by == ";"):
         return Refusal("unreadable", said), 0
-    targets, values, carried_on = _the_targets(_name(statement.words[0]), statement.words[1:])
+    targets, values, carried_on = _the_targets(remover, statement.words[1:])
     if carried_on:
         return Refusal("unreadable", said), 0
     if not targets:
         return Refusal("not written out", said), 0
+    if as_cmd_reads_it:
+        targets += [bare for bare in map(_without_the_switches_of_cmd, targets) if bare]
     for target in (*targets, *values):
         where = places.holds(target)
         if where != "inside":
             return Refusal(where, target if where == "outside" else said), 0
     return None, sum(map(_deletes, statement.words))
+
+
+def _without_the_switches_of_cmd(target: str) -> str:
+    """The target a run of cmd's switches is glued behind, or nothing where none is."""
+    behind = _SWITCHES_OF_CMD_BEHIND_A_WORD.fullmatch(target)
+    return behind.group(1) if behind else ""
 
 
 def _the_targets(remover: str, arguments: list[str]) -> tuple[list[str], list[str], bool]:
@@ -554,7 +658,7 @@ def _the_targets(remover: str, arguments: list[str]) -> tuple[list[str], list[st
             at += 0 if redirected.group(1) else 1
         elif word == "--" and not only_targets:
             only_targets = True
-        elif remover in _SWITCHES_OF_CMD and re.fullmatch(r"(?:/[A-Za-z?](?::[\w+-]*)?)+", word):
+        elif remover in _REMOVERS_OF_CMD and _ONLY_SWITCHES_OF_CMD.fullmatch(word):
             continue
         elif word.startswith("-") and len(word) > 1 and not only_targets:
             parameter, given, value = word.lstrip("-").partition(":")
@@ -593,7 +697,7 @@ def _what_find_deletes(statement: _Statement, places: _Places) -> tuple[Refusal 
         its_end = ran[flags:] in (["{}", "+"], ["{}", "\\;"], ["{}", ";"])
         if len(runs) > 1 or not ran or _name(ran[0]) not in _REMOVERS or not its_end:
             return Refusal("unreadable", said), 0
-    if statement.ended_by in ("(", "{") or statement.glued:
+    if statement.ended_by in _WHAT_IT_CLOSES.values():
         return Refusal("unreadable", said), 0
     starts = []
     for word in arguments:
@@ -700,7 +804,7 @@ class _Places:
 _OF_ANOTHER_LANGUAGE = re.compile(
     r"rmtree\s*\(|rmtree\s+\\?[\"']|rmSync\s*\(|rmdirSync\s*\(|removeSync\s*\(|fs\.rm\s*\(|fs\.rmdir\s*\("
     r"|promises\.rm\s*\(|remove_tree\s*\(|remove_dir_all\s*\(|remove_dir\b|RemoveAll\s*\(|rm_rf|rm_r\b"
-    r"|emptyDir(?:Sync)?\s*\(|(?:\bfse?|fs-extra[\"']\s*\))\.remove\s*\(|Deno\.remove\s*\("
+    r"|emptyDir(?:Sync)?\s*\(|(?:\bfse?|fs-extra\\?[\"']\s*\))\.remove\s*\(|Deno\.remove\s*\("
     r"|deleteRecursively\s*\(|deleteDir\s*\(|DeleteFolder\s*\("
     r"|Directory\]::Delete\s*\(|DeleteDirectory\s*\(|\.Delete\s*\(\s*[^)\s]",
     re.IGNORECASE,
@@ -718,10 +822,15 @@ def _trees_deleted_by_other_means(text: str) -> list[Refusal]:
 
 # --- rule 4: the guard's own files
 
+# Between the names of the machine's place: separators, quotes, escapes, dots and what closes a
+# variable — never a space, which would join `ls /etc` to a `cursor` run after it.
+_BETWEEN_ITS_NAMES = r"""[\\/'"`^.%})]{1,8}"""
 _THE_MACHINES_PLACES = re.compile(
-    r"(?:programdata[\\/]cursor|/etc/cursor|/library/application support/cursor)(?![\w-])"
+    rf"""(?:(?:programdata|allusersprofile){_BETWEEN_ITS_NAMES}cursor"""
+    rf"""|/etc{_BETWEEN_ITS_NAMES}cursor"""
+    rf"""|/library{_BETWEEN_ITS_NAMES}application[\\'"`^\s]{{1,4}}support{_BETWEEN_ITS_NAMES}cursor)(?![\w-])"""
 )
-_TURNS_IT_ON_OR_OFF = re.compile(r"(?<![\w-])--(?:install|remove)(?![\w-])")
+_TURNS_IT_ON_OR_OFF = re.compile(r"(?<![\w-])--(?:install|remove)(?![\w-])|\b(?:install|remove)\s*\(")
 
 
 def _the_guards_own_named(text: str) -> list[Refusal]:
@@ -733,7 +842,7 @@ def _the_guards_own_named(text: str) -> list[Refusal]:
         return [Refusal("the guard", place.group(0))]
     turned = _TURNS_IT_ON_OR_OFF.search(low)
     if turned and "delete_guard" in low:
-        return [Refusal("the guard", f"delete_guard.py {turned.group(0)}")]
+        return [Refusal("the guard", f"delete_guard.py {turned.group(0).strip()}")]
     return []
 
 
@@ -755,9 +864,11 @@ def install(place: Path) -> str:
     others = [entry for entry in held["hooks"].get(EVENT, []) if not _is_the_guards(entry, copy)]
     held["hooks"][EVENT] = [*others, {"command": _the_entrys_command(copy), "timeout": 30, "failClosed": True}]
     _write(hooks_file, held)
+    in_its_place = "" if _is_the_machines(place) else f' --place "{place}"'
     return (
         f"installed: {hooks_file} has Cursor call {copy} before every shell command, refusing where the call fails\n"
-        f'to bring the copy current, --install again; to turn the guard off: "{sys.executable}" "{copy}" --remove'
+        "to bring the copy current, --install again; to turn the guard off: "
+        f'"{sys.executable}" "{copy}" --remove{in_its_place}'
     )
 
 
