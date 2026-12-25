@@ -90,8 +90,9 @@ Mechanism: delivery
   unjudged.</straw-dog>
 
 - A judge's finding blocks only where it breaks a load-bearing decision or an
-  invariant, or leaves a criterion of the ticket unproven; the rest are notes,
-  and reopen nothing. Brief the judge with this and the earlier passes. Mend what
+  invariant, leaves a criterion of the ticket unproven, or takes a choice at or
+  above the dial that no word of the person decides; the rest are notes, and
+  reopen nothing. Brief the judge with this and the earlier passes. Mend what
   blocks and have it judged again. Write each of the judge's passes into the RFC
   with `passes.py` (`--help` names its calls), a clear one once its notes are
   taken: any edit after it has the plan judged again.

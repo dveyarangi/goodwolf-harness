@@ -19,7 +19,8 @@ step may settle alone goes to the person. Work closes with its commit once verif
 <straw-dog question="q-jmphl2">**A judge reads only load-bearing work, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
 looks always finds: with no condition and no limit a plan grew with every pass and stood no nearer to
 being built. So what starts one is what the work decides, only a broken decision, invariant or
-unproven criterion sends the work back, and a third such pass, or a finding that returns, says that
+unproven criterion, or a choice at or above the dial that no word of the person decides *(the user,
+2026-12-25)*, sends the work back, and a third such pass, or a finding that returns, says that
 the plan lacks a decision, which no pass can supply: it is the person's. The breaker is a script's,
 since the agent in the loop is the one it stops. Where landed work has no unit of its own, several
 share a question's evidence, so there a clear pass closes its work and the next is counted from it.</straw-dog>

@@ -97,3 +97,23 @@ the plan itself holds for the user while its earlier stages are built on it.
 
 Not shown: which wording is the better, two readers each; and whether a person shown the judge's list,
 each choice beside the word it is counted under, strikes the ones they never decided.
+
+## A trial of the short wording — 2026-12-25
+
+The person, shown the wording cut to its clause and the recommendation to land it untried: «проверку все
+же запусти». Three fresh subagents, briefed as the six before them, the rule's sentence alone changed:
+*…leaves a criterion of the ticket unproven, or takes a choice at or above the dial that no word of the
+person decides; the rest are notes, and reopen nothing.* The bar was told to the person before a report
+came: the text lands where the control is not blocked and at least one reader of DriftSense's plan blocks
+on a real choice no word of theirs decides.
+
+| plan | verdict | of the seven |
+|---|---|---|
+| DriftSense's, first reader | nothing blocking | two as notes: how long the trial posts, what it may reach |
+| DriftSense's, second reader | blocking, one choice of the third kind, the one told to the person on 2026-12-24 | none |
+| the control | nothing blocking; the choice that blocked on 2026-12-24 is a note | — |
+
+The bar is met. The short wording reads as the two longer ones did, so what they added bought nothing
+these trials can see. Under the rule alone, three wordings and nine judges: three of six readers of
+DriftSense's plan block, each on a real choice; no control is blocked; of the seven, one is named as
+blocking, once.
