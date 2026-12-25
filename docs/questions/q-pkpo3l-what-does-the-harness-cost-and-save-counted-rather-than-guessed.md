@@ -18,10 +18,10 @@ an agent arriving cold, counted from the hosts' own records rather than guessed.
 is Planned, its own align not yet held.
 
 **Agreed** *(the user, 2026-10-11)*: it is measured on real product development, not on this tree,
-whose work is conceptual — meteoscape, frost_map and DriftSense's `agents` tree first; tokens are
+whose work is conceptual; tokens are
 counted where a host records them, Claude Code and Codex, and Cursor by turns and steps; a governing
 tree declares the repositories it governs in its `local.rules.md`; the question store is installed
-in DriftSense's `agents` tree; and a comparison with development without the harness stands beside
+in a product's governing tree; and a comparison with development without the harness stands beside
 the trend. The ledger an install's report keeps of a tree that already has a method is one of its
 instruments *(the user, 2026-10-23,
 [q-n3pc22](q-n3pc22-how-does-an-install-meet-a-tree-that-already-has-a-method-without-losing-it.md))*.
@@ -55,13 +55,12 @@ their units differ in size, so each followed what was worked on, and each grows 
 slicing finer.
 
 **Agreed** *(the person, 2026-12-25, «Да, берём»)*: decision 1, one account whose main number is the
-share of the spend that went into results accepted and still standing a month later. It does not
-see a result that was needed and cost too much, it is known a month late, and it takes a reader of
-each piece: a question's state says nothing of the spend under it (evidence: *Efficiency as a share of the
-spend, tried on four days, 2026-12-25*).
+share of the spend that went into results accepted and still standing. It does not see a result that was needed
+and cost too much, and it takes a reader of each piece: neither a question's state nor a commit says
+what the spend under it gave (evidence: *The readings of 2026-12-25*).
 
 **The person's candidates**, 2026-12-25: «во первых - и грубых - это созданный код и конечные артефакты
-(например вики в дрифтсенс)»; «количество конструктивных изменений инвариант или правил харнеса»;
+[…]»; «количество конструктивных изменений инвариант или правил харнеса»;
 «отсуттвие неконструктивных рефакторингов инвариант или кода»; «задачи с харнессом и без него … надо
 будет на каком-то этапе просто вести параллельно пет-проект и продвигать его как с харнесом так и
 без. не уверен как это лучше организовать». They read as parts of the share, not rivals to it: the
@@ -71,49 +70,26 @@ The agent's reading of each, taken with the account: code and artifacts count wh
 bulk is rewarded, and stand as the background; a changed rule or invariant counts by the failure
 that did not come back, since a tool changed often may be a tool that does not hold; the third is
 the strongest and has been judged once, a rewrite with nothing changed in substance being 29 of a
-hundred reworks without the harness and 10 with it in DriftSense's `agents`, 21 and 17 in frost_map,
+hundred reworks without the harness and 10 with it in one product, 21 and 17 in another,
 commits coming far oftener with it. Added by the agent: a defect found after the work was called
 done, which is pain 1 and which none of the candidates sees; the person's corrections; and what a
 fresh session spends to pick the work up. The tasks with and without the harness are
 [q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)'s.
 
-What survives the loss of the transcripts: git whole, so all three can be counted backwards; this
-tree's tokens by month, September to 2026-12-04, and the October reading of two product trees; part
-of Cursor's chats. The transcripts themselves begin at 2026-12-22 (evidence: *What survives, and the
-candidates counted from git, 2026-12-25*). Proposed: the day's numbers, no text of any session, are
-kept in git from now on, so that the next loss takes no measurement with it.
+What survives the loss of the transcripts: git whole; the transcripts themselves begin at 2026-12-22.
+Among finished tickets old enough nearly all held, so the loss, if there is one, lies in work with no
+ticket and in spend that reaches no finished work (evidence: *The readings of 2026-12-25*).
 
-The baseline comes in two halves, as the transcripts begin at 2026-12-22: which finished works held, by
-count, read back from git and the records; and the spend each took, forward from that day, so that the
-first share weighed by tokens is known a month after it.
-
-**The first half, read** 2026-12-25: of the 23 works DriftSense's `agents` had finished, 17 are over a
-month old and 16 of them held; of the six younger one has already failed (evidence: *Which finished
-works held, DriftSense, 2026-12-25*). Among finished tickets there is little left to raise, and the
-loss, if there is one, lies in work with no ticket and in spend that reaches no finished work, which
-the second half has to count.
-
-**How it is read, asked by the person** 2026-12-25: «недели нам не хватит. можно мерять еженедельно например,
-вероятно календарным пробегом со своим скилом? или как? и хотелось бы чтобы мерять можно было как в проекте с
-харнессом так и без него».
-
-Proposed by the agent, not decided: a private repository of its own beside the projects, holding the script, the
-instruction of the weekly pass as its one skill, the list of projects and the numbers. The pass reads two things every
-project has, the host's transcripts and git, and never the harness's records, so a project without it is measured the same way
-by adding its folder to the list. Its week: the script cuts each session's spend at its commits and saves the numbers; a fresh
-reader takes the dearest pieces and a few of the rest, says what each gave and whether the person's next words accepted or corrected
-it; and looks again at the pieces a month old. Not a skill of core: every session of every project would pay for its
-description, and a project without the harness would not hold it. The calendar's entry only points at the instruction in git, since
-the entries stand in the same folder of the host that was lost once.
-
-Tried, without the harness's records: in DriftSense 94 % of the spend of 2026-12-22 to 2026-12-25 ends in a commit, 80 % of
-that in 117 pieces; GoodWolf Monitor and game-delta spent 4.6 and 0.9 M units with no commit, so a week says nothing of them and
-they are read over four (evidence: *The spend cut at commits, from transcripts and git alone, 2026-12-25*). It measures a
-project the same way with the harness and without; it does not make two different projects comparable, which is
+**How it is read, agreed** *(the person, 2026-12-25)*: decision 2. A weekly pass, a skill of its own in a private
+repository, `goodwolf-measure`, governed from this tree, judges the content of the week's work; the first reading comes
+after a week. It reads what every project has, the host's transcripts and git, never the harness's records, so a
+project with the harness and one without are measured the same way. It does not make two different projects comparable,
+which is
 [q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)'s.
+The skill's design, the projects and the numbers stand there; here stands what a reading taught, with no project named.
 
-Next: the person's word on where the measure lives; then the ticket is rewritten to it and handed to the session that builds.
-Waits on the person: that word, which also settles whether and where the numbers are kept.
+Next: the skill built there by the ticket, once the person has added the repository; then the first week read. Waits
+on the person: how far the measured projects' names are to leave what this public repository already holds.
 
 ## Decisions
 
@@ -125,5 +101,13 @@ Waits on the person: that word, which also settles whether and where the numbers
    background, never the aim. Not: output counted per token, whose units differ in size and grow by
    bulk; nor empty rework alone, which does not see work delivered on time that does not work; nor
    20% less of the harness's own text, a crutch by the person's word.
+2. **It is measured every week, by the content of the work, from a private repository governed from here** *(the
+   person, 2026-12-25: «мерять надо постоянно, по мере того как харнесс развивается»; «голые коммиты это хреновая
+   мерка. нужно судить содержимое, и это я предлагаю делать раз в неделю»; «да, строим скил во внешнем, управляем им
+   отсюда»; of the milestone's measured projects, «это не должно уйти в публичный репозиторий»)*. The first reading
+   comes after a week; each later one looks again at the pieces of the weeks before, so decision 1's month is no
+   threshold a reading waits for. The projects' names and numbers stand in that repository alone. Not: a baseline of
+   four weeks, the agent's misreading; nor commits as the measure; nor a skill of core, whose description every
+   session of every project pays for and which a project without the harness would not hold.
 
 Evidence: [q-pkpo3l](evidence/q-pkpo3l.md)

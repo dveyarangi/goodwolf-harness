@@ -59,12 +59,12 @@ reads, so reaching it would save some 1 to 2% of the cost; helpers take some 38%
 list price.
 
 The person, 2026-12-25, on the 20%: «это же костыль. улучшать надо эффективность работы в пересчете на токены». The first
-milestone is now the efficiency of work, over three projects, decision 6; what efficiency is and how it is read stand at
-[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md). It has no target yet, and says so: 16 of the 17 finished works old
-enough held, so a target on finished work alone would already be met. The four weeks of its baseline are the agent's reading of
-the person's «недели нам не хватит».
+milestone is now the efficiency of work, decision 6; what efficiency is and how it is read stand at
+[q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md). It is read every week, the first
+reading after a week, and has no target yet: nearly all finished works old enough held, so a target on finished work alone
+would already be met.
 
-Next: the baseline, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
+Next: the first weeks, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
 person: which of the six stand, and their order.
 
 ## Decisions
@@ -95,10 +95,10 @@ person: which of the six stand, and their order.
    десяти вопросов - нет. вопросов может быть больше, это нормально»)*; why is
    [q-ye6gr6 what-does-an-open-question-wait-for](q-ye6gr6-what-does-an-open-question-wait-for-if-it-is-an-idea-or-a-plan-to-be-unfolded-rather-than-a-ticket-to.md), decision 1, Open questions are an open space of
    ideas. Not: the agent's proposed milestone of at most ten waiting on the person.
-6. **The first milestone: more of what the work spends ends in a result the person accepted and that still stands a
-   month later** *(the person, 2026-12-25, «да, только по всем трем - DriftSense, fimonitor/goodwolf monitor и
-   game-delta», of the agent's row for DriftSense alone)*, its target the person's once the baseline is read → [the
-   roadmap](../roadmap.md). Not: decision 4's 20% less of the harness's own text, a crutch by the person's word; nor a
-   baseline of one week, «недели нам не хватит».
+6. **The first milestone: more of what the work spends ends in a result the person accepted and that still stands**
+   *(the person, 2026-12-25, «да, только по всем трем», of the agent's row for one project alone; the projects are named
+   where the measure is kept, by the person's word the same day)*, read every week, its target the person's once there are
+   weeks to compare → [the roadmap](../roadmap.md). Not: decision 4's 20% less of the harness's own text, a crutch by the
+   person's word; nor one reading for good: «мерять надо постоянно, по мере того как харнесс развивается».
 
 Evidence: [q-ojs4jd](evidence/q-ojs4jd.md)

@@ -8,13 +8,13 @@
 
 - **Measured on real product development**, not on this tree, whose work is conceptual: deep
   thought ending in little, dense output. The first projects are meteoscape, frost_map (which also
-  governs forecast_collector) and DriftSense's `agents` tree (which governs several repositories),
+  governs forecast_collector) and a third product's governing tree,
   their development under the harness starting the week of 2026-10-12.
 - **Tokens are counted where a host records them** — Claude Code and Codex. Cursor keeps typed turns
   and tool calls in its local transcripts and no tokens; there it is counted by turns and steps.
 - **A governing tree declares the repositories it governs in its `local.rules.md`**, so a session
   started in the tree is joined to the commits landing in them.
-- **The question store is installed in DriftSense's `agents` tree**, so a question closed by the
+- **The question store is installed in that third tree**, so a question closed by the
   person's decision can be counted there; its delivery state otherwise lives on a Notion board.
 - **A comparison with development without the harness is needed** beside the trend.
 
@@ -63,91 +63,17 @@ entry file from 16,812 characters to 23,009 fresh and 28,638 here. What the cont
 measured nowhere; the per-step comparison, where October found the harness mid-pack over a whole
 ring, was not redone.
 
-## Efficiency as a share of the spend, tried on four days, 2026-12-25
+## The readings of 2026-12-25
 
-Read by the Путь session with [bound.py](../../research/measures-2026-12-04/bound.py), `--since
-2026-12-01`, each request's units bound to the question its session stood on. The transcripts before
-2026-12-22 are gone from this machine, so four days came back, 2026-12-22 to 2026-12-25, the last
-barely begun.
+Four, by the Путь session: the spend by the question it stood on, over four days; what survives of the transcripts and
+the person's candidates counted from git; which finished works of one product held, judged by two fresh readers; the
+spend cut at commits with no record of the harness read. They name the measured projects and their numbers, so they stand
+in the measure's own private repository, `goodwolf-measure`, `evidence/2026-12-25.md`
+([q-pkpo3l](../q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md), decision 2). What they show with no project named:
 
-| tree | units | settled question | open question | of them its ticket done | unplaced |
-|---|---|---|---|---|---|
-| this tree | 43.8 M | 12.6 % | 85.5 % | — | 1.9 % |
-| DriftSense's `agents` | 175.5 M | — | 99.5 % | 12.7 % | 0.6 % |
-| fimonitor | 2.8 M | — | 78.9 % | 9.3 % | 21.1 % |
-| frost_map | 2.3 M | — | 100 % | — | — |
-
-In this tree the settled one is
-[q-d2ri7o](../q-d2ri7o-how-does-a-question-say-which-role-answers-for-it.md) how-does-a-question-say-which-role-answers-for-it,
-landed with its ticket. 15.5 % went where the session stood on
-[q-udtp6h](../q-udtp6h-does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person.md)
-does-a-plan-show-before-it-is-built, whose rule was tried on fresh judges and did not land.
-
-Read: a question's state is no judge of the spend under it. An open question holds landed work, as
-the tickets done under open ones show, and a rule tried and refused may have been worth its price.
-Whether a result was accepted and stood takes a reader of each piece, and a month.
-
-## What survives, and the candidates counted from git, 2026-12-25
-
-Read by the Путь session. Claude Code's transcripts on this machine begin at 2026-12-22; Codex's
-folder of sessions is gone. Cursor's database still lists 1,439 chats, and of sixty drawn at random
-34 hold messages; whether the rest were ever more than empty is not known. Git is whole: DriftSense's `agents`
-1,799 commits, its `admin` 2,047, `forecast_collector` 255, frost_map 226.
-
-This tree, the units from [q-vb4cfy](q-vb4cfy.md)'s table, the changes from git without merges, a
-file one commit changed by over 5,000 lines left out:
-
-| month | units | commits touching a rule or a skill | the same a hundred million units | code lines added | the same a million units |
-|---|---|---|---|---|---|
-| 2026-09 | 294 M | 76 | 26 | 13,340 | 45 |
-| 2026-10 | 958 M | 308 | 32 | 36,890 | 39 |
-| 2026-11 | 469 M | 82 | 17 | 8,485 | 18 |
-
-Read: it can be counted, and says little unread. October leads on rule changes with 115 versions of
-the entry contract in the month, and nothing in the count tells a rule that helped from one written
-over the next day.
-
-## Which finished works held, DriftSense, 2026-12-25
-
-All 23 tickets DriftSense's `agents` keeps as done, save the one closed on 2026-12-24, judged by two
-fresh readers from the records and the diffs, given no expected result. Held: accepted, and no defect
-and no empty rework of it within 30 days. The person wanting another thing afterwards is not a loss.
-
-| delivered | works | held | did not hold | too young |
-|---|---|---|---|---|
-| before the harness reached the tree, 2026-08-13 to 2026-09-22 | 10 | 9 | 1 | — |
-| with it, over a month ago, 2026-09-27 to 2026-11-22 | 7 | 7 | — | — |
-| with it, under a month ago, 2026-11-27 to 2026-12-03 | 6 | — | 1 | 5 |
-
-The two, their commits read again by the Путь session: ibm-forecast-uses-corrected-t-and-rh, a host
-named without http never opened a socket and the miss looked like success, mended the same afternoon
-(`wrf_coordinator` 8de7d8c); admin-tests-run-in-throwaway-containers, two runs at once removed each
-other's containers and edits to tracked files were dropped, mended five days later (`admin` 447554e).
-No empty rework was found.
-
-What it does not see. Acceptance rests mostly on criteria the builder ticked, with the person's own
-word on record for a few. Nothing was run; the fault monitor, the board and the chats were not read.
-And work that never had a ticket is not in the list: `admin` 5fd9370, 2026-11-23, made in Cursor,
-changed how an imported plot is saved, and two commits of 2026-11-26 (ce2a517, 9f70737) put back what
-it had changed. Of the 111 product commits since 2026-09-27, 16 are marked CODE and 15 carry no
-mark.
-
-Read: among finished tickets 16 of the 17 old enough held, so there is little left to raise there, and
-seven works with the harness against ten without it tell the two apart in nothing. What the spend is
-lost on, if it is, lies outside this list: in work with no ticket, and in spend that reaches no
-finished work.
-
-## The spend cut at commits, from transcripts and git alone, 2026-12-25
-
-A one-off script of the Путь session, not kept: each session's units, its helpers' included, summed up to each `git
-commit` it called, no record of the harness read. 2026-12-22 to 2026-12-25, about ten seconds for the three.
-
-| project | units | sessions | ending in a commit | after the last one | sessions with none | helpers |
-|---|---|---|---|---|---|---|
-| DriftSense | 179.6 M | 18 | 94 %, 325 commits, 80 % of it in 117 | 4 % | 5, 3 % | 20 % |
-| GoodWolf Monitor | 4.6 M | 9 | none | none | 9, all | 24 % |
-| game-delta | 0.9 M | 3 | none | none | 3, all | none |
-
-Read: the cut works with no harness. A commit is no result by itself: many of DriftSense's write a question or a record, and
-a failed call is counted as one. The judging of the 23 works took two readers about 305 thousand tokens, the nearest there is to
-the price of a week's reading of some twenty pieces.
+- A question's state is no judge of the spend under it: an open one holds landed work, and a rule tried and refused may
+  have been worth its price.
+- A commit is no result: many write a question or a record. It says at most where a piece of work ended.
+- The transcripts on this machine begin at 2026-12-22. Git is whole.
+- Finished tickets old enough nearly all held, so what the spend is lost on, if it is, lies in work with no ticket and
+  in spend that reaches no finished work.
