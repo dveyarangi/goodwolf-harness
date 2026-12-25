@@ -69,8 +69,9 @@ three of the seven mends of DriftSense's trial being not right
 ([q-t4rec3](q-t4rec3-what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method-and-where-does-what-it.md)).
 The person alone changes a value, in the tree's local block beside the dial. The rest stands as it was: a
 session and a pass settle below their tree's dial, and a pass leaves what is above it as questions
-(`/maintain`, G1 to G3). Not built: `passes.py` holds one number for all, `LIMIT = 3`, and the local
-block holds no values.
+(`/maintain`, G1 to G3). Built the same day: `passes.py` holds each caller to its archetype's
+values, a row in the local rules standing over them, and prints the ones it used
+([delivery](../../.agents/mechanisms/delivery/delivery.md), *What started the agent sets the limit*).
 
 What a program's agent may write and settle waits on the second round of that trial, at q-t4rec3
 what-does-an-agent-that-runs-with-no-person-take-of-a-tree-that-holds-the-method.
@@ -141,7 +142,8 @@ The words to change stand in the session mechanism's doc, *Free unless locked*, 
 [q-jmphl2](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md)):
 only a program that starts its agent can set it from outside; for a pass on a schedule the agent's own
 word says it, this host's scheduler giving a pass no environment. So a right checked by a script is held
-there by a text alone. The way is put to the person at q-jmphl2. The archetypes' short names, where a
+there by a text alone. The archetype is told by one variable, `GW_ARCHETYPE`, unset being a session with
+its operator (q-jmphl2, closed). The archetypes' short names, where a
 script or the local rules need one, say what starts the player: `session`, `schedule`, `program` — not
 *pass*, which in `passes.py` is a judge's, nor *agent*, which all of them are. A judge has none.
 
@@ -151,8 +153,7 @@ agent starts with; whether a skill set is granted with them, as
 [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
 decision 49 has it and decision 5's list of settings does not say.
 
-Next: the values are written into the local rules, which is Хранитель's, and `passes.py` reads its limit by
-archetype, which is Практика's; then where a role's rights are declared is worked here. How a standing role is
+Next: the person's word on the lock; then where a role's rights are declared is worked here. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
 on 2026-11-25, a second is owed.
 
