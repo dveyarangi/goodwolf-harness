@@ -49,15 +49,20 @@ schedule a text holds it. What a host refuses of an agent is the role Метод
 its settings as the dial writes its own, `name=value` joined by ` · ` —
 
     session: breaker=3 · judge=load-bearing
-    pass: breaker=1 · judge=load-bearing
-    agent: breaker=1 · judge=always
+    schedule: breaker=1 · judge=load-bearing
+    program: breaker=1 · judge=always
 
 — the word before the colon being the value the call gives. A tree with no such rows reads the values
 of decision 6. `judge=always` has `passes.py --build` refuse a plan no judge cleared, which is the
 setting of
 q-2in6gl does-passes-py-build-let-a-caller-with-no-person-tell-by-its-exit-a-plan-a-judge-cleared-from-one;
-`breaker` replaces `LIMIT`. The short names of the archetypes are the role Метод's to confirm, the rows
-in the local rules the keeper's to write.
+`breaker` replaces `LIMIT`. The short names are the role Метод's, given 2026-12-25: each says what
+starts the player, `pass` being already a judge's pass in `passes.py` and `agent` what every one of
+them is. The rows in the local rules are the keeper's to write.
+
+Unset reads as the laxest archetype, so a program or a pass on a schedule that forgets the variable
+gets three passes and no forced judge, unseen (the role Метод's point). `passes.py` therefore prints,
+with every answer, the archetype it read and the limit with it.
 
 Next: the person chooses the way; then a ticket for `passes.py`, its tests and the delivery texts, the
 third blocking kind it waited on having landed 2026-12-25, decision 1 of
