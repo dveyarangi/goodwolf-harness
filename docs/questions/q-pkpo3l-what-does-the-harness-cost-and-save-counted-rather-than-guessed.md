@@ -6,7 +6,6 @@
 - **owner** [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)
 - **realizes** A39 "Its cost counted"
 - **rung** development: a product slice
-- **asks** the person, 2026-12-24
 - **opened** 2026-10-03T10:08:00Z
 - **struck** 3, last 2026-12-24T23:16Z
 
@@ -15,7 +14,7 @@
 What the harness costs — the tokens and the person's turns a unit of work takes — and what it saves
 an agent arriving cold, counted from the hosts' own records rather than guessed. Its ticket,
 [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md),
-is Ready, its align held in decisions 1 and 2.
+is In progress, its align held in decisions 1 and 2.
 
 **Agreed** *(the user, 2026-10-11)*: it is measured on real product development, not on this tree,
 whose work is conceptual; tokens are
@@ -90,8 +89,19 @@ measure: a piece still under way is counted apart, neither as a result nor as a 
 share is no verdict, the run of weeks is.
 The skill's design, the projects and the numbers stand there; here stands what a reading taught, with no project named.
 
-Next: the skill built there by the ticket, once the person has added the repository; then the first week read. Waits
-on the person: how far the measured projects' names are to leave what this public repository already holds.
+The skill is built by this session, on the person's word of 2026-12-25, «оставь как есть, строим скил замера»; the same
+word leaves the measured projects' names where the history of this repository holds them.
+
+**Tried on half a week**, 2026-12-25: a reader who believed the closing words repeated another of its kind almost
+exactly and was wrong, naming a result what had been done over or was not yet in use. Three rules came of it: of a work
+that takes a hundredth of the spend a reader opens what was made and says what stood there; what was spent on doing
+over what an agent got wrong is lost, though the work gave a result; a stage, however well accepted, of a thing not yet in
+the use it is for is under way. Under them two readers apart agree on 90 % of the spend of the dearest piece. That says
+the reading repeats, not that it is right: the person's look at a week's record is the check on that. A reading costs about a
+fiftieth of what it measures.
+
+Next: the week of 21–27 December, read by the calendar's run on Monday the 28th, 07:35, the first with nobody asking;
+the person reads its record.
 
 ## Decisions
 
