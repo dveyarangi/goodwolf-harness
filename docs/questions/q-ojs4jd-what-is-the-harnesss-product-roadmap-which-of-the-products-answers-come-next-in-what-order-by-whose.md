@@ -4,7 +4,7 @@
 - **part of** q-m6unv4
 - **state** open
 - **rung** development: the whole product
-- **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is pain 2, cost, the user, 2026-11-25: "расход первым"; what follows it, open
+- **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is the efficiency of work, decision 6, the person, 2026-12-25; what follows it, open
 - **asks** the person, 2026-12-10
 - **opened** 2026-10-25T19:34:35Z
 - **struck** 5, last 2026-12-10T16:48Z
@@ -17,8 +17,8 @@ each session recommending from nothing.
 Agreed: the roadmap is a record of its own, [docs/roadmap.md](../roadmap.md), kept by the Путь
 session — milestones in the person's order, each an outcome they can observe, its measure with a baseline,
 the product answers or the pain it serves, and who decided it; a milestone leaves when its measure shows it
-reached (the user, 2026-11-21 and 2026-12-04, decisions 1 and 3). The first: at least 20% fewer tokens a turn on
-the harness's own text, serving pain 2 through cause C8 (decision 4). A candidate is weighed by the product as the
+reached (the user, 2026-11-21 and 2026-12-04, decisions 1 and 3). The first: more of what the
+work spends ends in a result the person accepted and that still stands (decision 6). A candidate is weighed by the product as the
 bearing: a stopgap where the harness already moves toward a fuller answer only well justified and
 wrapped as a straw dog; otherwise work that is a bottleneck, moves many at once, readies the next
 stage, or closes something of the product on its own (the user, 2026-11-22).

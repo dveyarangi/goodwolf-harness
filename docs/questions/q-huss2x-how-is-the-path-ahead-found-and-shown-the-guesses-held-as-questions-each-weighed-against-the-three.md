@@ -30,10 +30,8 @@ path's (the user, 2026-11-25, on [q-242vqe how-is-an-open-question-that-nobody-r
 waiting and on what; a question linked to an answer only through an ancestor is marked so; the rest are counted
 by question under the answer each builds; a ticket with no status is counted apart, never as not ready. This
 takes the place of the ready work in id order and of the most struck (the user, 2026-12-04, decision 9). The
-roadmap's first row is token spend, pain 2 through cause C8, the process weighing the same for small and large
-work (decision 10). Under it the window drawn before every message comes first: redrawn whole at any write to
-any entry, some 2,000 tokens in 78 of 141 messages since 2026-12-01 (decision 11; evidence: *The window drawn
-whole, counted*).
+roadmap's first row is the efficiency of work since 2026-12-25 ([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md),
+decision 6), in place of token spend (decision 10).
 
 **Open.** Whether the wake finds a milestone's work as the board does, by what the milestone's question depends on
 ([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md),
@@ -119,9 +117,12 @@ the ring mark, deferred until the cap counts wrongly; the unit of work across me
    decision 5, Two marks are added); whether the wake does too is open.
 10. The roadmap's first row is token spend: pain 2 through cause C8 — the user, 2026-12-04: "расход это расход
    токенов. для внимания и неэффективости у нас же другие боли, не так?"
-   → [the roadmap](../roadmap.md). Not: pain 2 whole, 93 open questions, which orders nothing.
+   → [the roadmap](../roadmap.md). Not: pain 2 whole, 93 open questions, which orders nothing. Overturned by
+   [q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md), decision 6.
 11. Under that row the window drawn before every message is taken first, by the question store's keeper — the
-   agent's recommendation, the user, 2026-12-04: "да, окно первым, передай хранилищу".
+   agent's recommendation, the user, 2026-12-04: "да, окно первым, передай хранилищу". The row it
+   stood under is gone since 2026-12-25; whether the window keeps its place under the new one is decided nowhere, and its work
+   is in hand already.
 12. A roadmap row says who decided it, when, and links the decision that holds the person's words; it carries
    no quotes, and no order within a row that the work in hand will show — the agent's proposal, the user,
    2026-12-04: "да, чини", after asking who reads the growing fragments of their phrases and why.

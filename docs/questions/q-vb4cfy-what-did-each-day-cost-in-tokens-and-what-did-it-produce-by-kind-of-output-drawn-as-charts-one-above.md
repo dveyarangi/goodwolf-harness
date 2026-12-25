@@ -35,9 +35,11 @@ recommended» — and «а, и game-delta»:
    ORDER to a grey band of the store's own writes, no step.
 5. **Where they live**: a script beside the measure of 2026-11-25 under `docs/research/` draws an
    HTML page outside the repository, shown to the person and redrawn on their asking; the
-   repository holds the script and no project's figures. A tool the harness ships waits on
-   [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)'s
-   own align.
+   repository holds the script and no project's figures. The harness
+   ships no such tool: the weekly measure is built in a private repository of its own, by
+   [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md)
+   ([q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
+   decision 2).
 6. **The span**: from 2026-09-05, the first day of both the transcripts and git, a bar per day and
    a seven-day moving average over it.
 

@@ -31,7 +31,7 @@ Proposed by the agent, not decided:
   zone with nothing in the milestone says so and is not idle.
 - A session's position does not set the road. It moves with the message, and five of eight standing
   sessions stood on 2026-12-23 on a question with nothing open under it; the zone sets the road, the position says where on it the session is.
-- Zones do not answer to parts of a milestone: the first milestone lies across three.
+- Zones do not answer to parts of a milestone: the first milestone of 2026-12-23, 20% less of the harness's own text, lay across three.
 - A zone's road is not kept as a list. What cannot be derived is kept where it belongs: the person's order for a zone as a
   dated line of the roadmap, what leads to what as the question's `depends on`, and which zone a box of the board is in
   on the table of zones, so that a re-cut changes the table alone.
@@ -60,15 +60,16 @@ agent's reading: a session keeps the table, writing who joins and leaves, and th
 Open: whether the crossing is the shape; how far down the dial lets a session take its next piece unasked.
 
 Tried, 2026-12-23, on the person's word «да, рисуй картинку по восьми сессиям»: the crossing drawn by hand for the first
-milestone and the eight standing sessions, three columns a session reads left to right, what moves the milestone,
+milestone of that day, 20% less of the harness's own text, and the eight standing sessions, three columns a session reads left to right, what moves the milestone,
 what a neighbour needs, its own (evidence: *The crossing drawn by hand, 2026-12-23*). Three sessions of eight
-have nothing in the milestone. What moves its number most waits on the person, not on a session: the keeper's
-proposal to take some 1,500 words out of the entry file, by the agent's estimate enough alone to reach it.
+had nothing in the milestone, and what moved its number most waited on the person, not on a session.
 
 Drawn again, 2026-12-25, nine sessions with Метод: of twenty cards twelve wait on the person, six are free, and five sessions have
-no free card (evidence: *The crossing drawn again, 2026-12-25*).
+no free card (evidence: *The crossing drawn again, 2026-12-25*). The milestone it was drawn for was replaced that day
+([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md),
+decision 6): what the person is asked is whether the picture's form is true, its cards being drawn anew.
 
-Next: the person says whether the picture is true to the work. If it is, a rule for a session taking its next piece is drafted; a
+Next: the person says whether the picture's form is true to the work. If it is, a rule for a session taking its next piece is drafted; a
 script draws the picture once the roles' marks and the board's `name` mark stand.
 
 ## Decisions

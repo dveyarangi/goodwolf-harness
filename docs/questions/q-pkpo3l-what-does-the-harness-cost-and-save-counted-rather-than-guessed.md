@@ -15,7 +15,7 @@
 What the harness costs — the tokens and the person's turns a unit of work takes — and what it saves
 an agent arriving cold, counted from the hosts' own records rather than guessed. Its ticket,
 [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md),
-is Planned, its own align not yet held.
+is Ready, its align held in decisions 1 and 2.
 
 **Agreed** *(the user, 2026-10-11)*: it is measured on real product development, not on this tree,
 whose work is conceptual; tokens are
@@ -35,10 +35,8 @@ is turns another session's letter woke, against 28 % the person's
 ([the measure](../research/measures-2026-11-25/REPORT.md)), to be read again once the work on
 sessions lands. Two projects at different stages compare nothing causal.
 
-**Open**: the align the ticket owns — which of the person's turns count as corrections, what an agent
-arriving cold is saved, what leaves the machine, the hosts, the cadence and a ceiling. Decision 1 took
-off it the unit costs are counted against, a share of the spend needing none, and the main number. Part
-is settled at
+**Open**: what an agent arriving cold is saved, a ceiling on what the method may cost, and the hosts beyond
+Claude Code. Settled beside decisions 1 and 2, at
 [q-vb4cfy](q-vb4cfy-what-did-each-day-cost-in-tokens-and-what-did-it-produce-by-kind-of-output-drawn-as-charts-one-above.md)
 what-did-each-day-cost-in-tokens: the person's turn as the unit work is compared on, with the
 harness and without it, and a rework counted on a unit of output, judged by reading a sample.
