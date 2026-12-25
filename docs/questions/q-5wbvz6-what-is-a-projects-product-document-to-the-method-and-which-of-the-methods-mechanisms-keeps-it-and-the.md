@@ -7,9 +7,8 @@
 - **realizes** A50 "The product document kept in step with the work"
 - **rung** development: a product slice, self-improvement: the method
 - **lean** 2026-12-21: [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) done — the purpose root seeded from the product mechanism's shelf; with it 01-0040.0010 to 01-0040.0050 and 01-0040.0080 are built; [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left, In progress on q-kkw47n; the structure root's words wait on the development method declaring its root; q-3o5xai open on 01-0010.0175
-- **asks** the person, 2026-12-24
 - **opened** 2026-10-12T16:04:11Z
-- **struck** 6, last 2026-12-24T23:53Z
+- **struck** 7, last 2026-12-25T13:04Z
 
 ## Where it stands
 
@@ -67,16 +66,16 @@ recipient before anything of it lands in core.
 Next: nothing of this question is being built by its own session — the README's ticket is
 q-kkw47n's align. q-kuhq5d and q-ycdjv3 are opened and not yet put to the person.
 
-**Asked of the person**, 2026-12-25: whether pain 2, The agent is costly or slow, and the one line's
-*at less cost* are said anew now that the efficiency of work is decided
+**Decided by the person**, 2026-12-25: pain 2, The agent is costly or slow, and the one line's *at
+less cost* stand as written. Asked whether they are said anew now that the efficiency of work is
+decided
 ([q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
-decision 1, The efficiency of work is the share of the spend). The answer that counts the cost
-already carries the measure. A line under the pain saying what relieves it was drafted and
-withdrawn on the person's word of 2026-12-25, «но это же решение а не боль?»: the measure is an
-answer, and a pain holds only what is felt. Three ways left: the pain untouched and the one line
-alone reworded, *with less of its spend wasted* — recommended; the pain given a telling of what is
-felt, or renamed The agent is wasteful or slow, the one line reworded with it; or both left as they
-stand.
+decision 1, The efficiency of work is the share of the spend), the person refused both of the
+agent's grounds: of a line under the pain saying what relieves it, «но это же решение а не боль?» —
+the measure is an answer, and the answer that counts the cost carries it; of the agent's reading
+that *at less cost* is a cut in the spend, «нет. это же не спринт а марафон». The agent's reading
+of that word: the cost is the cost of the whole run to what was meant, so a stretch that spends
+more may still cost less.
 
 ## Decisions
 
