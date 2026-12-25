@@ -113,10 +113,10 @@ def main(argv: list[str]) -> int:
         sys.stdout.write(json.dumps(answer))
         return 0
     if argv[0] in _THE_OWNERS and (len(argv) == 1 or (len(argv) == 3 and argv[1] == "--place")):
-        if argv == ["--install"]:
+        place = Path(argv[2]) if len(argv) == 3 else _the_machines_place()
+        if argv[0] == "--install" and _is_the_machines(place):
             print(_NOT_YET_FOR_A_MACHINE, file=sys.stderr)
             return 1
-        place = Path(argv[2]) if len(argv) == 3 else _the_machines_place()
         try:
             print(_THE_OWNERS[argv[0]](place))
         except (_Unreadable, OSError) as refused:
@@ -801,6 +801,15 @@ def _the_machines_place() -> Path:
     if sys.platform == "darwin":
         return Path("/Library/Application Support/Cursor")
     return Path("/etc/cursor")
+
+
+def _is_the_machines(place: Path) -> bool:
+    """Whether `place` is the machine's own, however it was named."""
+
+    def resolved(folder: Path) -> str:
+        return os.path.normcase(os.path.realpath(folder))
+
+    return resolved(place) == resolved(_the_machines_place())
 
 
 def _the_hook_file(hooks_file: Path) -> dict:

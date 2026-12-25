@@ -747,6 +747,32 @@ class TheMachinesOwnPlace(unittest.TestCase):
             self.assertFalse(place.exists())
             self.assertIn("no judge has passed", "".join(call.args[0] for call in said.write.call_args_list))
 
+    def test_the_same_place_given_by_name_is_refused_too(self) -> None:
+        with tempfile.TemporaryDirectory() as workspace:
+            place = Path(workspace) / "Cursor"
+            for named in (str(place), str(place / "hooks" / ".."), str(place) + os.sep):
+                with (
+                    self.subTest(named=named),
+                    mock.patch.object(delete_guard, "_the_machines_place", return_value=place),
+                    mock.patch("sys.stderr") as said,
+                ):
+                    self.assertEqual(delete_guard.main(["--install", "--place", named]), 1)
+                    self.assertFalse(place.exists())
+                    self.assertIn(
+                        "no judge has passed", "".join(call.args[0] for call in said.write.call_args_list)
+                    )
+
+    def test_another_folder_given_by_name_is_installed_into(self) -> None:
+        with tempfile.TemporaryDirectory() as workspace:
+            machines, chosen = Path(workspace) / "Cursor", Path(workspace) / "chosen"
+            with (
+                mock.patch.object(delete_guard, "_the_machines_place", return_value=machines),
+                mock.patch("sys.stdout"),
+            ):
+                self.assertEqual(delete_guard.main(["--install", "--place", str(chosen)]), 0)
+            self.assertTrue((chosen / "hooks.json").is_file())
+            self.assertFalse(machines.exists())
+
 
 if __name__ == "__main__":
     unittest.main()
