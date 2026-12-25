@@ -84,6 +84,10 @@ after a week. It reads what every project has, the host's transcripts and git, n
 project with the harness and one without are measured the same way. It does not make two different projects comparable,
 which is
 [q-6ezmbo does-working-under-the-harness-deliver-software-better](q-6ezmbo-does-working-under-the-harness-deliver-software-better-than-working-without-it-measured-on-the-same.md)'s.
+The person, 2026-12-25, refusing to have the product document's "at less cost" read as a cut in the spend: «нет. это же
+не спринт а марафон» ([q-5wbvz6 what-is-a-projects-product-document-to-the-method](q-5wbvz6-what-is-a-projects-product-document-to-the-method-and-which-of-the-methods-mechanisms-keeps-it-and-the.md)). The agent's reading for the
+measure: a piece still under way is counted apart, neither as a result nor as a loss, and a later week settles it; one week's
+share is no verdict, the run of weeks is.
 The skill's design, the projects and the numbers stand there; here stands what a reading taught, with no project named.
 
 Next: the skill built there by the ticket, once the person has added the repository; then the first week read. Waits
