@@ -4,8 +4,9 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-25
 - **opened** 2026-12-21T07:30:17Z
-- **struck** 0, last 2026-12-21T07:30Z
+- **struck** 1, last 2026-12-25T15:34Z
 
 ## Where it stands
 
@@ -30,15 +31,38 @@ What stands, read 2026-12-21:
   *A session asked to describe a load-bearing shape decided it, and landed it before asking —
   2026-12-07*, struck 2026-12-20 by a choice that went out as a promise to a peer and as code on a
   branch.
+- **What rests on it.** Whether a plan is judged, and whether its landed work is
+  ([q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)):
+  one wrong *not load-bearing* skips both judges, and nothing records why it was said.
+- **How it fails.** By a shape acted on unexpanded: the main cause of 17 of the register's 138 entries, a part
+  of 23 more, mostly caught by the person. A judge outside the agent finds about half of the hidden parts
+  ([q-ctb74s](q-ctb74s-does-a-judge-outside-the-agent-flag-the-drafts-that-hid-parts-and-pass-the-ones-that-did-not-on-the.md)).
 
-Proposed: nothing.
+The person's process, 2026-12-25, their thinking and not a decision: `/impact` is the rail; a task comes, its
+complexity is judged, the result is its complexity and whether it is load-bearing, or subtasks with a supposed
+complexity each; by that the archetype and the model are chosen (evidence: *The person's process*).
+
+Proposed by the agent, 2026-12-25, waiting on the person: `/impact` applies the entry file's test, one list
+and not two, and ends with a verdict the plan carries — *load-bearing*, *local* or *not seen through*, each
+with what was found on the test's points. `passes.py --build` refuses a plan without the verdict, and one
+unjudged whose verdict is not *local*. The verdict may be raised at any later step, and `/verify` sets the
+places the work touched against those it named. It would be built on
+[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md).
+
+Said against the person's process, with it: the archetype is what starts the agent
+([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 5), so complexity picks
+the model, the depth and the judge, and may rule an archetype out, never pick one; and complexity is two
+things, how far a mistake travels and how much is still not seen.
 
 Open:
 
-- at which moment it is told — the choice, the first artifact, the commit;
+- at which moment it is told where there is no plan — the choice, the first artifact, the commit;
 - what a machine can count: what stands on a thing, once that relation can be extracted,
   [q-qdydm2](q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md);
   the boundaries a change crosses, where a tree maps its zones or modules to paths;
-- what stays judgement, and who judges it other than the one deciding.
+- how the verdict reaches the choice of a model,
+  [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: unfolded with the person, beside q-qdydm2.
+Next: the person's word on the proposal.
+
+Evidence: [q-74hzp7](evidence/q-74hzp7.md)
