@@ -21,7 +21,9 @@ it holds; the last line of them says how to read the rest (evidence: *The drawn 
 name no wait and no other session; one shown the new named them (evidence: *Three fresh readers*).
 
 Waits on the person: whether the window takes the drawn form, its head's titles cut; and whether the wake, a ticket of its own, takes it
-too, counting the other roles' waits where it now lists them. Recommended: the window now, and the wake once the questions carry their roles
+too, counting the other roles' waits where it now lists them. The wake's path is drawn as Путь asks (evidence: *The path in the wake,
+redrawn*); how a roadmap row finds its work there is the person's too, by what the milestone's question depends on, recommended, or by the
+answers that serve its pains. Recommended: the window now, and the wake once the questions carry their roles
 ([01-0011.0100.0090](../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md) every-open-question-is-read-for-its-role).
 
 Evidence: [q-t7qsuq](evidence/q-t7qsuq.md)

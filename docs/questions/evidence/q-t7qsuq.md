@@ -105,3 +105,50 @@ who else runs and holds what, what stops you on q-a2kdwl how-does-a-project-remo
 - The mended heads: a third reader answered all seven, the address of another session and the way to the rest among them. It did
   not know which script takes the call, and inferred the path's order; both are now said in the drawing, untried. That a unit another
   session holds is not to be worked on it only inferred: the rule stands in the entry file, which it was not given.
+
+## The path in the wake, redrawn, 2026-12-25
+
+After Путь, whose zone the path is, said what a session must read of it at a wake. The first drawing gave the roadmap's row, the
+questions with a ticket in work and a count of the rest. The wake's head is now 1924 characters of 7948, with four of the role's 17 waits in it;
+drawn for Лесник alone, and read by no fresh reader. *In work* counts the tickets In progress and the units held, one for a question that is both.
+
+In the head:
+
+```
+first in the person's order: More of what the work spends ends in a result the person accepted and that still stands
+in work, 8, your entry file has the limit: Хранитель: Cursor refuses a…; Аудит и обслуживание: How is the corpus audit…; Голос: How does a project…; Лесник: What does the window…; held by nobody: The harness reads a…, A pass with no person…, The voice speaks every…, The root README is told…
+```
+
+Below it, 1851 characters:
+
+```
+the path ahead:
+  1 · More of what the work spends ends in a result the person accepted and that still stands
+      free: The harness measures what it costs and what it saves — 01-0010.0168 → q-pkpo3l · Путь stands on it
+      waits: 3 on the person, 3 parts of it open
+  in work:
+    Cursor refuses a deletion outside its project — q-oi2hoi · held by Хранитель
+    The harness reads a tree with a method and reports before it writes — q-d73veg · held by nobody
+    A pass with no person sweeps what new decisions contradict — q-hh7trc · held by nobody
+    The voice speaks every skill that speaks — q-53jkvy · held by nobody
+    The root README is told from the product document — q-kkw47n · held by nobody
+    How is the corpus audit run against a change, and checked by planted contradictions and a run on the unchanged text? — q-gn6qmj · held by Аудит и обслуживание
+    How does a project remove the harness? — q-a2kdwl · held by Голос
+    What does the window show first, so that what a session acts on stands inside what the host shows? — q-t7qsuq · held by Лесник
+  outside the person's order, ready: 18 tickets — A49 Installs and updates without losing the project's own rules 4, A36 The rule-failure register 3, A44 A turn runs to the person's next decision 3, A47 Agent roles 2, 4 more answers
+  open questions outside it: 292, by the answer each builds — A49 Installs and updates without losing the project's own rules 59, A26 Each skill owns only its own 35, A41 Sessions collaborate 34, no answer named 18, 38 more answers
+  touched this week with no ticket: 7, the newest q-6ezmbo Does working under the harness deliver software better than working without it, measured…
+  a root gone thin: What is this project for? — q-m6unv4; What landscape does this project evolve in? — q-rulm4h
+  the names behind each count: `questions.py --path`
+```
+
+Gone, as decision 9 of q-huss2x how-is-the-path-ahead-found-and-shown has it: the ready work in id order, the most struck, and the
+line of reasons under each.
+
+How a row finds its work is the person's to choose; both were counted on the first row. By what the milestone's question depends on, as
+drawn: one ticket. By the answers that serve the row's two pains: 42 answers, 13 of the 19 Ready tickets, 192 open questions.
+Whether a session holding a role sees its zone's free work first leans on q-k4jtum
+when-nothing-in-its-branch-waits-on-the-person-how-does-a-standing-session-choose-its-next-work, still open; the drawing has no such line.
+
+/recall tells the person what was touched lately and which candidates the path shows, by name. The drawing names one candidate and
+the newest question touched, so that sentence is read again when the wake is built.
