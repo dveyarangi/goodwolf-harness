@@ -98,11 +98,9 @@ Mechanism: delivery
   taken: any edit after it has the plan judged again.
 
 - <straw-dog question="q-jmphl2">**The breaker** trips on the third blocking pass, or sooner on a blocking
-  finding the judge calls kin to an earlier one.</straw-dog> Tripped, start no other judge:
-  the plan lacks a decision, and `/align` takes it to the person. Only the
-  person's decision, written with `passes.py` as the next line, resets it, and
-  passes are counted and compared from there. Run `passes.py <rfc>` before each
-  judge; it refuses while the breaker is tripped.
+  finding the judge calls kin to an earlier one.</straw-dog> Run `passes.py <rfc>` before
+  each judge: tripped, it refuses and names the step; start no other judge. Only
+  the person's decision resets it.
 
 - Record the plan as an RFC; its name and home are installed below.
 
