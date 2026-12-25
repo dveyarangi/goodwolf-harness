@@ -228,3 +228,73 @@ with `; echo done`, a new line or an `else` after it, inside `ForEach-Object { .
 after, inside `try { ... } catch { ... }`, and POSIX's `( ... ) && echo ok`, `{ ...; } && ...`
 and `if ...; then ...; fi` pass. Refused as unreadable: `(Remove-Item ...) -and (echo ok)` and
 `x=$(rm -rf /tmp/x) y`.
+
+## The hold, found short by the maintenance pass — 2026-12-25
+
+The pass with no person, sweeping through f8a0be5f, found that the hold on the machine's own place
+refused only the bare `--install`: the same place given by `--place` was installed into, and the
+test tried the bare call alone. Read here in the code, and so. Mended, the test first: an install is
+refused wherever its place resolves to the machine's own, however named; into another folder it
+installs as before. The guard's tests: 50 ran, 1 skipped, on this machine. The machine's own place
+held nothing before or after.
+
+## The third judge — 2026-12-25
+
+A subagent, briefed with the promise of decision 4, the two earlier passes and what blocks, and
+never with the builder's conclusion. Its verdict: blocking. It read the script as committed and,
+the hold on the machine's own place being mended under it, the mended script too; every command
+below was run again on the mended one. It changed nothing in the tree.
+
+What it found holding: the accident's command is refused and names `$home`; every ordinary
+recursive deletion inside the project or a temporary folder that it tried passes; criteria 2 and 3
+are met and proven by the tests; no input was found on which the guard allows where it could not
+decide; install, status and remove behave as the rule's head and the ticket say, in a stand-in
+place; the hold on the machine's own place, in its mended form, is held by its tests.
+
+What blocks — forms the rule's own words cover, which pass. The home in its examples is
+`C:\Users\ann` or `/home/ann`, the project `D:\work\project` or `/work/project`.
+
+1. cmd's `/s` in a run of switches, where the run holds `/a` written without a colon:
+   `del /s/q/ah C:\Users\ann\*`, `del /ah/s …`, `del /s/a-h …`, `erase /ah/s …`,
+   `cmd /c "del /ah/s/q …"`. The colon is optional by cmd's own help. Kin to the second pass's
+   `/s/q/a:h`.
+2. After a bracket that closes the command, a redirection or a carry-on word and then another
+   target: `rd /s /q D:\work\project\(old) 2>nul C:\Users\ann`, `… catch C:\Users\ann`,
+   `rm -rf /tmp/x} 2>/dev/null /home/ann`, `rm -rf /tmp/x}} /home/ann`. Only the first word after
+   the bracket is read. Kin to the second pass's target after a closing bracket.
+3. cmd's `;` between two targets with a space after it: `rd /s /q D:\work\project\x ; C:\Users\ann`.
+   The glued form is refused. It deletes outside only where the command reaches cmd.
+4. `$home` given a value in forms the first rule's words cover: `($home, $a) = 1, 2`,
+   `$home, ($b) = 1, 2`, `$home, $b[$c[0]] = 1, 2`; `foreach (${home} in $x) {}`,
+   `foreach ($global:home in $x) {}`; `set home` at a command's end; and parameters that write a
+   variable which the code does not list — `-SessionVariable`, `-sv`, `-StatusCodeVariable`,
+   `-ResponseHeadersVariable`, `-BindingVariable`. Kin to both passes' ways of giving `$home` a
+   value.
+5. The machine's place in an ordinary quoting: `cat /Library/Application\ Support/Cursor/hooks.json`,
+   the same with `' '` for the space, and the Windows place with doubled backslashes inside another
+   language's call. The macOS place has no test. Kin to nothing earlier.
+6. Criterion 1 unproven for forms the lists name: with any one of these taken out of the code,
+   every test still passes — the word `recurse` as a sign, a splat as a sign, `-s` beside `ls`,
+   the guard's own copy named alone, `^` and `>` in a target, and the scopes `script`, `local` and
+   `private`. Of 236 single mutants 39 survive.
+7. The rule's *Not held* names none of the above, so its reader takes them as held. What *Not
+   held* does say agrees with the code.
+
+Its notes, blocking nothing: more forms on no list that pass — `++$home`, `Set-Variable` with a
+scope in the name, a cmd switch glued behind the target, deleting calls of other languages written
+through another name, the machine's place in other spellings, the guard turned off through its
+own module; refusals of what deletes nothing — `Get-Variable home`, a deletion of one file beside
+any dash word holding `r`, a remover's name in a search or a branch name; no deadline of the
+guard's own, the time growing with the square of a comma list's length, past the entry's thirty
+seconds at some five thousand variables; the turn-off command printed after an install into a
+chosen place carries no `--place`; the entry's `timeout` and the hook file's leading mark have no
+test.
+
+What it ran: some 1,600 commands through the reading, 58 payloads through the guard as a process,
+15 stand-in places for install, status and remove, 237 mutants; a parser's reading of 22
+PowerShell forms and cmd's and bash's of a few, deleting nothing. Not tried: the bare `--install`,
+which the host's own check refused it; anything inside Cursor; a real deletion; PowerShell 7;
+macOS and Linux otherwise than through the script's POSIX branch on Windows.
+
+Three passes, three blocks, each of the same making: the rule speaks of kinds, the code holds
+lists, and a judge finds the member of a kind that no list holds.

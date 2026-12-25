@@ -65,16 +65,36 @@ the rule at the script's head and held by a test written before its code; the pr
 the script's head beside what is not held, and in the hosts edge and the harness mechanism's doc.
 The guard's tests pass on this machine and, in a container, on Linux, where `..` after a link is
 tried (evidence: *The decision and the mending, 2026-12-25*). The install into the machine's own
-place still refuses, no judge having passed the guard.
+place refuses while no judge has passed the guard. That hold stood short until the same day: it
+refused the bare `--install` and let through an install whose `--place` named the machine's own
+place; the pass with no person found it, and it now refuses that place however it is named, by a
+test written first (evidence: *The hold, found short by the maintenance pass — 2026-12-25*). The
+machine's place held nothing of the guard.
+
+Judged a third time, 2026-12-25, and blocked: the first blocking pass counted since the decision,
+the breaker not tripped (the ticket's *Judge's passes*; evidence: *The third judge — 2026-12-25*).
+What holds: the accident's command, a deletion inside the project or a temporary folder, the
+refusal where the guard cannot decide, the install, the status and the removal in a stand-in
+place, and the hold. What blocks: forms the rule's own words cover still pass — cmd's `/s` in a
+run with a switch of several letters; a second target after a closing bracket and a redirection
+or a carried-on word; a second target after a `;` with a space, in cmd's form; `$home` given a
+value inside a bracketed list, by `foreach` in its braced and scoped forms, by `set home` at a
+command's end, and by a parameter that writes a variable and stands on no list; the machine's
+place written with a shell's ordinary quoting — and six named forms are held by no test. The
+rule's *Not held* owns none of it. The making is the one the first two passes showed: the rule
+speaks of kinds, the code holds lists.
 
 Open besides: that this Cursor reads the machine's place, which the page lists for managed
 installs; how Cursor starts a hook there; whether the hook fires for a helper's command. Each is
 seen at the trial, or the guard's record says what was not seen.
 
-Next: a third judge, briefed with the promise and the two earlier passes; once one passes, the
-install's hold is taken off and the rule shown whole to the person, whose word alone turns the
-guard on; then the trial in Cursor with a command that deletes nothing real, a helper's among
-them.
+Next: the mend of what blocks, inside decisions 4 and 5 — a test before each line of code, a
+refusal widened to its kind where one can be rather than a member added to a list, and the rule's
+words and its *Not held* brought into exact agreement with the code; then a fourth judge, briefed
+with the three passes. A blocking pass kin to the third, or a third since the decision, returns
+the decision to the person. Once a judge passes, the install's hold is taken off and the rule
+shown whole to the person, whose word alone turns the guard on; then the trial in Cursor with a
+command that deletes nothing real, a helper's among them.
 
 Not asked for and not built: the same hold in Claude Code and Codex, where the same command does
 the same. The seam is kept: nothing in the rules is Cursor's own but the form of the answer.
