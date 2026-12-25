@@ -298,3 +298,109 @@ macOS and Linux otherwise than through the script's POSIX branch on Windows.
 
 Three passes, three blocks, each of the same making: the rule speaks of kinds, the code holds
 lists, and a judge finds the member of a kind that no list holds.
+
+## The third pass mended, and the fourth judge — 2026-12-25
+
+**Mended, each form a test first and seen failing** (66 failures of the guard's tests on the
+script as it stood, every one a new case), by the third pass's numbers:
+
+1. cmd's switches are read as a kind — `/p`, `/f`, `/s`, `/q`, and `/a` with its attributes, a
+   colon or none — wherever a word holds them: in a word that opens with a slash, glued to a
+   remover's name, or in the run that closes a target; a target with switches glued behind it is
+   judged as written and again without them; a slash word cmd does not know is judged as a target.
+2. A bracket that ends a deletion must close one the command opened, and from it to the command's
+   next end nothing may stand but brackets closing likewise, redirections with where they lead,
+   and a carry-on word with its types straight before the bracket of its block.
+3. Where cmd's `/s` stands in the command, a remover of cmd's ended by a `;` is refused.
+4. `$home` anywhere on the left of a list; stepped by `++` or `--`; in any scope; as the variable
+   of a `foreach` however written; `set home` alone; any parameter whose name holds `var`, the
+   short names with `-sv` among them, and a shortening of nine named parameters.
+5. The machine's place is known by its names with nothing between them but separators, quotes,
+   escapes, dots and what closes a variable; a call of the script's `install(` or `remove(` is
+   refused with its `--install` and `--remove`.
+6. A test for each of the six forms named, and for the entry's `timeout`, a hook file's leading
+   mark, and the turn-off command printed after an install into a chosen place, which now carries
+   its `--place`.
+7. The rule's head rewritten whole to the code, and *Not held* given what stays: a block carried
+   on after a closing brace under a shell that takes the brace for a letter; a parameter shortened
+   below the letters named; the machine's place in pieces, through a variable or by a disk's
+   short name; the guard turned off by its own code under another name.
+
+**Run**: the guard's tests on Windows, 64 with one skipped; on Linux, in a container with no
+network and the scripts mounted for reading only, 64 with three skipped; the nine checks; the
+whole suite, 1765 tests, none failing. Committed as `4ca175d4`.
+
+**Tried besides**, by hand, on the script before the mend and after it: the ordinary forms of the
+earlier trial still pass. Refused where nothing is deleted outside, and left so: `if exist X rd
+/s /q X`, unreadable before the mend and after it; `rd -Recurse D:/work/project/s`, a folder
+named as one of cmd's switches straight under the project, refused since the mend; a search for
+`install(` that names the script, refused since the mend; `/etc/cursor.d`, taken for the machine's
+place, the dot left in because Windows drops one at a name's end.
+
+**The fourth judge.** A subagent, briefed with the rule at the script's head, the ticket's
+criteria, the person's five decisions, the three earlier passes and what blocks, and never with
+the builder's conclusion. It read the two files as they stood before the commit, which are those
+of `4ca175d4`, and changed nothing in the tree. Its verdict: blocking, kin to the third pass. The
+home in its examples is `C:\Users\ann` or `/home/ann`, the project `D:\work\project` or
+`/home/ann/project`.
+
+What it found holding: every form of the third pass's findings 1 to 5 that it tried is refused;
+the accident's command is refused and names `$home`; of 508 ordinary commands none went against
+expectation; 51 payloads through the script, the empty, the cut and the deeply nested among them,
+were each refused; install, status and remove in 12 stand-in places did as the rule's head says.
+
+What blocks:
+
+1. `*>` among a remover's arguments is passed over as a redirection:
+   `rm -rf /home/ann/project/build *>/dev/null`, `rm -rf /tmp/x *> /dev/null`,
+   `del /s /q D:\work\project\build\*.tmp *>nul`, `rd /s /q D:\work\project\build *>nul`, and
+   through the script's own call, which answered `allow`. Under PowerShell `*>` redirects every
+   stream; bash and cmd read `*` as a target and a redirection after it. Tried by the judge in its
+   own scratch folder: bash emptied the folder it ran in, cmd deleted every file under it. The
+   rule's words that cover it: *Its targets: every word that is no parameter*, and *Written out*,
+   which bars `>`. The code stood so at the first build. Kin to the third pass's finding 2 and
+   the second's finding 6; new in that the redirection's own word carries the target.
+2. `$home` given a value in forms rule 1's words cover: `Set-Item variable:global:home x`,
+   `Set-Content variable:script:home x`, `New-Item variable:global:home -Value x`; `set
+   global:home x`; `$home ++`, `++ $home`, `$home --`. None is what an agent writes by mistake,
+   and the judge says so. Kin to the third pass's finding 4.
+3. Criterion 1's last clause unproven: of 528 single mutants of the script 271 outlive the tests,
+   most of them only refusing more. Of the rest, forms the lists name which the code refuses and
+   no test holds: eight of the nine shortened parameters that write a variable; `rmdir` and
+   `erase` glued to their switches, and a glued name with one switch; `/p` behind a target and
+   the attributes of `/a` other than `h`; a `;` inside a target; a quote, a backtick, a caret or
+   a closing bracket between the names of the machine's place. In the main the forms the last
+   mend added. Kin to the third pass's finding 6.
+4. The rule's text misleads a careful reader in three places: it names a redirection only after
+   a closing bracket; *Written out: … or a quote* reads as though a quoted target were refused,
+   and it passes, rightly; *in any case and scope* against the forms of 2; and *Not held* owns
+   none of 1 and 2. Kin to the third pass's finding 7.
+
+Its notes, blocking nothing: no deadline of the guard's own, the reading quadratic in places — a
+command of 120,000 characters unanswered in a minute — the refusal then resting on Cursor
+honouring the entry's timeout, which nobody has seen; an install with a relative `--place`
+followed by a removal with the full one leaves the entry and deletes the copy, after which
+Cursor refuses every command; the hold on the machine's own place does not know it by a device
+path, a share's path or with a dot or a space at its end; decision 5's *its own files* against
+rule 4's *the guard's own copy* — a command that names the script in a tree passes; refusals of
+what deletes nothing (`Get-Variable home`, `if exist X rd /s /q X`, `rm -rf /tmp/*`, the user's
+own Cursor settings on macOS); forms on no list that pass, no finding by decision 4 (`$home[0] =
+1`, `param($home)`, the machine's place through `Join-Path` or a wildcard, the script with
+`-remove`); a quoted redirection sign among the targets.
+
+What it ran: the guard's 64 tests; 1,416 commands through the reading and 36 more to confirm the
+findings; 51 payloads through the script; 12 stand-in places; 528 mutants in a copy of its own;
+bash, cmd and Windows PowerShell 5.1 in its scratch folder alone. Not tried: whether cmd takes
+`/sq` for two switches, which the host's own check refused it; anything inside Cursor;
+PowerShell 7; macOS and Linux otherwise than through the script's branch on Windows; the
+machine's own place.
+
+**Tried again by the builder**: the commands of findings 1 and 2 pass on `4ca175d4`; those of
+finding 3 are refused, as the judge says.
+
+**What the four passes show.** Two before decision 4 found forms on no list. Decision 4 promised
+the forms the rule names; the two since found that the rule names kinds in words and the code
+holds lists, and that each form a mend adds comes without its kin's tests. The one finding of
+four passes that deletes outside by an agent's plain mistake — `*>` carried from PowerShell into
+bash — stood in what the rule lets through from the first build, and three judges read past it.
+The breaker tripped on the fourth pass; what form the rule takes is put to the person.

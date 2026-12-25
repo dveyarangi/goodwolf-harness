@@ -5,6 +5,7 @@
 - **state** open
 - **owner** [01-0010.0125.0050 cursor-refuses-a-deletion-outside-its-project](../tickets/01-0010.0125.0050-cursor-refuses-a-deletion-outside-its-project.md)
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-25
 - **opened** 2026-12-23T23:48:15Z
 - **struck** 0, last 2026-12-23T23:48Z
 
@@ -35,66 +36,95 @@ the two share the hook, what a failing hook does, and the unknown about a helper
 call before a tool, `.agents/scripts/gw/before_tool.py`, holds one refusal and no table of them,
 is wired only in a tree that lists files closed to agents, and runs from the tree's own hook file.
 
-Decided by the person, 2026-12-24, on the keeper's three recommendations — *"Take all three"*
-(decisions 1 to 3): the guard stands for the whole machine, in the place Cursor reads for it, and
+Decided by the person: on 2026-12-24 — *"Take all three"*, to the keeper's three recommendations
+(decisions 1 to 3) — the guard stands for the whole machine, in the place Cursor reads for it, and
 is turned on by the person's own command; where it cannot decide it refuses; it reads narrowly, by
-a rule a person can read whole.
+a rule a person can read whole. On 2026-12-25 — *«согласем с советом»*, to the two decisions as
+put with the keeper's advice (decisions 4 and 5) — the guard is promised to hold the forms its
+rule names and no more; and it refuses a command that names its own files, its own `--install`
+and `--remove` with them.
 
-Built, 2026-12-24, and turned on nowhere: `.agents/scripts/gw/delete_guard.py` with its tests, its
-install tried in a folder standing in for the machine's place, and the records of the hosts edge
-and of the harness mechanism. The rule stands whole at the script's head. Its own tests and the
-whole suite pass.
+Built, and turned on nowhere: `.agents/scripts/gw/delete_guard.py` with its tests, the rule whole
+at the script's head, the promise and what is not held beside it and in the hosts edge and the
+harness mechanism's doc. The install into the machine's own place refuses, however the place is
+named, while no judge has passed the guard; the machine's place holds nothing of it. The guard's
+tests pass on Windows and, in a container, on Linux, and the whole suite passes.
 
-Judged twice by a subagent and blocked twice (the ticket's *Judge's passes*; evidence: *The two
-judges, 2026-12-24*). The first pass found the sign of recursion read only beside its remover, and
-the guard was rebuilt to take a sign anywhere in the command. The second found the first's kin:
-recursive deletions written in forms the rule's lists do not name, and the breaker tripped. What
-the two passes showed: the rule knows a recursive deletion by lists — of removers, of signs of
-recursion, of deleting calls of other languages — and what stands on no list passes; what a
-script file deletes when a command runs it is never read, so no reading of a command's text holds
-every deletion. Decision 3 had given the rule its form and not said what the guard is promised to
-hold.
+Judged four times by a subagent that did not build it, and blocked four times (the ticket's
+*Judge's passes*). Two passes before decision 4 found recursive deletions written in forms on no
+list of the rule (evidence: *The two judges, 2026-12-24*). Two since, the guard mended between
+them with a test before each line, found forms the rule's own words cover that still pass, and
+forms the lists name that no test holds (evidence: *The third judge — 2026-12-25*, *The third
+pass mended, and the fourth judge — 2026-12-25*). The fourth called its findings kin to the
+third's: the breaker is tripped, and no judge starts until the person decides.
 
-Decided by the person, 2026-12-25 — *«согласем с советом»*, to the two decisions as put with the
-keeper's advice (decisions 4 and 5): the guard is promised to hold the forms its rule names and
-no more; and it refuses a command that names its own files, its own `--install` and `--remove`
-with them.
+What the fourth pass found. Holding: every form the third pass named, the accident's command, a
+deletion inside the project or a temporary folder, the refusal where the guard cannot decide, the
+install and the removal in a stand-in place. Blocking:
 
-Mended to that, 2026-12-25, and turned on nowhere: every form the second pass found is named in
-the rule at the script's head and held by a test written before its code; the promise stands at
-the script's head beside what is not held, and in the hosts edge and the harness mechanism's doc.
-The guard's tests pass on this machine and, in a container, on Linux, where `..` after a link is
-tried (evidence: *The decision and the mending, 2026-12-25*). The install into the machine's own
-place refuses while no judge has passed the guard. That hold stood short until the same day: it
-refused the bare `--install` and let through an install whose `--place` named the machine's own
-place; the pass with no person found it, and it now refuses that place however it is named, by a
-test written first (evidence: *The hold, found short by the maintenance pass — 2026-12-25*). The
-machine's place held nothing of the guard.
+1. `rm -rf <a folder inside> *>/dev/null` passes, and so does cmd's `del /s /q <inside> *>nul`.
+   `*>` is PowerShell's redirection of every stream; bash and cmd read a target `*` and a
+   redirection after it, and the command deletes what the current folder holds. The guard takes
+   the word for a redirection under every shell. It stood so from the first build, and three
+   judges read past it.
+2. `$home` given a value through the `variable:` drive or by `set` with a scope before the name
+   (`Set-Item variable:global:home x`, `set global:home x`), and by `++` or `--` parted from it
+   by a space.
+3. Criterion 1's last clause unproven for forms the last mend put on the lists: eight of the
+   nine shortened parameters that write a variable, `rmdir` and `erase` glued to their switches,
+   cmd's `/p` and the attributes of `/a`, a `;` inside a target, a quote or an escape between the
+   names of the machine's place. Each is refused today, and with it taken out of the code every
+   test still passes.
+4. The rule's text misleads in three places: it names a redirection only after a closing
+   bracket; *Written out* reads as though a quoted target were refused, and it passes; and
+   *Not held* owns none of 1 and 2.
 
-Judged a third time, 2026-12-25, and blocked: the first blocking pass counted since the decision,
-the breaker not tripped (the ticket's *Judge's passes*; evidence: *The third judge — 2026-12-25*).
-What holds: the accident's command, a deletion inside the project or a temporary folder, the
-refusal where the guard cannot decide, the install, the status and the removal in a stand-in
-place, and the hold. What blocks: forms the rule's own words cover still pass — cmd's `/s` in a
-run with a switch of several letters; a second target after a closing bracket and a redirection
-or a carried-on word; a second target after a `;` with a space, in cmd's form; `$home` given a
-value inside a bracketed list, by `foreach` in its braced and scoped forms, by `set home` at a
-command's end, and by a parameter that writes a variable and stands on no list; the machine's
-place written with a shell's ordinary quoting — and six named forms are held by no test. The
-rule's *Not held* owns none of it. The making is the one the first two passes showed: the rule
-speaks of kinds, the code holds lists.
+What the four passes show. Decision 4 promised the forms the rule names, and the rule names kinds
+in words — *in any case and scope*, *every word that is no parameter* — while the code holds
+lists. Each mend lengthens the rule, whose head now runs to a hundred lines, and each form added
+brings kin that no test holds. A rule that says what is refused, read over what PowerShell, cmd
+and bash each make of one line, has shown no end a judge reaches; and the one finding that
+deletes by an agent's plain mistake, the first above, lay in what the rule lets through.
+
+**Asked of the person, 2026-12-25, the breaker tripped — what form the rule takes:**
+
+- (a) The rule turned round: it says what passes, and refuses the rest. A deletion passes only
+  where it is the whole command, in one of a few exact forms, its targets full paths inside the
+  open project or a temporary folder, written in letters the rule lists; every other command
+  that holds a remover's name is refused, recursive or not. A command that names `home` as
+  PowerShell's variable, or the machine's place, is refused whether it writes there or reads.
+  What changes: the rule is a page; a judge can try what passes to its end; ordinary commands
+  are refused more often — a file deleted by a relative path, a deletion inside an `if` — and the
+  refusal says what to write; rules 1, 2 and 4 are rebuilt, and decision 4's promise is replaced.
+  This is (b) of 2026-12-25, declined then on the keeper's advice; the two passes since are what
+  is new.
+- (b) The rule kept, and what blocks narrowed: a finding blocks where a command an agent writes
+  by mistake deletes outside, or the guard lets through what it cannot read; a form the rule's
+  words cover on a strict reading, and a named form without a test, are notes, mended as met.
+  What changes: the first finding and the three places in the text are mended, and a fifth judge
+  reads by that measure. What it rests on: that a fifth pass finds no second `*>`, which three
+  passes did not find.
+- (c) No guard that reads commands: Cursor runs its commands in the sandbox the person already
+  allows, and nowhere else; the script is turned on nowhere, and its ticket closes unbuilt.
+
+The keeper's advice: (a).
+
+And apart from it, answerable alone: decision 5 says the guard refuses a command that names its
+own files. Built, rule 4 refuses the installed copy and the machine's place; a command that names
+the script in a tree passes (`rm .agents/scripts/gw/delete_guard.py`). Kept so, and decision 5
+reworded to say it — the keeper's advice, the installed copy being what runs and the tree's file
+standing under git — or widened to the script wherever it lies.
 
 Open besides: that this Cursor reads the machine's place, which the page lists for managed
-installs; how Cursor starts a hook there; whether the hook fires for a helper's command. Each is
-seen at the trial, or the guard's record says what was not seen.
+installs; how Cursor starts a hook there, and whether it honours the entry's timeout; whether the
+hook fires for a helper's command. Each is seen at the trial, or the guard's record says what was
+not seen.
 
-Next: the mend of what blocks, inside decisions 4 and 5 — a test before each line of code, a
-refusal widened to its kind where one can be rather than a member added to a list, and the rule's
-words and its *Not held* brought into exact agreement with the code; then a fourth judge, briefed
-with the three passes. A blocking pass kin to the third, or a third since the decision, returns
-the decision to the person. Once a judge passes, the install's hold is taken off and the rule
-shown whole to the person, whose word alone turns the guard on; then the trial in Cursor with a
-command that deletes nothing real, a helper's among them.
+Next: the person's decision, written into the ticket with `passes.py --decided`, which lets a
+judge start again. By (a) or (b) the guard is rebuilt or mended to it and judged; once a judge
+passes, the install's hold is taken off and the rule shown whole to the person, whose word alone
+turns the guard on; then the trial in Cursor with a command that deletes nothing real, a helper's
+among them. By (c) the ticket and this question close on it.
 
 Not asked for and not built: the same hold in Claude Code and Codex, where the same command does
 the same. The seam is kept: nothing in the rules is Cursor's own but the form of the answer.
