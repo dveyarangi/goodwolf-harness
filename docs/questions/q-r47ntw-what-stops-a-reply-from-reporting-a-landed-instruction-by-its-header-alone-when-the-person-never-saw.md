@@ -31,6 +31,14 @@ Both are met by reading the file the header links: only an instruction's — the
 local rules, what stands under `.agents/`, scripts aside. A rewording below the dial is then
 refused needlessly, at the cost of one passage shown.
 
+**The person on such checks before**, found 2026-12-25: a check of a reply's omitted form refused on
+2026-10-26, "нет конечно. в клоде все и так работает. почему?"
+([q-6b6232 what-keeps-the-required-reply-form-from-being-omitted](q-6b6232-what-keeps-the-required-reply-form-from-being-omitted.md));
+of a guard on a reply's rule frame, 2026-11-24, that it is a good idea, but makes the frame a part of
+the work no longer easily taken off ([evidence of q-5jcptm](evidence/q-5jcptm.md#the-person-on-holding-the-reply-2026-11-24)).
+Both weigh against the first option. What has changed since the refusal: this strike and its
+entry's two of 2026-12-09.
+
 1. **The hook, read by the file, and one word in the rule**, recommended: *landed as the person saw
    its text proposed*. It holds that a text was shown, not that it is the text landed. Where the
    host hands no transcript it refuses nothing.

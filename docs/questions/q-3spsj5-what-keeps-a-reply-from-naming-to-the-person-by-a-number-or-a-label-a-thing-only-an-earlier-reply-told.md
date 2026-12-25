@@ -1,0 +1,55 @@
+# q-3spsj5 What keeps a reply from naming to the person, by a number or a label, a thing only an earlier reply told?
+
+- **record of** what it intends to become
+- **part of** q-2cbkvs
+- **state** open
+- **role** Голос
+- **rung** self-improvement: the method
+- **asks** the person, 2026-12-25
+- **opened** 2026-12-25T00:08:24Z
+- **struck** 0, last 2026-12-25T00:08Z
+
+## Where it stands
+
+**The case.** On 2026-12-25 Продукт closed a reply with «Боль 2 и строка о назначении ждут вашего слова»:
+a pain of the product document by its number, and that document's opening line by the agent's own
+label, both told out one reply earlier. The person: «Боль 2 и строка о назначении - это о чем?» It is
+the strike of 2026-12-25 on the register's *81. The person was asked to choose among a record's ids —
+2026-10-25*, whose first amendment was a rewording.
+
+**What the rules said.** *Never an id alone* already forbids the bare number: an answer is named by its
+number and the words that open it. Nothing forbids the label: Q5 · a question is named by a link and
+its words alone says that no word stands for what the reader has not been shown, and says it of a
+question.
+
+**The register's draft**, by Хранитель: a check at a reply's end that refuses a reply naming a row of
+the product document by kind and number, its name nowhere in the reply. A host can hold a reply so:
+Claude Code's `Stop` takes `decision: "block"` ([evidence of q-5jcptm](evidence/q-5jcptm.md)); the
+reply is already shown, and the agent adds to it.
+
+**Tried on what was said**, 2026-12-25: the check's rule, a row's first three words sought as written,
+was run over 225 replies of 200 characters or more, 2026-12-01 to 25, from this tree's Claude Code
+transcripts, part of which were lost on 2026-12-23. They name a row 17 times, and 3 replies fail:
+
+- this case, for *Боль 2* alone: the label carries no number, and the check passes it;
+- a goal told in full in Russian, the document's name for it being English: refused wrongly;
+- *A1*, an item of an audit's list and no row of the document: refused wrongly.
+
+**The person on such checks.** Refused on 2026-10-26, for a reply's omitted form: "нет конечно. в клоде
+все и так работает. почему?" ([q-6b6232 what-keeps-the-required-reply-form-from-being-omitted](q-6b6232-what-keeps-the-required-reply-form-from-being-omitted.md)).
+
+Options:
+
+1. **A sentence, and no check**, recommended. In the entry file's *Never an id alone*, at its end: "A
+   reply to the person says again what it names: no label, number or *as before* stands for what an
+   earlier reply told." Q5's sentence "No word stands in for a question a reader has not been shown —
+   *as before*, *the same* — it is named." leaves, being one case of it, so the entry file does not
+   grow. It reaches both halves of the case. It is a rewording again, where the register asks a
+   mechanical amendment of an entry struck twice: the reason against one is the trial above. Not tried
+   on a fresh agent.
+2. **The check, with or without the sentence.** It holds without the agent's attention, but reaches half
+   the case, and two of its three refusals in the trial were wrong.
+3. **Neither.** The strike is refused with its reason, and the entry closes.
+
+Next: the person's choice. On the first, a trial on fresh agents, then the sentence goes to Хранитель
+for the entry file and Q5's to Лесник for the questions mechanism.
