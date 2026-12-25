@@ -12,24 +12,40 @@ answers. Alone, the call says whether another judge may start. `--blocks` and `-
 pass found, `--kin` naming the earlier pass whose finding this one is kin to; `--decided` writes the
 person's decision. `--build` says whether an RFC may be built.
 
-The breaker trips on the third blocking pass since the person's last decision, or on one kin to a pass
-since then. Tripped, no judge may start and no pass is written, until a decision is. In a question's
-evidence, which several pieces of work share, a clear pass closes its work and the next is counted
-from it. An RFC is built where its last line is a clear pass, and neither its text nor an answer to the
-questions its ticket answers, and those under them, has changed since that line was written; one no
-judge read is built too, since whether the work called for a judge is nothing a record shows. Either
-way the call names what was decided since under any question the plan or its ticket links, for the
-builder to read; a name refuses nothing.
+What started the caller sets its limits. A program names itself in the environment it starts its agent
+with, `GW_ARCHETYPE=program`, and a schedule `GW_ARCHETYPE=schedule`; unset, the caller is a session
+with its operator, and any other name is refused. Once the archetype is read, every answer ends with it
+and its values, which are these, each until a row of the same form, a line of its own in
+`local.rules.md`, stands over it:
 
-Each line stands whole under *Judge's passes*. `tickets.py --check` holds the lines to their form and
-finds a pass written by hand after a trip, until a decision follows it. Exit: 0 allowed, 1 refused, 2
-no such call.
+    session: breaker=3 · judge=load-bearing
+    schedule: breaker=1 · judge=load-bearing
+    program: breaker=1 · judge=always
+
+There, a line that sets `breaker` or `judge` with a `=`, or opens with an archetype's name and a colon
+and speaks of either, is such a row or refuses every call, in prose and in a code fence too.
+
+The breaker trips on as many blocking passes since the person's last decision as the caller's `breaker`
+says, or on one kin to a pass since then. Tripped, no judge may start and no pass is written, until a
+decision is. In a question's evidence, which several pieces of work share, a clear pass closes its work
+and the next is counted from it. An RFC is built where its last line is a clear pass, whoever made the
+passes before it, and neither its text nor an answer to the questions its ticket answers, and those
+under them, has changed since that line was written. One no judge read is refused under `judge=always`;
+under `judge=load-bearing` it is built, since whether the work called for a judge is nothing a record
+shows. Either way the call names what was decided since under any question the plan or its ticket links,
+for the builder to read; a name refuses nothing.
+
+Each line stands whole under *Judge's passes*. `tickets.py --check` holds the lines to their form, finds
+a row that cannot be read, and finds a pass written by hand after a trip, until a decision follows it: a
+line does not say who made it, so there a trip is counted at the largest `breaker` of the three. Exit: 0
+allowed, 1 refused, 2 no such call.
 """
 
 from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 import posixpath
 import re
 import sys
@@ -46,8 +62,20 @@ RFCS = "docs/rfc"
 TICKETS = "docs/tickets"
 EVIDENCE = "docs/questions/evidence"
 SECTION = "Judge's passes"
-# TODO q-jmphl2: one limit whoever calls; the caller's archetype is not read.
-LIMIT = 3
+LOCAL_RULES = "local.rules.md"
+STARTER = "GW_ARCHETYPE"
+UNNAMED = "session"
+ALWAYS = "always"
+_ROW = re.compile(
+    r"^(?P<name>session|schedule|program): breaker=(?P<breaker>[1-9][0-9]*) · judge=(?P<judge>load-bearing|always)$"
+)
+# A line that means to be a row, however it is written: passed over, it would leave the decided values
+# standing and say nothing.
+_ROW_MEANT = re.compile(
+    r"(?<![^\W_])(?:breaker|judge)[\W_]*="
+    r"|^[\W\d_]*(?:session|schedule|program)[\W_]*:.*(?:\bbreaker\b|\bjudge\b|=)",
+    re.IGNORECASE,
+)
 _HEADING = re.compile(r"^## ")
 _LINE = re.compile(
     r"^- (?P<day>\d{4}-\d\d-\d\d) · (?:"
@@ -65,6 +93,34 @@ _ANSWERS = re.compile(r"^- \*\*Answers:\*\*(.*(?:\n[ \t]+\S.*)*)", re.MULTILINE)
 
 class Refused(Exception):
     """A call that writes nothing, and why."""
+
+
+@dataclass(frozen=True)
+class Archetype:
+    """What started an agent, and what the judge's calls it makes are held to."""
+
+    name: str
+    breaker: int
+    judge: str
+
+    def __str__(self) -> str:
+        return f"{self.name}: breaker={self.breaker} · judge={self.judge}"
+
+
+DECIDED = {
+    held.name: held
+    for held in (
+        Archetype("session", 3, "load-bearing"),
+        Archetype("schedule", 1, "load-bearing"),
+        Archetype("program", 1, ALWAYS),
+    )
+}
+# Where a tripped breaker sends each.
+_STOPS = {
+    "session": "Take it to the person at /align, and write their answer with --decided",
+    "schedule": "Stop, and mark its question as waiting on the person",
+    "program": "Stop, and report it",
+}
 
 
 @dataclass(frozen=True)
@@ -88,7 +144,9 @@ class Problem:
     past_trip: bool = False
 
 
-def main(argv: list[str], root: Path, today: date) -> int:
+def main(argv: list[str], root: Path, today: date, starter: str | None) -> int:
+    """`starter` is what the environment names as having started the caller, None where it names
+    nothing."""
     said = _calls().parse_args(argv)
     try:
         record = _record(root, said.record)
@@ -100,35 +158,100 @@ def main(argv: list[str], root: Path, today: date) -> int:
         print(wrong, file=sys.stderr)
         return 2
     try:
-        print(_answered(root, record, said, today))
+        archetypes = _archetypes(root)
+        caller = _caller(archetypes, starter)
     except Refused as refused:
         print(f"refused: {refused}", file=sys.stderr)
+        return 1
+    read = f"{caller}" if starter is not None else f"{STARTER} is unset, read as {caller}"
+    try:
+        print(f"{_answered(root, record, said, today, caller, _laxest(archetypes))}\n{read}")
+    except Refused as refused:
+        print(f"refused: {refused}\n{read}", file=sys.stderr)
         return 1
     return 0
 
 
-def _answered(root: Path, record: str, said: argparse.Namespace, today: date) -> str:
+def _archetypes(root: Path) -> dict[str, Archetype]:
+    archetypes, problems = _rows(root)
+    if problems:
+        raise Refused("\n".join(f"{found.record}:{found.line} {found.problem}" for found in problems))
+    return archetypes
+
+
+def _rows(root: Path) -> tuple[dict[str, Archetype], list[Problem]]:
+    """Each archetype's values, the project's row standing over the decided ones, and the lines that
+    mean to be rows and cannot be read."""
+    path = root / LOCAL_RULES
+    if not path.is_file():
+        return DECIDED, []
+    try:
+        text = path.read_bytes().decode("utf-8")
+    except UnicodeDecodeError as unread:
+        return DECIDED, [Problem(LOCAL_RULES, 1, f"is not UTF-8: {unread}")]
+    rows: dict[str, Archetype] = {}
+    twice: set[str] = set()
+    problems = []
+    for at, written in enumerate(_lines(text), 1):
+        found = _ROW.match(written.rstrip())
+        if found is None:
+            if _ROW_MEANT.search(written):
+                problems.append(
+                    Problem(
+                        LOCAL_RULES,
+                        at,
+                        "reads as an archetype's values and is not in their form, a line of its own: "
+                        "`<session, schedule or program>: breaker=<from 1> · judge=<load-bearing or always>`",
+                    )
+                )
+        elif found["name"] in rows:
+            twice.add(found["name"])
+            problems.append(Problem(LOCAL_RULES, at, f"gives the values of `{found['name']}` a second time"))
+        else:
+            rows[found["name"]] = Archetype(found["name"], int(found["breaker"]), found["judge"])
+    return DECIDED | {name: row for name, row in rows.items() if name not in twice}, problems
+
+
+def _caller(archetypes: dict[str, Archetype], starter: str | None) -> Archetype:
+    if starter is None:
+        return archetypes[UNNAMED]
+    if starter not in archetypes:
+        raise Refused(
+            f"{STARTER} is {starter!r}, which names no archetype: what starts the agent sets it to one of "
+            f"{', '.join(archetypes)}, or leaves it unset for a session with its operator"
+        )
+    return archetypes[starter]
+
+
+def _laxest(archetypes: dict[str, Archetype]) -> int:
+    """The limit a record is read at: a line does not say which archetype made it."""
+    return max(held.breaker for held in archetypes.values())
+
+
+def _answered(
+    root: Path, record: str, said: argparse.Namespace, today: date, caller: Archetype, laxest: int
+) -> str:
     path = root / record
     try:
         text = path.read_bytes().decode("utf-8")
     except UnicodeDecodeError as unread:
         raise Refused(f"{record} is not UTF-8: {unread}") from unread
-    lines, problems = _passes(record, text)
+    lines, problems = _passes(record, text, laxest)
     for found in problems:
         if said.decided is None or not found.past_trip:
             raise Refused(f"{record}:{found.line} {found.problem}")
     if said.build:
         since = _decided_since(root, record, text, lines)
         try:
-            return _build(root, record, text, lines) + since
+            return _build(root, record, text, lines, caller) + since
         except Refused as refused:
             raise Refused(f"{refused}{since}") from refused
     if said.decided is not None:
         return _write(path, text, f"decided — {_worded(said.decided)}", today)
     counted = _counted(record, lines)
-    _refuse_tripped(counted)
+    _refuse_tripped(counted, caller)
     if said.blocks is None and not said.clear:
-        return f"a judge may start: {sum(line.blocks for line in counted)} of {LIMIT} blocking passes"
+        return f"a judge may start: {sum(line.blocks for line in counted)} of {caller.breaker} blocking passes"
     number = len(counted) + 1
     if said.clear:
         over = ""
@@ -141,17 +264,14 @@ def _answered(root: Path, record: str, said: argparse.Namespace, today: date) ->
     return _write(path, text, f"pass {number} · blocking{kin} — {_worded(said.blocks)}", today)
 
 
-def _refuse_tripped(counted: list[Line]) -> None:
-    if _tripped(counted):
-        raise Refused(
-            "the breaker is tripped: the plan lacks a decision. Take it to the person at /align, and "
-            "write their answer with --decided"
-        )
+def _refuse_tripped(counted: list[Line], caller: Archetype) -> None:
+    if _tripped(counted, caller.breaker):
+        raise Refused(f"the breaker is tripped: the plan lacks a decision. {_STOPS[caller.name]}")
 
 
-def _tripped(counted: list[Line]) -> bool:
+def _tripped(counted: list[Line], limit: int) -> bool:
     blocking = [line for line in counted if line.blocks]
-    return len(blocking) >= LIMIT or any(line.kin is not None for line in blocking)
+    return len(blocking) >= limit or any(line.kin is not None for line in blocking)
 
 
 def _counted(record: str, lines: list[Line]) -> list[Line]:
@@ -164,24 +284,28 @@ def _counted(record: str, lines: list[Line]) -> list[Line]:
 # --- building -----------------------------------------------------------------------------------
 
 
-def _build(root: Path, record: str, text: str, lines: list[Line]) -> str:
+def _build(root: Path, record: str, text: str, lines: list[Line], caller: Archetype) -> str:
     if not lines:
+        if caller.judge == ALWAYS:
+            raise Refused("no judge read this plan, and none is built here unjudged: have it judged")
         return (
             "no judge read this plan: build it only where the work takes no load-bearing decision and "
             "could break none"
         )
     last = lines[-1]
-    _refuse_tripped(_counted(record, lines))
     if last.number is None or last.blocks:
-        raise Refused("the last line is no clear pass: have the plan judged as it now stands")
-    if last.text != fingerprint(text):
-        raise Refused(f"the plan's text changed after pass {last.number}: have it judged again")
-    if last.answers != _digest(_answers(root, record)):
-        raise Refused(
+        unjudged = "the last line is no clear pass: have the plan judged as it now stands"
+    elif last.text != fingerprint(text):
+        unjudged = f"the plan's text changed after pass {last.number}: have it judged again"
+    elif last.answers != _digest(_answers(root, record)):
+        unjudged = (
             f"a question the plan rests on was answered, or its answer changed, after pass {last.number}: "
             "have the plan judged against it"
         )
-    return f"build: pass {last.number}, nothing blocking, was recorded over the plan as it stands"
+    else:
+        return f"build: pass {last.number}, nothing blocking, was recorded over the plan as it stands"
+    _refuse_tripped(_counted(record, lines), caller)
+    raise Refused(unjudged)
 
 
 def _decided_since(root: Path, record: str, text: str, lines: list[Line]) -> str:
@@ -254,15 +378,16 @@ def _digest(said: list[str]) -> str:
 
 
 def check(root: Path, names: list[str]) -> list[Problem]:
-    """Every live record's passes against their form and the breaker."""
-    problems = []
+    """The archetypes' rows, and every live record's passes, against their form and the breaker."""
+    archetypes, problems = _rows(root)
+    laxest = _laxest(archetypes)
     for name in sorted(names):
         if _holds_passes(name) and (root / name).is_file():
-            problems += _passes(name, (root / name).read_text(encoding="utf-8", errors="replace"))[1]
+            problems += _passes(name, (root / name).read_text(encoding="utf-8", errors="replace"), laxest)[1]
     return problems
 
 
-def _passes(record: str, text: str) -> tuple[list[Line], list[Problem]]:
+def _passes(record: str, text: str, laxest: int) -> tuple[list[Line], list[Problem]]:
     lines = _lines(text)
     start, end = _section(lines)
     read: list[Line] = []
@@ -278,7 +403,7 @@ def _passes(record: str, text: str) -> tuple[list[Line], list[Problem]]:
         if line is None:
             problems.append(Problem(record, at + 1, "a line among the judge's passes is not as passes.py writes it"))
             continue
-        problems += _line_problems(record, at + 1, line, _counted(record, read))
+        problems += _line_problems(record, at + 1, line, _counted(record, read), laxest)
         read.append(line)
         if line.number is None:
             problems = [found for found in problems if not found.past_trip]
@@ -303,10 +428,10 @@ def _line(written: str) -> Line | None:
     )
 
 
-def _line_problems(record: str, at: int, line: Line, counted: list[Line]) -> list[Problem]:
+def _line_problems(record: str, at: int, line: Line, counted: list[Line], laxest: int) -> list[Problem]:
     if line.number is None:
         return []
-    if _tripped(counted):
+    if _tripped(counted, laxest):
         return [Problem(record, at, f"pass {line.number} was made after the breaker tripped", past_trip=True)]
     if line.number != len(counted) + 1:
         return [Problem(record, at, f"pass {line.number} should be pass {len(counted) + 1}")]
@@ -389,4 +514,4 @@ if __name__ == "__main__":
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8")
-    sys.exit(main(sys.argv[1:], Path(__file__).resolve().parents[3], date.today()))
+    sys.exit(main(sys.argv[1:], Path(__file__).resolve().parents[3], date.today(), os.environ.get(STARTER)))

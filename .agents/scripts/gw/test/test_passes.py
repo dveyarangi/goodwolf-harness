@@ -5,10 +5,15 @@ from __future__ import annotations
 
 import contextlib
 import io
+import os
+import shutil
+import subprocess
+import sys
 import unittest
 from datetime import date
+from unittest import mock
 
-from repository import RepositoryCase
+from repository import SCRIPTS, RepositoryCase, proves_a_process
 
 import passes
 import tickets
@@ -20,6 +25,8 @@ ANSWERED = "docs/questions/q-aaaaa2-what-is-built.md"
 UNDER = "docs/questions/q-bbbbb3-what-form-does-it-take.md"
 PLAN = "# A plan — implementation plan\n\n[the ticket](../tickets/01-0002-a-plan.md)\n\nThe plan.\n"
 DAY = date(2026, 12, 10)
+RULES = "local.rules.md"
+ARCHETYPES = ("session", "schedule", "program")
 
 
 class Records(RepositoryCase):
@@ -40,14 +47,14 @@ class Records(RepositoryCase):
             "- **owner** [01-0002 a-plan](../tickets/01-0002-a-plan.md)\n",
         )
 
-    def run_passes(self, *operands: str, on: date = DAY) -> tuple[int, str]:
+    def run_passes(self, *operands: str, on: date = DAY, by: str | None = None) -> tuple[int, str]:
         said = io.StringIO()
         with contextlib.redirect_stdout(said), contextlib.redirect_stderr(said):
-            status = passes.main(list(operands), self.root, on)
+            status = passes.main(list(operands), self.root, on, by)
         return status, said.getvalue()
 
-    def recorded(self, *operands: str, record: str = RFC, on: date = DAY) -> None:
-        status, said = self.run_passes(record, *operands, on=on)
+    def recorded(self, *operands: str, record: str = RFC, on: date = DAY, by: str | None = None) -> None:
+        status, said = self.run_passes(record, *operands, on=on, by=by)
         self.assertEqual(0, status, said)
 
     def text(self, record: str = RFC) -> str:
@@ -65,10 +72,13 @@ class Records(RepositoryCase):
             f"- **state** closed:decided\n- **answer** [the plan](../rfc/01-0002-a-plan.md) — {said}\n",
         )
 
-    def refused(self, why: str, *operands: str, record: str = RFC) -> None:
-        status, said = self.run_passes(record, *operands)
+    def refused(self, why: str, *operands: str, record: str = RFC, by: str | None = None) -> None:
+        status, said = self.run_passes(record, *operands, by=by)
         self.assertEqual(1, status, said)
         self.assertIn(why, said)
+
+    def rows(self, *rows: str) -> None:
+        self.write(RULES, "# Local rules\n\n" + "".join(f"{row}\n" for row in rows))
 
 
 class ABreaker(Records):
@@ -122,6 +132,185 @@ class ABreaker(Records):
         self.assertEqual(1, self.run_passes(RFC, "--blocks", "again", "--kin", "1")[0])
         self.recorded("--blocks", "again")
         self.assertIn("pass 1 · blocking — again", self.text())
+
+
+class WhatStartedTheCaller(Records):
+    DECIDED = {
+        "session": "session: breaker=3 · judge=load-bearing",
+        "schedule": "schedule: breaker=1 · judge=load-bearing",
+        "program": "program: breaker=1 · judge=always",
+    }
+
+    def test_every_answer_and_refusal_names_the_archetype_and_its_values(self) -> None:
+        for name, row in self.DECIDED.items():
+            self.write(RFC, PLAN)
+            for call in ((), ("--build",), ("--blocks", "one"), ("--blocks", "two", "--kin", "1"), (), ("--build",)):
+                self.assertIn(row, self.run_passes(RFC, *call, by=name)[1], call)
+
+    def test_a_caller_nothing_named_is_a_session_and_told_that_nothing_named_it(self) -> None:
+        for wanted, call in ((0, ()), (1, ("--blocks", " "))):
+            status, unnamed = self.run_passes(RFC, *call)
+            named = self.run_passes(RFC, *call, by="session")[1]
+
+            self.assertEqual(wanted, status, unnamed)
+            self.assertIn("GW_ARCHETYPE is unset", unnamed)
+            self.assertIn(self.DECIDED["session"], unnamed)
+            self.assertNotIn("unset", named)
+
+    def test_a_name_that_is_no_archetype_is_refused(self) -> None:
+        for name in ("", " program", "Program", "judge", "clerk"):
+            for call in ((), ("--clear",), ("--build",), ("--decided", "the person: so")):
+                self.refused(f"GW_ARCHETYPE is {name!r}", *call, by=name)
+        self.assertEqual(PLAN, self.text())
+
+    def test_a_row_stands_over_its_own_archetypes_values_alone(self) -> None:
+        self.rows("schedule: breaker=2 · judge=always")
+
+        self.assertIn("schedule: breaker=2 · judge=always", self.run_passes(RFC, by="schedule")[1])
+        for name in ("session", "program"):
+            self.assertIn(self.DECIDED[name], self.run_passes(RFC, by=name)[1])
+        self.recorded("--blocks", "one", by="schedule")
+        self.assertIn("1 of 2", self.run_passes(RFC, by="schedule")[1])
+        self.recorded("--blocks", "two", by="schedule")
+        self.refused("tripped", by="schedule")
+
+    def test_a_file_with_the_line_ends_of_a_checkout_is_read(self) -> None:
+        (self.root / RULES).write_bytes("# Local rules\r\n\r\nsession: breaker=5 · judge=always\r\n".encode())
+
+        self.assertIn("0 of 5", self.run_passes(RFC, by="session")[1])
+
+    def test_a_line_that_means_to_be_a_row_and_is_none_is_refused_and_found_by_the_check(self) -> None:
+        for line in (
+            "- session: breaker=2 · judge=always",
+            "`session: breaker=2 · judge=always`",
+            "development=a feature · session: breaker=2 · judge=always",
+            "session: breaker = 2 · judge = always",
+            "session: limit=2 · judge=always",
+            "- session: limit=2",
+            "1. session: limit=2",
+            "_judge_=always",
+            "session breaker=2 · judge=always",
+            "clerk: breaker=2 · judge=always",
+            "Session: Breaker=2 · Judge=always",
+            "session: breaker=0 · judge=always",
+            "session: breaker=2 · judge=never",
+            "session: breaker=2",
+            "session: judge always, breaker 2",
+            "session: breaker=2 · judge=always, for now",
+        ):
+            self.rows(line)
+
+            for call in ((), ("--build",), ("--decided", "the person: so")):
+                self.refused(f"{RULES}:3", *call)
+            self.assertEqual([(RULES, 3)], self.found(), line)
+
+    def test_an_archetype_named_twice_is_refused_and_found_by_the_check(self) -> None:
+        self.rows("program: breaker=2 · judge=always", "program: breaker=9 · judge=load-bearing")
+
+        self.refused(f"{RULES}:4")
+        self.assertEqual([(RULES, 4)], self.found())
+
+    def test_an_archetype_named_twice_leaves_the_check_its_decided_values(self) -> None:
+        self.rows("session: breaker=9 · judge=load-bearing", "session: breaker=9 · judge=load-bearing")
+        passed = "".join(f"- 2026-12-10 · pass {n} · blocking — hole {n}\n" for n in (1, 2, 3, 4))
+        self.write(RFC, f"{PLAN}\n## Judge's passes\n\n{passed}")
+
+        self.assertIn("tripped", " ".join(found.problem for found in tickets.check(self.root).diagnostics))
+
+    def test_local_rules_that_are_not_utf_8_are_refused_and_found_by_the_check(self) -> None:
+        (self.root / RULES).write_bytes(b"# \xff\n")
+
+        self.refused("UTF-8")
+        self.assertEqual([(RULES, 1)], self.found())
+
+    def test_prose_that_speaks_of_a_judge_or_a_session_is_no_row(self) -> None:
+        self.rows("A judge reads what a program's agent wrote.", "In the store's session: «давай».",
+                  "development=a feature · self-improvement=a rule.", "The session: one that holds a role.")
+
+        self.assertEqual(0, self.run_passes(RFC)[0])
+        self.assertEqual([], self.found())
+
+    @proves_a_process
+    def test_the_variable_in_the_scripts_environment_names_the_caller(self) -> None:
+        scripts = self.root / ".agents/scripts/gw"
+        shutil.copytree(SCRIPTS, scripts, ignore=shutil.ignore_patterns("test", "__pycache__"))
+        unset = {name: value for name, value in os.environ.items() if name != "GW_ARCHETYPE"}
+        for environment, wanted in ((unset, "unset"), ({**unset, "GW_ARCHETYPE": "program"}, self.DECIDED["program"])):
+            ran = subprocess.run([sys.executable, str(scripts / "passes.py"), RFC], capture_output=True,
+                                 encoding="utf-8", env=environment, check=False)
+
+            self.assertEqual(0, ran.returncode, ran.stderr)
+            self.assertIn(wanted, ran.stdout)
+
+    def found(self) -> list[tuple[str, int]]:
+        return [(note.record, note.line) for note in tickets.check(self.root).diagnostics if note.record == RULES]
+
+
+class TheCallersLimit(Records):
+    def test_one_blocking_pass_stops_a_program_and_a_schedule_and_three_a_session(self) -> None:
+        for name, passes_made in (("program", 1), ("schedule", 1), ("session", 3)):
+            self.write(RFC, PLAN)
+            for hole in range(passes_made):
+                self.assertEqual(0, self.run_passes(RFC, by=name)[0], (name, hole))
+                self.recorded("--blocks", f"hole {hole}", by=name)
+
+            self.refused("tripped", by=name)
+
+    def test_a_kin_finding_stops_each_at_once(self) -> None:
+        self.rows(*(f"{name}: breaker=5 · judge=load-bearing" for name in ARCHETYPES))
+        for name in ARCHETYPES:
+            self.write(RFC, PLAN)
+            self.recorded("--blocks", "one", by=name)
+            self.assertEqual(0, self.run_passes(RFC, by=name)[0], name)
+            self.recorded("--blocks", "two", "--kin", "1", by=name)
+
+            self.refused("tripped", by=name)
+
+    def test_each_is_told_where_its_stop_goes(self) -> None:
+        self.recorded("--blocks", "one")
+        self.recorded("--blocks", "two", "--kin", "1")
+        for name, where in (("session", "/align"), ("schedule", "mark its question"), ("program", "report")):
+            for call in ((), ("--build",)):
+                self.refused(where, *call, by=name)
+
+    def test_a_plan_a_session_cleared_after_two_blocking_passes_is_built_and_sound_whoever_asks(self) -> None:
+        self.recorded("--blocks", "one")
+        self.recorded("--blocks", "two")
+        self.recorded("--clear")
+
+        for name in ARCHETYPES:
+            self.assertEqual(0, self.run_passes(RFC, "--build", by=name)[0], name)
+        for name in (*ARCHETYPES, "clerk"):
+            with mock.patch.dict(os.environ, {"GW_ARCHETYPE": name}):
+                self.assertEqual([], tickets.check(self.root).diagnostics, name)
+
+    def test_a_cleared_plan_edited_since_sends_a_tripped_caller_to_its_stop_and_no_judge(self) -> None:
+        self.recorded("--blocks", "one")
+        self.recorded("--clear")
+        self.amend("The plan.", "Another plan.")
+
+        self.refused("report", "--build", by="program")
+        self.refused("have it judged again", "--build", by="session")
+
+    def test_the_record_is_read_at_the_laxest_limit_of_the_trees_archetypes(self) -> None:
+        self.rows("session: breaker=1 · judge=load-bearing", "program: breaker=4 · judge=always")
+        for hole in ("one", "two", "three", "four"):
+            self.recorded("--blocks", hole, by="program")
+
+        self.assertEqual([], tickets.check(self.root).diagnostics)
+        self.refused("tripped", by="program")
+
+
+class WhereEveryPlanIsJudged(Records):
+    def test_a_plan_no_judge_read_is_refused_a_program_alone(self) -> None:
+        self.refused("no judge read this plan", "--build", by="program")
+        for name in ("session", "schedule"):
+            self.assertEqual(0, self.run_passes(RFC, "--build", by=name)[0], name)
+
+        self.recorded("--clear")
+
+        for name in ARCHETYPES:
+            self.assertEqual(0, self.run_passes(RFC, "--build", by=name)[0], name)
 
 
 class ALine(Records):

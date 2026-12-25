@@ -5,7 +5,7 @@
 - **state** open
 - **rung** self-improvement: the method
 - **opened** 2026-10-19T23:47:40Z
-- **struck** 1, last 2026-12-15T09:10Z
+- **struck** 2, last 2026-12-25T11:29Z
 
 ## Where it stands
 

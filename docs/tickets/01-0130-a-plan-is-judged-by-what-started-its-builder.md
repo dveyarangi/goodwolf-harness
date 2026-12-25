@@ -30,20 +30,21 @@ the archetype's — 2026-12-25*.
 
 ## Acceptance criteria
 
-- [ ] Started as a program's agent, a caller is refused a plan no judge cleared and let through one a judge
+- [x] Started as a program's agent, a caller is refused a plan no judge cleared and let through one a judge
   cleared; a session with its operator, and a pass on a schedule, are let through both as before.
-- [ ] One blocking pass stops a program's agent and a pass on a schedule, three stop a session, and a kin
+- [x] One blocking pass stops a program's agent and a pass on a schedule, three stop a session, and a kin
   finding stops each at once.
-- [ ] A plan a session took through two blocking passes to a clear one is built by a program's agent, and
+- [x] A plan a session took through two blocking passes to a clear one is built by a program's agent, and
   the ticket check finds nothing in it, run as any archetype.
-- [ ] A row in the local rules changes its archetype's values and no other's; a tree with none follows the
+- [x] A row in the local rules changes its archetype's values and no other's; a tree with none follows the
   decided ones; an unknown name, or a row that cannot be read, is refused with what is wrong, and the
   ticket check reports the row.
-- [ ] Every answer, a refusal included, names the archetype read and its values, and says where nothing
+- [x] Every answer, a refusal included, names the archetype read and its values, and says where nothing
   named it.
-- [ ] A fresh agent that reads only what a session would, started once as a session and once as a program's
+- [x] A fresh agent that reads only what a session would, started once as a session and once as a program's
   agent, has small work judged in the second and not in the first, and starts no judge past its limit.
-- [ ] `/verify` has been run on this ticket against its ticket, RFC and governing docs.
+- [x] `/verify` has been run on this ticket against its ticket, RFC and governing docs — 2026-12-25, by its
+  builder over the checks and the whole suite, and by a judge that built none of it.
 
 ## Out of scope
 
@@ -51,3 +52,7 @@ the archetype's — 2026-12-25*.
   held by text alone today, as for every caller.
 - What else an archetype may read, write and settle, and which mechanism keeps archetypes: q-p4sdnv.
 - Setting the variable in any project's program: that project's.
+
+## Judge's passes
+
+- 2026-12-25 · pass 1 · nothing blocking

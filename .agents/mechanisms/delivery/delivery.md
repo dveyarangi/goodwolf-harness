@@ -17,14 +17,21 @@ checks. Planning repeats until no load-bearing doubt is left, doing and verifyin
 checks pass, and a discrepancy no step may settle alone goes to the person. Work closes with its
 commit once verification passes.
 
-<straw-dog question="q-jmphl2">**A judge reads only load-bearing work, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
+**A judge reads what calls for one, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
 looks always finds: with no condition and no limit a plan grew with every pass and stood no nearer to
 being built. So what starts one is what the work decides, only a broken decision, invariant or
 unproven criterion, or a choice at or above the dial that no word of the person decides *(the user,
-2026-12-25)*, sends the work back, and a third such pass, or a finding that returns, says that
+2026-12-25)*, sends the work back, and passes past a limit, or a finding that returns, say that
 the plan lacks a decision, which no pass can supply: it is the person's. The breaker is a script's,
 since the agent in the loop is the one it stops. Where landed work has no unit of its own, several
-share a question's evidence, so there a clear pass closes its work and the next is counted from it.</straw-dog>
+share a question's evidence, so there a clear pass closes its work and the next is counted from it.
+
+**What started the agent sets the limit, and whether all its work is judged** *(the user, 2026-12-25)*:
+with no person at its turns, nobody else sees a plan before it is built or a loop that does not end. A
+program says what it is once, in the environment it starts its agent with; nothing said is a session
+with its operator. The values are the person's: the decided ones stand in `passes.py`, and a row in the
+project's local rules, beside the dial, stands over them. Every answer prints the values it used, so a
+program that forgot to say is seen.
 
 **Any edit to a cleared plan has it judged again** *(the user, 2026-12-16, «Yes, any edit»)*: a plan is
 edited by the session that builds it, between the judge and the code. The script does not tell a
@@ -37,9 +44,10 @@ what was decided since it was cleared, or last written, under any question the p
 links. A plan was once built against a decision on its own shape, made under a question its ticket
 linked and did not answer. A link does not say that the plan rests on it, so whoever builds reads.
 
-What the script cannot see: a judge started without it, work that called for one and had none, whose
-word a recorded decision was, passes rewritten by hand in its own form or taken out whole, what was
-edited or decided between the judge's reading and its clear line, and a decision the plan rests on
+What the script cannot see: whose word a recorded decision was, an agent whose starter did not say what
+it is, or that set the variable itself, a judge started without it, landed work that called for one and
+had none, or such a plan of a session or a scheduled pass, passes rewritten by hand in its own form or
+taken out whole, what was edited or decided between the judge's reading and its clear line, and a decision the plan rests on
 that stands under a question neither it nor its ticket links, or waits in a question's `## Decisions`
 list. Nor does it see the
 ticket or a governing doc edited since the pass, an answer marked suspect, or landed work changed after its own clear pass.
@@ -69,7 +77,8 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|
 | the ring's form and its practice are two mechanisms; the steps serve work that is not code | the user, 2026-11-16, revising the one mechanism of 2026-10-25 |
 | the name, delivery | the user, 2026-11-16 |
-| <straw-dog question="q-jmphl2">when a judge starts, what blocks, the breaker at three passes held by a script</straw-dog> | the user, 2026-12-15; the third blocking kind, 2026-12-25 |
+| when a judge starts, what blocks, the breaker held by a script | the user, 2026-12-15; the third blocking kind, 2026-12-25 |
+| the breaker's limit and when a judge is needed, by what started the agent; the person alone changes them | the user, 2026-12-25 |
 | `/align`, `/maintain` and `/impact` are neither its own nor practice, and the practice may reach them | the user, 2026-11-16 |
 
 ## Moments
