@@ -2,8 +2,6 @@
 name: verify
 description: >-
   Use after an implementation pass, or to verify a landed slice before close.
-  Whole verification of landed work: ticket, RFC, governing docs, and the
-  project's verification set.
 ---
 
 Mechanism: delivery

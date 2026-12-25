@@ -10,11 +10,12 @@
 ## How it works
 
 A unit of agreed work goes round three steps: it is planned, it is done, it is verified. Planning
-reads what governs the unit and settles every choice that shapes more than the unit itself;
-doing writes the work to that plan; verifying compares what landed with the unit's criteria, the
-plan and the decisions that govern it, and runs the project's checks. Planning repeats until no
-load-bearing doubt is left, doing and verifying repeat until the checks pass, and a discrepancy no
-step may settle alone goes to the person. Work closes with its commit once verification passes.
+reads what governs the unit and has every choice that shapes more than the unit itself settled, one
+at or above the dial by the person; doing writes the work to that plan; verifying compares what
+landed with the unit's criteria, the plan and the decisions that govern it, and runs the project's
+checks. Planning repeats until no load-bearing doubt is left, doing and verifying repeat until the
+checks pass, and a discrepancy no step may settle alone goes to the person. Work closes with its
+commit once verification passes.
 
 <straw-dog question="q-jmphl2">**A judge reads only load-bearing work, and a breaker stops it** *(the user, 2026-12-15)*. A judge who
 looks always finds: with no condition and no limit a plan grew with every pass and stood no nearer to
@@ -68,7 +69,7 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|
 | the ring's form and its practice are two mechanisms; the steps serve work that is not code | the user, 2026-11-16, revising the one mechanism of 2026-10-25 |
 | the name, delivery | the user, 2026-11-16 |
-| <straw-dog question="q-jmphl2">when a judge starts, what blocks, the breaker at three passes held by a script</straw-dog> | the user, 2026-12-15 |
+| <straw-dog question="q-jmphl2">when a judge starts, what blocks, the breaker at three passes held by a script</straw-dog> | the user, 2026-12-15; the third blocking kind, 2026-12-25 |
 | `/align`, `/maintain` and `/impact` are neither its own nor practice, and the practice may reach them | the user, 2026-11-16 |
 
 ## Moments
@@ -107,6 +108,7 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 | the unit's record | `.agents/skills/ticket/TICKET-FORMAT.md` | `ticket` |
 | the check that reads the judge's passes with the tickets | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the questions decided since a plan was judged | `.agents/scripts/gw/questions.py` | `questions` |
+| <straw-dog question="q-ktwi2e">the straw dogs' listing, run at verification</straw-dog> | `.agents/scripts/gw/straw_dogs.py` | `maintain` |
 | citation reader | `.agents/scripts/gw/docs_corpus.py` | `mechanism-shape`, the one that cannot leave |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the project's checks, in its local block | `local.rules.md` | the project |
@@ -117,6 +119,8 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 - **The plan** — *what it intends to become, what happened once closed* — read by doing for what
   to build, by verifying for what was meant, and by every later validation pass over it; closed
   with its unit by the maintenance pass.
+- **The impact of the planned change** — *its format's* — in the question's evidence, read by
+  whoever takes the question or the plan up.
 - **The verified criteria** — *its format's* — the unit's boxes checked with their dates, read by
   the maintenance pass for whether the unit is finished.
 - **The judge's passes** — *what happened* — dated lines in the plan, or for landed work in the unit's

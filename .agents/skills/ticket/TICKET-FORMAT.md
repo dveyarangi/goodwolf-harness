@@ -84,7 +84,7 @@ never content *(the user, 2026-09-08)*.
   *what happened* once it closes. A ticket carries it as `- **record of**
   what it intends to become`, the line after its title; the mover turns it
   to `what happened` as it closes the pair. The mark has no colon, which
-  tells it from a field; its earlier name, `kind`, is reported.
+  tells it from a field.
 - **The shape** is read from `Minted`. A ticket is minted from the body of
   the question it answers once the work's form is seen, never before, and
   holds what is actual for the work — the existing state where it bears

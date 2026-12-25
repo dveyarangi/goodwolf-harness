@@ -34,7 +34,8 @@ q-es7irh when-is-a-word-of-the-persons-recorded-as-their-decision-and-how-wide's
 neighbour, `/plan`'s sentence on facts, waits on the person at
 q-miaj5n does-the-judge-of-an-rfc-read-every-record-section-the-rfc-cites-and-block-on-a-citation-the-section.
 
-Next: the keeper is told, for the register's entry and the recipient. Nothing here waits on the person.
+Next: nothing of this question's own. The register's entry is closed on this decision; telling the
+recipient is the keeper's. Nothing here waits on the person.
 
 ## Decisions
 

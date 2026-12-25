@@ -23,5 +23,5 @@ that says whether a build without a judge's clear line is refused,
 q-2in6gl does-passes-py-build-let-a-caller-with-no-person-tell-by-its-exit-a-plan-a-judge-cleared-from-one, is read
 by the same means.
 
-Next: taken up once q-udtp6h does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person
-has landed.
+Next: free to be taken up; the third blocking kind it waited on landed 2026-12-25, decision 1 of
+q-udtp6h does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person.

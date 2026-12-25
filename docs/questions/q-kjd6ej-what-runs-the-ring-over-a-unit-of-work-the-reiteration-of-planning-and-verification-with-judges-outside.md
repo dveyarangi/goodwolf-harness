@@ -30,7 +30,9 @@ Agreed so far:
   home — the person, 2026-11-22 (evidence: *Evidence — a repeated verification, carried from
   docs/pacer.md, 2026-11-22*).
 - When a judge starts, what of its findings blocks, and when its passes stop: decided *(the person,
-  2026-12-15 and 2026-12-16)* and landed in `/plan`, `/verify` and `passes.py`, the why in
+  2026-12-15 and 2026-12-16; a third blocking kind, 2026-12-25, decision 1 of
+  q-udtp6h does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person)*
+  and landed in `/plan`, `/verify` and `passes.py`, the why in
   [delivery](../../.agents/mechanisms/delivery/delivery.md). The trial, the four judges' passes and the
   decision that reset the breaker between them are in the evidence. The entry file's *the builder does
   not judge* is narrowed to the same trigger
