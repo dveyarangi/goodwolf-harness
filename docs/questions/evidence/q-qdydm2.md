@@ -308,3 +308,30 @@ From three recipients' trees, their own accounts, checked by nobody here:
   record empty tomorrow.
 - A check that reads presence keeps a report being written that nobody reads; and a start text cut
   by the host lets a part pass for the whole.
+
+## A third kind: the reader came, and nothing ended the record's use — 2026-12-25
+
+From a fourth recipient's tree, its own account, sent on by the session that stands on this
+question and checked by nobody here. A record whose reader came, or whose moment passed, and
+whose use nothing ended:
+
+- Copies of a store taken before each migration, for a rollback. The step went from plan to plan
+  as habit: every plan says to copy first, none says when the copy goes. Some were read once, on
+  their own day.
+- Work folders of helpers, whose reader was whoever merged the branch. After the merge there is
+  none, and nothing removes the folder.
+- A log of alarms written so that a session can read it later. No instruction sends one, and its
+  ticket's criteria never read it.
+- Such leftovers, once seen, were hidden — in the ignore file, or left out of the backup — and
+  not retired where they are made.
+
+Its reading, which the sender shares: a reader put in the future or in the passive — *later*,
+*can read*, *copied first* — passes the signal words of the entry file's straw-dog rule, which
+*not yet* and *until* would trip.
+
+Its counter-case: raw data kept for an analysis not yet written, under a question still open, is
+a decision deferred and no leftover.
+
+The sender's reading after it, proposed and nothing decided — three questions in place of *who
+reads it*: which act cannot be done without the record; what the actor has open at that act; what
+ends the record's use. Every neighbour asked has answered, one tree aside, where no session ran.
