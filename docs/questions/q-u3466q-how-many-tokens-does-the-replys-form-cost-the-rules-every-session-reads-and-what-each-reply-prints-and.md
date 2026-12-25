@@ -9,11 +9,10 @@
 
 ## Where it stands
 
-The roadmap's first milestone, to be worded anew since 2026-12-25, is that a session spends at least 20% fewer tokens on the harness's
-own text per turn, serving pain 2 ([the roadmap](../roadmap.md); the person, 2026-11-25 and
-2026-12-04,
+Taken up for the roadmap's first milestone as it then stood, that a session spends at least 20% fewer
+tokens on the harness's own text per turn, serving pain 2 (the person, 2026-11-25 and 2026-12-04,
 [q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md)
-decisions 3 and 4). In the Голос session's zone it is the reply's form: the rules every session reads — on 2026-12-04 the
+decisions 3 and 4); since 2026-12-25 the milestone is another, decision 6 there. In the Голос session's zone it is the reply's form: the rules every session reads — on 2026-12-04 the
 entry file's reply-form passages and debugging's block were about 750 and 270 of its 4976 words —
 and what each reply prints: in this session's replies of 2026-12-02 to 12-04 the frame (the 🪢
 header with a linked entry per running session, the head table, the commits and counters tables,
@@ -55,20 +54,22 @@ What it saves is not counted.
 
 Withdrawn, 2026-12-25: the cut of the entry file's reply-form passages, put to the person on 2026-12-09
 and recommended as the rules side of the milestone. The person said that day of the milestone's 20%:
-«это же костыль. улучшать надо эффективность работы в пересчете на токены»; it is to be worded anew,
-and nothing more is cut for its sake
-([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md)).
-No other ground holds the cut: by the count there, the entry file and the skill descriptions together
+«это же костыль. улучшать надо эффективность работы в пересчете на токены», and the first milestone is
+now that more of what the work spends ends in a result the person accepted and that still stands
+([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md)
+decision 6). It gives the cut no ground: text every session reads weighs on the work that held and the
+work that did not alike, so less of it lowers the spend and hardly moves the share. Nor does the spend
+itself: by the count there, the entry file and the skill descriptions together
 are about a tenth of what a request reads, and these passages were 940 of the entry file's 4,840 words.
-Taking the wait off is Голос's reading of that word, not a decision of the person's on this cut.
+Both are Голос's reading, and so is taking the wait off, not a decision of the person's on this cut.
 
 Found, 2026-12-09, and still standing: in the replies in Russian, the person's, the frame left without
 the decision told out is about 9%: the ⚖️ table 4.8%, commits and counters 3.1%, proposed and landed
 frames 0.6%; the reply side is mostly cut. Proposed and landed frames are 25% of the replies not in
 Russian, other trees' sessions; how much of them is a landed text shown again was not counted.
 
-Next: nothing is put to the person. A cut is proposed again when the milestone's new wording, or a
-reply that goes wrong by its form, gives it a ground; what keeps the rules from growing is
+Next: nothing is put to the person. A cut is proposed again when a reply that goes wrong by its
+form gives it a ground; what keeps the rules from growing is
 [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md)'s.
 
 ## Decisions
