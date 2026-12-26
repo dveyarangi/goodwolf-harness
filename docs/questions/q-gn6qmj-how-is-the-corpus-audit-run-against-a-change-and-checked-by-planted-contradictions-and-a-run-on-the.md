@@ -16,7 +16,7 @@ An amendment to an instruction can contradict another rule of the corpus. The au
 the amended text against the corpus for the conflicts it brings, and is itself checked so that its
 reach and its noise are known
 ([01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
-Ready 2026-11-20, AFK).
+Blocked since 2026-12-09 on the four choices below, HITL).
 
 Agreed, within
 [q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md#decisions)'s
@@ -59,6 +59,6 @@ Asks the person, four choices the RFC leaves open, each in its *For /align* with
    bench's rarest conflict about one time in three, so under choice 3's strict reading the third
    criterion would fail about two runs in three: choices 3 and 4 are decided together.
 
-Next: on the person's word, `/implement` by the RFC's stages; the ticket stays AFK from there.
+Next: on the person's word, `/implement` by the RFC's stages; the ticket is Ready and AFK from there.
 
 Evidence: [q-gn6qmj](evidence/q-gn6qmj.md)
