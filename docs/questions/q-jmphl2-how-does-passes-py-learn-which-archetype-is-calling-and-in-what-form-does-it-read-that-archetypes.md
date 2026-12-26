@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-kjd6ej
 - **state** closed:decided
-- **owner** [01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/01-0130-a-plan-is-judged-by-what-started-its-builder.md)
+- **owner** [01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/done/01-0130-a-plan-is-judged-by-what-started-its-builder.md)
 - **answer** [delivery](../../.agents/mechanisms/delivery/delivery.md) — the user, 2026-12-25
 - **rung** self-improvement: the method
 - **opened** 2026-12-24T22:44:53Z
@@ -11,7 +11,7 @@
 
 ## Where it stands
 
-Built, 2026-12-25, as [01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/01-0130-a-plan-is-judged-by-what-started-its-builder.md):
+Built, 2026-12-25, as [01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/done/01-0130-a-plan-is-judged-by-what-started-its-builder.md):
 
 - A program sets `GW_ARCHETYPE` in the environment it starts its agent with: `session`, `schedule` or
   `program`, the role Метод's names. Unset reads as a session with its operator; any other name is refused.

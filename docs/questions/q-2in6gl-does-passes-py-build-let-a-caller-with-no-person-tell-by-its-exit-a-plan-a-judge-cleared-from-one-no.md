@@ -15,6 +15,6 @@ exits 1 for a plan no judge read. The person, 2026-12-22: «yes, if judge requir
 means we need to be able to configure it»; 2026-12-23: «в идеале, не judge-plan а judge как часть настроек
 архетипа»; 2026-12-25, the value for a program's agent, always
 ([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 6). Built under
-[01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/01-0130-a-plan-is-judged-by-what-started-its-builder.md).
+[01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/done/01-0130-a-plan-is-judged-by-what-started-its-builder.md).
 
 Unset, the caller is a session with its operator, and the call exits 0 for such a plan as before.

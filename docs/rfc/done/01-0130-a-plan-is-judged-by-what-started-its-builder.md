@@ -1,18 +1,18 @@
 # A plan is judged by what started its builder — implementation plan
 
-- **record of** what it intends to become
+- **record of** what happened
 
 **Authored:** 2026-12-25
 **Last amended:** 2026-12-25 (what counts as a row, an unset variable told, where each archetype's stop goes)
 
-Implements [01-0130 a-plan-is-judged-by-what-started-its-builder](../tickets/01-0130-a-plan-is-judged-by-what-started-its-builder.md).
+Implements [01-0130 a-plan-is-judged-by-what-started-its-builder](../../tickets/done/01-0130-a-plan-is-judged-by-what-started-its-builder.md).
 
 ## Governing decisions
 
-[q-jmphl2](../questions/q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md) decision 1 and its accepted shape;
-[q-p4sdnv](../questions/q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decisions 5 and 6: the
+[q-jmphl2](../../questions/q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md) decision 1 and its accepted shape;
+[q-p4sdnv](../../questions/q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decisions 5 and 6: the
 archetype alone holds settings, and kin trips the breaker at once in any archetype and is no setting.
-[delivery](../../.agents/mechanisms/delivery/delivery.md): the breaker is a script's, since the agent in the
+[delivery](../../../.agents/mechanisms/delivery/delivery.md): the breaker is a script's, since the agent in the
 loop is the one it stops. The architecture says nothing of judges and gains nothing here.
 
 | choice | the line it keeps |
