@@ -48,21 +48,12 @@ owns. No milestone hangs on the person's discipline, and none counts questions (
 
 Open: which of the six stand and in what order, asked of the person.
 
-Measured again, 2026-12-25: about 38,000 characters a turn against the baseline's 37,900, so nothing is gained; the window
-fell to about 1,830 a message and the entry file grew to 30,068. Some 7,700 are left to cut, and what is proposed does not
-reach it: about 320 words in [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md), whose
-larger cut was withdrawn on 2026-12-25, and part of 940 words in [q-u3466q how-many-tokens-does-the-replys-form-cost](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
-(evidence: *The first milestone measured again, and against the spend, 2026-12-25*).
-
-Against the whole spend the milestone is small: the entry file and the skill descriptions are about a tenth of what a request
-reads, so reaching it would save some 1 to 2% of the cost; helpers take some 38% of it. Three days of partly lost logs, at one model's
-list price.
-
 The person, 2026-12-25, on the 20%: «это же костыль. улучшать надо эффективность работы в пересчете на токены». The first
 milestone is now the efficiency of work, decision 6; what efficiency is and how it is read stand at
 [q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md). It is read every week, the first
 reading after a week, and has no target yet: nearly all finished works old enough held, so a target on finished work alone
-would already be met.
+would already be met. Its baseline is the first week read, the agent's reading of decision 3's form. What the 20% it
+replaced had come to is kept in evidence: *The first milestone measured again, and against the spend, 2026-12-25*.
 
 Next: the first weeks, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
 person: which of the six stand, and their order.

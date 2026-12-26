@@ -41,7 +41,8 @@ recommended» — and «а, и game-delta»:
    ([q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md),
    decision 2).
 6. **The span**: from 2026-09-05, the first day of both the transcripts and git, a bar per day and
-   a seven-day moving average over it.
+   a seven-day moving average over it. The transcripts since lost, a redraw finds Claude Code's tokens from
+   2026-12-22 only; git reads back whole.
 
 Accepted, the person, 2026-12-04: «Accept, build it». Built:
 [daily.py](../research/measures-2026-12-04/daily.py) and

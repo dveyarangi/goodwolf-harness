@@ -23,7 +23,8 @@ tree declares the repositories it governs in its `local.rules.md`; the question 
 in a product's governing tree; and a comparison with development without the harness stands beside
 the trend. The ledger an install's report keeps of a tree that already has a method is one of its
 instruments *(the user, 2026-10-23,
-[q-n3pc22](q-n3pc22-how-does-an-install-meet-a-tree-that-already-has-a-method-without-losing-it.md))*.
+[q-n3pc22](q-n3pc22-how-does-an-install-meet-a-tree-that-already-has-a-method-without-losing-it.md))*. The weekly
+measure of decision 2 uses none of the harness's records among these.
 
 **Read so far**, evidence and no decision (evidence: *As it stood before the form*): a token is
 almost all context re-read, 98.1 % cache reads here, so tokens count steps times context; a ring,
