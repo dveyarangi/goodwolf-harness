@@ -6,7 +6,7 @@
 - **owner** [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md)
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does
+- **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
 - **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 6, last 2026-12-16T16:01Z
@@ -24,9 +24,11 @@ entry file's general rules.
 A judge is asked for only where the work takes a load-bearing decision or could break one *(decision
 2)*: in the entry file's line since v158, and in `/plan` and `/verify` since 26b6ca4f, where
 `passes.py` keeps the passes, stops them at the breaker, and lets `/implement` build no plan edited
-since its judge cleared it.
+since its judge cleared it. A program's agent's work always has a judge *(the user, 2026-12-25,
+decision 6 of [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md))*.
 
-Not built: nothing sees a judge that was due and never started, and outside `/plan` and `/verify` no
+Built for a program's agent alone, which is refused a plan no judge cleared; elsewhere nothing sees a
+judge that was due and never started, and outside `/plan` and `/verify` no
 skill asks for one. An inventory of 2026-11-21 found thirty-nine
 places where the instructions have a thing read, tried or judged, ten kinds of reader, the step
 that closes work run by its producer, and the builder not judging written in three homes in
@@ -68,6 +70,8 @@ decisions wait on the person.
    of the principle stands, a rule's behaviour tried on a fresh subagent among it *(the user, 2026-12-15:
    «agreed», to the whole change shown by Практика, this line in it)*. → the entry file's
    [general rules](../../AGENTS.md#general-rules), v158, 2026-12-16, beside `/plan` and `/verify` at 26b6ca4f.
+   Narrowed 2026-12-25 by decision 6 of q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles:
+   for a program's agent, always.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its
