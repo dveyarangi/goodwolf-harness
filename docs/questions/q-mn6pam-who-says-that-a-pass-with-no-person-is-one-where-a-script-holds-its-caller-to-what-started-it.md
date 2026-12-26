@@ -8,6 +8,7 @@
 - **asks** the person, 2026-12-26
 - **opened** 2026-12-26T04:24:07Z
 - **struck** 0, last 2026-12-26T04:24Z
+
 ## Where it stands
 
 `passes.py` holds its caller to the values of what started it, and reads that from `GW_ARCHETYPE`,
