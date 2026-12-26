@@ -14,8 +14,6 @@ During the work, run the checks in the project's verification set, as
 
 Once done, use `/verify`.
 
-Commit once `/verify` has passed on the work.
-
 ## Installed from other mechanisms
 
 <installed by="session">

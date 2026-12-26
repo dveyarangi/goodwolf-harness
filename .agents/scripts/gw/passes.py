@@ -23,7 +23,7 @@ and its values, which are these, each until a row of the same form, a line of it
     program: breaker=1 · judge=always
 
 There, a line that sets `breaker` or `judge` with a `=`, or opens with an archetype's name and a colon
-and speaks of either, is such a row or refuses every call, in prose and in a code fence too.
+and speaks of either or holds a `=`, is such a row or refuses every call, in prose and in a code fence too.
 
 The breaker trips on as many blocking passes since the person's last decision as the caller's `breaker`
 says, or on one kin to a pass since then. Tripped, no judge may start and no pass is written, until a

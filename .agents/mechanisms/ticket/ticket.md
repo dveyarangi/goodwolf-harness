@@ -15,8 +15,8 @@ what finishes it and what removes it; the mover closes a finished ticket with it
 `what happened` and repairs every citation that pointed at them; the maintainer holds every live ticket to the shelf's shape.
 
 **Paired close is a behavior of this mechanism and `/maintain` is its actor.** The duty that a
-finished ticket moves is written once, in this mechanism's rules file, and reaches `/maintain` as
-an installed block; `/maintain` is not a part of this mechanism, it is the target the duty is
+finished ticket moves is a rule of this mechanism's rules file and reaches `/maintain` as an
+installed block; `/maintain` is not a part of this mechanism, it is the target the duty is
 installed into. Three other skills act on a ticket rule in their own work and receive it the same
 way: `/plan` names an RFC by its ticket, `/align` rewrites the ticket in place to what its landed
 decisions make true, and `/ticket` reads the live tickets from the list before a ticket is
@@ -72,6 +72,8 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | writing a ticket to the shape its `Minted` day requires | `.agents/skills/ticket/TICKET-FORMAT.md` | |
 | flipping a status | `.agents/skills/ticket/TICKET-FORMAT.md` | |
 | rewriting a ticket to what an align landed | `.agents/skills/align/SKILL.md` | |
+| opening an align by saying what its work is | `.agents/skills/align/SKILL.md` | |
+| sweeping the question's entry and the ticket when an align ends | `.agents/skills/align/SKILL.md` | |
 | naming an RFC for a ticket | `.agents/skills/plan/SKILL.md` | |
 | deciding a ticket is finished | `.agents/skills/maintain/SKILL.md` | |
 | closing a finished ticket with its RFC | `.agents/skills/maintain/SKILL.md` | |
@@ -110,7 +112,7 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | the question script, for the store's entries the check and the list read | `.agents/scripts/gw/questions.py` | `questions` |
-| the judge's passes a ticket, a plan or a question's evidence carries, read with the check | `.agents/scripts/gw/passes.py` | `delivery` |
+| the judge's passes a ticket, a plan or a question's evidence carries, and the archetypes' rows in `local.rules.md`, read with the check | `.agents/scripts/gw/passes.py` | `delivery` |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it
@@ -118,8 +120,9 @@ carries it. A rule with a name and date is that person's to amend, through `/ali
 - **The tickets** — *what it intends to become, what happened once closed* — read by `/plan` for what to build, by `/implement` for the same, by `/verify`
   for the criteria, by `/maintain` for whether each is finished, by the questions mechanism's
   window, which counts the live ones through `tickets.live_tickets`, by its path, which reads every
-  live record through `tickets.check`, and through citations from every record that cites work by
-  its slug.
+  live record through `tickets.check`, by `passes.py` for the questions a plan rests on and the
+  judge's passes a ticket carries, and through citations from every record that cites work by its
+  slug.
 - **The list** — *what exists* — read under P12 (the live tickets are read from the list) by whoever is about to mint a ticket, and by whoever
   orders the work; rendered from the headers on request by `tickets.py --list` and never committed.
 - **The maintainer's report** — *what exists* — read by `/verify` through the verification set, by `/maintain`

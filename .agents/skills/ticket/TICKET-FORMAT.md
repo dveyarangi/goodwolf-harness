@@ -37,8 +37,7 @@ uv run --offline --no-project python .agents/scripts/gw/move_doc.py \
     docs/rfc/RR-NNNN-slug.md docs/rfc/done/RR-NNNN-slug.md
 ```
 
-The mover repairs citations and turns the mark of the ticket and its RFC to `what happened`, and touches
-nothing else — no checkbox, no status, no date, no Git index. Eligibility and the ticket header are yours.
+The mover repairs citations and turns the mark of the ticket and its RFC to `what happened`.
 
 Artifacts predating this keep their names.
 
@@ -85,13 +84,12 @@ never content *(the user, 2026-09-08)*.
   what it intends to become`, the line after its title; the mover turns it
   to `what happened` as it closes the pair. The mark has no colon, which
   tells it from a field.
-- **The shape** is read from `Minted`. A ticket is minted from the body of
-  the question it answers once the work's form is seen, never before, and
-  holds what is actual for the work — the existing state where it bears
-  included — filling the picture by references rather than restating it. A
-  decision lands where it is made, the story goes to evidence or a session
-  record, and the ticket links them. A checked box with its date is the whole
-  verification record, beside the judge's passes where there are any. <straw-dog question="q-q6xwpv">A ticket
+- **The shape** is read from `Minted`. A ticket holds what is actual for the
+  work — the existing state where it bears included — filling the picture by
+  references rather than restating it. A decision lands where it is made, the
+  story goes to evidence or a session record, and the ticket links them. A
+  checked box with its date is the whole verification record, beside the
+  judge's passes where there are any. <straw-dog question="q-q6xwpv">A ticket
   minted before 2026-10-11 is held to the required sections and the verification
   box alone, and is brought to this shape at its next touch.</straw-dog>
 
@@ -126,9 +124,6 @@ one-off field anywhere before `Outcome`, `Outcome` last:
 | `Answers` | required | one link to an entry of the question store whose `owner` is this ticket | the question the ticket's goal answers — its *what for*; its open questions sit under that entry, and a child ticket's question under its parent's |
 | one-off fields | optional | every link resolves | `Trigger`, `Related`, `Owning decision` and the like, when the ticket carries that fact |
 | `Outcome` | required, last | one sentence | observable behavior, never code shape |
-
-`Kind` is not a field. Older tickets use `Legacy id:` / `RFC:` / `Parent PRD`
-/ `User stories addressed`; they are archived, leave them.
 
 ### The sections
 
@@ -173,8 +168,7 @@ lines, nothing else.
   judge's verdict is the box checked with its date and what was seen.
 </straw-dog>
 <straw-dog question="q-hrfk7l">
-- Every ticket includes a `/verify` criterion. A ticket is not Done until
-  `/verify` has been run against it. Do not move to `done/` without it.
+- Every ticket includes a `/verify` criterion.
 </straw-dog>
 
 ### Pairing

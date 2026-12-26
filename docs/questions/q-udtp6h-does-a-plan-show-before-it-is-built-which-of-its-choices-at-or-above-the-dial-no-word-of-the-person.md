@@ -25,8 +25,8 @@ both sees and places at the dial. Under the rule alone three of six readers of D
 each on a real choice, and no control was blocked. What it does not hold: a choice the judge counts under
 a wide word of the person or places below the dial itself — of the seven, one was named as blocking,
 once; a choice no judge names; and a plan no judge reads, its work not load-bearing, though it may take
-a choice at the dial. Longer wordings, one having the judge list the choices, did no better and are not
-landed. A table of choices in the plan, the recipient's proposal, is refuted in the evidence: that plan
+a choice at the dial — a program's agent's aside, which is always judged. Longer wordings, one
+having the judge list the choices, did no better and are not landed. A table of choices in the plan, the recipient's proposal, is refuted in the evidence: that plan
 had one.
 
 How wide a word of the person reaches, which is where most of the seven were passed over, is

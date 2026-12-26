@@ -15,7 +15,8 @@ the ticket is a record of, the header's fields and their order, the sections it 
 acceptance boxes, and the pairing of an RFC with the ticket that shares its basename. Of the question
 store the check reads one thing, that a ticket's `Answers` links an entry the ticket owns, and the
 list one, that entry's name. The judge's passes a ticket, an RFC or a question's evidence carries are
-read by `passes.py`, whose form they are. This script rules on form alone. Whether a ticket should have been
+read by `passes.py`, whose form they are; through it the check also reports a row of an archetype's values in
+`local.rules.md` that cannot be read. This script rules on form alone. Whether a ticket should have been
 written, whether its status is true, whether an outcome is any good, are judgments it records and
 never makes.
 

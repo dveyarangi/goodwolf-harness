@@ -33,7 +33,8 @@ What stands, read 2026-12-21:
   branch.
 - **What rests on it.** Whether a plan is judged, and whether its landed work is
   ([q-kjd6ej](q-kjd6ej-what-runs-the-ring-over-a-unit-of-work-the-reiteration-of-planning-and-verification-with-judges-outside.md)):
-  one wrong *not load-bearing* skips both judges, and nothing records why it was said.
+  one wrong *not load-bearing* skips both judges — save for a program's agent, whose work is always
+  judged — and nothing records why it was said.
 - **How it fails.** By a shape acted on unexpanded: the main cause of 17 of the register's 138 entries, a part
   of 23 more, mostly caught by the person. A judge outside the agent finds about half of the hidden parts
   ([q-ctb74s](q-ctb74s-does-a-judge-outside-the-agent-flag-the-drafts-that-hid-parts-and-pass-the-ones-that-did-not-on-the.md)).

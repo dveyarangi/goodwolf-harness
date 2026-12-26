@@ -21,9 +21,9 @@ commit once verification passes.
 looks always finds: with no condition and no limit a plan grew with every pass and stood no nearer to
 being built. So what starts one is what the work decides, only a broken decision, invariant or
 unproven criterion, or a choice at or above the dial that no word of the person decides *(the user,
-2026-12-25)*, sends the work back, and passes past a limit, or a finding that returns, say that
-the plan lacks a decision, which no pass can supply: it is the person's. The breaker is a script's,
-since the agent in the loop is the one it stops. Where landed work has no unit of its own, several
+2026-12-25)*, sends the work back, and as many such passes as the caller's limit, or a finding that
+returns, say that the plan lacks a decision, which no pass can supply: it is the person's. The
+breaker is a script's, since the agent in the loop is the one it stops. Where landed work has no unit of its own, several
 share a question's evidence, so there a clear pass closes its work and the next is counted from it.
 
 **What started the agent sets the limit, and whether all its work is judged** *(the user, 2026-12-25)*:
@@ -87,12 +87,13 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 |---|---|---|
 | planning a unit of work against its governing decisions | `.agents/skills/plan/SKILL.md` | |
 | validating a plan again before it is built | `.agents/skills/plan/SKILL.md` | |
-| starting a judge, recording its pass, or taking a tripped breaker to the person | `.agents/skills/plan/SKILL.md`, `.agents/skills/verify/SKILL.md` | |
+| starting a judge, recording its pass, or taking a tripped breaker where its archetype's stop goes | `.agents/skills/plan/SKILL.md`, `.agents/skills/verify/SKILL.md` | |
+| saying what starts an agent, or setting its archetype's values | `.agents/scripts/gw/passes.py` | |
 | asking whether a plan may be built as it stands | `.agents/skills/implement/SKILL.md` | |
 | doing the agreed work | `.agents/skills/implement/SKILL.md` | |
 | verifying landed work against its criteria, its plan and the checks | `.agents/skills/verify/SKILL.md` | |
 | mending a discrepancy, or taking it to the person | `.agents/skills/verify/SKILL.md` | |
-| committing the work once verification has passed | `.agents/skills/implement/SKILL.md` | |
+| committing the work once verification has passed | — | embedded — authored by hand in the entry file, `AGENTS.md` |
 | slicing work into units, and keeping the unit's record | — | elsewhere — the unit and its shape are the ticket mechanism's, `.agents/skills/ticket/SKILL.md` |
 | closing a plan with its unit | — | elsewhere — the paired close is the ticket mechanism's, run by the maintenance pass, `.agents/skills/maintain/SKILL.md` |
 | reading the ring's order, the ladder and where a decision lands | — | embedded — authored by hand in the entry file, `AGENTS.md` |
@@ -115,12 +116,12 @@ where a load-bearing decision lands. They are this mechanism's text and move int
 | part | where | owner |
 |---|---|---|
 | the unit's record | `.agents/skills/ticket/TICKET-FORMAT.md` | `ticket` |
-| the check that reads the judge's passes with the tickets | `.agents/scripts/gw/tickets.py` | `ticket` |
+| the check that reads the judge's passes and the archetypes' rows of `local.rules.md` with the tickets | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the questions decided since a plan was judged | `.agents/scripts/gw/questions.py` | `questions` |
 | <straw-dog question="q-ktwi2e">the straw dogs' listing, run at verification</straw-dog> | `.agents/scripts/gw/straw_dogs.py` | `maintain` |
 | citation reader | `.agents/scripts/gw/docs_corpus.py` | `mechanism-shape`, the one that cannot leave |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
-| the project's checks, in its local block | `local.rules.md` | the project |
+| the project's checks, in its local block, and its row of an archetype's values, beside the dial | `local.rules.md` | the project |
 | the method's vocabulary | `.agents/glossary.md` | nobody removable |
 
 ## What it produces, and who reads it
