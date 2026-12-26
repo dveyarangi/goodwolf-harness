@@ -16,10 +16,11 @@ would read it that is not served now, and how it could be scanned or derived.
 
 What stands: the edge has its record, [docs/edge/settings.md](../edge/settings.md), and its derived
 table, `inject_rules.py --settings`, rendered on request and never committed (R4 render an index on
-request). The table holds what a mechanism declares as a setting, and on 2026-12-23 that is `debug`
-alone; `judge` joins it if
-[q-2in6gl](q-2in6gl-does-passes-py-build-let-a-caller-with-no-person-tell-by-its-exit-a-plan-a-judge-cleared-from-one-no.md)
-lands. The harness skill answers "how is the harness set up here" with that table.
+request). The table holds what a mechanism declares as a setting, and that is `debug` alone.
+`judge` did not join it: when a judge is needed is an archetype's value, held by `passes.py` and,
+where the person changes it, by a row in the local rules beside the dial
+([q-jmphl2 how-does-passes-py-learn-which-archetype-is-calling](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md),
+decision 1, 2026-12-25). The harness skill answers "how is the harness set up here" with that table.
 
 What core asks of a project outside it, found by two readings of the skills, the mechanisms' docs and
 the scripts on 2026-12-23 — Практика's six rows, then Хранитель's three under them, which the first
@@ -167,5 +168,15 @@ document is kept, or nothing is built; and whether the values leave the local ru
 store of their own now, or when a page or an archetype's own values are built over them. On the
 first, Хранитель drafts the format shelf's text and the edge's contract and puts them to the
 person before anything is written. The archetypes' values have their home, the local rules beside
-the dial, by q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles, decision 6; their
-line there waits on the form the script that counts a judge's passes reads it in.
+the dial, by q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles, decision 6, and their
+form by q-jmphl2 how-does-passes-py-learn-which-archetype-is-calling, decision 1: `passes.py` holds
+the decided values and reads from `GW_ARCHETYPE` what started the agent; a row there,
+`program: breaker=1 · judge=always`, stands over them, and a tree whose values are the decided
+ones carries none.
+
+Found by the pass with no person, 2026-12-26, and asked of the person with the first: the edge's
+record promises "every setting the tree has" in the one table and its *Concerns* excepts the dial
+alone, while the archetypes' values — settings by q-p4sdnv's decision 5 — stand in no table and
+`inject_rules.py --settings` shows none of them. Either the record excepts them as it does the
+dial, the table staying as built, or the table shows them, which is work to build; the record is
+not touched until the person says which.
