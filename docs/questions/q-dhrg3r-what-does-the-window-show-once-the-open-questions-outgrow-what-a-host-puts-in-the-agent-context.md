@@ -5,8 +5,9 @@
 - **state** open
 - **rung** self-improvement: the method, development: load-bearing
 - **lean** 2026-11-24, the agent's proposal agreed to by the person and built (9e37df11): the path, the children of each question on it in a short line, and what must be acted on; the rest by --tree; open: the wake, cut by the same cap, and the window the wake remembers as drawn
+- **asks** the person, 2026-12-04
 - **opened** 2026-11-24T17:36:48Z
-- **struck** 0, last 2026-11-24T17:36Z
+- **struck** 1, last 2026-12-24T23:28Z
 
 ## Where it stands
 
@@ -21,8 +22,12 @@ proposal agreed to by the person, 2026-11-24, decision 1; built in 9e37df11). It
 earlier every open title under the current root. A search was refused. Why one root holds over two
 hundred open questions is steering, apart from the window's form.
 
-Open: the wake, about 16 thousand characters, cut by the same cap — the hooks' notice to stand as an
-entry of its own so the cap does not cut it, and the wake shown by its head; the window remembered
+The window's head, what a session acts on inside the first 2,000 characters, is settled in
+[q-t7qsuq](q-t7qsuq-what-does-the-window-show-first-so-that-what-a-session-acts-on-stands-inside-what-the-host-shows.md)
+(the user, 2026-12-27).
+
+Open: the wake, cut by the same cap, drawn in the same form and not built (evidence of q-t7qsuq: *The drawn form*,
+*The path in the wake, redrawn*); the window remembered
 as the wake drew it, so a cleared chat holding only the wake's head was told the window had not
 changed (seen 2026-11-25); what must be acted on beyond what the window shows, which waits on
 [q-2ng6nb](q-2ng6nb-which-session-puts-a-question-that-asks-the-person-and-how-is-it-known-that-it-was-put.md);
@@ -30,8 +35,11 @@ and Q1's word for a message the short window holds no place for, a change the pe
 now (2026-11-24). The short window is still drawn whole at nearly every message, some 1.8 thousand
 tokens each.
 
-Next: the wake's cut and the window's memory, when the work is taken up; nothing waits on the
-person.
+Waits on the person, both on the wake: whether it takes the drawn form, as a ticket of its own, counting the other roles'
+waits where it now lists them, recommended once the questions carry their roles
+([01-0011.0100.0090](../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md) every-open-question-is-read-for-its-role);
+and how a roadmap row finds its work there: by what the milestone's question depends on, recommended, or by the answers that
+serve its pains.
 
 ## Decisions
 

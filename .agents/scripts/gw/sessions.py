@@ -674,7 +674,7 @@ def owner_of(index: dict, unit: str | None) -> str:
 
 
 def question_named(index: dict, identity: str | None) -> str:
-    """A question by its id and its words, as the window writes them, where the index holds it:
+    """A question by its id and its words, as its entry writes them, where the index holds it:
     never an id alone (the user, 2026-12-04)."""
     entry = index.get(identity or "")
     return f"{identity} {entry.question}" if entry is not None else str(identity)

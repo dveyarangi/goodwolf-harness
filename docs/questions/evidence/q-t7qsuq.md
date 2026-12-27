@@ -152,3 +152,15 @@ when-nothing-in-its-branch-waits-on-the-person-how-does-a-standing-session-choos
 
 /recall tells the person what was touched lately and which candidates the path shows, by name. The drawing names one candidate and
 the newest question touched, so that sentence is read again when the wake is built.
+
+## Impact of the planned change, 2026-12-27
+
+- **Impact.** `questions.py`'s `window`, its fingerprint and the hook that hands it over; two mechanism documents; one word of Q5 (a reply
+  names a question by its id and slug). The tests of both mechanisms that read the window's words. Every session, at its next message,
+  draws once.
+- **Hidden edges.** The room is shared with what leads the window: the entry file's notice runs to 8,000 characters, and six of the last
+  forty changes of the entry file gave more than 1,500, two more than 1,990. Whose a wait is depends on where the other sessions stand, so
+  their positions cannot leave the fingerprint whole. The path's titles are cut, and placing a message leans on them: the placement test
+  is run again.
+- **Leave alone.** The wake's form and what it remembers as drawn; the tree; the marks of a role.
+- **Recommendation.** Proceed.

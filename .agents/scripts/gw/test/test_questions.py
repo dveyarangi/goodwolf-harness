@@ -1176,13 +1176,10 @@ class Rendered(Store):
 
 
 class TheWindow(Rendered):
-    def test_draws_the_path_from_the_root_to_the_sessions_position(self) -> None:
-        status, text = self.said("--window", "--session", "s-alpha")
+    """What stands below the head: the rest of the window, titles whole."""
 
-        path = self.section(text, "path (root to current):")
-        self.assertEqual(0, status)
-        self.assertEqual(["q-0001", "q-0002", "q-0004"], [line.split()[0] for line in path.strip().splitlines()])
-        self.assertIn("<- current", path.splitlines()[-1])
+    def drawn(self, tag: str = "s-alpha") -> str:
+        return self.said("--window", "--session", tag, "--full")[1]
 
     def test_in_a_linked_worktree_it_says_the_store_is_that_branchs_own_copy(self) -> None:
         _, in_main = self.said("--window", "--session", "s-alpha")
@@ -1194,29 +1191,30 @@ class TheWindow(Rendered):
         self.assertNotIn("its own branch's copy of the store", in_main)
         self.assertIn("this worktree reads and writes its own branch's copy of the store", in_worktree)
 
-    def test_each_line_carries_its_state_and_its_lean(self) -> None:
-        _, text = self.said("--window", "--session", "s-alpha")
-
-        self.assertIn("q-0002 [open] What an entry holds?  ~ eight parts", text)
-
-    def test_the_frontier_holds_every_child_of_the_path_held_ones_with_their_kind_finished_ones_left_out(self) -> None:
-        _, text = self.said("--window", "--session", "s-alpha")
-
-        frontier = self.section(text, "frontier (children of each question on the path):")
-        self.assertIn("under q-0001: q-0003 [open]", frontier)
-        self.assertNotIn("q-0005", frontier)
-        self.assertIn("under q-0002: q-0006 [closed:deferred]", frontier)
-        self.assertIn("under q-0004: q-0008 [closed:decided, suspect]", frontier)
-
-    def test_off_the_path_a_question_shows_no_lean_and_those_deeper_are_counted_and_drawn_by_the_tree(self) -> None:
+    def test_what_was_settled_on_the_path_is_shown_and_no_lean_off_it(self) -> None:
         self.place("q-0003-who-writes-it", "Who writes it?", {"part of": "q-0001", "state": "open", "lean": "the script"})
 
-        _, text = self.said("--window", "--session", "s-alpha")
+        text = self.drawn()
+
+        self.assertEqual(["  q-0002 eight parts"], self.section(text, "what was last settled on the way here:\n").splitlines())
+        self.assertNotIn("the script", text)
+
+    def test_every_child_of_the_path_is_listed_nearest_first_a_closed_one_with_its_kind_a_finished_one_left_out(self) -> None:
+        self.assertEqual(
+            [
+                "  under q-0004: q-0008 Is the lean optional? (decided, suspect)",
+                "  under q-0002: q-0006 Is the directory partitioned by root? (deferred)",
+                "  under q-0001: q-0003 How is a subtree archived?",
+            ],
+            self.section(self.drawn(), "questions beside your path:\n").splitlines(),
+        )
+
+    def test_those_deeper_are_counted_and_drawn_by_the_tree(self) -> None:
+        text = self.drawn()
         _, under = self.said("--tree", "q-0003")
 
-        self.assertIn("under q-0001: q-0003 [open] Who writes it?\n", text)
         self.assertNotIn("q-0007", text)
-        self.assertIn("open under this root (q-0001 Which store holds the questions?): 6; `--tree q-N` draws what stands under one", text)
+        self.assertIn("open under q-0001: 4; `--tree q-N` draws any part", text)
         self.assertIn("q-0007", under)
 
     def test_a_root_of_hundreds_of_open_questions_leaves_a_window_a_host_shows_whole(self) -> None:
@@ -1224,40 +1222,226 @@ class TheWindow(Rendered):
             self.place(f"q-9{n:03}-one-of-many", f"One of many, the {n}th of them?",
                        {"part of": "q-0003", "state": "open", "lean": "as it was said at length " * 12})
 
-        _, text = self.said("--window", "--session", "s-alpha")
-
-        self.assertLess(len(text), 10_000)
+        self.assertLess(len(self.drawn()), 10_000)
 
     def test_shows_a_suspect_anywhere_under_the_root_and_no_other_closed_entry_off_the_path(self) -> None:
-        _, text = self.said("--window", "--session", "s-alpha")
+        text = self.drawn()
 
-        self.assertIn("q-0013 [closed:decided, suspect]", self.section(text, "suspect under this root:"))
+        self.assertEqual("  q-0013 Does the mover repair links?", self.section(text, "in doubt under this root:\n"))
         self.assertNotIn("q-0009", text)
         self.assertNotIn("q-0012", text)
 
     def test_gives_one_line_to_each_other_root(self) -> None:
-        _, text = self.said("--window", "--session", "s-alpha")
+        self.assertEqual("  q-0010 How do sessions reach each other?", self.section(self.drawn(), "other roots:\n"))
 
-        roots = self.section(text, "other roots:").strip().splitlines()
-        self.assertEqual(["q-0010 [open] How do sessions reach each other?"], [line.strip() for line in roots])
+    def test_names_where_the_session_stood_lately(self) -> None:
+        self.assertIn("you stood lately on: q-0002 What an entry holds?; q-0001 Which store holds the questions?\n", self.drawn())
 
-    def test_names_the_recent_positions_and_the_other_running_sessions(self) -> None:
-        _, text = self.said("--window", "--session", "s-alpha")
+    def test_a_section_with_no_line_is_not_drawn(self) -> None:
+        text = self.drawn("s-beta")
 
-        self.assertIn("recently attached: q-0002 What an entry holds?; q-0001 Which store holds the questions?", text)
-        others = self.section(text, "other running sessions:")
-        self.assertIn("s-beta at q-0010 How do sessions reach each other? (last seen 2026-09-29T11:00Z)", others)
-        self.assertNotIn("s-gamma", others)
-        self.assertNotIn("s-alpha", others)
-        self.assertNotIn("next free id", text, "the script draws ids, so the agent is not handed one")
+        for heading in ("what was last settled", "questions beside", "in doubt", "you stood lately", "the rest of"):
+            self.assertNotIn(heading, text)
+        self.assertIn("other roots:", text)
 
-    def test_says_when_another_session_was_last_seen_though_its_row_has_not_moved(self) -> None:
-        sessions.seen(self.root, "s-beta", datetime(2026, 9, 29, 13, 40, tzinfo=timezone.utc))
 
-        _, text = self.said("--window", "--session", "s-alpha")
+class TheHead(Rendered):
+    """What a session acts on stands inside what a host shows of a text past its cap; what does not
+    fit there is counted there and listed below."""
 
-        others = self.section(text, "other running sessions:")
-        self.assertIn("(last seen 2026-09-29T13:40Z)", others, "a letter is for one awake, which its row does not tell")
+    OWNER = "[01-0001 the-work](../tickets/01-0001-the-work.md)"
+    END = "cut here? the whole: `questions.py --window --session <tag> --full`"
+
+    def head(self, tag: str = "s-alpha", before: str = "") -> list[str]:
+        return self.split(tag, before)[0].splitlines()
+
+    def split(self, tag: str = "s-alpha", before: str = "") -> tuple[str, str]:
+        """The window's head with what leads it, its last line included, and the rest."""
+        above, below = questions.window(self.root, tag, full=True, before=before).split(self.END)
+        return above + self.END, below
+
+    def asking(self, count: int) -> None:
+        """Questions under s-alpha's own, each waiting on the person."""
+        for n in range(count):
+            self.place(f"q-8{n:03}-which-of-the-many-waits", f"Which of the many waits on the person is the one numbered {n} of them all?",
+                       {"part of": "q-0004", "state": "open", "asks": "the person, 2026-09-29"})
+
+    def running(self, count: int, holder: int | None = None) -> None:
+        """Other sessions beside s-alpha, one of them holding a unit."""
+        self.place("q-0007-who-moves-a-subtree", "Who moves a subtree?", {"part of": "q-0003", "state": "open", "owner": self.OWNER})
+        rows = "".join(f"s-{n:03}-with-a-tag-as-long-as-a-hosts-own-id running 2026-09-29T11:00Z q-0010{' holds q-0007' if n == holder else ''}\n" for n in range(count))
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004\n" + rows)
+
+    def counts(self, text: str, heading: str) -> tuple[int, int, int]:
+        """How many a heading says there are, how many here and how many further down."""
+        said = re.search(rf"^{heading}, (\d+)(?: — (\d+) here, (\d+) further down)?:$", text, re.M)
+        self.assertIsNotNone(said, text)
+        every = int(said[1])
+        return every, int(said[2] or every), int(said[3] or 0)
+
+    def test_it_says_who_the_session_is_the_question_it_is_on_and_the_path_above_nearest_first(self) -> None:
+        self.assertEqual(
+            [
+                "session: s-alpha",
+                "on: q-0004 Which parts are optional?",
+                "above it, nearest first: q-0002 What an entry holds? › q-0001 Which store holds the questions?",
+                "",
+                "other running sessions, 1:",
+                "  s-beta · q-0010 How do sessions reach each other?",
+                "",
+                self.END,
+            ],
+            self.head(),
+        )
+
+    def test_a_session_that_bears_a_name_is_named_by_it_beside_its_tag(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 as Keeper\ns-beta running 2026-09-29T11:00Z q-0010 as Voice\n")
+
+        head = self.head()
+
+        self.assertEqual("Keeper · s-alpha", head[0])
+        self.assertIn("  Voice s-beta · q-0010 How do sessions reach each other?", head)
+
+    def test_a_closed_position_is_said_under_the_question_and_a_suspect_one_is_to_be_re_read(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0006\n")
+        closed = self.head()
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0008\n")
+        suspect = self.head()
+
+        self.assertEqual("    this question is closed: move with `at` before you work", closed[2])
+        self.assertEqual("    this question is closed and suspect: re-read its answer, or move with `at` before you work", suspect[2])
+
+    def test_a_closed_question_on_the_path_is_marked_and_a_suspect_one_as_such(self) -> None:
+        decided = "[the record](../record.md) — the user, 2026-09-29"
+        self.question("q-0002-what-an-entry-holds", "What an entry holds?", "q-0001", "closed:decided", decided)
+        self.question("q-0001-which-store-holds-the-questions", "Which store holds the questions?", None, "closed:decided, suspect", decided)
+
+        self.assertIn(
+            "above it, nearest first: q-0002 What an entry holds? (closed) › q-0001 Which store holds the questions? (closed, suspect)",
+            self.head(),
+        )
+
+    def test_the_unit_is_this_same_question_or_named_with_its_parent(self) -> None:
+        self.place("q-0004-which-parts-are-optional", "Which parts are optional?", {"part of": "q-0002", "state": "open", "owner": self.OWNER})
+        self.running(0)
+        for held, said in (
+            ("q-0004", "holds: this same question · 01-0001 the-work"),
+            ("q-0007", "holds: q-0007 Who moves a subtree?, under q-0003 How is a subtree archived? · 01-0001 the-work"),
+        ):
+            with self.subTest(held=held):
+                self.write(SESSIONS, f"s-alpha running 2026-09-29T11:30Z q-0004 holds {held}\n")
+
+                self.assertEqual(said, self.head()[2])
+
+    def test_the_waits_and_the_sessions_that_do_not_fit_are_counted_there_and_stand_whole_below(self) -> None:
+        self.asking(40)
+        self.running(30)
+
+        head, below = self.split()
+        waits, here, further = self.counts(head, questions.WAITS)
+        others, seated, unseated = self.counts(head, questions.ELSEWHERE)
+
+        self.assertLessEqual(len(head), questions.HEAD_ROOM)
+        self.assertEqual((40, 30), (waits, others))
+        self.assertGreaterEqual(here, 1, "a wait is kept in the head however many sessions run")
+        self.assertEqual((40 - here, 30 - seated), (further, unseated))
+        self.assertEqual(here, head.count("  q-8"))
+        self.assertEqual(further, self.section(below, "the rest of what waits on the person:").count("is the one numbered"))
+        self.assertEqual(further, self.section(below, "the rest of what waits on the person:").count("of them all?"), "whole")
+        self.assertEqual(unseated, self.section(below, "the rest of the running sessions:").count("How do sessions reach each other?"))
+
+    def test_the_head_is_filled_as_far_as_a_row_still_fits(self) -> None:
+        self.asking(40)
+
+        head, _ = self.split()
+
+        self.assertGreater(len(head), questions.HEAD_ROOM - 100)
+
+    def test_where_the_sessions_do_not_all_fit_the_one_holding_a_unit_does(self) -> None:
+        self.running(30, holder=29)
+
+        self.assertIn("  s-029-with-a-tag-as-long-as-a-hosts-own-id · q-0010 How do sessions reach each other? · holds q-0007 Who moves a subtree?", self.head())
+
+    def test_the_row_kept_for_a_wait_costs_a_session_with_no_unit_its_place_never_the_one_holding_one(self) -> None:
+        self.asking(3)
+        for count in range(8, 26):
+            with self.subTest(sessions=count):
+                self.running(count, holder=count - 1)
+
+                self.assertTrue(any("holds q-0007" in row for row in self.head()))
+
+    def test_where_the_session_stood_lately_is_named_whole(self) -> None:
+        long = "Which of the many things a session once stood on is the one whose words run well past sixty characters?"
+        self.place("q-0014-which-of-the-many-things", long, {"part of": "q-0010", "state": "open"})
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 q-0014\n")
+
+        self.assertIn(f"you stood lately on: q-0014 {long}", self.split()[1])
+
+    def test_what_stands_before_the_window_is_counted_against_the_room(self) -> None:
+        self.asking(40)
+
+        head, _ = self.split(before="n" * 400)
+
+        self.assertTrue(head.startswith("n" * 400 + "\n\nsession: s-alpha\n"))
+        self.assertLessEqual(len(head), questions.HEAD_ROOM)
+        self.assertGreater(len(head), questions.HEAD_ROOM - 100)
+
+    def test_a_long_text_stands_after_the_head_and_the_rest_waits_for_the_next_message(self) -> None:
+        self.asking(3)
+        long = "n" * 8_000
+        questions.window(self.root, "s-alpha")
+        self.place("q-0014-one-more", "One more?", {"part of": "q-0010", "state": "open"})
+        self.place("q-0015-one-beside", "One beside?", {"part of": "q-0004", "state": "open"})
+
+        said = questions.window(self.root, "s-alpha", before=long)
+        head, below = said.split(self.END)
+
+        self.assertTrue(head.startswith("session: s-alpha\non: q-0004 Which parts are optional?\n"))
+        self.assertLessEqual(len(head + self.END), questions.HEAD_ROOM)
+        self.assertEqual(3, head.count("  q-8"))
+        self.assertTrue(below.startswith(f"\n\n{long}\n\n"))
+        self.assertNotIn("other roots:", below)
+        self.assertRegex(below, r"🎫 \d+ .*❓ \d+")
+        self.assertLess(len(said), questions.HOST_ROOM, "the host cuts neither")
+        for name in ("q-0014-one-more", "q-0015-one-beside"):
+            (self.root / questions.STORE / f"{name}.md").unlink()
+        self.assertIn("other roots:", questions.window(self.root, "s-alpha"), "the next is drawn whole though the store is back as the last whole one showed it")
+
+    def test_the_head_gives_way_to_a_text_near_the_hosts_cap_and_counts_what_it_leaves_out(self) -> None:
+        self.asking(40)
+
+        said = questions.window(self.root, "s-alpha", before="n" * 8_100)
+
+        self.assertLess(len(said), questions.HOST_ROOM)
+        every, here, further = self.counts(said, questions.WAITS)
+        self.assertEqual(40, here + further)
+        self.assertGreater(here, 0)
+
+    def test_where_there_is_no_store_the_text_is_still_handed_on(self) -> None:
+        shutil.rmtree(self.root / questions.STORE)
+
+        self.assertTrue(questions.window(self.root, "s-alpha", before="a notice").startswith("a notice\n\nno store at"))
+
+    def test_an_unchanged_window_is_one_line_led_by_the_same_text(self) -> None:
+        questions.window(self.root, "s-alpha")
+
+        self.assertTrue(questions.window(self.root, "s-alpha", before="n" * 8_000).startswith("n" * 8_000 + "\n\nwindow unchanged"))
+
+    def test_a_position_and_a_unit_the_store_does_not_hold_are_none(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0999 holds q-0998\n")
+
+        head = self.head()
+
+        self.assertEqual("on: no question yet — the first `at` call places you", head[1])
+        self.assertFalse(any(line.startswith("holds:") for line in head))
+
+    def test_a_long_title_is_cut_at_a_word_and_stands_whole_below_where_it_is_listed(self) -> None:
+        self.asking(1)
+
+        head, below = self.split()
+
+        self.assertIn("  q-8000 Which of the many waits on the person is the one numbered 0 of…", head)
+        self.assertIn("under q-0004: q-8000 Which of the many waits on the person is the one numbered 0 of them all?", below)
 
 
 class TheCounters(Rendered):
@@ -1378,7 +1562,7 @@ class TheCounters(Rendered):
 
 
 class TheCount(Rendered):
-    """A struck question carries its count on its line, and the wake reads the most struck first."""
+    """A struck question carries its count on its line of the tree, and the wake reads the most struck first."""
 
     def strike(self, stem: str, question: str, count: int, parent: str | None = None, state: str = "open",
                folder: str = STORE) -> None:
@@ -1386,22 +1570,15 @@ class TheCount(Rendered):
         parts = {name: value for name, value in parts.items() if value is not None}
         self.place(stem, question, parts | {"struck": f"{count}, last 2026-09-29T12:00Z"}, folder)
 
-    def test_a_struck_line_shows_its_count_and_an_unstruck_one_none(self) -> None:
+    def test_a_struck_line_of_the_tree_shows_its_count_an_unstruck_one_none_and_the_window_neither(self) -> None:
         self.strike("q-0010-how-do-sessions-reach-each-other", "How do sessions reach each other?", 2)
 
-        _, text = self.said("--window", "--session", "s-alpha", "--full")
+        _, tree = self.said("--tree")
+        _, window = self.said("--window", "--session", "s-alpha", "--full")
 
-        roots = self.section(text, "other roots:")
-        self.assertIn("q-0010 [open] How do sessions reach each other? (struck 2)", roots)
-        frontier = self.section(text, "frontier (children of each question on the path):")
-        self.assertNotIn("struck", next(line for line in frontier.splitlines() if "q-0003" in line))
-
-    def test_a_question_off_the_path_shows_its_count(self) -> None:
-        self.strike("q-0003-who-writes-it", "Who writes it?", 1, parent="q-0001")
-
-        _, text = self.said("--window", "--session", "s-alpha", "--full")
-
-        self.assertIn("Who writes it? (struck 1)", self.section(text, "frontier (children of each question on the path):"))
+        self.assertIn("q-0010 [open] How do sessions reach each other? (struck 2)", tree)
+        self.assertNotIn("struck", next(line for line in tree.splitlines() if "q-0003" in line))
+        self.assertNotIn("struck", window)
 
     def test_the_wake_reads_the_most_struck_open_questions_first(self) -> None:
         self.strike("q-0007-who-moves-a-subtree", "Who moves a subtree?", 1, parent="q-0003")
@@ -1417,7 +1594,7 @@ class TheCount(Rendered):
 
     def test_the_wake_and_a_start_after_a_compaction_carry_the_short_window(self) -> None:
         for text in (self.said("--wake", "--session", "s-alpha")[1], questions._started(self.root, "s-alpha", "compact", NOW)):
-            self.assertIn("open under this root (q-0001 Which store holds the questions?):", text)
+            self.assertIn("open under q-0001: 4; `--tree q-N` draws any part", text)
 
 
 class TheTree(Rendered):
@@ -2463,7 +2640,7 @@ class TheTraceLink(Declared):
 
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("q-0002 [open] What an entry holds?  ~ eight parts", text)
+        self.assertIn("q-0002 What an entry holds?", text)
         self.assertNotIn("The question store", text)
 
 
@@ -3687,7 +3864,7 @@ class TheBranchAsking(Declared):
     """The window shows every mark of the branch the session stands on — its question and all
     under it — which the reply's decisions table shows (q-2cbkvs decision 3)."""
 
-    HEADING = "asking the person on this branch, each a wait the reply's decisions name:"
+    HEADING = "questions on your branch that wait on the person, 1:"
 
     def drawn(self) -> str:
         return self.said("--window", "--session", "s-alpha", "--full")[1]
@@ -3698,7 +3875,7 @@ class TheBranchAsking(Declared):
 
         listed = self.section(self.drawn(), self.HEADING)
 
-        self.assertIn("q-0004 Which parts are optional? (2026-09-29)", listed)
+        self.assertIn("q-0004 Which parts are optional?", listed)
 
     def test_the_position_itself_is_of_its_branch(self) -> None:
         self.called("ask", "q-0004")

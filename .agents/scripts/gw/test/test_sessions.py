@@ -108,10 +108,10 @@ class TwoSessions(Rendered):
     def test_each_window_is_drawn_around_its_own_position_and_lists_the_other(self) -> None:
         _, beta = self.said("--window", "--session", "s-beta")
 
-        self.assertIn("current: q-0010", beta)
-        self.assertEqual("q-0010", self.section(beta, "path (root to current):").split()[0])
-        self.assertIn("q-0001 [open] Which store holds the questions?", self.section(beta, "other roots:"))
-        self.assertIn("s-alpha at q-0004", self.section(beta, "other running sessions:"))
+        self.assertIn("on: q-0010 How do sessions reach each other?", beta)
+        self.assertNotIn("above it", beta)
+        self.assertIn("q-0001 Which store holds the questions?", self.section(beta, "other roots:"))
+        self.assertIn("s-alpha · q-0004", self.section(beta, "other running sessions, 1:"))
 
     def test_a_session_without_a_position_yet_is_given_the_roots_to_place_itself_among(self) -> None:
         self.write(SESSIONS, "s-alpha running 2026-09-29 -\ns-beta running 2026-09-28 q-0010\n")
@@ -119,11 +119,11 @@ class TwoSessions(Rendered):
         status, text = self.said("--window", "--session", "s-alpha")
 
         self.assertEqual(0, status)
-        self.assertIn("current: none yet", text)
+        self.assertIn("on: no question yet — the first `at` call places you", text)
         roots = self.section(text, "roots:")
         self.assertIn("q-0001", roots)
         self.assertIn("q-0010", roots)
-        self.assertIn("s-beta at q-0010", text)
+        self.assertIn("s-beta · q-0010", text)
 
     def test_a_session_nobody_registered_is_refused_with_the_way_to_register(self) -> None:
         status, text = self.said("--window", "--session", "s-nobody")
@@ -202,7 +202,7 @@ class TheWake(Rendered):
     def test_a_new_session_is_given_the_roots_to_place_itself_among(self) -> None:
         _, text = self.said("--wake")
 
-        self.assertIn("current: none yet", text)
+        self.assertIn("on: no question yet", text)
         self.assertIn("q-0010", self.section(text, "roots:"))
 
     def test_for_a_registered_session_registers_nothing_and_draws_its_window(self) -> None:
@@ -336,14 +336,14 @@ class TheHook(Hooked):
         _, first = self.hook("codex", submit)
         _, second = self.hook("codex", submit)
 
-        self.assertIn("current: q-0004", self.context(first))
+        self.assertIn("on: q-0004", self.context(first))
         self.assertEqual("UserPromptSubmit", json.loads(first)["hookSpecificOutput"]["hookEventName"])
         self.assertIn("window unchanged since your last one", self.context(second))
         self.assertIn("s-alpha at q-0004 Which parts are optional?; say what this turn is", self.context(second))
         self.assertIn("`questions.py at q-N --session s-alpha` on the one that contains the message", self.context(second))
         self.assertIn("a process, no call", self.context(second))
         self.assertNotIn("questions.py at q-0004", self.context(second))
-        self.assertNotIn("path (root to current):", self.context(second))
+        self.assertNotIn("above it, nearest first:", self.context(second))
 
     def test_a_moved_position_or_a_changed_entry_it_shows_draws_the_window_again(self) -> None:
         submit = {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit", "prompt": "next"}
@@ -354,8 +354,8 @@ class TheHook(Hooked):
         self.said("lean", "q-0002", "by hand", "--session", "s-beta")
         _, changed = self.hook("claude-code", submit)
 
-        self.assertIn("current: q-0002", self.context(moved))
-        self.assertIn("path (root to current):", self.context(changed))
+        self.assertIn("on: q-0002", self.context(moved))
+        self.assertIn("above it, nearest first:", self.context(changed))
 
     def test_a_changed_entry_it_does_not_show_leaves_the_window_unchanged(self) -> None:
         """The window is drawn again only when what it shows moved: a write a turn does not read
@@ -381,6 +381,41 @@ class TheHook(Hooked):
 
         self.assertIn("window unchanged", self.context(said))
 
+    def test_the_notice_and_the_reminder_after_a_compaction_leave_the_head_inside_what_the_host_shows(self) -> None:
+        for n in range(40):
+            self.place(f"q-8{n:03}-which-of-the-many-waits", f"Which of the many waits on the person is the one numbered {n} of them all?",
+                       {"part of": "q-0004", "state": "open", "asks": "the person, 2026-09-29"})
+        notice = "entry file changed: " + "a passage of it " * 20
+        for event in ({"hook_event_name": "UserPromptSubmit"}, {"hook_event_name": "SessionStart", "source": "compact"}):
+            with self.subTest(event=event["hook_event_name"]), mock.patch.dict(os.environ, {"GW_NOTICE": notice}):
+                said = self.context(self.hook("claude-code", {"session_id": "s-alpha", **event})[1])
+
+                self.assertTrue(said.startswith(notice.strip()))
+                shown = said[:said.index("cut here? the whole:")]
+                self.assertLess(len(shown), questions.HEAD_ROOM)
+                self.assertGreater(len(shown), questions.HEAD_ROOM - 200, "the room is used")
+
+    def test_a_notice_past_the_heads_room_leaves_the_first_thing_shown_the_head(self) -> None:
+        with mock.patch.dict(os.environ, {"GW_NOTICE": "entry file changed: " + "a passage of it " * 300}):
+            said = self.context(self.hook("claude-code", {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit"})[1])
+
+        shown = said[:1_998]
+        self.assertTrue(shown.startswith("session: s-alpha\non: q-0004"))
+        self.assertIn("other running sessions, 1:", shown)
+        self.assertIn("cut here? the whole:", shown)
+        self.assertIn("entry file changed: ", said)
+        self.assertLess(len(said), 10_000)
+
+    def test_a_notice_come_or_gone_does_not_draw_the_window_again(self) -> None:
+        for n in range(40):
+            self.place(f"q-8{n:03}-which-of-the-many-waits", f"Which of the many waits on the person is the one numbered {n} of them all?",
+                       {"part of": "q-0004", "state": "open", "asks": "the person, 2026-09-29"})
+        submit = {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit"}
+        with mock.patch.dict(os.environ, {"GW_NOTICE": "entry file changed: " + "a passage of it " * 20}):
+            self.hook("claude-code", submit)
+
+        self.assertIn("window unchanged", self.context(self.hook("claude-code", submit)[1]))
+
     def test_a_compaction_makes_the_next_window_whole(self) -> None:
         submit = {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit", "prompt": "next"}
         self.hook("claude-code", submit)
@@ -390,9 +425,9 @@ class TheHook(Hooked):
         _, codex_compacts = self.hook("codex", {"session_id": "s-alpha", "hook_event_name": "PostCompact", "trigger": "auto"})
         _, after = self.hook("codex", submit)
 
-        self.assertIn("path (root to current):", self.context(compacted))
+        self.assertIn("above it, nearest first:", self.context(compacted))
         self.assertEqual("", codex_compacts.strip())
-        self.assertIn("path (root to current):", self.context(after))
+        self.assertIn("above it, nearest first:", self.context(after))
 
     def test_a_compaction_reminds_the_session_of_the_question_it_stands_on(self) -> None:
         compact = {"session_id": "s-alpha", "hook_event_name": "SessionStart", "source": "compact"}
@@ -468,7 +503,7 @@ class TheHook(Hooked):
         _, window = self.said("--window", "--session", "s-alpha")
 
         self.assertEqual("{}", said.strip())
-        self.assertIn("path (root to current):", window)
+        self.assertIn("above it, nearest first:", window)
 
     def test_a_session_whose_start_was_never_seen_is_registered_by_its_first_message(self) -> None:
         _, said = self.hook("claude-code", {"session_id": "late-1", "hook_event_name": "UserPromptSubmit", "prompt": "hi"})
@@ -549,7 +584,7 @@ class TheAgentsOwnWindow(Hooked):
 
         self.assertIn("window unchanged since your last one", again)
         self.assertIn("--full", again)
-        self.assertIn("path (root to current):", full)
+        self.assertIn("above it, nearest first:", full)
 
     def test_a_call_it_does_not_know_prints_the_calls_it_does(self) -> None:
         status, said = self.said("go", "q-0010", "--session", "s-alpha")
@@ -682,7 +717,7 @@ class ASilentSession(Hooked):
         _, window = self.said("--window", "--session", "s-alpha")
 
         self.assertTrue(sessions.memory(self.root, "s-alpha").is_file())
-        self.assertIn("path (root to current):", window)
+        self.assertIn("above it, nearest first:", window)
 
     def test_cursors_message_marks_its_session_seen_and_lets_the_message_through_injecting_nothing(self) -> None:
         self.write(SESSIONS, "s-alpha ended 2026-09-29T08:00Z q-0004\n")
@@ -692,7 +727,7 @@ class ASilentSession(Hooked):
 
         self.assertEqual({"continue": True}, json.loads(said))
         self.assertEqual("s-alpha running 2026-09-29T12:00Z q-0004", self.line("s-alpha"))
-        self.assertIn("path (root to current):", window, "the hook drew no window the agent never saw")
+        self.assertIn("above it, nearest first:", window, "the hook drew no window the agent never saw")
 
     def test_cursors_message_naming_no_session_is_still_let_through(self) -> None:
         status, said = self.hook("cursor", {"hook_event_name": "beforeSubmitPrompt"})
@@ -917,7 +952,7 @@ class TheGone(Hooked):
         said = self.context(self.start("s-old", source="resume"))
 
         self.assertIn("session: s-old, registered now", said)
-        self.assertIn("current: none yet", said)
+        self.assertIn("on: no question yet", said)
 
     def test_a_row_another_wake_removed_meanwhile_is_nothing(self) -> None:
         self.write(SESSIONS, "s-old ended 2026-09-01 q-0010\n")
@@ -1431,28 +1466,28 @@ class TheHolderShown(Rendered):
 
         self.assertIn("at q-0004 Which parts are optional?, holding q-0004 Which parts are optional? (01-0001 the-work)", self.section(text, "sessions:"))
 
-    def test_the_window_names_another_sessions_unit_and_its_owner(self) -> None:
+    def test_the_window_names_another_sessions_unit(self) -> None:
         _, text = self.said("--window", "--session", "s-beta")
 
-        self.assertIn("holding q-0004 Which parts are optional? (01-0001 the-work)", self.section(text, "other running sessions:"))
+        self.assertIn("  s-alpha · q-0004 Which parts are optional? · holds that one", self.section(text, "other running sessions, 1:"))
 
     def test_a_sessions_own_window_names_the_unit_it_holds(self) -> None:
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("holding: q-0004 Which parts are optional? (01-0001 the-work)", text)
+        self.assertIn("holds: this same question · 01-0001 the-work", text)
 
     def test_a_session_holding_nothing_is_shown_holding_nothing(self) -> None:
         _, text = self.said("--window", "--session", "s-beta")
 
-        self.assertNotIn("holding:", text)
-        self.assertNotIn("holding", self.section(self.said("--window", "--session", "s-alpha")[1], "other running sessions:"))
+        self.assertNotIn("holds:", text)
+        self.assertNotIn("holds", self.section(self.said("--window", "--session", "s-alpha")[1], "other running sessions, 1:"))
 
     def test_a_unit_under_a_closed_question_holds_nobody_and_is_a_finding(self) -> None:
         self.place("q-0004-which-parts-are-optional", "Which parts are optional?", {"part of": "q-0002", "state": "closed:moot", "answer": "gone", "owner": self.OWNER})
 
         _, text = self.said("--window", "--session", "s-beta")
 
-        self.assertNotIn("holding", self.section(text, "other running sessions:"))
+        self.assertNotIn("holds", self.section(text, "other running sessions, 1:"))
         self.assertTrue(any("s-alpha" in found and "closed" in found and "holds" in found for found in self.findings()), self.findings())
 
     def test_one_unit_held_by_two_running_sessions_is_a_finding_naming_both(self) -> None:
@@ -1517,7 +1552,7 @@ class TakingOver(Rendered):
         _, text = self.said("--window", "--session", "s-alpha")
 
         self.assertIn("taken: q-0004 Which parts are optional? by s-beta", text)
-        self.assertNotIn("holding:", text)
+        self.assertNotIn("holds:", text)
 
     def test_a_takeover_after_the_holders_last_window_draws_its_next_one_whole(self) -> None:
         self.said("--window", "--session", "s-alpha")
@@ -1534,12 +1569,37 @@ class TakingOver(Rendered):
 
         _, text = self.said("--window", "--session", "s-alpha")
 
-        self.assertIn("holding q-0007", text)
+        self.assertIn("holds q-0007", text)
 
     def test_another_sessions_move_alone_still_leaves_the_window_unchanged(self) -> None:
         self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 holds q-0004\ns-beta running 2026-09-29T11:00Z q-0010\n")
         self.said("--window", "--session", "s-alpha")
         self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 holds q-0004\ns-beta running 2026-09-29T11:40Z q-0003 q-0010\n")
+
+        _, text = self.said("--window", "--session", "s-alpha")
+
+        self.assertIn("window unchanged since your last one", text)
+
+    def test_a_wait_another_session_comes_to_stand_on_leaves_the_window_and_returns_as_it_goes(self) -> None:
+        self.place("q-0007-who-moves-a-subtree", "Who moves a subtree?", {"part of": "q-0003", "state": "open", "asks": "the person, 2026-09-29"})
+        rows = "s-alpha running 2026-09-29T11:30Z q-0001\ns-beta running 2026-09-29T11:00Z {}\n"
+        self.write(SESSIONS, rows.format("q-0010"))
+        _, before = self.said("--window", "--session", "s-alpha")
+        self.write(SESSIONS, rows.format("q-0007"))
+        _, taken = self.said("--window", "--session", "s-alpha")
+        self.write(SESSIONS, rows.format("q-0010"))
+        _, back = self.said("--window", "--session", "s-alpha")
+
+        waits = "questions on your branch that wait on the person, 1:\n  q-0007"
+        self.assertIn(waits, before)
+        self.assertIn("other running sessions, 1:", taken)
+        self.assertNotIn("wait on the person", taken)
+        self.assertIn(waits, back)
+
+    def test_another_session_moving_onto_the_unit_it_holds_leaves_the_window_unchanged(self) -> None:
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0010\ns-beta running 2026-09-29T11:00Z q-0002 holds q-0004\n")
+        self.said("--window", "--session", "s-alpha")
+        self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0010\ns-beta running 2026-09-29T11:40Z q-0004 q-0002 holds q-0004\n")
 
         _, text = self.said("--window", "--session", "s-alpha")
 

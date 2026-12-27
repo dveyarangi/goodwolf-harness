@@ -42,6 +42,14 @@ window that no longer lists the root's open questions: of fourteen, the 2,000 ch
 been showing placed six, the whole window thirteen, the short one with the tree under what it shows
 eleven and twelve.
 
+[Run again on 2026-12-27](../research/window-test-2026-12-27.md) for the window that opens with what a
+session acts on: what stands near was placed exactly by both readers; what stands elsewhere, two and
+three of seven, with the questions hidden from every case, as the runs before had not done. How often
+a question came back left the window with that form *(the user, 2026-12-27, q-t7qsuq
+what-does-the-window-show-first-so-that-what-a-session-acts-on-stands-inside-what-the-host-shows
+decision 1)*, which ends for the window the count on each line that decision 54 had put there; the tree
+and the wake keep it.
+
 ## What was refuted
 
 - **Candidate search over glossary terms** (decision 28): an *Avoid* list is a reservation of a few

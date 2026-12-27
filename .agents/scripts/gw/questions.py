@@ -85,6 +85,13 @@ WAKE_STRUCK_LINES = 5
 # A twin shares at least this many content words, and at least half of the shorter title's.
 TWIN_SHARED_WORDS = 3
 SLUG_LENGTH = 160
+# What Claude Code shows an agent of a hook's text past the host's cap is its beginning, 1,998
+# characters at the longest seen, cut at a line's end: what a session acts on stands inside this.
+HEAD_ROOM = 1_990
+# What a host is handed before a window leads it up to this length and stands after the head past it.
+LEAD_ROOM = 500
+# Under Claude Code's cap of about 10,000 characters: the smallest text it was seen to cut had 9,800.
+HOST_ROOM = 9_700
 # The longest absolute path an entry may take: Windows' limit less its terminating null.
 PATH_LIMIT = 259
 # The longest file name, in UTF-8 bytes, that Linux and macOS filesystems hold.
@@ -581,7 +588,7 @@ def now_called(root: Path, identity: str, index: dict[str, Entry] | None = None)
 
 
 def _named(index: dict[str, Entry], identity: str) -> str:
-    """A question by its id and its words, as the window writes them, where the index holds it:
+    """A question by its id and its words, as its entry writes them, where the index holds it:
     never an id alone (the user, 2026-12-04)."""
     entry = index.get(identity)
     return f"{identity} {entry.question}" if entry is not None else identity
@@ -1455,14 +1462,18 @@ def successor(index: dict[str, Entry], read: Entry) -> Entry | None:
     return at if at is not read else None
 
 
-def window(root: Path, tag: str, full: bool = False) -> str:
+def window(root: Path, tag: str, full: bool = False, before: str = "") -> str:
     """What the agent reads before placing a message: the session's position and what is near it.
 
-    It prints position, never relevance — it has no idea what the message says. It holds the path,
-    the children of each question on it and what must be acted on, and no more, since a host shows
-    the agent whole only what stays under its cap; what stands deeper is `--tree`'s, drawn under the
-    one question a message leads to. The rendering is measured by the window test in the
+    It prints position, never relevance — it has no idea what the message says. It opens with what
+    the session acts on, inside what a host shows of a text past its cap, the text it is led by,
+    `before`, counted. Below stand the children of each question on the path, and no more, since a
+    host shows whole only what stays under its cap; what stands deeper is `--tree`'s, drawn under
+    the one question a message leads to. The rendering is measured by the window test in the
     mechanism's evidence; a change to it reruns it.
+
+    A text past `LEAD_ROOM` stands after the opening, and the rest of the window waits, so that the
+    host cuts neither: what was drawn is not remembered, and the next message draws the whole.
 
     Every window drawn stays in the conversation, so one is drawn only when something moved: when
     neither this session's position nor any entry changed since the last one, a single line says
@@ -1471,28 +1482,33 @@ def window(root: Path, tag: str, full: bool = False) -> str:
 
     Either form ends with the counters, since a ticket or a straw dog moves while no entry does.
     """
+    led = f"{before}\n\n" if before else ""
     if not (root / STORE).is_dir():
-        return f"no store at {STORE}/: nothing to place a message in yet"
+        return f"{led}no store at {STORE}/: nothing to place a message in yet"
     seen: dict[str, bytes] = {}
     store = read_store(root, seen)
     held = sessions.held(root, tag)
     counters = _counters(root, store, tag)
-    drawn = _drawn(store, held) + _own_copy(root)
-    fingerprint = _fingerprint(drawn)
+    fingerprint = _fingerprint("".join(_drawn(store, held, room=0, moving=False)) + _own_copy(root))
     memory = sessions.memory(root, tag)
     if not full and memory.is_file() and memory.read_text(encoding="utf-8") == fingerprint:
         # The one line in front of most turns names the act, since "nothing moved" read as nothing
         # to do and the turn's `at` went unmade (rule failure 16). It names the choice and fills in
         # no id: the stored one, offered as the call, read as the placement (rule failure 18).
-        return (
+        return led + (
             f"window unchanged since your last one: {_session_named(store, held.tag)} at {_position(store, held.current)}; "
             f"say what this turn is — on a question, `questions.py at q-N --session {held.tag}` on the "
             f"one that contains the message; a process, no call — "
             f"or `--window --session {held.tag} --full` to draw it again\n{counters}"
         )
+    if len(before) > LEAD_ROOM:
+        sessions.forget_window(root, tag)
+        head, _ = _drawn(store, held, min(HEAD_ROOM, HOST_ROOM - len(f"\n\n{led}{counters}")))
+        return f"{head}\n\n{led}{counters}"
+    head, rest = _drawn(store, held, HEAD_ROOM - len(led))
     memory.parent.mkdir(parents=True, exist_ok=True)
     memory.write_text(fingerprint, encoding="utf-8")
-    return f"{drawn}\n\n{counters}"
+    return f"{led}{head}{rest}{_own_copy(root)}\n\n{counters}"
 
 
 def _own_copy(root: Path) -> str:
@@ -1621,25 +1637,160 @@ def _recalled(memory: Path) -> tuple[Counted | None, str | None]:
         return None, None
 
 
-def _drawn(store: Store, held: sessions.Session) -> str:
-    if held.current is None or held.current not in store.index:
-        return _without_position(store, held)
-    path = store.path(held.current)
-    return "\n".join(
-        [f"session: {held.tag}"]
-        + _name_lines(held)
-        + [f"current: {_position(store, held.current)}"]
-        + _own_unit_lines(store, held)
-        + [""]
-        + _branch_asking_lines(store, held)
-        + _path_lines(path)
-        + _frontier_lines(store, path)
-        + _root_lines(store, path)
-        + _elsewhere_lines(store, held)
+def _drawn(store: Store, held: sessions.Session, room: int, moving: bool = True) -> tuple[str, str]:
+    """The window: its head, at most `room` characters — where the session stands, the waits it puts
+    to the person, who else is running, and how to draw the whole — then the rest, titles whole.
+
+    What does not fit the head is counted in it and listed below; where the session stands is never
+    cut. The other sessions are seated first, one row kept for a wait, and those holding a unit
+    before the rest where not all fit, since a session reads the holds before it acts on a unit
+    (S9). With `moving` false their rows leave their positions out; whose a wait is, is read from
+    where they stand all the same."""
+    current = held.current if held.current in store.index else None
+    others = [other for other in store.sessions if other.running and other.tag != held.tag]
+    waits = _branch_asking(store, current, others) if current else []
+    standing = _standing_lines(store, held, current)
+    wait_rows = [f"  {_titled(store, read.identity, 64)}" for read in waits]
+    fixed = standing + ["", _counted(WAITS, len(waits), 0), "", _counted(ELSEWHERE, len(others), 0), "", _THE_WHOLE]
+    free = room - len("\n".join(fixed)) - 2 * len(str(len(waits) + len(others)))
+
+    def other_rows() -> list[str]:
+        return [_session_row(store, other, moving, 34, 26) for other in others]
+
+    for_sessions = free - len("\n".join(wait_rows[:1])) - 1
+    if _seated(other_rows(), for_sessions) < len(others):
+        others.sort(key=lambda other: _unit_of(store, other) is None)
+    seated = _seated(other_rows(), for_sessions)
+    free -= sum(len(row) + 1 for row in other_rows()[:seated])
+    shown = _seated(wait_rows, free)
+    head = [*standing, ""]
+    if waits:
+        head += [_counted(WAITS, len(waits), shown), *wait_rows[:shown], ""]
+    head += [_counted(ELSEWHERE, len(others), seated), *other_rows()[:seated], "", _THE_WHOLE]
+    rest = _under("the rest of what waits on the person:", [f"  {_titled(store, read.identity)}" for read in waits[shown:]])
+    rest += _under("the rest of the running sessions:", [_session_row(store, other, moving) for other in others[seated:]])
+    rest += _around(store, held, current)
+    return "\n".join(head), "".join(f"\n{line}" for line in rest)
+
+
+WAITS = "questions on your branch that wait on the person"
+ELSEWHERE = "other running sessions"
+_THE_WHOLE = "cut here? the whole: `questions.py --window --session <tag> --full`"
+
+
+def _standing_lines(store: Store, held: sessions.Session, current: str | None) -> list[str]:
+    """Who the session is, the question it is on, its unit or who took it, and the path above."""
+    lines = [f"{held.name} · {held.tag}" if held.name else f"session: {held.tag}"]
+    if current is None:
+        return [*lines, "on: no question yet — the first `at` call places you", *_unit_lines(store, held)]
+    at, *above = _ancestry(store.index, current)
+    lines.append(f"on: {_titled(store, current)}")
+    if at.suspect:
+        lines.append("    this question is closed and suspect: re-read its answer, or move with `at` before you work")
+    elif not at.open:
+        lines.append("    this question is closed: move with `at` before you work")
+    lines += _unit_lines(store, held)
+    if above:
+        lines.append("above it, nearest first: " + " › ".join(f"{_titled(store, read.identity, 38)}{_closed_mark(read)}" for read in above))
+    return lines
+
+
+def _unit_lines(store: Store, held: sessions.Session) -> list[str]:
+    """The session's own unit with its owner — by its question and its parent, where the order of
+    its work stands, unless it is the question the session is on — or who took it over."""
+    unit = _unit_of(store, held)
+    if unit is None:
+        return _own_unit_lines(store, held)
+    named = "this same question"
+    if unit != held.current:
+        parent = store.index[unit].parent
+        named = _titled(store, unit) + (f", under {_titled(store, parent, 60)}" if parent else "")
+    return [f"holds: {named} · {sessions.owner_of(store.index, unit)}"]
+
+
+def _session_row(store: Store, other: sessions.Session, moving: bool, at: int | None = None, unit: int | None = None) -> str:
+    """Another running session: its name and tag, the question it is on, the unit it holds, their
+    titles cut to the widths given."""
+    said = [_session_named(store, other.tag)]
+    if moving:
+        said.append(_titled(store, other.current, at) if other.current else "on no question yet")
+    holds = _unit_of(store, other)
+    if holds:
+        said.append("holds that one" if moving and holds == other.current else f"holds {_titled(store, holds, unit)}")
+    return "  " + " · ".join(said)
+
+
+def _around(store: Store, held: sessions.Session, current: str | None) -> list[str]:
+    """What stands around the session, below the head: what was last settled on its path, the
+    children beside it, what is in doubt, the other roots, and where it stood before."""
+    lately = [_titled(store, each) for each in held.recent]
+    stood = ["", f"you stood lately on: {'; '.join(lately)}"] if lately else []
+    if current is None:
+        return _under("roots:", [f"  {_titled(store, read.identity)}{_closed_mark(read)}" for read in store.roots]) + stood
+    path = _ancestry(store.index, current)
+    root = path[-1]
+    below = store.under(root.identity or "")
+    beside = [(read, child) for read in path for child in store.children.get(read.identity or "", []) if child not in path]
+    shown = [*path, *(child for _, child in beside)]
+    return (
+        _under(
+            "what was last settled on the way here:",
+            [f"  {read.identity} {_cut(read.parts['lean'].value, 170)}" for read in path if "lean" in read.parts],
+        )
+        + _under(
+            "questions beside your path:",
+            [f"  under {read.identity}: {_titled(store, child.identity)}{_kind_mark(child)}" for read, child in beside],
+        )
+        + _under("in doubt under this root:", [f"  {_titled(store, read.identity)}" for read in below if read.suspect and read not in shown])
+        + _under("other roots:", [f"  {_titled(store, read.identity)}{_closed_mark(read)}" for read in store.roots if read is not root])
+        + (stood or [""])
+        + [f"open under {root.identity}: {sum(1 for read in below if read.open)}; `--tree q-N` draws any part"]
     )
 
 
-BRANCH_ASKING = "asking the person on this branch, each a wait the reply's decisions name:"
+def _titled(store: Store, identity: str | None, width: int | None = None) -> str:
+    """A question by its id and its words, cut to `width` where one is given; one the store does not
+    hold by its id alone."""
+    read = store.index.get(identity or "")
+    return f"{identity} {_cut(read.question, width)}" if read else str(identity)
+
+
+def _cut(text: str, width: int | None) -> str:
+    """The text, or its words that fit in `width` and an ellipsis."""
+    if width is None or len(text) <= width:
+        return text
+    return text[:width].rsplit(" ", 1)[0].rstrip(",;:-— ") + "…"
+
+
+def _closed_mark(read: Entry) -> str:
+    return "" if read.open else " (closed, suspect)" if read.suspect else " (closed)"
+
+
+def _kind_mark(read: Entry) -> str:
+    """How a question was closed, so that one asked again is seen as a reopening, and a deferral can
+    be told from drift."""
+    return "" if read.open else f" ({read.kind}, suspect)" if read.suspect else f" ({read.kind})"
+
+
+def _counted(heading: str, every: int, here: int) -> str:
+    """A heading of the head with how many it stands for and, where not all are under it, how many
+    are further down."""
+    return f"{heading}, {every}:" if here == every else f"{heading}, {every} — {here} here, {every - here} further down:"
+
+
+def _seated(rows: list[str], room: int) -> int:
+    """How many of the rows, from the first, fit in the room, each with its line's end."""
+    taken = 0
+    for count, row in enumerate(rows):
+        taken += len(row) + 1
+        if taken > room:
+            return count
+    return len(rows)
+
+
+def _under(heading: str, lines: list[str]) -> list[str]:
+    """A section below the head, opened by its blank line; nothing where it has no line."""
+    return ["", heading, *lines] if lines else []
 
 
 def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -> list[Entry]:
@@ -1658,15 +1809,6 @@ def _branch_asking(store: Store, current: str, others: list[sessions.Session]) -
     ]
     asking.sort(key=lambda read: (_ASKS.match(read.parts["asks"].value).group(1), tree_order(read)))
     return asking
-
-
-def _branch_asking_lines(store: Store, held: sessions.Session) -> list[str]:
-    """The branch's marks under their heading; no heading where none asks."""
-    others = [other for other in store.sessions if other.running and other.tag != held.tag]
-    asking = _branch_asking(store, held.current or "", others)
-    if not asking:
-        return []
-    return _section(BRANCH_ASKING, [f"  {read.identity} {read.question} ({_ASKS.match(read.parts['asks'].value).group(1)})" for read in asking])
 
 
 # --- the wake -----------------------------------------------------------------------------------
@@ -2153,7 +2295,7 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
         if event in (host.starts, host.messages):
             _refuse_a_store_cut_short(root)
         if event == host.starts:
-            return host.answer(event, _noticed(_started(root, tag, sent.get("source"), now)), tag)
+            return host.answer(event, _started(root, tag, sent.get("source"), now), tag)
         registered = tag in {held.tag for held in sessions.rows(root)[0]}
         if event == host.ends:
             if registered:
@@ -2162,10 +2304,10 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
         if event == host.messages:
             if not registered:
                 # The start was never seen — the hooks arrived mid-session — so this is the start.
-                return host.answer(event, _noticed(_started(root, tag, None, now)), tag)
-            drawn = window(root, tag)
+                return host.answer(event, _started(root, tag, None, now), tag)
+            drawn = window(root, tag, before=_notice())
             sessions.seen(root, tag, now)
-            return host.answer(event, _noticed(drawn), tag)
+            return host.answer(event, drawn, tag)
         if event == host.signs_of_life:
             if not registered:
                 sessions.register(root, now, tag)
@@ -2354,14 +2496,18 @@ def _refuse_a_store_cut_short(root: Path) -> None:
 
 
 def _noticed(context: str) -> str:
-    """The store's own text — a wake's read, a window — led by what the hooks' wrapper hands it as
+    """The store's own text — a wake's read, a refusal — led by what the hooks' wrapper hands it as
     `GW_NOTICE`, the other mechanisms' hook lines first: the installer's, when the tree's installed blocks
     are out of step with its rules files and settings, the harness mechanism's, when the entry
     file changed under the session, and, last, the wrapper's own, the local time with its offset,
-    at every event. First, since a wake or a window drawn whole passes a host's cap on a hook's
-    output — Claude Code's 10,000 characters — and only its head stays in the agent's context."""
-    notice = os.environ.get("GW_NOTICE", "").strip()
+    at every event. First, since a wake passes a host's cap on a hook's output — Claude Code's 10,000
+    characters — and only its head stays in the agent's context; `window` places it for itself."""
+    notice = _notice()
     return f"{notice}\n\n{context}" if notice else context
+
+
+def _notice() -> str:
+    return os.environ.get("GW_NOTICE", "").strip()
 
 
 def _sent(payload: str) -> dict:
@@ -2383,11 +2529,11 @@ def _started(root: Path, tag: str, source: str | None, now: datetime) -> str:
     held, registered_now = sessions.arrive(root, tag, now)
     if registered_now:
         sessions.tend(root, now, tag)
-        return _wake_read(root, held, f"session: {tag}, registered now", now)
+        return _noticed(_wake_read(root, held, f"session: {tag}, registered now", now))
     if source == "compact":
-        return _compacted(root, held.current) + window(root, tag, full=True)
+        return window(root, tag, full=True, before=_noticed(_compacted(root, held.current)).strip())
     sessions.tend(root, now, tag)
-    return _wake_read(root, held, f"session: {tag}, already registered", now)
+    return _noticed(_wake_read(root, held, f"session: {tag}, already registered", now))
 
 
 # --- the tree -----------------------------------------------------------------------------------
@@ -2421,65 +2567,13 @@ def tree(root: Path, identity: str | None = None) -> str:
     return "\n".join(lines)
 
 
-ELSEWHERE = "other running sessions:"
-
-
 def _fingerprint(drawn: str) -> str:
-    """What a window shows, every other running session read for the unit it holds alone: it is
-    drawn again only when what a turn reads in it moved, never at a write it does not show (the
-    path's order, the person, 2026-12-04, «окно первым»). Another session's position alone is not a
-    change; a hold or a takeover is, since a session reads the holds off its window before it acts
-    on a unit."""
-    kept: list[str] = []
-    others = False
-    for line in drawn.splitlines():
-        if line == ELSEWHERE:
-            others = True
-        elif others and not line.startswith("  "):
-            others = False
-        if others and line.startswith("  "):
-            name = line.split(" at ", 1)[0]
-            held = line.find(", holding ")
-            line = name + (line[held:] if held >= 0 else "")
-        kept.append(line)
-    return hashlib.sha256("\n".join(kept).encode()).hexdigest()
-
-
-def _path_lines(path: list[Entry]) -> list[str]:
-    lines = ["path (root to current):"]
-    for depth, read in enumerate(path):
-        marker = "  <- current" if read is path[-1] else ""
-        lines.append(f"  {'  ' * depth}{_line(read)}{marker}")
-    return lines + [""]
-
-
-def _frontier_lines(store: Store, path: list[Entry]) -> list[str]:
-    """Every child of every question on the path. A closed one is shown with its kind, so that a
-    question asked again is seen as a reopening, and a deferral can be told from drift."""
-    frontier = [
-        f"  under {read.identity}: {_short_line(child)}"
-        for read in path
-        for child in store.children.get(read.identity or "", [])
-        if child not in path
-    ]
-    return _section("frontier (children of each question on the path):", frontier)
-
-
-def _root_lines(store: Store, path: list[Entry]) -> list[str]:
-    """How many questions are open under the current root, which the tree draws, and its suspect
-    entries wherever they sit in it."""
-    root = path[0]
-    below = store.under(root.identity or "")
-    shown = path + [child for read in path for child in store.children.get(read.identity or "", [])]
-    opened = sum(1 for read in below if read.open)
-    return (
-        [f"open under this root ({root.identity} {root.question}): {opened}; `--tree q-N` draws what stands under one", ""]
-        + _section(
-            "suspect under this root:",
-            [f"  {_line(read)}" for read in below if read.suspect and read not in shown],
-        )
-        + _section("other roots:", [f"  {_line(other)}" for other in store.roots if other is not root])
-    )
+    """What a window shows, taken of one drawn with no room in its head and the other sessions'
+    positions left out: every row whole and below, so neither what the host is handed before a
+    window, which moves how many rows its head seats, nor another session's move draws the next one.
+    A hold or a takeover does, since a session reads the holds off its window before it acts on a
+    unit (the path's order, the person, 2026-12-04, «окно первым»)."""
+    return hashlib.sha256(drawn.encode()).hexdigest()
 
 
 def _position(store: Store, current: str | None) -> str:
@@ -2513,10 +2607,14 @@ def _own_unit_lines(store: Store, held: sessions.Session) -> list[str]:
 
 
 def _held_unit(store: Store, held: sessions.Session) -> str | None:
+    unit = _unit_of(store, held)
+    return f"{_position(store, unit)} ({sessions.owner_of(store.index, unit)})" if unit else None
+
+
+def _unit_of(store: Store, held: sessions.Session) -> str | None:
+    """The unit a session holds, while its question is open; a closed one holds nobody."""
     entry = store.index.get(held.holds or "")
-    if entry is None or not entry.open:
-        return None
-    return f"{_position(store, held.holds)} ({sessions.owner_of(store.index, held.holds)})"
+    return held.holds if entry is not None and entry.open else None
 
 
 def _session_named(store: Store, tag: str | None) -> str:
@@ -2524,30 +2622,6 @@ def _session_named(store: Store, tag: str | None) -> str:
     stands (the user, 2026-12-04)."""
     other = next((each for each in store.sessions if each.tag == tag), None)
     return f"{other.name} {tag}" if other is not None and other.name else str(tag)
-
-
-def _elsewhere_lines(store: Store, held: sessions.Session) -> list[str]:
-    others = [
-        f"  {_session_named(store, other.tag)} at {_position(store, other.current)} (last seen {sessions.stamp(sessions.last_seen(store.root, other))}){_holding(store, other)}"
-        for other in store.sessions
-        if other.running and other.tag != held.tag
-    ]
-    return _section(ELSEWHERE, others) + [
-        f"recently attached: {'; '.join(_position(store, each) for each in held.recent) or 'none'}",
-    ]
-
-
-def _without_position(store: Store, held: sessions.Session) -> str:
-    """A session that has not placed itself yet: the roots to place it among, and who is where."""
-    return "\n".join(
-        [f"session: {held.tag}"]
-        + _name_lines(held)
-        + ["current: none yet — the first `at` call places it"]
-        + _own_unit_lines(store, held)
-        + [""]
-        + _section("roots:", [f"  {_line(read)}" for read in store.roots])
-        + _elsewhere_lines(store, held)
-    )
 
 
 def _line(read: Entry) -> str:
@@ -2559,7 +2633,7 @@ def _short_line(read: Entry) -> str:
 
 
 def _count(read: Entry) -> str:
-    """How often the question came back, when it has (decision 54, the rank shows where a session starts)."""
+    """How often the question came back, when it has, for a line of the tree and of the wake."""
     strike = read.strike
     return f" (struck {strike.count})" if strike and strike.count else ""
 

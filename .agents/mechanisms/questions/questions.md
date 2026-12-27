@@ -52,7 +52,7 @@ installed at tier 1, since its occasion is every turn.
 
 **What keeps coming back rises.** A question reached twelve hours or more after it was opened or
 last struck is struck, counted by the script from the `at` call with no judgement of the agent's;
-the count shows on its window line and ranks it where a session starts. The time gap tells a
+the count shows on its line of the tree and ranks it where a session starts. The time gap tells a
 return from a stay without telling sessions apart, so a resumed conversation's new id changes
 nothing; a question worked for days strikes too, so the count ranks time spent as well as returns.
 
@@ -90,8 +90,13 @@ Before a send to another session, Claude Code's call before a tool, wired on thi
 shelf, runs the session mechanism's refusal of a message without its wait line.
 A window stays in the conversation once drawn, so the next is drawn
 only when what it shows moved — another running session read for the unit it holds, never its
-position — and again at a start or after a compaction. It is kept under a host's cap on what a hook
-puts in front of the agent, past which the host shows the beginning alone.
+position, save where that makes a wait the other's or gives it back — and again at a start or after a
+compaction. It is kept under a host's cap on what a hook puts in front of the agent, past which the
+host shows the beginning alone; so it opens, inside that beginning, with what the session acts on —
+its question, its unit, the path, the waits, the other running sessions with their units — and counts
+there what it leaves for below. What is handed to it to say first leads it while short and follows
+that opening when long, the rest then left to the next message
+*(q-t7qsuq what-does-the-window-show-first-so-that-what-a-session-acts-on-stands-inside-what-the-host-shows decision 1)*.
 Either form ends with the counters — <straw-dog question="q-2zouxq">the tree's open tickets,</straw-dog> open questions and straw dogs, each
 with what came and went since the session's previous window, matched by name — since <straw-dog question="q-2zouxq">a ticket or</straw-dog>
 a straw dog moves while no entry does; the names are remembered outside the tree beside the
@@ -235,7 +240,8 @@ and which mechanism keeps archetypes and roles, is not settled.</straw-dog>
   Claude Code's shelf carries, beside the store's hooks, the call before a send to another session,
   which the session mechanism's `before_send.py` answers through the hooks' wrapper.
 - **The hook's answers** — *what exists* — read by the host, which places them in the agent's
-  context, led by the lines the hooks' wrapper hands over as `GW_NOTICE`.
+  context, the lines the hooks' wrapper hands over as `GW_NOTICE` leading them, a long one after a
+  window's opening.
 - **The reading of a hook's payload**, `hook_input` and `session_of` — *what exists* — read by the
   harness mechanism's hook line, `entry_notice.py`: the payload as the host wrote it, and the host,
   the event and the session it speaks for.

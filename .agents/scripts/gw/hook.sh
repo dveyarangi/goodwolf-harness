@@ -125,7 +125,8 @@ if python=$(interpreter); then
     # The payload is kept whole for the store's hook; it is read here only to tell a session's
     # start, where the installer's check runs and its one line — a tree whose installed blocks
     # are out of step with its rules files and settings — is handed to the store's hook, which
-    # prints what it is handed first, in the host's own form. Nothing here may fail the host: a
+    # prints what it is handed, in the host's own form: first, or after a window's opening where it
+    # is long. Nothing here may fail the host: a
     # check that cannot run says nothing.
     payload=$(mktemp 2>/dev/null || echo "${TMPDIR:-/tmp}/gw-hook-$$")
     cat > "$payload"
