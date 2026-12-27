@@ -5,7 +5,6 @@
 - **state** open
 - **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** self-improvement: a rule
-- **asks** the person, 2026-12-27
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 1, last 2026-12-27T21:42Z
 
@@ -33,7 +32,7 @@ does not know there is one, which is the failure it is meant to catch.
 
 Then: «как мы определяем "остальное", и как мы знаем можно ли изменить не затрагивая его?».
 
-Proposed instead, by the agent, waiting on the person — **a list decides, not an impression.** *The rest* is
+**Decided, the person, 2026-12-27, once tried:** «да, но надо потестировать». **A list decides, not an impression.** *The rest* is
 whoever relies on what the thing is now, not the whole project. Those who name it are found by search. Those who
 rely on it without naming it are found by asking what it gives and to whom, first of the decision that made it:
 decision 55 said an entry's file name carries the question for whoever reads a listing, a reader no search of
@@ -50,9 +49,10 @@ nobody relies on it elsewhere; an endpoint one script outside calls has one and 
 be done again by another reader and set after the work against what was touched. It does not show a place nobody
 thought of.
 
-Open: whether the list decides; else a number of factors, or a set that suffices alone.
+Open: whether the list, tried, tells the two apart better than the entry file's test as it stands; no rule is
+written until it does.
 
-Next: the person's word on the proposal; the rung is a rule, at the self-improvement dial. The owner ticket,
+Next: the trial, laid out in the evidence; its result to the person. The owner ticket,
 [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
 section is now the meta-principles' — where this is aligned is the person's to say.
 
