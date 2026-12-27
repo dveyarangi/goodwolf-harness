@@ -1219,6 +1219,32 @@ sender writes anyway.
 **Disposition:** open — the messages are the session mechanism's. The proposal goes to the
 store's session with this session's next message to it, not as a message of its own.
 
+**Struck 2026-12-28 — once, five messages in half an hour on one unfinished change.** The person asked the
+role Метод: «почему ты получаешь столько сообщений по частичной не сданной работе». One change, the copy of
+the load-bearing test in `/impact`, was cut by zones among three sessions while the person had settled neither
+the test's wording nor `/impact`'s text: Практика held the decision, Хранитель the skill's text, Метод the
+rule. Метод, asked for the rule's home, answered with two requests of its own, each closing on *the result of
+work*. Back came the draft's heading, *do not write yet*, a judge's findings, a lost trial and the person's
+word. The last alone changed anything, one passage of a question; each was retold to the person. Over
+this session's life, by its host's transcript, 23 messages started turns that read 13.9 million tokens, the
+person's own 11 turns 8.4 million (what such turns cost:
+q-nqfpz2 what-do-the-standing-sessions-messages-to-one-another-cost-in-tokens).
+
+**Why it did not fire.** S10 has a sender write what the receiver "would go wrong without", and while a change
+is unsettled every turn of it looks so to a session that was already given its part. A receiver that asked for
+the result had made itself one who waits. Nothing says when a part is handed over.
+
+**Proposed amendment** for the strike, a rewording of S10 or its shelf, the session mechanism's: a part of a
+change goes to another zone's session once the person has settled what the part stands on, in one message
+with all it needs; until then the change stays with the session that carries the decision, its drafts,
+trials and proposals in its record. The guard proposed above is weaker here: refusing a message and
+sending it again may save no tokens, by the person's word to Метод, 2026-12-25.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-opus-5-6 · 2026-12-27T21:39Z — the receiver's two requests that asked for unfinished work.
+- Claude desktop app · unknown · 2026-12-27T21:40Z — the first of the five messages, from Хранитель and Практика, the last at 22:07Z.
+
 ## A turn's answer was left unwritten, the host's closing box standing for it — 2026-11-22
 
 **Source, no case yet:**
