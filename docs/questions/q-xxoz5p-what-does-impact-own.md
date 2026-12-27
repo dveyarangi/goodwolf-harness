@@ -45,15 +45,16 @@ looked at said once, in the second line.
 
 Open:
 - Which mechanism owns `/impact` — the lean above.
-- The first line's form follows the test's: [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone was tried the same day: a list of who
-  relies on the thing did no better than the test as it stands, right in five past changes of six
-  against six, and it is proposed to the person that the test stay, its counter-test deciding. So
-  the line stands as drafted; a point not looked at goes to the second line and does not by itself
-  take *Local* away. It stays a straw dog bound to that question until the person answers.
+- Nothing of the first line waits on the test's form any more: the load-bearing rule is not
+  changed, the person, 2026-12-27, on [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone:
+  «я не просил менять правило несущести, я просил проверить импакт с ним.» A point not looked at
+  goes to the second line and does not by itself take *Local* away.
 - What the complexity is given in follows [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md) how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the; in the trial it came as words that mixed
   effort, risk and who decides.
 
-Next: the person sees the text. It lands after [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) has the person's answer and the copy exists, tried once more
-together with the copy on a fresh agent.
+Next: the person sees the text. The role Практика puts to the person a trial of this text against
+the skill as it stands — six past changes, each given to one fresh agent with either text, the task
+naming no load-bearingness — and sends its result here; no other trial of the text is run meanwhile.
+It lands once that trial is told to the person and the copy exists.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
