@@ -6,7 +6,6 @@
 - **realizes** A12 "The load-bearing test"
 - **rung** self-improvement: a rule
 - **lean** the user, 2026-11-21: perhaps one research mechanism with /discover — the lean of q-uj5v4t
-- **asks** the person, 2026-12-27
 - **opened** 2026-10-10T01:53:32Z
 - **struck** 0, last 2026-10-04T07:23Z
 
@@ -52,9 +51,12 @@ Open:
 - What the complexity is given in follows [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md) how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the; in the trial it came as words that mixed
   effort, risk and who decides.
 
-Next: the person sees the text. The role Практика puts to the person a trial of this text against
-the skill as it stands — six past changes, each given to one fresh agent with either text, the task
-naming no load-bearingness — and sends its result here; no other trial of the text is run meanwhile.
-It lands once that trial is told to the person and the copy exists.
+The person was shown the text whole on 2026-12-28, the *Parts* line wrapped as a straw dog bound to
+the question its complexity follows, named above.
+
+Next: the role Практика puts to the person a trial of this text against the skill as it stands — six
+past changes, each given to one fresh agent with either text, the task naming no load-bearingness —
+and sends its result here; no other trial of the text is run meanwhile. It lands once that trial is
+told to the person and the copy exists.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
