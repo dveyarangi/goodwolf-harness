@@ -26,9 +26,9 @@ sections* reads *five*, and the section is:
 ## Conclusion
 Three lines, each opening with its label.
 
-**Load-bearing** or **Local** — of what the work decides or could break, by the test below: the
-counter-test's answer with what shows it, then each point of the test as `holds` or `no`, a
-`holds` with what shows it.
+**Load-bearing** or **Local**, one label of the two — of what the work decides or could break, by
+the test below: the counter-test's answer with what shows it, then each point of the test as
+`holds` or `no`, a `holds` with what shows it.
 **Not clear** — each point of the test not looked at, and what the pass could not settle;
 `nothing` where there is none.
 **Parts** — the parts to split the work into, each with the complexity expected of it; `one part`
@@ -38,9 +38,19 @@ where it is not split.
 It was tried in two wordings on six fresh agents and read by a judge (evidence: *The closing section
 tried in two wordings — 2026-12-27*). Asking an answer in writing to each point of the test showed
 every point in three runs of three; naming only the points that hold left some unshown. The verdict
-was right in all six runs under either wording. The text above is the first wording with what the
-judge read two ways mended, and those mendings are untried: what the verdict is of, and a point not
-looked at said once, in the second line.
+was right in all six runs under either wording. The first wording was then mended where the judge
+read it two ways: what the verdict is of, and a point not looked at said once, in the second line.
+
+So mended, it was tried against the skill as it stands, by the role Практика: six past changes, one
+fresh agent per text, a grader not told there were two texts ([q-74hzp7](evidence/q-74hzp7.md)
+how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute,
+its evidence: *The trial's result: the verdict is said, the hurt found no better — 2026-12-28*).
+Load-bearing or local was said and right in six of six under this text and in three of six under
+the skill as it stands, which ended without the verdict on each of the three load-bearing changes.
+Who is hurt was found no better by either; the answers under this text were an eighth longer; each
+point of the test as `holds` or `no` was written in all six. Two of the six copied the first label
+whole — `**Load-bearing** or **Local** — **Local**` — and the first line above has since taken
+*one label of the two*; that mending is untried.
 
 Open:
 - Which mechanism owns `/impact` — the lean above.
@@ -54,9 +64,9 @@ Open:
 The person was shown the text whole on 2026-12-28, the *Parts* line wrapped as a straw dog bound to
 the question its complexity follows, named above.
 
-Next: the role Практика puts to the person a trial of this text against the skill as it stands — six
-past changes, each given to one fresh agent with either text, the task naming no load-bearingness —
-and sends its result here; no other trial of the text is run meanwhile. It lands once that trial is
-told to the person and the copy exists.
+Next: the role Практика asks the person, on the question of how a decision is told to be
+load-bearing, named above, whether the text lands, and sends their words here; it is not asked
+again on this question. Landing it is the role Хранитель's, once the person has said so and the
+copy exists.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
