@@ -8,7 +8,8 @@ A message to another session ends with the line that says what its sender waits 
 the messages shelf gives, `.agents/skills/recall/MESSAGES.md`. A send whose message lacks it is
 answered with the host's own form of a refusal, its reason the line's form and the shelf whole,
 so the shelf reaches the agent at the moment of sending; any other call is answered with nothing.
-A send that carries no message, a subscription alone, passes.
+A send that carries no message, a subscription alone, passes, and so does one that stays inside the
+session: to a subagent of its own, or from one to the main conversation.
 
 The script exits clean whenever it has decided. A payload it cannot read fails, and a usage it does
 not know is an error; what the wrapper does with either is its own.
@@ -31,6 +32,8 @@ _LINE = re.compile(r"^Waits: (" + "|".join(re.escape(wait) for wait in WAITS) + 
 # A line the host appends after the sender's text, with all that follows it: Claude Code's desktop
 # app adds its notice to the inner send of a session that has handled another's artifact content.
 HOST_TAILS = ("<artifact-content-authored-by-others/>",)
+# The name a subagent gives the conversation that started it.
+MAIN = "main"
 
 
 def main(argv: list[str], root: Path | None = None) -> int:
@@ -48,6 +51,8 @@ def main(argv: list[str], root: Path | None = None) -> int:
         return 0
     message = tool_input.get("message")
     if not isinstance(message, str) or not message.strip() or waits(message):
+        return 0
+    if within(tool_input.get("to"), call.get("transcript_path")):
         return 0
     print(_REFUSALS[argv[1]](_reason(root or Path.cwd())))
     return 0
@@ -70,6 +75,19 @@ def waits(message: str) -> bool:
             break
     lines = [line for line in lines if line]
     return bool(lines) and bool(_LINE.match(lines[-1]))
+
+
+def within(recipient: object, transcript: object) -> bool:
+    """Whether a send stays inside the session. A subagent is known by the file Claude Code keeps of
+    it beside the session's transcript, never by how its name looks: a session may be addressed by
+    its title, which can be anything."""
+    if recipient == MAIN:
+        return True
+    if not isinstance(recipient, str) or not recipient.isalnum() or not isinstance(transcript, str):
+        return False
+    path = Path(transcript)
+    subagents = path.parent if path.parent.name == "subagents" else path.with_suffix("") / "subagents"
+    return (subagents / f"agent-{recipient}.jsonl").is_file()
 
 
 def _reason(root: Path) -> str:

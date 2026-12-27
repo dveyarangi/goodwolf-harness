@@ -49,3 +49,12 @@ desktop app, sent through `SendMessage` to `local_00000000-0000-0000-0000-000000
 that does not exist: a message without the wait line was refused, the reason the line's form and
 the shelf whole; the same message ending `Waits: nothing` went through to the host, which answered
 that the session was not found.
+
+## A send inside the session, 2026-12-28
+
+A follow-up to a subagent was refused, run by the Практика session on that day's script, and a helper of it had the same
+for `main` on the script of 2026-12-04; reported by it and by the Хранитель session. The script read the message and never whom it went to. It now lets through a send to `main` and one to a subagent the host
+keeps a file of beside the session's transcript, `<session>/subagents/agent-<id>.jsonl`; any other recipient is held as
+before, a session addressed by its title among them. Tried through the hooks' wrapper with a payload built by hand on
+the files of a session in the desktop app: a subagent's id passed, the title and the `local_` id of a session were refused.
+A subagent addressed by a name is still held: none of the 123 on this machine has a name in the host's file of it.

@@ -77,6 +77,34 @@ class Sends(RepositoryCase):
         payload = {"tool_name": "SendMessage", "tool_input": {"to": "local_x", "notify_when_idle": True}}
         self.assertEqual(self.answer(payload), (0, ""))
 
+    def to(self, recipient: str, transcript: str = "projects/tree/s1.jsonl") -> tuple[int, str]:
+        """A send with no wait line, from a session whose transcript and subagents lie as Claude Code
+        lays them: `<session>.jsonl`, and beside it `<session>/subagents/agent-<id>.jsonl`."""
+        self.write("projects/tree/s1.jsonl", "")
+        self.write("projects/tree/s1/subagents/agent-ad63ce0c343ba8988.jsonl", "")
+        self.write("projects/tree/s2/subagents/agent-aeffffafa1c2d77a0.jsonl", "")
+        return self.answer({
+            "tool_name": "SendMessage",
+            "tool_input": {"to": recipient, "message": "Read the second file too."},
+            "transcript_path": str(self.root / transcript),
+        })
+
+    def test_a_message_to_a_subagent_of_the_sessions_own_passes(self) -> None:
+        self.assertEqual(self.to("ad63ce0c343ba8988"), (0, ""))
+
+    def test_a_subagent_writing_to_its_kin_or_to_the_main_conversation_passes(self) -> None:
+        own = "projects/tree/s1/subagents/agent-ad63ce0c343ba8988.jsonl"
+        self.assertEqual(self.to("ad63ce0c343ba8988", own), (0, ""))
+        self.assertEqual(self.to("main", own), (0, ""))
+
+    def test_a_session_named_by_its_title_or_its_id_is_held(self) -> None:
+        for recipient in ("Практика", "🐺 Практика — тикеты", "local_x", "a1", "../s1"):
+            with self.subTest(recipient=recipient):
+                self.refused(self.to(recipient)[1])
+
+    def test_another_sessions_subagent_is_no_subagent_of_this_one(self) -> None:
+        self.refused(self.to("aeffffafa1c2d77a0")[1])
+
     def test_another_tool_passes(self) -> None:
         self.assertEqual(self.answer({"tool_name": "Read", "tool_input": {"file_path": "a.md"}}), (0, ""))
 
