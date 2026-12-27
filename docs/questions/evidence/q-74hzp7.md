@@ -47,3 +47,17 @@ narrow 3, none of the four words 19; rethink and postpone never. *Load-bearing* 
 the test alone: the boundaries crossed, the invariant protected, the cost of reversing, a rationale that is
 not obvious, long standing, and the counter-test. In `/impact` alone: tests, upcoming work, an assumption
 shared by docs, code and tests.
+
+## Where the seventeen happened — 2026-12-27
+
+The 17 entries whose main cause was an unexpanded shape, read again by the agent that proposed the plan's
+verdict, one reader, for the moment the shape was acted on:
+
+| the moment | entries | which, by the day in the heading |
+|---|---|---|
+| a plan, or building to one | 5 | what a plan removed, 2026-12-20; one family of gaps, 2026-12-08; a decision's purpose dropped, 2026-11-09; figures before a count, 2026-10-14; a fixture made by today's code, 2026-09-24 |
+| an answer or a recommendation put to the person | 7 | a list of names, 2026-12-06; questions to be closed as deferred, 2026-11-25; a form the trial had not tried, 2026-11-25; a reason left out of a whole, 2026-11-15; a rule drafted into the entry file, 2026-10-25; a probe read as a verdict, 2026-10-12; answers proposed four times, 2026-10-09 |
+| neither | 5 | a skill for outside agents, 2026-12-14; a scrub, 2026-11-20; what the project is, 2026-10-25; a next step told in prose, 2026-10-11; a partial sweep, 2026-09-10 |
+
+A moment to hold the judgement at is not a judgement that would have been right: two of the five with a plan
+passed several reviews, 2026-12-20 and 2026-11-09.

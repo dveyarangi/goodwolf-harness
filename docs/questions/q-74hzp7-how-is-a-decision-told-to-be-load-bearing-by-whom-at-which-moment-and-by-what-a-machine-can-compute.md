@@ -43,12 +43,20 @@ The person's process, 2026-12-25, their thinking and not a decision: `/impact` i
 complexity is judged, the result is its complexity and whether it is load-bearing, or subtasks with a supposed
 complexity each; by that the archetype and the model are chosen (evidence: *The person's process*).
 
-Proposed by the agent, 2026-12-25, waiting on the person: `/impact` applies the entry file's test, one list
+Proposed by the agent, 2026-12-25; the person, 2026-12-27, asked whether to build it, chose to discuss the
+process first («Сначала обсудим»): `/impact` applies the entry file's test, one list
 and not two, and ends with a verdict the plan carries — *load-bearing*, *local* or *not seen through*, each
 with what was found on the test's points. `passes.py --build` refuses a plan without the verdict, and one
 unjudged whose verdict is not *local*. The verdict may be raised at any later step, and `/verify` sets the
 places the work touched against those it named. It would be built on
 [01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md).
+
+**What the plan's verdict would miss.** Of the 17 entries an unexpanded shape was the main cause of, five
+happened with a plan; seven where an answer or a recommendation was put to the person; five at neither
+(evidence: *Where the seventeen happened*). So the judgement is first due where the person's process puts it,
+as a task is taken. Proposed in place of the plan alone, not decided: it is written on the question the work
+stands on, beside the `rung` it gives a ground to; the store refuses to mark a question as asking the person
+until it is there; a plan takes it over and may raise it.
 
 Said against the person's process, with it: the archetype is what starts the agent
 ([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 5), so complexity picks
@@ -57,13 +65,14 @@ things, how far a mistake travels and how much is still not seen.
 
 Open:
 
-- at which moment it is told where there is no plan — the choice, the first artifact, the commit;
+- at which moment it is told: as the task is taken, or in the plan alone — put to the person 2026-12-27;
+- what holds it where nothing is asked and no plan is written, five of the seventeen;
 - what a machine can count: what stands on a thing, once that relation can be extracted,
   [q-qdydm2](q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md);
   the boundaries a change crosses, where a tree maps its zones or modules to paths;
 - how the verdict reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the person's word on the proposal.
+Next: the person's word on the moment, then on what the verdict says, then on the model it picks.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)
