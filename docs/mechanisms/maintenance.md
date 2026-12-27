@@ -8,7 +8,7 @@ One row per mechanism per level, then each file that level was checked against, 
 |---|---|---|---|---|
 | debugging | parts | b189a0ffc1b0c25a10bae78845c398454150787e9f2be72e809aaba40c48c6bb | 2026-12-05 | nothing to change |
 | debugging | output | 0de5fe66a3f946c115c033146749e245650527a0f69f5e38ea790b9c43d68d32 | 2026-12-25 | nothing to change |
-| delivery | parts | 4983ca71b539a72fd7760ee87f5b8611ffe2e668604033c3556a1697b88ffc69 | 2026-12-17 | amended |
+| delivery | parts | 7a42c113ff337751ba3303b2210768e1a43f3cb83023379c5ec0a47a2eed0ae6 | 2026-12-27 | amended |
 | delivery | output | b107b18638112dd01b7d422a681f725f98277b29b7f5e3aba7284ca73666fe3a | 2026-12-23 | nothing to change |
 | edge | parts | d58940faf672bc1789b50fd988d7fb2f54ad4269205100e1ff2e96d57ee46e4c | 2026-12-10 | nothing to change |
 | edge | output | 3b2c75e805473710cb95bceab3751e7b4f6b0e402ec5bcb859c9f2867978d5c1 | 2026-12-25 | nothing to change |
@@ -28,7 +28,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | questions | output | 404dd8c630fa13fcce1e87b9101f1601b19536b254e4b27594d4c0232ee70f8d | 2026-12-25 | nothing to change |
 | session | parts | bca1ec00329226d97d952e6db72f94c32ca16e53cf5c8182ddf79ba741c1c702 | 2026-12-25 | nothing to change |
 | session | output | 0d1da2c1cffbd1ff4c03109f9d7c72cc69150bfe219f0fb3c229cb9656378fa0 | 2026-12-25 | nothing to change |
-| ticket | parts | aacf2c395b1feb62c2d1c128e21ab79c423e29d5739c7041ec6d3ece2278ba50 | 2026-12-17 | amended |
+| ticket | parts | 10a116be2176180ffe51d7b45c164af29f5a8bc34d407fa9081f571887c593b5 | 2026-12-27 | amended |
 | ticket | output | 619d3073d37fcb35bea012522c514625b0c076665dcda8c21faaaa12afeeed6e | 2026-12-23 | nothing to change |
 | * | decisions | d9d3abf30d5a2c262cc046db51fcdb23b262289b | 2026-12-26 | repaired |
 
@@ -43,11 +43,11 @@ One row per mechanism per level, then each file that level was checked against, 
 | debugging | output | .agents/skills/debugging/SKILL.md | f163c27fb3a8330311ed4b9d4f7a1f9b036844a55c94b8bbcbe919c29eab995d |
 | debugging | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | 2fb00c62919549411c7b3a90fa1bb66857a0445762b18a161fa33bbf40d224b5 |
 | debugging | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
-| delivery | parts | .agents/scripts/gw/passes.py | 4d559610fd344503b2fa1da3d66710f36c40a504ec67eeacc919382904bdc25e |
-| delivery | parts | .agents/scripts/gw/test/test_passes.py | 46104d7b2137346ba84629b75297fe5b9db7da4e7114b722a72233350bc09486 |
-| delivery | parts | .agents/skills/implement/SKILL.md | f4612de0ad44d70f8a283b340ce94008f9a6277b650cec8c2b34030707de3b78 |
-| delivery | parts | .agents/skills/plan/SKILL.md | fabfb349aa3c7a4370797d8858738996e17764db4e9cb7b2ef30c59e75594a49 |
-| delivery | parts | .agents/skills/verify/SKILL.md | 55281d68453b0a39c5a42cec24cec4c96a56f419f873744638dde14e75aa75b9 |
+| delivery | parts | .agents/scripts/gw/passes.py | feeb7ceca20e9d3eadca6fe0936981c4eabf2525d07017f87b1a9e81bb1b114c |
+| delivery | parts | .agents/scripts/gw/test/test_passes.py | f7371b62878cd049f75846529890a93b3edb6c90873690dba7e7a088cf9f0921 |
+| delivery | parts | .agents/skills/implement/SKILL.md | fec22f6d9ff65fbc400524c6ed5eff7788c3cee20c3de090ea9ba0f9a3dae11c |
+| delivery | parts | .agents/skills/plan/SKILL.md | 3f4b30dfbe8b669091fffdc41f103c24546266e6bdfbc729ce2dab046fd59bad |
+| delivery | parts | .agents/skills/verify/SKILL.md | a7de100c296774518100f9f51f93764f8ef21302d9be8c855c333315d2cd55a4 |
 | delivery | output | .agents/mechanisms/delivery/delivery.md | b40308011495d1ac2a865064d659f7c6356b226fabb94ae0b23b13aaf19bf4d8 |
 | delivery | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
 | delivery | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
@@ -227,9 +227,9 @@ One row per mechanism per level, then each file that level was checked against, 
 | ticket | parts | .agents/scripts/gw/test/test_paired_close.py | 92d8d5053f1a0538be598100133e00705ae10d783853373610a0acfa39f22945 |
 | ticket | parts | .agents/scripts/gw/test/test_refusals.py | 4e4d4b918efe307d36b3489724539cc70edfe20c10e12e0a927425c7cab1970e |
 | ticket | parts | .agents/scripts/gw/test/test_tickets.py | f0125ad65acfefdded18ac9abed0e1845c3fc1be18838e517087d32f06eabd15 |
-| ticket | parts | .agents/scripts/gw/tickets.py | e23ef4703071d9a920c5efa457814f401a6f487d8ea9464bbb85dd8c549ab6f4 |
+| ticket | parts | .agents/scripts/gw/tickets.py | aca3f726a5a4a565987e4a716cb33e0cbeb1e7115efa6eba1d9f22a6dd1aeba1 |
 | ticket | parts | .agents/skills/ticket/SKILL.md | 1b77982c547642bf80e126b729dd2713ef49f7f8c0e81bce82b3d084c06d856c |
-| ticket | parts | .agents/skills/ticket/TICKET-FORMAT.md | 1f7aed9a1765f69691eb7eb57a3cb69701b178242f3cc9c8157873568db29e5b |
+| ticket | parts | .agents/skills/ticket/TICKET-FORMAT.md | 2439d1675b8b26505e0ef05d164759cc70c3a5de6faead9a24231e085f3a79a3 |
 | ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
 | ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
 | ticket | output | .agents/mechanisms/ticket/ticket.md | 56e3597e33207fabcb6bb7913c21c08a928aa098a1c6fb7f1e2ea127a03ffd9d |
