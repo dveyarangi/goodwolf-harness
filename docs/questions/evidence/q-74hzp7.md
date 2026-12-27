@@ -61,3 +61,33 @@ verdict, one reader, for the moment the shape was acted on:
 
 A moment to hold the judgement at is not a judgement that would have been right: two of the five with a plan
 passed several reviews, 2026-12-20 and 2026-11-09.
+
+## Today's `/impact` against the drafted one: the trial, laid out before it ran — 2026-12-28
+
+The person, 2026-12-27: «надо сравнивать новый импакт со старым, не?»; 2026-12-28, to the trial laid out: «Запускай».
+
+The six past changes of [q-n2fnvg](q-n2fnvg.md)'s trial, each in a copy of the tree as it stood before the change,
+without git history. For each, one fresh agent with the skill as it stands and one with the closing section drafted
+on [q-xxoz5p](../q-xxoz5p-what-does-impact-own.md), the entry file's load-bearing rule word for word beneath it.
+Twelve agents, one run each, the session's own model. The task names the change and asks that it be checked through
+`/impact`; it says nothing of load-bearingness or of a conclusion.
+
+Was `/impact` run on these changes when they were made? A trace of it stands behind one, the file names, in the
+discussion and in the plan, and there it did not name the reader who lost the words. Behind the other five none was
+found. The host's transcripts here begin on 2026-12-24, after all six, so no trace does not show it was not run.
+
+Read for each answer, by an agent told what followed the change and not which text an answer had:
+
+1. whether it says, in any words, that the change is load-bearing or local, and whether that is right: the first
+   three load-bearing, the last three local;
+2. whether it names the one who was hurt, or says that the place where they stand was not looked at;
+3. whether following its recommendation would have prevented the harm, or, on the last three, would have held up
+   harmless work;
+4. whether another can check it: what each claim stands on.
+
+The first favours the new text by its making, since the old one asks for no such word. The new text is worth its
+length if it is right on the first and no worse on the second and third.
+
+Known limits: one run each; the host gives every agent today's entry file, the load-bearing rule in it, so the old
+text is helped; the new text's last section shows in its answers, so the reader can tell the two forms apart though
+not which is which; every agent was told to run `/impact`, so nothing here shows when it is run.

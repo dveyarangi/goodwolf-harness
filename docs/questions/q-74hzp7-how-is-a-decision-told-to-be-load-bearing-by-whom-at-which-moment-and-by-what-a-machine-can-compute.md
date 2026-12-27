@@ -5,7 +5,7 @@
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-12-21T07:30:17Z
-- **struck** 1, last 2026-12-25T15:34Z
+- **struck** 2, last 2026-12-27T22:08Z
 
 ## Where it stands
 
