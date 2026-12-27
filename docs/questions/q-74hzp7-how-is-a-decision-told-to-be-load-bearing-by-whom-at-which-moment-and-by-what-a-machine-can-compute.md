@@ -4,7 +4,6 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-25
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 1, last 2026-12-25T15:34Z
 
@@ -47,22 +46,20 @@ complexity each; by that the archetype and the model are chosen (evidence: *The 
 and why; what is still not clear; the parts to split it into and the complexity expected of each (decision 1).
 When it runs matters less, by their word: «когда он используется не так важно».
 
-Proposed by the agent, 2026-12-27, waiting on the person — how the test reaches the one judging. The test stays
-in the entry file alone, which every session holds, its other rules using the word. `/impact` names it and asks
-an answer in writing to each of its points and to the counter-test, with what was looked at, or *not looked*,
-which goes to the second line. Its own list keeps where to look and holds no test. Not: a second copy of the
-test in `/impact`; nor yet an installed block there, the test's home being the meta-principles' rules file by
-the person's decision and that mechanism not made
-([01-0017.0080](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md)) — it is what to turn to if a
-trial on fresh agents shows points skipped.
+**Decided, the person, 2026-12-27:** the test stands in `/impact` too, a copy the installer puts there (decision
+2), so that whoever judges has its points before them. One authored text, then, reaching the entry file and
+`/impact` both. Its home is a rules file, and it has none: the person gave it to the meta-principles
+([q-6mgwvv](q-6mgwvv-are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep.md)), whose
+mechanism waits behind the entry file's re-layout. Which rules file holds it, now or until then, is the role
+Метод's to bring; `/impact`'s own text, the three lines and whether each point is answered in writing, the role
+Хранитель's. Both are tried on fresh agents before they land.
 
 Proposed earlier and not decided, for when the conclusion's form stands: `passes.py --build` refuses a plan
 without the conclusion, and one unjudged that is not local; `/verify` sets the places the work touched against
 those it named. A plan alone would have been the moment in five of the seventeen entries an unexpanded shape
 caused; seven more happened where an answer was put to the person (evidence: *Where the seventeen happened*).
 It would be built on
-[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md);
-`/impact`'s text is the role Хранитель's to write.
+[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md).
 
 Said against the person's process, with it: the archetype is what starts the agent
 ([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 5), so complexity picks
@@ -80,7 +77,7 @@ Open:
 - how the conclusion reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the person's word on how the test is delivered, then on which points suffice, then on the model.
+Next: the person's word on which points suffice, asked on q-n2fnvg; then on the model.
 
 ## Decisions
 
@@ -88,5 +85,8 @@ Next: the person's word on how the test is delivered, then on which points suffi
    it into and the complexity expected of each — the user, 2026-12-27, asked whether the three lines are enough
    or something else belongs there: «да, но какую конкретно доставку правила несущести ты предлагаешь?». Not:
    the first line alone, by which a judge is called and nothing is split or given a model.
+2. The test of load-bearing stands in `/impact` as a copy the installer puts there — the user, 2026-12-27, asked
+   how the test reaches the one judging, the agent recommending a pointer with an answer to each point: «Лучше
+   копия в ／impact». Not: a pointer to the entry file, which leaves the agent to answer from memory.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)

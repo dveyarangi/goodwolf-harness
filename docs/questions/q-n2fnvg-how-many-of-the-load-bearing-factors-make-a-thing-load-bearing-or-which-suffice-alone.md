@@ -5,6 +5,7 @@
 - **state** open
 - **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** self-improvement: a rule
+- **asks** the person, 2026-12-27
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 0, last 2026-10-03T10:17Z
 
@@ -23,13 +24,17 @@ Agreed so far: the section belongs to the meta-principles' mechanism, with no po
 decision 2)*. The section's other loose end, its domain example, is no longer here: it travels with
 [q-hrfk7l](q-hrfk7l-which-rules-does-delivery-take-from-the-entry-file-the-ring-its-ladder-and-the-homes-of-decisions.md).
 
-Proposed: nothing.
+Proposed by the agent, 2026-12-27, asked by
+[q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md),
+whose `/impact` is to say *load-bearing* or *local*: **the counter-test decides, and the factors are what is
+looked at to answer it.** No number: a count errs both ways. A constant long in place for a reason nobody wrote
+down has two factors and is changed locally; an endpoint one script outside calls has one, the boundary, and
+breaks it. A factor not looked at leaves the counter-test unanswered, and a thing unanswered is never *local*.
 
 Open: a number of factors; a set that suffices alone; or the threshold left to judgement, the
 counter-test deciding.
 
-Next: an agent drafts the threshold at an align; the rung is a rule, at the self-improvement dial,
-so the person sees it before it lands. The owner ticket,
+Next: the person's word on the proposal; the rung is a rule, at the self-improvement dial. The owner ticket,
 [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
 section is now the meta-principles' — where this is aligned is the person's to say.
 
