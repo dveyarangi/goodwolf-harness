@@ -7,7 +7,7 @@
 - **rung** self-improvement: a rule
 - **asks** the person, 2026-12-27
 - **opened** 2026-10-03T11:36:20Z
-- **struck** 0, last 2026-10-03T10:17Z
+- **struck** 1, last 2026-12-27T21:42Z
 
 ## Where it stands
 
@@ -31,9 +31,15 @@ decide and the factors be what is looked at; the person asked how one is to tell
 изменить это на месте, не понимая остального" как?». As worded it cannot be told: whoever has not seen the rest
 does not know there is one, which is the failure it is meant to catch.
 
-Proposed instead, by the agent, waiting on the person — **a list decides, not an impression.** Say what exactly
-changes; look for who relies on it, in the places `/impact` names and outside the repository; for each found, say
-whether it becomes wrong if this changes and it is left as it is.
+Then: «как мы определяем "остальное", и как мы знаем можно ли изменить не затрагивая его?».
+
+Proposed instead, by the agent, waiting on the person — **a list decides, not an impression.** *The rest* is
+whoever relies on what the thing is now, not the whole project. Those who name it are found by search. Those who
+rely on it without naming it are found by asking what it gives and to whom, first of the decision that made it:
+decision 55 said an entry's file name carries the question for whoever reads a listing, a reader no search of
+the code shows. Then the same is asked of each one found that would itself change, until nobody new appears. For
+each, say what it takes from the thing and whether it still gets that after the change: by a test where one
+holds it, by reading where none does.
 - One becomes wrong, outside the place being changed: *load-bearing* — save where a check tells it at once and
   the mending is mechanical, as a renamed function's callers.
 - Nobody, every place looked at: *local*.
