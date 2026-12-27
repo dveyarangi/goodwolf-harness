@@ -5,7 +5,6 @@
 - **state** open
 - **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** self-improvement: a rule
-- **asks** the person, 2026-12-27
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 1, last 2026-12-27T21:42Z
 
@@ -40,14 +39,13 @@ Tried the same day and no better: on six past changes the test as it stands was 
 five, its miss a false alarm over places outside nobody could look at. As worded the test can be carried out, by an
 agent that is asked for its conclusion and works as `/impact` says.
 
-Proposed by the agent, waiting on the person — **the list is dropped and the section stays as it is, with no
-number.** The counter-test already decides: *if it can be changed locally …, it is not load-bearing*, however many
-factors hold. What was missing is that nobody asked for the conclusion, which `/impact`'s closing section, drafted
-and not landed, does;
-an answer in writing to each point of the test, the role Хранитель's text, gives what the list did better, a
-conclusion another can check.
+The person, 2026-12-27: «я не просил менять правило несущести, я просил проверить импакт с ним.» So the list is
+dropped and the section stays as it is; what is tried is `/impact` with the section inside it, under
+[q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md).
+As the section stands its counter-test already decides — *if it can be changed locally …, it is not load-bearing* —
+however many factors hold: the agent's reading, which the person has not been asked to settle.
 
-Next: the person's word; the rung is a rule. The owner ticket,
+Next: whether that reading closes the question, once `/impact` is tried; the rung is a rule. The owner ticket,
 [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
 section is now the meta-principles' — where this is aligned is the person's to say.
 
