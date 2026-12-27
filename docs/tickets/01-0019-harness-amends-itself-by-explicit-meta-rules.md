@@ -1,7 +1,7 @@
 # The harness changes its own rules by stated meta-rules, not by judgement each time
 
 - **record of** what it intends to become
-- **Status:** Planned (unblocked 2026-10-25: self-improvement is the mechanism shape's, q-tt733j decision 1; the move to be planned)
+- **Status:** Partial (2026-12-27: `.0020`, `.0080` and `.0090` done; self-improvement being the mechanism shape's, q-tt733j decision 1, the move is to be planned)
 - **Type:** HITL
 - **Minted:** 2026-09-14
 - **Related:** [`/mechanism`](../../.agents/skills/mechanism/SKILL.md) holds this responsibility

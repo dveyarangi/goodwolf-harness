@@ -157,8 +157,7 @@ lines, nothing else.
   by a failing guard test, dependents unblocked.
 - A parent split into subtickets states the end-state that holds only when
   all children land.
-- Check a box only for work that satisfied it; a criterion satisfied early is
-  checked with a date.
+- Check a box only for work that satisfied it, with its date.
 - A criterion the person sets aside leaves the list for `Out of scope`, with
   who set it aside, the date and what it leaves unconfirmed; the ticket
   closes on the rest.
@@ -166,9 +165,6 @@ lines, nothing else.
 - In work a judge reads, a criterion on live behaviour names its judge as a role —
   someone who did not build it — never the person, unless what it asks is their own judgement. A
   judge's verdict is the box checked with its date and what was seen.
-</straw-dog>
-<straw-dog question="q-hrfk7l">
-- Every ticket includes a `/verify` criterion.
 </straw-dog>
 
 ### Pairing
@@ -181,5 +177,5 @@ sit in the same folder state. Pairing reads names alone.
 
 - Reference the architecture, ADRs, glossary, open questions and edge records;
   never restate them.
-- Date a criterion checked early and a status flip; beside the judge's passes, nothing else accretes.
+- Date a status flip; beside the judge's passes, nothing else accretes.
 - Wrap at ~100 columns, a judge's pass aside: it stands on one line.

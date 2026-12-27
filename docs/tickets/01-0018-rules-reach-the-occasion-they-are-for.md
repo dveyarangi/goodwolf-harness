@@ -1,7 +1,7 @@
 # Rules reach the occasion they are for
 
 - **record of** what it intends to become
-- **Status:** Planned (responsibility precedes)
+- **Status:** Partial (2026-12-27: `.0010` done; responsibility precedes the rest)
 - **Type:** HITL
 - **Minted:** 2026-09-06
 - **Depends on:** [01-0016 each-skill-owns-its-own-responsibility](./01-0016-each-skill-owns-its-own-responsibility.md)

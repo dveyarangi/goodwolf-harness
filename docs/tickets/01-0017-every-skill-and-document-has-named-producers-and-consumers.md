@@ -1,7 +1,7 @@
 # Every skill and document has named producers and consumers
 
 - **record of** what it intends to become
-- **Status:** Planned (scope precedes)
+- **Status:** Partial (2026-12-27: `.0030` done, `.0020` Partial, `.0040` Ready; scope precedes the rest)
 - **Type:** HITL
 - **Minted:** 2026-09-06
 - **Depends on:** [01-0011.0050 shape-checked](./done/01-0011.0050-shape-checked.md) (a proven

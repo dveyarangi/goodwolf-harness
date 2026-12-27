@@ -34,5 +34,5 @@ the web* are global practice; both are asked again at q-3cx2m3, which waits on
 Each of the five is still to be used once on real work here.
 
 Next: the ticket's pass over the five, behind
-[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md), Planned; nothing waits on
+[01-0016 each-skill-owns-its-own-responsibility](../tickets/01-0016-each-skill-owns-its-own-responsibility.md), Partial; nothing waits on
 the person until it is taken up.

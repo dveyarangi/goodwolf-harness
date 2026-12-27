@@ -1,7 +1,7 @@
 # Each skill owns its own responsibility
 
 - **record of** what it intends to become
-- **Status:** Planned (hierarchy, scope and the mechanisms' declaration precede)
+- **Status:** Partial (2026-12-27: `.0010` and `.0020` done, `.0030` In progress; hierarchy, scope and the mechanisms' declaration precede the rest)
 - **Type:** HITL
 - **Minted:** 2026-09-06
 - **Depends on:** [01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md) (settled

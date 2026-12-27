@@ -44,7 +44,7 @@ which rule governs where two meet
 who owns the straw dogs
 ([q-ktwi2e](q-ktwi2e-which-mechanism-is-responsible-for-the-straw-dogs.md)).
 
-Next: 01-0016 is Planned behind
+Next: the rest of 01-0016 stands behind
 [01-0014 scope-reads-the-same-everywhere](../tickets/01-0014-scope-reads-the-same-everywhere.md),
 [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) and
 [01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md); each

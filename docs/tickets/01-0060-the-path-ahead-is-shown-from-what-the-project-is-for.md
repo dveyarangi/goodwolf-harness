@@ -1,7 +1,7 @@
 # The path ahead is shown from what the project is for
 
 - **record of** what it intends to become
-- **Status:** Partial (2026-11-20: the end-state of q-huss2x's accepted `Where it stands`; its first slice done 2026-10-25)
+- **Status:** Partial (2026-11-20: the end-state of q-huss2x's accepted `Where it stands`; its slices `.0010` and `.0020` done 2026-10-25)
 - **Type:** HITL
 - **Minted:** 2026-10-23
 - **Related:** [01-0060.0010-what-the-path-shows-at-every-recall](./done/01-0060.0010-what-the-path-shows-at-every-recall.md) (its first slice)

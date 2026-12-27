@@ -1,7 +1,7 @@
 # A file that holds secrets is closed to agents
 
 - **record of** what it intends to become
-- **Status:** Ready (aligned 2026-11-26)
+- **Status:** Partial (2026-12-02: `.0010` and `.0050` done; `.0020`, `.0030` and `.0040` open)
 - **Type:** HITL
 - **Minted:** 2026-11-27
 - **Answers:** [q-v6bnoz how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context](../questions/q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
