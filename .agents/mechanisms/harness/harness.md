@@ -175,9 +175,11 @@ session's start and after a compaction, and a session reasons from that text wha
 has become. The mechanism's hook line, run by the hooks' wrapper before the store's hook,
 remembers per session the file's text as the session's context holds it, outside the tree beside
 the window's memory. In a host whose message hook reaches the agent, a message that finds the
-file other than the memory is shown, leading the store's own text, each passage that differs as
-it was and as it is now, and the memory moves — before the text is handed on, so a notice a host
-cut short is read on from the output the host saved, as its first lines say: one
+file other than the memory is shown each passage that differs, as it was and as it is now, and
+the memory moves — before the text is handed on, so a notice a host cut short is read on from the
+output the host saved, as its first lines say. The store's hook places the notice with its own
+text, leading it while short and after the window's opening when long, as the questions
+mechanism's doc has under *Delivery*. One
 change is shown once, several between two messages as one notice, and never a request to read
 the file again while the passages fit — the old text stays in the context, and adding to its end
 keeps what a re-read would replace *(proposed in session and agreed by the user, 2026-11-22;
