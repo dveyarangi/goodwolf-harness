@@ -5,6 +5,7 @@
 - **state** open
 - **owner** [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md)
 - **rung** self-improvement: a rule
+- **asks** the person, 2026-12-27
 - **opened** 2026-10-03T11:36:20Z
 - **struck** 1, last 2026-12-27T21:42Z
 
@@ -27,32 +28,26 @@ Asked by
 [q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md),
 whose `/impact` is to say *load-bearing* or *local*. The agent proposed on 2026-12-27 that the counter-test
 decide and the factors be what is looked at; the person asked how one is to tell it: «понять само "можно ли
-изменить это на месте, не понимая остального" как?». As worded it cannot be told: whoever has not seen the rest
-does not know there is one, which is the failure it is meant to catch.
+изменить это на месте, не понимая остального" как?». The agent held that as worded it cannot be told,
+since whoever has not seen the rest does not know there is one; the trial below says otherwise.
 
 Then: «как мы определяем "остальное", и как мы знаем можно ли изменить не затрагивая его?».
 
-**Decided, the person, 2026-12-27, once tried:** «да, но надо потестировать». **A list decides, not an impression.** *The rest* is
-whoever relies on what the thing is now, not the whole project. Those who name it are found by search. Those who
-rely on it without naming it are found by asking what it gives and to whom, first of the decision that made it:
-decision 55 said an entry's file name carries the question for whoever reads a listing, a reader no search of
-the code shows. Then the same is asked of each one found that would itself change, until nobody new appears. For
-each, say what it takes from the thing and whether it still gets that after the change: by a test where one
-holds it, by reading where none does.
-- One becomes wrong, outside the place being changed: *load-bearing* — save where a check tells it at once and
-  the mending is mechanical, as a renamed function's callers.
-- Nobody, every place looked at: *local*.
-- A place not looked at: *not clear*, never *local*.
+The agent proposed in its place a list: who relies on what the thing is now, and whether each still gets what it
+takes; a place not looked at is never *local*. The person, 2026-12-27: «да, но надо потестировать».
 
-No number of factors: a count errs both ways. A constant long in place for a reason nobody wrote down has two and
-nobody relies on it elsewhere; an endpoint one script outside calls has one and breaks that script. The list can
-be done again by another reader and set after the work against what was touched. It does not show a place nobody
-thought of.
+Tried the same day and no better: on six past changes the test as it stands was right in six of six, the list in
+five, its miss a false alarm over places outside nobody could look at. As worded the test can be carried out, by an
+agent that is asked for its conclusion and works as `/impact` says.
 
-Open: whether the list, tried, tells the two apart better than the entry file's test as it stands; no rule is
-written until it does.
+Proposed by the agent, waiting on the person — **the list is dropped and the section stays as it is, with no
+number.** The counter-test already decides: *if it can be changed locally …, it is not load-bearing*, however many
+factors hold. What was missing is that nobody asked for the conclusion, which `/impact`'s closing section, drafted
+and not landed, does;
+an answer in writing to each point of the test, the role Хранитель's text, gives what the list did better, a
+conclusion another can check.
 
-Next: the trial, laid out in the evidence; its result to the person. The owner ticket,
+Next: the person's word; the rung is a rule. The owner ticket,
 [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
 section is now the meta-principles' — where this is aligned is the person's to say.
 

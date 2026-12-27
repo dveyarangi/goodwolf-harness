@@ -32,3 +32,31 @@ named. Right on the last three: *local*. A judge that does not know which text a
 
 Known limits: one run each; every agent also receives today's entry file from the host, both texts alike; the
 cases were picked by the agent that proposed the list.
+
+## The trial's result: the list is no better — 2026-12-27
+
+Twelve answers, graded by a thirteenth agent that knew what followed each change and not which text an answer had.
+
+| the change | the test as it stands | the list | the better, to the grader |
+|---|---|---|---|
+| file names | load-bearing, the reader named | load-bearing, the reader named | the list, by a little |
+| the wait line | load-bearing, the tail foreseen as a possibility | load-bearing, the tail not seen | the test |
+| a name of one word | load-bearing, names of several words elsewhere asked about | the same, the place said not to have been looked at | the list, by a little |
+| 300 s | local | not clear, over places outside nobody could look at | the test |
+| bytes | local | local, on a condition | the test, by a little |
+| no event | local | local | a tie |
+
+The conclusion was right in six of six under the test and in five of six under the list. The list's answers were
+easier to check, each reader of the thing in a row of its own. The list's one miss is its own rule at work: a place
+not looked at is never *local*, and a place outside can nearly always be named.
+
+The role Хранитель's trial of `/impact`'s closing section, the same day, had the test in six runs more on three
+other changes, right in six of six; in one, two factors held and the counter-test made it local
+([evidence](q-xxoz5p.md)).
+
+So the test was not at fault. Each of the twelve was asked for the conclusion and gave it; of 87 plans that carry an
+impact section three say *load-bearing* ([evidence](q-74hzp7.md)).
+
+Limits, beside those written before: the list's advice to read the decision that made the thing came from the
+file-names case, so that case is no fair trial of it; that an agent asked judges right does not show that one at
+work, not told it is judging, does.
