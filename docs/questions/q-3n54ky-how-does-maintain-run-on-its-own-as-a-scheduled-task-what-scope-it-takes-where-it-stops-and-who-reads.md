@@ -4,7 +4,7 @@
 - **part of** q-7ld3wt
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-12-09: both slices built; the sweep (0100) runs nightly, its judged runs of 2026-11-21, 11-23 and 12-08 failed narrow; closes with 0100, after the person's word on the checks q-hh7trc asks
+- **lean** 2026-12-09: both slices built; the sweep (0100) runs nightly, its judged runs of 2026-11-21, 11-23 and 12-08 failed narrow; closes with 0100, after the person's word on the two wordings q-hh7trc asks
 - **opened** 2026-10-25T19:00:27Z
 - **struck** 0, last 2026-10-25T18:21Z
 
@@ -36,13 +36,17 @@ Open, each in a question of its own: whether the sweep holds, judged on a night 
 whether a pass takes the role that holds the maintenance —
 [q-m2dquq](q-m2dquq-does-a-pass-with-no-person-take-the-role-that-holds-the-maintenance.md);
 what a pass reads and tells the next —
-[q-tug2bm](q-tug2bm-what-does-a-pass-with-no-person-read-of-a-tree-and-what-does-it-tell-the-next-pass-of-what-was-read-and.md).
+[q-tug2bm](q-tug2bm-what-does-a-pass-with-no-person-read-of-a-tree-and-what-does-it-tell-the-next-pass-of-what-was-read-and.md);
+who says that a pass with no person is one, to a script that holds its caller to what started it —
+[q-mn6pam](q-mn6pam-who-says-that-a-pass-with-no-person-is-one-where-a-script-holds-its-caller-to-what-started-it.md).
 Open here alone: whether the server ever starts `/maintain` (evidence: *As it stood before the form*).
 
-Next: the person's word on the two checks q-hh7trc how-does-a-pass-with-no-person-sweep asks, a
-night run judged under them, then `/verify` and the close of
+Next: the person's word on the two wordings of `/maintain` q-hh7trc how-does-a-pass-with-no-person-sweep
+asks, the two checks being built since 2026-12-09; a night run judged under them, then `/verify` and the close of
 [01-0011.0110.0100 a-pass-with-no-person-sweeps-new-decisions](../tickets/01-0011.0110.0100-a-pass-with-no-person-sweeps-new-decisions.md).
-Nothing here waits on the person; what does for the sweep stands in q-hh7trc.
+Nothing here waits on the person; what does for the sweep stands in q-hh7trc
+how-does-a-pass-with-no-person-sweep, and of who says a pass is one in q-mn6pam
+who-says-that-a-pass-with-no-person-is-one.
 
 ## Decisions
 
