@@ -60,8 +60,8 @@ class TheEntryFileUnderASession(RepositoryCase):
         self.assertEqual(
             "entry file changed: AGENTS.md differs from the text your context holds — 1 passage, below as it "
             "was and as it is now. Read `was` as replaced by `now`; the rest of the file stands as your context "
-            "holds it. Where this text is cut short, its whole stands at the head of the output the host saved: "
-            "read it there, or read AGENTS.md again.\n"
+            "holds it. Where this text is cut short, its whole stands in the output the host saved: read it "
+            "there, or read AGENTS.md again.\n"
             "\n"
             "1. under `## General rules`\n"
             "was:\n"

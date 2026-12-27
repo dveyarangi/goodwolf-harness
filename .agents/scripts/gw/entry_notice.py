@@ -165,9 +165,10 @@ def _notice(passages: list[Passage]) -> str:
     head = (
         f"entry file changed: {ENTRY_FILE} differs from the text your context holds — {count} as it was and "
         "as it is now. Read `was` as replaced by `now`; the rest of the file stands as your context holds it. "
-        # A host that saves a long hook output to a file leaves only its head in context; the
-        # count above and this sentence are within that head.
-        "Where this text is cut short, its whole stands at the head of the output the host saved: read it "
+        # A host that saves a long hook output to a file leaves only its beginning in context, and
+        # the store's hook stands a long notice after its window's opening: the count above and
+        # this sentence open the notice, so whatever a cut leaves of it says where the rest is.
+        "Where this text is cut short, its whole stands in the output the host saved: read it "
         f"there, or read {ENTRY_FILE} again."
     )
     return "\n\n".join([head, *(_said(number, passage) for number, passage in enumerate(passages, 1))])
