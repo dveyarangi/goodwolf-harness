@@ -179,7 +179,7 @@ one table stands *(decision 1)*. Not built: `inject_rules.py --settings` shows `
 the values `passes.py` holds, with a row of the local rules over them, are in no table. The
 table's form is the format shelf's and its script the mechanism-shape mechanism's, both in Метод's
 zone, and the values' declaring is delivery's, in Практика's: the build is handed to Метод with
-the person's words, Практика told. The edge's record names it under *Concerns* until it is built.
+the person's words, the split with Практика Метод's to agree. The edge's record names it under *Concerns* until it is built.
 
 ## Decisions
 
