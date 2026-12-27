@@ -38,10 +38,11 @@ has one place in a target, so in the entry file the test leaves its own section 
 [01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md) lays the sections out.
 Not: this mechanism declared now with the one rule — a declaration must name a skill it owns, and it has
 none, beside a name and a record the person has not settled. Not: the practice's rules file or delivery's
-— the test bears on all the work, *with no pointer to development*. The rule lands once the person has
-settled its wording
-([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md))
-and it is tried on a fresh agent.
+— the test bears on all the work, *with no pointer to development*. Its text is the
+entry file's section word for word: the person, 2026-12-27, «я не просил менять правило несущести»
+([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md)).
+The rule lands once the person has taken `/impact`'s new text, whose last section, *Conclusion*, is where the
+copy goes; the move of the section within the entry file is shown to them before it lands.
 
 Open: the mechanism's name; the record it keeps — the method's glossary, the entry contract's
 history, or another; and the skill it owns, which its declaration must name. `/impact` is a candidate, the
