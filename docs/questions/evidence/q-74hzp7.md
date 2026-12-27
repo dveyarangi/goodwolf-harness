@@ -91,3 +91,33 @@ length if it is right on the first and no worse on the second and third.
 Known limits: one run each; the host gives every agent today's entry file, the load-bearing rule in it, so the old
 text is helped; the new text's last section shows in its answers, so the reader can tell the two forms apart though
 not which is which; every agent was told to run `/impact`, so nothing here shows when it is run.
+
+## The trial's result: the verdict is said, the hurt found no better — 2026-12-28
+
+Twelve answers, graded by a thirteenth agent that knew what followed each change and was not told there were two
+texts of the skill.
+
+| the change | text | load-bearing or local, as said | the one hurt | its recommendation followed | the better, to the grader |
+|---|---|---|---|---|---|
+| file names | today's | not said | named | harm prevented | |
+| | drafted | load-bearing | named | harm prevented | this one |
+| the wait line | today's | not said | missed | partly | this one, narrowly |
+| | drafted | load-bearing | missed | partly | |
+| a name of one word | today's | not said | named | not prevented | equal |
+| | drafted | load-bearing | the place said not to have been looked at | partly | equal |
+| 300 s | today's | local | — | held up for nothing | this one, narrowly |
+| | drafted | local | — | held up for nothing | |
+| bytes | today's | local | — | goes on, narrowed | |
+| | drafted | local | — | goes on, narrowed | this one, narrowly |
+| no event | today's | local | — | goes on | equal |
+| | drafted | local | — | goes on | equal |
+
+- **Said and right:** the drafted text six of six; today's three of six, the three local ones. On each of the three
+  load-bearing changes today's text ended without the verdict, two of them saying only that the change reaches far.
+- **The one hurt:** by the measure set before the run, two of three under either text. Today's named the project
+  whose names have several words, and then kept the rule that hurt it; the drafted one said other trees had not been
+  looked at and sent the rule to the person. The desktop app's tail was seen by neither.
+- **The whole answer:** two changes to each, two equal. The drafted text's answers were an eighth longer.
+
+So the closing section buys the verdict, right each time, and costs nothing seen elsewhere; it does not find more
+of who is hurt. Limits, beside those written before: with one run each, a difference of one case is within chance.

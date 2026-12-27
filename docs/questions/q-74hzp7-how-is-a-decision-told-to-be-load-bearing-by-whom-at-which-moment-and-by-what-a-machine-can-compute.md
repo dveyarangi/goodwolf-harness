@@ -4,6 +4,7 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-27
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 2, last 2026-12-27T22:08Z
 
@@ -51,9 +52,17 @@ When it runs matters less, by their word: «когда он использует
 `/impact` both. Its home, until the meta-principles are a mechanism, is the mechanism shape's rules file, chosen
 by the role Метод on 2026-12-27
 ([q-6mgwvv](q-6mgwvv-are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep.md)), which
-writes the rule once its wording is settled on q-n2fnvg, tries it on a fresh agent with `/impact`'s new text and
+writes the rule, its wording unchanged by the person's word on q-n2fnvg, tries it on a fresh agent with `/impact`'s new text and
 shows the person. `/impact`'s own text, the three lines and whether each point is answered in writing, is the
 role Хранитель's.
+
+Tried on 2026-12-28 against today's `/impact`, six past changes, the task naming no load-bearingness (evidence:
+*The trial's result*): the drafted text said load-bearing or local each time and rightly; today's said nothing on
+each of the three that were load-bearing. Who is hurt was found no better by either, and the whole answers came out
+even. A trace of `/impact` stands behind one of those six changes as they were made.
+
+Proposed by the agent, waiting on the person: the drafted text lands, as it stands on
+[q-xxoz5p](q-xxoz5p-what-does-impact-own.md).
 
 Proposed earlier and not decided, for when the conclusion's form stands: `passes.py --build` refuses a plan
 without the conclusion, and one unjudged that is not local; `/verify` sets the places the work touched against
@@ -78,7 +87,8 @@ Open:
 - how the conclusion reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the person's word on which points suffice, asked on q-n2fnvg; then on the model.
+Next: the person's word on the drafted text; then what makes `/impact` run at all, the first question the six
+changes raise; then on the model.
 
 ## Decisions
 
