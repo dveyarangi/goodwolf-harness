@@ -5,6 +5,7 @@
 - **state** open
 - **owner** [01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../tickets/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md)
 - **rung** self-improvement: the method, development: load-bearing
+- **asks** the person, 2026-12-27
 - **opened** 2026-12-24T21:58:43Z
 - **struck** 0, last 2026-12-24T21:58Z
 
