@@ -43,20 +43,26 @@ The person's process, 2026-12-25, their thinking and not a decision: `/impact` i
 complexity is judged, the result is its complexity and whether it is load-bearing, or subtasks with a supposed
 complexity each; by that the archetype and the model are chosen (evidence: *The person's process*).
 
-Proposed by the agent, 2026-12-25; the person, 2026-12-27, asked whether to build it, chose to discuss the
-process first («Сначала обсудим»): `/impact` applies the entry file's test, one list
-and not two, and ends with a verdict the plan carries — *load-bearing*, *local* or *not seen through*, each
-with what was found on the test's points. `passes.py --build` refuses a plan without the verdict, and one
-unjudged whose verdict is not *local*. The verdict may be raised at any later step, and `/verify` sets the
-places the work touched against those it named. It would be built on
-[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md).
+**Decided, the person, 2026-12-27:** `/impact` ends with its conclusion, three lines — load-bearing or local
+and why; what is still not clear; the parts to split it into and the complexity expected of each (decision 1).
+When it runs matters less, by their word: «когда он используется не так важно».
 
-**What the plan's verdict would miss.** Of the 17 entries an unexpanded shape was the main cause of, five
-happened with a plan; seven where an answer or a recommendation was put to the person; five at neither
-(evidence: *Where the seventeen happened*). So the judgement is first due where the person's process puts it,
-as a task is taken. Proposed in place of the plan alone, not decided: it is written on the question the work
-stands on, beside the `rung` it gives a ground to; the store refuses to mark a question as asking the person
-until it is there; a plan takes it over and may raise it.
+Proposed by the agent, 2026-12-27, waiting on the person — how the test reaches the one judging. The test stays
+in the entry file alone, which every session holds, its other rules using the word. `/impact` names it and asks
+an answer in writing to each of its points and to the counter-test, with what was looked at, or *not looked*,
+which goes to the second line. Its own list keeps where to look and holds no test. Not: a second copy of the
+test in `/impact`; nor yet an installed block there, the test's home being the meta-principles' rules file by
+the person's decision and that mechanism not made
+([01-0017.0080](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md)) — it is what to turn to if a
+trial on fresh agents shows points skipped.
+
+Proposed earlier and not decided, for when the conclusion's form stands: `passes.py --build` refuses a plan
+without the conclusion, and one unjudged that is not local; `/verify` sets the places the work touched against
+those it named. A plan alone would have been the moment in five of the seventeen entries an unexpanded shape
+caused; seven more happened where an answer was put to the person (evidence: *Where the seventeen happened*).
+It would be built on
+[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md);
+`/impact`'s text is the role Хранитель's to write.
 
 Said against the person's process, with it: the archetype is what starts the agent
 ([q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decision 5), so complexity picks
@@ -65,14 +71,22 @@ things, how far a mistake travels and how much is still not seen.
 
 Open:
 
-- at which moment it is told: as the task is taken, or in the plan alone — put to the person 2026-12-27;
+- which points suffice, and what decides where they disagree,
+  [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md);
 - what holds it where nothing is asked and no plan is written, five of the seventeen;
 - what a machine can count: what stands on a thing, once that relation can be extracted,
   [q-qdydm2](q-qdydm2-does-every-record-name-as-one-core-rule-who-writes-it-and-who-reads-it-each-at-which-moment-and-whether.md);
   the boundaries a change crosses, where a tree maps its zones or modules to paths;
-- how the verdict reaches the choice of a model,
+- how the conclusion reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the person's word on the moment, then on what the verdict says, then on the model it picks.
+Next: the person's word on how the test is delivered, then on which points suffice, then on the model.
+
+## Decisions
+
+1. `/impact` ends with three lines: load-bearing or local and why; what is still not clear; the parts to split
+   it into and the complexity expected of each — the user, 2026-12-27, asked whether the three lines are enough
+   or something else belongs there: «да, но какую конкретно доставку правила несущести ты предлагаешь?». Not:
+   the first line alone, by which a judge is called and nothing is split or given a model.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)
