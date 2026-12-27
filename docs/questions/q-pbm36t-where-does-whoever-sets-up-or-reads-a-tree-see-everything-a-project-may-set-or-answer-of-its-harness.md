@@ -174,9 +174,17 @@ the decided values and reads from `GW_ARCHETYPE` what started the agent; a row t
 `program: breaker=1 · judge=always`, stands over them, and a tree whose values are the decided
 ones carries none.
 
-Found by the pass with no person, 2026-12-26, and asked of the person with the first: the edge's
-record promises "every setting the tree has" in the one table and its *Concerns* excepts the dial
-alone, while the archetypes' values — settings by q-p4sdnv's decision 5 — stand in no table and
-`inject_rules.py --settings` shows none of them. Either the record excepts them as it does the
-dial, the table staying as built, or the table shows them, which is work to build; the record is
-not touched until the person says which.
+The settings table shows the archetypes' values, and the edge's promise of every setting in the
+one table stands *(decision 1)*. Not built: `inject_rules.py --settings` shows `debug` alone, and
+the values `passes.py` holds, with a row of the local rules over them, are in no table. The
+table's form is the format shelf's and its script the mechanism-shape mechanism's, both in Метод's
+zone, and the values' declaring is delivery's, in Практика's: the build is handed to Метод with
+the person's words, Практика told. The edge's record names it under *Concerns* until it is built.
+
+## Decisions
+
+1. The settings table shows the archetypes' values, and the promise of every setting the tree has
+   in one table stands — the user, 2026-12-27, asked which side gives way, the edge's record
+   promising every setting in the table while the archetypes' values stand in none: «Таблица их
+   показывает. Обещание остаётся». Not: the record excepting them as it does the dial, the table
+   staying as built.

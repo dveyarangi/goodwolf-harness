@@ -55,6 +55,10 @@ rule stands in the agent's hands</straw-dog>.
 - [q-ggpx2r what-does-the-practice-mechanism-own](../questions/q-ggpx2r-what-does-the-practice-mechanism-own.md)
   — the dial as a setting waits on the ladder mechanisms' declaring it; until then the dial is
   set as L2 — the dials — and not through the table.
+- [q-pbm36t where-does-whoever-sets-up-or-reads-a-tree-see-everything-a-project-may-set-or-answer-of-its-harness](../questions/q-pbm36t-where-does-whoever-sets-up-or-reads-a-tree-see-everything-a-project-may-set-or-answer-of-its-harness.md)
+  — the values an archetype holds, how many blocking passes trip the breaker and when a judge is
+  needed, are settings the table does not show yet; the promise of every setting stands and the
+  table is to show them (the user, 2026-12-27).
 
 ## Roadmap
 
