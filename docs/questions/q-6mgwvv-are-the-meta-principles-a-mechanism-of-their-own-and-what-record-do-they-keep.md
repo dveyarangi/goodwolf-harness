@@ -6,7 +6,7 @@
 - **owner** [01-0017.0080 the-meta-principles-are-a-mechanism](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:59Z
-- **struck** 0, last 2026-10-25T22:48Z
+- **struck** 1, last 2026-12-27T21:38Z
 
 ## Where it stands
 
@@ -26,11 +26,31 @@ Planned, answers it: the mechanism declared with its doc, its rules file and a r
 its rules reach the entry file as its block, and a fresh agent names no principle lost; the
 glossary's *Meta-rule* straw dog rewritten to what is true.
 
-Open: the mechanism's name and the record it keeps — the method's glossary, the entry contract's
-history, or another — both left by the ticket to its align. Several of its principles stand in
-the entry file today as straw dogs bound to other open questions, and its rule list cites v129's
+**The test of load-bearing waits for it in another's file** *(the role Метод, 2026-12-27)*. The person
+decided that the test stands in the entry file and in `/impact` both, one text the installer copies
+([q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md)
+decision 2), so it needs a rules file before this mechanism has one. Until then its home is the mechanism
+shape's, `.agents/mechanisms/mechanism-shape/mechanism-shape.rules.md`: a rule of its own there, wrapped as
+a straw dog bound here, targeting `AGENTS.md` and `.agents/skills/impact/SKILL.md`. That mechanism is
+always on, so every tree gets the rule, as every tree is to get the principles. What it costs: a mechanism
+has one place in a target, so in the entry file the test leaves its own section and stands under
+*Project-local*, beside R7 *a project's answers live in its local file*, until
+[01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md) lays the sections out.
+Not: this mechanism declared now with the one rule — a declaration must name a skill it owns, and it has
+none, beside a name and a record the person has not settled. Not: the practice's rules file or delivery's
+— the test bears on all the work, *with no pointer to development*. The rule lands once the person has
+settled its wording
+([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md))
+and it is tried on a fresh agent.
+
+Open: the mechanism's name; the record it keeps — the method's glossary, the entry contract's
+history, or another; and the skill it owns, which its declaration must name. `/impact` is a candidate, the
+test standing in it, against the person's lean of 2026-11-21, one research mechanism holding `/impact` and
+`/discover` ([q-xxoz5p](q-xxoz5p-what-does-impact-own.md),
+[q-uj5v4t](q-uj5v4t-what-does-discover-own.md)). All three are left to the ticket's align. Several
+of its principles stand in the entry file today as straw dogs bound to other open questions, and its rule list cites v129's
 lines, which have moved since.
 
 Next: [01-0017.0040 the-entry-file-has-a-section-per-owner](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md),
 Ready, lands first; then this ticket's align, whose decisions are the person's, its rungs being
-load-bearing and the method; nothing waits on the person before then.
+load-bearing and the method. No decision here waits on the person before then.
