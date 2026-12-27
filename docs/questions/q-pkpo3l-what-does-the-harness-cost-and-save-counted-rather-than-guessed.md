@@ -11,7 +11,7 @@
 
 ## Where it stands
 
-What the harness costs — the tokens and the person's turns a unit of work takes — and what it saves
+What the harness costs — the tokens and the person's turns the work takes — and what it saves
 an agent arriving cold, counted from the hosts' own records rather than guessed. Its ticket,
 [01-0010.0168 the-harness-measures-what-it-costs-and-saves](../tickets/01-0010.0168-the-harness-measures-what-it-costs-and-saves.md),
 is In progress, its align held in decisions 1 and 2.
