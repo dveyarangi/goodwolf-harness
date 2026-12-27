@@ -22,16 +22,14 @@ Settled on the ticket, 2026-09-28: it folds into
 [01-0011.0100.0050 a-question-branches-before-it-is-answered](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md),
 Planned, as one of its branch instruments.
 
-Stale since `/spec` went
-([01-0016.0010's plan](../rfc/done/01-0016.0010-a-question-is-its-works-working-document.md)):
-this question's words and the ticket's criterion that a load-bearing shape is recommended *a
-spec*. The entry file now routes load-bearing work to an align on its question and mechanical work
-to tickets, a straw dog bound to
-[q-ggpx2r](q-ggpx2r-what-does-the-practice-mechanism-own.md); the rewording belongs to
-[01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md) at its next touch.
+*Spec* went with `/spec` ([01-0016.0010's plan](../rfc/done/01-0016.0010-a-question-is-its-works-working-document.md)).
+The entry file routes load-bearing work to an align on its question and mechanical work to tickets, a straw dog
+bound to [q-ggpx2r](q-ggpx2r-what-does-the-practice-mechanism-own.md), so what the person decided on 2026-12-27
+answers most of this: `/impact` ends with load-bearing or local, what is not clear, and the parts
+([q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md)
+decision 1). The ticket is brought to it.
 
-Open: the shapes `/impact` chooses among, once *spec* is gone, and how its verdict reaches
-`/ticket` and `/plan`.
+Open: how `/ticket` and `/plan` read the three lines.
 
 Next: the ticket's `/plan`, inside
 [01-0011.0100.0050 a-question-branches-before-it-is-answered](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md)'s;

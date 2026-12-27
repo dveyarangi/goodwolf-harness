@@ -24,15 +24,27 @@ Agreed so far: the section belongs to the meta-principles' mechanism, with no po
 decision 2)*. The section's other loose end, its domain example, is no longer here: it travels with
 [q-hrfk7l](q-hrfk7l-which-rules-does-delivery-take-from-the-entry-file-the-ring-its-ladder-and-the-homes-of-decisions.md).
 
-Proposed by the agent, 2026-12-27, asked by
+Asked by
 [q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md),
-whose `/impact` is to say *load-bearing* or *local*: **the counter-test decides, and the factors are what is
-looked at to answer it.** No number: a count errs both ways. A constant long in place for a reason nobody wrote
-down has two factors and is changed locally; an endpoint one script outside calls has one, the boundary, and
-breaks it. A factor not looked at leaves the counter-test unanswered, and a thing unanswered is never *local*.
+whose `/impact` is to say *load-bearing* or *local*. The agent proposed on 2026-12-27 that the counter-test
+decide and the factors be what is looked at; the person asked how one is to tell it: «понять само "можно ли
+изменить это на месте, не понимая остального" как?». As worded it cannot be told: whoever has not seen the rest
+does not know there is one, which is the failure it is meant to catch.
 
-Open: a number of factors; a set that suffices alone; or the threshold left to judgement, the
-counter-test deciding.
+Proposed instead, by the agent, waiting on the person — **a list decides, not an impression.** Say what exactly
+changes; look for who relies on it, in the places `/impact` names and outside the repository; for each found, say
+whether it becomes wrong if this changes and it is left as it is.
+- One becomes wrong, outside the place being changed: *load-bearing* — save where a check tells it at once and
+  the mending is mechanical, as a renamed function's callers.
+- Nobody, every place looked at: *local*.
+- A place not looked at: *not clear*, never *local*.
+
+No number of factors: a count errs both ways. A constant long in place for a reason nobody wrote down has two and
+nobody relies on it elsewhere; an endpoint one script outside calls has one and breaks that script. The list can
+be done again by another reader and set after the work against what was touched. It does not show a place nobody
+thought of.
+
+Open: whether the list decides; else a number of factors, or a set that suffices alone.
 
 Next: the person's word on the proposal; the rung is a rule, at the self-improvement dial. The owner ticket,
 [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
