@@ -53,7 +53,7 @@ Proposed next, the keeper's: no shape for core from this run, three of whose sev
 a second round with those limits in the program, then the shape.
 
 Open: whether core ships such a cut, as a role's declared files and rights or otherwise; whether rules
-for writing code, now installed in `/implement` beside the hold and the commit, want a home such an
+for writing code, now installed in `/implement` beside the hold, want a home such an
 agent can be given alone; who must read its reports, and by when.
 
 Next: a round of DriftSense's agent with its limits held by a program; then a shape is put to the

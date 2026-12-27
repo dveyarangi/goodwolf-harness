@@ -50,6 +50,11 @@ needs it and at what act, both withdrawn 2026-12-25:
   the file.
 Other ways: the second part alone; or the file as it is.
 
+A cut that needs none of the three, proposed 2026-12-27 and waiting on the person: R7, a project's answers live
+in its local file, leaves `/verify` and stays in the entry file, which the session running `/verify` holds
+already. It was put there on purpose, for the moment a drifted block is found (the plan of 2026-09-10); what
+is lost is the reminder at that moment.
+
 Open: what bounds the rule set as a whole; whether a rule that keeps failing may be removed rather
 than reworded, which the register now refuses; who reads for what need no longer exist, and when.
 
