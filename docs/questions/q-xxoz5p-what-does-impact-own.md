@@ -45,13 +45,14 @@ looked at said once, in the second line.
 
 Open:
 - Which mechanism owns `/impact` — the lean above.
-- The first line's form follows the test's: [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone asks the person whether a list of who relies
-  on the thing decides, in place of the points; until it is answered the line is a straw dog bound
-  to it, and the text says nothing of which answer decides.
+- The first line's form follows the test's: [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone has the person's word of 2026-12-27
+  that a list of who relies on the thing decides, once tried, and its trial is not yet run. Until
+  it is, the line is a straw dog bound to it and says nothing of which answer decides; should the
+  list stand, the line names who becomes wrong, and a place not looked at stands in the second.
 - What the complexity is given in follows [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md) how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the; in the trial it came as words that mixed
   effort, risk and who decides.
 
-Next: the person sees the text. It lands after [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) is answered and the copy exists, tried once more
+Next: the person sees the text. It lands after [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md)'s trial is told to the person and the copy exists, tried once more
 together with the copy on a fresh agent.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
