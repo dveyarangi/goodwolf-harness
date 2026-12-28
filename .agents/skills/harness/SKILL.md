@@ -155,7 +155,7 @@ one the agent settles and reports, and they set where that line runs</straw-dog>
 Then what the install needs from them, one ask to a reply and the next only once it is answered,
 never saying what is still to come: each ladder of the entry file's *Autonomy* as its lines alone,
 without the rungs' names, numbered, the line it proposes marked ✋, and one sentence: below it the
-agent acts on its own, at it shows them first, above it they decide — the person naming the line
+agent acts on its own, at it and above it they decide — the person naming the line
 for ✋; their way of working with git, asked as where finished work goes, numbered, in their
 terms<straw-dog question="q-2djjb2"> — *1. straight into the shared repository, always
 current on any machine; 2. the agent prepares it, they look and let it in; 3. it stays on this
