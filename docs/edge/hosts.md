@@ -42,6 +42,11 @@ Where the window does not reach the agent, a session sees another's hold only wh
 window itself, as the entry file's rule asks, and the refusal at a hold is the one
 stop that needs no window.
 
+**Promised to whoever writes from one session to another**: a message that does not end with the line
+saying what its sender waits for is refused before it is sent, and the agent reads the line's form and
+the messages shelf — in each host whose call before a send the questions mechanism's shelf wires, list
+or none. Where the check fails, the message goes. In a host with no such call the shelf alone holds it.
+
 **Promised to a project that keeps a list of the files that hold secrets**:
 an agent's call that names a listed file — a read, a search, a change, a shell
 command — is refused before it runs, and the agent reads the host's own words or the reason, by
@@ -155,6 +160,9 @@ Each host's own document names its own parts.
 - <straw-dog question="q-5jcptm">An edit to a file a mechanism controls is refused
   while the skill it names is not loaded in the session — **⚠ unguarded**: the guard is not
   built</straw-dog>
+- In a host whose call before a send is wired, a message to another session without its wait line is
+  refused, and a check that fails lets it pass — *validated by:*
+  `.agents/scripts/gw/test/test_before_send.py`; the wrapper, `.agents/scripts/gw/test/test_hook.py`
 - In a tree that keeps a list of the files that hold secrets, an
   agent's call that names a listed file is refused before it runs — *validated by:*
   `.agents/scripts/gw/test/test_before_tool.py`; the wiring,
