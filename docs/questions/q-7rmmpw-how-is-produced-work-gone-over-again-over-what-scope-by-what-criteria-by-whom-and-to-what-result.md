@@ -9,7 +9,7 @@
 - **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
 - **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
-- **struck** 6, last 2026-12-16T16:01Z
+- **struck** 7, last 2026-12-28T04:55Z
 
 ## Where it stands
 
@@ -26,6 +26,13 @@ A judge is asked for only where the work takes a load-bearing decision or could 
 `passes.py` keeps the passes, stops them at the breaker, and lets `/implement` build no plan edited
 since its judge cleared it. A program's agent's work always has a judge *(the user, 2026-12-25,
 decision 6 of [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md))*.
+
+The entry file's line is to hold the main rule, its moment and a pointer to a skill, and the skill who
+needs a judge and how one is started *(the user, 2026-12-28, decision 3)*. Drafted and shown to the
+person that day, neither landed: the line, and a skill `/judge` that no mechanism claims yet, holding
+what the line held and the value for a program's agent. Once they land, the delivery steps' own words
+on when a plan is judged are the role Практика's to point at the skill, and how a changed rule is tried
+the role Метод's.
 
 Built for a program's agent alone, which is refused a plan no judge cleared; elsewhere nothing sees a
 judge that was due and never started, and outside `/plan` and `/verify` no
@@ -72,6 +79,14 @@ decisions wait on the person.
    [general rules](../../AGENTS.md#general-rules), v158, 2026-12-16, beside `/plan` and `/verify` at 26b6ca4f.
    Narrowed 2026-12-25 by decision 6 of q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles:
    for a program's agent, always.
+
+3. The entry file's line is overloaded: who needs a judge and how one is started go into a skill; the
+   entry file keeps the main rule, its moment and a pointer to the skill — the user, 2026-12-28, shown
+   the line with the words for a program's agent added and each of its sentences explained, and advised
+   a thinner line that kept who the judge is and what it is given: «нет, это перегруз. кому нужен судья
+   и как его запускать надо положить в навык. в ентри файле оставить основное правило, момент и
+   указание на навык». Not: the words for a program's agent added to the line; nor who the judge is and
+   what it is given kept in the entry file.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its
