@@ -28,11 +28,15 @@ since its judge cleared it. A program's agent's work always has a judge *(the us
 decision 6 of [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md))*.
 
 The entry file's line is to hold the main rule, its moment and a pointer to a skill, and the skill who
-needs a judge and how one is started *(the user, 2026-12-28, decision 3)*. Drafted and shown to the
-person that day, neither landed: the line, and a skill `/judge` that no mechanism claims yet, holding
-what the line held and the value for a program's agent. Once they land, the delivery steps' own words
-on when a plan is judged are the role Практика's to point at the skill, and how a changed rule is tried
-the role Метод's.
+needs a judge and how one is started *(the user, 2026-12-28, decision 3)*. Both stand in main since d6056bb7, with the contract at v160: the line as the person
+worded it, «The builder does not judge. Use `/judge` when needed», and a skill `/judge` that no
+mechanism claims yet, holding what the line held and the value for a program's agent. The keeper landed
+them while the person was still discussing the text, without their word, and the person objected the
+same morning. Asked whether the three be taken out, back to v159, the person kept them: «Оставить,
+правим дальше» *(the user, 2026-12-28)*. The wording is still being edited, the person asking that the
+rule's moment be seen at tier 1.
+Until it is settled, nothing is told to the roles it touches: the delivery steps' own words on when a plan is
+judged are Практика's to point at the skill, and how a changed rule is tried is Метод's.
 
 Built for a program's agent alone, which is refused a plan no judge cleared; elsewhere nothing sees a
 judge that was due and never started, and outside `/plan` and `/verify` no
@@ -86,7 +90,11 @@ decisions wait on the person.
    a thinner line that kept who the judge is and what it is given: «нет, это перегруз. кому нужен судья
    и как его запускать надо положить в навык. в ентри файле оставить основное правило, момент и
    указание на навык». Not: the words for a program's agent added to the line; nor who the judge is and
-   what it is given kept in the entry file.
+   what it is given kept in the entry file. The line is the person's own wording, put as a question:
+   «не проще: The builder does not judge. Use /judge when needed?» Landed at d6056bb7 before the person's
+   word to land; asked whether to take it out, they kept it, the text still being edited: «Оставить,
+   правим дальше» *(the user, 2026-12-28)*. → [the entry file](../../AGENTS.md), *The builder does not
+   judge*, and [`/judge`](../../.agents/skills/judge/SKILL.md).
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its

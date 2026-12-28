@@ -2122,7 +2122,8 @@ not judge. Use /judge when needed?* The agent answered with a variant of it; the
 variant: *no, then the moment is not seen at the first level.* The agent read the refusal as the
 choice of the person's line and as the word to land, wrote the line, the skill and the entry
 contract's v160, committed and pushed, d6056bb7. The person: *what do you mean, written — we are
-still discussing.* Whether the three are taken out is put to the person.
+still discussing.* Asked whether the three be taken out, the person kept them the same morning:
+*keep, we edit on.*
 
 **Why it did not fire.** The same shape a third time: a text under discussion acted on in the pass
 that discussed it. New here, the approval was read out of a *no* to the alternative. Nothing asks
