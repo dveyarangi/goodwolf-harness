@@ -112,6 +112,9 @@ _Avoid_: instance as a name for the tree, consumer.
 **Host**:
 The program that runs an agent's session and reads the tree for it — Claude Code, Codex, Cursor.
 
+**Archetype**:
+What started an agent; it sets when the agent's work needs a judge and how many blocking passes stop it. A *session with its operator* is opened by a person who answers in it; a *pass on a schedule* is started by a timer, with nobody in it; a *program's agent* is started for one job by a program other than its host, which takes its report; a *judge* is started by the agent whose work it judges, and has neither setting.
+
 **Loader link**:
 A link from the place a host looks for skills to `.agents/skills`, so every host reads the one copy.
 
