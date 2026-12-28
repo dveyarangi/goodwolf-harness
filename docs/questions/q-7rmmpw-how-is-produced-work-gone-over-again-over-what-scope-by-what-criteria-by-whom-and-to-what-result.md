@@ -47,13 +47,16 @@ Proposed, for an opinion and not decided: a judging mechanism with kinds of judg
 principle, how a judge is made to happen, and settings such as the check before a finding that a
 thing cannot be done *(the person, 2026-11-21)*.
 
-Waiting on the person: whether core takes DriftSense's `/peer-review`, the review of a page that carries
-a finding by a session holding none of the project's reasoning (evidence: *DriftSense offers its
-`/peer-review` skill to core — 2026-12-15*). One: core keeps it as a case here and takes it when a second
-project has used it and its gaps are answered — what counts as an exhibit, whether the person may
-waive it, where its folder lives; the skill goes on in DriftSense meanwhile. Two: core takes it now, the
-gaps answered first, every project paying for its description in every session. Three: core declines
-it. Leaning to the first: one real use, in one project.
+Waiting on the person: whether core takes DriftSense's way of judging through exhibits, offered as its
+`/peer-review` skill (evidence: *`/peer-review` is judging through exhibits, not the review of a page —
+2026-12-28*, the person's correction of the record of 2026-12-15). An exhibit is what a reader is given
+to understand the work from; its judge is a session of its own, given the exhibit as its readers get
+it and every input with its origin, and denied the reasoning that made it. One: `/judge` takes the
+approach as its way for an exhibit, its description unchanged, once three gaps are answered — whether
+the person may waive it, where the folder lives, who clears it. Two: core takes `/peer-review` as a
+skill of its own, every project paying for its description in every session. Three: core keeps it as a
+case until another use. Four: core declines it. Leaning to the first: core's front page, read by outside
+agents at the person's word, is a second use of the same shape.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;

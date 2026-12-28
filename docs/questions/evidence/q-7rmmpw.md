@@ -95,3 +95,47 @@ person may waive the review, where the folder lives and who clears it.
 **Beside what core holds.** The front page's review by outside agents, kept at the person's word, has
 the same shape with another guide: there a cold reader's reading, here whether the finding stands.
 The skill's text is neutral save two passages that name the project.
+
+## `/peer-review` is judging through exhibits, not the review of a page — 2026-12-28
+
+The person, 2026-12-28, shown the record above as the review of a page: «я так понимаю идея была не в
+странице а в подходе, который работает через экспонаты, не? спроси ка еще раз». DriftSense's Harness
+session, asked the same day, answers that it is the approach; *page* was this record's word, and the
+page only the first exhibit judged.
+
+**The person's words, as DriftSense's records hold them.** 2026-12-03: an independent review in a
+session unpolluted by the project's reasoning, taking every assumption back to its origin and checking
+derivations, logic and ranges, the method agreed first and kept as a skill; of the reviewer, *"the
+session can see the input data, but it must approach it critically and bracket"*; the skill *"written
+for any exhibit that carries a finding or a recommendation"*, and offered to core as a candidate.
+2026-12-15: *"Yes, land the skill"*, to its landing there; that they named it for core again that day
+that session does not find in its records.
+
+**An exhibit**, by DriftSense's glossary: anything derived for a reader to understand the work from — a
+chart, a table, a figure, a brief, a page or section that sums up what was found — whatever its form
+and wherever it lives; not a script, a data file or a record of what happened.
+
+**The approach.** The judge is given the exhibit as its readers get it, a guide, every input it rests
+on — raw as it came, shaped ones marked as the project's — and for each its origin and how it was
+derived, never what it shows. It is denied all the reasoning that made the exhibit, and any summary of
+it. The inputs are claims too, to be doubted *(the person, as that session holds it)*. The judge is a
+session of its own. The maker checks each finding before telling the person, and the exhibit changes
+on the person's word alone.
+
+**That session's reading, not the person's.** A reader has only what the exhibit shows, so a judge given
+the same tests what the reader will rely on; shown the reasoning it would check whether the argument was
+followed, denied it it builds its own from the origins, and a gap shows. The same denial stands in
+core's other judgings under another guide — a rule tried on a fresh agent, a plan's judge, the front
+page's cold readers: the thing as its user meets it, its origins, none of the maker's reasoning, the
+guide the part that changes. Whether a plan or a rule is then an exhibit is the person's to say; by
+that glossary it is not.
+
+**In the skill's text.** The approach: the folder and what may not enter it, the inputs with their
+origins, the session of its own, the maker's check, the person's word. A quantitative finding's own:
+redoing the calculations, the worst ends of the ranges, competing explanations. The project's own: two
+passages. The page's own: nothing.
+
+**Uses and gaps.** One real use, a one-page summary; decided there and not yet run, a line of research
+counting as established only once its finding, written as an exhibit, is judged so. Of the four gaps,
+what counts as an exhibit is answered by that glossary, which the skill does not point to; whether the
+person may waive the review, where the folder lives and who clears it stand.
