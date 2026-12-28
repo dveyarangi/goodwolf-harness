@@ -1644,10 +1644,12 @@ def _drawn(store: Store, held: sessions.Session, room: int, moving: bool = True)
     What does not fit the head is counted in it and listed below; where the session stands is never
     cut. The other sessions are seated first, one row kept for a wait, and those holding a unit
     before the rest where not all fit, since a session reads the holds before it acts on a unit
-    (S9). With `moving` false their rows leave their positions out; whose a wait is, is read from
-    where they stand all the same."""
+    (S9). With `moving` false their rows leave their positions out, and stand in no order a move
+    changes; whose a wait is, is read from where they stand all the same."""
     current = held.current if held.current in store.index else None
     others = [other for other in store.sessions if other.running and other.tag != held.tag]
+    if not moving:
+        others.sort(key=lambda other: other.tag)
     waits = _branch_asking(store, current, others) if current else []
     standing = _standing_lines(store, held, current)
     wait_rows = [f"  {_titled(store, read.identity, 64)}" for read in waits]

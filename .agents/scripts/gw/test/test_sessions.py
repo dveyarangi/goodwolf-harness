@@ -1214,8 +1214,9 @@ class ANamedRow(Hooked):
 
 
 class TheHandedLine(unittest.TestCase):
-    """What the hooks' wrapper hands the store's hook leads the store's own text: a wake or a
-    window drawn whole passes a host's cap on a hook's output, and only its head stays in context."""
+    """What the hooks' wrapper hands the store's hook leads the store's own text, and a long one
+    follows a drawn window's opening: a wake or a window drawn whole passes a host's cap on a hook's
+    output, and only its head stays in context."""
 
     def test_a_line_from_the_environment_leads_the_text_and_an_empty_one_leaves_it(self) -> None:
         with mock.patch.dict(os.environ, {"GW_NOTICE": " installed blocks: 1 thing out of step \n"}):
@@ -1575,6 +1576,16 @@ class TakingOver(Rendered):
         self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 holds q-0004\ns-beta running 2026-09-29T11:00Z q-0010\n")
         self.said("--window", "--session", "s-alpha")
         self.write(SESSIONS, "s-alpha running 2026-09-29T11:30Z q-0004 holds q-0004\ns-beta running 2026-09-29T11:40Z q-0003 q-0010\n")
+
+        _, text = self.said("--window", "--session", "s-alpha")
+
+        self.assertIn("window unchanged since your last one", text)
+
+    def test_the_order_two_other_sessions_last_wrote_in_does_not_redraw_it(self) -> None:
+        rows = "s-alpha running 2026-09-29T11:30Z q-0004\ns-beta running 2026-09-29T{}Z q-0010\ns-gamma running 2026-09-29T11:10Z q-0010\n"
+        self.write(SESSIONS, rows.format("11:00"))
+        self.said("--window", "--session", "s-alpha")
+        self.write(SESSIONS, rows.format("11:20"))
 
         _, text = self.said("--window", "--session", "s-alpha")
 
