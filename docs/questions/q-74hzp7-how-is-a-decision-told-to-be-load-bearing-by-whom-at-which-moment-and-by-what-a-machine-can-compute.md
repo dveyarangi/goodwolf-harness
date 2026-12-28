@@ -62,7 +62,13 @@ each of the three that were load-bearing. Who is hurt was found no better by eit
 even. A trace of `/impact` stands behind one of those six changes as they were made.
 
 Proposed by the agent, waiting on the person: the drafted text lands, as it stands on
-[q-xxoz5p](q-xxoz5p-what-does-impact-own.md).
+[q-xxoz5p](q-xxoz5p-what-does-impact-own.md), with one thing added to its first line — a point of the test not
+looked at makes the work *load-bearing*; what else the pass could not settle does not. Answer A12 of
+[the product document](../product.md) ends *doubt counts as load*, and the drafted text does not say what counts as
+doubt. In the trial every answer had looked at every point, and each of the three *local* ones, rightly so, still
+named things unsettled (evidence: *What was left unclear in the trial*): so the narrow reading changes none of the
+six, and the wide one, anything unsettled being doubt, would turn those three. The other way open is to land the text
+without the addition. Added, it is tried before it lands.
 
 Proposed earlier and not decided, for when the conclusion's form stands: `passes.py --build` refuses a plan
 without the conclusion, and one unjudged that is not local; `/verify` sets the places the work touched against
@@ -87,7 +93,7 @@ Open:
 - how the conclusion reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the person's word on the drafted text; then what makes `/impact` run at all, the first question the six
+Next: the person's word on the drafted text and on that addition; then what makes `/impact` run at all, the first question the six
 changes raise; then on the model.
 
 ## Decisions

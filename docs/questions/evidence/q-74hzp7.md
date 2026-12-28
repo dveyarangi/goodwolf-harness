@@ -121,3 +121,17 @@ texts of the skill.
 
 So the closing section buys the verdict, right each time, and costs nothing seen elsewhere; it does not find more
 of who is hurt. Limits, beside those written before: with one run each, a difference of one case is within chance.
+
+## What was left unclear in the trial — 2026-12-28
+
+Read from the second line, *Not clear*, of the six answers given under the drafted text, for what *doubt* would do to
+the first line.
+
+| answers | points of the test not looked at | other things named unsettled |
+|---|---|---|
+| three *local*, rightly | none in any | some in each of the three |
+| three *load-bearing*, rightly | none in any | some in each of the three |
+
+So a rule that a point not looked at makes the work load-bearing would have changed none of the six, and a rule that
+anything unsettled does would have made three right answers wrong. What the six do not show is an answer that left a
+point unlooked at: none did. One run each.
