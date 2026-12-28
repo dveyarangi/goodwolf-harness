@@ -21,9 +21,14 @@ which had every such repair made by a subagent. How the rest of the rule is shor
 
 Proposed, for the rule's home, [maintain.rules.md](../../.agents/mechanisms/maintain/maintain.rules.md):
 
-> Drift — a record out of agreement with what it is of — you repair where you meet it, then seek
-> wherever it can stand; in a file another session has changed and not committed, you tell that
-> session instead. A record of what happened does not drift.
+> Drift — a record out of agreement with what it is of — you repair where you meet it, then find and
+> repair in every other text that repeats it; in a file another session has changed and not
+> committed, you tell that session instead. A record of what happened does not drift.
+
+The user took this text on 2026-12-28 while its first sentence ended «then seek wherever it can
+stand», and at once asked of those words «что это значит?». The words above replace them, the meaning
+the same; nothing lands until the user has said they do. The clause is v125's, 2026-10-25: an agent
+found one rule still reading the withdrawn queue and missed four more.
 
 What goes, and what holds it afterwards:
 
@@ -41,6 +46,7 @@ What stays though it looks like a repeat: the file another session has changed a
 commit holds one session's work* governs the commit and S9 the unit held, neither the edit; the clause
 came of a repair laid over another session's uncommitted paragraph, 2026-10-26.
 
-Waits on the person: whether the rule takes this text, or only loses its subagent. Once they say, it
-lands in the rules file, is installed into the entry file, and the contract's version moves, in agreement
-with the role Хранитель, whose v160 is itself before the person.
+Waits on the person: the reworded clause; the rest of the text is taken. It then lands in the rules file
+and is installed into the entry file. Whether a change to an installed block moves the contract's
+version is [q-kfoy62 what-does-an-entry-contract-version-cover](q-kfoy62-what-does-an-entry-contract-version-cover.md)'s,
+itself before the person.
