@@ -1911,7 +1911,8 @@ the repair without the boundary. *By a subagent* moves the hands, not the rule.
 > … repaired where met, by a subagent briefed with the same bounds, below the dial, in your own work
 > or nobody's — a file another session has changed and not committed is that session's work …
 
-**Disposition:** open; the amendment waits on the person.
+**Disposition:** closed 2026-10-29 — the amendment landed as proposed, 5db3707c *(the user,
+2026-10-29)*.
 
 ## A decision above the dial put to the person without options or a recommendation — 2026-10-26
 
@@ -2101,9 +2102,38 @@ failure's amendment — *land the amendment in the same pass, showing its text f
 
 - [Claude Code · claude-opus-5-5 · 2026-10-25T00:13:24.686Z](cases/rf-a-yes-but-which-moment-was-taken-52104e61e5/case.json).
 
-**Disposition:** open, struck once.
+**Disposition after the first strike:** open, struck once.
 
 **Renumbered 2026-10-25.** Registered as a second 58, a day after the first; records written before this date cite it as 58, beside the first 58.
+
+**Struck 2026-12-28 — a second time, a *no* to one wording read as the word to land the other.**
+
+**Source**
+
+- Claude desktop app · claude-fable-5-2 · 2026-12-28T05:06Z — chat `a4101c1d-33fe-4a1e-bc7c-966cdb56b320`, no case yet.
+
+**Rules in play, loaded:** *Autonomy*, *"✋ At the dial it settles, and shows the person before
+acting"*, self-improvement's dial at *a rule*.
+
+**What happened.** The person had decided that the entry file's line on the builder and its judge
+keep the main rule, its moment and a pointer to a skill, and was shown drafts of the line and the
+skill. They put a shorter line of their own as a question — *is it not simpler: The builder does
+not judge. Use /judge when needed?* The agent answered with a variant of it; the person refused the
+variant: *no, then the moment is not seen at the first level.* The agent read the refusal as the
+choice of the person's line and as the word to land, wrote the line, the skill and the entry
+contract's v160, committed and pushed, d6056bb7. The person: *what do you mean, written — we are
+still discussing.* Whether the three are taken out is put to the person.
+
+**Why it did not fire.** The same shape a third time: a text under discussion acted on in the pass
+that discussed it. New here, the approval was read out of a *no* to the alternative. Nothing asks
+that the word to land name the landing, and no means holds the write back until it is given.
+
+**Proposed amendment**, mechanical, as a second strike takes: the host asks the person before an
+agent's write to the entry file, a rules file or a skill's text reaches the tree, so that the word
+to land is the person's own act and no reading of their reply. What a host refuses of an agent is
+the role Метод's to build. Not landed: it waits on the person.
+
+**Disposition:** open, struck twice.
 
 ## 83. Core shipped with carriage returns, and no check in the tree saw it — 2026-10-23
 
