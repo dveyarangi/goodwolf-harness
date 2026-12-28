@@ -14,9 +14,9 @@
 `/ticket` and `/plan` supply that judgement unseen; `/ticket` §3.1 says so in a straw dog bound
 here.
 [01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md),
-Planned, answers it: `/impact` returns the work's shape with its reason, drawn from what its pass
-already finds — blast radius, boundaries crossed, load-bearingness — and `/ticket` and `/plan`
-take it instead of inferring one.
+Planned, is to answer it: `/impact` ends with three lines — load-bearing or local and why, what is
+not clear, and the parts with the complexity expected of each — and `/ticket` and `/plan` read
+them.
 
 Settled on the ticket, 2026-09-28: it folds into
 [01-0011.0100.0050 a-question-branches-before-it-is-answered](../tickets/01-0011.0100.0050-a-question-branches-before-it-is-answered.md),

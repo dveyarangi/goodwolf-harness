@@ -27,17 +27,15 @@ A ticket and its RFC share a basename. Cite by slug through a relative link;
 add the `done/` segment when the target completes.
 
 When every acceptance box is checked, the verification box included, move the ticket to
-`docs/tickets/done/` and its RFC to `docs/rfc/done/`, and repair the
-citations that pointed at them. A paired close (ticket + RFC) is one pass —
-one invocation, so each moved record cites the other's final home:
+`docs/tickets/done/` and its RFC to `docs/rfc/done/` with the mover, which
+repairs the citations that pointed at them. A paired close (ticket + RFC) is
+one pass — one invocation, so each moved record cites the other's final home:
 
 ```
 uv run --offline --no-project python .agents/scripts/gw/move_doc.py \
     docs/tickets/RR-NNNN-slug.md docs/tickets/done/RR-NNNN-slug.md \
     docs/rfc/RR-NNNN-slug.md docs/rfc/done/RR-NNNN-slug.md
 ```
-
-The mover repairs citations and turns the mark of the ticket and its RFC to `what happened`.
 
 Artifacts predating this keep their names.
 

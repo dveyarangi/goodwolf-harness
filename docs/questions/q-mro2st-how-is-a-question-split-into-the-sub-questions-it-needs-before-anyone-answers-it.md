@@ -19,7 +19,7 @@ Agreed in
 [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md#decisions-landed-at-this-tickets-align)
 *(the user, 2026-09-28 and 29, decisions 17, 18 and 36)*: branching — a question acquiring children —
 is the store's moment, and how a kind of question branches is an instrument: a goal branches by the
-ticketing method's slicing, with `/impact` on the split; the routing answer of `.0080` folds in
+ticketing method's slicing, with `/impact` on the split; the conclusion of `.0080` folds in
 here as that instrument. Agreed in
 [q-ctb74s](q-ctb74s-does-a-judge-outside-the-agent-flag-the-drafts-that-hid-parts-and-pass-the-ones-that-did-not-on-the.md)
 *(the user, 2026-10-12)*: a judge outside the agent looks for load-bearing parts alone; on the

@@ -45,7 +45,8 @@ dropped and the section stays as it is; what is tried is `/impact` with the sect
 As the section stands its counter-test already decides — *if it can be changed locally …, it is not load-bearing* —
 however many factors hold: the agent's reading, which the person has not been asked to settle.
 
-Next: whether that reading closes the question, once `/impact` is tried; the rung is a rule. The owner ticket,
+Next: whether that reading closes the question, `/impact` having been tried with the section inside it on
+2026-12-28 and right in six of six; the rung is a rule. The owner ticket,
 [01-0017.0020 practice-swaps-in-one-edit](../tickets/01-0017.0020-practice-swaps-in-one-edit.md), is the practice's, while the
 section is now the meta-principles' — where this is aligned is the person's to say.
 

@@ -113,7 +113,7 @@ This retains all 21 source capabilities while consolidating `denoise` and `sync-
 
 Decided in [01-0010.0020 live-alignment-across-hosts](./done/01-0010.0020-live-alignment-across-hosts.md) on 2026-09-05; each lands with the skill it names.
 
-- `/impact` gains a shape recommendation in its output: spec, ticket or RFC, or re-slice. The root entry file already states this intent.
+- `/impact` gains a shape recommendation in its output: spec, ticket or RFC, or re-slice. The root entry file already states this intent. Overturned 2026-12-27: it is to end with three lines instead, load-bearing or local, what is not clear, and the parts — [q-74hzp7 how-is-a-decision-told-to-be-load-bearing](../questions/q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md), decision 1.
 - `/commit`, and any skill that gates on permission, reads the autonomy switches from the entry file's local block instead of carrying its own absolute rule.
 - `/skill-up` documents `<temporary until="...">` alongside `<project-local>`.
 - `/maintain` enumerates `<temporary>` statements in scope and removes the ones whose condition holds.
