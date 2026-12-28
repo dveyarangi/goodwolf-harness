@@ -15,6 +15,18 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v160 — 2026-12-28
+
+**The judge's rule keeps its name and a pointer** — *The builder does not judge* is its name and
+«Use `/judge` when needed»; who needs a judge, who the judge is, what it is given, how a rule's
+behaviour is tried and the builder closing on the verdict leave the entry file for a skill, `judge`,
+which no mechanism claims yet, and the skill gains the value for a program's agent, whose work
+always has a judge. The line had been added to three times since v115 and every session paid for
+all of it. q-7rmmpw how-is-produced-work-gone-over-again, decision 3, the person, 2026-12-28: «нет,
+это перегруз. кому нужен судья и как его запускать надо положить в навык. в ентри файле оставить
+основное правило, момент и указание на навык»; the line is in the person's own words, to a draft
+that kept the first sentence: «зачем повтор одного и тогоже».
+
 ## v159 — 2026-12-23
 
 **The rung chooses what a reply shows whole** — in *A paragraph shows what it stands on*, a text
