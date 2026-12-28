@@ -58,6 +58,12 @@ Open:
   changed, the person, 2026-12-27, on [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone:
   «я не просил менять правило несущести, я просил проверить импакт с ним.» A point not looked at
   goes to the second line and does not by itself take *Local* away.
+- Answer A12 of the product document, the load-bearing test, ends *doubt counts as load*. The text
+  above is silent on what a point not looked at does to the verdict; that it does not take *Local*
+  away is the role Практика's reading, from its trial. Whether a point under *Not clear* is that
+  doubt is the person's, A12 being theirs; the role Практика puts it to them with the landing. Read
+  as doubt, the first line says so and is tried again before it lands. Found by the pass with no
+  person, 2026-12-28.
 - What the complexity is given in follows [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md) how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the; in the trial it came as words that mixed
   effort, risk and who decides.
 
