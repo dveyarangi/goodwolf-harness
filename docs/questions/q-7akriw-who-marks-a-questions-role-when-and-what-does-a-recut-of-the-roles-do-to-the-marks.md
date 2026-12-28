@@ -14,7 +14,8 @@ A question says which role answers for it
 branches are not cut by role: here one role of seven has a branch of its own, and a recipient's tree is flat
 (evidence: *A recipient's tree by its own roles*, *Why the recipient's tree is flat*). How the mark is kept,
 what a recut does to it and what the window shows by it were put to the person as five parts and accepted
-whole (the user, 2026-12-24, decisions 1 to 5). The mark is built; the rest is not.
+whole (the user, 2026-12-24, decisions 1 to 5). The mark is built, and
+the window's opening; the rest is not.
 
 **Accepted.**
 
@@ -47,10 +48,12 @@ question of the role whose parent is not — are tried on one role before they a
 sessions of three trees asked on the person's word, two of which show a case where a neighbour's line
 served (evidence: *What the sessions say of the window*, *The heads of each role*).
 
-**Not settled by it.** The window's
-exact form:
-[q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s,
-the store's to bring to the person. Whether any session re-marks a question or only the two roles it passes
+The window's exact form was settled after, 2026-12-27, in
+[q-t7qsuq](q-t7qsuq-what-does-the-window-show-first-so-that-what-a-session-acts-on-stands-inside-what-the-host-shows.md)
+decision 1; the wake's is
+[q-dhrg3r](q-dhrg3r-what-does-the-window-show-once-the-open-questions-outgrow-what-a-host-puts-in-the-agent-context.md)'s.
+
+**Not settled by it.** Whether any session re-marks a question or only the two roles it passes
 between. What a tree with no table of zones does, which has no marks.
 
 The mark, its call, its check and the window are the store's, Лесник's to plan and write; it stands on
@@ -73,8 +76,8 @@ which departs from the order agreed before, the mark and then the window, and wa
 their word. The table of roles the mark is checked against stands in the local rules *(the user,
 2026-12-25)*.
 
-Next: the call that carries a renamed role's marks; the questions already held read for their roles; the
-window's form drawn and brought to the person.
+Next: the call that carries a renamed role's marks; the questions already held read for their roles; then
+the window showing a session its own role.
 
 ## Decisions
 
