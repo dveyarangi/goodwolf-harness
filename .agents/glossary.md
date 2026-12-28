@@ -255,7 +255,7 @@ A method's decisions ordered by how far their consequences reach, one rung each 
 One step of a ladder. A decision's rung is read from what it decides, never from the record that holds it, who asks for it or whose work it falls in.
 
 **Dial**:
-The rung a project sets on a ladder: below it the agent acts on its own, at it the agent shows the person before acting, above it the person decides.
+The rung a project sets on a ladder: below it the agent settles and acts on its own, at or above it the agent recommends and the person decides.
 _Avoid_: switch, autonomy setting.
 
 **Setting**:
