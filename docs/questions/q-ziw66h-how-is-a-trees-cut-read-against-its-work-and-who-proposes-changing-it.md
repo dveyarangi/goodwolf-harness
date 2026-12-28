@@ -14,7 +14,7 @@ When standing sessions collide, a zone outgrows its session, or the person asks 
 still fits, nothing reads the cut against the work or proposes changing it. The answer is `/pack`,
 a part of the session mechanism, built through
 [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md),
-Ready, with its [plan](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md).
+Planned, with its [plan](../rfc/01-0090.0020-the-cut-is-read-against-the-work.md).
 
 Agreed: `/pack` recommends and the person decides — it starts and ends no session and writes
 nothing in another role's zone (the parent's whole, accepted 2026-11-17); the cut is derived by

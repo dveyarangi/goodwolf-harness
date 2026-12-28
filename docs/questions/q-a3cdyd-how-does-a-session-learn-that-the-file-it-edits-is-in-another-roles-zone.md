@@ -37,7 +37,7 @@ Blocked), built by whichever lands first.
 Open: how a path is read from a zone told in words; this tree's host settings carry no hook on a
 file edit, so here it would be said at the commit.
 
-Next: [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Ready, and
+Next: [01-0090.0020 the-cut-is-read-against-the-work](../tickets/01-0090.0020-the-cut-is-read-against-the-work.md), Planned, and
 [01-0090.0010 each-role-of-this-tree-stands-in-a-mechanism-of-its-own](../tickets/01-0090.0010-each-role-of-this-tree-stands-in-a-mechanism-of-its-own.md)
 land first, then this ticket is rewritten; its rungs, load-bearing and the method, put each rule's
 text to the person before it lands, and nothing waits on the person before then.
