@@ -24,14 +24,20 @@ one turn. Those of 2026-10-22 and 2026-12-28 had the person's words and misread 
 not mend a misreading, they take away the agent's own settled decision that the person's reply was
 read as a comment on.
 
-Put to the person, above the dial:
-
-- two states — below, the agent acts; at or above, the person decides, the agent bringing its
-  recommendation as one text or as options. Breaking for a tree that relied on show-and-go: its dial
-  then means the person's word;
-- three states kept, the middle one reworded to wait for the word — the same as two, under three names;
-- three states kept, the middle one made *acts, then shows* — the landing of 2026-12-28 would then
-  have been in order.
+Decided: at the dial the agent recommends and the person decides *(the user, 2026-12-28, decision
+1)*. Not landed: the line for ✋ in the entry file's *Autonomy* is shown to the person and waits on
+their word to land; with it go the dial's entry in the method's glossary, the contract's version and
+its journal. Breaking for a tree that relied on show-and-go: its dial then means the person's word.
+What is left between *at* and *above* is whether options are brought with the recommendation;
+whether the two lines stay two is not decided.
 
 Whether the host asks the person before an agent's write to the entry file, a rules file or a skill,
 the mechanical amendment the register's entry proposes, is weighed after this.
+
+## Decisions
+
+1. At the dial the agent recommends, and the person decides — the user, 2026-12-28, shown three ways
+   (two states, the person deciding at the dial and above it; three kept and the middle one reworded
+   to wait for the word; three kept and the middle one made *acts, then shows*) and advised the
+   first: «на пороге - рекоммендует, решаю я». Not: a decision at the dial settled by the agent,
+   shown and then acted on.
