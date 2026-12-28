@@ -1,11 +1,11 @@
 # q-zwxe3l Does a decision at the dial wait for the word of the person, or is it shown and then acted on?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-xmk75m
-- **state** open
+- **state** closed:decided
 - **role** Хранитель
+- **answer** [AGENTS.md](../../AGENTS.md), *Autonomy* — the user, 2026-12-28
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-28
 - **opened** 2026-12-28T06:13:57Z
 - **struck** 0, last 2026-12-28T06:13Z
 
@@ -24,15 +24,14 @@ one turn. Those of 2026-10-22 and 2026-12-28 had the person's words and misread 
 not mend a misreading, they take away the agent's own settled decision that the person's reply was
 read as a comment on.
 
-Decided: at the dial the agent recommends and the person decides *(the user, 2026-12-28, decision
-1)*. Not landed: the line for ✋ in the entry file's *Autonomy* is shown to the person and waits on
-their word to land; with it go the dial's entry in the method's glossary, the contract's version and
-its journal. Breaking for a tree that relied on show-and-go: its dial then means the person's word.
-What is left between *at* and *above* is whether options are brought with the recommendation;
-whether the two lines stay two is not decided.
+Decided and landed at v161: the dial has two states — below it the agent settles and acts on its
+own, at or above it the agent recommends and the person decides *(the user, 2026-12-28, decisions 1
+and 2)*. Breaking for a tree that relied on show-and-go: its dial now means the person's word. The
+dial's entry in the method's glossary and the install skill's sentence on the dial still speak of
+three states.
 
-Whether the host asks the person before an agent's write to the entry file, a rules file or a skill,
-the mechanical amendment the register's entry proposes, is weighed after this.
+Whether the host asks the person before an agent's write to the entry file, a rules file or a skill
+stays with the register's entry that proposes it.
 
 ## Decisions
 
@@ -41,3 +40,9 @@ the mechanical amendment the register's entry proposes, is weighed after this.
    to wait for the word; three kept and the middle one made *acts, then shows*) and advised the
    first: «на пороге - рекоммендует, решаю я». Not: a decision at the dial settled by the agent,
    shown and then acted on.
+   → [AGENTS.md](../../AGENTS.md), *Autonomy*
+2. The middle state has no line of its own: at or above the dial the agent recommends, and the
+   person decides — the user, 2026-12-28: «так может уберем в принципе среднюю отдельную строку?»,
+   and to the two lines shown in place of three, with the advice to take them: «Записать». The line
+   for above the dial and its glyph leave with it.
+   → [AGENTS.md](../../AGENTS.md), *Autonomy*

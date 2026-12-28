@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v160, 2026-12-28.
+Entry contract: v161, 2026-12-28.
 
 ## General rules
 
@@ -301,9 +301,7 @@ decision's rung is read from what it decides, never from the record that holds i
 it or whose work it falls in; a case between two rungs takes the higher.
 
 - 🤖 Below the dial the agent settles and acts on its own.
-- ✋ At the dial it settles, and shows the person before acting.
-- 💬 Above it, it settles nothing: it brings the options and a recommendation, and the person
-  decides.
+- ✋ At or above the dial it recommends, and the person decides.
 
 A question carries its highest rung on each ladder it touches and stops for the person while that
 rung is at or above the ladder's dial. Mending a violation is the work of the rung the mended thing

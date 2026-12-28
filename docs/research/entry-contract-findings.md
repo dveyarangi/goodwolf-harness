@@ -15,6 +15,20 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v161 — 2026-12-28
+
+**The dial has two states** — below it the agent settles and acts on its own; at or above it the
+agent recommends and the person decides. The middle state, *at the dial it settles, and shows the
+person before acting*, leaves with its line, and with it the line for above the dial and its glyph
+💬, which stood nowhere else. The middle state did not say whether its showing waited for an
+answer, the rest of the text already read *at or above the dial* as one, and all three occurrences
+of the register's entry on a rule landed before the person's word fell at it. **Breaking** for a
+tree that relied on show-and-go: its dial now means the person's word, and a rung it wants acted on
+unasked is reached only by setting the dial above it. q-zwxe3l
+does-a-decision-at-the-dial-wait-for-the-word-of-the-person, decisions 1 and 2, the person,
+2026-12-28: «на пороге - рекоммендует, решаю я»; «так может уберем в принципе среднюю отдельную
+строку?», and to the two lines shown: «Записать».
+
 ## v160 — 2026-12-28
 
 **The judge's rule keeps its name and a pointer** — *The builder does not judge* is its name and
