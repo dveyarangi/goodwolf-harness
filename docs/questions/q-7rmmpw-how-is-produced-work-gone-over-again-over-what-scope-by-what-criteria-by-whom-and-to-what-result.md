@@ -28,15 +28,12 @@ since its judge cleared it. A program's agent's work always has a judge *(the us
 decision 6 of [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md))*.
 
 The entry file's line is to hold the main rule, its moment and a pointer to a skill, and the skill who
-needs a judge and how one is started *(the user, 2026-12-28, decision 3)*. Both stand in main since d6056bb7, with the contract at v160: the line as the person
-worded it, «The builder does not judge. Use `/judge` when needed», and a skill `/judge` that no
-mechanism claims yet, holding what the line held and the value for a program's agent. The keeper landed
-them while the person was still discussing the text, without their word, and the person objected the
-same morning. Asked whether the three be taken out, back to v159, the person kept them: «Оставить,
-правим дальше» *(the user, 2026-12-28)*. The wording is still being edited, the person asking that the
-rule's moment be seen at tier 1.
-Until it is settled, nothing is told to the roles it touches: the delivery steps' own words on when a plan is
-judged are Практика's to point at the skill, and how a changed rule is tried is Метод's.
+needs a judge and how one is started *(the user, 2026-12-28, decision 3)*. Both stand in
+main at v160 — the line as the person worded it and a skill `/judge` that no mechanism claims yet — and
+their text is still being edited with the person. Until it is settled, the role Практика is not told
+that the delivery steps' own words on when a plan is judged may point at the skill. How a rule's
+behaviour is tried is handed to the role Метод, the skill keeping its line until Метод's home holds
+it *(the user, 2026-12-28)*.
 
 Built for a program's agent alone, which is refused a plan no judge cleared; elsewhere nothing sees a
 judge that was due and never started, and outside `/plan` and `/verify` no
