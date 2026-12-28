@@ -153,8 +153,9 @@ local rule where every mechanism's block precedes it.
 ## What would show it working, graded by someone who did not build it
 ```
 
-Sections appear in this order. All but the two tables are prose and are never parsed — but two
-absences are diagnostics. A doc missing the **grading** section names no grader, and has been
+Sections appear in this order. The title line, the header bullets, the three tables and the bullets
+that list an output are parsed; the rest is prose and is not — but two sections' absences are
+diagnostics. A doc missing the **grading** section names no grader, and has been
 labelled rather than declared. A doc missing **What it produces, and who reads it** leaves its
 outputs unaccounted: every artifact a mechanism emits or ships names its reader there — a person
 at a stated moment, another mechanism, a script — or the section says why nobody reads it. Who the
@@ -303,9 +304,9 @@ Code opens with it as a comment — `#`, `//`, `--` or `;` — after a shebang w
 # Mechanism: ticket
 ```
 
-The slug resolves to the doc by the directory rule above, so the line never names a path under
-`docs/`. A skill no declaration names yet says so in the same place, with `Mechanism:` then the
-moments grammar, `not yet` only — every skill is owned:
+The slug resolves to the doc by the directory rule above, so the line names no path.
+A skill no declaration names yet says so in the same place, with `Mechanism:` then the
+moments grammar, `not yet` only:
 
 ```md
 <straw-dog question="q-N">Mechanism: not yet</straw-dog>
@@ -314,8 +315,7 @@ moments grammar, `not yet` only — every skill is owned:
 That line is a straw dog like a `not yet` row; it becomes the slug when a declaration names the
 skill. The check holds each line to the parts tables both ways: a part naming no mechanism or
 another, a skill both named and claiming `not yet`, a skill naming a mechanism whose declaration
-does not name it, and a script naming one whose parts do not list it are each a diagnostic. No
-list holds these lines: each sits at its authored home.
+does not name it, and a script naming one whose parts do not list it are each a diagnostic.
 
 ## The evidence is a record of the shape
 
@@ -327,12 +327,11 @@ list holds these lines: each sits at its authored home.
 ## The mechanism set is its own register
 
 No file holds the register. `.agents/mechanisms/<slug>/` is the enumeration, and the
-index is rendered from the directories on request.
+index is rendered from the directories on request, a doc that cannot be parsed reported rather
+than dropped.
 
 - **A record** is one mechanism directory; its fields are the header bullets above and
   its shape is this document.
 - **Tier 2** — read when installing, amending or debugging a mechanism.
 - **What removes an entry**: the mechanism being retired. A directory that outlives its
   mechanism is drift.
-- **The index is derived and never committed.** A doc edit shows on the next render; a
-  doc that cannot be parsed is reported rather than dropped.
