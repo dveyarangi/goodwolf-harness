@@ -4,6 +4,7 @@
 - **part of** q-gbt7cy
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-28
 - **opened** 2026-11-18T04:43:24Z
 - **struck** 0, last 2026-11-18T04:43Z
 

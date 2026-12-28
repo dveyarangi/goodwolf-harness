@@ -4,6 +4,7 @@
 - **part of** q-rulm4h
 - **state** open
 - **rung** development: a feature
+- **asks** the person, 2026-12-28
 - **opened** 2026-11-10T08:27:34Z
 - **struck** 0, last 2026-10-26T10:28Z
 
