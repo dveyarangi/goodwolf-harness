@@ -34,8 +34,14 @@ Two are the install skill's, `/harness`, *What the person hears*:
 Leaning: the opening tells what they have and how one works in it, in place of the three
 troubles; the close says in a line that the setting-up is over and opens the work as a
 conversation, its first question asked for what brought the person to the project, with no
-promise that an answer of some size will do. What the opening says the harness is belongs to
-[q-osjub2 what-is-the-harness-said-to-a-reader-who-arrives-cold](q-osjub2-what-is-the-harness-said-to-a-reader-who-arrives-cold-and-what-of-it-does-the-front-page-carry.md)
-too: the passage is its straw dog.
+promise that an answer of some size will do.
+
+The opening is bound by a decision standing on
+[q-osjub2 what-is-the-harness-said-to-a-reader-who-arrives-cold](q-osjub2-what-is-the-harness-said-to-a-reader-who-arrives-cold-and-what-of-it-does-the-front-page-carry.md),
+whose straw dog the passage is: *the installing agent introduces from the front page, no second
+text* — the user, 2026-10-11. The front page says neither what the person has in front of them
+nor how one works in it, so a new opening is that second text until the page says the same.
+Продукт drafts the page and the product document to the person once the opening's words are
+theirs.
 
 Waiting on the person: the text of the two passages, shown as it would stand in the skill.
