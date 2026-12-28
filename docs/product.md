@@ -104,7 +104,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A11 A task takes its form before its ticket** — in its question; a decision lands as it is made | C3 | ● | ● |  | |  |  |  |
 | **Decisions placed by their weight** | | | | | | | | |
 | **A12 The load-bearing test** — `/impact` sends load-bearing work to the person and an align on its question, local work to the agent and a ticket; a raised decision that bears no load is settled and reported; doubt counts as load | C2, C8, C9 | ● | ● | ● | |  |  |  |
-| **A13 Human checkpoints and the dial** — HITL or AFK on every ticket; a question's `Where it stands` accepted; a dial on each method's ladder: below it the agent acts, at it shows first, above it the person decides; a question's highest rung says where it stops | C2, C9, C12 | ● | ● | ● | |  | ● |  |
+| **A13 Human checkpoints and the dial** — HITL or AFK on every ticket; a question's `Where it stands` accepted; a dial on each method's ladder: below it the agent acts, at or above it the agent recommends and the person decides; a question's highest rung says where it stops | C2, C9, C12 | ● | ● | ● | |  | ● |  |
 | **A14 The project names its stopping decisions** — by the dial it sets on each ladder | C9 |  | ● | ● | |  |  |  |
 | **A15 A record of model weaknesses** — deciding which decisions go to the person | C2, C9 | ● |  | ● | |  |  | <straw-dog question="q-jv7khp">✗</straw-dog> |
 | **Visible footing** | | | | | | | | |
