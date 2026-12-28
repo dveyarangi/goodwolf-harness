@@ -8,7 +8,9 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in fu
 - The skills through the loader link `.claude/skills` → `../.agents/skills`.
 - The hooks in `.claude/settings.json`, merged from the shelf
   `.agents/skills/questions/hooks/.claude/settings.json`: `SessionStart`, `UserPromptSubmit` and
-  `Stop`, each launching `.agents/scripts/gw/hook.sh` as `gw-hook claude-code`.
+  `Stop`, each launching `.agents/scripts/gw/hook.sh` as `gw-hook claude-code`; and `PreToolUse`
+  on a send to another session, as `gw-hook claude-code before-send`, answered by
+  `.agents/scripts/gw/before_send.py`.
 - In a tree that lists files closed to agents, and only there: `PreToolUse` from the shelf
   `.agents/skills/harness/hooks/.claude/settings.json`, launching the wrapper as
   `gw-hook claude-code before-tool`, and in `permissions.deny` a `Read(/<path>)` rule for every
@@ -23,8 +25,9 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in fu
   `SubagentStop`, nor at the person's interrupt, and plain stdout on exit 0 does not reach the
   agent ([hooks](https://code.claude.com/docs/en/hooks), read 2026-12-02, the `Stop` section
   through a summary, not quoted). Not seen in a live session.
-- Its hook cases in `.agents/scripts/gw/test/test_sessions.py`, its merge in
-  `.agents/scripts/gw/test/test_harness.py`.
+- Its hook cases in `.agents/scripts/gw/test/test_sessions.py`, those of its call before a send in
+  `.agents/scripts/gw/test/test_before_send.py` and `.agents/scripts/gw/test/test_hook.py`, its
+  merge in `.agents/scripts/gw/test/test_harness.py`.
 - A project `settings.json` written mid-session is read without a restart; nothing to approve.
 
 ## Conformance — [Hosts](../edge/hosts.md)
@@ -96,8 +99,9 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in fu
   after a compaction *re-injected from disk*, which the line takes as the context holding the file
   as it stands ([context window](https://code.claude.com/docs/en/context-window.md),
   [memory](https://code.claude.com/docs/en/memory.md)); a hook's output past 10,000 characters is
-  saved to a file and its first 2,000 placed in context, which is why the notice leads the window
-  and asks for a read past 8,000 ([hooks](https://code.claude.com/docs/en/hooks)). Seen
+  saved to a file and its first 2,000 placed in context, which is why the window opens with what
+  a session acts on, a short notice before that opening and a long one after it, and the notice
+  asks for a read past 8,000 ([hooks](https://code.claude.com/docs/en/hooks)). Seen
   2026-11-22, desktop app, of the window alone: a hook's output of 58 KB was saved as the
   context's own text, line by line, under the session's folder, and its path and first 2 KB were
   what stood in context.
