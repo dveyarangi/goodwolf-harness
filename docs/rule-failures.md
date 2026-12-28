@@ -3778,6 +3778,39 @@ into its `What the person hears`, the close told as *ready, and the first questi
 *that their answers are written down* said only on request; graded on this entry's three install
 replies as cases, the close from three flags in five to two, the rest held by the 🪶 Commits table.
 
+**Struck 2026-12-28 — a first install into an empty folder, under the section as it stands.**
+
+**Source**
+
+- Claude Code · claude-opus-5-6 · 2026-12-28T15:50Z — no case yet.
+
+**Rules in play:** `/harness`, *What the person hears*: *What the run did — that it made a
+repository, … that its checks passed, how it got round a platform's trouble … — is said only on
+request*; *Once it closes, that it is ready, and the first question the work asks*.
+
+**What happened.** The first reply to the person opened with the version installed, by its
+commit, that the integrity and record checks all pass, that the folder is now a repository with
+no remote and that nothing is committed yet; then the administrator's command for the links the
+platform refused, and a word to start a new session after; only then what the harness gives, as
+the section's three troubles, and the first ask. The asks went one to a reply. The close said
+again that everything was committed and pushed and that all checks pass, named the first question
+of the work, and added of its own *a few rough sentences are enough*. The person: «весть процесс
+инсталляции звучит как китайский - куча технической инфы, мало по сути - что мы устанавливаем
+рабочий "канвас" и что и как с ним работать»; of the close: «you are asking "few rough questions"
+as if it is the end of the journey, when it is only the beginning».
+
+**Why it did not fire.** The agent had read the installer's report and run the checks itself a
+moment before it spoke, and the rule that keeps both unsaid still stands last in the section,
+after the close; three rewordings have not held it. The promise that a few sentences would do is
+in no rule: the agent's own. What the section itself lacks — what the person now has and how one
+works in it, and a close that opens the work instead of ending the setup — is not this entry's:
+[q-rchbv4 what-does-a-first-install-tell-the-person-they-now-have-and-how-one-works-in-it](questions/q-rchbv4-what-does-a-first-install-tell-the-person-they-now-have-and-how-one-works-in-it-and-how-does-its-close.md).
+
+**Amendment proposed, mechanical, not landed:** the installer's own output opens with what is told
+to the person and keeps the run's record — the version, the gates, what was made — in its report
+file, read on request, so that the run's doings do not stand before the agent as it writes its
+first reply. Unweighed against what the skill's steps read from that report.
+
 ## 50. Four skills were changed without `/skill-up`, which asks nothing about growth — 2026-10-15
 
 **Source cases, retrospective extraction:**
