@@ -7,7 +7,7 @@
 - **rung** development: the whole product
 - **lean** the user, 2026-10-25: no self-deprecation — a hole that matters is closed, not listed, and what does not work yet stays in the tree's records; the meeting agent brought to a full check of its own project by suggestions through the page, each asking how reliably that thing works there; everything that matters on the page, each with why, and the offer to check one's own project; the strengths first, as outside reviews count them (the user, 2026-10-24); graded by a fresh session in xuanxue-cabinet
 - **opened** 2026-10-11T19:36:30Z
-- **struck** 12, last 2026-12-20T21:05Z
+- **struck** 13, last 2026-12-28T17:19Z
 
 ## Where it stands
 
@@ -93,7 +93,21 @@ Decided *(the user, 2026-12-16)*:
   the rest as how it is done. Landed in the [README](../../README.md)'s first paragraph; no cold
   reader has met it yet.
 
-Open: whether the page's checks are the right ones —
+A fourth cold meeting, 2026-12-28, the first at an install: a person installing into an empty
+folder, of what the installing agent told them — «весть процесс инсталляции звучит как китайский -
+куча технической инфы, мало по сути - что мы устанавливаем рабочий "канвас" и что и как с ним
+работать» (the user, as the installing session relayed it; the case is
+[q-rchbv4 what-does-a-first-install-tell-the-person-they-now-have](q-rchbv4-what-does-a-first-install-tell-the-person-they-now-have-and-how-one-works-in-it-and-how-does-its-close.md)'s).
+The person names two things a cold reader is owed and did not get: what they now have — a working
+canvas — and how one works in it. The install skill's opening passage, this question's straw dog,
+tells neither, and its rewrite is put to the person there. Neither does the product document's
+*What it is for* nor the page: both say what the harness keeps and develops, and nowhere what the
+person has in front of them or what a day of work in it is.
+
+Open: whether the product document and the page say what the person has and how one works in it,
+and in which words — not put to the person here while the install passage's text is before them
+on q-rchbv4; what they decide there this question follows, the page being the one text the
+installing agent introduces from; whether the page's checks are the right ones —
 [q-yagd3j](q-yagd3j-which-checks-does-the-front-page-put-to-the-reader-about-their-own-project-and-are-they-the-ones-that.md);
 the numbers it may tell —
 [q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md),
