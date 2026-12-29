@@ -26,13 +26,14 @@ The hook knows such a turn by how its message opens, the two openings the host's
 message quoting one is not taken for it. Only Claude Code lets one session write to another here; elsewhere S10
 alone holds. S10's sentence stays.
 
-**Open.** Whether the host hands its hook the message with that opening: only the transcript was read, so the first
-message to arrive after the landing shows it. Whether the line holds: the count is run again once some fifty such
-turns have passed, and a sample of the replies read, since length alone does not tell a retelling; no change takes
-the line out.
+**Seen live**, 2026-12-30, in the transcripts of the ten minutes after the landing: each of the four turns another
+session's message started, in three sessions, was given the line, and neither of the two the person's message started
+was.
 
-**Next.** Лесник looks for the line at the next message another session sends it, then counts again. Nothing waits
-on the person.
+**Open.** Whether the line holds: the count is run again once some fifty such turns have passed, and a sample of the
+replies read, since length alone does not tell a retelling.
+
+**Next.** Лесник counts again. Nothing waits on the person.
 
 ## Decisions
 
