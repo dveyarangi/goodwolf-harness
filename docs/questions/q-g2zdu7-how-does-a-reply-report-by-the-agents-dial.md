@@ -11,8 +11,9 @@
 
 ## Where it stands
 
-What a reply tells the person of the decisions the agent's dial sorts: what it settled at its own
-rung, how the rung below is described, what is left unsaid, and how a stop for the person is said.
+What a reply tells the person of the decisions the agent's dial sorts: what was decided on the
+dial's rung, how the rung below is described, what is left unsaid, and how a stop for the person is
+said.
 Its ticket, [01-0020.0020 a-reply-reports-by-its-dial](../tickets/01-0020.0020-a-reply-reports-by-its-dial.md),
 is Partial.
 
@@ -30,10 +31,23 @@ is Partial.
 - A decision on another running session's question or unit is that session's to put to the person,
   and enters no table of this session's replies *(the user, 2026-10-25, v129, in S9)*.
 
-**Open**: the ticket's criteria — at a set dial, one real session's replies report their own rung,
-describe the one below and leave the lowest unsaid, read by a judge who did not build it; and with
-debugging on, what the report leaves out is shown.
+**The rung a reply reports** is the dial's: the agent *"reports at its level, describes the level
+below and leaves the lowest unsaid"*
+([q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)
+decision 1, the user, 2026-10-14). Since v161 the person decides on that rung, where the agent had
+settled and shown
+([q-zwxe3l](q-zwxe3l-does-a-decision-at-the-dial-wait-for-the-word-of-the-person-or-is-it-shown-and-then-acted-on.md)
+decisions 1 and 2, the user, 2026-12-28): the reply reports the person's decision there, no longer
+the agent's own. Which rungs are told is unchanged — this question's reading of the two decisions,
+not a word of the person's on the report.
 
-Next: a judge reads a live session's replies against the ticket; nothing waits on the person.
+**Open**: the ticket's criteria — at a set dial, one real session's replies report the dial's rung,
+describe the one below and leave the lowest unsaid, read by a judge who did not build it; and with
+debugging on, what the report leaves out is shown. With the dial on a ladder's second rung, as
+development's is here, the rung below is also the lowest, and the criterion asks both to describe it
+and to leave it unsaid; on self-improvement's ladder, the dial at *a rule*, the three are distinct.
+
+Next: a judge reads a live session's replies against the ticket, on self-improvement's ladder;
+nothing waits on the person.
 
 Evidence: [q-g2zdu7](evidence/q-g2zdu7.md)
