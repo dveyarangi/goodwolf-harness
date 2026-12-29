@@ -36,6 +36,17 @@ Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-p
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
 of planning 01-0019.0030 — 2026-12-09*). Nothing is built.
 
+The *auditor* is a word of the ticket and the RFC alone; no glossary holds it. As planned it is a fresh
+model call that a script makes, told neither what changed nor which version it reads, that lists the
+places where two rules of the text it is given contradict each other. It clears nothing and refuses
+nothing. Read here as a judge with one question; whether it is called one waits on the person, who asked
+on 2026-12-30 «что вообще такое аудитор? это судья?».
+
+*When* it runs is not this question's *(the person, 2026-12-30: what the auditor reads is one question,
+when it works another)*. That the test, this audit in it, stands between proposing an amendment and
+landing it is agreed; whether every amendment takes it or only some is
+[q-vc6c73 how-does-the-test-become-a-step-of-every-amendment](q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md)'s.
+
 Asks the person, four choices the RFC leaves open, each in its *For /align* with what it costs:
 
 1. **What the auditor reads.** The ticket's "the files it shares terms with" selects nearly all:
