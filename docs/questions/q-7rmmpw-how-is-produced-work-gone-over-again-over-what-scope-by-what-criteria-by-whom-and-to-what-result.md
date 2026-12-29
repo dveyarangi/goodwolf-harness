@@ -6,7 +6,7 @@
 - **owner** [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md)
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** the user, 2026-10-25: the builder does not judge nor stands as the case, the judge a subagent briefed without the builder conclusion; a straw dog at tier 1; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
+- **lean** the user, 2026-12-28: the entry file holds the main rule and a pointer, /judge who needs a judge and how one is started; the judge a subagent briefed without the builder's conclusion; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
 - **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 7, last 2026-12-28T04:55Z
@@ -18,11 +18,12 @@ scope, criteria, reader and result, and nothing gives them one shape.
 
 Agreed: the one who built a thing does not judge it; the judge is a subagent the builder starts,
 given what is to be judged and where its evidence stands, never the builder's conclusion, and the
-builder closes on its verdict *(the user, 2026-10-25, decision 1)*, standing as a straw dog in the
-entry file's general rules.
+builder closes on its verdict *(the user, 2026-10-25, decision 1)*, standing in `/judge` since v160,
+the entry file keeping the main rule and the pointer.
 
 A judge is asked for only where the work takes a load-bearing decision or could break one *(decision
-2)*: in the entry file's line since v158, and in `/plan` and `/verify` since 26b6ca4f, where
+2)*: in the entry file's line from v158 to v159, in `/judge` since, and in `/plan` and `/verify`
+since 26b6ca4f, where
 `passes.py` keeps the passes, stops them at the breaker, and lets `/implement` build no plan edited
 since its judge cleared it. A program's agent's work always has a judge *(the user, 2026-12-25,
 decision 6 of [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md))*.
@@ -57,6 +58,15 @@ the person may waive it, where the folder lives, who clears it. Two: core takes 
 skill of its own, every project paying for its description in every session. Three: core keeps it as a
 case until another use. Four: core declines it. Leaning to the first: core's front page, read by outside
 agents at the person's word, is a second use of the same shape.
+
+Waiting on the person too, from the maintenance pass of 2026-12-29: two things the old line and
+decision 1 held stand now in neither the entry file nor `/judge`, by those words, and decision 3 is
+silent on them — that the builder does not stand as the case its thing is tried on *(v117)*, and
+that the judge is never another session working on a running session's unit. Whether they were
+meant to go. Leaning: nothing is added — `/judge` has the judge a subagent the builder starts, and
+a rule's behaviour tried on a fresh subagent — and decision 3 takes a note that both left by those
+words. The pass also proposes that `/judge`'s two bullets name each setting and what it asks alone,
+whose setting it is being what `passes.py` prints.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;

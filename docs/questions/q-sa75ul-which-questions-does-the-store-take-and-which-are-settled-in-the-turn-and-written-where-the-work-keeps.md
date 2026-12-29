@@ -29,7 +29,7 @@ at the rung of a feature or of code fell from 15 of 25 before L7 to 2 of 37 afte
 Open: whether the store takes a question by the weight of its answer, as L7 does, or by who
 decides it, as the cut passage did.
 
-Next: that is the person's to decide, above the dial; amending Q1 on it is a rule's change, shown
-to the person before it lands.
+Next: that is the person's to decide, above the dial; amending Q1 on it is a rule's change, at the
+dial, the person's to decide too.
 
 Evidence: [q-sa75ul](evidence/q-sa75ul.md)

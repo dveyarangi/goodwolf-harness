@@ -31,7 +31,7 @@ painted door and never a particular record behind it — the core rule naming on
 a local rule naming the record; the rule local to this repository; or `install.md` argued to be a
 file that is a record.
 
-Next: that align, at a feature's rung, the development dial: the agent settles it and shows the
-person before acting.
+Next: that align, at a feature's rung, the development dial: the agent recommends and the person
+decides.
 
 Evidence: [q-xk6nkk](evidence/q-xk6nkk.md)

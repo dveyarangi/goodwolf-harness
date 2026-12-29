@@ -30,7 +30,7 @@ Nothing is proposed.
 Open: gate or inform, and if a gate, on what verdict. The lighter process those five readers want
 is [q-p2tgdv](q-p2tgdv-how-does-the-method-lighten-for-small-work-and-weigh-more-for-large.md)'s.
 
-Next: the ticket's `/plan` settles it, at a feature's rung, this tree's dial: shown to the person
-before it lands.
+Next: the ticket's `/plan` recommends it, at a feature's rung, this tree's dial: the person
+decides.
 
 Evidence: [q-7yuy76](evidence/q-7yuy76.md)

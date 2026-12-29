@@ -24,7 +24,7 @@ Proposed only, by
 [01-0017.0060 the-session-takes-its-text-from-the-entry-file](../tickets/01-0017.0060-the-session-takes-its-text-from-the-entry-file.md),
 Planned: *Another session's work* shrunk to its first clause, its second repeating S9, and the
 ring moved, both into the session's rules file, a new id each and one authority line, a citation
-turned to words; each move shown to the person before it lands, *a rule* being this tree's dial; a
+turned to words; each move recommended to the person, who decides, *a rule* being this tree's dial; a
 fresh agent reading the entry file before and after names no rule lost or changed.
 
 Open: the ring names `/align`, which is not delivery's and has no mechanism yet; its wording must

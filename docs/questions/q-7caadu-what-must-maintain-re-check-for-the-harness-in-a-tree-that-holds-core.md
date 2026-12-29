@@ -33,6 +33,6 @@ Open: whether the local-file re-check is this ticket's or the migration check's 
 how the comparison is made without a network or a clone.
 
 Next: [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md),
-Planned, says what the harness owns; then this ticket's `/plan`, shown to the person before it is
+Planned, says what the harness owns; then this ticket's `/plan`, recommended to the person, who decides before it is
 built, its rungs being at the dials. The copy-against-ref re-check waits on the person's yes when
 it is offered; nothing waits on the person before then.

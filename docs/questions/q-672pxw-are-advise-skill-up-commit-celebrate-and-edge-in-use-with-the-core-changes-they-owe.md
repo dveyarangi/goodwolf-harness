@@ -34,7 +34,7 @@ skill is instruction and not prose. What each skill owns is asked apart, under
 [q-gbt7cy](q-gbt7cy-does-each-skill-state-only-what-it-owns.md).
 
 Next: re-read 01-0010.0100, Partial, against the tree, record on it what has landed, and bring the
-rest to its align; the rung is a feature, at the development dial, so what the align settles is
-shown to the person before it is acted on.
+rest to its align; the rung is a feature, at the development dial, so what the align recommends
+the person decides.
 
 Evidence: [q-672pxw](evidence/q-672pxw.md)

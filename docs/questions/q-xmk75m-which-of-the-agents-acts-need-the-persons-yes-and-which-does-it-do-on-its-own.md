@@ -17,9 +17,9 @@ commit, a push to one's own branch — and left irreversible git operations, the
 other sessions' work with no line (evidence: *The case, 2026-10-14*; *Discovery, 2026-10-14*;
 *Discovery of action boundaries, 2026-10-14*).
 
-**Agreed, and landed.** Autonomy is a dial on a ladder: below the dial the agent settles and acts,
-at it settles and shows first, above it brings the options and a recommendation and the person
-decides. A decision's rung is read from what it decides, a case between two rungs taking the
+**Agreed, and landed.** Autonomy is a dial on a ladder: below the dial the agent settles and acts
+on its own, at or above it the agent recommends and the person decides *(q-zwxe3l does-a-decision-at-the-dial-wait-for-the-word-of-the-person,
+decisions 1 and 2, 2026-12-28)*. A decision's rung is read from what it decides, a case between two rungs taking the
 higher; a question carries its highest rung on each ladder and stops while that rung is at or
 above the dial; repair is no rung; commit and push are no decisions on a ladder; the dial carries
 nothing of any one method, each ladder's rungs being its method's mechanism's; an unset dial is at
@@ -61,7 +61,9 @@ the person here.
 
 1. Autonomy is a dial on a ladder of scale: at the dial the agent asks, below it acts on its own,
    above it decides nothing and proposes; it reports at its level, describes the level below and
-   leaves the lowest unsaid *(the user, 2026-10-14)*.
+   leaves the lowest unsaid *(the user, 2026-10-14)*. The cut in three gave way to two states — at
+   or above the dial the agent recommends and the person decides: q-zwxe3l does-a-decision-at-the-dial-wait-for-the-word-of-the-person,
+   decisions 1 and 2, the user, 2026-12-28.
 2. Development's ladder runs by consequence: code, a feature, load-bearing,
    a product slice, the whole product *(the user, 2026-10-14)*.
 3. An act either belongs to the ladder or is a security setting, held by a mechanical check and
@@ -115,6 +117,9 @@ the person here.
     beside the rung; the install reads and shows them. A dial the project has not set is at the
     lowest rung *(the user, 2026-10-15)*. Not: the dial asked as *earlier or later* — the person
     has not seen the ladder; nor a rung's name — it means nothing before the method is known.
+    The sentence's middle state gave way: below the line the agent acts, at it and above it the
+    person decides — q-zwxe3l does-a-decision-at-the-dial-wait-for-the-word-of-the-person,
+    decisions 1 and 2, the user, 2026-12-28.
 13. The dial stays a local rule, installed from the local file into the entry file and held to its
     source by the injection check. The agent never writes its dial: a host hook refuses an edit that
     changes the dial's lines in the local file, and a shell command that writes the local file at

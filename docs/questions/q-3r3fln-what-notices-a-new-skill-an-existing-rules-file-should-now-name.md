@@ -32,7 +32,7 @@ Open: what notices — `/skill-up` as a skill is written, a `/maintain` pass, or
 replacing file lists wherever a rule means a kind — and its words.
 
 Next: carried by [01-0017 every-skill-and-document-has-named-producers-and-consumers](../tickets/01-0017-every-skill-and-document-has-named-producers-and-consumers.md),
-Planned; the rung is a rule, at the self-improvement dial, so a draft is shown to the person before
-it lands, and until one is drafted nothing waits on them.
+Planned; the rung is a rule, at the self-improvement dial, so a draft is recommended to the person, who
+decides, and until one is drafted nothing waits on them.
 
 Evidence: [q-3r3fln](evidence/q-3r3fln.md)

@@ -13,7 +13,8 @@
 
 Self-improvement has a ladder and a dial, yet the entry file's *Self-improvement* still lands every
 amendment one way — in the same pass, its text shown first. The question is how an amendment
-follows the dial instead: landed alone below it, shown at it, proposed above it
+follows the dial instead: landed alone below it, recommended at or above it and decided by the
+person
 ([01-0019.0010 self-improvement-follows-its-dial](../tickets/01-0019.0010-self-improvement-follows-its-dial.md), Ready 2026-11-20,
 HITL).
 

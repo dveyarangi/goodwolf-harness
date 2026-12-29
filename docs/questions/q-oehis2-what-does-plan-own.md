@@ -22,7 +22,7 @@ Open: the plan's tier, declared nowhere. Delivery's doc says so in a straw dog b
 `mechanisms.py` keeps `docs/rfc/` and `docs/rfc/done/` under a `TODO` naming this question.
 
 Next: the record declared whole where its format is declared, `/plan`'s skill or a format file
-beside it — a rule, at the dial: the agent settles it and shows the person before it lands, in
+beside it — a rule, at the dial: the agent recommends it and the person decides, in
 Практика's zone.
 
 Evidence: [q-oehis2](evidence/q-oehis2.md)
