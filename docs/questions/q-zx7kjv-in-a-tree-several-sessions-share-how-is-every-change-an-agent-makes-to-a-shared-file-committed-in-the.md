@@ -4,7 +4,7 @@
 - **part of** q-qlox7i
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** 2026-11-28: the person's task, recorded as given; nothing decided - it meets the dial's showing before acting and the commit after verification
+- **lean** 2026-11-28: the person's task, recorded as given; nothing decided - it meets the dial's stop for the person's decision and the commit after verification
 - **opened** 2026-11-28T20:47:23Z
 - **struck** 0, last 2026-11-28T20:47Z
 
@@ -18,7 +18,7 @@ its turn uncommitted, where another session's commit or edit meets it. The perso
 Agreed: nothing; the task is recorded as given.
 
 What it meets, none of it settled (evidence: *As it stood before the form — 2026-11-28*): the entry
-file's *Autonomy*, where at the dial the agent shows the person before acting and work closes with
+file's *Autonomy*, where at or above the dial the person decides and work closes with
 its commit once verification passes — a commit in the same turn comes before both; the session
 mechanism's commit of one session's paths, and its rule that uncommitted work in a file another
 session works in is told to that session; maintain's M2, which leaves another session's uncommitted
@@ -31,7 +31,7 @@ one align, and pulls against
 a commit in the turn against a commit that waits on a test run.
 
 Open: what a shared file and a shared tree are; how a same-turn commit stands with the dial's
-showing and with verification.
+stop and with verification.
 
 Next: the align on q-qlox7i, where the person decides this with the other three.
 
