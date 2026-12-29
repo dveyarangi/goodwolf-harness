@@ -1245,6 +1245,29 @@ sending it again may save no tokens, by the person's word to Метод, 2026-12
 - Claude desktop app · claude-opus-5-6 · 2026-12-27T21:39Z — the receiver's two requests that asked for unfinished work.
 - Claude desktop app · unknown · 2026-12-27T21:40Z — the first of the five messages, from Хранитель and Практика, the last at 22:07Z.
 
+**Struck 2026-12-30 — a second time, the receiver's half: a landing the person had decided was retold to them.**
+
+**Source**
+
+- Claude Code desktop · claude-fable-5-2 · 2026-12-29T23:19Z — the keeper's reply in the turn a message of the role Аудит и обслуживание started; no case yet.
+
+**What happened.** The role Аудит и обслуживание wrote that the shorter M2 had landed on the person's
+word, and what of the register's proposal it took: what the keeper carries further, waiting for
+nothing. The keeper closed the register's entry on it, and told the person in four paragraphs what M2
+took and what it refused — what Аудит had put to the person before their word. The person: «а зачем
+ты мне это описываешь, ведь аудит уже описал?».
+
+**Why it did not fire.** The turn made a commit, and the keeper told the commit with its grounds. The
+entry file has text such a turn wrote stand under its header in the next reply to the person, and S10
+has the person told only what a message changes for them: here, nothing.
+
+**Proposed amendment**, mechanical, as a second strike takes: the hook that gives a turn its window
+says, in a turn another session's message started, where it can tell one, that the reply tells the
+person what the message changes for them — one line where it changes nothing. The window is the
+session mechanism's; sent to the role Лесник 2026-12-30. Not landed.
+
+**Disposition:** open, struck twice.
+
 ## A turn's answer was left unwritten, the host's closing box standing for it — 2026-11-22
 
 **Source, no case yet:**
