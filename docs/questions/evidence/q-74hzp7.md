@@ -135,3 +135,17 @@ the first line.
 So a rule that a point not looked at makes the work load-bearing would have changed none of the six, and a rule that
 anything unsettled does would have made three right answers wrong. What the six do not show is an answer that left a
 point unlooked at: none did. One run each.
+
+## `/impact` read whole by the person — 2026-12-30
+
+Shown the drafted skill whole, asked whether it lands:
+
+> чет я запутался. мы говорили про импакт как про генерный скил для раскрытия задачи или вопроса. разве не так? или
+> унас разброд? но он весь наполнен правилами для софта. если уж - правила софта должны быть инсталлированы, а блок из
+> формы механизма больше выглядит как ядро, но опять же в форме не софтовой и где то что мы говорили про определение
+> разбиения или сложности задачи или вопроса?
+
+Read against the tree the same day: the entry file calls `/impact` the measure of *the shape's* scope, any shape's; its
+body lists code, tests, fixtures, the API and RFCs. The load-bearing rule names services, persistence, APIs and
+refactoring. The drafted conclusion asks for the parts and the complexity of each and says neither when to split nor
+what complexity is; no skill, rule or mechanism of the tree defines it.

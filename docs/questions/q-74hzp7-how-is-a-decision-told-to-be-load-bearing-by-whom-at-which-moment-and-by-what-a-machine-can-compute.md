@@ -61,14 +61,27 @@ Tried on 2026-12-28 against today's `/impact`, six past changes, the task naming
 each of the three that were load-bearing. Who is hurt was found no better by either, and the whole answers came out
 even. A trace of `/impact` stands behind one of those six changes as they were made.
 
-Proposed by the agent, waiting on the person: the drafted text lands, as it stands on
-[q-xxoz5p](q-xxoz5p-what-does-impact-own.md), with one thing added to its first line — a point of the test not
-looked at makes the work *load-bearing*; what else the pass could not settle does not. Answer A12 of
-[the product document](../product.md) ends *doubt counts as load*, and the drafted text does not say what counts as
-doubt. In the trial every answer had looked at every point, and each of the three *local* ones, rightly so, still
-named things unsettled (evidence: *What was left unclear in the trial*): so the narrow reading changes none of the
-six, and the wide one, anything unsettled being doubt, would turn those three. The other way open is to land the text
-without the addition. Added, it is tried before it lands.
+The person, 2026-12-30, shown the drafted `/impact` whole: it was spoken of as a general skill for unfolding a task or a
+question, and is full of rules for software; those are to be installed, and the load-bearing block reads as core's, in
+a form not software's; and what defines the split and the complexity is missing (evidence: *`/impact` read whole by the
+person*). So the drafted text is not to land as it stands.
+
+Proposed by the agent, waiting on the person, the layout before any text:
+
+- `/impact` is core's: how a task or a question is unfolded, and its conclusion, in no words of software's;
+- the load-bearing rule is core's too, its meaning kept and its software words — services, APIs, refactoring — taken
+  out; this reopens, on their word, the wording they had left as it was on 2026-12-27;
+- what to look through in software — code, tests, fixtures, the API — is a block the practice mechanism installs, as it
+  does into `/plan`, `/implement` and `/verify` since the person's decision of 2026-11-16
+  ([q-qmq6ty](q-qmq6ty-how-does-a-project-change-how-it-builds-in-one-edit.md) decision 1); another method brings its own;
+- a part is split off where it can be decided and checked on its own; the splitting stops where nothing in the part is
+  unclear, or it is one decision;
+- a part's complexity is the conclusion's own first two lines said of it: load-bearing or local, and what is not clear
+  in it. No scale beside them.
+
+Held for the text that follows: a point of the test not looked at makes the work *load-bearing*, what else is
+unsettled does not, by answer A12 of [the product document](../product.md), *doubt counts as load* (evidence: *What was
+left unclear in the trial*).
 
 Proposed earlier and not decided, for when the conclusion's form stands: `passes.py --build` refuses a plan
 without the conclusion, and one unjudged that is not local; `/verify` sets the places the work touched against
@@ -93,7 +106,7 @@ Open:
 - how the conclusion reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the person's word on the drafted text and on that addition; then what makes `/impact` run at all, the first question the six
+Next: the person's word on the layout; then the text drafted to it and tried; then what makes `/impact` run at all, the first question the six
 changes raise; then on the model.
 
 ## Decisions
