@@ -27,7 +27,7 @@ id outside a binding. The specimens in the calls and the formats all stand in co
 questions is provenance: in this tree fourteen lines, nine *authority* lines of rules files and five
 lines of rules files and mechanism docs that say whose word a decision was.
 
-Proposed (Хранитель, 2026-12-10), at the dial, so shown to the person before it lands:
+Proposed (Хранитель, 2026-12-10), at the dial: the agent recommends it, and the person decides:
 
 - The entry file's *Straw dogs*: "Write the body to stand on its own: it is what a recipient
   receives once the wrapper is stripped, so it names no question or ticket — the binding does."

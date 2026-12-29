@@ -22,7 +22,7 @@ later. No rule or skill instructs a stash; each session reached for it to bring 
 current, and each pull did bring commits this checkout lacked. This tree sets `pull.rebase false`:
 a plain `git pull` merges, and refuses rather than overwrite a file with uncommitted lines.
 
-Proposed (Хранитель, 2026-12-09), at the dial, so shown to the person before it is built:
+Proposed (Хранитель, 2026-12-09), at the dial: the agent recommends it, and the person decides:
 `before_tool.py`, the harness's call before a tool, refuses a shell command that runs
 `git stash` (save, push or bare), `git pull` or `git rebase` with `--rebase` or `--autostash`,
 `git reset --hard`, `git clean`, or `git checkout`/`git restore` over `.`, while

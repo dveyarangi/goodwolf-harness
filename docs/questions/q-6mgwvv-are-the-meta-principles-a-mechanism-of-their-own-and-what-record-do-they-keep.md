@@ -42,7 +42,7 @@ none, beside a name and a record the person has not settled. Not: the practice's
 entry file's section word for word: the person, 2026-12-27, «я не просил менять правило несущести»
 ([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md)).
 The rule lands once the person has taken `/impact`'s new text, whose last section, *Conclusion*, is where the
-copy goes; the move of the section within the entry file is shown to them before it lands.
+copy goes; the move of the section within the entry file is theirs to decide.
 
 Open: the mechanism's name; the record it keeps — the method's glossary, the entry contract's
 history, or another; and the skill it owns, which its declaration must name. `/impact` is a candidate, the

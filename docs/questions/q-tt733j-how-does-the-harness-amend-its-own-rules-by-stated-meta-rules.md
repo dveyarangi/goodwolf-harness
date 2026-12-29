@@ -49,7 +49,7 @@ what moves the entry file's version;
 rules that only grow.
 
 Next: 01-0019's `/plan` of the move, its slices .0010 to .0060 Ready since 2026-11-20; the moved
-text, a rule's change, is shown to the person before it lands, and nothing waits on them before
+text, a rule's change, lands on the word of the person, and nothing waits on them before
 then.
 
 ## Decisions

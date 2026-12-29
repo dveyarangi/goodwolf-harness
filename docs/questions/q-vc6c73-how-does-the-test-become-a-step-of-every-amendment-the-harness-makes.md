@@ -67,4 +67,4 @@ Open: the plan, with no RFC yet.
 Next: the ticket waits on
 [01-0019.0040 a-noticed-failure-leaves-a-case](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md) and
 [01-0019.0050 an-amendment-runs-on-the-skills-it-touches](../tickets/01-0019.0050-an-amendment-runs-on-the-skills-it-touches.md), both Ready
-since 2026-11-20; its rule is shown to the person before it lands.
+since 2026-11-20; its rule lands on the word of the person.
