@@ -82,6 +82,11 @@ Put to them then, undecided: a lever of two positions, the person's to move by a
 hand or in the project's local rules — the judge first, what it looked at shown with its verdict; or
 the person first, the thing opened to them and no judge unless they ask. No ladder: it is one
 decision, and the order of its two judges.
+Of the section's opening, *the person judges work themselves where they say so*, the person, the
+same day: «это как раз таки что-то что персон должен знать, что он должен это был сказать» — the
+lever is the agent's to offer, not the person's to remember. Put to them, undecided: the look is
+offered before a judge is started on work the person can look at, unless the project's local rules
+answer for its kind.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
