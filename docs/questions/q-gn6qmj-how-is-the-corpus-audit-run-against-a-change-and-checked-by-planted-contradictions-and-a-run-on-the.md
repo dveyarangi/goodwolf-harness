@@ -61,4 +61,11 @@ Asks the person, four choices the RFC leaves open, each in its *For /align* with
 
 Next: on the person's word, `/implement` by the RFC's stages; the ticket is Ready and AFK from there.
 
+Before that, one citation in the RFC is settled. That the session writing the auditor's text does not
+write the plants rests there on the entry file's rule that a builder does not stand as the case its
+work is tried on; since v160, 2026-12-28, that clause stands neither in the entry file nor in the
+skill `/judge`. Whether it was meant to go is with the role Хранитель, on
+[q-7rmmpw how-is-produced-work-gone-over-again](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md);
+the citation follows that answer.
+
 Evidence: [q-gn6qmj](evidence/q-gn6qmj.md)
