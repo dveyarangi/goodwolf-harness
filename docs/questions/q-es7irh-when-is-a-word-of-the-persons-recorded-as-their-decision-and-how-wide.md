@@ -50,9 +50,9 @@ so the first sentence takes what was asked beside the quote. Its other half is t
 which DriftSense words as "an answer decides the question it was asked, and nothing else the reply
 described; what a reply describes and has not asked is listed as undecided."; the first clause the
 draft's *a yes lands no wider than what it answered* says already, and the second is left out of
-the draft, since the entry file has a reply close on what waits on the person and has a decision at
-or above the dial shown or put to them before it is acted on — the keeper's reading, the person's
-to overturn:
+the draft, since the entry file has a reply close on what waits on the person and has the person
+decide what stands at or above the dial, on the agent's recommendation — the keeper's reading, the
+person's to overturn:
 
 > **Q8** Record as the person's decision only a choice they said as one, quoting the words that
 > said it and, where they answer, what was asked; what those words do not say stays open: a yes
