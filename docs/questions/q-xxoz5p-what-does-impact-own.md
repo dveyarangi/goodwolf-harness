@@ -13,66 +13,108 @@
 
 `/impact` is named by no mechanism, so its text is written by the role Хранитель until one claims it.
 
-Agreed, by the person's two decisions of 2026-12-27 on [q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md) how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute: the skill ends with three
-lines — load-bearing or local and why, what is still not clear, the parts to split the work into and
-the complexity expected of each — and the test of load-bearing stands in the skill as a copy the
-installer puts there. The copy stands under the heading `## Conclusion`, the skill's last section; its
-text is the mechanism shape's to write, as [q-6mgwvv](q-6mgwvv-are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep.md) are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep has it.
+Decided by the person on [q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md)
+how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute:
+the skill ends with three lines — load-bearing or local and why, what is still not clear, the parts
+to split the work into and the complexity expected of each (decision 1, 2026-12-27); the test of
+load-bearing stands in it as a copy the installer puts there, the mechanism shape's to write
+(decision 2); and the skill is divided — what is general is core's, software's rules a block the
+practice mechanism installs (decision 3, 2026-12-30). The closing section drafted before that, added
+to the skill as it stood, does not land as it stands.
 
-Proposed by the agent, to be shown to the person before it lands — the skill's sentence *these four
-sections* reads *five*, and the section is:
+The skill's own text, drafted 2026-12-30 in no words of software's. The role Практика puts it
+together with the two blocks, shows the person one whole `/impact` and tries it against today's, on
+questions as well as on code, before any of it lands:
 
 ```
+---
+name: impact
+description: >-
+  Use when asked what a task, a question or a change touches, whether it is load-bearing, how
+  complex it is or how it splits, before it is worked.
+---
+
+Unfold the subject — a task, a question, a change — before it is worked.
+
+Do not just search mentions. Follow what depends on it in meaning until the picture converges.
+
+Ask of it:
+
+- what it is for: whose need, and what shows the need
+- who relies on it being shaped, behaving or meaning what it does now
+- what it relies on, and what else is decided there
+- which parts it hides
+- what is not seen: what the pass did not look at, or could not settle
+
+Look where the answers stand: the records that decide, the work in flight and the open questions,
+the work likely to come, and the history, which is repaired like everything else.
+
+Sort what depends on it: must change, must verify, may simplify, hidden risk, historical only,
+probably unaffected.
+
+Agreement among the records that describe the subject does not prove them right.
+
+Challenge the subject too: does it answer a demonstrated need? can it be narrower? does it bring a
+general shape, and if so, which second, materially different case justifies it?
+
+Split a part off where it can be decided and checked on its own. Stop where nothing in a part is
+unclear, or it is one decision. A part's complexity is the conclusion's first two lines said of
+that part, with no scale beside them.
+
+The assessment is these five sections and nothing else. That governs its shape, never the turn:
+called from another skill, hand them back and carry on with the step that called.
+
+## Impact
+What stands on it, and how far a mistake in it travels.
+
+## Hidden edges
+Dependencies or risks that are not obvious.
+
+## Leave alone
+Related things that should not change.
+
+## Recommendation
+Proceed, narrow, rethink, or postpone, and why.
+
 ## Conclusion
 Three lines, each opening with its label.
 
-**Load-bearing** or **Local**, one label of the two — of what the work decides or could break, by
-the test below: the counter-test's answer with what shows it, then each point of the test as
-`holds` or `no`, a `holds` with what shows it.
+**Load-bearing** or **Local**, one label of the two — of what the subject decides or could break,
+by the test below: the counter-test's answer with what shows it, then each point of the test as
+`holds` or `no`, a `holds` with what shows it. A point not looked at makes it **Load-bearing**;
+what else is unsettled does not.
 **Not clear** — each point of the test not looked at, and what the pass could not settle;
 `nothing` where there is none.
-**Parts** — the parts to split the work into, each with the complexity expected of it; `one part`
-where it is not split.
+**Parts** — the parts to split it into, each with its own first two lines; `one part` where it is
+not split.
 ```
 
-It was tried in two wordings on six fresh agents and read by a judge (evidence: *The closing section
-tried in two wordings — 2026-12-27*). Asking an answer in writing to each point of the test showed
-every point in three runs of three; naming only the points that hold left some unshown. The verdict
-was right in all six runs under either wording. The first wording was then mended where the judge
-read it two ways: what the verdict is of, and a point not looked at said once, in the second line.
+The two installed blocks follow the conclusion, the test first. The skill's `Mechanism:` line stays
+as it is.
 
-So mended, it was tried against the skill as it stands, by the role Практика: six past changes, one
-fresh agent per text, a grader not told there were two texts ([q-74hzp7](evidence/q-74hzp7.md)
-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute,
-its evidence: *The trial's result: the verdict is said, the hurt found no better — 2026-12-28*).
-Load-bearing or local was said and right in six of six under this text and in three of six under
-the skill as it stands, which ended without the verdict on each of the three load-bearing changes.
-Who is hurt was found no better by either; the answers under this text were an eighth longer; each
-point of the test as `holds` or `no` was written in all six. Two of the six copied the first label
-whole — `**Load-bearing** or **Local** — **Local**` — and the first line above has since taken
-*one label of the two*; that mending is untried.
+What it takes out of the skill as it stands: the list of places to check — code and composition,
+product and API behavior, tests and fixtures, RFCs — which is the practice's block's; and the name
+of another mechanism's skill. What it adds: the five things asked of the subject, where a part is
+split off and where the splitting stops, and the conclusion. The body is 38 lines of text for today's 36.
+
+In it and undecided by the person, each shown to them in the text: where a part is split off and
+where the splitting stops; a part's complexity as the first two lines said of it; and that a point
+of the test not looked at makes the work load-bearing — the role Практика's reading of answer A12 of
+the product document, *doubt counts as load*, in place of its earlier one.
+
+The conclusion was tried before the division (evidence: *The closing section tried in two wordings —
+2026-12-27*; [q-74hzp7](evidence/q-74hzp7.md), its evidence: *The trial's result: the verdict is
+said, the hurt found no better — 2026-12-28*): asked for each point of the test in writing, it said
+load-bearing or local, and rightly, in six of six past changes, where the skill as it stands said it
+in three. *One label of the two*, and everything above the conclusion, is untried.
 
 Open:
-- Which mechanism owns `/impact` — the lean above.
-- Nothing of the first line waits on the test's form any more: the load-bearing rule is not
-  changed, the person, 2026-12-27, on [q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md) how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone:
-  «я не просил менять правило несущести, я просил проверить импакт с ним.» A point not looked at
-  goes to the second line and does not by itself take *Local* away.
-- Answer A12 of the product document, the load-bearing test, ends *doubt counts as load*. The text
-  above is silent on what a point not looked at does to the verdict; that it does not take *Local*
-  away is the role Практика's reading, from its trial. Whether a point under *Not clear* is that
-  doubt is the person's, A12 being theirs; the role Практика puts it to them with the landing. Read
-  as doubt, the first line says so and is tried again before it lands. Found by the pass with no
-  person, 2026-12-28.
-- What the complexity is given in follows [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md) how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the; in the trial it came as words that mixed
-  effort, risk and who decides.
+- Which mechanism owns `/impact`.
+- What the complexity is given in follows [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md)
+  how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the;
+  the *Parts* line and the sentence on a part's complexity land wrapped as a straw dog bound to it.
 
-The person was shown the text whole on 2026-12-28, the *Parts* line wrapped as a straw dog bound to
-the question its complexity follows, named above.
-
-Next: the role Практика asks the person, on the question of how a decision is told to be
-load-bearing, named above, whether the text lands, and sends their words here; it is not asked
-again on this question. Landing it is the role Хранитель's, once the person has said so and the
-copy exists.
+Next: the role Практика shows the person the whole and sends their words here. Landing the skill's
+own text is the role Хранитель's, once the person has said so and both blocks exist.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
