@@ -56,36 +56,39 @@ the roadmap
 the whole state at a glance
 ([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)).
 
-**Asks the person**, two decisions on the product document, each answerable alone:
+**Decided**, the person, 2026-12-30: the artifacts the fourth goal names are exhibits. Shown the
+goal's words — the person's places stay visible as autonomy grows, through artifacts they can read
+— they said: «через артефакты, которые можно прочесть - опаньки, это же экспонаты»; and of the two
+ways then put to them, a row for exhibits or the goal left unmarked: «(а) Строка для экспонатов»,
+«изменение принимаю». The answers table has a G4 column; A56, the work shown to the person through
+exhibits, marks it, realized by
+[q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)
+and waiting on the whole state at a glance; A16, each reply showing its footing, marks it, a reply
+being an exhibit already made; A13, the checkpoints and the dial, sets the person's places and
+shows none, and does not. Not: A13 and A16 alone marking the goal, the agent's first
+recommendation, withdrawn on the person's word; the goal left unmarked until exhibits are taken
+up. The third goal, the agent as the interface, has no column still, and which answer serves it is
+not weighed.
 
-1. **Which answers serve the fourth goal.** No answer marks G3 or G4, and the table has columns for
-   G1 and G2 alone. Put to the person on 2026-12-30 with A13, the human checkpoints and the dial,
-   and A16, each reply showing its footing, recommended to mark G4. Reading the goal's words they
-   said: «через артефакты, которые можно прочесть - опаньки, это же экспонаты» — the artifacts G4
-   names are exhibits
-   ([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
-   Put again the same day, the agent's reading of what follows, not decided: the table gains a G4
-   column; a new row, the work shown to the person through exhibits, marks it, the exhibits
-   question realizing it; A16 marks it, a reply being an exhibit already made; A13 sets the
-   person's places and shows none, and stays unmarked. Otherwise: the goal stays unmarked until
-   exhibits are taken up.
-2. **The open purpose questions no answer row names.** `product.py --check` reports eight. Options
-   for each: name it on a row's *waits on*, or open a new waiting row, or leave it as a question the
-   document carries otherwise. Recommended: the numbers
-   ([q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md))
-   and the meeting
-   ([q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md))
-   on A52, the front page; the roadmap
-   ([q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md))
-   on A33, the path read from the records; the whole state at a glance
-   ([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
-   its drawing of the work under it) on the exhibits row of decision 1, the person having called
-   the state of the work an exhibit on 2026-12-30; where the person stands
-   ([q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
-   and the two under it) left until the work on it settles, its first decision already landed as a
-   section and a goal.
+**Asks the person**, one decision on the product document:
 
-**Next:** the two decisions above; otherwise the root decides nothing of its own, and the work goes
+**The open purpose questions no answer row names.** `product.py --check` reported eight and, the
+exhibits row written, reports six. Options for each: name it on a row's *waits on*, or open a new
+waiting row, or leave it as a question the document carries otherwise. Recommended: the numbers
+([q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md))
+and the meeting
+([q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md))
+on A52, the front page; the roadmap
+([q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md))
+on A33, the path read from the records; the whole state at a glance
+([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
+its drawing of the work under it) on the exhibits row — done with that row, the person having
+called the state of the work an exhibit on 2026-12-30; where the person stands
+([q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
+and the two under it) left until the work on it settles, its first decision already landed as a
+section and a goal.
+
+**Next:** the decision above; otherwise the root decides nothing of its own, and the work goes
 on in its children, in the roadmap's order.
 
 Evidence: [q-m6unv4](evidence/q-m6unv4.md)

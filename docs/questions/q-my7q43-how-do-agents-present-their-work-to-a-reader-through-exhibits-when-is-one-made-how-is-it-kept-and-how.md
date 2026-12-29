@@ -3,6 +3,7 @@
 - **record of** what it intends to become
 - **part of** q-fjlob4
 - **state** open
+- **realizes** A56 "The work shown to the person through exhibits"
 - **rung** self-improvement: the method, development: load-bearing
 - **opened** 2026-12-29T23:11:12Z
 - **struck** 0, last 2026-12-29T23:11Z
@@ -51,13 +52,16 @@ rules of its own, and those rules are made the way rules are made here.
 What exhibits are for in the product account, by the person's word to the product session,
 2026-12-30, on reading the fourth goal of the product document — the person's places stay visible
 as autonomy grows, through artifacts they can read: «через артефакты, которые можно прочесть -
-опаньки, это же экспонаты». Those artifacts are exhibits. What follows for the product document —
-a row of answers this question would realize — is put to them on
-[q-m6unv4 what-is-this-project-for](q-m6unv4-what-is-this-project-for.md) and is not decided.
+опаньки, это же экспонаты». Those artifacts are exhibits. By their decision the same day,
+recorded on [q-m6unv4 what-is-this-project-for](q-m6unv4-what-is-this-project-for.md), the product
+document holds the answer this question realizes — the work shown to the person through exhibits,
+serving that goal.
 
 Two more of the person's, to the keeper, 2026-12-30, noted so as not to be lost. Of a judge that
 looks at a thing before the person does: «если это делает судья, то то что показывается пользователю
 после - это экспонат». And: «кстати, по моему скилл это тоже экспонат», then «не уверен» — undecided.
 
 It is in nobody's work and has no role. Asked whether it is taken into work now, the person,
-2026-12-30: «ладно, экспонаты потом».
+2026-12-30: «ладно, экспонаты потом». And later the same day, of how long it waits and why: «судя по
+всему они отложены не надолго. в последнее время я все время спрашиваю где мы стоим, потому что без
+экпонатов перед глазами не получается самостоятельно вспомнить контекст».
