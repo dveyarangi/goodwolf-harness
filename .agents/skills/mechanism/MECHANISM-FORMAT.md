@@ -1,6 +1,6 @@
 # Mechanism format
 
-This shelf owns the mechanism directory, the doc's sections, the two tables a script
+This shelf owns the mechanism directory, the doc's sections, the tables a script
 parses, and the record shape of the mechanism set itself. What a mechanism *is*, and
 how one is incepted, amended or retired, is [/mechanism](./SKILL.md)'s.
 
@@ -118,8 +118,7 @@ value, who sets it, who declares it — and writes nothing, an index rendered on
 A named mode or a refusal; every target validated before anything is written; retraction
 leaves the target byte-identical; a differing block refuses until the caller says overwrite,
 and then the block is replaced whole and the report carries what it replaced; a matching block
-outside its anchor's section refuses until it is retracted and installed again. The contract is
-the architecture's.
+outside its anchor's section refuses until it is retracted and installed again.
 
 **The project's own rules file is one more source.** `local.rules.md` sits beside the entry
 file, outside the core directory, in this same grammar, and is read as the slug `local` — a
