@@ -128,9 +128,9 @@ judge, since the agent fails at both; without a judge the instruction stands whe
 it, and the agent tries.
 
 **Rights.** An agent's rights over the store come from the archetype it starts with.
-<straw-dog question="q-p4sdnv">The harness runs one archetype against the store, the session with its
-operator, holding every right, so the store checks none; whether an archetype also grants a skill set,
-and which mechanism keeps archetypes and roles, is not settled.</straw-dog>
+<straw-dog question="q-p4sdnv">Every archetype that reaches the store holds every right, so the store
+checks none; whether an archetype also grants a skill set, and which mechanism keeps archetypes and
+roles, is not settled.</straw-dog>
 
 ## Moments
 
