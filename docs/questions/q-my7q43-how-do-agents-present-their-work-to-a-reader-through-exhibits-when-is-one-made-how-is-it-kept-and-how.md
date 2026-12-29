@@ -48,5 +48,12 @@ to be lost: «вероятно есть виды экспонатов, напр�
 правила, и эти правила надо делать по правилам». A kind — a product's front page is one — has
 rules of its own, and those rules are made the way rules are made here.
 
+What exhibits are for in the product account, by the person's word to the product session,
+2026-12-30, on reading the fourth goal of the product document — the person's places stay visible
+as autonomy grows, through artifacts they can read: «через артефакты, которые можно прочесть -
+опаньки, это же экспонаты». Those artifacts are exhibits. What follows for the product document —
+a row of answers this question would realize — is put to them on
+[q-m6unv4 what-is-this-project-for](q-m6unv4-what-is-this-project-for.md) and is not decided.
+
 It is in nobody's work and has no role. Asked whether it is taken into work now, the person,
 2026-12-30: «ладно, экспонаты потом».

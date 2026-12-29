@@ -6,7 +6,7 @@
 - **lean** 2026-10-13: the purpose root by its words; its open questions wait as undecided answers A15, A21, A51 and A52 in docs/product.md
 - **asks** the person, 2026-12-04
 - **opened** 2026-10-10T12:19:56Z
-- **struck** 6, last 2026-12-09T00:12Z
+- **struck** 7, last 2026-12-29T23:37Z
 
 ## Where it stands
 
@@ -59,10 +59,16 @@ the whole state at a glance
 **Asks the person**, two decisions on the product document, each answerable alone:
 
 1. **Which answers serve the fourth goal.** No answer marks G3 or G4, and the table has columns for
-   G1 and G2 alone. A13, the human checkpoints and the dial, keeps the person's places as autonomy
-   is set; A16, each reply showing its footing, is the artifact G4 names. Options: (a) both mark
-   G4, and the table gains a G4 column; (b) the goal stays unmarked until an answer is built for it
-   alone. Recommended: (a).
+   G1 and G2 alone. Put to the person on 2026-12-30 with A13, the human checkpoints and the dial,
+   and A16, each reply showing its footing, recommended to mark G4. Reading the goal's words they
+   said: «через артефакты, которые можно прочесть - опаньки, это же экспонаты» — the artifacts G4
+   names are exhibits
+   ([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
+   Put again the same day, the agent's reading of what follows, not decided: the table gains a G4
+   column; a new row, the work shown to the person through exhibits, marks it, the exhibits
+   question realizing it; A16 marks it, a reply being an exhibit already made; A13 sets the
+   person's places and shows none, and stays unmarked. Otherwise: the goal stays unmarked until
+   exhibits are taken up.
 2. **The open purpose questions no answer row names.** `product.py --check` reports eight. Options
    for each: name it on a row's *waits on*, or open a new waiting row, or leave it as a question the
    document carries otherwise. Recommended: the numbers
@@ -73,7 +79,8 @@ the whole state at a glance
    ([q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md))
    on A33, the path read from the records; the whole state at a glance
    ([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
-   its drawing of the work under it) a new waiting row; where the person stands
+   its drawing of the work under it) on the exhibits row of decision 1, the person having called
+   the state of the work an exhibit on 2026-12-30; where the person stands
    ([q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
    and the two under it) left until the work on it settles, its first decision already landed as a
    section and a goal.
