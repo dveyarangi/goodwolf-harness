@@ -62,7 +62,16 @@ load-bearing, and refuses the amendment the register proposes under *Skill cuts 
 diff, without the trial on a fresh agent the agreed way asks — 2026-12-09*; Хранитель then takes the line out of
 `/judge`.
 
-Open: the plan, with no RFC yet.
+Open: which amendments take the corpus audit, the test's other layer — every one, or only some. It is this
+question's, what the auditor reads being
+[q-gn6qmj how-is-the-corpus-audit-run-against-a-change](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md)'s
+*(the person, 2026-12-30, as Аудит и обслуживание quotes it: «что читает аудитор - это один, когда он работает
+это другой»)*. As planned an audit is 7 model calls, 6 of them over the whole corpus, about 200 kB each, if
+the person takes the whole corpus ([its RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)).
+Leaning to load-bearing amendments alone, one moment for the judge, the trial by hand and the audit. It is put
+to the person once the audit is built and what it catches is measured, not before.
+
+Open too: the plan, with no RFC yet.
 
 Next: the ticket waits on
 [01-0019.0040 a-noticed-failure-leaves-a-case](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md) and
