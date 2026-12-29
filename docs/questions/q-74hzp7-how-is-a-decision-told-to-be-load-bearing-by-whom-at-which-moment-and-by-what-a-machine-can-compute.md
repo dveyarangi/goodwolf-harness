@@ -86,7 +86,8 @@ Proposed beside that layout in the same reply, and not named in the question the
 in the text:
 
 - a part is split off where it can be decided and checked on its own; the splitting stops where nothing in the part is
-  unclear, or it is one decision;
+  unclear, or it is one decision — by the person's word of 2026-12-30 a question of its own, researched before it is
+  worded, [q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md);
 - a part's complexity is the conclusion's own first two lines said of it: load-bearing or local, and what is not clear
   in it. No scale beside them.
 
@@ -119,7 +120,13 @@ Open:
 - how the conclusion reaches the choice of a model,
   [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md).
 
-Next: the three texts, put together and shown to the person, then tried; nothing waits on the person until then.
+The three texts are drafted, 2026-12-30: the skill's own on
+[q-xxoz5p](q-xxoz5p-what-does-impact-own.md), the rule on
+[q-6mgwvv](q-6mgwvv-are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep.md), the practice's
+above.
+
+Next: what q-g47shm when-is-a-piece-of-work-split brings back is told to the person; then the three texts, put together
+with the line on splitting as that leaves it, shown whole and tried. Nothing waits on the person until then.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
