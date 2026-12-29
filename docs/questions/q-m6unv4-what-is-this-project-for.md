@@ -4,7 +4,6 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** 2026-10-13: the purpose root by its words; its open questions wait as undecided answers A15, A21, A51 and A52 in docs/product.md
-- **asks** the person, 2026-12-04
 - **opened** 2026-10-10T12:19:56Z
 - **struck** 7, last 2026-12-29T23:37Z
 
@@ -48,12 +47,12 @@ A51, several people in one project
 ([q-37xc3y](q-37xc3y-how-does-the-harness-serve-several-people-steering-agents-in-one-project.md));
 A52, the front page
 ([q-osjub2](q-osjub2-what-is-the-harness-said-to-a-reader-who-arrives-cold-and-what-of-it-does-the-front-page-carry.md),
-with [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md));
-the numbers that say what the harness gives
-([q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md));
-the roadmap
+with where the meeting stands, [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md),
+and the numbers that say what the harness gives,
+[q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md));
+A33, the path read from the records, in its roadmap
 ([q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md));
-the whole state at a glance
+A56, the work shown to the person through exhibits, in the whole state at a glance
 ([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)).
 
 **Decided**, the person, 2026-12-30: the artifacts the fourth goal names are exhibits. Shown the
@@ -70,25 +69,17 @@ recommendation, withdrawn on the person's word; the goal left unmarked until exh
 up. The third goal, the agent as the interface, has no column still, and which answer serves it is
 not weighed.
 
-**Asks the person**, one decision on the product document:
-
-**The open purpose questions no answer row names.** `product.py --check` reported eight and, the
-exhibits row written, reports six. Options for each: name it on a row's *waits on*, or open a new
-waiting row, or leave it as a question the document carries otherwise. Recommended: the numbers
-([q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md))
-and the meeting
-([q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md))
-on A52, the front page; the roadmap
-([q-ojs4jd](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md))
-on A33, the path read from the records; the whole state at a glance
-([q-pcnqd5](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
-its drawing of the work under it) on the exhibits row — done with that row, the person having
-called the state of the work an exhibit on 2026-12-30; where the person stands
+**Decided**, the person, 2026-12-30, of where the open purpose questions no answer row named stand
+in the product document, as recommended: «Да, развести». The numbers and the meeting wait on A52,
+the front page; the roadmap on A33, the path read from the records, which reads as waiting in that
+part; the whole state at a glance, its drawing of the work under it, on A56 since the decision
+above. Where the person stands
 ([q-xtv3eb](q-xtv3eb-where-does-the-person-stand-in-the-work-at-the-decisions-that-bear-load-and-where-models-are-weak-or.md)
-and the two under it) left until the work on it settles, its first decision already landed as a
-section and a goal.
+and the two under it) is named on no row until the work on it settles, its first decision already
+landed as a section and a goal; `product.py --check` reports those three, where it reported eight.
+Not: a waiting row for each question.
 
-**Next:** the decision above; otherwise the root decides nothing of its own, and the work goes
+**Next:** nothing waits on the person here; the root decides nothing of its own, and the work goes
 on in its children, in the roadmap's order.
 
 Evidence: [q-m6unv4](evidence/q-m6unv4.md)

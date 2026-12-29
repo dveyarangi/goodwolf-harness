@@ -130,7 +130,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A30 Every record says which side wins** — against the code | C6 | ● |  |  | | ● |  |  |  |
 | **A31 Load-bearing written, the rest in code** — comments included | C6, C8 | ● | ● |  | | ● |  |  |  |
 | **A32 An edited thing carries its mark back** — to the record that governs it | C6 | ● |  |  | | ● |  |  |  |
-| **A33 The path read from the records** — the work in hand, the ready work and what each serves, the roots' balance; ordered by the product roadmap, no written queue | C6, C9 |  | ● | ● | |  |  |  |  |
+| **A33 The path read from the records** — the work in hand, the ready work and what each serves, the roots' balance; ordered by the product roadmap, no written queue | C6, C9 |  | ● | ● | |  |  |  | <straw-dog question="q-ojs4jd">✗</straw-dog> |
 | **A34 A contract per edge** — for its consumers and its extenders, its outward text derived from it | C6, C10 | ● |  |  | | ● |  |  |  |
 | **Maintenance** | | | | | | | |  | |
 | **A35 Maintenance** — `/maintain`: records against each other and the code, a clock of what is due, finished records archived<straw-dog question="q-hh7trc">; a sweep of the whole tree with no person, on the host's schedule, for what the decisions landed since the last one contradict</straw-dog> | C6, C8 | ● | ● |  | | ● |  |  |  |
@@ -157,7 +157,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A54 The study** — the reader's agent follows its text on its own project, installing and running nothing of the harness's, and reports what the harness would change there, at what cost, in what order, and what it costs a newcomer to recover where things stand | C7, C10 |  |  |  | ● |  |  |  |  |
 | **The project's own account** | | | | | | | |  | |
 | **A50 The product document kept in step with the work** — answers numbered, the questions that build each linked to it, drift between them found | C6, C10 | ● |  | ● | | ● |  |  |  |
-| **A52 The front page tells a newcomer what the harness is for** | C10 |  |  | ● | |  |  |  | <straw-dog question="q-osjub2">✗</straw-dog> |
+| **A52 The front page tells a newcomer what the harness is for** | C10 |  |  | ● | |  |  |  | <straw-dog question="q-osjub2">✗</straw-dog> <straw-dog question="q-ecxzr5">✗</straw-dog> <straw-dog question="q-t2eady">✗</straw-dog> |
 | **Adopting the harness** | | | | | | | |  | |
 | **A49 Installs and updates without losing the project's own rules** — the answer to the trouble below | | | | | | | ● |  | |
 
