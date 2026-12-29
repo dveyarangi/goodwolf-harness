@@ -43,4 +43,10 @@ sweep reports; and, made in replies with no home in the tree, what a wake tells 
 stands, an impact assessment, and a decision told out with its options. The front page alone is
 judged by a way of its own: cold readers, at the person's word.
 
-It is in nobody's work and has no role: the person is not sure it is needed amid the other work.
+Exhibits come in kinds, by the person's word to the product session, 2026-12-30, noted so as not
+to be lost: «вероятно есть виды экспонатов, например ридми продукта - у такого рода экспонатов свои
+правила, и эти правила надо делать по правилам». A kind — a product's front page is one — has
+rules of its own, and those rules are made the way rules are made here.
+
+It is in nobody's work and has no role. Asked whether it is taken into work now, the person,
+2026-12-30: «ладно, экспонаты потом».
