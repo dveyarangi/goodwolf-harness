@@ -44,4 +44,16 @@ nor how one works in it, so a new opening is that second text until the page say
 Продукт drafts the page and the product document to the person once the opening's words are
 theirs.
 
-Waiting on the person: the text of the two passages, shown as it would stand in the skill.
+A third passage of the same section, found 2026-12-30 on a recipient tree's question, the person
+having asked there why its verification set came from the harness: the section has the installer
+write the harness's own eight checks into every project's set. No decision of the person's puts them
+there. Their recorded words go the other way — the register's entries *26. A project with no code got
+the harness's own check as its verification set — 2026-10-09* and the first install in a fresh
+recipient, 2026-10-11: the harness's checks are wanted by a project that means to change the harness.
+The passage kept that condition for core's two checks until 404eb7cb, 2026-12-04, a cut of words that
+dropped it and added `sessions.py`: drift. The push hook runs the same eight on every pushed commit
+that carries a path under `docs/` or `.agents/`. Leaning: the set holds the project's own checks
+alone, an empty one stated; the harness's checks stay the hook's.
+
+Waiting on the person: the text of the two passages, shown as it would stand in the skill; and whether
+the harness's checks leave the set the installer writes.
