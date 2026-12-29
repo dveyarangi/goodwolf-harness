@@ -5810,9 +5810,13 @@ stands — the pass with no person reads the tree whole against the decisions la
 sweep, by no phrase, and held this within a day; no check reads a meaning. For a session's own
 search, a rewording of M2, Продукт's reading: the drift is sought by what the overturned text says,
 across the ways it can be worded, and the report names what was searched for. M2 is the role Аудит
-и обслуживание's; sent to it 2026-12-29. Not landed.
+и обслуживание's; sent to it 2026-12-29. Of it M2 took the search by meaning — *in every other text
+that says the same wrong thing, in whatever words* — on the person's word, 2026-12-30 (a2b0ed89).
+That the report name what was searched for was not taken: a second duty for every session, where
+the pass with no person catches what a search misses; the person was told so before their word.
 
-**Disposition:** open, struck twice.
+**Disposition:** closed 2026-12-30 — the rewording landed in part in the maintenance mechanism's M2,
+the rest refused with the reason above.
 
 ## 1. A concern was written where a ticket was wanted — 2026-09-10
 
