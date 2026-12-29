@@ -65,6 +65,18 @@ keeper's reading); of the second thing, «этого я не понял» — to
 also proposes that `/judge`'s two bullets name each setting and what it asks alone,
 whose setting it is being what `passes.py` prints.
 
+The person, 2026-12-30, of the entry file's line: «все еще не хватает момента где судья это человек,
+не? в частности, пример game-delta - там после изменений харнес запускает судью который открывает
+игру, берет скриншоты и сам пытается проверить заработало ли. но фишка в том что игра - это как раз
+"экспонат" ) и вот такую проверку интересно иногда мне делать вручную, когда есть визуальные
+изменения. возможно это еще одна лестница автономии. или же можно пока прописать статичным правилом?
+не уверен, можешь обобщить?». What the method holds of it: a ticket's type, set at minting, has a
+human review it or lets it merge unattended; `/judge` names a subagent alone. Put to them, undecided:
+a thing is judged by whom it is made for, the judge an agent starts standing in for them; its verdict
+is a decision like any other — shown with what the judge looked at and the person's to overturn, or
+waited for where the person asks; a section of `/judge` now, a ladder once a second kind of work asks
+for one.
+
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
 whether the review of the front page by outside agents, kept at the user's word, becomes a skill or
