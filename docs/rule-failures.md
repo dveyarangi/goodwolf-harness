@@ -1264,9 +1264,13 @@ has the person told only what a message changes for them: here, nothing.
 **Proposed amendment**, mechanical, as a second strike takes: the hook that gives a turn its window
 says, in a turn another session's message started, where it can tell one, that the reply tells the
 person what the message changes for them — one line where it changes nothing. The window is the
-session mechanism's; sent to the role Лесник 2026-12-30. Not landed.
+session mechanism's; sent to the role Лесник 2026-12-30. Landed 2026-12-30 on the person's word,
+«Да, добавь» (b319e01f; q-4ntxrg what-holds-a-reply-in-a-turn-another-sessions-message-started,
+decision 1).
 
-**Disposition:** open, struck twice.
+**Disposition:** open, struck twice — the second strike's amendment landed; the guard on the send
+and the rewording on when a part is handed over, the session mechanism's, are neither landed nor
+refused.
 
 ## A turn's answer was left unwritten, the host's closing box standing for it — 2026-11-22
 
