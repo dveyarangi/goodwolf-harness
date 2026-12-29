@@ -5785,6 +5785,35 @@ before the pass ran.
 
 - [Claude Code · claude-opus-5-5 · 2026-10-25T00:32:42.333Z](cases/rf-a-partial-sweep-was-reported-as-b11081bd61/case.json).
 
+**Struck 2026-12-29 — a second time, a drift sought by one wording and reported as absent.**
+
+**Source**
+
+- Claude Code desktop · claude-fable-5-2 · 2026-12-28T06:30Z — as the role Продукт reported it of its own turn on 2026-12-29, the minute being commit ff1eb0cf's; no case yet.
+
+**Rules in play, loaded:** the maintenance mechanism's M2: *"the same drift is then sought wherever
+it can stand"*.
+
+**What happened.** Mending the product document's answer on the dial to the dial's two states
+(ff1eb0cf), the role Продукт sought the same drift through its zone by the document's own words —
+*at it shows first, above it the person decides* —, found none and told the person none was left.
+The front page held it in other words: *at it the agent shows you first, above it you decide*. The
+pass with no person found it the next day; mended in 84153dc6.
+
+**Why it did not fire.** It fired, as a search for a phrase: *the same drift* was read as the same
+words, and a drift stands wherever the overturned meaning does, however worded. The report then
+said none was left without saying what had been searched for — this entry's shape, one form
+searched and the whole reported. The reading is Продукт's and the keeper's.
+
+**Proposed amendment**, mechanical, as a second strike takes: none new. The means that found it
+stands — the pass with no person reads the tree whole against the decisions landed since its last
+sweep, by no phrase, and held this within a day; no check reads a meaning. For a session's own
+search, a rewording of M2, Продукт's reading: the drift is sought by what the overturned text says,
+across the ways it can be worded, and the report names what was searched for. M2 is the role Аудит
+и обслуживание's; sent to it 2026-12-29. Not landed.
+
+**Disposition:** open, struck twice.
+
 ## 1. A concern was written where a ticket was wanted — 2026-09-10
 
 **Source cases, retrospective extraction:**
