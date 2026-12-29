@@ -7,7 +7,7 @@
 - **rung** development: the whole product
 - **lean** the user, 2026-10-25: no self-deprecation — a hole that matters is closed, not listed, and what does not work yet stays in the tree's records; the meeting agent brought to a full check of its own project by suggestions through the page, each asking how reliably that thing works there; everything that matters on the page, each with why, and the offer to check one's own project; the strengths first, as outside reviews count them (the user, 2026-10-24); graded by a fresh session in xuanxue-cabinet
 - **opened** 2026-10-11T19:36:30Z
-- **struck** 13, last 2026-12-28T17:19Z
+- **struck** 14, last 2026-12-29T23:13Z
 
 ## Where it stands
 
@@ -103,6 +103,15 @@ canvas — and how one works in it. The install skill's opening passage, this qu
 tells neither, and its rewrite is put to the person there. Neither does the product document's
 *What it is for* nor the page: both say what the harness keeps and develops, and nowhere what the
 person has in front of them or what a day of work in it is.
+
+What the page is one of, the person's word, 2026-12-30: an exhibit — «у нас на самом деле есть
+экспонаты - например ридми» — a thing made so that agents can present their work to a person, on
+[q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md).
+That question asks, for every exhibit, the three things this one and
+[q-kkw47n is-a-projects-root-readme-generated](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md)
+answer for the page alone: when it is made, how it is kept — by hand, checked against the product
+document — and how it is judged — by cold readers, at the person's word. It is in nobody's work,
+and nothing of the page changes by it; where it is taken up, the page's answers are its first case.
 
 Open: whether the product document and the page say what the person has and how one works in it,
 and in which words — not put to the person here while the install passage's text is before them
