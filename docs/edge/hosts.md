@@ -109,7 +109,8 @@ with no load recorded has nothing loaded, and its edit is refused.
   the environment variable naming the conversation more steadily if the host sets one, the start
   event, the message event if the host's answer reaches
   the agent, its compaction events, the function that writes its answer, its quiet answer, the
-  message event whose answer reaches no agent and its turn's-end event, each if it has one;
+  message event whose answer reaches no agent, its turn's-end event and how a message another
+  session sent opens, each if it has one;
 - its hook file's shelf under `.agents/skills/questions/hooks/`, at the path the host reads it
   from, each entry launching `.agents/scripts/gw/hook.sh` as `gw-hook <host>` — the install merges every shelf it finds there into the recipient's
   file of the same path, with no list to amend;

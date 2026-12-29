@@ -2211,6 +2211,8 @@ class Host:
     # marks of the reply's decisions, its table's and the one told out under a ⚖️ heading, are kept,
     # and nothing is answered.
     ends: str | None = None
+    # How a message opens that another session sent, on a host that lets one write to another.
+    peers: re.Pattern[str] | None = None
 
 
 def _hook_specific(event: str, context: str, tag: str) -> str:
@@ -2230,6 +2232,13 @@ def _cursor_answer(event: str, context: str, tag: str) -> str:
     return json.dumps(answer)
 
 
+# Handed with the window in a turn another session's message started, where S10
+# what-one-session-writes-to-another is to be kept and, read at the wake alone, was not.
+PEER_LINE = (
+    "another session's message started this turn: tell the person only what it changes for them, "
+    "in one line where that is nothing"
+)
+
 HOSTS = {
     # The desktop app gives Claude Code a new session id when it resumes a conversation (a
     # rollback 2026-10-09, a reopening 2026-10-10) and keeps its own id for the conversation in
@@ -2237,6 +2246,8 @@ HOSTS = {
     "claude-code": Host(
         "session_id", "CLAUDE_CODE_HOST_SESSION_ID", "SessionStart", "UserPromptSubmit", (), _hook_specific, "",
         ends="Stop",
+        # Both openings stand in the host's transcripts, 2026-12-23 to 2026-12-30.
+        peers=re.compile(r"\s*(?:Another Claude session sent a message:\s*)?<cross-session-message\s"),
     ),
     "codex": Host("session_id", None, "SessionStart", "UserPromptSubmit", ("PostCompact",), _hook_specific, ""),
     # Cursor's prompt hook can only allow or block, so its agent draws the window by the rule, and
@@ -2307,7 +2318,8 @@ def hook(root: Path, host_name: str, payload: str, now: datetime) -> str:
             if not registered:
                 # The start was never seen — the hooks arrived mid-session — so this is the start.
                 return host.answer(event, _started(root, tag, None, now), tag)
-            drawn = window(root, tag, before=_notice())
+            lead = "\n".join(line for line in (_notice(), _peer_line(host, sent.get("prompt"))) if line)
+            drawn = window(root, tag, before=lead)
             sessions.seen(root, tag, now)
             return host.answer(event, drawn, tag)
         if event == host.signs_of_life:
@@ -2510,6 +2522,14 @@ def _noticed(context: str) -> str:
 
 def _notice() -> str:
     return os.environ.get("GW_NOTICE", "").strip()
+
+
+def _peer_line(host: Host, prompt: object) -> str:
+    """The line on whom the reply is for, where another session's message opens the turn; one the
+    person quotes in a message of their own opens nothing."""
+    if host.peers is None or not isinstance(prompt, str) or not host.peers.match(prompt):
+        return ""
+    return PEER_LINE
 
 
 def _sent(payload: str) -> dict:

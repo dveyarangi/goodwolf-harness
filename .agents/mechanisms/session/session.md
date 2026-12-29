@@ -113,6 +113,7 @@ before a send to another session, which `before_send.py` answers.
 | what each running session carries is listed for a part about to be cut | `.agents/scripts/gw/sessions.py` | |
 | a session writes to another what it must act on, and nothing it need not | `AGENTS.md` | |
 | a message to another session is refused without its wait line, at the host's call before a send | `.agents/scripts/gw/before_send.py` | |
+| in a turn another session's message started, the window says what of it the person is told | `.agents/scripts/gw/questions.py` | |
 | wiring the call before a send into a recipient's host file, from the questions mechanism's hook shelf | `.agents/scripts/gw/harness.py` | |
 | a session concludes: its record written, its leans, its row ended | `.agents/skills/conclude/SKILL.md` | |
 | a session that holds a role is not concluded; on the person's word to drop its role, its name is wiped from its row | `.agents/skills/conclude/SKILL.md` | |

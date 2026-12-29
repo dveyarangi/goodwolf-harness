@@ -1256,6 +1256,46 @@ class TheHandedLineAtAMessage(Hooked):
         self.assertTrue(said.startswith("entry file changed: 1 passage\n\nsession: s-unseen, registered now"), said[:120])
 
 
+class ATurnAnotherSessionStarted(Hooked):
+    """The two openings are those the host's transcripts of 2026-12-23 to 2026-12-30 hold."""
+
+    LETTER = '<cross-session-message from="s-beta" from-name="Beta">\nThe rule landed.\nWaits: nothing\n</cross-session-message>'
+
+    def message(self, prompt: str | None, handed: str = "", host: str = "claude-code") -> str:
+        sent = {"session_id": "s-alpha", "hook_event_name": "UserPromptSubmit"}
+        with mock.patch.dict(os.environ, {"GW_NOTICE": handed}):
+            status, said = self.hook(host, sent if prompt is None else {**sent, "prompt": prompt})
+        self.assertEqual(0, status)
+        return self.context(said)
+
+    def test_says_whom_the_reply_is_for_before_a_window_drawn_or_unchanged(self) -> None:
+        for prompt in (self.LETTER, f"Another Claude session sent a message:\n{self.LETTER}\n\nThis came from another"):
+            for window in ("on: q-0004", "window unchanged"):
+                with self.subTest(prompt=prompt[:30], window=window):
+                    said = self.message(prompt, "local time: noon")
+
+                    self.assertTrue(said.startswith(f"local time: noon\n{questions.PEER_LINE}\n\n"), said[:300])
+                    self.assertIn(window, said)
+            questions.sessions.forget_window(self.root, "s-alpha")
+
+    def test_stands_alone_before_the_window_where_the_wrapper_hands_nothing(self) -> None:
+        self.assertTrue(self.message(self.LETTER).startswith(f"{questions.PEER_LINE}\n\n"))
+
+    def test_the_persons_own_message_carries_no_such_line(self) -> None:
+        for prompt in ("next", None, "", 7, f"what did they mean by this?\n{self.LETTER}", "<cross-session-messages> is what?"):
+            with self.subTest(prompt=prompt):
+                self.assertNotIn(questions.PEER_LINE, self.message(prompt))
+
+    def test_a_host_with_no_messages_between_sessions_is_never_told_of_one(self) -> None:
+        self.assertNotIn(questions.PEER_LINE, self.message(self.LETTER, host="codex"))
+
+    def test_the_line_moves_no_window(self) -> None:
+        self.message("next")
+
+        self.assertIn("window unchanged", self.message(self.LETTER))
+        self.assertIn("window unchanged", self.message("next"))
+
+
 class TheSessionOfAPayload(unittest.TestCase):
     """The one reading of which session a host's hook speaks for, for any mechanism's hook line."""
 
