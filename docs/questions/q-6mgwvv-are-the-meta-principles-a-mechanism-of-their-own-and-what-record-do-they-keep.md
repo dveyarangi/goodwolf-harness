@@ -6,7 +6,7 @@
 - **owner** [01-0017.0080 the-meta-principles-are-a-mechanism](../tickets/01-0017.0080-the-meta-principles-are-a-mechanism.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-10-25T23:16:59Z
-- **struck** 1, last 2026-12-27T21:38Z
+- **struck** 2, last 2026-12-29T23:35Z
 
 ## Where it stands
 
@@ -38,11 +38,39 @@ has one place in a target, so in the entry file the test leaves its own section 
 [01-0017.0040](../tickets/01-0017.0040-the-entry-file-has-a-section-per-owner.md) lays the sections out.
 Not: this mechanism declared now with the one rule — a declaration must name a skill it owns, and it has
 none, beside a name and a record the person has not settled. Not: the practice's rules file or delivery's
-— the test bears on all the work, *with no pointer to development*. Its text is the
-entry file's section word for word: the person, 2026-12-27, «я не просил менять правило несущести»
-([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md)).
-The rule lands once the person has taken `/impact`'s new text, whose last section, *Conclusion*, is where the
-copy goes; the move of the section within the entry file is theirs to decide.
+— the test bears on all the work, *with no pointer to development*.
+
+**Its text, drafted 2026-12-30.** The person's word of 2026-12-27, «я не просил менять правило несущести»
+([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md)),
+keeps its meaning; their word of 2026-12-30, that the block reads as core's «но опять же в форме не софтовой»
+(q-74hzp7 how-is-a-decision-told-to-be-load-bearing, decision 3), is read as making its wording general. The
+reading is the roles Практика's and Метод's, and goes to the person with the text:
+
+```
+What makes a thing load-bearing:
+
+- A decision or invariant whose violation would cause multiple parts of the system to become wrong, not
+  merely require local rework.
+- A thing is load-bearing when several of these are true: has high blast radius, crosses boundaries (i.e.
+  separate parts, kept records, promises to others, ownership), other decisions depend on it, it protects
+  an invariant, is expensive to reverse, holds non-obvious rationale, long-standing.
+- Counter-test: if it can be changed locally without understanding the rest of the system, it is not
+  load-bearing.
+```
+
+Against the entry file's section: *local refactoring* reads *local rework*; *services, persistence, APIs,
+ownership* reads *separate parts, kept records, promises to others, ownership*; *the rest of the
+architecture* reads *the rest of the system*; the heading becomes the first line, since an installed block
+has none. Every factor and the counter-test stand. *Blast radius*, *invariant* and *system* stay: none is
+software's alone, and each further change is one more the person did not ask for.
+
+The entry file takes no software examples beside it: its *Document load-bearing, code&comment the rest*
+already names service boundaries, data ownership and event flows, and what a boundary is in software goes into
+`/impact` by the practice's block, where a change is traced.
+
+The rule lands once the person has taken `/impact` whole — the role Хранитель's text of the skill, this rule,
+the practice's block, put together, shown and tried by the role Практика; the copy goes under the skill's last
+section, *Conclusion*. The move of the section within the entry file is the person's to decide.
 
 Open: the mechanism's name; the record it keeps — the method's glossary, the entry contract's
 history, or another; and the skill it owns, which its declaration must name. `/impact` is a candidate, the
