@@ -9,7 +9,7 @@
 - **lean** the user, 2026-12-28: the entry file holds the main rule and a pointer, /judge who needs a judge and how one is started; the judge a subagent briefed without the builder's conclusion; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
 - **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
-- **struck** 7, last 2026-12-28T04:55Z
+- **struck** 8, last 2026-12-29T23:45Z
 
 ## Where it stands
 
@@ -71,11 +71,17 @@ The person, 2026-12-30, of the entry file's line: «все еще не хват�
 "экспонат" ) и вот такую проверку интересно иногда мне делать вручную, когда есть визуальные
 изменения. возможно это еще одна лестница автономии. или же можно пока прописать статичным правилом?
 не уверен, можешь обобщить?». What the method holds of it: a ticket's type, set at minting, has a
-human review it or lets it merge unattended; `/judge` names a subagent alone. Put to them, undecided:
-a thing is judged by whom it is made for, the judge an agent starts standing in for them; its verdict
-is a decision like any other — shown with what the judge looked at and the person's to overturn, or
-waited for where the person asks; a section of `/judge` now, a ladder once a second kind of work asks
-for one.
+human review it or lets it merge unattended; `/judge` names a subagent alone. Put to them: a thing is
+judged by whom it is made for, the judge an agent starts standing in for them, its verdict shown with
+what it looked at and the person's to overturn. Their answer, the same day: «то что ты описал
+правилом это один из режимов, иногда можно просто открыть мне игру чтобы я сам судил, в этом же суть.
+ну не знаю, если честно, как здесь правильно. это рычажок, потому что иногда хочется самому смотреть
+еще до судьи, который медленный или неумелый в этой области, а иногда можно и после него. обрати
+внимание, что если это делает судья, то то что показывается пользователю после - это экспонат ))».
+Put to them then, undecided: a lever of two positions, the person's to move by a word for the work at
+hand or in the project's local rules — the judge first, what it looked at shown with its verdict; or
+the person first, the thing opened to them and no judge unless they ask. No ladder: it is one
+decision, and the order of its two judges.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;

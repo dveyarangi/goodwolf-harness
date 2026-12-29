@@ -55,5 +55,9 @@ as autonomy grows, through artifacts they can read: «через артефак�
 a row of answers this question would realize — is put to them on
 [q-m6unv4 what-is-this-project-for](q-m6unv4-what-is-this-project-for.md) and is not decided.
 
+Two more of the person's, to the keeper, 2026-12-30, noted so as not to be lost. Of a judge that
+looks at a thing before the person does: «если это делает судья, то то что показывается пользователю
+после - это экспонат». And: «кстати, по моему скилл это тоже экспонат», then «не уверен» — undecided.
+
 It is in nobody's work and has no role. Asked whether it is taken into work now, the person,
 2026-12-30: «ладно, экспонаты потом».
