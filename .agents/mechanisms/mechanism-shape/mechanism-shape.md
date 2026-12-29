@@ -172,7 +172,9 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   maintainer script* and R4 *an index is derived* at incept, R5 *a mechanism's rule reaches the
   entry file installed* when a rule is written and R6 *a part names its mechanism* and R8 *an
   installed mechanism is reached by its rules, not by name* when a skill is, in `/skill-up`,
-  which reads R5, R6 and R8, so named, when a skill or a rule is written, and — R7 *a project's
+  which reads R5, R6 and R8, so named, when a skill or a rule is written, with R9 *a changed
+  instruction is tried on a fresh reader* and, while the setting `trial` is on, R10 *every changed
+  instruction is tried*, and — R7 *a project's
   answers live in its local file* — in the entry file, where every session reads where a
   project's answers live, and in `/verify`, where the check that holds a local block to its
   source is run and a drifted one is routed to the file rather than edited in place. **A rule two occasions read is installed everywhere it is read, the owner's own

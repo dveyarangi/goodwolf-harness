@@ -12,6 +12,10 @@ install it with overwrite; the block in a target is never the place.
 | `AGENTS.md` | `## Project-local` |
 | `.agents/skills/verify/SKILL.md` | `## The verification set` |
 
+| setting | values | default | set by |
+|---|---|---|---|
+| `trial` | `on` · `off` | `off` | the person |
+
 ## R1 — records are checked by their maintainer script
 
 - **target** `.agents/skills/maintain/SKILL.md`
@@ -111,3 +115,33 @@ not core's, and a redeploy preserves it.
 Name no skill of a mechanism whose state is `installed` in another skill's own text: what it asks
 of that skill reaches it as an installed block from its rules file.
 </rule>
+
+<straw-dog question="q-vc6c73">
+
+## R9 — a changed instruction is tried on a fresh reader
+
+- **target** `.agents/skills/skill-up/SKILL.md`
+- **authority** the user, 2026-12-30
+
+<rule>
+Try a new or changed instruction when the person says to: one fresh subagent for all the pass
+changed, given what a session would read there and nothing of what you meant, answers situations
+the changes bear on — where they should act, where they should not, and, for a cut, what the
+removed words served. Where it acts against what is meant, mend the text and try the whole again
+on another.
+</rule>
+
+## R10 — every changed instruction is tried
+
+- **target** `.agents/skills/skill-up/SKILL.md`
+- **when** trial=on
+- **authority** the user, 2026-12-30
+
+<rule>
+Try every change to an instruction kept in a file before it lands, however few its words, without
+being told to. Where you judge one too slight to try, show the person the change and your reason,
+and land it untried only on their word. Corrected terminology and the mending of a small,
+unambiguous disagreement — a path, a name, a count — land untried; your reply says that they did.
+</rule>
+
+</straw-dog>

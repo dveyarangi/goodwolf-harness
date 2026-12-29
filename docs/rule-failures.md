@@ -328,7 +328,10 @@ is tried before it lands on a fresh agent that reads the changed skill alone, in
 serves, beside one that reads the text before the change; a judge of the diff does not stand in
 for it."*
 
-**Disposition:** open.
+**Disposition:** closed 2026-12-30, the amendment landed on the person's word in another form, as the
+mechanism shape's R9 *a changed instruction is tried on a fresh reader* and R10 *every changed
+instruction is tried*, in `/skill-up`: every change to an instruction, not a skill's alone, while the
+setting `trial` is on or when the person says so, on one fresh reader with none beside it.
 
 ## A question asking the person was closed by the session that cut what it asked — 2026-12-09
 
