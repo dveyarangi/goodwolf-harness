@@ -48,18 +48,11 @@ Proposed, for an opinion and not decided: a judging mechanism with kinds of judg
 principle, how a judge is made to happen, and settings such as the check before a finding that a
 thing cannot be done *(the person, 2026-11-21)*.
 
-Waiting on the person: whether core takes DriftSense's way of judging through exhibits, offered as its
-`/peer-review` skill (evidence: *`/peer-review` is judging through exhibits, not the review of a page —
-2026-12-28*, the person's correction of the record of 2026-12-15). An exhibit is what a reader is given
-to understand the work from; its judge is a session of its own, given the exhibit as its readers get
-it and every input with its origin, and denied the reasoning that made it. One: `/judge` takes the
-approach as its way for an exhibit, its description unchanged, once three gaps are answered — whether
-the person may waive it, where the folder lives, who clears it. Two: core takes `/peer-review` as a
-skill of its own, every project paying for its description in every session. Three: core keeps it as a
-case until another use. Four: core declines it. Leaning to the first: core's front page, read by outside
-agents at the person's word, is a second use of the same shape.
+DriftSense's `/peer-review` left this question on 2026-12-30, on the person's words: it judges an
+exhibit, the judge skill has no part in it, and it alone is not enough. It stands with q-my7q43
+how-do-agents-present-their-work-to-a-reader-through-exhibits.
 
-Waiting on the person too, from the maintenance pass of 2026-12-29: two things the old line and
+Waiting on the person, from the maintenance pass of 2026-12-29: two things the old line and
 decision 1 held stand now in neither the entry file nor `/judge`, by those words, and decision 3 is
 silent on them — that the builder does not stand as the case its thing is tried on *(v117)*, and
 that the judge is never another session working on a running session's unit. Whether they were
