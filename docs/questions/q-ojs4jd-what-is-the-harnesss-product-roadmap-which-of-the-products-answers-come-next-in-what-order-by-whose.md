@@ -7,7 +7,7 @@
 - **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is the efficiency of work, decision 6, the person, 2026-12-25; what follows it, open
 - **asks** the person, 2026-12-10
 - **opened** 2026-10-25T19:34:35Z
-- **struck** 5, last 2026-12-10T16:48Z
+- **struck** 6, last 2026-12-29T23:56Z
 
 ## Where it stands
 
@@ -52,11 +52,21 @@ The person, 2026-12-25, on the 20%: «это же костыль. улучшат
 milestone is now the efficiency of work, decision 6; what efficiency is and how it is read stand at
 [q-pkpo3l what-does-the-harness-cost-and-save](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md). It is read every week, the first
 reading after a week, and has no target yet: nearly all finished works old enough held, so a target on finished work alone
-would already be met. Its baseline is the first week read, the agent's reading of decision 3's form. What the 20% it
+would already be met. Its baseline is the first week read, 21–27 December, the agent's reading of decision 3's form. What the 20% it
 replaced had come to is kept in evidence: *The first milestone measured again, and against the spend, 2026-12-25*.
 
-Next: the first weeks, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
-person: which of the six stand, and their order.
+The person, 2026-12-30, on exhibits put off: «судя по всему они отложены не надолго. в последнее время я все время
+спрашиваю где мы стоим, потому что без экпонатов перед глазами не получается самостоятельно вспомнить контекст»
+([q-my7q43 how-do-agents-present-their-work-to-the-person-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
+By their decision of that day the product document's A56, the work shown to the person through exhibits, serves the
+fourth goal and waits on
+[q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
+which (6) hangs on. The agent's reading, not decided: (6) goes second, begun at its nearer end — one view of what is
+being done, read without asking — and is measured by how often the person has to ask where the work stands. The
+first stays first; the other five stay unordered until the weeks read say more.
+
+Next: the weeks to come, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
+person: whether (6) is the second milestone; then which of the other five stand, and their order.
 
 ## Decisions
 

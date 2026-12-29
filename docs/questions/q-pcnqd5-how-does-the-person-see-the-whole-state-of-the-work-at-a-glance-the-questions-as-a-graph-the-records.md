@@ -23,5 +23,6 @@ lack from inside one session: «скорее, состояние текущей 
 The two are not one thing by the person's word: the first is the whole tree seen from outside any
 session, the second one session's state in place of its stream of messages. The agent's reading:
 both are the same answer at two scales — one view that says what is being done — and the second
-is the nearer, since it needs no server. Nothing is decided and nothing is built; no answer row of
-the product document names either.
+is the nearer, since it needs no server. Nothing is decided and nothing is built. The product
+document's A56, the work shown to the person through exhibits, waits on this question *(the person,
+2026-12-30)*.

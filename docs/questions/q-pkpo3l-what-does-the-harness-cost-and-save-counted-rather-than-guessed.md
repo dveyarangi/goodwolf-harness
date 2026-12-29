@@ -101,8 +101,11 @@ the use it is for is under way. Under them two readers apart agree on 90 % of th
 the reading repeats, not that it is right: the person's look at a week's record is the check on that. A reading costs about a
 fiftieth of what it measures.
 
-Next: the week of 21–27 December, read by the calendar's run on Monday the 28th, 07:35, the first with nobody asking;
-the person reads its record.
+**The first whole week**, 21–27 December, was read by the calendar's run on Monday the 28th, nobody asking; its record
+stands in the private repository. Its Monday is missing, the transcripts beginning on the 22nd. It is one week and no
+verdict.
+
+Next: the person reads that record; then `/verify` on the ticket. The next run is Monday, 4 January.
 
 ## Decisions
 
