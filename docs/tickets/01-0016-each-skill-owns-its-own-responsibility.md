@@ -7,8 +7,8 @@
 - **Depends on:** [01-0014 scope-reads-the-same-everywhere](./01-0014-scope-reads-the-same-everywhere.md) (settled
   vocabulary for what a responsibility covers),
   [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](./01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
-  (the store the coherence refactors onto, and the branch slice that carries `/impact`'s routing
-  answer, which `.0080` folded into on 2026-09-28),
+  (the store the coherence refactors onto, and the branch slice that carries the three lines `/impact`
+  is to end with, which `.0080` folded into on 2026-09-28),
   [01-0017 every-skill-and-document-has-named-producers-and-consumers](./01-0017-every-skill-and-document-has-named-producers-and-consumers.md) (the mechanisms declared, so what one
   asks of a skill can arrive installed) *(the user, 2026-09-27)*
 - **Blocks:** [01-0018 rules-reach-the-occasion-they-are-for](./01-0018-rules-reach-the-occasion-they-are-for.md)

@@ -10,9 +10,8 @@ Mechanism: ticket
 
 # Decompose into tickets
 
-Break a parent work into independently-grabbable tickets. The parent is the
-**question** the work answers at inception, a **coarse ticket** when zooming
-in, or the chunk of work under discussion.
+The parent is the **question** the work answers at inception, a **coarse
+ticket** when zooming in, or the chunk of work under discussion.
 
 ## Layout
 
