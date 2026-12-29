@@ -5,7 +5,7 @@
 - **state** open
 - **role** Аудит и обслуживание
 - **rung** self-improvement: a rule
-- **lean** three lines in place of five: the session repairs, then seeks the same drift; an uncommitted file of another session and a record of what happened are left alone; the rest is said elsewhere
+- **lean** four lines in place of five: the session repairs, then finds and repairs every other text saying the same wrong thing, in whatever words; an uncommitted file of another session and a record of what happened are left alone
 - **asks** the person, 2026-12-28
 - **opened** 2026-12-28T05:13:49Z
 - **struck** 0, last 2026-12-28T05:13Z
@@ -17,18 +17,25 @@ The user said on 2026-12-28, as the role Хранитель passed it on, first 
 «почему так жирно? что делает каждое предложение?», then «мелкое расхождение надо чинить
 самостоятельно конечно». That settles who repairs small drift: the session that meets it. It narrows
 decision 1 of [q-scwwz3 how-is-drift-managed-repaired-by-the-session-that-meets-it](q-scwwz3-how-is-drift-managed-repaired-by-the-session-that-meets-it-as-the-method-promises-or-only-at-maintain.md),
-which had every such repair made by a subagent. How the rest of the rule is shortened is not settled.
+which had every such repair made by a subagent. The shorter text is taken
+too, the same day, save one clause.
 
 Proposed, for the rule's home, [maintain.rules.md](../../.agents/mechanisms/maintain/maintain.rules.md):
 
 > Drift — a record out of agreement with what it is of — you repair where you meet it, then find and
-> repair in every other text that repeats it; in a file another session has changed and not
-> committed, you tell that session instead. A record of what happened does not drift.
+> repair in every other text that says the same wrong thing, in whatever words; in a file another
+> session has changed and not committed, you tell that session instead. A record of what happened
+> does not drift.
 
 The user took this text on 2026-12-28 while its first sentence ended «then seek wherever it can
-stand», and at once asked of those words «что это значит?». The words above replace them, the meaning
-the same; nothing lands until the user has said they do. The clause is v125's, 2026-10-25: an agent
-found one rule still reading the withdrawn queue and missed four more.
+stand», and at once asked of those words «что это значит?». The clause on the other texts replaces
+them; nothing lands until the user has said it does. The clause is v125's, 2026-10-25: an agent found
+one rule still reading the withdrawn queue and missed four more. Its *in whatever words* is of
+2026-12-29: the role Продукт sought a drift by its phrase, reported none left, and the front page held
+it worded otherwise (the register's *2. A partial sweep was reported as a settled count*). Not taken
+of what the register proposes there: that the report name what was searched for — a second duty on
+every session, where the clause mends the search itself and the pass with no person catches what it
+misses.
 
 What goes, and what holds it afterwards:
 
