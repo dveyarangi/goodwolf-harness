@@ -52,8 +52,8 @@ decision 6)*. A session may take a role *(the user, 2026-11-24, q-ja5mp4 decisio
 [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md),
 whose whole, accepted by the user on 2026-11-25 and in doubt since the same day, waits on the person.
 
-**As built**, both straw dogs bound here: the store checks no rights, its one role being the
-person's session holding every right; a session's row admits a role as a seam, which nothing writes
+**As built**, both straw dogs bound here: the store checks no rights, every
+archetype that reaches it holding them all; a session's row admits a role as a seam, which nothing writes
 *(the user, 2026-10-22)*.
 
 **Decided: the values** *(the user, 2026-12-25, decision 6)*. Two settings differ by archetype, the judge
