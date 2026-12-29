@@ -29,12 +29,23 @@ q-3n54ky's.
    rows of drift through a day of replies while a separate pass repaired nine of thirteen parted
    pairs; nor every drift met, whatever it decides — a change of substance made under the name of
    a repair, with no decision behind it. → [M2](../../.agents/mechanisms/maintain/maintain.rules.md)
+
+   *Overturned in part* *(the user, 2026-12-28)*: the session repairs it itself, by no subagent →
+   [q-7te5en how-short-is-the-rule-on-drift](q-7te5en-how-short-is-the-rule-on-drift-once-the-session-that-meets-drift-repairs-it-itself.md),
+   decision 1.
+
 2. **Drift not repaired where met goes to its owner or becomes a decision** *(the user,
    2026-10-25)*: in another session's work, whatever its rung, it is told to that session; at or
    above the dial in the session's own work or in nobody's, it is a decision in the ⚖️ table, its
    row marked 🍂. A record that does not say which side wins against what it is of is itself
    drift. Not: a 🍂 table of drift met and not repaired — it held only what fell between the
    other two, and let a session carry drift unrepaired without a reason. → [M2](../../.agents/mechanisms/maintain/maintain.rules.md)
+
+   *Overturned in part* *(the user, 2026-12-28)*: the rule no longer names the 🍂 mark, nor the record
+   silent on which side wins →
+   [q-7te5en how-short-is-the-rule-on-drift](q-7te5en-how-short-is-the-rule-on-drift-once-the-session-that-meets-drift-repairs-it-itself.md),
+   decision 2.
+
 3. **The rule is the maintenance mechanism's**, one rule in its rules file installed into the
    entry file, read on every turn, and into `/recall`, in place of *report drift rather than fixing
    it* *(the user, 2026-10-25)*. Not: the session mechanism's — its rules are about neighbours, not

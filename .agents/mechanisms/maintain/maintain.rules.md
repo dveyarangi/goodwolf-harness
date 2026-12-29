@@ -22,12 +22,11 @@ written into `/maintain` by hand.
 ## M2 — drift is repaired where met
 
 - **target** `AGENTS.md`
-- **authority** the user, 2026-10-25, q-scwwz3 how-is-drift-managed-repaired-by-the-session-that-meets-it-as-the-method-promises-or-only-at-maintain; its subagent's bounds, the user, 2026-10-29
+- **authority** the user, 2026-10-25, q-scwwz3 how-is-drift-managed-repaired-by-the-session-that-meets-it-as-the-method-promises-or-only-at-maintain; another session's uncommitted file, the user, 2026-10-29; shortened, the repair the session's own and sought in whatever words, the user, 2026-12-28 and 2026-12-30, q-7te5en how-short-is-the-rule-on-drift
 
 <rule>
-Drift — a record out of agreement with what it is of, or silent on which side wins — is repaired
-where met, by a subagent briefed with the same bounds, below the dial, in your own work or
-nobody's — a file another session has changed and not committed is that session's work — and the
-same drift is then sought wherever it can stand. In another session's work it is told to that session; at or above the dial it is a decision marked 🍂. A record of what
-happened does not drift.
+Drift — a record out of agreement with what it is of — you repair where you meet it, then find and
+repair in every other text that says the same wrong thing, in whatever words; in a file another
+session has changed and not committed, you tell that session instead. A record of what happened
+does not drift.
 </rule>
