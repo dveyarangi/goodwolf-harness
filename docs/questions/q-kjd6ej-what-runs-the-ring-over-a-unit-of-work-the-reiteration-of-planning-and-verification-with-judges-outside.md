@@ -23,7 +23,8 @@ Agreed so far:
 - The judge is a role, its verdict written into the record it is of *(the user, 2026-10-23,
   [q-psa5ha](q-psa5ha-how-do-sessions-hand-work-to-each-other-a-verification-a-close-a-unit-and-when-may-one-take-over-what.md)
   decision 2)*. Its brief — what is to be judged and where its evidence stands, never the builder's
-  conclusion — is the entry file's *the builder does not judge*, a straw dog on
+  conclusion — is `/judge`'s *Starting one*, which the entry file's *The builder does not judge*
+  points to, a straw dog on
   [q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md).
 - A repeated planning validates the same RFC; a repeated verification names its scope or question
   and the evidence that pass established *(the user, 2026-09-06)*; this question is that rule's
@@ -34,10 +35,10 @@ Agreed so far:
   q-udtp6h does-a-plan-show-before-it-is-built-which-of-its-choices-at-or-above-the-dial-no-word-of-the-person)*
   and landed in `/plan`, `/verify` and `passes.py`, the why in
   [delivery](../../.agents/mechanisms/delivery/delivery.md). The trial, the four judges' passes and the
-  decision that reset the breaker between them are in the evidence. The entry file's *the builder does
-  not judge* is narrowed to the same trigger
+  decision that reset the breaker between them are in the evidence. The same trigger,
+  for work in general, stands in `/judge`'s *Who needs a judge*
   ([q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md)
-  decision 2).
+  decisions 2 and 3).
 - Whether every plan is judged, and how many blocking passes stop the work, is set by what started
   the agent *(the person, 2026-12-25,
   [q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md) decisions 5 and 6)*, and

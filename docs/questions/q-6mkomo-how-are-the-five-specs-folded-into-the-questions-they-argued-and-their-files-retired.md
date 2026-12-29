@@ -36,5 +36,6 @@ the mechanism-shape spec and taking a new owner when it folds;
 [q-2ydspq](q-2ydspq-how-does-this-trees-store-take-the-three-seeded-roots.md), whose answer and
 decisions point at the `01-0040` spec.
 
-Next: each fold at its question's next touch, a rule's change at the self-improvement dial, shown to
-the person before it lands; nothing waits on the person until then.
+Next: each fold at its question's next touch, a rule's change, at the self-improvement dial,
+recommended to the person, its text shown, and landing on their word; nothing waits on the person
+until then.

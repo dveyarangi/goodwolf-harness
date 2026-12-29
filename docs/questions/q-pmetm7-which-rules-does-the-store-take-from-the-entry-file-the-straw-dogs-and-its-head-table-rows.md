@@ -23,9 +23,9 @@ with its text (decision 5); the entry file has one section per mechanism (decisi
 Proposed only, by
 [01-0017.0050 the-store-takes-its-text-from-the-entry-file](../tickets/01-0017.0050-the-store-takes-its-text-from-the-entry-file.md),
 Planned: both move into the store's rules file, a new id each and one authority line, a citation
-turned to words, a straw dog keeping its wrapper where the rule is authored; each move shown to the
-person before it lands, *a rule* being this tree's dial; a fresh agent reading the entry file before
-and after names no rule lost or changed.
+turned to words, a straw dog keeping its wrapper where the rule is authored; each move recommended to
+the person, its text shown, and landing on their word, *a rule* being this tree's dial; a fresh agent
+reading the entry file before and after names no rule lost or changed.
 
 The head table is gone with its rows
 ([q-u3466q](q-u3466q-how-many-tokens-does-the-replys-form-cost-the-rules-every-session-reads-and-what-each-reply-prints-and.md)
