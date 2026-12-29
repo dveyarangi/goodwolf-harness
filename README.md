@@ -86,8 +86,8 @@ and does each check what its rule claims? What share of your fixes did a person 
 together, not for the agent alone. Where the work needs you — a decision whose mistake would break
 several parts, one that cannot be undone, what the project is for and what comes next, a change in
 the way of working — or where you choose to be. You draw the line once, on a ladder ordered by how
-far a decision reaches: below it the agent acts, at it the agent shows you first, above it you
-decide, with options and a recommendation.
+far a decision reaches: below it the agent acts, at it or above it the agent brings you the
+options with its recommendation, and you decide.
 *In your project: take your last twenty merged changes. Which decisions did an agent take on its
 own that, by how far they reach, should have come to you, and where is the line written that would
 have told it? Of the last ten things it asked you, how many needed you? And open whatever holds the

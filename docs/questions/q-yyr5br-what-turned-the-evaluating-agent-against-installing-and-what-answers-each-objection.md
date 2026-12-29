@@ -122,6 +122,12 @@ by principle 2 the page puts it.
    shelf](../../.agents/skills/harness/MEETING.md), reading 7 — what was decided without the person
    that should have come to them.
 
+   *Overturned in part* *(the user, 2026-12-28)*: the dial has two states, not three — below it
+   the agent acts, at or above it the agent recommends and the person decides →
+   [q-zwxe3l does-a-decision-at-the-dial-wait-for-the-word-of-the-person](q-zwxe3l-does-a-decision-at-the-dial-wait-for-the-word-of-the-person-or-is-it-shown-and-then-acted-on.md),
+   decisions 1 and 2. The front page tells the two states since 2026-12-29; the question it puts
+   to the agent stands as decided here.
+
 7. **Objections 6, 9 and 10, sessions in separate worktrees do not see each other** *(the user,
    2026-10-25)*: the front page asks the agent about its own project — *two of your sessions are
    working now, each in its own worktree: does each know what the other has taken up, before
