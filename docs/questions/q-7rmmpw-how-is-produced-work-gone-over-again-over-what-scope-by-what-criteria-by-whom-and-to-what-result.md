@@ -58,7 +58,11 @@ silent on them — that the builder does not stand as the case its thing is trie
 that the judge is never another session working on a running session's unit. Whether they were
 meant to go. Leaning: nothing is added — `/judge` has the judge a subagent the builder starts, and
 a rule's behaviour tried on a fresh subagent — and decision 3 takes a note that both left by those
-words. The pass also proposes that `/judge`'s two bullets name each setting and what it asks alone,
+words. Asked, the person, 2026-12-30: «строивший не проверяет - мы же оставляем? в широком смысле,
+проверяльщиком могу быть и я» — the main rule stays, and the one who goes over the work may be the
+person: the entry file's line names no judge, and `/judge` speaks of the judge an agent starts (the
+keeper's reading); of the second thing, «этого я не понял» — told to them again, undecided. The pass
+also proposes that `/judge`'s two bullets name each setting and what it asks alone,
 whose setting it is being what `passes.py` prints.
 
 Open: whether going over work has one shape — the pass

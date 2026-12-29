@@ -1,4 +1,4 @@
-# q-my7q43 How do agents present their work to a reader through exhibits: when is one made, how is it kept, and how is it judged?
+# q-my7q43 How do agents present their work to the person through exhibits: when is one made, how is it kept, and how is it judged?
 
 - **record of** what it intends to become
 - **part of** q-fjlob4
@@ -9,6 +9,10 @@
 
 ## Where it stands
 
+An exhibit is how agents show their work to the person — a person, not a reader at large — so it
+answers for its style, its form, its content, its means of expression and how much visual clutter
+it carries *(the user, 2026-12-30)*.
+
 The person, 2026-12-30, on DriftSense's `/peer-review`, offered to core: «я тебе вот что скажу про
 экспонаты - их смысл не в судимости, а в том чтобы агенты, ты в их числе могли нормально
 презентовать свою работу человеку. пир ревью нужен для того чтобы оценить экспонат, и экспонаты -
@@ -16,7 +20,16 @@ The person, 2026-12-30, on DriftSense's `/peer-review`, offered to core: «я т
 знает когда и как экспонат делать и как его содержать. нужно ли это сейчас, посреди другой работы,
 я не уверен». Of the judge skill, the same day: «причем здесь общий навык судей, я не понимаю. это
 же специфический агент для оценки экспонатов, не?». And: «у нас на самом деле есть экспонаты -
-например ридми».
+например ридми». Then, of the keeper's account: «показать свою работу читателю - не просто читателю,
+а человеку. поэтому у экспоната есть требования к стилю и форме и содержимому и средствам выражения
+и количеству визуального мусора итд. и да, то что делается в ответах это самый главный экспонат и
+часто самый мусорный ) уж извини. хотя я не точно уверен, что ответ это имено экспонат. скорее,
+состояние текущей сессии это экспонат. и мне много раз не хватало вместо потока сообщений, особенно
+после того как там агенты пообщались без меня, видеть одно, которое говорит что вообще мы делаем и
+вообще )».
+
+Unsettled by those words: whether a reply is an exhibit, or the state of the current session is —
+one thing that says what is being done at all, where the person now has a stream of messages.
 
 An exhibit, by DriftSense's glossary, is anything derived for a reader to understand the work from.
 The part that judges one stands in DriftSense's tree, its `/peer-review`
