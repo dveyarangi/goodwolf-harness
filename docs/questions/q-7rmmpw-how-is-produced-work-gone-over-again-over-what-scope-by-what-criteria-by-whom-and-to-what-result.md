@@ -7,7 +7,6 @@
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
 - **lean** the user, 2026-12-28: the entry file holds the main rule and a pointer, /judge who needs a judge and how one is started; the judge a subagent briefed without the builder's conclusion; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
-- **asks** the person, 2026-12-15
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 8, last 2026-12-29T23:45Z
 
@@ -74,8 +73,8 @@ starts. The main rule stays, and the one who goes over the work may be the perso
 2026-12-30: «строивший не проверяет - мы же оставляем? в широком смысле, проверяльщиком могу быть и
 я»)*.
 
-Waiting on the person, from the maintenance pass of 2026-12-29: that `/judge`'s two bullets name each
-setting and what it asks alone, whose setting it is being what `passes.py` prints. An outside audit,
+`/judge`'s two bullets name each setting and what it asks alone, whose setting it is being what
+`passes.py` prints *(decision 5)*. An outside audit,
 2026-12-30, would have the section give the form of the local row that changes the setting: not
 taken — the person alone writes that row, and `passes.py` gives its form where it refuses one.
 
@@ -172,6 +171,14 @@ decisions wait on the person.
    можете посмотреть», of the two readings a fresh reader found in the section)*. Not: a rule that the
    person judges where they say so; nor an offer before each judge; nor a setting that only chooses
    who judges work a judge is already due for. → [`/judge`](../../.agents/skills/judge/SKILL.md), *When the person judges*.
+
+5. `/judge` says what each value of the setting asks, never who stands at which: that is what
+   `passes.py` prints, and a row of the project's local rules changes it — the user, 2026-12-30, shown
+   the two bullets before and after and asked whether to take out the words on who stands at which
+   value: «и да - Убрать — пункты говорят только, что значит каждое значение»; before it «а зачем в
+   описаниях настроек указаны их клиенты вообще?». Found by the maintenance pass of 2026-12-29; one
+   fresh reader read the section first. → [`/judge`](../../.agents/skills/judge/SKILL.md), *Who needs
+   a judge*.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its

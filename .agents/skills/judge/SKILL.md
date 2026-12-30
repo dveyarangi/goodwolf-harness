@@ -11,10 +11,9 @@ description: >-
 Set by what started the agent; `passes.py` prints the setting in force, and the project's local
 rules may change it.
 
-- `judge=load-bearing` — a session with its operator, a pass on a schedule: work that takes a
-  load-bearing decision or could break one, by the entry file's test on what the work decides,
-  never by its question's rung.
-- `judge=always` — a program's agent: all its work.
+- `judge=load-bearing` — work that takes a load-bearing decision or could break one, by the entry
+  file's test on what the work decides, never by its question's rung.
+- `judge=always` — all the work.
 
 Other work closes unjudged.
 
