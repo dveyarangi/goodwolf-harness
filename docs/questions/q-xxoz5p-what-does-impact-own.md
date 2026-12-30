@@ -86,11 +86,11 @@ Proceed, narrow, rethink, or postpone, and why.
 Three lines, each opening with its label.
 
 **Load-bearing** or **Local**, one label of the two — of what the subject decides or could break,
-by the test below: the counter-test's answer with what shows it, then each point of the test as
-`holds` or `no`, a `holds` with what shows it. A point not looked at makes it **Load-bearing**;
-what else is unsettled does not.
+by the points of the test below that were looked at: the counter-test's answer with what shows it,
+then each such point as `holds` or `no`, a `holds` with what shows it.
 **Not clear** — each point of the test not looked at, and what the pass could not settle;
-`nothing` where there is none.
+`nothing` where there is none. While it names a point of the test, the work is handled as
+load-bearing work is.
 **Parts** — the parts to split it into, each with its own first two lines; `one part` where it is
 not split.
 ```
@@ -103,11 +103,11 @@ product and API behavior, tests and fixtures, RFCs — which is the practice's b
 of another mechanism's skill. What it adds: the five things asked of the subject, two sentences on a
 part, and the conclusion. The body is 37 lines of text for today's 36.
 
-In it and undecided by the person, shown to them in the text: that a point
-of the test not looked at makes the work load-bearing — the role Практика's reading of answer A12 of
-the product document, *doubt counts as load*, in place of its earlier one. The person, 2026-12-30,
-reading it: not load-bearing of necessity but the chance of it; the role Практика put a wording to
-them, unanswered ([q-74hzp7](evidence/q-74hzp7.md), its evidence: *The whole `/impact` shown*).
+Decided on q-74hzp7, decision 5, 2026-12-30: a point of the test not looked at does not give the
+label — «Да, так», to «Ярлык «несущее» ставить только по проверенным пунктам?». The first line labels
+by the points looked at; *Not clear* names the rest, and while it names one the work is handled as
+load-bearing work is. The draft's conclusion is rewritten to it; nothing of the draft waits on the
+person but the whole, shown again, and its trial.
 
 The conclusion was tried before the division (evidence: *The closing section tried in two wordings —
 2026-12-27*; [q-74hzp7](evidence/q-74hzp7.md), its evidence: *The trial's result: the verdict is
@@ -121,7 +121,7 @@ Open:
   how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the;
   the *Parts* line and the sentence on a part's complexity land wrapped as a straw dog bound to it.
 
-Next: the role Практика shows the person the whole and sends their words here. Landing the skill's
+Next: the role Практика assembles the whole again, puts the trial to the person and sends their words here. Landing the skill's
 own text is the role Хранитель's, once the person has said so and both blocks exist.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
