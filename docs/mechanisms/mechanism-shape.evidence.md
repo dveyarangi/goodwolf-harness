@@ -586,20 +586,15 @@ read were tried in scratch repositories; those that got through need a second re
 tracking a local branch, a rewritten remote history or a skip-worktree mark, none of which this
 tree has.
 
-## The rule on trying an instruction, itself tried — 2026-12-30
+## Two rules on trying an instruction, landed and refused — 2026-12-30
 
-R9 *a changed instruction is tried on a fresh reader* and R10 *every changed instruction is tried*, on
-the person's decision ([q-vc6c73](../questions/q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md#decisions)
-decision 1), were read by two fresh subagents, one after the other, each over a dozen situations.
+Two rules and a setting, `trial`, stood in `/skill-up` for some ten minutes (565885b7) and were taken
+out: the person had not been shown their words, and refused them. One held *when the person says to*,
+the other, while the setting was on, for every change.
 
-The first landed nothing quietly on its own judgement, and guessed at three wordings, each mended: *a
-text an agent acts by* took in a prompt written for a subagent, so the trial's own prompt too, and
-became *an instruction kept in a file*; *one fresh subagent* beside *every change* read as one for each
-change of a pass, and became *one for all the pass changed*; *a small, unambiguous disagreement* named
-no kind, and gained *a path, a name, a count*. The second acted as meant in all twelve.
-
-- **Left as it stands, its doubts reasoned and not seen**: that a change of meaning may be passed off as
-  corrected terminology; that a count may be a limit, whose change is a change of behaviour; that no
-  number of retries is given.
-- **What the trial cannot say.** Answers on paper by a reader asked about the rule, not a session with
-  other work in hand; the situations were drawn by the one who wrote the text.
+- **Refused, by the person**: *when the person says to* opening a rule, since silence then reads as leave
+  to do nothing, where what is set is whether an agent may leave an instruction untried on its own; and
+  two rules of ten lines for that one permission.
+- **What two fresh readers showed of the wording**, a dozen situations each: *a text an agent acts by*
+  takes in the prompt written for the trial itself; *one fresh subagent* beside *every change* reads as
+  one for each change of a pass. Neither reader landed anything quietly on its own judgement of weight.

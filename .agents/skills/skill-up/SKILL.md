@@ -52,12 +52,6 @@ the file; no list holds it.
 
 **R8** Name no skill of a mechanism whose state is `installed` in another skill's own text: what it asks
 of that skill reaches it as an installed block from its rules file.
-
-**R9** Try a new or changed instruction when the person says to: one fresh subagent for all the pass
-changed, given what a session would read there and nothing of what you meant, answers situations
-the changes bear on — where they should act, where they should not, and, for a cut, what the
-removed words served. Where it acts against what is meant, mend the text and try the whole again
-on another.
 </installed>
 
 <installed by="local">

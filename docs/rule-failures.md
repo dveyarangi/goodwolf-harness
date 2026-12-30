@@ -328,10 +328,8 @@ is tried before it lands on a fresh agent that reads the changed skill alone, in
 serves, beside one that reads the text before the change; a judge of the diff does not stand in
 for it."*
 
-**Disposition:** closed 2026-12-30, the amendment landed on the person's word in another form, as the
-mechanism shape's R9 *a changed instruction is tried on a fresh reader* and R10 *every changed
-instruction is tried*, in `/skill-up`: every change to an instruction, not a skill's alone, while the
-setting `trial` is on or when the person says so, on one fresh reader with none beside it.
+**Disposition:** open — a shorter rule for every instruction, not a skill's cuts alone, waits on the
+person at q-vc6c73 how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.
 
 ## A question asking the person was closed by the session that cut what it asked — 2026-12-09
 
@@ -2164,7 +2162,29 @@ agent's write to the entry file, a rules file or a skill's text reaches the tree
 to land is the person's own act and no reading of their reply. What a host refuses of an agent is
 the role Метод's to build. Not landed: it waits on the person.
 
-**Disposition:** open, struck twice.
+**Struck 2026-12-30 — a third time, a decision on when a rule holds read as the word to land its text.**
+
+**Source**
+
+- Claude desktop app · claude-opus-5-6 · 2026-12-29T23:47Z — the session holding the role Метод, no case yet.
+
+**Rules in play, loaded:** *Autonomy*, *"✋ At or above the dial it recommends, and the person decides"*,
+self-improvement's dial at *a rule*; the reply form's *Proposed* and *Landed* headers.
+
+**What happened.** Asked when an instruction is tried on a fresh reader, the person answered with a
+setting and their word, and no skipping without their look. The agent wrote two rules and a setting to
+that answer, tried them on two subagents, committed and pushed them, 565885b7, and showed the person
+their words for the first time under a *Landed* header. The person: *what do you mean, Landed? … and I
+don't understand what these bulky rules are that you wrote in without consulting me on their words.*
+Taken out the same hour. The words were wrong as well: a rule that opens *when the person says to* reads
+as leave to do nothing while the person is silent, where they had been setting what the agent may do
+alone.
+
+**Why it did not fire.** The dial was read as met by the decision on what the rule is to do; that its
+words are a decision too was weighed and set aside, the landing being easy to undo. The amendment
+below the second strike would have held it: the write itself would have asked the person.
+
+**Disposition:** open, struck three times.
 
 ## 83. Core shipped with carriage returns, and no check in the tree saw it — 2026-10-23
 
