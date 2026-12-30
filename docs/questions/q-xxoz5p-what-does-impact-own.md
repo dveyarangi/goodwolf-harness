@@ -121,7 +121,13 @@ Open:
   how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the;
   the *Parts* line and the sentence on a part's complexity land wrapped as a straw dog bound to it.
 
-Next: the role Практика assembles the whole again, puts the trial to the person and sends their words here. Landing the skill's
-own text is the role Хранитель's, once the person has said so and both blocks exist.
+The whole was tried against today's skill by the role Практика, 2026-12-30, ten subjects, one run
+each (q-74hzp7's evidence, *The trial's result*): on six changes of code this text labelled all six
+rightly; on four subjects of the question kind it labelled three wrongly — twice the whole took the
+label of its widest part while most parts under it were rightly Local, once Local with the project's
+path not looked at. What that may ask of this text: the first line's label where the parts differ.
+
+Next: nothing lands. The role Практика puts the result to the person and sends their words here;
+landing the skill's own text is the role Хранитель's, once the person has said so.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
