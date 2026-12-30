@@ -19,6 +19,32 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## An instruction landed untried, minutes after the rule that it be tried had landed — 2026-12-30
+
+**Source**
+
+- Claude desktop app · claude-fable-5-2 · 2026-12-30T00:25Z — the keeper's landing of `/judge`'s section on the person judging, eda47bbd; no case yet.
+
+**Rules in play:** `/skill-up`'s installed rule — *"An instruction is tried before it lands: one
+fresh subagent, told nothing of what you meant, reads it as a session would and says what it would
+do"*, in force here since a51c683f, minutes before; the session rule on what is written to another
+session at once — *"what it would go wrong without now"*.
+
+**What happened.** The person said to land the section; the keeper wrote it as shown and committed
+it with no trial. The session whose rule it is told the keeper of the rule after the commit. Tried
+then, a fresh reader found the section read two ways on its main point and silent on four cases; its
+mend waits on the person.
+
+**Why it did not fire.** The rule reaches a session as a block of a skill. The keeper's copy of the
+skill was loaded before the block existed, and nothing at a commit of an instruction file asks
+whether it was tried.
+
+**Proposed amendment**, mechanical, the mechanism shape's to weigh: while the trial's setting is on,
+a commit that changes an instruction file is refused unless it names its trial, or the person's word
+that it goes untried. Not landed.
+
+**Disposition:** open — the amendment goes to the role Метод, whose rule it is.
+
 ## A choice the person had already made was put to them again, in another zone's matter — 2026-12-30
 
 **Source**
