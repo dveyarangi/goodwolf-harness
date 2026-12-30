@@ -171,3 +171,9 @@ and closes by handing *how far it is cut further* to the practice's rules; a fur
 same thing. Software's rules as they stand do not break the first sentence — a vertical slice is verifiable on its own,
 a plan's stage starts from the one before it checked; a practice of exploring, whose rules are unwritten, may cut a
 topic into sub-topics that are not decided apart.
+
+Shown the two ways for a point not looked at the same day — the label by the points looked at alone, the points not
+looked at named in the second line and the work handled as load-bearing while one is named; or the label
+*load-bearing* given at once, as drafted — and asked «Ярлык «несущее» ставить только по проверенным пунктам?»:
+
+> Да, так

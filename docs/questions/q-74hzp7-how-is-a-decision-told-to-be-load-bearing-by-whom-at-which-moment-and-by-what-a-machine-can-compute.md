@@ -139,12 +139,12 @@ wording and its move in the entry file *(decision 4)* and stopped at two places 
   the subject and what the subject stands on, whether it is load-bearing, and which parts it found, each judged as the
   whole; it decides nothing and cuts nothing.
 - *a point not looked at makes it Load-bearing* — to them not load-bearing but its possibility, the same thing the
-  skill already names as not seen, perhaps handled as the danger of load-bearing is. Put to them, undecided: the first
-  line says only what was looked at; the second names the points not looked at; while it names one, the work is
-  handled as load-bearing work is.
+  skill already names as not seen. **Decided the same day** *(decision 5)*: the first line says load-bearing or local
+  by the points looked at; the second names the points not looked at; while it names one, the work is handled as
+  load-bearing work is.
 
-Next: the person's word on the point not looked at; the skill's text is the role Хранитель's to rewrite, and the trial
-follows it.
+Next: the role Хранитель rewrites the skill's text by the two decisions; the trial of the whole against today's, on
+questions as well as code, waits on the person's go-ahead, asked 2026-12-30 and not answered.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
@@ -167,5 +167,12 @@ After it, what makes `/impact` run at all, the first question the six changes ra
    принимаю, убираем под собаку )». *Under a straw dog* is read by the role Практика as the rule landing wrapped as one,
    as the role Метод drafted it. Not: the rule left in its section in its old words, the skill's copy kept in step by
    hand.
+5. A point of the test not looked at does not make the work load-bearing: the conclusion's first line says
+   load-bearing or local by the points looked at, its second names the points not looked at, and while it names one
+   the work is handled as load-bearing work is — the user, 2026-12-30, of the drafted «A point not looked at makes it
+   Load-bearing»: «эт не обязательно load-bearing, но возможность его. это же те самые hidden parts/not looked at
+   которые в скиле уже упоминаются. то есть отношение к ним может быть такое же как к "опасности" load-bearing, не
+   знаю»; shown the two ways and asked «Ярлык «несущее» ставить только по проверенным пунктам?»: «Да, так». Not: the
+   label given by a point nobody looked at, which says more than the pass knows.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)
