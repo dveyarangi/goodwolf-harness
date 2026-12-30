@@ -692,6 +692,19 @@ store's session told the same day.
 
 - Claude desktop app · claude-opus-5-5 · 2026-12-20T08:44Z — a fimonitor session, as fimonitor's orchestrator reported it.
 
+**Struck 2026-12-30 — a third time, in another recipient.** A session committing one new record
+named the records' folder in place of the file, `git commit -- <folder>/`. The commit took seven
+files other sessions had changed and not committed, and not its own, which git did not know yet;
+it was undone within the minute by a mixed reset, unpushed, nothing lost. S5's "never a directory"
+stood in that tree's commit skill, and `pre_commit.sh` sees no path. The case and that keeper's
+reading stand in the evidence of q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote,
+*A directory named in a commit took seven files — 2026-12-30*; the amendment is that question's,
+which waits on the person.
+
+**Source, no case yet:**
+
+- Claude Code desktop · claude-opus-5 · 2026-12-30T00:00Z — a session of a recipient tree, as its keeper reported it the same day; the report gives the day and no instant.
+
 **Disposition:** open.
 
 ## A path under the person's home folder reached the public repository in a commit a later one mended — 2026-12-04

@@ -87,3 +87,28 @@ in no transcript.
   a session takes its own paths out of the index. It says so since this day.
 - Four of thirteen commits made again after a refusal left their new files out, under the words
   S5 held before its decision 1; none has been refused under the words it holds now.
+
+## A directory named in a commit took seven files — 2026-12-30
+
+Sent up by a recipient tree's keeper, 2026-12-30, and registered as a third strike on *A commit
+took another session's uncommitted lines in a file both had written — 2026-12-06*. A session
+committing one new record named the records' folder in place of the file, `git commit --
+<folder>/`. The commit took seven files other sessions had changed and not committed, and not its
+own file, which git did not know yet. It was undone within the minute by a mixed reset, unpushed,
+nothing lost. Host and model: Claude Code desktop, claude-opus-5.
+
+That keeper's reading, recorded as its own:
+
+- S5 stood in the commit skill with its "never a directory" and did not hold; `pre_commit.sh` let
+  it by.
+- The refusal of a directory at the host's call before a tool would have held it, and so would
+  the line gate. The refusal at a file's first edit would not: the session had edited none of the
+  seven.
+- The new file left out of the commit is the case the shorter S5 answers; that tree does not carry
+  the text yet.
+- A narrowing, not measured: the 490 of 919 commits are globs, variables and lists; refusing only
+  a path that is a directory on the disk, `.` included, would leave those alone.
+
+Хранитель's reading, its own: how many of the 919 named a directory the look of 2026-12-23 did not
+count; and the mixed reset that undid the commit is a command on the whole shared index, of the
+kind that look found emptying other sessions' staging.

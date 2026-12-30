@@ -15,12 +15,15 @@ In a tree several sessions share, a commit should hold only the lines its own se
 knows a commit's paths — S5 and `pre_commit.sh`, which refuses a commit naming none — and never
 whose lines are whose; `pre_commit.sh` sees no path, so a directory or a glob named passes too.
 
-It has failed three times (the register's *A commit took another session's uncommitted lines in a
+It has failed four times (the register's *A commit took another session's uncommitted lines in a
 file both had written — 2026-12-06*): twice a file both sessions had written, committed whole by
 `git commit -- <file>`, once here and once in fimonitor; and on 2026-12-20 in fimonitor a whole
 folder of entries staged in place of one file, taking four lines from four entries the session
-never edited (evidence: *Struck a second time — 2026-12-20*). Struck twice, the entry takes a
-mechanical amendment by the register's rule, so a rewording of S5 answers it no longer.
+never edited (evidence: *Struck a second time — 2026-12-20*); and on 2026-12-30 in another recipient
+a folder named in the commit itself, `git commit -- <folder>/`, taking seven files of other
+sessions and leaving out the session's own new file (evidence: *A directory named in a commit took
+seven files — 2026-12-30*). Struck more than once, the entry takes a mechanical amendment by the
+register's rule, so a rewording of S5 answers it no longer.
 
 The forms, by what each holds:
 - **A line no call of the session wrote is refused at its commit** — game-delta's gate, held as
@@ -39,6 +42,9 @@ The forms, by what each holds:
   much of what agents do now: 490 of 919 commits that named paths here in a month named one by a
   glob, a variable or a list, most a glob anchored on one record's id (evidence: *The look at the
   hook's trial — 2026-12-23*). Not yet weighed with the person; the agent's reading, 2026-12-21.
+  Narrowed to a path that is a directory on the disk, `.` included, it would leave the globs,
+  variables and lists alone and still hold both folders — a recipient keeper's reading, 2026-12-30,
+  not measured: how many of the 919 named a directory is not counted.
 
 Six commits in that month named paths read from what the index or the work tree held — `git diff
 --cached --name-only` and its kin; a refused commit made again was one — and so took another
