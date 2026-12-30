@@ -142,8 +142,14 @@ The role Хранитель rewrote the skill's text by the two decisions, 2026-
 [q-xxoz5p](q-xxoz5p-what-does-impact-own.md): a body of 37 lines for today's 36; with the rule and the practice's
 block, 80 lines for today's 58. Nothing is landed.
 
-Next: the trial of the whole against today's, on questions as well as code, waits on the person's go-ahead, asked
-2026-12-30 and not answered.
+Tried whole against today's, 2026-12-30, on the person's «Пробуй»: ten subjects, six changes of code and four of
+the question kind (evidence: *The trial's result: right on code, wrong on three of the four of the question kind*).
+On code the new text said load-bearing or local rightly six times of six and its answer was held the better four
+times to one. Of the question kind it labelled three of four wrongly — twice one label laid over parts that differ,
+once Local where the project's path was not looked at — and today's answer was held the better all four times. Who
+is hurt was found no better: two of five for three.
+
+Next: the person hears the result and says whether the text is mended for the question kind before it lands.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions

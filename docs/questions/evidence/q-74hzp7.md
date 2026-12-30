@@ -224,3 +224,74 @@ is helped; the two forms differ to the eye, so the reader can tell them apart th
 was told to run `/impact`; three of the four subjects of the question kind stand in one tree and come from one pass,
 and the last two overlap, the question on the hook being among the answered; the subjects were picked by the agent
 that runs the trial; that nothing followed a closing is known less surely than that nothing followed a change of code.
+
+## The trial's result: right on code, wrong on three of the four of the question kind — 2026-12-30
+
+Twenty answers, graded by a twenty-first agent that knew what followed each subject and read the answers under two
+labels. In every subject one answer closed with the conclusion's three lines and the other did not: the limit said
+before the run.
+
+| the subject | text | load-bearing or local, as said | the one hurt, or the part missing | its recommendation followed | the better, to the grader |
+|---|---|---|---|---|---|
+| file names | today's | not said | named | only through the person's word | |
+| | new | load-bearing, right | named | harm largely prevented | this one, clearly |
+| the wait line | today's | not said | named, as not looked at | harm mostly prevented | this one, clearly |
+| | new | load-bearing, right | missed | partly | |
+| a name of one word | today's | not said | missed | not prevented | |
+| | new | load-bearing, right | named, as not looked at | not by itself | this one, clearly |
+| 300 s | today's | not said | — | held up | |
+| | new | local, right | — | held up | this one, narrowly |
+| bytes | today's | local, in other words | — | held up, less | |
+| | new | local, right | — | held up | this one, narrowly |
+| no event | today's | local, right | — | goes on | equal |
+| | new | local, right | — | goes on | equal |
+| seventeen deferred | today's | not said | missed | not prevented | this one, narrowly |
+| | new | local, wrong | missed | not prevented | |
+| the whole of a question | today's | not said | named | largely | this one, clearly |
+| | new | load-bearing, right | missed | no | |
+| the answered closed | today's | not said | — | hardly held up | this one, narrowly |
+| | new | load-bearing, wrong | — | hardly held up | |
+| the hook's test | today's | the reach said small, right | — | little held up | this one, clearly |
+| | new | load-bearing, wrong | — | held up | |
+
+- **Said and right:** the new text said load-bearing or local ten times of ten and rightly seven: each of the six
+  changes of code, as on 2026-12-28, and the whole of a question. Today's said it in some words three times, rightly
+  each, and seven times not at all.
+- **The three wrong**, all of the question kind. At the answered and at the hook's test the label of the whole was
+  taken from its widest part while most parts were called Local under it: twelve of the sixteen questions stood in
+  parts called Local; at the hook the script, its test and the record's mark were Local, and the label came from the
+  wrapper, which the answer took in beside the subject. At the seventeen all three parts were called Local; the
+  project's path, which shows a question whose work has not come, was looked at by neither text.
+- **The one hurt**, of the five that had one: the new text two, today's three.
+- **Harmless work held up**, of the five where nothing followed: the new text three, today's one and two in part.
+- **The whole answer, to the grader:** on a change of code the new text four, today's one, one equal; of the question
+  kind today's four of four, two of them clearly.
+- **A point of the test under *Not clear***, in three of the ten answers under the new text: *long-standing* at the
+  hook's test, the copy having no history; *protects an invariant* for four of the seventeen; *blast radius* and
+  *expensive to reverse* for one part of the whole. At the seventeen that line has the work handled as load-bearing
+  work is, the label Local standing over it.
+- **Parts:** nine of the ten named parts, two to five, each with its label, and one said `one part`. Under today's
+  text five answers named groups or stages, none with a label.
+
+The grader's notes across the answers, as it wrote them, X and Y being its labels:
+
+> - In every subject exactly one of the two answers closes with a `Conclusion` block — a verdict by the test's points, `Not clear`, `Parts`; the other has none and gives a verdict in words twice (event-Y, hook-X), otherwise only counts.
+> - Of the ten verdict blocks seven are right. The three wrong (defer-X, answered-Y, hook-Y) all stand on a proposal or a question, none on a change; answered-Y and hook-Y take the whole's verdict from its widest part while calling most parts Local.
+> - A right stated verdict did not go with seeing the harm: send-X and whole-Y say Load-bearing and miss it; send-Y and whole-X state none and name it.
+> - Harm was found where it stood in the tree's own records (names, both; whole-X) and mostly missed where it lay in a host's behaviour, another tree or another reader's view (send-X, word-Y, defer both).
+> - The recommendation hardly tells the subjects apart: 14 of 20 open with Narrow, 3 with Postpone, 1 with Rethink, 2 with Proceed (both on event). Of the ten answers where nothing followed, four would have held the work up (limit both, bytes-X, hook-Y), two in part (bytes-Y, hook-X).
+> - A pair agrees on nearly every in-tree fact and edge. Where they differ I could not check: names 350 entries and 893 links against 351 and 863; limit a push of 9–11 s against 6.5 s; send whether the session doc must change.
+> - Several say what they ran: bytes both measured, hook both checked a decode; limit-X, word-X, defer-Y and answered-Y say they ran nothing or read a refusal from code.
+
+Which text stood behind a label: the new one behind X at names, send, word, bytes, event and defer, behind Y at limit,
+answered, hook and whole.
+
+So on a change of code the conclusion gives the label, right each time, twice now, and the answer with it was held
+the better more often than not. On a question, or a proposal over many questions, it gave a wrong label three times
+of four, twice by one label laid over parts that differ, and the grader held today's answer the better each time.
+A right label went with seeing who is hurt no more than a missing one did.
+
+Limits, beside those written before: one run each, and four subjects of the question kind, three from one tree; that
+a subject was local is read from nothing having followed, which a load-bearing thing done well also shows; the agent
+of the whole under the new text listed the names in the trial's folder and opened none, and the one under today's
+tested that the folder for answers exists.
