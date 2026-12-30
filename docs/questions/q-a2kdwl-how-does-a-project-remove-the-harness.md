@@ -65,4 +65,9 @@ asks:
    puts core's text back, and the removal then runs. It costs a second command.
 Recommended: the plan as written, with all four. Built after the person's word, tests first.
 
+Owed to the plan, found by the pass with no person, 2026-12-30: it says of the fourth that it "settles
+and shows" it, where a feature is at the dial and the person decides. The fourth is
+put to the person above; the line is mended with the first edit the person's answer brings, since
+any edit has the plan judged again.
+
 Evidence: [q-a2kdwl](evidence/q-a2kdwl.md)
