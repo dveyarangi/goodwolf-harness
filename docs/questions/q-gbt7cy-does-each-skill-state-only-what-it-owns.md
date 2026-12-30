@@ -44,6 +44,11 @@ which rule governs where two meet
 who owns the straw dogs
 ([q-ktwi2e](q-ktwi2e-which-mechanism-is-responsible-for-the-straw-dogs.md)).
 
+Said twice, found by the pass with no person of 2026-12-30, each to go when its rule is next amended:
+*repair it at the rung of what it mends*, which *Autonomy* says of every violation, in four rules
+installed in `/maintain` — P5, Q4, E1 and S3; and *format never content, live rows only* in P5, *form,
+never content* in E1 and U1, which R1 says of every record check there.
+
 Next: the rest of 01-0016 stands behind
 [01-0014 scope-reads-the-same-everywhere](../tickets/01-0014-scope-reads-the-same-everywhere.md),
 [01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md) and
