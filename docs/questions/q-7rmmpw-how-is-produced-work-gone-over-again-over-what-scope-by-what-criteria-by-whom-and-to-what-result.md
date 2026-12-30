@@ -58,18 +58,17 @@ DriftSense's `/peer-review` left this question on 2026-12-30, on the person's wo
 exhibit, the judge skill has no part in it, and it alone is not enough. It stands with q-my7q43
 how-do-agents-present-their-work-to-a-reader-through-exhibits.
 
-Waiting on the person, from the maintenance pass of 2026-12-29: two things the old line and
-decision 1 held stand now in neither the entry file nor `/judge`, by those words, and decision 3 is
-silent on them — that the builder does not stand as the case its thing is tried on *(v117)*, and
-that the judge is never another session working on a running session's unit. Whether they were
-meant to go. Leaning: nothing is added — `/judge` has the judge a subagent the builder starts, and
-an instruction is tried on a fresh reader told nothing of what was meant, by the role Метод's rule —
-and decision 3 takes a note that both left by those words. Asked, the person, 2026-12-30: «строивший не проверяет - мы же оставляем? в широком смысле,
-проверяльщиком могу быть и я» — the main rule stays, and the one who goes over the work may be the
-person: the entry file's line names no judge, and `/judge` speaks of the judge an agent starts (the
-keeper's reading); of the second thing, «этого я не понял» — told to them again, undecided. The pass
-also proposes that `/judge`'s two bullets name each setting and what it asks alone,
-whose setting it is being what `passes.py` prints.
+Two things the old line and decision 1 held — that the builder does not stand as the case its thing
+is tried on *(v117)*, and that the judge is never another session working on a running session's
+unit — left the entry file and `/judge` by those words, and nothing is added for them *(the user,
+2026-12-30: «отметить, не добавлять», decision 3)*: an instruction is tried on a fresh reader told
+nothing of what was meant, by the role Метод's rule, and `/judge` has the judge a subagent the builder
+starts. The main rule stays, and the one who goes over the work may be the person *(the user,
+2026-12-30: «строивший не проверяет - мы же оставляем? в широком смысле, проверяльщиком могу быть и
+я»)*.
+
+Waiting on the person, from the maintenance pass of 2026-12-29: that `/judge`'s two bullets name each
+setting and what it asks alone, whose setting it is being what `passes.py` prints.
 
 The person, 2026-12-30, of the entry file's line: «все еще не хватает момента где судья это человек,
 не? в частности, пример game-delta - там после изменений харнес запускает судью который открывает
@@ -149,6 +148,10 @@ decisions wait on the person.
    word to land; asked whether to take it out, they kept it, the text still being edited: «Оставить,
    правим дальше» *(the user, 2026-12-28)*. → [the entry file](../../AGENTS.md), *The builder does not
    judge*, and [`/judge`](../../.agents/skills/judge/SKILL.md).
+   Two things decision 1 and the old line held left with it by those words — the builder not standing
+   as the case its thing is tried on, the judge never another session working on the unit — and
+   nothing is added for them *(the user, 2026-12-30: «отметить, не добавлять», asked whether to note
+   that both left or to put both back into `/judge`)*.
 
 4. Who judges work the person can look at themselves — a screen, a page, a picture — is a setting of
    the project, `look`, of three values: the judge alone; the judge and then the person, shown what it
