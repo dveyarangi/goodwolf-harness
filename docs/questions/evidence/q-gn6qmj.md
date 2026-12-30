@@ -60,3 +60,21 @@ too narrow; no recovery path; a blindness test that fails on the real corpus; pl
 cut exception the bench's three conflicts came from; the arms run unshuffled; and smaller slips.
 The writer amended the RFC on each, disputing one in part (the confounded test moved to recovery),
 and the counting rule became the RFC's fourth choice for the person.
+
+## In one call or in pieces — 2026-12-30
+
+Measured that day: the entry file 29,843 bytes, 48 files under the skills folder 187,159, the largest
+17,431.
+
+Read as search summaries, not as the papers themselves:
+
+- Length alone costs a model: over 18 models, answers grow less reliable as the input grows with the
+  task held the same ([Chroma, *Context Rot*, 2025](https://trychroma.com/research/context-rot)), and
+  they worsen even where everything relevant was retrieved
+  ([arXiv 2510.05381](https://arxiv.org/html/2510.05381v1)).
+- The nearest case, inconsistencies written by experts into long documents, median 35 thousand tokens:
+  the best model found 64% ([FIND, arXiv 2512.18601](https://arxiv.org/pdf/2512.18601v1)).
+- None found compares one call with pieces for finding contradictions. Pieces lose what a contradiction
+  is made of, two places read together, unless each carries the changed text.
+
+So neither way is known to be better here, and the plants, built to measure reach, are what tells.
