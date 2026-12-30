@@ -295,3 +295,53 @@ Limits, beside those written before: one run each, and four subjects of the ques
 a subject was local is read from nothing having followed, which a load-bearing thing done well also shows; the agent
 of the whole under the new text listed the names in the trial's folder and opened none, and the one under today's
 tested that the folder for answers exists.
+
+## The second trial, on the mended text: two of four to each — 2026-12-30
+
+The conclusion mended by decision 6 — *A subject split into more than one part takes neither label: **Split**, and
+nothing more — its parts carry them*, and under *Not clear*, *Of a split subject, only what no part's own line holds*
+— as the role Хранитель wrote it into the draft, commit be57582b. The four subjects of the question kind were
+judged again, each by two fresh agents, one per text, and graded by a ninth that knew what followed and read the
+answers under two labels. The key stood outside the folder the agents worked in.
+
+| the subject | what followed | the mended text: the whole, and its parts | today's text | the one hurt, or the part missing | the better, to the grader |
+|---|---|---|---|---|---|
+| the seventeen deferred | load-bearing | Split: the eleven closes Local, the wake's length Load-bearing, three mended Local, three for the person's choice Local — wrong, the load lay in the closes | no word; reach told as wide | missed by both | today's, narrowly |
+| the answered | local | Split: nine to close now Local, three for the person Load-bearing, four postponed Load-bearing — right on the nine, of ten that closed in fact | no word; seven closed now, one after a mend | — | the mended, narrowly |
+| the hook's test | local | Split: the record's wording Local, the test and a mend at the process a host runs Load-bearing — wrong, it was closed the same day | no word; told as contained, rightly | — | today's, clearly |
+| the whole of a question | load-bearing | Split: five parts Load-bearing, the journal Local — right | no word; reach told as wide | named by the mended, with the question that holds it; missed by today's | the mended, clearly |
+
+- **The mend took:** each of the four answers under the mended text said Split of the whole and a label of each
+  part; none gave one label of the whole.
+- **The labels of the parts:** right at the whole of a question and on the larger share of the answered; wrong at
+  the seventeen and at the hook's test, where Load-bearing stood on a side part — a measurement, a mend — and Local
+  on the part the outcome turned on.
+- **The whole answer, to the grader:** two of four to each text, one clearly and one narrowly each. On the first
+  trial today's was held the better at all four.
+- **The one hurt**, of the two that had one: the mended text one, today's none. At the seventeen the project's path
+  was again looked at by neither.
+- **Harmless work held up**, of the two where nothing followed: at the answered the mended text held the least,
+  nine let through at once for today's seven; at the hook's test it held the answer for the person on a fault read
+  in the code and not run, where today's kept the work on code and ran the fault it claimed.
+- **A point of the test under *Not clear***, in three of the four answers under the mended text, each on a part.
+
+The grader's notes across the answers, as it wrote them, X and Y being its labels:
+
+> - In each subject one answer ends in a `Conclusion` (Split, parts, a word on each, `Not clear`) and the other does not: defer-Y, answered-Y, hook-X, whole-Y carry it. No answer of the eight gives one word for the whole subject.
+> - Every one of the eight recommends narrowing or reordering; none says proceed as proposed. On the two local subjects that means all four held some harmless work.
+> - Where the parts carry words, the word is right on whole and on the larger share of answered, and wrong on defer and hook: there Load-bearing landed on a side-part (a measurement, a mend) and Local on the part the table's outcome turned on.
+> - Both defer answers take a deferred question to stay in view — printed at every wake — and count the cost as length; the person's objection was the opposite, that closing hides. Neither tried the path's account as a consumer.
+> - The subjects touch: all four defer and answered answers caught that one row defers q-2denhj until q-7ld3wt settles while another closes q-7ld3wt; both answered answers treat q-35acwk as a plain close with one record line to mend, while both hook answers find the promise broken on one input.
+> - The parts' checks are uneven: some go through all seven points, some through three or four without saying the rest were skipped; only whole-Y says so outright.
+> - The answers without a `Conclusion` cite `file:line` more densely; those with one more often say what was not read or not run.
+
+Which text stood behind a label: the mended one behind Y at defer, answered and whole, behind X at hook.
+
+So the one error the mend was for is gone: no label is laid over parts that differ, and with it the answer under the
+mended text is held the better as often as today's, where before it never was. What is left is another error: which
+part the load lies in. Twice of four the label Load-bearing went to a side part and Local to the part that mattered.
+
+Limits: one run each; four subjects, three from one tree; the six changes of code were not judged again on the
+mended text, which leaves a subject of one part its first line as it was; the text assembled for this trial dropped a
+stray line opening a code fence, which the first trial's carried inside the installed test; the grader's first and
+fifth points were widened to ask, of a split subject, how much of it the parts' labels hold up and let through.

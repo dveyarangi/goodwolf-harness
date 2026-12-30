@@ -4,6 +4,7 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-30
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 3, last 2026-12-30T09:11Z
 
@@ -152,7 +153,12 @@ is hurt was found no better: two of five for three.
 Mended before it lands, by decision 6: where the subject is split into parts, the label stands on each part and
 the whole carries none. The skill's text is the role Хранитель's to mend; asked, 2026-12-30.
 
-Next: on the mended text, the four subjects of the question kind are tried again, eight agents and a grader.
+Tried again on the mended text, 2026-12-30, the four subjects of the question kind (evidence: *The second trial, on
+the mended text: two of four to each*). Each answer said Split of the whole and a label of each part; the answer
+was held the better two times of four, for none before. The labels of the parts were right twice and wrong twice:
+at the seventeen and at the hook's test Load-bearing stood on a side part and Local on the part that mattered.
+
+Next: the person hears the second result and says whether the text lands as mended.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
