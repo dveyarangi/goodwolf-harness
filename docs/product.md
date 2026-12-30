@@ -142,7 +142,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A40 A free reading of the record** — for what is missing, redundant or out of balance (`/dream`, `/advise`) | C7 |  |  |  | | ● |  |  |  |
 | **Coordination between sessions** | | | | | | | |  | |
 | **A41 Sessions collaborate** — each, in the tree or a worktree of it, sees where the others stand; a commit holds only its own session's work<straw-dog question="q-ja5mp4">; standing sessions each answer for an area of the tree and hand the rest to its holder</straw-dog> | C5, C12 | ● | ● |  | |  | ● |  |  |
-| **A42 No session overwrites another** — the question store and the sessions' rows refuse a write made on a stale read (the user, 2026-11-16)<straw-dog question="q-qlox7i">; every other file is the host's: its stale-write refusal, a worktree per session where it offers one (the user, 2026-10-11)</straw-dog> | C5, C12 | ● | ● |  | |  | ● |  |  |
+| **A42 No session overwrites another** — the question store<straw-dog question="q-7xob27"> and the sessions' rows</straw-dog> refuse a write made on a stale read (the user, 2026-11-16)<straw-dog question="q-qlox7i">; every other file is the host's: its stale-write refusal, a worktree per session where it offers one (the user, 2026-10-11)</straw-dog> | C5, C12 | ● | ● |  | |  | ● |  |  |
 | **A43 A starting session takes a free area** | C5 |  | ● |  | |  |  |  |  |
 | **A51 Several people develop one project together** — their queue, their decisions, their branches | C5 |  |  | ● | |  |  |  | <straw-dog question="q-37xc3y">✗</straw-dog> |
 | **Process weighed to the work** | | | | | | | |  | |
