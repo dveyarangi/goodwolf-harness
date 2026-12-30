@@ -45,8 +45,7 @@ possible.
 <vertical-slice-rules>
 - A completed slice is demoable or verifiable on its own
 - Prefer many thin slices over few thick ones
-- A chunk that is already ticket-sized yields a single ticket — a valid
-  outcome, not a failed decomposition
+- A chunk that is already ticket-sized yields a single ticket
 </vertical-slice-rules>
 
 ### 2.1 Impact the proposed split
