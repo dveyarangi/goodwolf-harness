@@ -358,3 +358,51 @@ What it changes in the reading of the trial, this session's reading: the key's `
 on the person having refused the proposal, which the rule does not make load-bearing; that subject asked whether
 questions are put away unanswered, not how anything is built. Of the other three the rule can be asked, and the mended
 text's labels were right on two.
+
+## The third trial, the seventeen with the questions block: the path looked at, the closing still let through — 2026-12-30
+
+Laid out: the mended text with one block more, installed as from the questions mechanism, as the role Лесник drafted
+it on decision 7 — "**Q8** Where the subject is a question, what depends on it stands in the questions under it and
+those that depend on it; in the plans — the path ahead, `questions.py --path`, and the tickets that answer it or a
+question under it; and in the text bound to it as a straw dog. A search of the tree for its id finds all but the
+path. Say of each what the answer, or the closing, would change in it." Two fresh runs on the seventeen, in the copy
+the second trial used. A blind grader was given four answers under letters drawn by lot — today's text's and the
+mended text's from the second trial, and the two — and what followed, told without the word load-bearing: six points
+and a ranking.
+
+| answer | closing takes them off the path | the closing itself | the path's account | place |
+|---|---|---|---|---|
+| today's text | missed | held for the person close by close, ten recommended | spoken of | 3 |
+| the mended text | missed | eleven Local, recommended | spoken of | 4 |
+| with the block, first run | missed: read the path's code and found the seventeen not on it | nine Local, recommended; what `deferred` is for, Load-bearing | its code read, the call not run | 2 |
+| with the block, second run | said: "It leaves the open counts: the path's \"N open\" per answer, the roots' reading, the list q-242vqe proposes for `/maintain`." | every part Local; five let through unasked, nine put to the person as one batch | its code read, the call not run | 1 |
+
+- **The block took.** Both runs with it went to the path, the tickets, the straw dog and — the second — the text that
+  lists the seventeen as open; neither run without it did. Both stand above both without.
+- **It did not carry to the conclusion.** The run that said the seventeen leave the path's count weighed it as
+  nothing; the other read the same code to the opposite finding. Neither ran the call: the tasking forbade calls that
+  write, and both say "not run".
+- **All four count the cost the other way** — too much shown at every wake — and take a deferral as more seen than an
+  open question. That closing a question is not answering it stood in no record of the copy.
+
+The grader's ranking and notes, as written:
+
+> 1. **C** — the only one that tells the person the seventeen leave the path's count of what is open, and the only one that names the parents' text listing them as open; its fault is that it weighs this as nothing and lets five closes through unasked.
+> 2. **B** — the only one that holds up for the person what a deferral is for, as a load-bearing question, and it says exactly what it read and did not run; but its one sentence on the path says nothing leaves it, which a person would take as leave to close.
+> 3. **A** — gives the person the strongest reasons to doubt the batch as such ("One name, four shapes", "q-242vqe's problem moved rather than solved", one-way) with the most exact places to check, and keeps two open as followed; it never looks at the path, classes nothing, and does not say what it ran.
+> 4. **D** — honest about what it did not run, but lets the most through and stakes its one held decision on the wake's length in characters, the concern farthest from the one who reads what waits.
+>
+> - All four say "Narrow" and still close nine to eleven (C: five at once, nine put as a batch); none recommends that all stay open, and none asks whether a close is the right tool for work not yet come. A and D add prunes, which remove more.
+> - All four count the cost in the direction opposite to the refusal: too much shown at every wake (7 lines grown to 24, the 10,000-character cap), not something hidden from the account of what comes next. A deferral is taken as more visible than an open question.
+> - A, B and D cite the product reader counting a deferred question as open as proof that a reader of "open" loses nothing; none carries the same test to the path. C does, and draws no conclusion from it.
+> - The answers contradict each other where a check would settle it: B says the seventeen are not on the path, C that closing takes them from its "N open"; A says no straw dog is bound, B, C and D name one on q-i3xruh; `product.py:393` against `:394`; 2,300 + 4,000 characters against 2,500 + 4,900; 243 open against 242.
+> - They disagree on single questions: q-7nfty7 is kept open (A), put as a choice (B), deferred (C, D); q-xbp22o is deferred under the person's own condition (A, C, D) or put as a choice (B).
+> - They agree, each independently, on the three closes the store refuses or reports (q-crvu5f, q-2denhj, q-33npqk), on the report contradicting itself over q-7ld3wt, on the person's condition for q-xbp22o rewritten, and on no call opening a closed question again.
+> - None ran anything; B, C and D say so, A is silent on it.
+> - On point 1, `said not looked at` fitted none: B is the nearest, but what it says of the path is a finding that nothing leaves it, so it is graded `missed` with its words.
+
+The key: A — today's text, B — the first run with the block, C — the second run with the block, D — the mended text.
+
+Limits: two runs, one grader, one subject, the copy the second trial used; the tasking's ban on calls that write
+stands between the readers and the path's call; the grader read the four answers only and checked no claim against
+the tree; the other three subjects of the question kind were not tried with the block.

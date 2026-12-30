@@ -4,6 +4,7 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-30
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 3, last 2026-12-30T09:11Z
 
@@ -168,8 +169,13 @@ What the skill lacked there, by decision 7: it is told where what depends on a c
 of where what depends on a question stands — the questions that rest on it, the plans ahead, the text waiting on its
 answer. That is told by a block installed from the questions mechanism.
 
-Next: the role that writes the questions mechanism drafts the block and puts it to the person; asked, 2026-12-30.
-Then the seventeen are tried again on the text with the block in it, and the person says whether the text lands.
+The block is drafted by the role Лесник, and tried, 2026-12-30, on the seventeen (evidence: *The third trial, the
+seventeen with the questions block*). Both runs with it looked at the path and at what names the seventeen, and stand
+above both runs without it. Neither held the closing for the person: one said the seventeen leave the path's count
+and weighed it as nothing, the other read the path's code to the opposite. Each of the four answers takes a deferral
+as more seen than an open question; that closing is not answering stood in no record the reader had.
+
+Next: the person hears the third result and says whether the text lands with the block.
 After it, what makes `/impact` run at all; then on the model.
 
 ## Decisions
