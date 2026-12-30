@@ -599,3 +599,23 @@ Shown the reading that the splitting has no stopping rule of its own, each part 
 split off for:
 
 > я думаю что глубина это настройка практики, не?
+
+## The person's correction on depth — 2026-12-30
+
+Shown the reading of depth as a setting, a value in the project's local rules beside the dial:
+
+> я неправильно выразился - не настройка, а правила практики. у софта одни, у исследования другие, итд
+
+## What software's rules already say of depth — read 2026-12-30
+
+Read by the agent in the tree, after the correction:
+
+- the entry file, *Helpers*: load-bearing work is aligned on its question, mechanical work is ticketed;
+- `/ticket`, *Draft vertical slices*: a slice is thin, passes through every layer, and is demoable or verifiable
+  on its own; a chunk already ticket-sized yields one ticket;
+- `/ticket`, *Altitude decides whether a slice is a ticket*: work too large for one plan is split into
+  subtickets, one plan each; a slice whose criteria cannot be written as behaviour is aligned first;
+- the practice rule T2 *a plan's stages keep the tests green*, installed into `/plan`.
+
+No rule of this kind stands for exploring: how a question is split into sub-questions is open,
+q-mro2st how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.

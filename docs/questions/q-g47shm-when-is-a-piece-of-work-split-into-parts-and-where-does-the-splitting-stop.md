@@ -64,26 +64,25 @@ taken with the person and a further `/impact`. And what a part is split off for 
 topic to explore may be large and hold topics under it; a task handed to a junior to carry out is asked other
 things.
 
-**Read from that by the agent, and put to the person:** the splitting has no stopping rule of its own. The first
-point stays as the seam, the second as the order. The third goes as a rule for every part: each part is judged as
-the whole was — load-bearing or local, what in it is not clear — and is named by what it is split off for: to
-explore, to decide with the person, or to hand over for doing. Only a part handed over for doing is asked that its
-doer can carry it whole and its check would catch their mistake; a part to explore is split again when it is taken
-up. Whether those three purposes are all there are has not been tried against the tree's uses.
+**The person on depth, the same day** (evidence: *The person's words on depth*, *The person's correction on
+depth*): how deep the splitting goes is said by the rules of the practice — software has its own, exploring has
+others, and so on. They first said "a setting" and took the word back; the agent's reading of it as a value beside
+the dial is withdrawn with it.
 
-**The person on that, the same day** (evidence: *The person's words on depth*): the depth is a setting of the
-practice.
+**Read from all of it by the agent, and put to the person:**
 
-**Read from that by the agent, and put to the person:** it holds for the part handed over for doing — how far it
-is cut depends on who does it and how strong its check is, which a project chooses and which ages with the models;
-this is why no number of hours could stand in the rule. The seam and the judging of each part stay judgement, case
-by case; a part to explore has no depth set. The tree already keeps values of this kind: a row per what started
-the agent, beside the dial in the project's local rules, written by the person alone
-([q-jmphl2](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md)
-how-does-passes-py-learn-which-archetype-is-calling). Not known: what the setting's value is said in — hours are no
-one scale; and how it stands to the strength of the model that does the part, which
-[q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md)
-how-strong-a-model-does-each-kind-of-work-need asks from the other side.
+1. the seam, core's: a part is split off only where it can be decided and checked without the others; what rests
+   on shared choices is left together;
+2. the order, core's: a part that builds on another starts from that one checked; where the next part cannot be
+   seen yet, only the nearest is named;
+3. each part is judged as the whole was — load-bearing or local, what in it is not clear. Core's too;
+4. what a part becomes and how far it is cut further, the practice's rules say. Core holds no stopping rule, and
+   the agent's list of three purposes — to explore, to decide, to hand over — is dropped: it was a practice's
+   answer written as core's.
+
+Software's rules of depth already stand (evidence: *What software's rules already say of depth*): nothing new is
+written for software, and whether its block in `/impact` points at them is settled when the block is drafted. For
+exploring no such rule stands yet.
 
 Beside it, answering something narrower: how a question branches before it is answered,
 [q-mro2st](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md);
@@ -93,7 +92,7 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the person says what the depth is set in; then the role Хранитель words the split in the skill's text, and
-`/impact` is shown whole and tried.
+Next: the person says whether the four are theirs; then the role Хранитель words the split in the skill's text,
+and `/impact` is shown whole and tried.
 
 Evidence: [q-g47shm](evidence/q-g47shm.md)
