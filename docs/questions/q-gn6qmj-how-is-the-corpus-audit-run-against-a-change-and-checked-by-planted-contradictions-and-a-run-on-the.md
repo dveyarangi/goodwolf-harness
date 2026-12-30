@@ -1,12 +1,12 @@
 # q-gn6qmj How is the corpus audit run against a change, and checked by planted contradictions and a run on the unchanged text?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-7f4anv
-- **state** open
+- **state** closed:deferred
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
+- **answer** until ten contradictions without dispute that arose by themselves are on record in its evidence, three on 2026-12-30, meanwhile no change is audited and the auditor is not relied on — the user, 2026-12-30
 - **rung** self-improvement: the method
 - **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged, twenty examples, the real first; every choice answered, to be built
-- **asks** the person, 2026-12-30
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 2, last 2026-12-30T09:20Z
 
@@ -108,15 +108,18 @@ among them, three of the eleven without dispute; nine are invented, for the kind
 each example is shown found or missed, and the person says from the list whether the auditor is relied
 on. 67 calls.
 
-**Open, the person's: is the auditor relied on.** Four ways:
+**Whether the auditor is relied on waits for more examples** *(the person, 2026-12-30: «я думаю раз
+примеров мало, надо подождать пока соберется больше»)*. Until then no change is audited by it and no
+further calls are spent; the script, the twenty examples and their run stay as they are.
 
-1. As a hint, as it is: what it finds is read, its silence is no proof; six calls to a change. The
-   recommendation since the examples were read again: it finds the plain contradictions, and its use
-   shows the rest.
-2. Not yet: the same examples once more with the auditor told which text changed and asked what that
-   text contradicts, some 67 calls. Recommended before, on the count of 2 of 11.
-3. The whole text in pieces, 199 calls or more, as laid out above.
-4. Dropped: the script leaves core, the examples stay.
+Taken by the agent, 2026-12-30, the person's to overturn: what is waited for is ten contradictions
+without dispute that arose by themselves, three on record now. One counts when it stood in the
+instructions of this tree or of one that runs the harness, was found by anything but this auditor, and
+is called real by two readers apart, one of them told no result. The night sweep's findings, the
+rule-failure register and outside reviews already keep both sides' words; the session that holds the
+audits, weighing one of these, adds each that counts to the evidence, *Contradictions that arose by
+themselves*. At ten the examples run again and the choice comes back to the person: a hint whose silence
+is no proof, the auditor told which text changed, the text read in pieces, or none.
 
 The auditor's text was taken by the person as it stands *(2026-12-30: «Принимаю»)*; a change to it, or to
 the script, has the examples run again.

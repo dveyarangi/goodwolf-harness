@@ -6,7 +6,7 @@
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: Where it stands accepted 2026-10-21; six slices minted under 01-0019, 01-0019.0020 the tracer on rule failure 53; the product form goes first in the queue
 - **opened** 2026-10-19T20:52:12Z
-- **struck** 3, last 2026-12-22T22:12Z
+- **struck** 4, last 2026-12-30T16:38Z
 
 ## Where it stands
 
@@ -69,9 +69,9 @@ a second host ([q-mky2xr](q-mky2xr-how-does-a-second-host-run-the-same-cases.md)
 a step of every amendment
 ([q-vc6c73](q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md)).
 
-Next: 01-0019.0040 and 01-0019.0060, Ready; 01-0019.0050, Planned 2026-12-17; 01-0019.0030,
-Ready since 2026-12-30, the audit's choices all answered, nothing built; then 01-0019.0070, which waits on .0040 and
-.0050. Waiting on the person under this question: what a keep case is and what reuse reads as the
+Next: 01-0019.0040 and 01-0019.0060, Ready; 01-0019.0050, Planned 2026-12-17; then 01-0019.0070,
+which waits on .0040 and .0050. 01-0019.0030, the audit, is built and tried on twenty examples, and by the
+person's word of 2026-12-30 waits until more of them gather; no amendment is audited till then. Waiting on the person under this question: what a keep case is and what reuse reads as the
 standing text unchanged, on q-b6pwxy which-cases-does-an-amendment-run-on-and-what-does-the-run-cost,
 before 01-0019.0050 is planned; and whether an executor is ticketed for the shape the 212 cases
 have, on q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test.

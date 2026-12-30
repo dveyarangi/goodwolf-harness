@@ -2,6 +2,7 @@
 
 - **record of** what it intends to become
 - **part of** q-gn6qmj
+- **depends on** q-gn6qmj
 - **state** open
 - **role** Аудит и обслуживание
 - **rung** self-improvement: the method

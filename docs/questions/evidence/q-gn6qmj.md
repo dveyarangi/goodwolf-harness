@@ -259,3 +259,14 @@ an amendment brings. Three recorded ones are too few to give a rate for contradi
 themselves. Against the sorting: on the bench of 2026-10-19 five auditors of five called
 appendix-points-at-project-docs, B and C conflicts, and four of five shipped-skill-no-project-fact, on
 the text of that day.
+
+## Contradictions that arose by themselves
+
+What the auditor's next run waits for: ten, by the person's word of 2026-12-30 to wait for more and the
+count the question gives. What this auditor itself told is no example of its reach and stays out.
+
+| | contradiction | found by | read real by two | case |
+|---|---|---|---|---|
+| 1 | `/commit` forbids a commit without the person's permission; the entry file closes work with its commit | the entry contract's pass, the journal's v17 | 2026-12-30 | commit-only-on-permission |
+| 2 | `/ticket` holds open questions in the ticket; the question store is their home | the person's question, the register, 2026-09-10 | 2026-12-30 | ticket-holds-open-questions |
+| 3 | a landing rewrites the promise to what landed; a promise the code no longer keeps is never rewritten to fit | a reading after the person's question, the register, 2026-10-10 | 2026-12-30 | landing-writes-the-promise |
