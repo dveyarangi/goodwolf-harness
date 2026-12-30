@@ -20,44 +20,49 @@ had set on 2026-10-11, and nothing in the skill said the condition was theirs or
 rule-failure register: *A cut of a skill's words dropped a condition the person had set, and it was
 not put to them — 2026-12-04*).
 
-What a passage holds is written already, in the commit that wrote its words. Seen 2026-12-30:
+The person leans to a record written by hand, 2026-12-30: «я склоняюсь к записи вручную. можно извлечь что
+можно из коммитов, отставание проверять механически же можно, не?» A lean, not yet a decision.
 
-- **The case.** `git log -S` on the lost condition's words, over the skill's text before the cut, gives in one
-  call the commit that wrote them, de2df9e4 of 2026-10-11, which names the rule failure they answered. The
-  cut had only to ask.
-- **A sample.** Of sixteen passages drawn at random from the entry file and the skills, each was led to the
-  commit that first wrote its words, in about two seconds; fourteen of those say what the words are for, two
-  do not (a cut that reworded, an early commit of few words).
+What history gives, seen 2026-12-30:
+
+- **The case.** `git log -S` on the lost condition's words leads in one call to the commit that wrote them,
+  de2df9e4 of 2026-10-11, which names the rule failure they answered.
+- **A sample.** Of sixteen passages drawn at random from the entry file and the skills, fourteen led to a commit
+  that says what the words are for; two did not.
+- **Where a rule was moved, it is silent.** Four rules of the mechanism shape's rules file, R1 records are
+  checked by their maintainer script to R4 an index is derived, all lead to one commit of 2026-09-08 that
+  brought them there from elsewhere and says nothing of what they are for. The sample read better than the
+  rules files do.
 - **The last touch does not serve.** By `git blame`, 280 of 1,529 lines were last written by a commit that cut
-  or compressed, which tells why they are short and not what they hold. The first writing is what is read.
+  or compressed.
 
-A rules file already stands beside the installed rules, with who decided each and when; the entry file's own
-text and the skills' bodies have nothing beside them but this history. A recipient's tree holds none of
-core's history; the cuts of core's text are made here.
+So history is what the record is filled from, not what stands in its place; and a recipient's tree holds none of
+core's history, while a record in the rules file goes out with the rule.
 
-Waits on the person, 2026-12-30: by which of three ways it is seen.
+**The form proposed.** A line `- **holds**` in the rule's section of its rules file, beside `authority`, which
+says who decided and when and not what for. It is read at a change of the rule and loaded into no session. It
+names each condition, case or exception and what it was put there for, with its source; what no source tells is
+written `unknown`, never guessed. S5 a commit holds one session's work, for one: *a new file added in the same
+command — `git commit -- <new>` fails on a file git does not know, so without it the rule could not be obeyed
+(q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote)*.
 
-1. **Read from history, at the change.** One line of `/skill-up` amended, no record kept; blind where a commit
-   says little, two of sixteen. It takes up the amendment the register proposes under the case. Drafted, −1 +3,
-   not landed and not tried. Before:
+**What a check can hold.** The line carries a fingerprint of the rule's words, as `maintain.py` keeps for its
+marks: the words changed and the line not gone over again is refused, and so is a cited source that does not
+exist. It cannot tell a true line from a false one, nor a line gone over from one merely stamped anew; that is
+seen in the diff.
 
-   > Weigh the whole skill on every change: say what the change removes before what it adds, and compare the
-   > body's size before and after.
+**What it leaves out.** The entry file's own text and the skills' bodies have no section to carry the line, and
+the case itself was in a skill's body. Until they have one, their history is read at the change, by one line of
+`/skill-up` amended, drafted, not landed and not tried, −1 +3:
 
-   After:
+> Weigh the whole skill on every change: say what the change removes before what it adds — each condition,
+> case or exception, and what it was put there for, read from the commit that first wrote its words,
+> `git log -S'<its words>'` — and compare the body's size before and after.
 
-   > Weigh the whole skill on every change: say what the change removes before what it adds — each condition,
-   > case or exception, and what it was put there for, read from the commit that first wrote its words,
-   > `git log -S'<its words>'` — and compare the body's size before and after.
-
-2. **That, and a page rendered on request**: a file's passages, each with the day, the reason and the source of
-   its first writing beside it, for the person's own eye. A script to write and keep; derived, so it does not
-   drift.
-3. **A record by hand**, a line *holds* beside every rule: exact where written, the only one that can say more than
-   the commit did. Some seventy rules in rules files to write it for, no place for it beside the entry file's
-   and the skills' own text, and it drifts as the rule is changed.
-
-Recommended: the first now; the page when the person wants to look themselves.
+Waits on the person, 2026-12-30: whether the record by hand is tried first on the mechanism shape's own nine
+rules, filled from the commits and the questions and shown to them before a check is written or the other rules
+are filled. It would tell how many come out `unknown` and whether the line is worth its reading. The other way
+is all eighty rules and the check at once. Recommended: the nine.
 
 Beside it: q-s6ngtr what-keeps-the-rules-from-only-growing, whose cuts this is to keep safe; q-5hrj7z
 must-a-rules-file-section-name-its-moment-and-outcome, narrower — a rules-file section's moment and
