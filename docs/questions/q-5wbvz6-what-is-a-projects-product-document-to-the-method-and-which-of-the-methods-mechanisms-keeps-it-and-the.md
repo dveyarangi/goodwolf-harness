@@ -6,7 +6,7 @@
 - **owner** [01-0040 a-projects-account-stays-in-agreement-with-its-work](../tickets/01-0040-a-projects-account-stays-in-agreement-with-its-work.md)
 - **realizes** A50 "The product document kept in step with the work"
 - **rung** development: a product slice, self-improvement: the method
-- **lean** 2026-12-21: [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) done — the purpose root seeded from the product mechanism's shelf; with it 01-0040.0010 to 01-0040.0050 and 01-0040.0080 are built; [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left, In progress on q-kkw47n; the structure root's words wait on the development method declaring its root; q-3o5xai open on 01-0010.0175
+- **lean** 2026-12-30: [01-0040.0060 seeded-roots-come-from-their-mechanisms](../tickets/done/01-0040.0060-seeded-roots-come-from-their-mechanisms.md) done — the purpose root seeded from the product mechanism's shelf; with it 01-0040.0010 to 01-0040.0050 and 01-0040.0080 are built; [01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md) left, Planned, waiting on exhibits by the person's word of 2026-12-30; the structure root's words wait on the development method declaring its root; q-3o5xai open on 01-0010.0175
 - **opened** 2026-10-12T16:04:11Z
 - **struck** 8, last 2026-12-30T00:15Z
 

@@ -62,9 +62,10 @@ ways then put to them, a row for exhibits or the goal left unmarked: «(а) Ст
 «изменение принимаю». The answers table has a G4 column; A56, the work shown to the person through
 exhibits, marks it, realized by
 [q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)
-and waiting on the whole state at a glance; A16, each reply showing its footing, marks it, a reply
-being an exhibit already made; A13, the checkpoints and the dial, sets the person's places and
-shows none, and does not. Not: A13 and A16 alone marking the goal, the agent's first
+and waiting on the whole state at a glance; A16, each reply showing its footing, marks it; A13,
+the checkpoints and the dial, sets the person's places and shows none, and does not. The reason
+given for A16's mark, that a reply is an exhibit already made, was the agent's: whether a reply is
+an exhibit is unsettled, by the person's words of the same day kept in that question. Not: A13 and A16 alone marking the goal, the agent's first
 recommendation, withdrawn on the person's word; the goal left unmarked until exhibits are taken
 up. The third goal, the agent as the interface, has no column still, and which answer serves it is
 not weighed.

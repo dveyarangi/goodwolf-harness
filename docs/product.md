@@ -108,7 +108,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 | **A14 The project names its stopping decisions** — by the dial it sets on each ladder | C9 |  | ● | ● | |  |  |  |  |
 | **A15 A record of model weaknesses** — deciding which decisions go to the person | C2, C9 | ● |  | ● | |  |  |  | <straw-dog question="q-jv7khp">✗</straw-dog> |
 | **Visible footing** | | | | | | | |  | |
-| **A16 Each reply shows its footing** — the question it stands on, the principle it reasons by, what waits on the person, drift met, in plain words; every step leaves a record | C10, C2 | ● |  | ● | |  |  | ● |  |
+| **A16 Each reply shows its footing** — the question it stands on, the principle it reasons by, what waits on the person, in plain words; every step leaves a record | C10, C2 | ● |  | ● | |  |  | ● |  |
 | **A56 The work shown to the person through exhibits** | | | | | | | | ● | <straw-dog question="q-pcnqd5">✗</straw-dog> |
 | **Guards on known model weaknesses** | | | | | | | |  | |
 | **A17 Guards on model reasoning** — an outside view before saying what a thing is (`/discover`); a plan probed by the cheapest example that could prove it wrong; one case is not a class; the fewest parts, removing before adding; no reopening a settled decision without new evidence | C2, C11 | ● | ● | ● | |  |  |  |  |
