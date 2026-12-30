@@ -19,6 +19,34 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A cut of a skill's words dropped a condition the person had set, and it was not put to them — 2026-12-04
+
+**Source**
+
+- Claude desktop app · claude-fable-5-2 · 2026-12-04T00:31Z — the keeper's cut of the harness skill, 404eb7cb; no case yet.
+
+**Rules in play:** the entry file's form for text changed — *"A change to text already written shows
+the old passage under Before and the new under After"*; `/skill-up` — *"say what the change removes
+before what it adds"*; self-improvement's dial at *a rule*.
+
+**What happened.** The person had the harness skill cut by half, «чини», on
+q-sq3owg does-each-skill-say-only-what-its-occasions-need, decision 1. In the cut, the passage on a
+project's verification set lost *"only for a project that means to change the harness"* and gained
+`sessions.py`: an installer has since written the harness's eight checks into every project's set.
+The condition was the person's, of 2026-10-11. Neither the question nor the commit records the
+passage put to them as a change of what the skill tells. A subagent read the cut and a fresh agent
+was tried in fourteen situations; neither found it. Found 2026-12-30, the person asking in a
+recipient tree why its set came from the harness: «в смысле выпало? я это изменение видел?».
+
+**Why it did not fire.** A cut of 152 lines for 70 was weighed by its size. Nothing tells a passage
+that was shortened from one that now says something else, and a trial sees an installer do what the
+cut text says.
+
+**Proposed amendment**, a rewording of `/skill-up`'s line, at the dial: *"say what the change
+removes — each condition, case or exception named on its own — before what it adds"*. Not landed.
+
+**Disposition:** open — the amendment and the passage's mend wait on the person.
+
 ## An agent's command deleted the user's own folder, and its report did not say so — 2026-12-23
 
 **Source, no case yet:**
