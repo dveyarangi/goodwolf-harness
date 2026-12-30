@@ -6,15 +6,16 @@ project is told from it or an answer lands. Kept by design; its history is git's
 Its kind is *what must always hold*; it carries it as `- **record of** what must always hold`,
 the line after its title.
 
-Above its sections it says what the project is for, and in one line what it does: whom it serves
-and which of their pains it relieves.
+Above its sections it opens with two statements: what the project is for; then, in one line, what
+it does — whom it serves and which of their pains it relieves.
 
 ## Sections
 
 - **Pains** — what goes wrong for those the project serves, as they feel it, at the outcome they
-  meet: few and broad, a numbered list, each `<n>. **<words>**`. Why it goes wrong is a cause; one
-  user's situation is a case of a pain; a trouble with the project itself is no root pain. A pain
-  has no closed state: answers are added to it, and none of them closes it.
+  meet: few and broad, a numbered list, each `<n>. **<words>**`, the words a name that explains
+  itself; where none does, one sentence follows it. Why it goes wrong is a cause; one user's
+  situation is a case of a pain; a trouble with the project itself is no root pain. A pain has no
+  closed state: answers are added to it, and none of them closes it.
 - **Goals** — what must not be lost though nothing guarantees it yet, each `G<n>` in its bold lead.
 - **Causes** — why the pains happen, down to the mechanism, each `C<n>` in its bold lead.
 - **Answers** — a table, one row per answer: the first table under `## Answers`, the one heading

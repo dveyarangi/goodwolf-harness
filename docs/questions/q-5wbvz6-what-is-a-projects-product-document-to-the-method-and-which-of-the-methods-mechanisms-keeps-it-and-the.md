@@ -65,7 +65,8 @@ product's model, [q-f3mjzr what-methodology-builds-a-products-model](q-f3mjzr-ho
 recipient before anything of it lands in core.
 
 Next: nothing of this question is being built by its own session — the README's ticket is
-q-kkw47n's align. q-ycdjv3 is opened and not yet put to the person.
+q-kkw47n's align. Of q-ycdjv3 the format's clauses are decided, 2026-12-30; the step that opens
+the building waits on the person.
 
 **Decided by the person**, 2026-12-25: pain 2, The agent is costly or slow, and the one line's *at
 less cost* stand as written. Asked whether they are said anew now that the efficiency of work is
