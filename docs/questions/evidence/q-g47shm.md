@@ -577,3 +577,18 @@ word.
 | A step after a passed step 70.2%, after a failed one 14.1% | the same, all models pooled; the page claims no cause |
 | Several agents: +80.8% on divisible analysis, −39 to −70% on sequential planning | the same; run on models of 2025. The page says tokens were matched and also reports 58–515% overhead, and does not reconcile the two |
 | Management 1.4% and legal 0.3% of benchmark examples | the same |
+
+## The person's words on the three points — 2026-12-30
+
+Shown the three points and asked whether the line on splitting is written by them:
+
+> Отделять часть, только если её можно решить и проверить без остальных - это не говорит что это остается ван -шот
+> задачей.
+> то есть можно так обозначить правильно шов, но вторая часть - сложность под швом - все равно требует суждения.
+> например, я тебе сказал бы - напиши два сервера. логично их отделить, но достаточно ли только отделить - неясно.
+> если речь о задачах, то отделив сервера мы можем оценить что оба требуют например эскалации решений с человеком и
+> дальнейшего импакта, например.
+>
+> для чего мы вообще отделяем части ? это тоже важный вопрос в контексте - если мы хотим выделить тему для
+> исследования, то она может быть большой и подразумевает под-темы. если мы хотим передать задачу на исполнение
+> джуну - к такой задаче другие требования

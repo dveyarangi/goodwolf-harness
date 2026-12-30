@@ -49,7 +49,7 @@ own; the splitting stops where nothing in the part is unclear, or it is one deci
 against the material. The second does not: cutting an unclear thing does not make it clear, and it says nothing of
 who does the part.
 
-**Proposed by the agent, 2026-12-30, and put to the person:**
+**Three points proposed by the agent, 2026-12-30**, and not taken as they stood:
 
 1. a part is split off only where it can be decided and checked without the others; what rests on shared choices is
    left together;
@@ -57,9 +57,21 @@ who does the part.
    nearest is named;
 3. the splitting stops where the one who takes the part can carry it whole, and its check would catch their mistake.
 
-No number of hours stands in it: the measured ones differ by kind of work and age in months.
+**The person on them, the same day** (evidence: *The person's words on the three points*): the first names the seam
+rightly and says nothing of what lies under it — a part split off is not thereby work done in one go, and how hard
+it is takes a judgement of its own; two servers are rightly parted, and each may then be found to need decisions
+taken with the person and a further `/impact`. And what a part is split off for decides what is asked of it: a
+topic to explore may be large and hold topics under it; a task handed to a junior to carry out is asked other
+things.
 
-Not known: whether these three do better than the drafted line; that is the trial's, on `/impact` whole.
+**Read from that by the agent, and put to the person:** the splitting has no stopping rule of its own. The first
+point stays as the seam, the second as the order. The third goes as a rule for every part: each part is judged as
+the whole was — load-bearing or local, what in it is not clear — and is named by what it is split off for: to
+explore, to decide with the person, or to hand over for doing. Only a part handed over for doing is asked that its
+doer can carry it whole and its check would catch their mistake; a part to explore is split again when it is taken
+up. Whether those three purposes are all there are has not been tried against the tree's uses.
+
+No number of hours stands in it: the measured ones differ by kind of work and age in months.
 
 Beside it, answering something narrower: how a question branches before it is answered,
 [q-mro2st](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md);
@@ -69,7 +81,7 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the person says whether the line is written by the three; then the role Хранитель words it in the skill's
-text, and `/impact` is shown whole.
+Next: the person says whether that reading is theirs; then the role Хранитель words it in the skill's text, and
+`/impact` is shown whole and tried.
 
 Evidence: [q-g47shm](evidence/q-g47shm.md)
