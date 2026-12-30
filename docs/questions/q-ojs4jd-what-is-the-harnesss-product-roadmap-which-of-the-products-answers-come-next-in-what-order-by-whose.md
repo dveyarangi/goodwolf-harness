@@ -5,6 +5,7 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is the efficiency of work, decision 6, the person, 2026-12-25; the second, one view of what is being done, decision 7, the person, 2026-12-30; what follows them, open
+- **asks** the person, 2026-12-30
 - **opened** 2026-10-25T19:34:35Z
 - **struck** 6, last 2026-12-29T23:56Z
 
@@ -64,6 +65,19 @@ fourth goal and waits on
 which (6) hangs on. On it (6) went second, decision 7; what waits on exhibits besides is
 [q-t2eady where-does-the-meeting-with-the-harness-stand](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md)
 and its ticket. The other five stay unordered until the weeks read say more.
+
+The wake is to show under each milestone what its question depends on, one reading with the board
+([q-jg5zay by-what-does-the-wake-find-the-work-of-a-milestone](q-jg5zay-by-what-does-the-wake-find-the-work-of-a-milestone-by-what-the-milestones-question-depends-on-or-by-the.md), closed by decision 5 of q-p7qw6i what-does-a-drawing-of-the-work-show), and
+[01-0011.0100.0140 the-wake-opens-with-what-is-acted-on](../tickets/01-0011.0100.0140-the-wake-opens-with-what-is-acted-on.md)
+builds it. The first milestone's question is
+[q-ytc3gs how-does-more-of-what-the-work-spends-end-in-a-result](q-ytc3gs-how-does-more-of-what-the-work-spends-end-in-a-result-the-person-accepted-and-that-still-stands.md), the second's q-pcnqd5
+how-does-the-person-see-the-whole-state-of-the-work; what each depends on is written. The roadmap's rows do not name them yet: its form
+has no place for a question, and still gives the answers served as the way to the candidates, which decision 5 refused.
+
+Waits on the person: the pathfinder skill's *The roadmap*, a column `question` after `milestone`, "the milestone's question in the
+store, linked by its id and slug", and in place of "The open questions leading to what a milestone serves are its candidates":
+"What a milestone's question depends on is its candidates: as a question is weighed to lead there, write it with `depend`."
+Once it lands, the rows gain the column.
 
 Next: the weeks to come, read at q-pkpo3l what-does-the-harness-cost-and-save, then the first milestone's
 target put to the person, and with it which of the other five stand, and their order.

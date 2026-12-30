@@ -7,7 +7,6 @@
 - **realizes** A33 "The path read from the records"
 - **rung** self-improvement: the method, development: a product slice
 - **lean** the user, 2026-10-23: Where it stands accepted; 01-0060 minted as its end-state, 01-0060.0010 the first slice, what the path shows at every recall; the weighing and the picture wait on the cap and the cadence being watched
-- **asks** the person, 2026-12-11
 - **opened** 2026-10-19T23:37:39Z
 - **struck** 6, last 2026-12-04T00:11Z
 
@@ -26,22 +25,20 @@ asks the person and stands before the candidates (decision 8). The question stor
 every wake, the roadmap's rows first. An open question nobody has reached stays open, and seeing it is the
 path's (the user, 2026-11-25, on [q-242vqe how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen](q-242vqe-how-is-an-open-question-that-nobody-reaches-kept-from-sinking-unseen.md)).
 
-**Agreed, to be built.** At a wake the path prints under each roadmap row its open questions by name, free or
-waiting and on what; a question linked to an answer only through an ancestor is marked so; the rest are counted
-by question under the answer each builds; a ticket with no status is counted apart, never as not ready. This
+**Agreed, to be built.** At a wake the path prints under each roadmap row what its milestone's question depends on, by
+name, free or waiting and on what, as the board does ([q-jg5zay by-what-does-the-wake-find-the-work-of-a-milestone](q-jg5zay-by-what-does-the-wake-find-the-work-of-a-milestone-by-what-the-milestones-question-depends-on-or-by-the.md),
+closed 2026-12-30 by what the person decided on 2026-12-11); a question linked to an answer only through an ancestor is
+marked so; the rest are counted by question under the answer each builds; a ticket with no status is counted apart, never as not ready. This
 takes the place of the ready work in id order and of the most struck (the user, 2026-12-04, decision 9). The
 roadmap's first row is the efficiency of work since 2026-12-25 ([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md),
 decision 6), in place of token spend (decision 10).
 
-**Open.** Whether the wake finds a milestone's work as the board does, by what the milestone's question depends on
-([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md),
-decision 5, Two marks are added), in place of decision 9's link to the answers it serves; recommended that it
-does, one reading for both, the questions leading to no milestone staying counted under the answer each builds
-(evidence: *A recipient whose tickets name no answer — 2026-12-11*).
-The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
+**Open.** The weighing itself — value, leverage, evidence under the person's weights; the picture's time axis;
 the ring mark, deferred until the cap counts wrongly; the unit of work across methods.
 
-**Next.** The window is drawn again only when what it shows moved, landed 2026-12-04; what more of it goes waits on the person at the question store's keeper, Лесник. Then Лесник builds the path's view, once the person has said how it finds a milestone's work.
+**Next.** Лесник builds the path's view with the wake,
+[01-0011.0100.0140 the-wake-opens-with-what-is-acted-on](../tickets/01-0011.0100.0140-the-wake-opens-with-what-is-acted-on.md), Planned;
+the window's form landed, [01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../tickets/done/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md).
 
 
 ## Decisions
@@ -114,7 +111,8 @@ the ring mark, deferred until the cap counts wrongly; the unit of work across me
    the most struck — the agent's proposal, agreed by the user, 2026-12-04: "вид пути печатаем как ты предложил".
    Put in doubt, 2026-12-11: the board reads a milestone's work from what its question depends on
    ([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md),
-   decision 5, Two marks are added); whether the wake does too is open.
+   decision 5, Two marks are added). Settled 2026-12-30 by that decision: the wake does too, in place of the link
+   to the answers a row serves ([q-jg5zay by-what-does-the-wake-find-the-work-of-a-milestone](q-jg5zay-by-what-does-the-wake-find-the-work-of-a-milestone-by-what-the-milestones-question-depends-on-or-by-the.md)).
 10. The roadmap's first row is token spend: pain 2 through cause C8 — the user, 2026-12-04: "расход это расход
    токенов. для внимания и неэффективости у нас же другие боли, не так?"
    → [the roadmap](../roadmap.md). Not: pain 2 whole, 93 open questions, which orders nothing. Overturned by

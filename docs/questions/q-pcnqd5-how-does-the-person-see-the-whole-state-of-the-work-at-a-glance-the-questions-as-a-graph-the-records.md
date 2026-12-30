@@ -2,6 +2,7 @@
 
 - **record of** what it intends to become
 - **part of** q-m6unv4
+- **depends on** q-p7qw6i, q-7ebz2f, q-my7q43
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-10-29: a web server — the coordinator of q-7ebz2f — showing the tree of questions as a handsome graph, and the structure of the memory, the running sessions, the tickets and so on; ideally writing to sessions through it, later
@@ -30,6 +31,12 @@ second milestone, begun at this nearer end, by the person's word of 2026-12-30
 decision 7). What the view shows is not decided, and nothing is built. The product
 document's A56, the work shown to the person through exhibits, waits on this question *(the person,
 2026-12-30)*.
+
+What leads to the milestone, by Путь's weighing, 2026-12-30: how the work is drawn
+([q-p7qw6i what-does-a-drawing-of-the-work-show](q-p7qw6i-what-does-a-drawing-of-the-work-show-its-groups-their-subgroups-and-which-pulls-which-and-by-what.md)), the server that is to show it
+([q-7ebz2f how-do-sessions-on-separate-branches-share-one-question-store](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md)), and how an exhibit is made and kept
+([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)). The first view waits on none of them: made
+first, it is the case the exhibits' rules are drawn from, the agent's advice, not decided.
 
 Waits on the person: which session takes the first view, and whether now. The agent's advice: Продукт, now — it holds no
 unit, the answer is its document's, and the person offered it exhibits on 2026-12-30 before putting them off.
