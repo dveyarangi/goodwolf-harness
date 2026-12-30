@@ -592,3 +592,10 @@ Shown the three points and asked whether the line on splitting is written by the
 > для чего мы вообще отделяем части ? это тоже важный вопрос в контексте - если мы хотим выделить тему для
 > исследования, то она может быть большой и подразумевает под-темы. если мы хотим передать задачу на исполнение
 > джуну - к такой задаче другие требования
+
+## The person's words on depth — 2026-12-30
+
+Shown the reading that the splitting has no stopping rule of its own, each part judged anew and named by what it is
+split off for:
+
+> я думаю что глубина это настройка практики, не?

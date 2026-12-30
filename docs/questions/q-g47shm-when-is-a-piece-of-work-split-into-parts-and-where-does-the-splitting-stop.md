@@ -71,7 +71,19 @@ explore, to decide with the person, or to hand over for doing. Only a part hande
 doer can carry it whole and its check would catch their mistake; a part to explore is split again when it is taken
 up. Whether those three purposes are all there are has not been tried against the tree's uses.
 
-No number of hours stands in it: the measured ones differ by kind of work and age in months.
+**The person on that, the same day** (evidence: *The person's words on depth*): the depth is a setting of the
+practice.
+
+**Read from that by the agent, and put to the person:** it holds for the part handed over for doing — how far it
+is cut depends on who does it and how strong its check is, which a project chooses and which ages with the models;
+this is why no number of hours could stand in the rule. The seam and the judging of each part stay judgement, case
+by case; a part to explore has no depth set. The tree already keeps values of this kind: a row per what started
+the agent, beside the dial in the project's local rules, written by the person alone
+([q-jmphl2](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md)
+how-does-passes-py-learn-which-archetype-is-calling). Not known: what the setting's value is said in — hours are no
+one scale; and how it stands to the strength of the model that does the part, which
+[q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md)
+how-strong-a-model-does-each-kind-of-work-need asks from the other side.
 
 Beside it, answering something narrower: how a question branches before it is answered,
 [q-mro2st](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md);
@@ -81,7 +93,7 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the person says whether that reading is theirs; then the role Хранитель words it in the skill's text, and
+Next: the person says what the depth is set in; then the role Хранитель words the split in the skill's text, and
 `/impact` is shown whole and tried.
 
 Evidence: [q-g47shm](evidence/q-g47shm.md)
