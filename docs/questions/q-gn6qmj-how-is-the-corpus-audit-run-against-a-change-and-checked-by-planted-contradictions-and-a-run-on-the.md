@@ -55,13 +55,12 @@ run by hand on 2026-10-19, on
 [the doc-rule bench's first compression](../research/doc-rule-bench/results/run-1.md); what is built
 is the script that runs it. This one's text stays about conflicts alone: that is what the examples measure.
 
-No glossary holds the word, and no draft of an entry stands: the person found the first narrow
-(2026-12-30: «чет узковато определение аудитора») and then asked what an entry is for («как насчет аудита
+**No glossary entry *auditor* is made** *(the person, 2026-12-30: «Не заводить», having asked «как насчет аудита
 безопасности например, это же тоже аудит? в чем вообще цель этого определения - какой вывод из него должен
-сделать тот кто прочтет?»). Recommended to them since, not yet answered: none — no skill, rule or entry
-file uses the word, and the ordinary one already covers a security audit; what this auditor is stands
-in its script and the mechanism's declaration. What tells an audit from a judge's verdict is
-[q-7rmmpw how-is-produced-work-gone-over-again](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md)'s.
+сделать тот кто прочтет?»)*: no skill, rule or entry file uses the word, so no reader of instructions meets
+it. What this auditor is stands in its script and the mechanism's declaration. An entry comes when the
+word enters a rule, from
+[q-7rmmpw how-is-produced-work-gone-over-again](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md).
 
 *When* it runs is not this question's *(the person, 2026-12-30: what the auditor reads is one question,
 when it works another)*. That the test, this audit in it, stands between proposing an amendment and
