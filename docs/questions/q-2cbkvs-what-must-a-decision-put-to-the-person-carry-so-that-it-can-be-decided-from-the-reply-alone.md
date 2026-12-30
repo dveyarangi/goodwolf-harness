@@ -53,11 +53,16 @@ count). Options:
 1. The entry file follows the hook: "closes the reply under a `⚖️ Decisions` heading", and the
    rest "are rows of a table that opens the section, above the decision told out" — two phrases,
    one line more per reply; the layout decided here (table above the decision told out) kept.
-   Recommended.
 2. The hook reads a table's ⚖️ header row as a heading again — the fault 38e46f8e fixed comes
    back: a mark taken off in a turn put back by the same reply; Лесник's script.
 3. The decision told out above the table — overturns this question's layout, decided by the
    person on 2026-12-02.
+4. Held for the first view of what is being done
+   ([q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work-at-a-glance](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)),
+   recommended by Голос since 2026-12-30 over the first: should what waits stand in that view, the
+   table leaves the reply and the heading with it
+   ([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
+   Until then a told-out wait under a table with no heading goes unmarked, as now.
 
 ## Decisions
 

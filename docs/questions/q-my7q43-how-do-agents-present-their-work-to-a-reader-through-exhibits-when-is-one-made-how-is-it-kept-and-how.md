@@ -65,6 +65,22 @@ The roadmap's second milestone, one view of what is being done, leads here, by t
 ([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md),
 decision 7).
 
+The person, 2026-12-30, to the Голос session, on a reply that said the earlier decisions wait and
+named none ([q-3spsj5 what-keeps-a-reply-from-naming-to-the-person-by-a-number-or-a-label](q-3spsj5-what-keeps-a-reply-from-naming-to-the-person-by-a-number-or-a-label-a-thing-only-an-earlier-reply-told.md)):
+«ммм наверное это связано с экспонатами, посмотри и подумай».
+
+Голос's reading of whether a reply is an exhibit, not decided: a reply holds two things. One is talk —
+the answer to this message, spent once read. The other is state — what waits on the person, what was
+done, how far the work is — needed again after the next message, and reprinted or alluded to because
+it has no place of its own. The state is the exhibit; the talk is not. The cut it proposes: what the
+person will need after the next message stands in the exhibit, and the reply points to it by the words
+it stands under there. What speaks for it: rows of decisions carried through some ten replies until
+the person could not say what each was about
+([q-2cbkvs what-must-a-decision-put-to-the-person-carry](q-2cbkvs-what-must-a-decision-put-to-the-person-carry-so-that-it-can-be-decided-from-the-reply-alone.md));
+their question of 2026-12-30, «что за решения ждут?». What the cut loses: a person who reads the chat
+alone, on a phone, has a second place to open; a view nobody rewrites goes stale and misleads worse
+than silence; a decision is still answered in the chat, so its telling-out may belong to both.
+
 It is in nobody's work and has no role. Asked whether it is taken into work now, the person,
 2026-12-30: «ладно, экспонаты потом». And later the same day, of how long it waits and why: «судя по
 всему они отложены не надолго. в последнее время я все время спрашиваю где мы стоим, потому что без

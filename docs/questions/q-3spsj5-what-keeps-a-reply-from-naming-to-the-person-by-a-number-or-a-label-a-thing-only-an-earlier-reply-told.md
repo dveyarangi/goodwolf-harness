@@ -20,7 +20,7 @@ the strike of 2026-12-25 on the register's *81. The person was asked to choose a
 **Again, 2026-12-30**, Голос on Claude Code, Opus 5.6: a reply closed with «Нового решения от вас этот
 ход не требует, прежние ждут, как ждали», naming none of them. The person: «что за решения ждут?» No
 number stands in it and no row of the product document, so the register's draft check would pass it;
-the sentence of option 1 names it.
+the sentence of option 2 names it.
 
 **What the rules said.** *Never an id alone* already forbids the bare number: an answer is named by its
 number and the words that open it. Nothing forbids the label: Q5 · a question is named by a link and
@@ -43,18 +43,30 @@ transcripts, part of which were lost on 2026-12-23. They name a row 17 times, an
 **The person on such checks.** Refused on 2026-10-26, for a reply's omitted form: "нет конечно. в клоде
 все и так работает. почему?" ([q-6b6232 what-keeps-the-required-reply-form-from-being-omitted](q-6b6232-what-keeps-the-required-reply-form-from-being-omitted.md)).
 
+**The person on the cause**, 2026-12-30, shown the options below as 2 to 4: «ммм наверное это связано
+с экспонатами, посмотри и подумай». Голос's reading: it is. A reply points back because the state of
+the work — what waits, what was named and how — has no place of its own, and each reply carries it
+anew or alludes to it. With one view that holds it, an allusion has an address. What the view does not
+cure: a reply that calls a thing by other words than the view does, as *Боль 2* did. The argument
+stands at [q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md).
+
 Options:
 
-1. **A sentence, and no check**, recommended. In the entry file's *Never an id alone*, at its end: "A
+1. **Hold it for the first view**, recommended by Голос since 2026-12-30: no rule now. The first view
+   of [q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work-at-a-glance](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)
+   begins with what waits on the person, each thing under its own words; what a reply must then do —
+   name a thing by the view's words — is written once the view exists. Costs: the slip may recur until
+   then, and the register's entry stays open.
+2. **A sentence, and no check**, now, a straw dog bound to q-my7q43. In the entry file's *Never an id alone*, at its end: "A
    reply to the person says again what it names: no label, number or *as before* stands for what an
    earlier reply told." Q5's sentence "No word stands in for a question a reader has not been shown —
    *as before*, *the same* — it is named." leaves, being one case of it, so the entry file does not
    grow. It reaches both halves of the case. It is a rewording again, where the register asks a
    mechanical amendment of an entry struck twice: the reason against one is the trial above. Not tried
    on a fresh agent.
-2. **The check, with or without the sentence.** It holds without the agent's attention, but reaches half
+3. **The check, with or without the sentence.** It holds without the agent's attention, but reaches half
    the case, and two of its three refusals in the trial were wrong.
-3. **Neither.** The strike is refused with its reason, and the entry closes.
+4. **Neither.** The strike is refused with its reason, and the entry closes.
 
-Next: the person's choice. On the first, a trial on fresh agents, then the sentence goes to Хранитель
+Next: the person's choice. On the second, a trial on fresh agents, then the sentence goes to Хранитель
 for the entry file and Q5's to Лесник for the questions mechanism.
