@@ -149,3 +149,25 @@ Read against the tree the same day: the entry file calls `/impact` the measure o
 body lists code, tests, fixtures, the API and RFCs. The load-bearing rule names services, persistence, APIs and
 refactoring. The drafted conclusion asks for the parts and the complexity of each and says neither when to split nor
 what complexity is; no skill, rule or mechanism of the tree defines it.
+
+## The whole `/impact` shown — 2026-12-30
+
+Shown the three texts as one file — the skill's own text, the test in general words, software's two sentences — with
+two things put to them: that a point of the test not looked at makes the work load-bearing, and the test's wording with
+its move in the entry file. Their answer:
+
+> Split a part off only where it can be decided and checked without the others - разве это не противоречит
+> подразделению которое может придти от практики? давай ка снова установим, что вообще делает этот скил ) чет я
+> запутался
+>
+> A point not looked at makes it Load-bearing - эт не обязательно load-bearing, но возможность его. это же те самые
+> hidden parts/not looked at которые в скиле уже упоминаются. то есть отношение к ним может быть такое же как к
+> "опасности" load-bearing, не знаю
+>
+> 2 - принимаю, убираем под собаку )
+
+Read against the drafted text the same day: its paragraph on splitting opens with a rule for every cut — *only where* —
+and closes by handing *how far it is cut further* to the practice's rules; a further cut is a cut, so both speak of the
+same thing. Software's rules as they stand do not break the first sentence — a vertical slice is verifiable on its own,
+a plan's stage starts from the one before it checked; a practice of exploring, whose rules are unwritten, may cut a
+topic into sub-topics that are not decided apart.

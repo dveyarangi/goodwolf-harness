@@ -4,8 +4,9 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2026-12-30
 - **opened** 2026-12-21T07:30:17Z
-- **struck** 2, last 2026-12-27T22:08Z
+- **struck** 3, last 2026-12-30T09:11Z
 
 ## Where it stands
 
@@ -127,9 +128,21 @@ The three texts are drafted, 2026-12-30: the skill's own on
 [q-6mgwvv](q-6mgwvv-are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep.md), the practice's
 above.
 
-Next: the three texts are shown to the person whole, as one `/impact`, with what is still theirs to decide in it —
-the point not looked at, and where the rule's section stands in the entry file; on their word, the trial. Nothing
-waits on the person until it is shown.
+**Shown whole, 2026-12-30** (evidence: *The whole `/impact` shown — 2026-12-30*). The person took the rule's general
+wording and its move in the entry file *(decision 4)* and stopped at two places of the skill's own text:
+
+- the paragraph on splitting — whether *split a part off only where it can be decided and checked without the others*
+  contradicts a subdivision the practice's rules may bring; and, from it, what the skill does at all. Put to them,
+  undecided: `/impact` cuts no work — it names the parts it saw in the subject and says of each what it says of the
+  whole; every rule of cutting, the seam included, is the practice's. It would take the paragraph down to that, and
+  touches [q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md)
+  when-is-a-piece-of-work-split-into-parts, decision 1, which is theirs to change.
+- *a point not looked at makes it Load-bearing* — to them not load-bearing but its possibility, the same thing the
+  skill already names as not seen, perhaps handled as the danger of load-bearing is. Put to them, undecided: the first
+  line says only what was looked at; the second names the points not looked at; while it names one, the work is
+  handled as load-bearing work is.
+
+Next: the person's word on the two; the skill's text is then the role Хранитель's to rewrite, and the trial follows it.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
@@ -145,5 +158,12 @@ After it, what makes `/impact` run at all, the first question the six changes ra
    2026-12-30, having asked why a skill for unfolding a task or a question is full of rules for software, and then
    asked «Делим /impact так: общее в ядре, правила софта отдельной вставкой?»: «Да, так». Not: the text drafted before
    landing first and made general later, which is written twice.
+4. The test's wording is made general for its copy in `/impact` — *rework* for *refactoring*, *separate parts, kept
+   records, promises to others* for *services, persistence, APIs*, *system* for *architecture* — and in the entry
+   file the test leaves its own section for *Project-local*, beside R7, until the entry file has a section per owner
+   — the user, 2026-12-30, shown the three changes of wording and the move, with what not taking them costs: «2 -
+   принимаю, убираем под собаку )». *Under a straw dog* is read by the role Практика as the rule landing wrapped as one,
+   as the role Метод drafted it. Not: the rule left in its section in its old words, the skill's copy kept in step by
+   hand.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)
