@@ -619,3 +619,10 @@ Read by the agent in the tree, after the correction:
 
 No rule of this kind stands for exploring: how a question is split into sub-questions is open,
 q-mro2st how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.
+
+## The person's word on the four points — 2026-12-30
+
+Shown the four points — the seam, the order and the judging of each part core's, what a part becomes and how far
+it is cut the practice's — and asked whether to hand them to the role Хранитель for the skill's text:
+
+> Да, передать

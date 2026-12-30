@@ -5,7 +5,6 @@
 - **state** open
 - **role** Практика
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-29
 - **opened** 2026-12-29T23:40:21Z
 - **struck** 0, last 2026-12-29T23:40Z
 
@@ -44,45 +43,20 @@ field's. What it bears on here:
 - outside measurement or nearly: work of weeks, work with other people in it, a goal that forms during the work,
   unwritten knowledge of an organisation, judgement no program can check, most trades outside computing.
 
-**The line as it was drafted**, taken by nobody: a part is split off where it can be decided and checked on its
-own; the splitting stops where nothing in the part is unclear, or it is one decision. The first half stands
-against the material. The second does not: cutting an unclear thing does not make it clear, and it says nothing of
-who does the part.
+**Decided, 2026-12-30** (decision 1): core says the seam, the order, and that each part is judged as the whole
+was; what a part becomes and how far it is cut further, the practice's rules say. Core holds no stopping rule and
+no number of hours.
 
-**Three points proposed by the agent, 2026-12-30**, and not taken as they stood:
+Left on the way, each by the person's word (evidence, their words in order): the drafted line's "stop where
+nothing in the part is unclear" — cutting an unclear thing does not make it clear; a stopping rule by who takes
+the part — it holds only for a part handed over for doing; the depth as a setting beside the dial — the person
+took the word back; the agent's three purposes of a part — a practice's answer written as core's.
 
-1. a part is split off only where it can be decided and checked without the others; what rests on shared choices is
-   left together;
-2. a part that builds on another starts from that one checked; where the next part cannot be seen yet, only the
-   nearest is named;
-3. the splitting stops where the one who takes the part can carry it whole, and its check would catch their mistake.
+Software's rules of depth already stand (evidence: *What software's rules already say of depth*); nothing new is
+written for software, and whether its block in `/impact` points at them is settled as the block is drafted. For
+exploring no such rule stands.
 
-**The person on them, the same day** (evidence: *The person's words on the three points*): the first names the seam
-rightly and says nothing of what lies under it — a part split off is not thereby work done in one go, and how hard
-it is takes a judgement of its own; two servers are rightly parted, and each may then be found to need decisions
-taken with the person and a further `/impact`. And what a part is split off for decides what is asked of it: a
-topic to explore may be large and hold topics under it; a task handed to a junior to carry out is asked other
-things.
-
-**The person on depth, the same day** (evidence: *The person's words on depth*, *The person's correction on
-depth*): how deep the splitting goes is said by the rules of the practice — software has its own, exploring has
-others, and so on. They first said "a setting" and took the word back; the agent's reading of it as a value beside
-the dial is withdrawn with it.
-
-**Read from all of it by the agent, and put to the person:**
-
-1. the seam, core's: a part is split off only where it can be decided and checked without the others; what rests
-   on shared choices is left together;
-2. the order, core's: a part that builds on another starts from that one checked; where the next part cannot be
-   seen yet, only the nearest is named;
-3. each part is judged as the whole was — load-bearing or local, what in it is not clear. Core's too;
-4. what a part becomes and how far it is cut further, the practice's rules say. Core holds no stopping rule, and
-   the agent's list of three purposes — to explore, to decide, to hand over — is dropped: it was a practice's
-   answer written as core's.
-
-Software's rules of depth already stand (evidence: *What software's rules already say of depth*): nothing new is
-written for software, and whether its block in `/impact` points at them is settled when the block is drafted. For
-exploring no such rule stands yet.
+Not known: whether `/impact` with these does better than today's; that is the trial's, on the whole.
 
 Beside it, answering something narrower: how a question branches before it is answered,
 [q-mro2st](q-mro2st-how-is-a-question-split-into-the-sub-questions-it-needs-before-anyone-answers-it.md);
@@ -92,7 +66,17 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the person says whether the four are theirs; then the role Хранитель words the split in the skill's text,
-and `/impact` is shown whole and tried.
+Next: the role Хранитель words the four in the skill's text; then `/impact` is shown to the person whole — the
+skill's text, the load-bearing rule in general words, software's block — and tried before anything lands.
+
+## Decisions
+
+1. `/impact` says of splitting: a part is split off only where it can be decided and checked without the others,
+   what rests on shared choices left together; a part that builds on another starts from that one checked, and
+   where the next cannot be seen only the nearest is named; each part is judged as the whole was; what a part
+   becomes and how far it is cut further, the practice's rules say — the user, 2026-12-30, shown these four and
+   asked whether to hand them to the role Хранитель for the skill's text: «Да, передать». Not: a stopping rule
+   in core; nor a setting.
+   → `/impact`'s text, not yet written.
 
 Evidence: [q-g47shm](evidence/q-g47shm.md)
