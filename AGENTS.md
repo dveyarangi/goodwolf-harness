@@ -144,7 +144,7 @@ drop, read the questions skill.
 **Q5** A reply names a question by its whole id and its slug, the entry's file name after the id, every
 time, save in a row of the `⚖️ Decisions` table, which names it by its id alone. At its first
 mention in the reply outside that table, and again in the decision told out, the id is a
-link to its entry and its question follows as the window writes it; every other mention is
+link to its entry and its question follows as its entry writes it; every other mention is
 unlinked. No word stands in for a question a reader has not been shown — *as before*, *the
 same* — it is named. A question the store does not hold yet is written out, never named after the
 ticket it will belong to.

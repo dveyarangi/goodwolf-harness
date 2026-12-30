@@ -73,6 +73,6 @@ file is no remedy, being opened in 5 cases of 82. The proposal is the form agree
 decision 5), asked of the wake.
 
 The order, the store keeper's: the wake is drawn beside the window under
-[01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../../tickets/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
+[01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../../tickets/done/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
 so that the person sees both forms at once; its building is a ticket of its own, proposed with that
 drawing. The path ahead within it is Путь's, asked before the drawing.

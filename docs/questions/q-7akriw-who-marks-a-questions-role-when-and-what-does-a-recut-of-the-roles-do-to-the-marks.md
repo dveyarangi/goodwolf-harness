@@ -66,7 +66,7 @@ Minted 2026-12-24 as seven tickets under
 [01-0011.0100.0080 one-call-carries-a-renamed-roles-marks](../tickets/01-0011.0100.0080-one-call-carries-a-renamed-roles-marks.md),
 [01-0011.0100.0090 every-open-question-is-read-for-its-role](../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md).
 The window:
-[01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../tickets/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
+[01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../tickets/done/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
 [01-0011.0100.0110 a-wait-says-an-answer-or-a-closure](../tickets/01-0011.0100.0110-a-wait-says-an-answer-or-a-closure.md),
 [01-0011.0100.0120 the-window-shows-a-session-its-own-role](../tickets/01-0011.0100.0120-the-window-shows-a-session-its-own-role.md),
 [01-0011.0100.0130 a-roles-heads-are-tried-on-one-role](../tickets/01-0011.0100.0130-a-roles-heads-are-tried-on-one-role.md).

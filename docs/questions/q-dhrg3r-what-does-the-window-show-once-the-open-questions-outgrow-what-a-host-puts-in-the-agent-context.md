@@ -7,7 +7,7 @@
 - **lean** 2026-11-24, the agent's proposal agreed to by the person and built (9e37df11): the path, the children of each question on it in a short line, and what must be acted on; the rest by --tree; open: the wake, cut by the same cap, and the window the wake remembers as drawn
 - **asks** the person, 2026-12-04
 - **opened** 2026-11-24T17:36:48Z
-- **struck** 1, last 2026-12-24T23:28Z
+- **struck** 2, last 2026-12-30T00:16Z
 
 ## Where it stands
 
