@@ -1349,9 +1349,34 @@ session mechanism's; sent to the role Лесник 2026-12-30. Landed 2026-12-30
 «Да, добавь» (b319e01f; q-4ntxrg what-holds-a-reply-in-a-turn-another-sessions-message-started,
 decision 1).
 
-**Disposition:** open, struck twice — the second strike's amendment landed; the guard on the send
-and the rewording on when a part is handed over, the session mechanism's, are neither landed nor
-refused.
+**Struck 2026-12-30 — a third time, the sender's half: a message on a landing the harness itself shows was planned, and the person stopped it.**
+
+**Source**
+
+- Claude Code desktop · claude-fable-5-2 · 2026-12-30T17:05Z — the keeper's task list for landing a row of L13's table; no case yet.
+
+**What happened.** The person approved a wider zone for the role Аудит и обслуживание in L13's
+table. The keeper's task list for the landing closed on a step to tell that role's session the row
+had landed; that session had been told the row waited on the person, and waited for nothing. The
+person read the step before it ran: «зачем в плане хода сказать аудиту про апдейт? разве мы не
+построили механизм который автоматически оповещает об изменениях в начале его следующего хода?».
+The message was not sent. To the keeper's dropping the step, the person: «недостаточно. надо чтобы
+этого никто не делал».
+
+**Why it did not fire.** The step was written as the turn was planned; the shelf is read when a
+message is written, and S10's own list has *a change landed that it carries further* go as a
+message. Neither S10 nor the shelf's *What is not written* names what the harness shows a session
+with nobody writing — the entry file's changed passages at its next turn, by `entry_notice.py`, and
+its window — so a landing in the entry file read as news to carry.
+
+**Proposed amendment**, the session mechanism's: S10 and its shelf name what the harness itself
+shows the receiver as never written, a change of the entry file first; the guard on the send,
+proposed at the first occurrence, stays the mechanical form a third strike takes. Sent to the role
+Лесник 2026-12-30, the person's words with it and the two proposals above.
+
+**Disposition:** open, struck three times — the second strike's amendment landed; the guard on the
+send, the rewording on when a part is handed over and the naming of what the harness itself shows,
+the session mechanism's, are neither landed nor refused.
 
 ## A turn's answer was left unwritten, the host's closing box standing for it — 2026-11-22
 
