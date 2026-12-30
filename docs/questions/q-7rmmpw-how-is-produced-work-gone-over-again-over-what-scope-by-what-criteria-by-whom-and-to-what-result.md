@@ -22,7 +22,7 @@ builder closes on its verdict *(the user, 2026-10-25, decision 1)*, standing in 
 the entry file keeping the main rule and the pointer.
 
 A judge is asked for only where the work takes a load-bearing decision or could break one *(decision
-2)*: in the entry file's line from v158 to v159, in `/judge` since, and in `/plan` and `/verify`
+2)* — and, since decision 4, where the project's `look` puts one on work the person can look at: in the entry file's line from v158 to v159, in `/judge` since, and in `/plan` and `/verify`
 since 26b6ca4f, where
 `passes.py` keeps the passes, stops them at the breaker, and lets `/implement` build no plan edited
 since its judge cleared it. A program's agent's work always has a judge *(the user, 2026-12-25,
@@ -132,7 +132,8 @@ decisions wait on the person.
    «agreed», to the whole change shown by Практика, this line in it)*. → the entry file's
    [general rules](../../AGENTS.md#general-rules), v158, 2026-12-16, beside `/plan` and `/verify` at 26b6ca4f.
    Narrowed 2026-12-25 by decision 6 of q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles:
-   for a program's agent, always.
+   for a program's agent, always. Widened 2026-12-30 by decision 4: with `look` at `after`, work that
+   changes what the person can look at has a judge whether or not this line asks one.
 
 3. The entry file's line is overloaded: who needs a judge and how one is started go into a skill; the
    entry file keeps the main rule, its moment and a pointer to the skill — the user, 2026-12-28, shown

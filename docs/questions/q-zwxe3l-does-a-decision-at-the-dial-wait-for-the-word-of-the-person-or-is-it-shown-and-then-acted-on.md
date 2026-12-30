@@ -27,8 +27,8 @@ read as a comment on.
 Decided and landed at v161: the dial has two states — below it the agent settles and acts on its
 own, at or above it the agent recommends and the person decides *(the user, 2026-12-28, decisions 1
 and 2)*. Breaking for a tree that relied on show-and-go: its dial now means the person's word. The
-dial's entry in the method's glossary and the install skill's sentence on the dial still speak of
-three states.
+dial's entry in the method's glossary and the install skill's sentence on the dial were mended to
+it, 3b8ad2fe and d6bcac58.
 
 Whether the host asks the person before an agent's write to the entry file, a rules file or a skill
 stays with the register's entry that proposes it.
