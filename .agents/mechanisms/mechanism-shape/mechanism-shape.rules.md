@@ -15,6 +15,14 @@ install it with overwrite; the block in a target is never the place.
 | setting | values | default | set by |
 |---|---|---|---|
 | `instruction-trial` | `on` · `off` | `off` | the person |
+| `look` | `judge` · `after` · `first` | `judge` | the person |
+
+<straw-dog question="q-7rmmpw">
+
+`look` says who judges work the person can look at themselves; `/judge` reads it, and it is declared here
+while that skill has no mechanism.
+
+</straw-dog>
 
 ## R1 — records are checked by their maintainer script
 
