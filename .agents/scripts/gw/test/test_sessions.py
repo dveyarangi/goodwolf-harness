@@ -792,6 +792,30 @@ class SessionsWrittenAtOnce(RepositoryCase):
 
         self.assertEqual(tags, self.registered())
 
+    def test_a_row_the_machine_refuses_for_a_moment_is_written_and_read_all_the_same(self) -> None:
+        """Windows refuses both while another process holds the file or replaces it."""
+        for refused, act in (("replace", lambda: sessions.register(self.root, NOW, "s-one")), ("read_bytes", self.registered)):
+            whole, times = getattr(Path, refused), iter(range(3))
+
+            def refusing(*given, whole=whole, times=times):
+                if next(times, None) is not None:
+                    raise PermissionError("held")
+                return whole(*given)
+
+            with self.subTest(refused), mock.patch.object(Path, refused, refusing):
+                act()
+                self.assertEqual(["s-one"], self.registered())
+
+    def test_a_refusal_that_lasts_is_raised_and_leaves_nothing_behind(self) -> None:
+        with (
+            mock.patch.object(sessions, "ATTEMPTS", 2),
+            mock.patch.object(Path, "replace", side_effect=PermissionError("held")),
+            self.assertRaises(PermissionError),
+        ):
+            sessions.register(self.root, NOW, "s-one")
+
+        self.assertEqual([], list((self.root / sessions.ROWS).iterdir()))
+
     def test_two_first_writes_over_the_single_file_keep_every_line(self) -> None:
         self.write(SESSIONS, "s-alpha running 2026-09-29 q-0001\ns-beta ended 2026-09-01 -\n")
 

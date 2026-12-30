@@ -46,12 +46,17 @@ import re
 import secrets
 import sys
 import tempfile
+import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from typing import TypeVar
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+# What an act tried patiently returns.
+Done = TypeVar("Done")
 
 # The rows' folder, a file per session, shared by every session.
 ROWS = "docs/sessions/rows"
@@ -66,6 +71,9 @@ SILENT_AFTER = timedelta(hours=3)
 # the host reopens finds its row under the same id until then, and rarely comes later (the user,
 # 2026-10-22).
 GONE_AFTER = timedelta(days=7)
+# How often an act the machine refuses is tried, and the seconds between two tries.
+ATTEMPTS = 100
+PAUSE = 0.02
 # Where the fingerprint of each session's last window is kept, the session's sign of life; `None`
 # is the machine's temp folder.
 WINDOW_MEMORY: str | None = None
@@ -215,7 +223,7 @@ def _rows_in(root: Path, folder_name: str) -> tuple[list[Session], list, list]:
             continue
         record = f"{folder_name}/{path.name}"
         try:
-            lines = [line for line in path.read_bytes().decode("utf-8").splitlines() if line.strip()]
+            lines = [line for line in patiently(path.read_bytes).decode("utf-8").splitlines() if line.strip()]
         except UnicodeDecodeError:
             unreadable.append(Skipped(record, "is not UTF-8, so its session cannot be read"))
             continue
@@ -333,17 +341,30 @@ def write_row(root: Path, held_row: Session) -> None:
     once leave the later. Besides its own session, a wake ending a silent row, a hold or a
     takeover marking a row that names the unit, and a chat taking a name ending the row it leaves
     write it here; the id migration rewrites the old ids it names by a write of its own."""
-    _write_row_file(folder(root), held_row.tag, row_line(held_row))
+    replace_whole(folder(root) / held_row.tag, row_line(held_row) + "\n")
 
 
-def _write_row_file(rows_folder: Path, name: str, line: str) -> None:
-    path = rows_folder / name
-    staging = rows_folder / f".{name}.{secrets.token_hex(4)}.tmp"
+def replace_whole(path: Path, text: str) -> None:
+    """The file's new text in one rename, so a reader never meets half a file. The staging name is
+    short, since a path beside an entry's may reach the machine's limit where the entry's does not."""
+    staging = path.with_name(f".{secrets.token_hex(4)}.tmp")
     try:
-        staging.write_text(line + "\n", encoding="utf-8", newline="\n")
-        staging.replace(path)
+        staging.write_bytes(text.encode("utf-8"))
+        patiently(lambda: staging.replace(path))
     finally:
         staging.unlink(missing_ok=True)
+
+
+def patiently(act: Callable[[], Done]) -> Done:
+    """The act, tried again while the machine refuses it: Windows refuses a rename over a file
+    another process holds open, and the read of a file being replaced, each for a moment. A
+    refusal that lasts is raised."""
+    for _ in range(ATTEMPTS - 1):
+        try:
+            return act()
+        except PermissionError:
+            time.sleep(PAUSE)
+    return act()
 
 
 def folder(root: Path) -> Path:

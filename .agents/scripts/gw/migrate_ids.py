@@ -184,7 +184,7 @@ def name_by_words(
         text = path.read_bytes().decode("utf-8")
         rewritten = questions._outside_fences(text, lambda line: _BARE_NAME.sub(lambda found: names.get(found.group(1), found.group(0)), line))
         if rewritten != text:
-            questions._replace(path, rewritten)
+            sessions.replace_whole(path, rewritten)
             migrated.rewritten.append(name)
     migrated.broken = _unresolved(root, left_alone)
     return migrated
@@ -381,7 +381,7 @@ def _rewritten_through(root: Path, table: dict[str, str], names: dict[str, str],
                     lambda block: block.group(1) + questions._outside_fences(block.group(2), renamed) + block.group(3), rewritten
                 )
         if rewritten != text:
-            questions._replace(path, rewritten)
+            sessions.replace_whole(path, rewritten)
             rewrote.append(name)
     return rewrote
 

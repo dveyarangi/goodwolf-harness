@@ -504,7 +504,7 @@ def _entries(
                 Diagnostic(name, None, f"is not named `<id>-<words>.md` in {STORE}/")
             )
             continue
-        raw = (root / name).read_bytes()
+        raw = sessions.patiently((root / name).read_bytes)
         if seen is not None:
             seen[name] = raw
         try:
@@ -1622,7 +1622,7 @@ def _scanned(
     """A record's size, time and bindings — the remembered ones while its size and time stand."""
     if known is not None and (known[0], known[1]) == stamp:
         return known
-    return stamp[0], stamp[1], bindings_in(name, read_text(root, name))
+    return stamp[0], stamp[1], bindings_in(name, sessions.patiently(lambda: read_text(root, name)))
 
 
 def _recalled(memory: Path) -> tuple[Counted | None, str | None]:
@@ -1898,7 +1898,7 @@ def _straw_dogs_due(root: Path, store: Store) -> list[str]:
     """One line per straw dog whose question is due, where it stands and the question it waited on."""
     return [
         f"  {name}:{line} → {_line(read)}"
-        for name, line, identity in question_bindings(root)
+        for name, line, identity in sessions.patiently(lambda: question_bindings(root))
         if (read := store.index.get(identity)) is not None and due(root, read)
     ]
 
@@ -2001,7 +2001,7 @@ class _Ahead:
 
         index = read_store(root).index
         live = {identity: read for identity, read in index.items() if not read.archived}
-        bindings = [identity for _, _, identity in question_bindings(root)]
+        bindings = [identity for _, _, identity in sessions.patiently(lambda: question_bindings(root))]
         running = [held for held in sessions.rows(root)[0] if held.running]
         return _Ahead(live, index, tickets.check(root).records, product.coverage_words(root), bindings, running)
 
@@ -3121,16 +3121,6 @@ def _outside_fences(text: str, change: Callable[[str], str]) -> str:
     return "".join(lines)
 
 
-def _replace(path: Path, text: str) -> None:
-    """The file's new text in one rename, so a reader never meets half a file."""
-    staging = path.with_name(f".{path.name}.renaming.tmp")
-    try:
-        staging.write_bytes(text.encode("utf-8"))
-        staging.replace(path)
-    finally:
-        staging.unlink(missing_ok=True)
-
-
 class _Draft:
     """The store as the clauses leave it, held in memory until all of them validate."""
 
@@ -3453,7 +3443,7 @@ class _Draft:
                 continue
             record = self.index[identity].record
             refuse_a_loss(self.index[identity])
-            now = (self.root / record).read_bytes() if (self.root / record).is_file() else None
+            now = sessions.patiently((self.root / record).read_bytes) if (self.root / record).is_file() else None
             if now != seen.get(record):
                 raise Refused(f"{record} changed since this call read it; call it again")
 
@@ -3467,7 +3457,7 @@ class _Draft:
             try:
                 path = self.root / record
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(_entry_text(read), encoding="utf-8", newline="\n")
+                sessions.replace_whole(path, _entry_text(read))
             except OSError as error:
                 raise WriteInterrupted(written, record, error) from error
             written.append(record)

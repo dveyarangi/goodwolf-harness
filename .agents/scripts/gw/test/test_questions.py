@@ -3323,6 +3323,18 @@ class Interference(Declared):
             session_lines(self.root),
         )
 
+    def test_an_entry_is_replaced_whole_so_a_reader_never_meets_half_of_it(self) -> None:
+        """A second name of the file keeps the text it had: a write in place would show there."""
+        entry_path = self.root / STORE / "q-0004-which-parts-are-optional.md"
+        before = self.entry_text(entry_path.stem)
+        os.link(entry_path, self.root / "as-it-was.md")
+
+        self.declare_with([questions.Clause("leans", "q-0004", text="mine")], None)
+
+        self.assertIn("mine", self.entry_text(entry_path.stem))
+        self.assertEqual(before, self.read("as-it-was.md"))
+        self.assertEqual([], [name for name in folder_listing(self.root / STORE) if name.endswith(".tmp")])
+
     def test_a_write_that_fails_partway_stops_and_reports_what_it_wrote(self) -> None:
         def sessions_folder_becomes_a_file() -> None:
             self.write(sessions.ROWS, "not a folder\n")
