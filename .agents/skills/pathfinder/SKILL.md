@@ -46,7 +46,7 @@ its baseline; `serves`, the product answers it moves, or a pain where no one ans
 narrowed by the cause the person meant, each by reference and name as the product document writes
 them — such as `pain 2 The agent is costly or slow, through C8 The process weighs the same for small
 and large work`; `decided`, who and when, and a link to the decision that holds the person's words.
-The open questions leading to what a milestone serves are its candidates. A milestone leaves the
+<straw-dog question="q-ojs4jd">The open questions leading to what a milestone serves are its candidates.</straw-dog> A milestone leaves the
 roadmap when its measure shows it reached, or on the person's word.
 
 ## What the person hears
