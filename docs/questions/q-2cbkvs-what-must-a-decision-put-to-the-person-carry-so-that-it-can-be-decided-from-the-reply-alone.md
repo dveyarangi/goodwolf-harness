@@ -64,6 +64,13 @@ count). Options:
    ([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
    Until then a told-out wait under a table with no heading goes unmarked, as now.
 
+Of two or three decisions told out together the hook marks the first alone (Лесник, 2026-12-30, from
+an outside audit). Nothing is built for it: of 218 replies in this tree since 2026-12-05 with text
+under a ⚖️ heading, two told out more than one, and there the second already carried its mark or its
+session had made the `ask` itself; no bold opening line linked two questions. Should the layout stay,
+options 1 to 3, the form is Лесник's: each told-out decision opens with a line in bold whose first
+link is its own question, and the hook marks the first link of each such line.
+
 ## Decisions
 
 1. Of the decisions waiting, the next is told out in full, and the others stand as short rows that
