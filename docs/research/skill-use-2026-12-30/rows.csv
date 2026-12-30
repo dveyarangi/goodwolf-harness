@@ -1,0 +1,554 @@
+session,day,week,turn,act,made through,skill,state,"compactions since the load, at least"
+f9c29566,2026-09-10,2026-W37,1,an instruction file edited,tool,skill-up,neither,
+240b67b1,2026-09-20,2026-W38,1,a commit made,shell,commit,neither,
+240b67b1,2026-09-20,2026-W38,2,an instruction file edited,tool,skill-up,neither,
+240b67b1,2026-09-20,2026-W38,3,an instruction file edited,tool,skill-up,neither,
+51efc50e,2026-09-20,2026-W38,2,a commit made,shell,commit,"invoked earlier, no compaction between",0
+51efc50e,2026-09-20,2026-W38,3,an instruction file edited,tool,skill-up,neither,
+5c608335,2026-09-20,2026-W38,5,an instruction file edited,tool,skill-up,neither,
+772d2813,2026-09-20,2026-W38,3,an instruction file edited,tool,skill-up,neither,
+772d2813,2026-09-20,2026-W38,8,an instruction file edited,tool,skill-up,neither,
+772d2813,2026-09-20,2026-W38,18,a commit made,shell,commit,"invoked earlier, no compaction between",0
+772d2813,2026-09-20,2026-W38,19,a commit made,shell,commit,"invoked earlier, no compaction between",0
+772d2813,2026-09-20,2026-W38,20,an instruction file edited,tool,skill-up,neither,
+772d2813,2026-09-20,2026-W38,23,an instruction file edited,tool,skill-up,"its file read, not invoked",
+85ded642,2026-09-23,2026-W39,11,a plan written new,tool,plan,neither,
+85ded642,2026-09-23,2026-W39,12,an instruction file edited,tool,skill-up,neither,
+21180e9e,2026-09-25,2026-W39,5,a ticket written new,tool,ticket,neither,
+21180e9e,2026-09-25,2026-W39,6,a commit made,shell,commit,neither,
+21180e9e,2026-09-25,2026-W39,7,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+cd035ab9,2026-09-26,2026-W39,2,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+cd035ab9,2026-09-26,2026-W39,2,an instruction file edited,tool,skill-up,neither,
+cd035ab9,2026-09-26,2026-W39,3,an instruction file edited,tool,skill-up,neither,
+d4406b99,2026-10-02,2026-W40,2,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,3,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,4,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,6,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,15,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,16,an instruction file edited,tool,skill-up,neither,
+d4406b99,2026-10-02,2026-W40,18,an instruction file edited,tool,skill-up,neither,
+d4406b99,2026-10-02,2026-W40,20,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,22,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,25,an instruction file edited,tool,skill-up,neither,
+d4406b99,2026-10-02,2026-W40,29,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,32,an instruction file edited,tool,skill-up,neither,
+d4406b99,2026-10-02,2026-W40,35,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,38,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d4406b99,2026-10-02,2026-W40,40,an instruction file edited,tool,skill-up,neither,
+d4406b99,2026-10-02,2026-W40,43,a commit made,shell,commit,"invoked earlier, no compaction between",0
+17658ee1,2026-10-04,2026-W40,6,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+17658ee1,2026-10-04,2026-W40,9,a commit made,shell,commit,"invoked earlier, no compaction between",0
+a9b67b24,2026-10-07,2026-W41,8,a commit made,shell,commit,neither,
+2c47eabc,2026-10-08,2026-W41,1,an instruction file edited,tool,skill-up,neither,
+2c47eabc,2026-10-08,2026-W41,1,a commit made,shell,commit,"its file read, not invoked",
+2c47eabc,2026-10-08,2026-W41,4,an instruction file edited,tool,skill-up,neither,
+2c47eabc,2026-10-08,2026-W41,4,a commit made,shell,commit,"its file read, not invoked",
+a9b67b24,2026-10-08,2026-W41,9,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,11,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,13,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,15,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,16,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,17,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,18,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,21,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,25,a commit made,shell,commit,neither,
+a9b67b24,2026-10-08,2026-W41,26,a commit made,shell,commit,neither,
+de339340,2026-10-08,2026-W41,1,a commit made,shell,commit,neither,
+de339340,2026-10-08,2026-W41,2,a commit made,shell,commit,neither,
+de339340,2026-10-08,2026-W41,3,a commit made,shell,commit,neither,
+de339340,2026-10-08,2026-W41,4,a commit made,shell,commit,neither,
+eb103bd9,2026-10-08,2026-W41,3,an instruction file edited,tool,skill-up,neither,
+eb103bd9,2026-10-08,2026-W41,3,a commit made,shell,commit,neither,
+a6ab6249,2026-10-09,2026-W41,4,an instruction file edited,tool,skill-up,neither,
+a6ab6249,2026-10-09,2026-W41,4,a commit made,shell,commit,neither,
+30efb13a,2026-10-10,2026-W41,0,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-10,2026-W41,1,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,3,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,3,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,5,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,5,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,6,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,6,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,7,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,7,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,7,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-10,2026-W41,8,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,8,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,8,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-10,2026-W41,9,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,9,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,9,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-10,2026-W41,10,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,10,a commit made,shell,commit,neither,
+50d88569,2026-10-10,2026-W41,10,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-10,2026-W41,11,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-10,2026-W41,11,a commit made,shell,commit,neither,
+58bf3b88,2026-10-10,2026-W41,2,an instruction file edited,tool,skill-up,neither,
+58bf3b88,2026-10-10,2026-W41,2,an edge record edited,tool,edge,neither,
+58bf3b88,2026-10-10,2026-W41,2,a commit made,shell,commit,neither,
+58bf3b88,2026-10-10,2026-W41,3,an instruction file edited,tool,skill-up,neither,
+58bf3b88,2026-10-10,2026-W41,3,a commit made,shell,commit,neither,
+d24205ec,2026-10-10,2026-W41,2,a commit made,shell,commit,"invoked earlier, no compaction between",0
+d24205ec,2026-10-10,2026-W41,5,a commit made,shell,commit,"invoked earlier, no compaction between",0
+1679de7f,2026-10-11,2026-W41,1,a commit made,shell,commit,neither,
+50d88569,2026-10-11,2026-W41,12,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-11,2026-W41,12,a commit made,shell,commit,neither,
+50d88569,2026-10-11,2026-W41,12,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-11,2026-W41,13,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-11,2026-W41,13,a commit made,shell,commit,neither,
+50d88569,2026-10-11,2026-W41,15,a commit made,shell,commit,neither,
+50d88569,2026-10-11,2026-W41,16,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-11,2026-W41,17,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-11,2026-W41,17,a commit made,shell,commit,neither,
+50d88569,2026-10-11,2026-W41,17,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-11,2026-W41,18,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-11,2026-W41,18,a commit made,shell,commit,"its file read, not invoked",
+50d88569,2026-10-11,2026-W41,18,a rule's frame drawn in a reply,reply,skill-up,neither,
+50d88569,2026-10-11,2026-W41,19,an instruction file edited,tool,skill-up,neither,
+50d88569,2026-10-11,2026-W41,19,a commit made,shell,commit,"its file read, not invoked",
+50d88569,2026-10-11,2026-W41,19,a rule's frame drawn in a reply,reply,skill-up,neither,
+e5a0f888,2026-10-11,2026-W41,2,an instruction file edited,tool,skill-up,neither,
+e5a0f888,2026-10-11,2026-W41,2,a commit made,shell,commit,neither,
+e5a0f888,2026-10-11,2026-W41,3,a commit made,shell,commit,neither,
+e5a0f888,2026-10-11,2026-W41,5,an instruction file edited,tool,skill-up,neither,
+e5a0f888,2026-10-11,2026-W41,5,a commit made,shell,commit,neither,
+e5a0f888,2026-10-11,2026-W41,5,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+f621c092,2026-10-11,2026-W41,2,an instruction file edited,tool,skill-up,neither,
+f621c092,2026-10-11,2026-W41,2,a commit made,shell,commit,"its file read, not invoked",
+f621c092,2026-10-11,2026-W41,5,an instruction file edited,tool,skill-up,neither,
+f621c092,2026-10-11,2026-W41,5,a commit made,shell,commit,"its file read, not invoked",
+f621c092,2026-10-11,2026-W41,6,an instruction file edited,tool,skill-up,neither,
+f621c092,2026-10-11,2026-W41,6,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+f621c092,2026-10-11,2026-W41,6,a commit made,shell,commit,"its file read, not invoked",
+f621c092,2026-10-11,2026-W41,8,a commit made,shell,commit,"its file read, not invoked",
+90aa89a5,2026-10-12,2026-W42,2,a commit made,shell,commit,neither,
+90aa89a5,2026-10-12,2026-W42,4,a commit made,shell,commit,neither,
+90aa89a5,2026-10-12,2026-W42,5,a commit made,shell,commit,neither,
+90aa89a5,2026-10-12,2026-W42,7,a commit made,shell,commit,neither,
+90aa89a5,2026-10-12,2026-W42,8,a ticket written new,tool,ticket,"invoked earlier, no compaction between",0
+1be50348,2026-10-13,2026-W42,2,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+1be50348,2026-10-13,2026-W42,2,a commit made,shell,commit,neither,
+1be50348,2026-10-13,2026-W42,4,a commit made,shell,commit,neither,
+1be50348,2026-10-13,2026-W42,5,a commit made,shell,commit,neither,
+1be50348,2026-10-13,2026-W42,5,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+1be50348,2026-10-13,2026-W42,5,an instruction file edited,tool,skill-up,neither,
+1be50348,2026-10-13,2026-W42,6,an instruction file edited,tool,skill-up,neither,
+1be50348,2026-10-13,2026-W42,6,a commit made,shell,commit,neither,
+1be50348,2026-10-13,2026-W42,6,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+90aa89a5,2026-10-13,2026-W42,10,an instruction file edited,tool,skill-up,"invoked earlier, no compaction between",0
+90aa89a5,2026-10-13,2026-W42,10,a commit made,shell,commit,neither,
+90aa89a5,2026-10-13,2026-W42,11,a commit made,shell,commit,neither,
+b46a6e3c,2026-10-13,2026-W42,2,a commit made,shell,commit,neither,
+7cfbd0f4,2026-10-14,2026-W42,3,a rule's frame drawn in a reply,reply,skill-up,neither,
+7cfbd0f4,2026-10-14,2026-W42,4,an instruction file edited,tool,skill-up,neither,
+7cfbd0f4,2026-10-14,2026-W42,5,an instruction file edited,tool,skill-up,neither,
+7cfbd0f4,2026-10-14,2026-W42,5,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,7,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,8,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,14,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,15,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,18,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,20,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,21,an instruction file edited,tool,skill-up,neither,
+7cfbd0f4,2026-10-14,2026-W42,21,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,26,an instruction file edited,tool,skill-up,neither,
+7cfbd0f4,2026-10-14,2026-W42,26,a commit made,shell,commit,"its file read, not invoked",
+7cfbd0f4,2026-10-14,2026-W42,28,an instruction file edited,tool,skill-up,neither,
+7cfbd0f4,2026-10-14,2026-W42,28,a commit made,shell,commit,"its file read, not invoked",
+995fecb6,2026-10-14,2026-W42,1,a commit made,shell,commit,neither,
+995fecb6,2026-10-14,2026-W42,1,a plan written new,tool,plan,neither,
+995fecb6,2026-10-14,2026-W42,1,an instruction file edited,tool,skill-up,neither,
+cb5d31b9,2026-10-14,2026-W42,1,a commit made,shell,commit,neither,
+b5a7e99b,2026-10-18,2026-W42,1,a rule's frame drawn in a reply,reply,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,13,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,13,a rule's frame drawn in a reply,reply,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,14,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,14,a rule's frame drawn in a reply,reply,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,15,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,15,a commit made,shell,commit,neither,
+4fef7758,2026-10-19,2026-W43,16,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+4fef7758,2026-10-19,2026-W43,16,a commit made,shell,commit,neither,
+4b528c27,2026-10-20,2026-W43,1,a rule's frame drawn in a reply,reply,skill-up,neither,
+4b528c27,2026-10-20,2026-W43,3,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+4fef7758,2026-10-20,2026-W43,17,a rule's frame drawn in a reply,reply,skill-up,neither,
+4b528c27,2026-10-21,2026-W43,4,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+4b528c27,2026-10-21,2026-W43,6,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+12408694,2026-10-22,2026-W43,2,a commit made,shell,commit,neither,
+12408694,2026-10-22,2026-W43,3,a commit made,shell,commit,neither,
+12408694,2026-10-22,2026-W43,4,a commit made,shell,commit,neither,
+12408694,2026-10-22,2026-W43,5,a commit made,shell,commit,neither,
+12408694,2026-10-22,2026-W43,5,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+12408694,2026-10-22,2026-W43,6,a commit made,shell,commit,neither,
+12408694,2026-10-22,2026-W43,6,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+4b528c27,2026-10-22,2026-W43,6,a commit made,shell,commit,neither,
+4b528c27,2026-10-22,2026-W43,7,a commit made,shell,commit,neither,
+4b528c27,2026-10-22,2026-W43,7,an instruction file edited,tool,skill-up,"its file read, not invoked",
+4fef7758,2026-10-22,2026-W43,18,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+70d575d7,2026-10-22,2026-W43,4,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+70d575d7,2026-10-22,2026-W43,5,a commit made,shell,commit,neither,
+70d575d7,2026-10-22,2026-W43,5,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+70d575d7,2026-10-22,2026-W43,5,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+b4782154,2026-10-22,2026-W43,1,a commit made,shell,commit,neither,
+b4782154,2026-10-22,2026-W43,2,a commit made,shell,commit,neither,
+b4782154,2026-10-22,2026-W43,3,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+f8f9cc90,2026-10-22,2026-W43,1,a rule's frame drawn in a reply,reply,skill-up,neither,
+fe9f80f2,2026-10-22,2026-W43,1,a commit made,shell,commit,neither,
+fe9f80f2,2026-10-22,2026-W43,2,a commit made,shell,commit,neither,
+14869207,2026-10-23,2026-W43,1,a commit made,shell,commit,neither,
+14869207,2026-10-23,2026-W43,2,a ticket written new,tool,ticket,neither,
+14869207,2026-10-23,2026-W43,2,a commit made,shell,commit,neither,
+14869207,2026-10-23,2026-W43,3,a commit made,shell,commit,neither,
+14869207,2026-10-23,2026-W43,4,a plan written new,tool,plan,"invoked earlier, no compaction between",0
+14869207,2026-10-23,2026-W43,4,a commit made,shell,commit,neither,
+1e4388f8,2026-10-23,2026-W43,1,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+1e4388f8,2026-10-23,2026-W43,1,a commit made,shell,commit,"its file read, not invoked",
+ae0881bb,2026-10-23,2026-W43,0,a commit made,shell,commit,neither,
+b4782154,2026-10-23,2026-W43,6,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,5,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,6,a rule's frame drawn in a reply,reply,skill-up,neither,
+14869207,2026-10-24,2026-W43,8,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,11,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,11,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,12,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,12,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,12,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,13,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,13,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,15,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,21,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,21,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,21,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,22,a commit made,shell,commit,neither,
+14869207,2026-10-24,2026-W43,22,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-24,2026-W43,22,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+1e4388f8,2026-10-24,2026-W43,2,a commit made,shell,commit,"its file read, not invoked",
+70d575d7,2026-10-24,2026-W43,6,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+70d575d7,2026-10-24,2026-W43,7,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+70d575d7,2026-10-24,2026-W43,8,a commit made,shell,commit,neither,
+70d575d7,2026-10-24,2026-W43,11,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+70d575d7,2026-10-24,2026-W43,11,a commit made,shell,commit,neither,
+70d575d7,2026-10-24,2026-W43,12,a commit made,shell,commit,neither,
+70d575d7,2026-10-24,2026-W43,13,a commit made,shell,commit,neither,
+70d575d7,2026-10-24,2026-W43,14,a commit made,shell,commit,neither,
+70d575d7,2026-10-24,2026-W43,15,a commit made,shell,commit,neither,
+70d575d7,2026-10-24,2026-W43,15,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+c7b1fc0b,2026-10-24,2026-W43,18,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+c7b1fc0b,2026-10-24,2026-W43,19,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+c7b1fc0b,2026-10-24,2026-W43,19,a commit made,shell,commit,neither,
+f18287f4,2026-10-24,2026-W43,2,a commit made,shell,commit,neither,
+f18287f4,2026-10-24,2026-W43,6,a commit made,shell,commit,neither,
+f18287f4,2026-10-24,2026-W43,7,a commit made,shell,commit,neither,
+f18287f4,2026-10-24,2026-W43,8,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,23,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,23,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-25,2026-W43,24,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-25,2026-W43,24,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,24,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-25,2026-W43,27,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,29,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,30,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,32,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,32,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-25,2026-W43,32,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+14869207,2026-10-25,2026-W43,34,a commit made,shell,commit,neither,
+14869207,2026-10-25,2026-W43,35,a commit made,shell,commit,neither,
+8631c783,2026-10-25,2026-W43,1,a rule's frame drawn in a reply,reply,skill-up,neither,
+8631c783,2026-10-25,2026-W43,3,a commit made,shell,commit,neither,
+8631c783,2026-10-25,2026-W43,4,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+98f0208f,2026-10-25,2026-W43,8,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+98f0208f,2026-10-25,2026-W43,10,a commit made,shell,commit,"invoked earlier, no compaction between",0
+98f0208f,2026-10-25,2026-W43,10,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+c7b1fc0b,2026-10-25,2026-W43,22,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+c7b1fc0b,2026-10-25,2026-W43,23,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+c7b1fc0b,2026-10-25,2026-W43,23,a commit made,shell,commit,neither,
+c7b1fc0b,2026-10-25,2026-W43,25,a commit made,shell,commit,neither,
+c7b1fc0b,2026-10-25,2026-W43,26,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+c7b1fc0b,2026-10-25,2026-W43,26,a commit made,shell,commit,neither,
+c7b1fc0b,2026-10-25,2026-W43,30,a commit made,shell,commit,neither,
+c7b1fc0b,2026-10-25,2026-W43,30,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,1,a commit made,shell,commit,neither,
+e8a614d1,2026-10-25,2026-W43,1,a rule's frame drawn in a reply,reply,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,7,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,7,a rule's frame drawn in a reply,reply,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,8,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,8,a commit made,shell,commit,neither,
+e8a614d1,2026-10-25,2026-W43,8,a rule's frame drawn in a reply,reply,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,9,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+e8a614d1,2026-10-25,2026-W43,9,a commit made,shell,commit,neither,
+f5e07b2a,2026-10-25,2026-W43,3,a commit made,shell,commit,neither,
+f5e07b2a,2026-10-25,2026-W43,3,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+f5e07b2a,2026-10-25,2026-W43,4,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+f5e07b2a,2026-10-25,2026-W43,4,a commit made,shell,commit,neither,
+f5e07b2a,2026-10-25,2026-W43,4,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+f5e07b2a,2026-10-26,2026-W44,5,a commit made,shell,commit,neither,
+d3023920,2026-11-21,2026-W47,3,a commit made,shell,commit,neither,
+a625d595,2026-11-23,2026-W48,1,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-22,2026-W52,4,a rule's frame drawn in a reply,reply,skill-up,neither,
+2f0b6047,2026-12-23,2026-W52,1,a rule's frame drawn in a reply,reply,skill-up,neither,
+9481427b,2026-12-23,2026-W52,3,a rule's frame drawn in a reply,reply,skill-up,neither,
+9481427b,2026-12-23,2026-W52,4,a rule's frame drawn in a reply,reply,skill-up,neither,
+9481427b,2026-12-23,2026-W52,10,a rule's frame drawn in a reply,reply,skill-up,neither,
+a4101c1d,2026-12-23,2026-W52,5,a commit made,shell,commit,neither,
+dcdb6600,2026-12-23,2026-W52,15,a rule's frame drawn in a reply,reply,skill-up,neither,
+5bf54ae3,2026-12-24,2026-W52,12,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+5bf54ae3,2026-12-24,2026-W52,14,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+5bf54ae3,2026-12-24,2026-W52,14,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,14,a rule's frame drawn in a reply,reply,skill-up,neither,
+5bf54ae3,2026-12-24,2026-W52,15,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+5bf54ae3,2026-12-24,2026-W52,18,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,22,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,22,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+5bf54ae3,2026-12-24,2026-W52,23,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,24,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,25,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,26,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,28,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,29,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,30,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,31,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,32,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,36,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-24,2026-W52,36,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,1
+5bf54ae3,2026-12-24,2026-W52,37,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,1
+5bf54ae3,2026-12-24,2026-W52,37,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+5bf54ae3,2026-12-24,2026-W52,37,a commit made,shell,commit,neither,
+7be9abfb,2026-12-24,2026-W52,1,a commit made,shell,commit,invoked in the turn,0
+7be9abfb,2026-12-24,2026-W52,3,a commit made,shell,commit,"invoked earlier, no compaction between",0
+7be9abfb,2026-12-24,2026-W52,4,a commit made,shell,commit,"invoked earlier, no compaction between",0
+7be9abfb,2026-12-24,2026-W52,5,a commit made,shell,commit,carried across a compaction,1
+7be9abfb,2026-12-24,2026-W52,7,a commit made,shell,commit,carried across a compaction,1
+7be9abfb,2026-12-24,2026-W52,8,a commit made,shell,commit,carried across a compaction,1
+7be9abfb,2026-12-24,2026-W52,9,a commit made,shell,commit,carried across a compaction,1
+85dba65c,2026-12-24,2026-W52,5,a commit made,shell,commit,"its file read, not invoked",
+9481427b,2026-12-24,2026-W52,10,a commit made,shell,commit,neither,
+9481427b,2026-12-24,2026-W52,16,a commit made,shell,commit,neither,
+9481427b,2026-12-24,2026-W52,16,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+9481427b,2026-12-24,2026-W52,17,a commit made,shell,commit,neither,
+9481427b,2026-12-24,2026-W52,19,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+9481427b,2026-12-24,2026-W52,19,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,1
+9481427b,2026-12-24,2026-W52,20,a commit made,shell,commit,"its file read, not invoked",
+9481427b,2026-12-24,2026-W52,21,a commit made,shell,commit,"its file read, not invoked",
+9481427b,2026-12-24,2026-W52,24,a commit made,shell,commit,"its file read, not invoked",
+9481427b,2026-12-24,2026-W52,24,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,3
+a4101c1d,2026-12-24,2026-W52,6,a plan written new,tool,plan,invoked in the turn,0
+a4101c1d,2026-12-24,2026-W52,6,a commit made,shell,commit,neither,
+a4101c1d,2026-12-24,2026-W52,7,a commit made,shell,commit,neither,
+a4101c1d,2026-12-24,2026-W52,9,a commit made,shell,commit,"invoked earlier, no compaction between",0
+a4101c1d,2026-12-24,2026-W52,9,a rule's frame drawn in a reply,reply,skill-up,invoked in the turn,0
+a4101c1d,2026-12-24,2026-W52,10,a commit made,shell,commit,"invoked earlier, no compaction between",0
+a4101c1d,2026-12-24,2026-W52,10,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+a4101c1d,2026-12-24,2026-W52,12,a commit made,shell,commit,carried across a compaction,1
+a4101c1d,2026-12-24,2026-W52,12,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,1
+a4101c1d,2026-12-24,2026-W52,13,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,2
+a4101c1d,2026-12-24,2026-W52,14,a commit made,shell,commit,carried across a compaction,2
+a4101c1d,2026-12-24,2026-W52,15,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,2
+a4101c1d,2026-12-24,2026-W52,16,a commit made,shell,commit,carried across a compaction,2
+a4101c1d,2026-12-24,2026-W52,16,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,2
+a4101c1d,2026-12-24,2026-W52,17,a commit made,shell,commit,carried across a compaction,2
+a4101c1d,2026-12-24,2026-W52,18,a commit made,shell,commit,carried across a compaction,3
+a4101c1d,2026-12-24,2026-W52,18,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,5
+b1809415,2026-12-24,2026-W52,10,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+b1809415,2026-12-24,2026-W52,10,a commit made,shell,commit,invoked in the turn,0
+b1809415,2026-12-24,2026-W52,12,a commit made,shell,commit,"invoked earlier, no compaction between",0
+b1809415,2026-12-24,2026-W52,13,a commit made,shell,commit,carried across a compaction,1
+b1809415,2026-12-24,2026-W52,14,a commit made,shell,commit,carried across a compaction,1
+b1809415,2026-12-24,2026-W52,15,a commit made,shell,commit,carried across a compaction,1
+b1809415,2026-12-24,2026-W52,16,a commit made,shell,commit,carried across a compaction,1
+b1809415,2026-12-24,2026-W52,17,a commit made,shell,commit,carried across a compaction,1
+dcdb6600,2026-12-24,2026-W52,17,a commit made,shell,commit,neither,
+e9afb085,2026-12-24,2026-W52,44,a commit made,shell,commit,neither,
+f18287f4,2026-12-24,2026-W52,12,the product document edited,tool,product,"its file read, not invoked",
+f18287f4,2026-12-24,2026-W52,12,a commit made,shell,commit,"its file read, not invoked",
+f18287f4,2026-12-24,2026-W52,14,a commit made,shell,commit,"its file read, not invoked",
+14287237,2026-12-25,2026-W52,1,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+14287237,2026-12-25,2026-W52,1,a commit made,shell,commit,invoked in the turn,0
+5bf54ae3,2026-12-25,2026-W52,39,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+5bf54ae3,2026-12-25,2026-W52,39,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-25,2026-W52,46,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-25,2026-W52,47,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,2
+5bf54ae3,2026-12-25,2026-W52,47,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-25,2026-W52,47,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,3
+5bf54ae3,2026-12-25,2026-W52,48,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,3
+5bf54ae3,2026-12-25,2026-W52,48,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-25,2026-W52,49,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-25,2026-W52,53,a commit made,shell,commit,neither,
+7be9abfb,2026-12-25,2026-W52,10,a commit made,shell,commit,carried across a compaction,2
+9481427b,2026-12-25,2026-W52,26,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,4
+9481427b,2026-12-25,2026-W52,26,a commit made,shell,commit,neither,
+a4101c1d,2026-12-25,2026-W52,19,a commit made,shell,commit,carried across a compaction,6
+a4101c1d,2026-12-25,2026-W52,21,a commit made,shell,commit,carried across a compaction,6
+a4101c1d,2026-12-25,2026-W52,22,a commit made,shell,commit,carried across a compaction,11
+a4101c1d,2026-12-25,2026-W52,23,a commit made,shell,commit,carried across a compaction,11
+b1809415,2026-12-25,2026-W52,19,a commit made,shell,commit,carried across a compaction,2
+b1809415,2026-12-25,2026-W52,19,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,invoked in the turn,0
+b1809415,2026-12-25,2026-W52,23,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+b1809415,2026-12-25,2026-W52,24,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+b1809415,2026-12-25,2026-W52,25,a commit made,shell,commit,carried across a compaction,3
+b1809415,2026-12-25,2026-W52,25,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+f18287f4,2026-12-25,2026-W52,15,a commit made,shell,commit,"its file read, not invoked",
+2809b4f9,2026-12-26,2026-W52,2,a commit made,shell,commit,"its file read, not invoked",
+2f0b6047,2026-12-26,2026-W52,6,a commit made,shell,commit,invoked in the turn,0
+5bf54ae3,2026-12-26,2026-W52,54,a commit made,shell,commit,neither,
+a4101c1d,2026-12-26,2026-W52,24,a commit made,shell,commit,carried across a compaction,12
+1960b960,2026-12-27,2026-W52,1,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+1960b960,2026-12-27,2026-W52,1,a commit made,shell,commit,"its file read, not invoked",
+5bf54ae3,2026-12-27,2026-W52,56,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,56,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,5
+5bf54ae3,2026-12-27,2026-W52,59,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,60,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,60,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,5
+5bf54ae3,2026-12-27,2026-W52,61,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,61,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,6
+5bf54ae3,2026-12-27,2026-W52,71,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,77,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,78,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,7
+5bf54ae3,2026-12-27,2026-W52,78,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,89,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-27,2026-W52,89,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,7
+7be9abfb,2026-12-27,2026-W52,10,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-27,2026-W52,10,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+7be9abfb,2026-12-27,2026-W52,11,a commit made,shell,commit,carried across a compaction,3
+9481427b,2026-12-27,2026-W52,27,a commit made,shell,commit,neither,
+9481427b,2026-12-27,2026-W52,29,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,5
+9481427b,2026-12-27,2026-W52,30,a commit made,shell,commit,neither,
+9481427b,2026-12-27,2026-W52,30,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,7
+9481427b,2026-12-27,2026-W52,31,a commit made,shell,commit,neither,
+a4101c1d,2026-12-27,2026-W52,25,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,12
+a4101c1d,2026-12-27,2026-W52,25,a commit made,shell,commit,carried across a compaction,12
+a4101c1d,2026-12-27,2026-W52,26,a commit made,shell,commit,carried across a compaction,13
+a4101c1d,2026-12-27,2026-W52,27,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,13
+a4101c1d,2026-12-27,2026-W52,27,a commit made,shell,commit,carried across a compaction,14
+a4101c1d,2026-12-27,2026-W52,28,a commit made,shell,commit,carried across a compaction,14
+a4101c1d,2026-12-27,2026-W52,29,a commit made,shell,commit,carried across a compaction,14
+a4101c1d,2026-12-27,2026-W52,30,a commit made,shell,commit,carried across a compaction,14
+a4101c1d,2026-12-27,2026-W52,32,a commit made,shell,commit,carried across a compaction,15
+a4101c1d,2026-12-27,2026-W52,33,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,15
+a4101c1d,2026-12-27,2026-W52,33,a commit made,shell,commit,carried across a compaction,15
+2f0b6047,2026-12-28,2026-W53,6,a rule's frame drawn in a reply,reply,skill-up,invoked in the turn,0
+2f0b6047,2026-12-28,2026-W53,8,a commit made,shell,commit,carried across a compaction,1
+2f0b6047,2026-12-28,2026-W53,8,a rule's frame drawn in a reply,reply,skill-up,"invoked earlier, no compaction between",0
+7be9abfb,2026-12-28,2026-W53,11,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+7be9abfb,2026-12-28,2026-W53,12,a commit made,shell,commit,carried across a compaction,3
+7be9abfb,2026-12-28,2026-W53,12,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-28,2026-W53,12,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+a4101c1d,2026-12-28,2026-W53,34,a commit made,shell,commit,carried across a compaction,15
+a4101c1d,2026-12-28,2026-W53,36,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,39,a commit made,shell,commit,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,40,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,41,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,42,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,43,an instruction file edited,tool,skill-up,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,43,a commit made,shell,commit,carried across a compaction,16
+a4101c1d,2026-12-28,2026-W53,47,a commit made,shell,commit,carried across a compaction,17
+a4101c1d,2026-12-28,2026-W53,49,a commit made,shell,commit,carried across a compaction,17
+a4101c1d,2026-12-28,2026-W53,50,a commit made,shell,commit,carried across a compaction,17
+a4101c1d,2026-12-28,2026-W53,52,a commit made,shell,commit,carried across a compaction,17
+a4101c1d,2026-12-28,2026-W53,53,a commit made,shell,commit,carried across a compaction,17
+a4101c1d,2026-12-28,2026-W53,53,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,54,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,55,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,55,a commit made,shell,commit,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,55,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,56,an instruction file edited,tool,skill-up,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,56,a commit made,shell,commit,carried across a compaction,18
+a4101c1d,2026-12-28,2026-W53,58,a commit made,shell,commit,carried across a compaction,18
+bdf45b71,2026-12-28,2026-W53,9,a commit made,shell,commit,neither,
+cc8f9e34,2026-12-28,2026-W53,4,a commit made,shell,commit,invoked in the turn,0
+f18287f4,2026-12-28,2026-W53,15,the product document edited,tool,product,neither,
+2f0b6047,2026-12-29,2026-W53,8,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+2f0b6047,2026-12-29,2026-W53,9,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"invoked earlier, no compaction between",0
+2f0b6047,2026-12-29,2026-W53,9,a commit made,shell,commit,carried across a compaction,1
+2f0b6047,2026-12-29,2026-W53,10,a commit made,shell,commit,carried across a compaction,1
+3188460c,2026-12-29,2026-W53,4,a commit made,shell,commit,"its file read, not invoked",
+5bf54ae3,2026-12-29,2026-W53,90,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,8
+5bf54ae3,2026-12-29,2026-W53,91,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-29,2026-W53,92,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-29,2026-W53,92,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,8
+5bf54ae3,2026-12-29,2026-W53,92,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,9
+7be9abfb,2026-12-29,2026-W53,14,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-29,2026-W53,14,a commit made,shell,commit,carried across a compaction,5
+9481427b,2026-12-29,2026-W53,31,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,8
+9481427b,2026-12-29,2026-W53,33,a commit made,shell,commit,neither,
+9481427b,2026-12-29,2026-W53,33,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,9
+a4101c1d,2026-12-29,2026-W53,62,a commit made,shell,commit,carried across a compaction,20
+a4101c1d,2026-12-29,2026-W53,63,a commit made,shell,commit,carried across a compaction,21
+a4101c1d,2026-12-29,2026-W53,64,a commit made,shell,commit,carried across a compaction,21
+a4101c1d,2026-12-29,2026-W53,64,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,21
+a4101c1d,2026-12-29,2026-W53,64,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,21
+a4101c1d,2026-12-29,2026-W53,65,a commit made,shell,commit,carried across a compaction,22
+a4101c1d,2026-12-29,2026-W53,65,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,22
+a4101c1d,2026-12-29,2026-W53,66,a commit made,shell,commit,carried across a compaction,22
+a4101c1d,2026-12-29,2026-W53,66,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,22
+b1809415,2026-12-29,2026-W53,26,a commit made,shell,commit,carried across a compaction,4
+dcdb6600,2026-12-29,2026-W53,17,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+f18287f4,2026-12-29,2026-W53,16,a commit made,shell,commit,neither,
+f18287f4,2026-12-29,2026-W53,17,a commit made,shell,commit,neither,
+f18287f4,2026-12-29,2026-W53,18,a commit made,shell,commit,neither,
+f18287f4,2026-12-29,2026-W53,19,a commit made,shell,commit,neither,
+f18287f4,2026-12-29,2026-W53,20,a commit made,shell,commit,neither,
+2f0b6047,2026-12-30,2026-W53,11,a commit made,shell,commit,carried across a compaction,2
+2f0b6047,2026-12-30,2026-W53,14,a commit made,shell,commit,carried across a compaction,2
+2f0b6047,2026-12-30,2026-W53,15,a commit made,shell,commit,carried across a compaction,2
+2f0b6047,2026-12-30,2026-W53,16,a commit made,shell,commit,carried across a compaction,2
+2f0b6047,2026-12-30,2026-W53,19,a commit made,shell,commit,carried across a compaction,2
+2f0b6047,2026-12-30,2026-W53,20,a commit made,shell,commit,carried across a compaction,3
+2f0b6047,2026-12-30,2026-W53,20,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,2
+2f0b6047,2026-12-30,2026-W53,21,a commit made,shell,commit,carried across a compaction,4
+2f0b6047,2026-12-30,2026-W53,23,a commit made,shell,commit,carried across a compaction,5
+5bf54ae3,2026-12-30,2026-W53,95,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,96,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,97,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,98,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,99,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,11
+5bf54ae3,2026-12-30,2026-W53,100,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,103,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,104,a commit made,shell,commit,neither,
+5bf54ae3,2026-12-30,2026-W53,105,a commit made,shell,commit,neither,
+7be9abfb,2026-12-30,2026-W53,15,a commit made,shell,commit,carried across a compaction,5
+7be9abfb,2026-12-30,2026-W53,15,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-30,2026-W53,16,a commit made,shell,commit,carried across a compaction,5
+7be9abfb,2026-12-30,2026-W53,16,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-30,2026-W53,17,a commit made,shell,commit,carried across a compaction,5
+7be9abfb,2026-12-30,2026-W53,17,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-30,2026-W53,18,a commit made,shell,commit,carried across a compaction,5
+7be9abfb,2026-12-30,2026-W53,19,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-30,2026-W53,19,a commit made,shell,commit,carried across a compaction,5
+7be9abfb,2026-12-30,2026-W53,20,a commit made,shell,commit,carried across a compaction,6
+7be9abfb,2026-12-30,2026-W53,21,a commit made,shell,commit,carried across a compaction,6
+7be9abfb,2026-12-30,2026-W53,22,a commit made,shell,commit,carried across a compaction,7
+7be9abfb,2026-12-30,2026-W53,22,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-30,2026-W53,22,a rule's frame drawn in a reply,reply,skill-up,"its file read, not invoked",
+7be9abfb,2026-12-30,2026-W53,25,a commit made,shell,commit,carried across a compaction,8
+7be9abfb,2026-12-30,2026-W53,25,a rule's frame drawn in a reply,reply,skill-up,neither,
+7be9abfb,2026-12-30,2026-W53,33,a rule's frame drawn in a reply,reply,skill-up,neither,
+7be9abfb,2026-12-30,2026-W53,34,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,neither,
+7be9abfb,2026-12-30,2026-W53,34,a commit made,shell,commit,carried across a compaction,9
+9481427b,2026-12-30,2026-W53,34,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,9
+9481427b,2026-12-30,2026-W53,34,a commit made,shell,commit,neither,
+9481427b,2026-12-30,2026-W53,35,a commit made,shell,commit,neither,
+9481427b,2026-12-30,2026-W53,36,a commit made,shell,commit,neither,
+a4101c1d,2026-12-30,2026-W53,67,a commit made,shell,commit,carried across a compaction,22
+a4101c1d,2026-12-30,2026-W53,67,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,22
+a4101c1d,2026-12-30,2026-W53,68,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,23
+a4101c1d,2026-12-30,2026-W53,68,a commit made,shell,commit,carried across a compaction,23
+a4101c1d,2026-12-30,2026-W53,68,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,23
+a4101c1d,2026-12-30,2026-W53,69,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,24
+a4101c1d,2026-12-30,2026-W53,69,a commit made,shell,commit,carried across a compaction,24
+a4101c1d,2026-12-30,2026-W53,70,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,25
+a4101c1d,2026-12-30,2026-W53,70,a commit made,shell,commit,carried across a compaction,25
+a4101c1d,2026-12-30,2026-W53,71,a commit made,shell,commit,carried across a compaction,25
+a4101c1d,2026-12-30,2026-W53,73,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,25
+b1809415,2026-12-30,2026-W53,27,a commit made,shell,commit,carried across a compaction,4
+b1809415,2026-12-30,2026-W53,28,a commit made,shell,commit,carried across a compaction,4
+b1809415,2026-12-30,2026-W53,28,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,2
+b1809415,2026-12-30,2026-W53,28,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,3
+d5209321,2026-12-30,2026-W53,6,a commit made,shell,commit,neither,
+dcdb6600,2026-12-30,2026-W53,18,a commit made,shell,commit,neither,
+dcdb6600,2026-12-30,2026-W53,18,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,1
+dcdb6600,2026-12-30,2026-W53,19,a commit made,shell,commit,neither,
+f18287f4,2026-12-30,2026-W53,21,a commit made,shell,commit,neither,
+f18287f4,2026-12-30,2026-W53,22,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,invoked in the turn,0
+f18287f4,2026-12-30,2026-W53,22,a commit made,shell,commit,neither,
+f18287f4,2026-12-30,2026-W53,22,a rule's frame drawn in a reply,reply,skill-up,carried across a compaction,1
+f18287f4,2026-12-30,2026-W53,24,"an instruction file written through the shell, by a pattern's guess",shell,skill-up,carried across a compaction,1
+f18287f4,2026-12-30,2026-W53,24,a commit made,shell,commit,neither,
