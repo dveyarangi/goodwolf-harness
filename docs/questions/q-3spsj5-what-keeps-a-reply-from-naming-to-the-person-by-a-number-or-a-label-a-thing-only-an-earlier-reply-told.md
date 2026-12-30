@@ -7,7 +7,7 @@
 - **rung** self-improvement: the method
 - **asks** the person, 2026-12-25
 - **opened** 2026-12-25T00:08:24Z
-- **struck** 0, last 2026-12-25T00:08Z
+- **struck** 1, last 2026-12-30T00:32Z
 
 ## Where it stands
 
@@ -16,6 +16,11 @@ a pain of the product document by its number, and that document's opening line b
 label, both told out one reply earlier. The person: «Боль 2 и строка о назначении - это о чем?» It is
 the strike of 2026-12-25 on the register's *81. The person was asked to choose among a record's ids —
 2026-10-25*, whose first amendment was a rewording.
+
+**Again, 2026-12-30**, Голос on Claude Code, Opus 5.6: a reply closed with «Нового решения от вас этот
+ход не требует, прежние ждут, как ждали», naming none of them. The person: «что за решения ждут?» No
+number stands in it and no row of the product document, so the register's draft check would pass it;
+the sentence of option 1 names it.
 
 **What the rules said.** *Never an id alone* already forbids the bare number: an answer is named by its
 number and the words that open it. Nothing forbids the label: Q5 · a question is named by a link and
