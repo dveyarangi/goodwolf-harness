@@ -44,8 +44,9 @@ Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-p
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
 of planning 01-0019.0030 — 2026-12-09*). Built 2026-12-30, tested on a fake host: the script that runs the
 audit and tries the auditor, with its tests. The twenty examples stand under
-`docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls run since
-2026-12-30, 11:21, on the person's «запускай».
+`docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls began
+2026-12-30, 11:21, on the person's «запускай»; the host's usage limit stopped them after 45, and the
+22 it refused are made again on the same output from 15:08 that day.
 
 The *auditor* is a kind of judge with rules of its own, and keeps its name *(the person, 2026-12-30:
 «аудитор это тип судьи со своими правилами, верно? можно продолжать звать его аудитором»)*. It is a
