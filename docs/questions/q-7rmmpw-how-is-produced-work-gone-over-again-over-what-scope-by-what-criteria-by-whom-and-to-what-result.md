@@ -34,7 +34,9 @@ main at v160 — the line as the person worded it and a skill `/judge` that no m
 their text is still being edited with the person. Until it is settled, the role Практика is not told
 that the delivery steps' own words on when a plan is judged may point at the skill. How a rule's
 behaviour is tried is handed to the role Метод, the skill keeping its line until Метод's home holds
-it *(the user, 2026-12-28)*.
+it *(the user, 2026-12-28)*. It holds it since a51c683f, 2026-12-30: an instruction is tried before it
+lands, on one fresh reader, while the tree's setting for it is on. Taking the line out of `/judge`
+waits on the person.
 
 Built for a program's agent alone, which is refused a plan no judge cleared; elsewhere nothing sees a
 judge that was due and never started, and outside `/plan` and `/verify` no
@@ -46,7 +48,10 @@ judges*).
 
 Proposed, for an opinion and not decided: a judging mechanism with kinds of judges, owning the
 principle, how a judge is made to happen, and settings such as the check before a finding that a
-thing cannot be done *(the person, 2026-11-21)*.
+thing cannot be done *(the person, 2026-11-21)*. Of the kinds, one is said: the corpus auditor is a
+kind of judge with its own rules and keeps its name *(the person, 2026-12-30, as the role Аудит и
+обслуживание quotes them: «аудитор это тип судьи со своими правилами, верно? можно продолжать звать
+его аудитором»)*; it lists contradictions and gives no verdict.
 
 DriftSense's `/peer-review` left this question on 2026-12-30, on the person's words: it judges an
 exhibit, the judge skill has no part in it, and it alone is not enough. It stands with q-my7q43
@@ -93,6 +98,11 @@ them: a setting `look` of three values — the judge alone, the judge and then t
 first — read by a section of `/judge`. Taken *(decision 4)*: the section stands in `/judge`, as a straw
 dog of this question. The setting's row — its values, `judge` where a project has not set it, set by
 the person — is declared by no rules file yet, `/judge` having no mechanism; asked of the role Метод.
+The section landed untried and was tried after, the same day, on one fresh reader in nine situations.
+It reads two ways on its main point: whether the setting only chooses who judges work a judge is due
+for, or brings all work the person can look at into judging. It is silent on an unset setting, on what
+the person's word moves it to, on whether the close waits for the person, and on a load-bearing
+decision's judge where the person looks first. Its mend waits on the person.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
