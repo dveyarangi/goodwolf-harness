@@ -44,7 +44,8 @@ Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-p
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
 of planning 01-0019.0030 — 2026-12-09*). Built 2026-12-30, on a fake host alone: the script that runs the
 audit and tries the auditor, with its tests. The twenty examples stand under
-`docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). No model has been called.
+`docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls run since
+2026-12-30, 11:21, on the person's «запускай».
 
 The *auditor* is a kind of judge with rules of its own, and keeps its name *(the person, 2026-12-30:
 «аудитор это тип судьи со своими правилами, верно? можно продолжать звать его аудитором»)*. It is a
@@ -52,12 +53,15 @@ fresh model call, told neither what changed nor which version it reads, that lis
 rules of the text it is given contradict each other; it clears nothing and refuses nothing. It was
 run by hand on 2026-10-19, on
 [the doc-rule bench's first compression](../research/doc-rule-bench/results/run-1.md); what is built
-is the script that runs it. No glossary holds the word: its entry lands with the auditor's text.
-The first draft of the entry named only the auditor of conflicts, and the person found it narrow
-(2026-12-30: «чет узковато определение аудитора»); put to them since is one that names the kind — a
-judge that reports and never rules, reading a body of text whole and listing what it finds by the rules
-its own text gives — of which this one, listing the pairs that conflict, is the first. This one's text
-stays about conflicts alone: that is what the examples measure.
+is the script that runs it. This one's text stays about conflicts alone: that is what the examples measure.
+
+No glossary holds the word, and no draft of an entry stands: the person found the first narrow
+(2026-12-30: «чет узковато определение аудитора») and then asked what an entry is for («как насчет аудита
+безопасности например, это же тоже аудит? в чем вообще цель этого определения - какой вывод из него должен
+сделать тот кто прочтет?»). Recommended to them since, not yet answered: none — no skill, rule or entry
+file uses the word, and the ordinary one already covers a security audit; what this auditor is stands
+in its script and the mechanism's declaration. What tells an audit from a judge's verdict is
+[q-7rmmpw how-is-produced-work-gone-over-again](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md)'s.
 
 *When* it runs is not this question's *(the person, 2026-12-30: what the auditor reads is one question,
 when it works another)*. That the test, this audit in it, stands between proposing an amendment and
@@ -91,9 +95,10 @@ among them; nine are invented, for the kinds those leave out. No pass mark is se
 each example is shown found or missed, and the person says from the list whether the auditor is relied
 on. 67 calls.
 
-Next: the person's word on the auditor's text, tried on two fresh readers, and on its glossary entry; they
-land with the script and the mechanism shape's declaration in one commit. Then the 67 calls. The ticket stays HITL: the list is the person's to
-judge.
+Next: the calls end and the list of found and missed goes to the person. The auditor's text, tried on two
+fresh readers, waits on their word too; it lands with the script and the mechanism shape's declaration
+in one commit, and a change to it has the 67 calls run again. The ticket stays HITL: the list is the
+person's to judge.
 
 That the plants are not written by who writes the auditor's text is the RFC's own choice since
 2026-12-30, with its reason there; it leans on no clause of the entry file.
