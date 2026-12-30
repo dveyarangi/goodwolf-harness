@@ -16,7 +16,8 @@ how-is-a-decision-told-to-be-load-bearing): a discovery over work of many kinds,
 task agents are measured to do well and what lies outside the measuring (evidence: *The person's words*). Both
 were run the same day and are filed whole.
 
-Nothing in the tree says when to split: no skill, rule or mechanism defines it.
+Until decision 1 nothing in the tree said when work of any kind is split: software's rules of depth stood alone,
+in its own skills.
 
 **What the discovery returned**, material and no verdict: thirteen accounts, from engineering, economics,
 contracting, command, training, theatre, forecasting, negotiation, surgery, work design, insect societies,

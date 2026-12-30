@@ -21,7 +21,7 @@ the person's; the first package is the store, the session and maintain (decision
 
 [01-0010.0150.0020.0030 the-first-package-runs-in-xuanxue-cabinet](../tickets/01-0010.0150.0020.0030-the-first-package-runs-in-xuanxue-cabinet.md),
 Planned, answers it: the package installed there, its overlap migrated; stand-ins for what it reads
-and is not installed — the dial M2 reads and the ladder Q1 reads, held while
+and is not installed — the ladder Q1 reads, held while
 [q-x4flb3](q-x4flb3-is-autonomy-the-dial-the-ladders-read-by-it-the-human-checkpoints-a-mechanism-of-its-own-carrying-the.md)
 asks whether autonomy is a mechanism of its own, and S9 worded without *a ticket*; the development
 method stays the project's. Its grade: a session there wakes, places itself on a question and
