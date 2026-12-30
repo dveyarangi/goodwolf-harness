@@ -23,7 +23,11 @@ practice mechanism installs (decision 3, 2026-12-30). The closing section drafte
 to the skill as it stood, does not land as it stands. And on q-g47shm
 when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop, decision 1, 2026-12-30:
 what the skill says of splitting, four points — the draft's paragraph on it is reworded to them; core
-holds no rule of where the splitting stops and no number, the practice's rules saying it.
+holds no rule of where the splitting stops and no number, the practice's rules saying it. And its
+decision 2, 2026-12-30, the person having read the whole: the skill holds no rule of its own on where
+work is cut — «ладно», to «Убрать из навыка его собственное правило, где резать?» — so the
+paragraph's first two sentences left the draft and its last two stay. The description's *how it
+splits* and the *Parts* line stand: the skill still names the parts, by the practice's rules.
 
 The skill's own text, drafted 2026-12-30 in no words of software's. The role Практика puts it
 together with the two blocks, shows the person one whole `/impact` and tries it against today's, on
@@ -60,11 +64,8 @@ Agreement among the records that describe the subject does not prove them right.
 Challenge the subject too: does it answer a demonstrated need? can it be narrower? does it bring a
 general shape, and if so, which second, materially different case justifies it?
 
-Split a part off only where it can be decided and checked without the others; what rests on shared
-choices stays together. A part that builds on another starts from that one checked; where the next
-part cannot be seen yet, name only the nearest. Judge each part as the whole was: the conclusion's
-first two lines said of it, with no scale beside them. What a part becomes and how far it is cut
-further, the practice's rules say.
+Judge each part as the whole was: the conclusion's first two lines said of it, with no scale beside
+them. What a part becomes and how far it is cut further, the practice's rules say.
 
 The assessment is these five sections and nothing else. That governs its shape, never the turn:
 called from another skill, hand them back and carry on with the step that called.
@@ -99,12 +100,14 @@ as it is.
 
 What it takes out of the skill as it stands: the list of places to check — code and composition,
 product and API behavior, tests and fixtures, RFCs — which is the practice's block's; and the name
-of another mechanism's skill. What it adds: the five things asked of the subject, the paragraph on
-splitting, and the conclusion. The body is 40 lines of text for today's 36.
+of another mechanism's skill. What it adds: the five things asked of the subject, two sentences on a
+part, and the conclusion. The body is 37 lines of text for today's 36.
 
 In it and undecided by the person, shown to them in the text: that a point
 of the test not looked at makes the work load-bearing — the role Практика's reading of answer A12 of
-the product document, *doubt counts as load*, in place of its earlier one.
+the product document, *doubt counts as load*, in place of its earlier one. The person, 2026-12-30,
+reading it: not load-bearing of necessity but the chance of it; the role Практика put a wording to
+them, unanswered ([q-74hzp7](evidence/q-74hzp7.md), its evidence: *The whole `/impact` shown*).
 
 The conclusion was tried before the division (evidence: *The closing section tried in two wordings —
 2026-12-27*; [q-74hzp7](evidence/q-74hzp7.md), its evidence: *The trial's result: the verdict is
