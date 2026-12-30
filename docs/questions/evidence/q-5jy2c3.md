@@ -475,3 +475,18 @@ It asked which root a research or study method asks in place of *How is this pro
 the structure root is the method's to word. Its lean: the method's to word, research asking how this is known,
 study how this is learned.
 Merged here on the user's word, 2026-11-25: "принимаю решения по вопросам".
+
+## Who opens the building root — 2026-12-30
+
+The person, to the product session, asked whether the product mechanism should open a building question for an
+answer they decide where no purpose question is open: «вопрос о постройке должен же создавать механизм практики,
+не? после ответа о типе проекта. что у нас там по вопросу о корневых вопросах, откуда они вообще берутся? мы
+что-то хотели там сделать умное )».
+
+It bears on decision 1, a method is the machinery of a root question: the building root would come from the
+method installed, once the project's type is answered. As the tree stands: a mechanism declares the root it
+brings in its arrival shelf, and only the purpose root is declared so; none declares the building root, and the
+product session found no step of an install that asks the project's type. By the question's own terms the root
+would be the method's, and a practice is what a project swaps inside one; the person's word here is *practice*,
+and which of the two is meant is not asked yet. The product session's record of it: q-ycdjv3
+what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to.
