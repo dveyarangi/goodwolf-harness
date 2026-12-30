@@ -68,5 +68,7 @@ open. Mended first, the hook arrives at a recipient's next update and the push's
 `PUSH_CHECKS` in `harness.py` — stop its pushes of the method's records wherever a check reads an
 overridden shape as a fault. What an install fetches from its source is
 [q-huv55u](q-huv55u-what-does-an-install-or-an-update-fetch-from-its-source-and-how-is-that-cut-to-what-it-reads.md)'s.
+The same audit names the push check's own cost, unmeasured: its worktree takes every file of the
+tree, and each check is given 300 s, `CHECK_LIMIT`.
 
 Evidence: [q-t5vmk3](evidence/q-t5vmk3.md)

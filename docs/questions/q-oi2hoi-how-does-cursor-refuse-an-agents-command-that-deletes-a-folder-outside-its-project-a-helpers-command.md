@@ -129,6 +129,10 @@ among them. By (c) the ticket and this question close on it.
 Not asked for and not built: the same hold in Claude Code and Codex, where the same command does
 the same. The seam is kept: nothing in the rules is Cursor's own but the form of the answer.
 
+An outside audit, kept by the role Аудит и обслуживание, 2026-12-30, would move `delete_guard.py`
+out of core. Nothing is opened for it: it is weighed with the rule's form, which waits on the
+person.
+
 ## Decisions
 
 1. The guard stands for the whole machine, in the place Cursor reads for it: it holds every Cursor
