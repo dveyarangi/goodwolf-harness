@@ -158,8 +158,16 @@ the mended text: two of four to each*). Each answer said Split of the whole and 
 was held the better two times of four, for none before. The labels of the parts were right twice and wrong twice:
 at the seventeen and at the hook's test Load-bearing stood on a side part and Local on the part that mattered.
 
-Next: the person hears the second result and says whether the text lands as mended.
-After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
+The person, 2026-12-30, on the result: an agent has nowhere to learn what a load-bearing question is; then, of the
+reading that a question is load-bearing where its answer would be a load-bearing decision: «или несет последующие
+вопросы». Read so, the rule can be asked of three of the four subjects, and the labels were right on two of those
+three. The fourth, the seventeen deferred, is not of the rule's kind: nothing there decides how a thing is built, and
+what the person refused was questions put away unanswered. The key that called it load-bearing was this session's own
+reading (evidence: *What the person said of the second result*).
+
+Next: the person is told what the seventeen were, and says what `/impact` owes a subject that is not load-bearing and
+is still theirs to decide.
+After it, whether the text lands; then what makes `/impact` run at all; then on the model.
 
 ## Decisions
 

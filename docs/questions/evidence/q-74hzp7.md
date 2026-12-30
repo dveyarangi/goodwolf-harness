@@ -345,3 +345,16 @@ Limits: one run each; four subjects, three from one tree; the six changes of cod
 mended text, which leaves a subject of one part its first line as it was; the text assembled for this trial dropped a
 stray line opening a code fence, which the first trial's carried inside the installed test; the grader's first and
 fifth points were widened to ask, of a split subject, how much of it the parts' labels hold up and let through.
+
+## What the person said of the second result — 2026-12-30
+
+- «вообще то агенту неоткуда знатьчто такое несущий вопрос». The rule's text speaks of a decision or an invariant and
+  of a system's parts; it names no question.
+- Told that a question is load-bearing where its answer would be a load-bearing decision: «Несущий вопрос тот, чей
+  ответ будет несущим решением - или несет последующие вопросы».
+- Of the seventeen: «по семнадцати вопросом нужно же было 17 ответов, не?»
+
+What it changes in the reading of the trial, this session's reading: the key's `load-bearing` on the seventeen stood
+on the person having refused the proposal, which the rule does not make load-bearing; that subject asked whether
+questions are put away unanswered, not how anything is built. Of the other three the rule can be asked, and the mended
+text's labels were right on two.
