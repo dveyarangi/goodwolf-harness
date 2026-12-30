@@ -97,7 +97,9 @@ of the project, met where a project's settings are shown, and nothing is asked a
 them: a setting `look` of three values — the judge alone, the judge and then the person, the person
 first — read by a section of `/judge`. Taken *(decision 4)*: the section stands in `/judge`, as a straw
 dog of this question. The setting's row — its values, `judge` where a project has not set it, set by
-the person — is declared by no rules file yet, `/judge` having no mechanism; asked of the role Метод.
+the person — is declared by the mechanism shape's rules file since 4e0b0820, the role Метод's, until
+`/judge` has a mechanism to take it. The section does not say where the value in force is read:
+`inject_rules.py --settings` prints it *(Метод, 2026-12-30)*; that goes into its mend.
 The section landed untried and was tried after, the same day, on one fresh reader in nine situations.
 It reads two ways on its main point: whether the setting only chooses who judges work a judge is due
 for, or brings all work the person can look at into judging. It is silent on an unset setting, on what
