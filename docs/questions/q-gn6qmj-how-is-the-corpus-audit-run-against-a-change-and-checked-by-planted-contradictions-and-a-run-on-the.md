@@ -7,7 +7,7 @@
 - **rung** self-improvement: the method
 - **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged, twenty examples, the real first; every choice answered, to be built
 - **opened** 2026-10-26T15:07:45Z
-- **struck** 1, last 2026-12-09T01:46Z
+- **struck** 2, last 2026-12-30T09:20Z
 
 ## Where it stands
 
@@ -53,6 +53,11 @@ rules of the text it is given contradict each other; it clears nothing and refus
 run by hand on 2026-10-19, on
 [the doc-rule bench's first compression](../research/doc-rule-bench/results/run-1.md); what is built
 is the script that runs it. No glossary holds the word: its entry lands with the auditor's text.
+The first draft of the entry named only the auditor of conflicts, and the person found it narrow
+(2026-12-30: «чет узковато определение аудитора»); put to them since is one that names the kind — a
+judge that reports and never rules, reading a body of text whole and listing what it finds by the rules
+its own text gives — of which this one, listing the pairs that conflict, is the first. This one's text
+stays about conflicts alone: that is what the examples measure.
 
 *When* it runs is not this question's *(the person, 2026-12-30: what the auditor reads is one question,
 when it works another)*. That the test, this audit in it, stands between proposing an amendment and
