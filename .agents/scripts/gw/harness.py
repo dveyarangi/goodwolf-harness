@@ -34,7 +34,6 @@ import secrets  # noqa: E402
 import shutil  # noqa: E402
 import stat  # noqa: E402
 import subprocess  # noqa: E402
-import tarfile  # noqa: E402
 import tempfile  # noqa: E402
 import time  # noqa: E402
 from dataclasses import dataclass, field  # noqa: E402
@@ -96,6 +95,9 @@ MODES = ("--install", "--update", "--check", "--links")
 # and hands it on to nobody. Its name keeps UPDATE: an older installer sets it, the incoming one
 # reads it.
 HANDED_OFF = "GOODWOLF_UPDATE_HANDED_OFF"
+# Set beside it: the clone the run is handed with, so the source is cloned once. An installer that
+# does not know it clones the source itself.
+LENT_CLONE = "GOODWOLF_SOURCE_CLONE"
 _USAGE = (
     "usage: harness.py <target> --install [--replace-clone] [--from REPOSITORY] [--at REF]\n"
     "       harness.py <target> --update [--overwrite] [--from REPOSITORY] [--at REF]\n"
@@ -214,7 +216,7 @@ def _handed_off(source: Source, wanted: Ref, target: str, mode: str, overwrite: 
         handed = subprocess.run(
             [sys.executable, str(script), *arguments, *flags],
             capture_output=True, encoding="utf-8", errors="replace",
-            env={**os.environ, HANDED_OFF: "the tree's installer" if mode == "--update" else "the clone's installer"},
+            env={**os.environ, **source.loan(), HANDED_OFF: "the tree's installer" if mode == "--update" else "the clone's installer"},
         )
     print(handed.stdout, end="")
     print(handed.stderr, end="", file=sys.stderr)
@@ -393,22 +395,30 @@ def resolved(repository: str) -> str:
 
 
 class Source:
-    """The repository, cloned whole and without a checkout for one run, read through git only.
+    """The repository, cloned without a checkout for one run, read through git only.
 
     A checkout would let `core.autocrlf` and `core.symlinks` rewrite what ships; reading blobs
-    keeps every byte the commit holds. GitHub serves no fetch by a short commit, so the clone is
-    whole and any ref — branch, tag, short or full commit — resolves locally.
+    keeps every byte the commit holds. GitHub serves no fetch by a short commit, so the clone
+    holds every commit and any ref — branch, tag, short or full commit — resolves locally; the
+    files' contents, most of what the repository weighs, are left out and fetched as they are read. A
+    source that cannot leave them out sends them, and nothing is fetched after.
     """
 
     def __init__(self, repository: str) -> None:
         self.repository = repository
         self.name = repository_name(repository)
         self._clone: Path | None = None
+        self._lent = False
 
     def __enter__(self) -> Source:
+        # Taken off as it is read: the loan is this run's, never a child's.
+        lent = os.environ.pop(LENT_CLONE, "")
+        if lent:
+            self._clone, self._lent = Path(lent), True
+            return self
         self._clone = Path(tempfile.mkdtemp(prefix="harness-")).resolve()
         cloned = subprocess.run(
-            ["git", "clone", "--quiet", "--no-checkout", self.repository, str(self._clone)],
+            ["git", "clone", "--quiet", "--no-checkout", "--filter=blob:none", self.repository, str(self._clone)],
             capture_output=True,
             encoding="utf-8",
         )
@@ -417,8 +427,12 @@ class Source:
         return self
 
     def __exit__(self, *_: object) -> None:
-        if self._clone is not None:
+        if self._clone is not None and not self._lent:
             shutil.rmtree(self._clone, onexc=_writable_then_retry)
+
+    def loan(self) -> dict[str, str]:
+        """What a child run reads this clone by instead of making its own."""
+        return {LENT_CLONE: str(self._clone)}
 
     def resolve(self, ref: str) -> Ref:
         commit = self._commit(ref)
@@ -434,13 +448,15 @@ class Source:
         The license and the front page are the source's root files, placed under the core
         directory because a recipient's root is its own: the license's notice must go with every
         copy, and the front page beside the harness skill is what an installing agent introduces
-        the harness from. Each is read apart from the archive, which refuses a path the commit
-        lacks — and every ref before the license lacks it."""
-        files = self._archived(ref, (CORE.rstrip("/"), ENTRY_FILE, HOST_STUB))
+        the harness from. A ref from before either lacks it, and ships without."""
+        shipped = (CORE.rstrip("/"), ENTRY_FILE, HOST_STUB)
+        files = self._held(ref, (*shipped, LICENSE, FRONT_PAGE))
+        for path in shipped:
+            if path not in files and not any(name.startswith(f"{path}/") for name in files):
+                raise Refused(f"read: {self.repository} at {ref.announced} holds no {path}")
         for root_file, installed in ((LICENSE, INSTALLED_LICENSE), (FRONT_PAGE, INSTALLED_FRONT_PAGE)):
-            held = self._blob(ref, root_file)
-            if held is not None:
-                files[installed] = held
+            if root_file in files:
+                files[installed] = files.pop(root_file)
         return files
 
     # What follows reads the clone, and is all that does: the choices above are made on what it
@@ -458,32 +474,45 @@ class Source:
     def _date(self, commit: str) -> str:
         return self._git("log", "-1", "--format=%cs", commit) or ""
 
-    def _archived(self, ref: Ref, paths: tuple[str, ...]) -> dict[str, bytes]:
-        """Every file at or under the paths, as the commit holds them. One archive of the ref, one
-        process: reading sixty files one `cat-file` at a time cost more than the clone."""
-        # `archive` smudges like a checkout would — `core.autocrlf` on Windows turns every line
-        # ending — so conversion is switched off for this one command and the bytes are the commit's.
-        archived = subprocess.run(
-            ["git", "-C", str(self._clone), "-c", "core.autocrlf=false", "-c", "core.eol=lf", "archive",
-             "--format=tar", ref.commit, "--", *paths],
-            capture_output=True,
+    def _held(self, ref: Ref, paths: tuple[str, ...]) -> dict[str, bytes]:
+        """Every file at or under the paths, as the commit holds them — a blob is never smudged; a
+        path the commit lacks gives none. Read by one process: sixty files, one `cat-file` each,
+        cost more than the clone."""
+        listed = self._git("ls-tree", "-r", "-z", ref.commit, "--", *paths) or ""
+        entries = [entry.partition("\t") for entry in listed.split("\0") if entry]
+        # A link and a submodule are no files, though one is held as a blob.
+        named = {path: kind.split()[2] for kind, _, path in entries if kind.startswith("100")}
+        self._bring(ref, paths)
+        read = subprocess.run(
+            ["git", "-C", str(self._clone), "cat-file", "--batch"],
+            input="".join(f"{blob}\n" for blob in named.values()).encode(), capture_output=True,
         )
-        if archived.returncode != 0:
-            raise Refused(f"read: {self.repository} at {ref.announced} could not be archived — {archived.stderr.decode(errors='replace').strip()}")
         files: dict[str, bytes] = {}
-        with tarfile.open(fileobj=io.BytesIO(archived.stdout)) as archive:
-            for member in archive.getmembers():
-                if member.isfile():
-                    files[member.name] = archive.extractfile(member).read()
+        said = io.BytesIO(read.stdout)
+        for path, blob in named.items():
+            head = said.readline().split()
+            if len(head) != 3:
+                raise Refused(
+                    f"read: {path} of {self.repository} at {ref.announced} could not be read — "
+                    f"{read.stderr.decode(errors='replace').strip() or f'{blob} is missing'}"
+                )
+            files[path] = said.read(int(head[2]))
+            said.readline()
         return files
 
-    def _blob(self, ref: Ref, path: str) -> bytes | None:
-        """A file's bytes as the commit holds them — a blob is never smudged — or None when the
-        commit has no such file."""
-        read = subprocess.run(
-            ["git", "-C", str(self._clone), "cat-file", "blob", f"{ref.commit}:{path}"], capture_output=True
-        )
-        return read.stdout if read.returncode == 0 else None
+    def _bring(self, ref: Ref, paths: tuple[str, ...]) -> None:
+        """What the clone lacks of the paths, fetched in one trip. A trip that fails is not the
+        run's end: Git fetches what it still lacks as it is read, one trip a file."""
+        # Asked of the commit's tree: a commit that touched none of the paths would list nothing.
+        tree = self._git("rev-parse", f"{ref.commit}^{{tree}}") or ref.commit
+        walked = self._git("rev-list", "--objects", "--missing=print", tree, "--", *paths) or ""
+        lacking = [line[1:] for line in walked.splitlines() if line.startswith("?")]
+        if lacking:
+            subprocess.run(
+                ["git", "-C", str(self._clone), "-c", "fetch.negotiationAlgorithm=noop", "-c", "gc.auto=0", "fetch", "--quiet",
+                 "origin", "--no-tags", "--no-write-fetch-head", "--recurse-submodules=no", "--filter=blob:none", "--stdin"],
+                input="".join(f"{blob}\n" for blob in lacking).encode(), capture_output=True,
+            )
 
     def _git(self, *arguments: str) -> str | None:
         done = subprocess.run(

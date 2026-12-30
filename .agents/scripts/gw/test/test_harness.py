@@ -273,12 +273,9 @@ class HeldSource(harness.Source):
     def _date(self, commit: str) -> str:
         return self.history.date
 
-    def _archived(self, ref: harness.Ref, paths: tuple[str, ...]) -> dict[str, bytes]:
+    def _held(self, ref: harness.Ref, paths: tuple[str, ...]) -> dict[str, bytes]:
         at = self.history.commits[ref.commit]
         return {name: data for name, data in at.items() if any(name == path or name.startswith(path + "/") for path in paths)}
-
-    def _blob(self, ref: harness.Ref, path: str) -> bytes | None:
-        return self.history.commits[ref.commit].get(path)
 
 
 def plain_target_git(target: Path, *arguments: str) -> subprocess.CompletedProcess:
@@ -760,13 +757,43 @@ class TheSource(TwoTrees):
         self.assertNotIn(TICKET, manifest)
 
         with self.subTest(license="absent at the ref"):
-            # Every ref before the license existed lacks it, and the archive refuses a path the ref lacks.
+            # Every ref before the license existed lacks it.
             self.remove("LICENSE", "README.md")
             self.commit("no license, no front page")
             with harness.Source(str(self.source)) as source:
                 held = source.files(source.resolve("HEAD"))
                 self.assertNotIn(INSTALLED_LICENSE, held)
                 self.assertNotIn(INSTALLED_FRONT_PAGE, held)
+
+    @proves_a_process
+    def test_a_source_that_can_leave_contents_out_sends_only_what_ships_and_in_one_trip(self) -> None:
+        self.git("config", "uploadpack.allowFilter", "true")
+        self.git("config", "uploadpack.allowAnySHA1InWant", "true")
+        whole = str(self.source)
+        with harness.Source(whole) as source:
+            expected = source.files(source.resolve("HEAD"))
+        trace = self.another_repository() / "trace.txt"
+
+        with unittest.mock.patch.dict(os.environ, {"GIT_TRACE": str(trace)}):
+            with harness.Source(self.source.as_uri()) as source:
+                ref = source.resolve("HEAD")
+                manifest = source.files(ref)
+                again = source.files(ref)
+                walked = source._git("rev-list", "--objects", "--missing=print", f"{ref.commit}^{{tree}}", "--", TICKET)
+
+        self.assertEqual(expected, manifest)
+        self.assertEqual(expected, again)
+        self.assertIn("?", walked, "a file that does not ship stays at the source")
+        self.assertEqual(1, trace.read_text(encoding="utf-8").count("built-in: git fetch "))
+
+    @proves_a_process
+    def test_a_ref_that_lacks_the_entry_file_is_refused_by_name(self) -> None:
+        self.remove("AGENTS.md")
+        self.commit("no entry file")
+
+        with harness.Source(str(self.source)) as source:
+            with self.assertRaisesRegex(harness.Refused, "holds no AGENTS.md"):
+                source.files(source.resolve("HEAD"))
 
     @proves_a_process
     def test_a_tagged_commit_is_announced_by_its_tag_and_an_untagged_one_by_its_short_commit(self) -> None:
@@ -1132,8 +1159,14 @@ class AnInstall(TwoTrees):
     @proves_a_process
     def test_the_clone_s_installer_hands_the_install_to_the_incoming_ref_s(self) -> None:
         # A clone left lying beside a project is older than the ref it ships, and would refuse the
-        # ref by its own time's rules; the incoming ref's own installer runs the install.
-        status, report = self.run_harness("--install")
+        # ref by its own time's rules; the incoming ref's own installer runs the install, from the
+        # clone it is lent.
+        trace = self.another_repository() / "trace.txt"
+        with unittest.mock.patch.dict(os.environ, {"GIT_TRACE": str(trace)}):
+            status, report = self.run_harness("--install")
+
+        self.assertEqual(1, trace.read_text(encoding="utf-8").count("built-in: git clone "))
+        self.assertEqual(str(self.source), report["repository"])
 
         self.assertEqual([], report["refusals"])
         self.assertEqual(0, status, report["gates"])
@@ -2367,22 +2400,31 @@ class TheHookWiring(TwoTrees):
 
 
 HOOK_COMMAND = 'git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook'
-# Stands in for the store's script: says what it was asked and what it was handed.
-ECHOING_QUESTIONS = "import sys\nprint('asked', ' '.join(sys.argv[1:]), 'handed', sys.stdin.read())\n"
+# Stands in for the store's script: says what it was asked and what it was handed, as every hook
+# line is, by a call of its `main` with the host's payload on standard input.
+ECHOING_QUESTIONS = (
+    "import sys\ndef main(argv, root):\n    sys.stdout.reconfigure(encoding='utf-8')\n"
+    "    print('asked', ' '.join(argv), 'handed', sys.stdin.buffer.read().decode('utf-8'))\n    return 0\n"
+)
 # The wrapper's time line, always last, is left out; a test of its own reads it.
 UNTIMED = "re.sub(r'\\n?local time: [^\\n]*$', '', os.environ.get('GW_NOTICE', ''))"
-NOTICING_QUESTIONS = f"import os, re, sys\nprint('noticed', repr({UNTIMED}), 'handed', sys.stdin.read())\n"
+NOTICING_QUESTIONS = f"import os, re, sys\ndef main(argv, root):\n    print('noticed', repr({UNTIMED}), 'handed', sys.stdin.read())\n"
 # The same, in ASCII: what crosses the wrapper's environment is compared letter for letter.
-ASCII_NOTICING_QUESTIONS = f"import os, re, sys\nprint('noticed', ascii({UNTIMED}), 'handed', sys.stdin.read())\n"
-TIMED_QUESTIONS = "import os\nprint(os.environ.get('GW_NOTICE', ''))\n"
+ASCII_NOTICING_QUESTIONS = f"import os, re, sys\ndef main(argv, root):\n    print('noticed', ascii({UNTIMED}), 'handed', sys.stdin.read())\n"
+TIMED_QUESTIONS = "import os\ndef main(argv, root):\n    print(os.environ.get('GW_NOTICE', ''))\n"
 # Stands in for the harness mechanism's hook line: says, in letters outside ASCII, what it was
 # asked and what it was handed.
 SAYING_ENTRY_NOTICE = (
-    "import sys\nsys.stdout.reconfigure(encoding='utf-8', newline='\\n')\n"
-    "print('entry file changed — ✋ правило')\nprint('asked', ' '.join(sys.argv[1:]), 'of', sys.stdin.read())\n"
+    "import sys\ndef main(argv, root):\n    sys.stdout.reconfigure(encoding='utf-8', newline='\\n')\n"
+    "    print('entry file changed — ✋ правило')\n    print('asked', ' '.join(argv), 'of', sys.stdin.read())\n"
 )
-LINE_SAYING_INJECTOR ="import sys\nprint('out of step' if sys.argv[1:] == ['--check', '--line'] else 'asked ' + ' '.join(sys.argv[1:]))\n"
-LINKING_HARNESS = "import sys\nprint('linked ' + ' '.join(sys.argv[1:]))\n"
+LINE_SAYING_INJECTOR = (
+    "def main(argv, root):\n    print('out of step' if argv == ['--check', '--line'] else 'asked ' + ' '.join(argv))\n    return 1\n"
+)
+LINKING_HARNESS = "def main(argv):\n    print('linked ' + ' '.join(argv))\n"
+# Each says which process it runs in.
+PLACED_ENTRY_NOTICE = "import os\ndef main(argv, root):\n    print('process', os.getpid())\n"
+PLACED_QUESTIONS = "import os\ndef main(argv, root):\n    print('process', os.getpid(), os.environ['GW_NOTICE'])\n"
 
 
 class TheWrapper(RepositoryCase):
@@ -2393,7 +2435,8 @@ class TheWrapper(RepositoryCase):
 
     def setUp(self) -> None:
         super().setUp()
-        self.write(".agents/scripts/gw/hook.sh", (SCRIPTS / "hook.sh").read_text(encoding="utf-8"))
+        for script in ("hook.sh", "hook.py"):
+            self.write(f".agents/scripts/gw/{script}", (SCRIPTS / script).read_text(encoding="utf-8"))
         self.write(".agents/scripts/gw/questions.py", ECHOING_QUESTIONS)
         (self.root / "sub").mkdir()
 
@@ -2533,13 +2576,35 @@ class TheWrapper(RepositoryCase):
     def test_a_harness_line_that_fails_hands_nothing_and_fails_nothing(self) -> None:
         self.record(sys.executable)
         self.write(".agents/scripts/gw/questions.py", ASCII_NOTICING_QUESTIONS)
-        self.write(".agents/scripts/gw/entry_notice.py", "import sys\nsys.exit('the line broke')\n")
+        for broken in (
+            "import sys\nsys.exit('the line broke')\n",
+            "def main(argv, root):\n    print('half a line')\n    raise ValueError('the line broke')\n",
+            "this is no script: the line broke\n",
+        ):
+            with self.subTest(broken=broken):
+                self.write(".agents/scripts/gw/entry_notice.py", broken)
+
+                messaged = self.run_hook("claude-code", '{"hook_event_name": "UserPromptSubmit"}')
+
+                self.assertEqual(0, messaged.returncode, messaged.stderr)
+                self.assertEqual("noticed '' handed {\"hook_event_name\": \"UserPromptSubmit\"}", messaged.stdout.strip())
+                self.assertNotIn("the line broke", messaged.stderr)
+
+    def test_a_message_waits_for_one_interpreter(self) -> None:
+        self.record(sys.executable)
+        self.write(".agents/scripts/gw/questions.py", PLACED_QUESTIONS)
+        self.write(".agents/scripts/gw/entry_notice.py", PLACED_ENTRY_NOTICE)
 
         messaged = self.run_hook("claude-code", '{"hook_event_name": "UserPromptSubmit"}')
 
-        self.assertEqual(0, messaged.returncode, messaged.stderr)
-        self.assertEqual("noticed '' handed {\"hook_event_name\": \"UserPromptSubmit\"}", messaged.stdout.strip())
-        self.assertNotIn("the line broke", messaged.stderr)
+        self.assertRegex(messaged.stdout, r"\Aprocess (\d+) process \1\n", messaged.stderr)
+
+    def test_a_payload_that_is_not_json_is_the_stores_hook_to_answer(self) -> None:
+        self.record(sys.executable)
+
+        done = self.run_hook("claude-code", "not json")
+
+        self.assertEqual((0, "asked --hook claude-code handed not json"), (done.returncode, done.stdout.strip()), done.stderr)
 
     def test_without_a_record_it_names_the_step_in_the_hosts_form_and_holds_nothing_back(self) -> None:
         for host, gone in (("claude-code", None), ("cursor", "C:/gone/python.exe")):

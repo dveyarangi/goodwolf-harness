@@ -164,8 +164,8 @@ The loader links are reported beside the verdict and never decide it: a link the
 is the person's one remaining step, and its command is already in the report. Whether a host reads
 a link is not observable from inside a tree and is reported as unverified. The shipped suite is not run here —
 it costs minutes, and an install is seconds — a recipient that wants it names it in its own
-verification set *(the user, 2026-09-21)*. The gate itself clones the source whole, over the
-network, at every run. A copy drifting from its ref is maintenance's to find, never
+verification set *(the user, 2026-09-21)*. The gate itself clones the source over the
+network at every run. A copy drifting from its ref is maintenance's to find, never
 verification's *(the user, 2026-10-09)*; <straw-dog question="q-7caadu">no maintain pass runs the
 gate: one is offered to the person, with its reason, only once the comparison reads no network and
 takes no clone.</straw-dog>
@@ -284,7 +284,8 @@ would otherwise fail the shape check for the same absence the report already nam
 | the product document's seed, its shelf and the reader of its form | `.agents/scripts/gw/product.py` | `product`, which owns the document and words it |
 | the hook wiring's directory, each file at its host file's path | `.agents/scripts/gw/questions.py` | `questions`, which words the hooks |
 | the shape check | `.agents/scripts/gw/mechanisms.py` | `mechanism-shape` |
-| the hooks' wrapper, which the written `pre-push` runs, which runs the hook line and hands on what it prints, and which runs the answer to a call before a tool <straw-dog question="q-hqk736">and refuses the call where that script cannot answer</straw-dog> | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the hooks' wrapper, which the written `pre-push` runs, and which runs the answer to a call before a tool <straw-dog question="q-hqk736">and refuses the call where that script cannot answer</straw-dog> | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the wrapper's part under the interpreter, which runs the hook line and hands on what it prints, and at a start the link step and the line on the closed files | `.agents/scripts/gw/hook.py` | `mechanism-shape` |
 | the reading of which session a hook's payload speaks for, and the hook that prints the handed line in the host's form | `.agents/scripts/gw/questions.py` | `questions` |
 | a check the push runs, and where a session's memory is kept | `.agents/scripts/gw/sessions.py` | `session` |
 | a check the push runs | `.agents/scripts/gw/tickets.py` | `ticket` |
