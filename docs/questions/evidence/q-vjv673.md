@@ -14,7 +14,9 @@ the rule it is for, what they were put there for, and where that was read. *Unkn
   is, so rows are never read by hand for want of a script (the person, 2026-09-05; the mechanism spec).
 - *format never content* — whether a row should have been written, or is any good, is judgement, and no script
   can give it (the mechanism spec).
-- *live rows only* — unknown: every record states it and none says why.
+- *live rows only* — unknown: every record states it and none says why. The nearest is a plan's line, 2026-10-15, that done tickets
+  keep their old fields as history. `/mechanism` holds beside it *archived records are not exempt* (the person,
+  2026-09-05), of what is maintained mechanically.
 
 **R2 a mechanism is compared against what governs it**
 

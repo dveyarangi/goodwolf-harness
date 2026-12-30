@@ -39,9 +39,8 @@ Waits on the person, 2026-12-30: where a reason stands.
 
 1. **In the rules file, beside its rule** — `- **holds**`, one per condition: the rule's words, what they were put
    there for, the source, and the person's word with its date. Whoever changes the rule has it before them, one
-   diff shows both, and a rule moved to another file takes its reasons along. A passage of a skill's own text
-   gets a section in the same file that names where it stands and does not repeat it. A reason the doc tells
-   today moves here and leaves the doc.
+   diff shows both, and a rule moved to another file takes its reasons along. A reason the doc tells today
+   moves here and leaves the doc.
 2. **In the mechanism's doc**, a section for all its reasons. Nothing new in the rules file's form; but a rule is
    changed in one file and its reason in another, which is how they part.
 3. **In a file of its own** in the mechanism's folder. Rules and passages alike, read apart as a whole; a third
@@ -53,9 +52,22 @@ In any of the three: a reason not yet judged stands beside no rule, so a rule wi
 and the count of those is how far the move has come; a check refuses a rule whose words changed while its
 reasons were not gone over again. It cannot tell a true reason from a false one.
 
+**A skill's own text is cut into rules too** (decision 3), so that each has its reasons. How is open. Proposed: a
+skill's rules are written in its mechanism's rules file as every other rule is, whole and with their reasons, and
+the installer puts each into the skill under the heading it names; by hand the skill keeps its frontmatter, its
+`Mechanism:` line and its headings. The other way, an id written before each passage in the skill and its reasons
+kept elsewhere, needs no installer and parts the rule from its reason. What the proposed way changes in
+`inject_rules.py`: a target names its heading, a file holds one block of a mechanism under each such heading
+where today it holds one in all, and a rule with one target may carry a link, which every body is refused today.
+
 **The move**, whichever the place: the mechanism shape's nine rules first, then the other rules, each session
-restoring its own zone's; then the skills' own text. The entry file's own 47 passages and the 156 of eleven
+restoring its own zone's; then the skills. The entry file's own 47 passages and the 156 of eleven
 skills no mechanism owns have no rules file to stand in until they have an owner.
+
+**Found on the way**, the person's to settle with R1's reasons: R1 *records are checked by their maintainer script*
+says *live rows only* (the person, 2026-09-07), and `/mechanism`'s own text says *archived records are not exempt*
+of what is maintained mechanically (the person, 2026-09-05). Both hold if a check reads live records alone and
+a change of a record's form is carried through the archived ones too; neither text says so.
 
 Until a passage has its reasons, they are read from its sources at the change, by one line of `/skill-up` amended.
 The draft of it named the commit alone, and is to name the tickets and the register too; not landed, not tried.
@@ -74,5 +86,10 @@ outcome.
 2. **Every rule's reason is put to the person to judge, one restored by the agent included; which way at another
    dial, the dial says** *(the person, 2026-12-30: «все причины правил должны (в текущей автономии) выноситься мне
    на суд, включая те, что еще не написаны и надо восстанавливать»)*. The agent's reading of it: a reason is on the rung *a rule*.
+3. **A skill's text is cut into rules as well, so that each can be joined with its reason** *(the person, 2026-12-30:
+   «по хорошему скилы тоже должны быть нарезаны на правила, чтобы можно было соединять с причиной»)*.
+4. **A reason is put to the person beside its rule whole, never beside a phrase of it** *(the person, 2026-12-30: «мне
+   нужен полный контекст, увидеть файлы, а не вырванные из контекста предложения»; then «мне нужно увидеть все
+   правило чтобы решить о причине», «но формат и лайаут файлов тоже покажи»)*.
 
 Evidence: [q-vjv673](evidence/q-vjv673.md)
