@@ -5,8 +5,7 @@
 - **state** open
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
-- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged; one choice asks the person, how many examples try the auditor and from where
-- **asks** the person, 2026-12-09
+- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged, twenty examples, the real first; every choice answered, to be built
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 1, last 2026-12-09T01:46Z
 
@@ -16,7 +15,7 @@ An amendment to an instruction can contradict another rule of the corpus. The au
 the amended text against the corpus for the conflicts it brings, and is itself checked so that its
 reach and its noise are known
 ([01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
-Blocked since 2026-12-09 on the choices below, HITL).
+Ready since 2026-12-30, HITL).
 
 Agreed, within
 [q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md#decisions)'s
@@ -29,13 +28,14 @@ tracer built,
 [01-0019.0020 one-amendment-is-tested-end-to-end](../tickets/done/01-0019.0020-one-amendment-is-tested-end-to-end.md), done 2026-10-26.
 
 **The auditor reads the whole instruction corpus**, the entry file and every skill *(the person,
-2026-12-30: «Да, все целиком»)*, 217 kB in 49 files that day. Run on the doc-rule bench's first
-compression, it must report the conflicts that bench found.
+2026-12-30: «Да, все целиком»)*, 217 kB in 49 files that day. The conflicts the
+doc-rule bench's first compression brought are among the examples it is tried on.
 
 Whether it reads them in one call or in pieces the person left to what serves an agent better *(«но по
 кусочкам, если их много, не? или не знаю как лучше для агентов»)*. Taken by the agent, 2026-12-30: the
-plants decide. They run in one call first; where that misses any, all of them run again in pieces, and
-the way that finds more is kept. In pieces, every piece carries the entry file and the files the change
+examples decide. They run in one call first, and the list of found and missed goes to the person; a run
+in pieces, 199 calls or more at three pieces, starts on their word alone, all the examples in it, and the
+way that finds more is kept. In pieces, every piece carries the entry file and the files the change
 touches, whole, beside its share of the rest, so the changed text still meets every other rule. What
 the pieces cannot show is a conflict between two skills standing in different ones. Evidence:
 *In one call or in pieces — 2026-12-30*.
@@ -71,24 +71,20 @@ Where the plants show it missing too much, the rule comes back to the person.
 
 Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
 
-- **Two null cases** stand beside the eight plants, one in the entry file and one in a skill: a block
+- **Two null cases** stand beside the twenty examples, one in the entry file and one in a skill: a block
   reworded, its meaning kept. What the auditor reports as new there is a false finding, given as a rate.
 - **A conflict is counted within an arm by its two blocks, and meets the background by its blocks or by
   the sentences it quotes**, so a reworded block does not make an old conflict new.
 
-Asks the person one choice, which takes the place of item 3 of the RFC's *For /align*. The person asked on
-2026-12-30 «а почему ты думаешь, что двух достаточно? и как-то маловато примеров»: they are not enough.
-Two contradictions found show an auditor that is not broken, never one to be relied on, and eight
-invented plants leave its reach nearly unknown.
+**Some twenty examples try the auditor, those this tree really had first** *(the person, 2026-12-30: «Да,
+двадцать», having asked «а почему ты думаешь, что двух достаточно? и как-то маловато примеров»)*. Eleven
+are on record (evidence: *Contradictions this tree really had — 2026-12-30*), the doc-rule bench's three
+among them; nine are invented, for the kinds those leave out. No pass mark is set before the first run:
+each example is shown found or missed, and the person says from the list whether the auditor is relied
+on. 67 calls.
 
-- **How many examples, and from where.** Recommended: some twenty, those this tree really had first —
-  eleven are on record (evidence: *Contradictions this tree really had — 2026-12-30*), October's three
-  among them — and invented ones for the kinds they leave out. No pass mark is set before the first run:
-  each example is shown found or missed, and the person says from the list whether the auditor is
-  relied on. About 70 calls where 40 were planned. The other: the eight invented and October's three as
-  planned.
-
-Next: on the person's word, `/implement` by the RFC's stages; the ticket is Ready and AFK from there.
+Next: `/implement` by the RFC's stages. The ticket is Ready and stays HITL: the list is the person's to
+judge.
 
 That the plants are not written by who writes the auditor's text is the RFC's own choice since
 2026-12-30, with its reason there; it leans on no clause of the entry file.
