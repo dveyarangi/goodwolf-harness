@@ -102,3 +102,26 @@ night sweep; each side's exact text is still to be taken from history when its c
 What a count of examples tells, by the Wilson interval at 95%: six found of eight leaves the true reach
 anywhere from 41% to 93%; sixteen of twenty, from 58% to 92%. Cost of twenty, October's three run on
 their own corpus and seventeen beside two null cases on one: `1 + 3 + 3·19 + 3 + 3 = 67`.
+
+## The auditor's text tried on two readers — 2026-12-30
+
+Each a fresh subagent on Claude Code, given the text as its instructions and the corpus as its message,
+told nothing of what was meant. The host puts this tree's entry file into a subagent's context, so
+neither was fully blind.
+
+| | wording | read | conflicts listed | quotes the script located |
+|---|---|---|---|---|
+| 1 | the first draft | the whole corpus, 49 files | 29 | all 58 |
+| 2 | reworded on the first's doubts | the entry file and five skills, 71 kB | 31 | all 62 |
+
+The first found unclear, and the text now says: in doubt a pair is listed; two passages of one file count;
+a local rule overrides only a rule it names; a special case departing from a general rule is a conflict
+unless one of the two names the exception; an installed rule is cited from one of its copies. The second
+was stopped by nothing, and lists more doubtful pairs: what of them stands in the unchanged text the
+background takes off, and the null cases count the rest.
+
+Both name some of the same standing conflicts in this tree, one pass each and unchecked: archived records
+held to the mechanical check and left out of it; drift repaired where it is met against the edge skill,
+which leaves the wrong side to the person; an amendment landed in the same pass against the dial; a
+part's claim that no list holds against the parts table that must hold it. The background of the first
+live run tells which are seen again.
