@@ -32,32 +32,36 @@ cases and the runs declared as records, the case folder a door declared rather t
 leak check by hand. The ticket still has a self-amendment mechanism declared to own them; under
 decision 1 that declaration is the mechanism shape's.
 
-Until the bench makes that step, whether an agent may leave an instruction untried on its own is a matter
-of its autonomy, and the tree's self-improvement dial says it (decision 1). Why it is not left to an agent's sense of
-weight, in the person's words: the models do not yet write rules well, and a couple of wrong words may not
-look important and still change what an agent does.
+Until the bench makes that step, two things are told apart (decision 1). Whether instructions are tried in a
+tree at all is a setting of the tree, whatever its dial. Where they are, who may leave one untried is read
+from the self-improvement dial. Why not an agent's sense of weight, in the person's words: the models do not
+yet write rules well, and a couple of wrong words may not look important and still change what an agent does.
 
 Refused: trying load-bearing changes alone, recommended here on 2026-12-28 — it let an agent skip the trial
 unseen; and two rules landed without their words being shown, 565885b7, taken out the same hour — one
 opened *when the person says to*, which a silence satisfies.
 
-Refused too, in words and before landing: a setting of its own beside the dial, `trial`, with *no instruction
-lands untried without the person's word* — it takes the choice from the agent at every dial *(the person,
-2026-12-30: «не так. это зависит от уровня автономии же»)*.
+Refused too, in words and before landing: *no instruction lands untried without the person's word*, which takes
+the choice from the agent at every dial *(the person, 2026-12-30: «не так. это зависит от уровня автономии
+же»)*; and the dial alone with no setting — a tree could then stop trying its rules only by handing the agent
+every decision on them *(the person, the same day: «смысл ее не в том чтобы решать за человека, а в том
+проверять ли правила судьей, не важно на каком уровне автономии»)*.
 
 Waits on the person, 2026-12-30: the words of the rule. Drafted for `/skill-up`, installed there from the
-mechanism shape's rules file, −0 +4, not landed and not tried:
+mechanism shape's rules file while the setting `trial` is on, −0 +4, not landed and not tried:
 
 > An instruction is tried before it lands: one fresh subagent, told nothing of what you meant, reads it as a
 > session would and says what it would do. Leaving one untried is a decision on the rung *a rule*, however
 > small the change; for a corrected term or a plain slip, on *a wording*.
 
-The dial does the rest: at *a rule*, as here, the person decides that one goes untried; at *the method* the
+The setting is `on` or `off`, off by default, set by the person; off, the rule is absent and an instruction is
+tried when they ask. On, the dial does the rest: at *a rule*, as here, the person decides that one goes untried; at *the method* the
 agent does. The rung is fixed, never the change's own: were it the change's, an agent that took a change for a
 wording would skip the trial unseen, which decision 1 refuses. Landed, it takes the place of the line in
 `/judge`, *a rule's behaviour is tried on a fresh subagent that reads only what a session would*, which
 names no moment and was read as several subagents for a one-line change; the person handed that line to the
-role Метод *(2026-12-28, as Хранитель quotes it)*.
+role Метод *(2026-12-28, as Хранитель quotes it)*. Whether `trial` is on in this tree is asked with the words;
+recommended: on.
 
 Open: which amendments take the corpus audit, the test's other layer — every one, or only some. It is this
 question's, what the auditor reads being
@@ -78,11 +82,14 @@ since 2026-11-20; its rule lands on the word of the person.
 
 ## Decisions
 
-1. **Whether an agent may leave an instruction untried on its own is set by the tree's
-   autonomy dial; where it may not, its judgement that a change is too slight skips no trial without the person's look** *(the
+1. **Whether instructions are tried is a setting of the tree; where they are, who may leave one untried is read
+   from the autonomy dial, and an agent's judgement that a change is too slight skips no trial the dial
+   gives the person** *(the
    person, 2026-12-30: «правила стоит проверять, когда включена настройка проверки правил», «пара
    неправильных слов может не выглядеть важной, но менять поведение», «возможно за исключением мелких
    правок терминологии или починки други мелких однозначных расхождений»; then: «когда включена настройка
    проверки правил или когда я так сказал. суждение о "важности" нужно, но оно не дожно приводить к
    пропусканию проверки без моего взгляда»; and, of the rules landed: «речь как раз об уровне автономии - либо мы
-   разрешаем агенту непроверять скиллы, либо нет», «это зависит от уровня автономии же»)*.
+   разрешаем агенту непроверять скиллы, либо нет», «это зависит от уровня автономии же»,
+   «смысл ее не в том чтобы решать за человека, а в том проверять ли правила судьей, не важно на каком
+   уровне автономии»)*.
