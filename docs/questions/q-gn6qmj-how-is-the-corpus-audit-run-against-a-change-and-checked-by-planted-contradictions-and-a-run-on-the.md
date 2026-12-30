@@ -48,11 +48,18 @@ audit and tries the auditor, with its tests. The twenty examples stand under
 `docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls ran
 2026-12-30, on the person's «запускай», 22 of them twice for the host's usage limit.
 
-**Of the contradictions this tree really had the auditor found 2 of 11; of the invented, 8 of 8
-counted.** It adds some three findings to each change that the change did not bring; of two harmless
-rewordings one drew four and the other none (evidence: *The auditor tried on the twenty examples —
-2026-12-30*). Its silence on a change therefore shows nothing. What it tells of the standing text in
-every run holds conflicts that look real.
+**Of the twenty examples twelve are contradictions without dispute, and the auditor found ten of them**,
+told an eleventh that the count leaves out, and missed one. The other eight, all from the eleven this
+tree was said to have had, are arguable or none, and it found none of them: the first count, 2 of 11
+recorded and 8 of 8 invented, measured the examples too. They were read again on the person's doubt,
+2026-12-30, «а ты уверен что это настоящие противоречия?», by this session and by one fresh reader who
+knew no result (evidence: *Which of the eleven are contradictions — 2026-12-30*). Nine of the twelve are
+invented and plain, so its reach on what an amendment brings by itself stays unmeasured.
+
+It adds some three findings to each change that the change did not bring; of two harmless rewordings
+one drew four and the other none (evidence: *The auditor tried on the twenty examples — 2026-12-30*).
+Its silence on a change is no proof. What it tells of the standing text in every run holds conflicts
+that look real.
 
 The *auditor* is a kind of judge with rules of its own, and keeps its name *(the person, 2026-12-30:
 «аудитор это тип судьи со своими правилами, верно? можно продолжать звать его аудитором»)*. It is a
@@ -97,16 +104,17 @@ Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
 **Some twenty examples try the auditor, those this tree really had first** *(the person, 2026-12-30: «Да,
 двадцать», having asked «а почему ты думаешь, что двух достаточно? и как-то маловато примеров»)*. Eleven
 are on record (evidence: *Contradictions this tree really had — 2026-12-30*), the doc-rule bench's three
-among them; nine are invented, for the kinds those leave out. No pass mark is set before the first run:
+among them, three of the eleven without dispute; nine are invented, for the kinds those leave out. No pass mark is set before the first run:
 each example is shown found or missed, and the person says from the list whether the auditor is relied
 on. 67 calls.
 
 **Open, the person's: is the auditor relied on.** Four ways:
 
-1. Not yet: the same examples once more with the auditor told which text changed and asked what that
-   text contradicts, some 67 calls. The recommendation: it is told nothing of the change now, and a
-   quiet conflict is one line among some thirty.
-2. As a hint, as it is: what it finds is read, its silence is no evidence; six calls to a change.
+1. As a hint, as it is: what it finds is read, its silence is no proof; six calls to a change. The
+   recommendation since the examples were read again: it finds the plain contradictions, and its use
+   shows the rest.
+2. Not yet: the same examples once more with the auditor told which text changed and asked what that
+   text contradicts, some 67 calls. Recommended before, on the count of 2 of 11.
 3. The whole text in pieces, 199 calls or more, as laid out above.
 4. Dropped: the script leaves core, the examples stay.
 

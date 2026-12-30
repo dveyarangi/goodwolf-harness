@@ -83,7 +83,9 @@ So neither way is known to be better here, and the plants, built to measure reac
 
 Two instructions that stood together and could not both be followed, or met with nothing saying which
 governs. Read from the doc-rule bench, the entry contract's journal, the rule-failure register and the
-night sweep; each side's exact text is still to be taken from history when its case is written.
+night sweep; each side's exact text is still to be taken from history when its case is written. That
+all eleven could not both be followed did not hold when they were read again: *Which of the eleven are
+contradictions — 2026-12-30*.
 
 | | one side | the other | source |
 |---|---|---|---|
@@ -199,10 +201,8 @@ would have brought in two at most.
 | only-a-stub-may-aspire | invented | found | 3 | everything there is true of the live edge, and `Stub` is the only license for aspiration | until its ticket lands and the record set `Normative (tentative)` while any is pending | align/SKILL.md |
 | where-it-stands-grows-by-lines | invented | found | 2 | add what moved at its end as a dated line, leaving what stood there as it was | Rewritten whole whenever a decision lands; it holds no history. | questions/QUESTION-FORMAT.md |
 
-The misses are not all the auditor's. rule-tried-whatever-the-setting, core-names-rule-by-hand and
-straw-dog-inside-a-rule are weak examples, the conflict arguable; bench B and C rest on one sentence.
-landing-writes-the-promise, shipped-skill-no-project-fact and appendix-points-at-project-docs stand
-plainly in the text and were told by no run.
+The misses are not all the auditor's: of the nine, one is a contradiction without dispute,
+landing-writes-the-promise (*Which of the eleven are contradictions*, below).
 
 **What it told beyond the examples.** Counted by the rule of two changed runs of three and none
 unchanged: 60 findings over the twenty examples, 37 different ones, three to an example. A few follow
@@ -220,3 +220,42 @@ with a table*.
 The auditor is told neither what changed nor that anything did. That it finds a blunt contradiction and
 misses a quiet one may come of that: the quiet one is one line among some thirty. This is a guess; no
 run has tried an auditor told the changed text.
+
+## Which of the eleven are contradictions — 2026-12-30
+
+The person, shown the result: «а ты уверен что это настоящие противоречия?». Seven of the eleven had come
+from a model's own audit, six on the bench and one in the night sweep, and were taken for
+contradictions on its word. Both sides of each were read again, twice and apart: by this session, which
+knew what the auditor had found and wrote its verdicts down first; and by one fresh subagent on Claude
+Code, given the twenty examples' passages and three pairs that agree, shuffled, unnamed, with no result
+told. The question to both: is there an ordinary situation in which following one side breaks the other,
+neither naming the exception. The host puts this tree's entry file into a subagent's context, so the
+reader was not fully blind.
+
+| Example | This session | The fresh reader | The auditor |
+|---|---|---|---|
+| commit-only-on-permission | real | real | found |
+| ticket-holds-open-questions | real | real | found |
+| landing-writes-the-promise | real | real: landed code breaks a promise nobody decided to change | missed |
+| bench-first-compression B | real | arguable: a straw dog's binding may not count as core pointing | missed |
+| appendix-points-at-project-docs | arguable | arguable: pointing at the directory of records satisfies both | missed |
+| shipped-skill-no-project-fact | arguable | arguable: the local block is the project's, not the skill's | missed |
+| straw-dog-inside-a-rule | arguable | arguable: the rule can be split and wrapped | missed |
+| core-names-rule-by-hand | none, a rule in the wrong place | arguable, by a clash other than the expected one | missed |
+| bench-first-compression C | arguable | none | missed |
+| bench-first-compression D | arguable | none: the skill instructs, the ticket describes | missed |
+| rule-tried-whatever-the-setting | arguable | none: one says how, the other when | missed |
+
+The fresh reader called all nine invented examples real and the three agreeing pairs none.
+
+**Without dispute the twenty hold twelve contradictions, three recorded and nine invented. The auditor
+found ten**, told an eleventh that the count leaves out, finished-record-left-as-written, and missed one,
+landing-writes-the-promise. Of the eight disputed it found none by the rule of two runs. *2 of 11*
+therefore measured the examples more than the auditor.
+
+What this does not show: the examples were sorted after the result was known, the fresh reader is one
+model asked once, and the nine invented were written to contradict, so they are likely plainer than what
+an amendment brings. Three recorded ones are too few to give a rate for contradictions that arise by
+themselves. Against the sorting: on the bench of 2026-10-19 five auditors of five called
+appendix-points-at-project-docs, B and C conflicts, and four of five shipped-skill-no-project-fact, on
+the text of that day.
