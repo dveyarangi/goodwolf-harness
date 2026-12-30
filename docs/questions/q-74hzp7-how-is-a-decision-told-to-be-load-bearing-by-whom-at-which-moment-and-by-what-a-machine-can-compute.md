@@ -4,7 +4,6 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-30
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 3, last 2026-12-30T09:11Z
 
@@ -165,9 +164,13 @@ three. The fourth, the seventeen deferred, is not of the rule's kind: nothing th
 what the person refused was questions put away unanswered. The key that called it load-bearing was this session's own
 reading (evidence: *What the person said of the second result*).
 
-Next: the person is told what the seventeen were, and says what `/impact` owes a subject that is not load-bearing and
-is still theirs to decide.
-After it, whether the text lands; then what makes `/impact` run at all; then on the model.
+What the skill lacked there, by decision 7: it is told where what depends on a change of software stands, and nothing
+of where what depends on a question stands — the questions that rest on it, the plans ahead, the text waiting on its
+answer. That is told by a block installed from the questions mechanism.
+
+Next: the role that writes the questions mechanism drafts the block and puts it to the person; asked, 2026-12-30.
+Then the seventeen are tried again on the text with the block in it, and the person says whether the text lands.
+After it, what makes `/impact` run at all; then on the model.
 
 ## Decisions
 
@@ -201,5 +204,12 @@ After it, whether the text lands; then what makes `/impact` run at all; then on 
    2026-12-30, told the trial's result and, having asked what the label is, that one label on a whole of differing
    parts holds up the harmless ones with the rest, with the recommendation to mend: «хорошо». Not: landing the text
    as it is, which gains on code at once and holds up harmless work wherever a subject has several parts.
+7. What a question touches is told to `/impact` by a block installed from the questions mechanism — the user,
+   2026-12-30, having said what `/impact` is for and what a question touches, «импакт говорит что будет задето если
+   принять какое-то изменение, верно? в случае вопросов, задето будет что? будущие планы, верно?», and shown the
+   recommendation to write into `/impact` where to look at a question — the questions that rest on it, the plans, the
+   text waiting on its answer: «разумеется строчку про вопросы надо инсталлировать из механизма вопросов». Not: the
+   line written into the skill's own text. Not: `/impact` also saying whose the decision is, this session's earlier
+   proposal, withdrawn.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)
