@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
-- **lean** 2026-12-30: the auditor reads the whole corpus, a case is one folder; two choices ask the person, what counts as a finding and what the October case demands
+- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged; one choice asks the person, what the October case demands
 - **asks** the person, 2026-12-09
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 1, last 2026-12-09T01:46Z
@@ -62,6 +62,13 @@ substitution and the expected conflicts *(the person, 2026-12-30: «Да, одн
 q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test decision 12, which keeps instruction versions
 out of a case, is of replayed failures.
 
+**A finding is a conflict reported in at least two of three runs on the changed text and in none on the
+unchanged** *(the person, 2026-12-30: «cтрого и экзамен»)*, read by the agent as the strict rule with
+the plants showing what it misses. An old conflict noticed half the time passes for new about one time
+in sixteen; a new one noticed two times in five is caught about one time in three. Not: reported more
+often on the changed text than on the unchanged, which lets the old one through one time in three.
+Where the plants show it missing too much, the rule comes back to the person.
+
 Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
 
 - **Two null cases** stand beside the eight plants, one in the entry file and one in a skill: a block
@@ -69,26 +76,17 @@ Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
 - **A conflict is counted within an arm by its two blocks, and meets the background by its blocks or by
   the sentences it quotes**, so a reworded block does not make an old conflict new.
 
-Asks the person, two choices, each answerable on its own, by its number in the RFC's *For /align*:
+Asks the person one choice, item 3 of the RFC's *For /align*:
 
-3. **What the October case demands.** The bench found two of its three conflicts in five runs of five and
-   the third in two of five. Recommended: the first two must be found, a miss failing the criterion and
-   coming to the person; the third is reported and not demanded, since the bench itself found it less
-   often than not. This replaces the recommendation of 2026-12-09, all three demanded, which the
-   recommended rule of choice 4 would have failed about two times in three.
-4. **What counts as a finding.** Recommended: reported in at least two of three runs on the changed text
-   and in none on the unchanged. An old conflict noticed half the time then passes for new about one
-   time in sixteen, and a new one noticed two times in five is caught about one time in three. The
-   other: reported more often on the changed text than on the unchanged — one time in three, and about
-   four times in five.
+- **What the October case demands.** The bench found two of its three conflicts in five runs of five and
+  the third in two of five. Recommended: the first two must be found, a miss failing the criterion and
+  coming to the person; the third is reported and not demanded, since the bench itself found it less
+  often than not. This replaces the recommendation of 2026-12-09, all three demanded, which the
+  strict rule would fail about two times in three.
 
 Next: on the person's word, `/implement` by the RFC's stages; the ticket is Ready and AFK from there.
 
-Before that, one citation in the RFC is settled. That the session writing the auditor's text does not
-write the plants rests there on the entry file's rule that a builder does not stand as the case its
-work is tried on; since v160, 2026-12-28, that clause stands neither in the entry file nor in the
-skill `/judge`. Whether it was meant to go is with the role Хранитель, on
-[q-7rmmpw how-is-produced-work-gone-over-again](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md);
-the citation follows that answer.
+That the plants are not written by who writes the auditor's text is the RFC's own choice since
+2026-12-30, with its reason there; it leans on no clause of the entry file.
 
 Evidence: [q-gn6qmj](evidence/q-gn6qmj.md)
