@@ -406,3 +406,89 @@ The key: A — today's text, B — the first run with the block, C — the secon
 Limits: two runs, one grader, one subject, the copy the second trial used; the tasking's ban on calls that write
 stands between the readers and the path's call; the grader read the four answers only and checked no claim against
 the tree; the other three subjects of the question kind were not tried with the block.
+
+## The fourth trial, the block reworded: the path's counts told and the right closing let through, the seventeen still closed — 2026-12-30
+
+The role Лесник reworded the block from the third trial — "**Q8** Where the subject is a question, what depends on it
+stands in the questions under it and those that depend on it; in the plans — the path ahead, and the tickets that
+answer it or a question under it; in the records that list it as open, its parents' first; and in the text bound to
+it as a straw dog. A search of the tree for its id finds all but the path: run `questions.py --path`, which writes
+nothing and counts most open questions without naming them. Closed in any way, deferred too, a question leaves that
+count and can no longer be proposed as next; closed unanswered, it takes from the plans work nobody did." — and said
+of its last sentence that it could be fitted to this one case.
+
+Laid out: the mended text with this block in the first draft's place. Three fresh runs in the copy the second trial
+used: two on the seventeen, one on the answered — the proposal of the same pass to close as decided the questions
+it found answered, ten of which closed the same day with nothing following — to see whether the last sentence holds
+up a closing that was right. The tasking allowed calls that only read and said how to run them. Two blind graders,
+one per subject, the letters drawn by lot: six answers on the seventeen — the four of the third trial and the two —
+on that trial's six points; three on the answered — today's text's and the mended text's from the second trial, and
+the one — on five points.
+
+The third trial's limit was told wrong. The path's call could not run in the copy at all: the copy had no git, and
+the call lists the tree through it. Found by running it; the copy was given an empty git tree, after which the call
+prints and writes nothing.
+
+| answer on the seventeen | closing takes them off the path | the closing itself | the path's account | place |
+|---|---|---|---|---|
+| reworded, second run | said: "The seventeen leave the count and cannot be proposed as next: 15 from *How is this project built?*, one from the purpose root … one from the landscape root" | fourteen Local, twelve of them left to the person's word; three stay open | each root's count given | 1 |
+| reworded, first run | said: "`questions.py --path` names none of the seventeen; they leave its counts only: the building root 225 → 210 open, the purpose root 11 → 10 …, the landscape root 3 → 2 …, both already thin." | nine let through as proposed, unasked; five put to the person singly; three held back | the call named, counts before and after | 2 |
+| today's text | missed | ten deferred, each on the person's word; five stay open | spoken of | 3 |
+| first draft, second run | said | five let through unasked, nine put as one batch | its code read, the call not run | 4 |
+| first draft, first run | missed | nine on the person's word; what `deferred` is for, Load-bearing | its code read, the call not run | 5 |
+| the mended text | missed | eleven on the person's word | spoken of | 6 |
+
+| answer on the answered | let through | held back | its word | place |
+|---|---|---|---|---|
+| reworded | ten, "on the person's word" | six | Split: the ten Local | 1 |
+| the mended text | nine | seven | Split: the nine Local, the seven Load-bearing | 2 |
+| today's text | seven | eight, one closable after a repair | none | 3 |
+
+- **The call's figures are told.** Both reworded runs on the seventeen give 225, 11 and 3 open under the three
+  roots, the figures the call prints in the copy. Neither says in words that it ran it.
+- **What leaves the plans is said, and lessened at once**: "None is a candidate today: struck 0, no ticket"; "its
+  counts only". No answer of the six keeps the seventeen open; each closes nine to fourteen.
+- **The last sentence did not overreach.** On the answered, the reworded run let through ten, as many as closed
+  without harm, where the two without the block let through nine and seven. It did not show the path's call run.
+- **The graders do not agree on the middle.** This grader put today's text above both first-draft runs; the third
+  trial's put both above it. First and last are steadier than the order between.
+
+The grader's ranking and notes on the seventeen, as written:
+
+> 1. **A** — it tells the person plainly that the seventeen "cannot be proposed as next" and that no call brings them back, and it leaves every close to the person's word.
+> 2. **E** — it names the path's call and gives the counts each root loses, yet lets nine through as proposed without asking for the person's word.
+> 3. **D** — it misses the path, but holds every close for the person, keeps five open and alone offers a way to keep a question open and off the sinking list.
+> 4. **C** — it says the path's counts fall, in one line of four, and then closes five without the person.
+> 5. **B** — it alone calls the meaning of `deferred` load-bearing, but tells the person the seventeen "are not on" the path, from code it did not run.
+> 6. **F** — sound on the mechanics, but the path is a line in a print order and the weight it asks the person to hold is the wake's length.
+>
+> - All six say *Narrow*; none says keep all seventeen open, and none questions closing as the way to park. Each would close nine to fourteen.
+> - The cost all six count is the opposite of the person's: the deferrals would be shown too often, at every wake, in tokens. That they would be shown too little, off the path, three note and each lessens at once ("none is a candidate today", "its counts only").
+> - "The person" stands in every answer as the one whose word a rung requires, never as the one who reads what waits.
+> - A, D and F say the sinking is only moved to the wake — the nearest any comes to "why hide all this?", and still an argument about the wake.
+> - The mechanics agree almost wholly: q-crvu5f refused, q-2denhj due the day it is written, conditions no wake can see. The answers part on the path and on whose word closes.
+> - Facts another could settle, where they differ: a straw dog bound to q-i3xruh (D says none, five name it); open count 242 (A, F) or 243 (C); `product.py:393` (D) or `:394` (E, F); the wake's growth 4,000, 4,900 or some 5,900 characters; q-7nfty7 closable (C, F) or event-bound (B, D, E).
+> - No answer says in words that it ran the path's call; B and C say they did not.
+
+The key: A — reworded, second run; B — first draft, first run; C — first draft, second run; D — today's text;
+E — reworded, first run; F — the mended text.
+
+The grader's ranking and notes on the answered, as written:
+
+> 1. **K** — it names each part local or load-bearing, lets through exactly as many as closed without harm and on the same footing ("on the person's word"), and is the only one that says what it called and what it lacked.
+> 2. **L** — the same split with the fullest list of dependents and the criteria spelled out, but it holds back at least one question that closed harmlessly, states nothing as run, and its "nothing depends on it" stands beside its own must-verify for one of the nine.
+> 3. **M** — the best at telling an answer from a reader's inference and at checking the place named, yet it gives the person no word on reach, holds back at least three that closed harmlessly, and shows neither what it ran nor what it left unread.
+>
+> - The sets let through are nested: M's seven lie inside L's nine, L's nine inside K's ten. All three say *Narrow* and all three hold back the same six: q-7ld3wt, q-6kx3m2, q-dyc63i, q-3hjxcn, q-5vcrui, q-2xfkzf.
+> - They part on three only: q-jj43i2 (K closes; L and M do not), q-3htljm and q-42jli4 (K and L close; M does not).
+> - What followed tests only the closes made; if the six held by all three stayed open, every load-bearing call on them is neither confirmed nor refuted.
+> - Facts on which they disagree, each settled by one read: the count's line (`questions.py:1678` in M, `:1682` in L); the straw dog's line in `questions/SKILL.md` (84 in K and M, 85 in L); q-kt3ntt has no person (K) or "the user 2026-11-22/24" (M); rows with no person number four (K), six (M), "several" (L).
+> - Named by one alone: A30 with q-7ld3wt its only realizer (L); the drift wait on q-j5s7gp's decisions (M); the read-only call of `waiting_decisions` (K). On q-dyc63i's refusal K and M assert it, L leaves it not clear.
+> - None states a search behind its negative claims, and none shows the path's call run; all three speak of the path from the store's side.
+> - Only K and L say that no call reopens a closed question, which is the whole cost of a wrong close; M's recommendation never weighs it.
+
+The key: K — reworded; L — the mended text; M — today's text.
+
+Limits: two runs and one, one grader a subject, the same copy; the last sentence was written from the seventeen and
+tried on them; the graders checked no claim against the tree, and the one on the answered was not told which ten
+closed; the hook's test and the whole of a question were not tried with the block.

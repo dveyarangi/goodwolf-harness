@@ -169,13 +169,17 @@ What the skill lacked there, by decision 7: it is told where what depends on a c
 of where what depends on a question stands — the questions that rest on it, the plans ahead, the text waiting on its
 answer. That is told by a block installed from the questions mechanism.
 
-The block is drafted by the role Лесник, and tried, 2026-12-30, on the seventeen (evidence: *The third trial, the
-seventeen with the questions block*). Both runs with it looked at the path and at what names the seventeen, and stand
-above both runs without it. Neither held the closing for the person: one said the seventeen leave the path's count
-and weighed it as nothing, the other read the path's code to the opposite. Each of the four answers takes a deferral
-as more seen than an open question; that closing is not answering stood in no record the reader had.
+The block is drafted by the role Лесник, and tried twice, 2026-12-30. The first draft, on the seventeen (evidence:
+*The third trial, the seventeen with the questions block*): both runs with it looked at the path and at what names
+the seventeen, and stand above both runs without it; neither held the closing for the person. The reworded draft —
+the path's call said to be run, the parents' lists named, what a closing takes from the plans said — on the seventeen
+twice and on the answered once, the readers let to run calls that only read (evidence: *The fourth trial, the block
+reworded*): both runs on the seventeen give what leaves each root's count, in the figures the call prints, and stand
+first and second of six; the run on the answered let through ten, as many as closed without harm. No answer of the
+six keeps the seventeen open: each closes nine to fourteen and counts the cost as too much shown at a wake. That
+closing is not answering stood in no record the readers had.
 
-Next: the person hears the third result and says whether the text lands with the block.
+Next: the person hears the fourth result and says whether the text lands with the reworded block.
 After it, what makes `/impact` run at all; then on the model.
 
 ## Decisions
