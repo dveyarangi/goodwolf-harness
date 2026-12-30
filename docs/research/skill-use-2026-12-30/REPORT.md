@@ -56,8 +56,13 @@ Beside the first reading's lines from 2026-11-01:
   file not at all.
 - **In every other session the skill was in context**, 28 rows, 26 of them as a load carried
   across a compaction: ten compactions old or more in 17 rows of 2 transcripts, four to nine in 5
-  of 2, two or three in 2 of 2, one in 2 of 2. The first reading named this load — "the skill in
-  context, read long before" — as what the keeper's two slips happened under.
+  of 2, two or three in 2 of 2, one in 2 of 2. A carried load is the skill's text put back whole by
+  the host after the summary: in the taker's own log `/commit` and `/recall` return at their
+  files' length after each of ten compactions. What is old in it is the invocation, not the text;
+  the host's documentation gives it a budget, the most recently invoked skills first, so one
+  invoked long ago among many may be dropped — and is then counted here as absent, not carried.
+  The first reading named this load — "the skill in context, read long before" — as what the
+  keeper's two slips happened under.
 - **A commit** is made with `/commit` in context more than half the time where it was one time in
   eight, all of it carried; the 45 rows with neither are 4 standing sessions' and 2 short ones'.
 - **Instruction files written through the shell**, found by a pattern's guess and kept out of the

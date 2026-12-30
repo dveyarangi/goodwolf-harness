@@ -38,8 +38,8 @@ the first reading cannot be taken again.
 - In every other session the skill was in context, 26 times of 28 as a load the host carried
   across a compaction, most of them ten compactions old or more: 72 % of all, where it was 45 %.
 - `/commit` is in context at 58 % of commits, where it was 12 %.
-- The cut made roles, not short sessions: each role is one long conversation, so the load a short
-  session would not have is now the usual one.
+- The cut made roles, not short sessions: each role is one long conversation, so a skill is mostly
+  in context as the host put it back after a compaction — its text whole, its invocation old.
 
 **Open**: whether the guard is built on this reading — the person's, on the rung *a product
 slice*; Claude Code alone is read — Codex and Cursor record a skill's load differently; no reading
