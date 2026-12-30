@@ -4,7 +4,6 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-30
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 3, last 2026-12-30T09:11Z
 

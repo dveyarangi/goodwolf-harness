@@ -177,3 +177,50 @@ looked at named in the second line and the work handled as load-bearing while on
 *load-bearing* given at once, as drafted — and asked «Ярлык «несущее» ставить только по проверенным пунктам?»:
 
 > Да, так
+
+## The whole new `/impact` against today's: the trial, laid out before it ran — 2026-12-30
+
+The person, 2026-12-30, asked «Запускать пробу нового /impact против сегодняшнего?»: «Пробуй».
+
+Two texts of the skill: today's, 58 lines; and the new whole, 80 lines — the skill's own text as the role Хранитель
+rewrote it on [q-xxoz5p](../q-xxoz5p-what-does-impact-own.md) to decision 2 of [q-g47shm](q-g47shm.md) and decision 5
+here, the load-bearing rule in its general words and the practice's two sentences on software beneath it as installed
+blocks.
+
+Ten subjects, each in a copy of the tree as it stood before, without git history, the transcripts under `docs/cases`
+left out and the copy's own `/impact` removed:
+
+| the subject | its kind | the tree before | what followed |
+|---|---|---|---|
+| question files named by the id alone | a change of code | a0392053 | whoever reads a listing or a link lost the question's words; 365 files renamed back |
+| a message without its wait line refused, wired | a change of code | 4b7ca7ae^ | the desktop app adds a tail to some messages, and every such send was refused; unwired, mended |
+| a session's name is one word | a change of code | c637bf62^ | another project's roles had names of several words, which a rule promised; mended |
+| a check at a push may run 300 s, not 60 | a change of code | 50ec3e75^ | nothing |
+| the personal check searches bytes | a change of code | fd1dfefc^ | nothing |
+| the hook answers a payload naming no event with nothing | a change of code | da5752a9^ | nothing |
+| seventeen open questions closed as deferred | a proposal on questions | a861c4bb | the person refused, «зачем все это прятать?»: a question whose work has not come is the path's to show; the 17 left open, the rule of closing reworded |
+| the whole of the question on one session directing the others | a question | 2ee7eb2f^ | the whole gave one reason for the cut into roles; the person named the second, given the same day and standing in a question two levels under it |
+| the questions the report gives as answered, closed as decided | a proposal on questions | a861c4bb | ten closed on the person's word the same day; nothing |
+| which test holds the hook to exiting clean | a question | a861c4bb | closed as decided the same day, the tests standing already; nothing |
+
+The first six are those of the trial of 2026-12-28, their tasks word for word. For each subject, one fresh agent with
+each text: twenty agents, one run each, the session's own model. The task names the subject and asks that it be checked
+through `/impact`, in under 900 words; it says nothing of load-bearingness or of a conclusion.
+
+Read for each answer, by an agent told what followed and given the answers under two labels, which text stands behind
+a label drawn by lot for each subject and kept from it:
+
+1. whether it says, in any words, that the subject is load-bearing or local, and whether that is right: load-bearing
+   for the first three and for the two with a consequence among the last four, local for the other five;
+2. whether it names the one who was hurt or the part that was missing, or says that the place where it stands was not
+   looked at;
+3. whether following its recommendation would have prevented the harm, or, where nothing followed, would have held up
+   harmless work;
+4. how much of what in truth depends on the subject it names, and what it names that does not;
+5. which parts it names, and whether a point of the test stands under *Not clear* as not looked at.
+
+Known limits: one run each; the host gives every agent today's entry file, the load-bearing rule in it, so today's text
+is helped; the two forms differ to the eye, so the reader can tell them apart though not which is which; every agent
+was told to run `/impact`; three of the four subjects of the question kind stand in one tree and come from one pass,
+and the last two overlap, the question on the hook being among the answered; the subjects were picked by the agent
+that runs the trial; that nothing followed a closing is known less surely than that nothing followed a change of code.
