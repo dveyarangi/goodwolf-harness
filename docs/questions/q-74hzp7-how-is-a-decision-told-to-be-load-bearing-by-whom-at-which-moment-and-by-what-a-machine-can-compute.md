@@ -79,17 +79,19 @@ person*). So the drafted text is not to land as it stands.
 ```
 In software, what depends on the subject stands also in code and its composition, in product and
 API behavior, and in tests, fixtures and what reads them as reference. A boundary is also a
-service, a store or an API. That docs, code and tests share an assumption does not prove it.
+service, a store or an API.
 ```
 
-Proposed beside that layout in the same reply, and not named in the question the person answered, so shown to them again
-in the text:
+  Its third sentence, that docs, code and tests sharing an assumption does not prove it, is taken out,
+  2026-12-30: the skill's own text now says it of every record. Nothing on depth is added: software's rules of it
+  stand already, and what a part becomes in software is
+  [01-0010.0080 impact-recommends-the-works-shape](../tickets/01-0010.0080-impact-recommends-the-works-shape.md)'s.
 
-- a part is split off where it can be decided and checked on its own; the splitting stops where nothing in the part is
-  unclear, or it is one decision — by the person's word of 2026-12-30 a question of its own, researched before it is
-  worded, [q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md);
-- a part's complexity is the conclusion's own first two lines said of it: load-bearing or local, and what is not clear
-  in it. No scale beside them.
+**Decided, the person, 2026-12-30**, on
+[q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md)
+when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop, decision 1: what `/impact` says of
+splitting — the seam, the order, each part judged as the whole was, and the practice's rules saying what a part
+becomes and how far it is cut. The skill's text carries it, reworded by the role Хранитель the same day.
 
 Held for the text too: a point of the test not looked at makes the work *load-bearing*, what else is unsettled does
 not, by answer A12 of [the product document](../product.md), *doubt counts as load* (evidence: *What was left unclear in
@@ -125,8 +127,9 @@ The three texts are drafted, 2026-12-30: the skill's own on
 [q-6mgwvv](q-6mgwvv-are-the-meta-principles-a-mechanism-of-their-own-and-what-record-do-they-keep.md), the practice's
 above.
 
-Next: what q-g47shm when-is-a-piece-of-work-split brings back is told to the person; then the three texts, put together
-with the line on splitting as that leaves it, shown whole and tried. Nothing waits on the person until then.
+Next: the three texts are shown to the person whole, as one `/impact`, with what is still theirs to decide in it —
+the point not looked at, and where the rule's section stands in the entry file; on their word, the trial. Nothing
+waits on the person until it is shown.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions

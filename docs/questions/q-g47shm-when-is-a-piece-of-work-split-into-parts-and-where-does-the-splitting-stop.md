@@ -66,8 +66,9 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the role Хранитель words the four in the skill's text; then `/impact` is shown to the person whole — the
-skill's text, the load-bearing rule in general words, software's block — and tried before anything lands.
+Next: the skill's text carries the four, reworded by the role Хранитель, 2026-12-30; `/impact` is shown to the
+person whole — the skill's text, the load-bearing rule in general words, software's block — and tried before
+anything lands.
 
 ## Decisions
 
