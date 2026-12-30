@@ -2420,6 +2420,17 @@ where none does, the same check reads the reply after the fact and the wake repo
 found. The reply's form is another role's zone, and the check goes there by message; put to the
 person before it is built, at the dial.
 
+**Struck 2026-12-30 — waiting decisions named by nothing at all.** A reply of the session that keeps
+a reply's form closed with *«Нового решения от вас этот ход не требует, прежние ждут, как ждали»*,
+naming none of the decisions that waited. The person: *«что за решения ждут?»* No number and no row of
+the product document stood in it: the check proposed above would pass it. What follows for the
+amendment waits on the person's choice on q-3spsj5
+what-keeps-a-reply-from-naming-to-the-person-by-a-number-or-a-label, put to them by the role Голос.
+
+**Source**
+
+- Claude Code · Opus 5.6 · 2026-12-30T00:32Z
+
 ## 80. A rule landed the same day read as leave to commit other sessions' work — 2026-10-25
 
 **Source cases, retrospective extraction:**
