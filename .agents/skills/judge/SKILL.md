@@ -26,8 +26,8 @@ themselves — a screen, a page, a picture — whether or not the rules above as
 it is `judge`; `inject_rules.py --settings` prints the value in force. The person's word moves it for
 the work at hand; a word that only asks to look is `first`.
 
-- `look=judge` — a judge where the rules above ask one, and nobody else.
-- `look=after` — a judge, then the person: show them what it looked at and its verdict, and wait for theirs, which overturns it.
+- `look=judge` — a judge where the rules above ask one; `look` adds nobody.
+- `look=after` — a judge, due by the rules above or not, then the person: show them what it looked at and its verdict, and wait for theirs, which overturns it.
 - `look=first` — the person: open the thing to them, start no judge of what they can see, and wait; their verdict closes the work.
 
 A load-bearing decision in the same work keeps its judge.
