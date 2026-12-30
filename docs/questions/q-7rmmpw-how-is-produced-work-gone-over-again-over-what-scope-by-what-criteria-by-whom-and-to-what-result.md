@@ -98,13 +98,15 @@ them: a setting `look` of three values — the judge alone, the judge and then t
 first — read by a section of `/judge`. Taken *(decision 4)*: the section stands in `/judge`, as a straw
 dog of this question. The setting's row — its values, `judge` where a project has not set it, set by
 the person — is declared by the mechanism shape's rules file since 4e0b0820, the role Метод's, until
-`/judge` has a mechanism to take it. The section does not say where the value in force is read:
-`inject_rules.py --settings` prints it *(Метод, 2026-12-30)*; that goes into its mend.
+`/judge` has a mechanism to take it.
 The section landed untried and was tried after, the same day, on one fresh reader in nine situations.
-It reads two ways on its main point: whether the setting only chooses who judges work a judge is due
-for, or brings all work the person can look at into judging. It is silent on an unset setting, on what
-the person's word moves it to, on whether the close waits for the person, and on a load-bearing
-decision's judge where the person looks first. Its mend waits on the person.
+It read two ways on its main point: whether the setting only chooses who judges work a judge is due
+for, or brings all work the person can look at into judging. The person took the second *(decision
+4)*, and the section is mended to it: it says the unset value and where the value in force is read,
+`inject_rules.py --settings` *(Метод, 2026-12-30)*, that the close waits for the person, and that a
+load-bearing decision in the same work keeps its judge. The mend was tried before it landed, on one
+fresh reader in nine situations, who read the second reading; one wording was mended after — what
+the person's word moves the setting to where it only asks to look.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
@@ -149,8 +151,11 @@ decisions wait on the person.
    looked at and its verdict, theirs overturning it; the person first, the thing opened to them and no
    judge started. The person's word moves it for the work at hand *(the user, 2026-12-30: «лук
    записывай», to the section shown them whole; before it «это рычажок» and «это настройка проекта а не
-   ежеминутные вопросы»)*. Not: a rule that the person judges where they say so; nor an offer before
-   each judge. → [`/judge`](../../.agents/skills/judge/SKILL.md), *When the person judges*.
+   ежеминутные вопросы»)*. It reaches all work that changes what the person can look at, whether or
+   not a judge is due for it *(the user, 2026-12-30: «Второе чтение. look касается всего, на что вы
+   можете посмотреть», of the two readings a fresh reader found in the section)*. Not: a rule that the
+   person judges where they say so; nor an offer before each judge; nor a setting that only chooses
+   who judges work a judge is already due for. → [`/judge`](../../.agents/skills/judge/SKILL.md), *When the person judges*.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its

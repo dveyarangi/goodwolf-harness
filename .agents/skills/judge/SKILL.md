@@ -21,12 +21,16 @@ Other work closes unjudged.
 <straw-dog question="q-7rmmpw">
 ## When the person judges
 
-`look`, the project's setting, says who judges work the person can look at themselves — a screen, a
-page, a picture. The person's word moves it for the work at hand.
+`look`, the project's setting, says who judges work that changes what the person can look at
+themselves — a screen, a page, a picture — whether or not the rules above ask a judge for it. Unset,
+it is `judge`; `inject_rules.py --settings` prints the value in force. The person's word moves it for
+the work at hand; a word that only asks to look is `first`.
 
-- `look=judge` — the judge alone.
-- `look=after` — the judge, then the person: show them what it looked at and its verdict; theirs overturns it.
-- `look=first` — the person: open the thing to them and start no judge; their verdict closes the work.
+- `look=judge` — a judge where the rules above ask one, and nobody else.
+- `look=after` — a judge, then the person: show them what it looked at and its verdict, and wait for theirs, which overturns it.
+- `look=first` — the person: open the thing to them, start no judge of what they can see, and wait; their verdict closes the work.
+
+A load-bearing decision in the same work keeps its judge.
 </straw-dog>
 
 ## Starting one
