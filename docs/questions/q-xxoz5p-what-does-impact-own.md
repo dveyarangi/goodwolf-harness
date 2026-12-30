@@ -87,10 +87,11 @@ Three lines, each opening with its label.
 
 **Load-bearing** or **Local**, one label of the two — of what the subject decides or could break,
 by the points of the test below that were looked at: the counter-test's answer with what shows it,
-then each such point as `holds` or `no`, a `holds` with what shows it.
+then each such point as `holds` or `no`, a `holds` with what shows it. A subject split into more
+than one part takes neither label: **Split**, and nothing more — its parts carry them.
 **Not clear** — each point of the test not looked at, and what the pass could not settle;
 `nothing` where there is none. While it names a point of the test, the work is handled as
-load-bearing work is.
+load-bearing work is. Of a split subject, only what no part's own line holds.
 **Parts** — the parts to split it into, each with its own first two lines; `one part` where it is
 not split.
 ```
@@ -101,13 +102,19 @@ as it is.
 What it takes out of the skill as it stands: the list of places to check — code and composition,
 product and API behavior, tests and fixtures, RFCs — which is the practice's block's; and the name
 of another mechanism's skill. What it adds: the five things asked of the subject, two sentences on a
-part, and the conclusion. The body is 37 lines of text for today's 36.
+part, and the conclusion. The body is 38 lines of text for today's 36.
 
 Decided on q-74hzp7, decision 5, 2026-12-30: a point of the test not looked at does not give the
 label — «Да, так», to «Ярлык «несущее» ставить только по проверенным пунктам?». The first line labels
 by the points looked at; *Not clear* names the rest, and while it names one the work is handled as
 load-bearing work is. The draft's conclusion is rewritten to it; nothing of the draft waits on the
 person but the whole, shown again, and its trial.
+
+Decided on q-74hzp7, decision 6, 2026-12-30: the text is mended before it lands — «хорошо», to the
+trial's result told with the recommendation to mend. Where the subject is split into parts,
+load-bearing or local is said of each part and not of the whole. The conclusion's first line says
+**Split** of such a subject and nothing more, and its *Not clear* holds only what no part's own
+does; a subject of one part is concluded as before.
 
 The conclusion was tried before the division (evidence: *The closing section tried in two wordings —
 2026-12-27*; [q-74hzp7](evidence/q-74hzp7.md), its evidence: *The trial's result: the verdict is
@@ -127,7 +134,8 @@ rightly; on four subjects of the question kind it labelled three wrongly — twi
 label of its widest part while most parts under it were rightly Local, once Local with the project's
 path not looked at. What that may ask of this text: the first line's label where the parts differ.
 
-Next: nothing lands. The role Практика puts the result to the person and sends their words here;
-landing the skill's own text is the role Хранитель's, once the person has said so.
+Next: nothing lands. The role Практика assembles the whole again and tries the four subjects of the
+question kind on it, then sends the person's words here; landing the skill's own text, a fresh
+reader first, is the role Хранитель's, once the person has said so.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)
