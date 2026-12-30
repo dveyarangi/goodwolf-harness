@@ -18,6 +18,17 @@ rules may change it.
 
 Other work closes unjudged.
 
+<straw-dog question="q-7rmmpw">
+## When the person judges
+
+`look`, the project's setting, says who judges work the person can look at themselves — a screen, a
+page, a picture. The person's word moves it for the work at hand.
+
+- `look=judge` — the judge alone.
+- `look=after` — the judge, then the person: show them what it looked at and its verdict; theirs overturns it.
+- `look=first` — the person: open the thing to them and start no judge; their verdict closes the work.
+</straw-dog>
+
 ## Starting one
 
 - The judge is a subagent you start.

@@ -89,9 +89,10 @@ offered before a judge is started on work the person can look at, unless the pro
 answer for its kind.
 Of the offer, the person: «это настройка проекта а не ежеминутные вопросы» — the lever is a setting
 of the project, met where a project's settings are shown, and nothing is asked at each judge. Put to
-them, undecided: a setting of three values — the judge alone, the judge and then the person, the
-person first — read by a section of `/judge`; its row needs a rules file to declare it, and `/judge`
-has no mechanism yet.
+them: a setting `look` of three values — the judge alone, the judge and then the person, the person
+first — read by a section of `/judge`. Taken *(decision 4)*: the section stands in `/judge`, as a straw
+dog of this question. The setting's row — its values, `judge` where a project has not set it, set by
+the person — is declared by no rules file yet, `/judge` having no mechanism; asked of the role Метод.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
@@ -130,6 +131,14 @@ decisions wait on the person.
    word to land; asked whether to take it out, they kept it, the text still being edited: «Оставить,
    правим дальше» *(the user, 2026-12-28)*. → [the entry file](../../AGENTS.md), *The builder does not
    judge*, and [`/judge`](../../.agents/skills/judge/SKILL.md).
+
+4. Who judges work the person can look at themselves — a screen, a page, a picture — is a setting of
+   the project, `look`, of three values: the judge alone; the judge and then the person, shown what it
+   looked at and its verdict, theirs overturning it; the person first, the thing opened to them and no
+   judge started. The person's word moves it for the work at hand *(the user, 2026-12-30: «лук
+   записывай», to the section shown them whole; before it «это рычажок» and «это настройка проекта а не
+   ежеминутные вопросы»)*. Not: a rule that the person judges where they say so; nor an offer before
+   each judge. → [`/judge`](../../.agents/skills/judge/SKILL.md), *When the person judges*.
 
 **An observed case, 2026-10-08: the front page reviewed by outside agents.**
 [The record](../research/front-page-review-by-outside-agents-2026-10-08.md) describes it. Its
