@@ -7,7 +7,7 @@
 - **rung** self-improvement: a rule
 - **lean** the user, 2026-11-21: perhaps one research mechanism with /discover — the lean of q-uj5v4t
 - **opened** 2026-10-10T01:53:32Z
-- **struck** 0, last 2026-10-04T07:23Z
+- **struck** 1, last 2026-12-30T00:34Z
 
 ## Where it stands
 
@@ -20,7 +20,10 @@ to split the work into and the complexity expected of each (decision 1, 2026-12-
 load-bearing stands in it as a copy the installer puts there, the mechanism shape's to write
 (decision 2); and the skill is divided — what is general is core's, software's rules a block the
 practice mechanism installs (decision 3, 2026-12-30). The closing section drafted before that, added
-to the skill as it stood, does not land as it stands.
+to the skill as it stood, does not land as it stands. And on q-g47shm
+when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop, decision 1, 2026-12-30:
+what the skill says of splitting, four points — the draft's paragraph on it is reworded to them; core
+holds no rule of where the splitting stops and no number, the practice's rules saying it.
 
 The skill's own text, drafted 2026-12-30 in no words of software's. The role Практика puts it
 together with the two blocks, shows the person one whole `/impact` and tries it against today's, on
@@ -57,9 +60,11 @@ Agreement among the records that describe the subject does not prove them right.
 Challenge the subject too: does it answer a demonstrated need? can it be narrower? does it bring a
 general shape, and if so, which second, materially different case justifies it?
 
-Split a part off where it can be decided and checked on its own. Stop where nothing in a part is
-unclear, or it is one decision. A part's complexity is the conclusion's first two lines said of
-that part, with no scale beside them.
+Split a part off only where it can be decided and checked without the others; what rests on shared
+choices stays together. A part that builds on another starts from that one checked; where the next
+part cannot be seen yet, name only the nearest. Judge each part as the whole was: the conclusion's
+first two lines said of it, with no scale beside them. What a part becomes and how far it is cut
+further, the practice's rules say.
 
 The assessment is these five sections and nothing else. That governs its shape, never the turn:
 called from another skill, hand them back and carry on with the step that called.
@@ -94,11 +99,10 @@ as it is.
 
 What it takes out of the skill as it stands: the list of places to check — code and composition,
 product and API behavior, tests and fixtures, RFCs — which is the practice's block's; and the name
-of another mechanism's skill. What it adds: the five things asked of the subject, where a part is
-split off and where the splitting stops, and the conclusion. The body is 38 lines of text for today's 36.
+of another mechanism's skill. What it adds: the five things asked of the subject, the paragraph on
+splitting, and the conclusion. The body is 40 lines of text for today's 36.
 
-In it and undecided by the person, each shown to them in the text: where a part is split off and
-where the splitting stops; a part's complexity as the first two lines said of it; and that a point
+In it and undecided by the person, shown to them in the text: that a point
 of the test not looked at makes the work load-bearing — the role Практика's reading of answer A12 of
 the product document, *doubt counts as load*, in place of its earlier one.
 
