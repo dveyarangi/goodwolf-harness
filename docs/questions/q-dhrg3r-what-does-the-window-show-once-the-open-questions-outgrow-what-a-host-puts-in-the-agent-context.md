@@ -26,8 +26,9 @@ The window's head, what a session acts on inside the first 2,000 characters, is 
 (the user, 2026-12-27).
 
 The wake, cut by the same cap, takes the same form, as a ticket of its own (the user, 2026-12-30): [q-6e2hxz](q-6e2hxz-what-does-a-session-read-first-at-its-wake-so-that-what-it-acts-on-stands-inside-what-the-host-shows.md)
-what-does-a-session-read-first-at-its-wake. It no longer repeats the window, so a chat that holds only a wake's head is
-no longer told that a window it never saw has not changed (seen 2026-11-25).
+what-does-a-session-read-first-at-its-wake. Not built yet: today's wake still repeats the window, and a chat that holds
+only the wake's head is told that a window it never saw has not changed (seen 2026-11-25). Built, the wake leaves the
+window out, and that ends.
 
 Open: what must be acted on beyond what the window shows, which waits on
 [q-2ng6nb](q-2ng6nb-which-session-puts-a-question-that-asks-the-person-and-how-is-it-known-that-it-was-put.md);
