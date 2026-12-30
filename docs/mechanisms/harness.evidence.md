@@ -133,7 +133,8 @@ An outside audit found an install clone the source whole, and twice: the running
 the incoming one the source's address, not its clone. Measured from GitHub: 56.9 MB a clone, of
 which core is 2.2 MB. The clone now leaves file contents out, what ships is fetched in one trip —
 3.7 MB, the same 134 files — and the incoming installer reads the same clone; an incoming installer
-older than this clones for itself, as before. An install from GitHub end to end was not timed.
+older than this clones for itself, as before. An install from GitHub into an empty tree, run at
+`6c51294a`, made one clone and arrived.
 
 - **`git archive` over such a clone.** It fetched the missing contents one object at a time and
   had not finished after 100 seconds. The missing ones are listed, fetched together, and read with

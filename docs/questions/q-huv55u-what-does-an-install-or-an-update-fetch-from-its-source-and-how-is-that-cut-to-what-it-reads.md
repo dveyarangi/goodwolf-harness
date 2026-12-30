@@ -21,6 +21,6 @@ files. One fetch took 11 s before and 9 s after. An incoming installer older tha
 not know the loan and clones for itself, as before. A source that cannot leave contents out sends
 them all, as before.
 
-Not run: a whole install from GitHub with both installers new; the tests cover it from a local
-source. What was tried and refuted on the way is in the harness's evidence
+A whole install from GitHub into an empty tree, both installers new, run at `6c51294a`: one clone,
+every gate passed, 35 s on a loaded machine. What was tried and refuted on the way is in the harness's evidence
 ([harness.evidence.md](../mechanisms/harness.evidence.md)).
