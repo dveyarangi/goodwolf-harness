@@ -25,7 +25,7 @@ in it: it comes whole at the first message. Drawn in the evidence of
 
 It is built once the questions carry their roles; before that, 34 of the 45 waits it would count for others stood on questions no role is marked on.
 
-Open: how the path ahead finds a milestone's work, [q-jg5zay](q-jg5zay-by-what-does-the-wake-find-the-work-of-a-milestone-by-what-the-milestones-question-depends-on-or-by-the.md)
+The path ahead takes a milestone's work from the roadmap: what the milestone's question depends on, [q-jg5zay](q-jg5zay-by-what-does-the-wake-find-the-work-of-a-milestone-by-what-the-milestones-question-depends-on-or-by-the.md)
 by-what-does-the-wake-find-the-work-of-a-milestone.
 
 ## Decisions
