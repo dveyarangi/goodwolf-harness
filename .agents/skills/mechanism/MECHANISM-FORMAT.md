@@ -94,8 +94,7 @@ it, in file order, each a paragraph opening with its id, into the section the an
 **R1** Check a record-bearing mechanism's records with its maintainer script — format never
 content, live rows only. Where the script is missing, write it: that is the maintenance.
 
-**R2** Compare a mechanism against what governs it with line endings normalised, its evidence
-excluded, and installed blocks excluded.
+**R3** Move story out of a doc into its evidence.
 </installed>
 ```
 

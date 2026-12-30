@@ -154,3 +154,14 @@ entries naming rules in words left out: Q1 9, S9 8, M2 4, Q6 4, S10 4, Q2 4, L13
 mechanism shape's, R5 2, R6 2, R4 1, R9 1, and R1, R2, R3, R7 none. The register names the rules in play in
 every entry, so a rule's failures are read from it on request; `rule_failures.py` takes `--check` alone today.
 No record anywhere says that a rule fired.
+
+## R2 cut — 2026-12-30
+
+The person, shown R2 whole with its cut as `−10 +0`: «Вычеркнуть». Removed from
+`mechanism-shape.rules.md` and, by the installer, from the block in `.agents/skills/maintain/SKILL.md`; the
+example block in `MECHANISM-FORMAT.md` that quoted R1 and R2 now quotes R1 and R3. No reader was asked to try
+anything: no instruction's text landed. `inject_rules.py --check` and `mechanisms.py --check` report nothing;
+the tests of the installer, the maintenance script and the mechanisms check pass.
+
+Three comments still name R2, in scripts of other zones, each sent to its session: `maintain.py`, in
+`_skill_files` and `_authored`, the maintenance's; `harness.py`, in `_differs`, the harness mechanism's.

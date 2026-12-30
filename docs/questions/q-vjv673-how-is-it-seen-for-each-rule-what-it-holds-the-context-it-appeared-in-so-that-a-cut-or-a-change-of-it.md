@@ -39,8 +39,9 @@ judge (decision 2). It holds more than the reason (decision 5). Open is where it
 **Rules that say what a script does.** The person, 2026-12-30: a rule should not hold that a checkout changes line
 endings. The survey of the eighty rules found one rule that is a script's work whole, R2 *a mechanism is compared
 against what governs it*, five rules with a clause of that kind, and ten with a mechanism behind them or one that
-could be: [evidence](evidence/q-vjv673.md#which-rules-a-script-already-holds--the-survey-of-2026-12-30). Waits on
-the person: whether R2 is cut whole. The clauses in other zones go to their sessions on the person's word.
+could be: [evidence](evidence/q-vjv673.md#which-rules-a-script-already-holds--the-survey-of-2026-12-30). R2 is cut
+whole (decision 6); the mechanism shape's rules are R1 and R3 to R9. The clauses in other zones go to their
+sessions on the person's word, not yet given.
 
 **What the sources give.** Nine rules of the mechanism shape were restored, 2026-12-30: nearly every condition
 has its reason written somewhere, in tickets, the mechanism spec and the rule-failure register, and seldom in
@@ -79,7 +80,7 @@ kept elsewhere, needs no installer and parts the rule from its reason. What the 
 `inject_rules.py`: a target names its heading, a file holds one block of a mechanism under each such heading
 where today it holds one in all, and a rule with one target may carry a link, which every body is refused today.
 
-**The move**, whichever the place: the mechanism shape's nine rules first, then the other rules, each session
+**The move**, whichever the place: the mechanism shape's rules first, then the other rules, each session
 restoring its own zone's; then the skills. The entry file's own 47 passages and the 156 of eleven
 skills no mechanism owns have no rules file to stand in until they have an owner.
 
@@ -118,5 +119,8 @@ outcome.
    person, 2026-12-30: «речь же не только о том что правило держит... еще о том насколько оно надежно, например, и
    есть ли у него механическая поддержка и возможна ли его заменить ею полностью - как отметка для будущей работы
    (например line endings normalised), возможно ссылки на историю провалов или срабатываний»)*. In what form: open.
+6. **R2 *a mechanism is compared against what governs it* is cut whole: what it said, `maintain.py` does** *(the
+   person, 2026-12-30: «"Windows меняет концы строк" не должно держаться правилом в принципе, мне кажется», then,
+   shown the rule whole and its cut, «Вычеркнуть»)*. Its id is not given to another rule.
 
 Evidence: [q-vjv673](evidence/q-vjv673.md)

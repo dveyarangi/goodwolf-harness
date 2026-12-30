@@ -35,16 +35,6 @@ Check a record-bearing mechanism's records with its maintainer script — format
 content, live rows only. Where the script is missing, write it: that is the maintenance.
 </rule>
 
-## R2 — a mechanism is compared against what governs it
-
-- **target** `.agents/skills/maintain/SKILL.md`
-- **authority** the user, 2026-09-07
-
-<rule>
-Compare a mechanism against what governs it with line endings normalised, its evidence
-excluded, and installed blocks excluded.
-</rule>
-
 ## R3 — story leaves the doc
 
 - **target** `.agents/skills/maintain/SKILL.md`
