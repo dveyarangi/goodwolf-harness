@@ -87,6 +87,11 @@ same day: «это как раз таки что-то что персон дол
 lever is the agent's to offer, not the person's to remember. Put to them, undecided: the look is
 offered before a judge is started on work the person can look at, unless the project's local rules
 answer for its kind.
+Of the offer, the person: «это настройка проекта а не ежеминутные вопросы» — the lever is a setting
+of the project, met where a project's settings are shown, and nothing is asked at each judge. Put to
+them, undecided: a setting of three values — the judge alone, the judge and then the person, the
+person first — read by a section of `/judge`; its row needs a rules file to declare it, and `/judge`
+has no mechanism yet.
 
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
