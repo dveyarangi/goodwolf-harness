@@ -6,7 +6,6 @@
 - **owner** [01-0019.0070 every-amendment-is-tested-before-it-lands](../tickets/01-0019.0070-every-amendment-is-tested-before-it-lands.md)
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: minted as its slice of 01-0019, Planned
-- **asks** the person, 2026-12-28
 - **opened** 2026-10-26T15:07:48Z
 - **struck** 2, last 2026-12-29T23:43Z
 
@@ -47,9 +46,11 @@ the choice from the agent at every dial *(the person, 2026-12-30: «не так.
 every decision on them *(the person, the same day: «смысл ее не в том чтобы решать за человека, а в том
 проверять ли правила судьей, не важно на каком уровне автономии»)*.
 
-The words of the rule are accepted *(the person, 2026-12-30: «правило ок»)* and tried as they stand on one
-fresh reader, which acted as meant in all ten situations. Not landed. It goes to `/skill-up`, installed from
-the mechanism shape's rules file while its setting is on, −0 +4:
+Landed 2026-12-30, on the person's word for its words, its setting's name and its being on here: R9 *an
+instruction is tried before it lands*, in
+[mechanism-shape.rules.md](../../.agents/mechanisms/mechanism-shape/mechanism-shape.rules.md), installed in
+`/skill-up` while the setting `instruction-trial` is on. Tried first on one fresh reader, which acted as meant
+in all ten situations.
 
 > An instruction is tried before it lands: one fresh subagent, told nothing of what you meant, reads it as a
 > session would and says what it would do. Leaving one untried is a decision on the rung *a rule*, however
@@ -58,14 +59,10 @@ the mechanism shape's rules file while its setting is on, −0 +4:
 The setting is `on` or `off`, off by default, set by the person; off, the rule is absent and an instruction is
 tried when they ask. On, the dial does the rest: at *a rule*, as here, the person decides that one goes untried; at *the method* the
 agent does. The rung is fixed, never the change's own: were it the change's, an agent that took a change for a
-wording would skip the trial unseen, which decision 1 refuses. Landed, it takes the place of the line in
+wording would skip the trial unseen, which decision 1 refuses. It takes the place of the line in
 `/judge`, *a rule's behaviour is tried on a fresh subagent that reads only what a session would*, which
 names no moment and was read as several subagents for a one-line change; the person handed that line to the
 role Метод *(2026-12-28, as Хранитель quotes it)*.
-
-Waits on the person, 2026-12-30: the setting's name, `trial` being too general *(the person, the same day)*, and
-its value here. Recommended: `instruction-trial`, which names what is tried and what is done, and covers a
-skill as well as a rule; the other, `test-instructions`. Recommended here: on.
 
 Open: which amendments take the corpus audit, the test's other layer — every one, or only some. It is this
 question's, what the auditor reads being
@@ -96,4 +93,7 @@ since 2026-11-20; its rule lands on the word of the person.
    пропусканию проверки без моего взгляда»; and, of the rules landed: «речь как раз об уровне автономии - либо мы
    разрешаем агенту непроверять скиллы, либо нет», «это зависит от уровня автономии же»,
    «смысл ее не в том чтобы решать за человека, а в том проверять ли правила судьей, не важно на каком
-   уровне автономии»)*.
+   уровне автономии»)* → R9.
+2. **The rule's words as they stand above, its setting named `instruction-trial`, on in this tree** *(the person,
+   2026-12-30: «правило ок, но "trial" слишком общее название для этой настройки», and to the name and the
+   value put to them: «Да, вписать и включить»)* → R9.

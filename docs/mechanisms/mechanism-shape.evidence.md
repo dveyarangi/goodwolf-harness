@@ -598,3 +598,8 @@ the other, while the setting was on, for every change.
 - **What two fresh readers showed of the wording**, a dozen situations each: *a text an agent acts by*
   takes in the prompt written for the trial itself; *one fresh subagent* beside *every change* reads as
   one for each change of a pass. Neither reader landed anything quietly on its own judgement of weight.
+
+The rule that took their place, R9 *an instruction is tried before it lands*, landed the same day, its
+words and its setting's name, `instruction-trial`, each accepted by the person first. One fresh reader acted
+as meant in ten situations of ten. Its doubts, seen in no act of its: *a plain slip* may be stretched over a
+change of meaning, and the rule leaves unsaid that a misread text is mended and tried again.

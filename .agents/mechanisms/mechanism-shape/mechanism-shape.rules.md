@@ -12,6 +12,10 @@ install it with overwrite; the block in a target is never the place.
 | `AGENTS.md` | `## Project-local` |
 | `.agents/skills/verify/SKILL.md` | `## The verification set` |
 
+| setting | values | default | set by |
+|---|---|---|---|
+| `instruction-trial` | `on` · `off` | `off` | the person |
+
 ## R1 — records are checked by their maintainer script
 
 - **target** `.agents/skills/maintain/SKILL.md`
@@ -111,3 +115,19 @@ not core's, and a redeploy preserves it.
 Name no skill of a mechanism whose state is `installed` in another skill's own text: what it asks
 of that skill reaches it as an installed block from its rules file.
 </rule>
+
+<straw-dog question="q-vc6c73">
+
+## R9 — an instruction is tried before it lands
+
+- **target** `.agents/skills/skill-up/SKILL.md`
+- **when** instruction-trial=on
+- **authority** the user, 2026-12-30, the words and the setting's name both
+
+<rule>
+An instruction is tried before it lands: one fresh subagent, told nothing of what you meant, reads
+it as a session would and says what it would do. Leaving one untried is a decision on the rung *a
+rule*, however small the change; for a corrected term or a plain slip, on *a wording*.
+</rule>
+
+</straw-dog>

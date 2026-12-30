@@ -356,8 +356,10 @@ is tried before it lands on a fresh agent that reads the changed skill alone, in
 serves, beside one that reads the text before the change; a judge of the diff does not stand in
 for it."*
 
-**Disposition:** open — a shorter rule for every instruction, not a skill's cuts alone, waits on the
-person at q-vc6c73 how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.
+**Disposition:** closed 2026-12-30, the amendment landed on the person's word in other words, as the
+mechanism shape's R9 *an instruction is tried before it lands*, in `/skill-up` while the setting
+`instruction-trial` is on: every instruction, not a skill's cuts alone, on one fresh reader with none
+beside it.
 
 ## A question asking the person was closed by the session that cut what it asked — 2026-12-09
 

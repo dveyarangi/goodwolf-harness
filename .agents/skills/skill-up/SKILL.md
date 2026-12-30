@@ -52,6 +52,10 @@ the file; no list holds it.
 
 **R8** Name no skill of a mechanism whose state is `installed` in another skill's own text: what it asks
 of that skill reaches it as an installed block from its rules file.
+
+**R9** An instruction is tried before it lands: one fresh subagent, told nothing of what you meant, reads
+it as a session would and says what it would do. Leaving one untried is a decision on the rung *a
+rule*, however small the change; for a corrected term or a plain slip, on *a wording*.
 </installed>
 
 <installed by="local">
