@@ -20,50 +20,59 @@ had set on 2026-10-11, and nothing in the skill said the condition was theirs or
 rule-failure register: *A cut of a skill's words dropped a condition the person had set, and it was
 not put to them — 2026-12-04*).
 
-The person leans to a record written by hand, 2026-12-30: «я склоняюсь к записи вручную. можно извлечь что
-можно из коммитов, отставание проверять механически же можно, не?» A lean, not yet a decision.
+The record is written by hand, filled from what the sources tell (decision 1), and each reason is the person's to
+judge (decision 2). Open is where it stands and in what form.
 
-What history gives, seen 2026-12-30:
+**What the sources give.** Nine rules of the mechanism shape were restored, 2026-12-30: nearly every condition
+has its reason written somewhere, in tickets, the mechanism spec and the rule-failure register, and seldom in
+the commit. Git leads to a rule's words and not to its reason where the rule was moved: R1 to R4 all lead to one
+commit of 2026-09-08 that says nothing of them. One condition's reason was not found; four are the agent's
+reading. The drafts:
+[evidence](evidence/q-vjv673.md#the-reasons-of-the-mechanism-shapes-nine-rules-restored--2026-12-30).
 
-- **The case.** `git log -S` on the lost condition's words leads in one call to the commit that wrote them,
-  de2df9e4 of 2026-10-11, which names the rule failure they answered.
-- **A sample.** Of sixteen passages drawn at random from the entry file and the skills, fourteen led to a commit
-  that says what the words are for; two did not.
-- **Where a rule was moved, it is silent.** Four rules of the mechanism shape's rules file, R1 records are
-  checked by their maintainer script to R4 an index is derived, all lead to one commit of 2026-09-08 that
-  brought them there from elsewhere and says nothing of what they are for. The sample read better than the
-  rules files do.
-- **The last touch does not serve.** By `git blame`, 280 of 1,529 lines were last written by a commit that cut
-  or compressed.
+**What is already decided of the place.** The mechanism's folder holds why its instruction is what it is: *the doc
+is the instruction's why, the evidence is the doc's why*; who decided a rule and when stays beside the rule (the
+person, 2026-09-06). Some docs already tell a rule's reason in prose, tied to no rule. A core file links to no
+file under `docs/`, so a reason states itself and names its source in words.
 
-So history is what the record is filled from, not what stands in its place; and a recipient's tree holds none of
-core's history, while a record in the rules file goes out with the rule.
+Waits on the person, 2026-12-30: where a reason stands.
 
-**The form proposed.** A line `- **holds**` in the rule's section of its rules file, beside `authority`, which
-says who decided and when and not what for. It is read at a change of the rule and loaded into no session. It
-names each condition, case or exception and what it was put there for, with its source; what no source tells is
-written `unknown`, never guessed. S5 a commit holds one session's work, for one: *a new file added in the same
-command — `git commit -- <new>` fails on a file git does not know, so without it the rule could not be obeyed
-(q-hl5hs3 how-does-a-commit-in-a-tree-several-sessions-share-hold-only-the-lines-its-own-session-wrote)*.
+1. **In the rules file, beside its rule** — `- **holds**`, one per condition: the rule's words, what they were put
+   there for, the source, and the person's word with its date. Whoever changes the rule has it before them, one
+   diff shows both, and a rule moved to another file takes its reasons along. A passage of a skill's own text
+   gets a section in the same file that names where it stands and does not repeat it. A reason the doc tells
+   today moves here and leaves the doc.
+2. **In the mechanism's doc**, a section for all its reasons. Nothing new in the rules file's form; but a rule is
+   changed in one file and its reason in another, which is how they part.
+3. **In a file of its own** in the mechanism's folder. Rules and passages alike, read apart as a whole; a third
+   file to open at each change, and parted as in 2.
 
-**What a check can hold.** The line carries a fingerprint of the rule's words, as `maintain.py` keeps for its
-marks: the words changed and the line not gone over again is refused, and so is a cited source that does not
-exist. It cannot tell a true line from a false one, nor a line gone over from one merely stamped anew; that is
-seen in the diff.
+Recommended: the first.
 
-**What it leaves out.** The entry file's own text and the skills' bodies have no section to carry the line, and
-the case itself was in a skill's body. Until they have one, their history is read at the change, by one line of
-`/skill-up` amended, drafted, not landed and not tried, −1 +3:
+In any of the three: a reason not yet judged stands beside no rule, so a rule with none is one still to be done,
+and the count of those is how far the move has come; a check refuses a rule whose words changed while its
+reasons were not gone over again. It cannot tell a true reason from a false one.
 
-> Weigh the whole skill on every change: say what the change removes before what it adds — each condition,
-> case or exception, and what it was put there for, read from the commit that first wrote its words,
-> `git log -S'<its words>'` — and compare the body's size before and after.
+**The move**, whichever the place: the mechanism shape's nine rules first, then the other rules, each session
+restoring its own zone's; then the skills' own text. The entry file's own 47 passages and the 156 of eleven
+skills no mechanism owns have no rules file to stand in until they have an owner.
 
-Waits on the person, 2026-12-30: whether the record by hand is tried first on the mechanism shape's own nine
-rules, filled from the commits and the questions and shown to them before a check is written or the other rules
-are filled. It would tell how many come out `unknown` and whether the line is worth its reading. The other way
-is all eighty rules and the check at once. Recommended: the nine.
+Until a passage has its reasons, they are read from its sources at the change, by one line of `/skill-up` amended.
+The draft of it named the commit alone, and is to name the tickets and the register too; not landed, not tried.
 
 Beside it: q-s6ngtr what-keeps-the-rules-from-only-growing, whose cuts this is to keep safe; q-5hrj7z
 must-a-rules-file-section-name-its-moment-and-outcome, narrower — a rules-file section's moment and
 outcome.
+
+## Decisions
+
+1. **What a rule holds is written by hand, filled from the sources, and its lag is checked mechanically; it starts
+   with the mechanism shape's rules and comes to all of them in the end** *(the person, 2026-12-30: «я склоняюсь к
+   записи вручную. можно извлечь что можно из коммитов, отставание проверять механически же можно, не?»;
+   then «можем начать с твоих, но надо мигрировать все евенчуалли»)*. Not: read from history at each change
+   alone, nor a page rendered from it.
+2. **Every rule's reason is put to the person to judge, one restored by the agent included; which way at another
+   dial, the dial says** *(the person, 2026-12-30: «все причины правил должны (в текущей автономии) выноситься мне
+   на суд, включая те, что еще не написаны и надо восстанавливать»)*. The agent's reading of it: a reason is on the rung *a rule*.
+
+Evidence: [q-vjv673](evidence/q-vjv673.md)
