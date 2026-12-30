@@ -15,7 +15,7 @@ An amendment to an instruction can contradict another rule of the corpus. The au
 the amended text against the corpus for the conflicts it brings, and is itself checked so that its
 reach and its noise are known
 ([01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
-Ready since 2026-12-30, HITL).
+In progress since 2026-12-30, HITL).
 
 Agreed, within
 [q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md#decisions)'s
@@ -42,14 +42,15 @@ the pieces cannot show is a conflict between two skills standing in different on
 
 Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
-of planning 01-0019.0030 — 2026-12-09*). Nothing is built.
+of planning 01-0019.0030 — 2026-12-09*). Built 2026-12-30, on a fake host alone: the script that runs the
+audit and tries the auditor, with its tests. No example is written yet and no model has been called.
 
 The *auditor* is a kind of judge with rules of its own, and keeps its name *(the person, 2026-12-30:
 «аудитор это тип судьи со своими правилами, верно? можно продолжать звать его аудитором»)*. It is a
 fresh model call, told neither what changed nor which version it reads, that lists the places where two
 rules of the text it is given contradict each other; it clears nothing and refuses nothing. It was
 run by hand on 2026-10-19, on
-[the doc-rule bench's first compression](../research/doc-rule-bench/results/run-1.md); what is planned
+[the doc-rule bench's first compression](../research/doc-rule-bench/results/run-1.md); what is built
 is the script that runs it. No glossary holds the word: its entry lands with the auditor's text.
 
 *When* it runs is not this question's *(the person, 2026-12-30: what the auditor reads is one question,
@@ -74,7 +75,8 @@ Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
 - **Two null cases** stand beside the twenty examples, one in the entry file and one in a skill: a block
   reworded, its meaning kept. What the auditor reports as new there is a false finding, given as a rate.
 - **A conflict is counted within an arm by its two blocks, and meets the background by its blocks or by
-  the sentences it quotes**, so a reworded block does not make an old conflict new.
+  where the words it quotes stood in the unchanged text**, so a reworded block does not make an old
+  conflict new, and a sentence new to an old block is still seen.
 
 **Some twenty examples try the auditor, those this tree really had first** *(the person, 2026-12-30: «Да,
 двадцать», having asked «а почему ты думаешь, что двух достаточно? и как-то маловато примеров»)*. Eleven
@@ -83,7 +85,9 @@ among them; nine are invented, for the kinds those leave out. No pass mark is se
 each example is shown found or missed, and the person says from the list whether the auditor is relied
 on. 67 calls.
 
-Next: `/implement` by the RFC's stages. The ticket is Ready and stays HITL: the list is the person's to
+Next: the auditor's text, tried on a fresh reader and put to the person with its glossary entry; it lands
+with the script and the mechanism shape's declaration in one commit. Then the examples, written by an
+agent that has not seen that text, and the 67 calls. The ticket stays HITL: the list is the person's to
 judge.
 
 That the plants are not written by who writes the auditor's text is the RFC's own choice since
