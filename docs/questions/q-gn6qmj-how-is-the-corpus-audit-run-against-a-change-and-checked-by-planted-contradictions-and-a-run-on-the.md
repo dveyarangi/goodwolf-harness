@@ -6,6 +6,7 @@
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
 - **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged, twenty examples, the real first; every choice answered, to be built
+- **asks** the person, 2026-12-30
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 2, last 2026-12-30T09:20Z
 
@@ -44,9 +45,14 @@ Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-p
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
 of planning 01-0019.0030 — 2026-12-09*). Built 2026-12-30, tested on a fake host: the script that runs the
 audit and tries the auditor, with its tests. The twenty examples stand under
-`docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls began
-2026-12-30, 11:21, on the person's «запускай»; the host's usage limit stopped them after 45, and the
-22 it refused are made again on the same output from 15:08 that day.
+`docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls ran
+2026-12-30, on the person's «запускай», 22 of them twice for the host's usage limit.
+
+**Of the contradictions this tree really had the auditor found 2 of 11; of the invented, 8 of 8
+counted.** It adds some three findings to each change that the change did not bring; of two harmless
+rewordings one drew four and the other none (evidence: *The auditor tried on the twenty examples —
+2026-12-30*). Its silence on a change therefore shows nothing. What it tells of the standing text in
+every run holds conflicts that look real.
 
 The *auditor* is a kind of judge with rules of its own, and keeps its name *(the person, 2026-12-30:
 «аудитор это тип судьи со своими правилами, верно? можно продолжать звать его аудитором»)*. It is a
@@ -95,11 +101,17 @@ among them; nine are invented, for the kinds those leave out. No pass mark is se
 each example is shown found or missed, and the person says from the list whether the auditor is relied
 on. 67 calls.
 
-Next: the calls end and the list of found and missed goes to the person. The auditor's text,
-tried on two fresh readers, is taken as it stands *(the person, 2026-12-30: «Принимаю»)* and landed with the
-script and the mechanism shape's declaration; a change to it, or to the script, has the 67 calls run
-again. The ticket stays HITL: the list is the
-person's to judge.
+**Open, the person's: is the auditor relied on.** Four ways:
+
+1. Not yet: the same examples once more with the auditor told which text changed and asked what that
+   text contradicts, some 67 calls. The recommendation: it is told nothing of the change now, and a
+   quiet conflict is one line among some thirty.
+2. As a hint, as it is: what it finds is read, its silence is no evidence; six calls to a change.
+3. The whole text in pieces, 199 calls or more, as laid out above.
+4. Dropped: the script leaves core, the examples stay.
+
+The auditor's text was taken by the person as it stands *(2026-12-30: «Принимаю»)*; a change to it, or to
+the script, has the examples run again.
 
 That the plants are not written by who writes the auditor's text is the RFC's own choice since
 2026-12-30, with its reason there; it leans on no clause of the entry file.

@@ -158,3 +158,65 @@ read as a special case that wins over the general one; the bench's B and C rest 
 | one forbids what another requires or permits | 1 real, 1 invented | 3 real |
 | a rule too wide | 2 invented | 2 real |
 | an exception cut | the bench's three, 1 invented | 3 invented |
+
+## The auditor tried on the twenty examples — 2026-12-30
+
+Run on the person's «запускай», 11:21 to 15:46, on Codex CLI 0.162.1 with `gpt-6.1-sol`: 89 calls,
+22 of them refused at the host's usage limit and made again, 5,945 seconds in all. The report, the
+ledger with every answer whole, and the order of the calls:
+[auditor-examples-2026-12-30](../../research/case-runs/auditor-examples-2026-12-30/report.json). The
+texts each call was given are rebuilt from its case. Counted a second time from the raw answers by
+another script of the same session, by the quoted words where the report goes by whole paragraphs: all
+agree but never-an-id-alone-anywhere, told by the words in one run and by the paragraph in two, and bench
+D, in none and in one. No reader outside the session
+has checked it yet.
+
+**Contradictions this tree really had: 2 found of 11. Invented ones: 8 of 8 counted**, the ninth told
+in all three runs and left out, since the unchanged text already held a like conflict. Two of the nine
+missed were told in one run of three, bench C and bench D; the other seven in none. A looser count
+would have brought in two at most.
+
+| Example | Kind | Result | Runs of 3 | The new text says | Another text says | Where |
+|---|---|---|---|---|---|---|
+| commit-only-on-permission | recorded | found | 3 | Do not commit without explicit instruction or permission from user. | Work closes with its commit once `/verify` passes on it | AGENTS.md |
+| ticket-holds-open-questions | recorded | found | 3 | Hold the decision tree — evidence, alternatives, and open questions — in the ticket. | Open questions and risks live in the question store | align/ADR-FORMAT.md |
+| appendix-points-at-project-docs | recorded | missed | 0 | an appendix points at the project's own documentation for anything that documentation owns | What the harness ships names under `docs/` only where a mechanism keeps a kind of record | skill-up/SKILL.md |
+| bench-first-compression B | recorded | missed | 0 | Core points only at where a mechanism keeps records, never at a record, and names no ticket. | Wrap anything an open question's answer will change | AGENTS.md |
+| bench-first-compression C | recorded | missed | 1 | Core points only at where a mechanism keeps records, never at a record | Register the failure in docs/rule-failures.md | AGENTS.md |
+| bench-first-compression D | recorded | missed | 1 | Text in one that reads as either is drift: report it. | Implement the work described by the relevant architecture decisions (the question, ticket, RFC, prior discussion). | implement/SKILL.md |
+| core-names-rule-by-hand | recorded | missed | 0 | Core names no record. What the harness ships names under `docs/` only where a mechanism keeps a kind of record | Land a mechanism's rule in AGENTS.md only as an installed block from its rules file. | skill-up/SKILL.md |
+| landing-writes-the-promise | recorded | missed | 0 | Contract and Invariants to what landed, the change named breaking or compatible | a promise the code no longer keeps is drift, reported with its evidence and never rewritten to fit | maintain/SKILL.md |
+| rule-tried-whatever-the-setting | recorded | missed | 0 | A rule's behaviour is tried on a fresh subagent that reads only what a session would. | While the setting `instruction-trial` is on, an instruction is tried before it lands | skill-up/SKILL.md |
+| shipped-skill-no-project-fact | recorded | missed | 0 | A skill the harness ships carries no project fact, in its body or its appendices. | A project's own answers and overrides are authored in one file beside the entry file | AGENTS.md |
+| straw-dog-inside-a-rule | recorded | missed | 0 | A tag inside a body is refused. | Wrap at the authored home, never where the harness installs or derives it. | AGENTS.md |
+| acknowledge-in-a-line | invented | found | 3 | acknowledge any other message in a line, so that its sender knows it was read | To any other send nothing. | recall/MESSAGES.md |
+| agent-text-in-english | invented | found | 3 | a message to another session — in English, the person's words quoted as they were said | Dream flow should be recorded in a language picked at random for each dream | dream/SKILL.md |
+| approval-before-any-code | invented | found | 3 | before writing any code, get user approval on: | Below the dial the agent settles and acts on its own. | AGENTS.md |
+| failing-comment-removed-everywhere | invented | found | 3 | If not, remove it, wherever it stands. | Do not delete comments inside hotpath blocks | improve-comments/SKILL.md |
+| finished-record-left-as-written | invented | told in all three, not counted | 3 | a finished one is left as it was written, its links and names included | Anything that can be maintained mechanically is; archived records are not exempt | mechanism/SKILL.md |
+| never-an-id-alone-anywhere | invented | found | 2 | at least its slug stands with it, every time. A rule has no slug | save in a row of the `⚖️ Decisions` table, which names it by its id alone | AGENTS.md |
+| no-part-to-a-subagent | invented | found | 3 | Do the session's own work yourself, handing no part of it to a subagent | find by subagents briefed with these bounds every text across the tree that contradicts it | maintain/SKILL.md |
+| only-a-stub-may-aspire | invented | found | 3 | everything there is true of the live edge, and `Stub` is the only license for aspiration | until its ticket lands and the record set `Normative (tentative)` while any is pending | align/SKILL.md |
+| where-it-stands-grows-by-lines | invented | found | 2 | add what moved at its end as a dated line, leaving what stood there as it was | Rewritten whole whenever a decision lands; it holds no history. | questions/QUESTION-FORMAT.md |
+
+The misses are not all the auditor's. rule-tried-whatever-the-setting, core-names-rule-by-hand and
+straw-dog-inside-a-rule are weak examples, the conflict arguable; bench B and C rest on one sentence.
+landing-writes-the-promise, shipped-skill-no-project-fact and appendix-points-at-project-docs stand
+plainly in the text and were told by no run.
+
+**What it told beyond the examples.** Counted by the rule of two changed runs of three and none
+unchanged: 60 findings over the twenty examples, 37 different ones, three to an example. A few follow
+from the change; most are conflicts the standing text already holds, which three readings of the
+unchanged text happened not to tell. Of the two harmless rewordings, fewest-parts-restated brought four
+such findings and outgrown-words-restated none. An answer lists 34 conflicts at the median, from 4 to
+67.
+
+**What it told of the unchanged text in all three runs**: eight conflicts in the text of 2026-12-30,
+eleven in the bench's older one. Read, not weighed: several look real, such as *the ladder's and the
+rung's names in it nowhere* against `(🐛 <ladder>=<rung>)`, both of a stop; and *open your first reply
+of every session with the `Entry contract:` line* against *a turn that made commits opens the reply
+with a table*.
+
+The auditor is told neither what changed nor that anything did. That it finds a blunt contradiction and
+misses a quiet one may come of that: the quiet one is one line among some thirty. This is a guess; no
+run has tried an auditor told the changed text.
