@@ -1031,8 +1031,8 @@ def _announced_ref(target: Path, source: Source, required: bool) -> Ref | None:
 
 def _differs(target: Path, path: str, shipped: dict[str, str]) -> bool:
     """Whether the recipient's copy is what the ref shipped, the blocks its own installer put
-    there and its own repository line set aside and line endings normalised — the injector's and R2's rule for
-    comparing what was installed. Both sides lose the line, so a check or an update run from
+    there and its own repository line set aside and line endings normalised, as the injector
+    compares what it installed. Both sides lose the line, so a check or an update run from
     another `--from` reads no edit in core. A missing copy of a root file placed beside core — the
     license, the front page — is no edit: a ref from before either shipped held it at its root all
     the same, so its shipment read today names a copy the tree never received, and the next write
