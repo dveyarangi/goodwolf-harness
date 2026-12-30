@@ -34,9 +34,10 @@ Open: how an experiment's mark names its question, which waits on [q-t2eady](q-t
 and the marks' syntax, which are the plan's.
 
 Next: decisions 1 to 4 landed in their homes and
-[01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), In
-progress, rewritten to the feature and planned; the marks of an experiment wait on the person
-through [q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md).
+[01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), Planned,
+rewritten to the feature and planned, once exhibits are settled: it waits, by the person's word of 2026-12-30, on
+[q-t2eady](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md)
+decision 2, and the front page stays written by hand and checked by cold readers meanwhile.
 
 ## Decisions
 

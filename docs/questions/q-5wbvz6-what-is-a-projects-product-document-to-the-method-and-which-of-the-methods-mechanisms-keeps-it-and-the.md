@@ -47,8 +47,8 @@ the check holding the answers table's header to the format's fixed columns — *
 each until its mechanism declares the root it owns — this question's straw dog in the store's
 shelf and the questions mechanism's doc, and for the structure root in `product.py`; the root
 README told from the document,
-[01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), In progress, its
-align on [q-kkw47n is-a-projects-root-readme-generated](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md);
+[01-0040.0070 the-root-readme-is-told-from-the-product-document](../tickets/01-0040.0070-the-root-readme-is-told-from-the-product-document.md), Planned, waiting
+on exhibits by the person's word of 2026-12-30, its align on [q-kkw47n is-a-projects-root-readme-generated](q-kkw47n-is-a-projects-root-readme-generated-from-its-product-document-and-edge-records-or-written-by-hand-and.md);
 an existing account brought into the format,
 [q-3o5xai how-does-a-project-that-already-exists-come-to-a-product-document](q-3o5xai-how-does-a-project-that-already-exists-come-to-a-product-document-in-its-format-when-it-has-none-or-has.md),
 waiting on [01-0010.0175 arrival-describes-what-it-finds](../tickets/01-0010.0175-arrival-describes-what-it-finds.md), Planned; how a
