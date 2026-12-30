@@ -47,8 +47,9 @@ the choice from the agent at every dial *(the person, 2026-12-30: «не так.
 every decision on them *(the person, the same day: «смысл ее не в том чтобы решать за человека, а в том
 проверять ли правила судьей, не важно на каком уровне автономии»)*.
 
-Waits on the person, 2026-12-30: the words of the rule. Drafted for `/skill-up`, installed there from the
-mechanism shape's rules file while the setting `trial` is on, −0 +4, not landed and not tried:
+The words of the rule are accepted *(the person, 2026-12-30: «правило ок»)* and tried as they stand on one
+fresh reader, which acted as meant in all ten situations. Not landed. It goes to `/skill-up`, installed from
+the mechanism shape's rules file while its setting is on, −0 +4:
 
 > An instruction is tried before it lands: one fresh subagent, told nothing of what you meant, reads it as a
 > session would and says what it would do. Leaving one untried is a decision on the rung *a rule*, however
@@ -60,8 +61,11 @@ agent does. The rung is fixed, never the change's own: were it the change's, an 
 wording would skip the trial unseen, which decision 1 refuses. Landed, it takes the place of the line in
 `/judge`, *a rule's behaviour is tried on a fresh subagent that reads only what a session would*, which
 names no moment and was read as several subagents for a one-line change; the person handed that line to the
-role Метод *(2026-12-28, as Хранитель quotes it)*. Whether `trial` is on in this tree is asked with the words;
-recommended: on.
+role Метод *(2026-12-28, as Хранитель quotes it)*.
+
+Waits on the person, 2026-12-30: the setting's name, `trial` being too general *(the person, the same day)*, and
+its value here. Recommended: `instruction-trial`, which names what is tried and what is done, and covers a
+skill as well as a rule; the other, `test-instructions`. Recommended here: on.
 
 Open: which amendments take the corpus audit, the test's other layer — every one, or only some. It is this
 question's, what the auditor reads being
