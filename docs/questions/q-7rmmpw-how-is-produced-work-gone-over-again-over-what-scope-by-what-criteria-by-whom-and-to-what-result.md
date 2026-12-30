@@ -75,7 +75,9 @@ starts. The main rule stays, and the one who goes over the work may be the perso
 я»)*.
 
 Waiting on the person, from the maintenance pass of 2026-12-29: that `/judge`'s two bullets name each
-setting and what it asks alone, whose setting it is being what `passes.py` prints.
+setting and what it asks alone, whose setting it is being what `passes.py` prints. An outside audit,
+2026-12-30, would have the section give the form of the local row that changes the setting: not
+taken — the person alone writes that row, and `passes.py` gives its form where it refuses one.
 
 The person, 2026-12-30, of the entry file's line: «все еще не хватает момента где судья это человек,
 не? в частности, пример game-delta - там после изменений харнес запускает судью который открывает
