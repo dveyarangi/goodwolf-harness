@@ -5,6 +5,7 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** the user, 2026-10-29: a web server — the coordinator of q-7ebz2f — showing the tree of questions as a handsome graph, and the structure of the memory, the running sessions, the tickets and so on; ideally writing to sessions through it, later
+- **asks** the person, 2026-12-30
 - **opened** 2026-10-29T21:27:04Z
 - **struck** 1, last 2026-11-24T22:27Z
 
@@ -23,6 +24,12 @@ lack from inside one session: «скорее, состояние текущей 
 The two are not one thing by the person's word: the first is the whole tree seen from outside any
 session, the second one session's state in place of its stream of messages. The agent's reading:
 both are the same answer at two scales — one view that says what is being done — and the second
-is the nearer, since it needs no server. Nothing is decided and nothing is built. The product
+is the nearer, since it needs no server. It is the roadmap's
+second milestone, begun at this nearer end, by the person's word of 2026-12-30
+([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md),
+decision 7). What the view shows is not decided, and nothing is built. The product
 document's A56, the work shown to the person through exhibits, waits on this question *(the person,
 2026-12-30)*.
+
+Waits on the person: which session takes the first view, and whether now. The agent's advice: Продукт, now — it holds no
+unit, the answer is its document's, and the person offered it exhibits on 2026-12-30 before putting them off.

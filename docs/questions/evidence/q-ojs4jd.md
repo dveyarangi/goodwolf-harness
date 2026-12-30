@@ -188,3 +188,21 @@ though half the requests ran on others; a subscription may count otherwise.
 At 3,324 characters to some 1,000 tokens, the same evidence's figure, the entry file and descriptions are some 10,900 tokens, a tenth of the median
 request. The 7,700 characters the milestone still asks are some 2,300 tokens, 2% of it; context being some two thirds of the cost,
 1 to 2% of the whole. Earlier windows, which stay in the context, are not in the tenth.
+
+## The second milestone's baseline, 2026-12-30
+
+By a one-off script outside the tree, not kept, then by the agent's eye, unjudged: the person's typed messages in the host's
+logs of this tree, messages of sessions, helpers and the calendar left out. Counted is a message asking where the work or the
+session stands, or what is next; not counted, one asking what a word, a rule or a proposal means.
+
+| when, local | the message |
+|---|---|
+| 24 December, 23:54 | «резюмируй пожалуйста, что на повестке» |
+| 25 December, 01:04 | «и что у нас дальше?» |
+| 25 December, 12:50 | «что тут происходит?» |
+| 27 December, 17:19 | «на чем мы остановились?» |
+| 27 December, 17:20 | «где мы» |
+
+Five in the week of 21–27 December, in four sessions. The logs begin on the 22nd, and what was said before the 24th is partly
+lost. A `/recall` typed by hand is not in the count. The number falls too if the person gives up asking, so it is read beside
+their own word.

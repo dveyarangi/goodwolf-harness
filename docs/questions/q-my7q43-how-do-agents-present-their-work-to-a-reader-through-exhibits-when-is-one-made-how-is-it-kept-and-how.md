@@ -61,6 +61,10 @@ Two more of the person's, to the keeper, 2026-12-30, noted so as not to be lost.
 looks at a thing before the person does: «если это делает судья, то то что показывается пользователю
 после - это экспонат». And: «кстати, по моему скилл это тоже экспонат», then «не уверен» — undecided.
 
+The roadmap's second milestone, one view of what is being done, leads here, by the person's word of 2026-12-30
+([q-ojs4jd what-is-the-harnesss-product-roadmap](q-ojs4jd-what-is-the-harnesss-product-roadmap-which-of-the-products-answers-come-next-in-what-order-by-whose.md),
+decision 7).
+
 It is in nobody's work and has no role. Asked whether it is taken into work now, the person,
 2026-12-30: «ладно, экспонаты потом». And later the same day, of how long it waits and why: «судя по
 всему они отложены не надолго. в последнее время я все время спрашиваю где мы стоим, потому что без

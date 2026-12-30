@@ -4,8 +4,7 @@
 - **part of** q-m6unv4
 - **state** open
 - **rung** development: the whole product
-- **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is the efficiency of work, decision 6, the person, 2026-12-25; what follows it, open
-- **asks** the person, 2026-12-10
+- **lean** the user, 2026-11-22: the product is the bearing, but what leads to it counts too — a stopgap where the harness already moves toward a fuller or more general answer is taken only well justified, and wrapped as a straw dog; else the work is a bottleneck, moving many at once, or readies the harness for its next stage, or stands alone and closes something of the product. Who makes that analysis: the Путь session, L13 (the user, 2026-11-22). The order: its first row is the efficiency of work, decision 6, the person, 2026-12-25; the second, one view of what is being done, decision 7, the person, 2026-12-30; what follows them, open
 - **opened** 2026-10-25T19:34:35Z
 - **struck** 6, last 2026-12-29T23:56Z
 
@@ -18,7 +17,8 @@ Agreed: the roadmap is a record of its own, [docs/roadmap.md](../roadmap.md), ke
 session — milestones in the person's order, each an outcome they can observe, its measure with a baseline,
 the product answers or the pain it serves, and who decided it; a milestone leaves when its measure shows it
 reached (the user, 2026-11-21 and 2026-12-04, decisions 1 and 3). The first: more of what the
-work spends ends in a result the person accepted and that still stands (decision 6). A candidate is weighed by the product as the
+work spends ends in a result the person accepted and that still stands (decision 6). The second: the person sees
+what is being done without having to ask (decision 7). A candidate is weighed by the product as the
 bearing: a stopgap where the harness already moves toward a fuller answer only well justified and
 wrapped as a straw dog; otherwise work that is a bottleneck, moves many at once, readies the next
 stage, or closes something of the product on its own (the user, 2026-11-22).
@@ -46,7 +46,7 @@ a night's unit taken to its verification with no person, 14; a changed answer re
 stood on it, 26; a method that is not development, 17. 42 lead to none, half of them what a skill
 owns. No milestone hangs on the person's discipline, and none counts questions (decision 5).
 
-Open: which of the six stand and in what order, asked of the person.
+Open: which of the five beside (6) stand and in what order.
 
 The person, 2026-12-25, on the 20%: «это же костыль. улучшать надо эффективность работы в пересчете на токены». The first
 milestone is now the efficiency of work, decision 6; what efficiency is and how it is read stand at
@@ -61,12 +61,12 @@ The person, 2026-12-30, on exhibits put off: «судя по всему они �
 By their decision of that day the product document's A56, the work shown to the person through exhibits, serves the
 fourth goal and waits on
 [q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md),
-which (6) hangs on. The agent's reading, not decided: (6) goes second, begun at its nearer end — one view of what is
-being done, read without asking — and is measured by how often the person has to ask where the work stands. The
-first stays first; the other five stay unordered until the weeks read say more.
+which (6) hangs on. On it (6) went second, decision 7; what waits on exhibits besides is
+[q-t2eady where-does-the-meeting-with-the-harness-stand](q-t2eady-where-does-the-meeting-with-the-harness-the-front-page-the-install-the-first-session-stand-in-the.md)
+and its ticket. The other five stay unordered until the weeks read say more.
 
-Next: the weeks to come, read at q-pkpo3l what-does-the-harness-cost-and-save, then the target put to the person. Waits on the
-person: whether (6) is the second milestone; then which of the other five stand, and their order.
+Next: the weeks to come, read at q-pkpo3l what-does-the-harness-cost-and-save, then the first milestone's
+target put to the person, and with it which of the other five stand, and their order.
 
 ## Decisions
 
@@ -101,5 +101,10 @@ person: whether (6) is the second milestone; then which of the other five stand,
    where the measure is kept, by the person's word the same day)*, read every week, its target the person's once there are
    weeks to compare → [the roadmap](../roadmap.md). Not: decision 4's 20% less of the harness's own text, a crutch by the
    person's word; nor one reading for good: «мерять надо постоянно, по мере того как харнесс развивается».
+7. **The second milestone: the person sees what is being done without having to ask** *(the agent's proposal, agreed by
+   the person, 2026-12-30: «Да, второй»)*: (6) of the six proposed, begun at its nearer end, one view that says what is
+   being done, with no server, and grown from there to the whole tree. Measured by how often in a week they have to ask
+   where the work stands → [the roadmap](../roadmap.md). Not: all six ordered now; nor the second left open until more
+   weeks are read, the agent's advice before the person's words of that day on what the lack of exhibits costs them.
 
 Evidence: [q-ojs4jd](evidence/q-ojs4jd.md)
