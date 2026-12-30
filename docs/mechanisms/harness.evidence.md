@@ -25,8 +25,9 @@ refuted, what it cost. Declared by
   an edit, and `--overwrite` replaces and names it, which is the injector's own rule for a drifted
   block.
 - **A shallow fetch.** GitHub serves no fetch by a short commit, and the line carries the short
-  form. The clone is whole and without a checkout — 4.3 MB in two seconds for the real
-  repository — and every ref is read through git plumbing, which also keeps a Windows checkout's
+  form. The clone holds the whole history and no checkout — 4.3 MB in two seconds for the real
+  repository then, 56.9 MB by 2026-12-30, when it began to leave file contents out (below) — and
+  every ref is read through git plumbing, which also keeps a Windows checkout's
   line-ending translation out of what ships.
 - **Stopping on a refused link.** The plan stopped the run before writing when the platform could
   not create a symlink, and offered Developer Mode among the answers. The user, 2026-09-21: the
@@ -125,6 +126,20 @@ a `.py` line that differs by a `TODO`'s question id alone, and the skill does no
 it was put to the person as drift and refused — "Не надо" *(the user, 2026-11-21)*: the script
 does it, so a reader of the skill never meets such a line reported as an edit, and what a script
 already does for the reader stays out of the rule. The list is incomplete, not wrong, and stays.
+
+## Refuted, 2026-12-30: the source cloned whole, and `git archive` for what ships
+
+An outside audit found an install clone the source whole, and twice: the running installer handed
+the incoming one the source's address, not its clone. Measured from GitHub: 56.9 MB a clone, of
+which core is 2.2 MB. The clone now leaves file contents out, what ships is fetched in one trip —
+3.7 MB, the same 134 files — and the incoming installer reads the same clone; an incoming installer
+older than this clones for itself, as before. An install from GitHub end to end was not timed.
+
+- **`git archive` over such a clone.** It fetched the missing contents one object at a time and
+  had not finished after 100 seconds. The missing ones are listed, fetched together, and read with
+  one `git cat-file --batch`, which also converts no line ending.
+- **`rev-list` over the commit, narrowed to paths.** It lists nothing where the commit touched
+  none of them. The commit's tree is asked instead.
 
 ## The prior corpus
 

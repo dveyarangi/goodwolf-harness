@@ -16,9 +16,9 @@ Read in the code by Философ at `e0a3edec`, and again by the session Ау�
 
 | Claim | Found |
 |---|---|
-| An install clones the source whole, and twice | holds — `Source.__enter__` in [harness.py](../../.agents/scripts/gw/harness.py) clones with no filter, and `_handed_off` gives the inner run the source's address, not the clone |
-| Under a partial clone the license and the front page cost two more trips | holds — `Source.files` reads each with a call of its own |
-| Every message starts two Pythons and reads the interpreter's path through processes that `recorded` does without | holds — [hook.sh](../../.agents/scripts/gw/hook.sh); 12 processes by Философ's count, up to 14 by the reviewer's; the payload's temporary file has no `trap` |
+| An install clones the source whole, and twice | holds — `Source.__enter__` in [harness.py](../../.agents/scripts/gw/harness.py) clones with no filter, and `_handed_off` gives the inner run the source's address, not the clone. Mended 2026-12-30: one clone, contents left out |
+| Under a partial clone the license and the front page cost two more trips | holds — `Source.files` reads each with a call of its own. Mended 2026-12-30: one trip for all |
+| Every message starts two Pythons and reads the interpreter's path through processes that `recorded` does without | holds — [hook.sh](../../.agents/scripts/gw/hook.sh); 12 processes by Философ's count, up to 14 by the reviewer's; the payload's temporary file has no `trap`. Mended 2026-12-30: one Python, no temporary file |
 | `GW_NOTICE` can overflow the environment on Windows | does not hold — the notice is cut long before 32 KB; the reviewer took the correction |
 | The front page gives three hosts equal badges, the records do not | holds — the badges of the root README against [cursor.md](../hosts/cursor.md), *reached in part*, and [codex.md](../hosts/codex.md), four lines unobserved |
 | A42 says the sessions' rows refuse a write made on a stale read | holds as a fault of the words — the question store refuses one, `write_row` in [sessions.py](../../.agents/scripts/gw/sessions.py) does not; two sessions can take one unit or one name in the same moment, and a double unit is a finding that leaves the check's exit code 0 |

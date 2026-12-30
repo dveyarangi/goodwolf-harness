@@ -303,7 +303,7 @@ a real repository; and a guard in the test base, so a test not about Git or the 
 process again. The suite ships with core, so recipients get the new tests. Hidden edges, each a test that
 must stay real: [rule failure 9](../rule-failures.md) — a fixture standing for a tree made under
 earlier rules is built the way it came to be, so the earlier-rules tests cannot take a source
-written by today's code; the CRLF test, since `git archive` with `core.eol=lf` is its subject;
+written by today's code; the CRLF test, since the bytes git hands over are its subject;
 `corpus()`'s case, untracked and ignored cases; `move_doc`'s index refusals; the gate running at
 the new path after the scripts' move, whose subject is the child process. And one unexplained fact
 that may be the cheapest lever: the slowest test takes 5.2 s alone and 9.8 s inside the suite.

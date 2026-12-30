@@ -14,7 +14,7 @@
 name the releases standing between a recipient's announced ref and the latest. This question asks
 what it says in a tree with no network: that the count is unknown, or a refusal.
 
-Standing today: `--check` clones the core repository whole and resolves the ref, so it already
+Standing today: `--check` clones the core repository and resolves the ref, so it already
 fails without a network. Agreed at the align of 01-0010.0160, 2026-09-21: the three gates alone
 decide `arrived`, with no flag and no refusal on what a recipient holds in its own files.
 
