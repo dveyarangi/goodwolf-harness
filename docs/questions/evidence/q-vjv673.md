@@ -94,3 +94,63 @@ the rule it is for, what they were put there for, and where that was read. *Unkn
 Eighty rules in rules files, twelve of them this project's own. Text with no section of its own, counted
 roughly by paragraph and list item outside installed blocks: 438 passages — 47 in the entry file, 156 in the
 eleven skills no mechanism owns yet, 235 in the skills a mechanism owns.
+
+## Which rules a script already holds — the survey of 2026-12-30
+
+The person, 2026-12-30, shown R1 to R3 with their reasons: «речь же не только о том что правило держит... еще о
+том насколько оно надежно, например, и есть ли у него механическая поддержка и возможна ли его заменить ею
+полностью - как отметка для будущей работы (например line endings normalised), возможно ссылки на историю
+провалов или срабатываний»; «что такое "только живые" - мне непонятно даже что это вообще значит»; «"Windows
+меняет концы строк" не должно держаться правилом в принципе, мне кажется. подозреваю что у нас есть еще кучка
+правил подобного рода, проверь».
+
+Read for it: the eighty rules of the nine rules files and the local file, each against the scripts under
+`.agents/scripts/gw/`, the host's hooks and the two git hooks. *Read in code* marks what was seen there; the rest
+is read from the rule's own words.
+
+**What *live rows only* means.** A live record is one not yet archived: a ticket or an RFC still on its shelf, not
+under `done/`. *Rows* is a word from when records were rows of tables. `tickets.py` says it of itself: *an
+archived record is matched by name for pairing and opened for nothing*. The clause came with the mechanism
+spec, 2026-09-07: *Format never content, live rows only; archived history is exempt*. Two days before, the
+person had refused that exemption in the parent ticket's log: *anything that can be done mechanically should be
+fixed mechanically, including history … supersedes the assistant's proposed blanket exemption for frozen
+historical records and does not adopt Life's archive exemption* (2026-09-05). What the code does today: a
+check of form skips archived records, which keep the form they were written in; a move repairs the citations in
+every record, archived ones too (`move_doc.py`).
+
+**A rule, or a clause of one, that says what a script does and asks nothing of the agent.**
+
+| rule | the words | the script that does it | zone |
+|---|---|---|---|
+| R2 *a mechanism is compared against what governs it* | the whole rule | `maintain.py`: LF endings and installed blocks taken out in `_authored`, evidence left out in `_skill_files`; a test rewrites a file to CRLF. Read in code. No agent compares by hand | Метод |
+| P5 *the records are checked by their maintainer* | *format never content, live rows only* | `tickets.py --check`. Read in code | Практика |
+| U1 *the product document is checked by its maintainer* | *form, never content* | `product.py --check` | Продукт |
+| E1 *the records are checked by their maintainer* | *form, never content* | `edges.py --check` | no role's |
+| P3 *the header is the maintainer's* | *the mover changes no checkbox, status, date or prose and leaves the Git index alone*; *Git recovers committed or staged content only* | `move_doc.py`, whose own text says the same. Read in code. *Update the ticket header yourself* is the agent's and stays | Практика |
+| R7 *a project's answers live in its local file* | *which the installer writes after every mechanism's block there*; *a redeploy preserves it* | `inject_rules.py`, `harness.py` | Метод |
+
+In R1 the same words, *format never content, live rows only*, are asked of whoever writes a missing script, so
+there they are an instruction.
+
+**A rule the agent carries out, with a mechanism already behind it.**
+
+| rule | what stands behind it | could the mechanism take it whole |
+|---|---|---|
+| S5 *a commit holds one session's work*, its second sentence | the pre-commit hook refuses a commit that names no paths and prints the same instruction. Read in code. It runs for Claude Code's sessions alone | on that host, yes; elsewhere the words are all there is |
+| R6 *a part names its mechanism* | `mechanisms.py --check` reports a part that names none. Read in code | no: the agent writes the line, the check finds it missing |
+| R8 *an installed mechanism is reached by its rules, not by name* | nothing: the register's entry of 2026-11-18 proposes a check, and it is not built | no, as R6 |
+| P6 *an RFC is named by its ticket* | `tickets.py --check` reports an RFC with no ticket of its name. Read in code | no, as R6 |
+| L10 *what core names under docs/* | `mechanisms.py --check` | no, as R6 |
+| Q7 *a question's standing is rewritten as the session leaves it* | the session-start hook says it after a compaction | no: the writing is judgement |
+| D1, and D3's counters line | nothing | the agent copies a line a script printed, character for character; a hook could check the copy, none does |
+| T17 *a code pointer resolves* | nothing | yes: matching a quoted name against a heading is a script's work, and none exists |
+| L3 *the verification set* | nine commands the agent types one by one | one command could run the set |
+| L5 *how Python runs here* | the hooks find their interpreter from a recorded path; the agent's own calls do not | a fact of this machine, held as a rule |
+
+The rest, some sixty, are judgement with nothing behind them but their words.
+
+**How often each is named in the rule-failure register**, counted roughly by id over its 141 entries, older
+entries naming rules in words left out: Q1 9, S9 8, M2 4, Q6 4, S10 4, Q2 4, L13 3, S5 3, R8 3, L9 3; of the
+mechanism shape's, R5 2, R6 2, R4 1, R9 1, and R1, R2, R3, R7 none. The register names the rules in play in
+every entry, so a rule's failures are read from it on request; `rule_failures.py` takes `--check` alone today.
+No record anywhere says that a rule fired.

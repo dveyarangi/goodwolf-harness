@@ -21,7 +21,26 @@ rule-failure register: *A cut of a skill's words dropped a condition the person 
 not put to them — 2026-12-04*).
 
 The record is written by hand, filled from what the sources tell (decision 1), and each reason is the person's to
-judge (decision 2). Open is where it stands and in what form.
+judge (decision 2). It holds more than the reason (decision 5). Open is where it stands and in what form.
+
+**What the record holds beside the reason**, proposed 2026-12-30, waits on the person:
+
+- `- **holds**`: what the words were put there for, with the source. By hand, the person's to judge.
+- `- **held by**`: the script, hook or check that stands behind the rule today, and how: it does the work itself,
+  it refuses, it finds the breach afterwards, it reminds at the moment; or nothing. By hand; a check can tell that
+  what it names exists.
+- `- **could be held by**`: whether a mechanism could take the rule whole, in part, or not at all — the mark for
+  work to come.
+- A rule's failures are read from the rule-failure register on request, never written beside the rule: every entry
+  there names the rules in play. That a rule fired is recorded nowhere, and nothing is proposed for it.
+- How reliable a rule is, is read from these and written nowhere of its own: how it is held, and how often the
+  register names it.
+
+**Rules that say what a script does.** The person, 2026-12-30: a rule should not hold that a checkout changes line
+endings. The survey of the eighty rules found one rule that is a script's work whole, R2 *a mechanism is compared
+against what governs it*, five rules with a clause of that kind, and ten with a mechanism behind them or one that
+could be: [evidence](evidence/q-vjv673.md#which-rules-a-script-already-holds--the-survey-of-2026-12-30). Waits on
+the person: whether R2 is cut whole. The clauses in other zones go to their sessions on the person's word.
 
 **What the sources give.** Nine rules of the mechanism shape were restored, 2026-12-30: nearly every condition
 has its reason written somewhere, in tickets, the mechanism spec and the rule-failure register, and seldom in
@@ -64,10 +83,13 @@ where today it holds one in all, and a rule with one target may carry a link, wh
 restoring its own zone's; then the skills. The entry file's own 47 passages and the 156 of eleven
 skills no mechanism owns have no rules file to stand in until they have an owner.
 
-**Found on the way**, the person's to settle with R1's reasons: R1 *records are checked by their maintainer script*
-says *live rows only* (the person, 2026-09-07), and `/mechanism`'s own text says *archived records are not exempt*
-of what is maintained mechanically (the person, 2026-09-05). Both hold if a check reads live records alone and
-a change of a record's form is carried through the archived ones too; neither text says so.
+***Live rows only*, the person's to settle with R1's reasons.** A live record is one not yet archived, a ticket or
+an RFC not under `done/`; the person, 2026-12-30, could not tell what the words mean. The mechanism spec wrote the
+clause with *archived history is exempt*, 2026-09-07; two days before, the person had refused that exemption:
+*anything that can be done mechanically should be fixed mechanically, including history*, which `/mechanism` keeps
+as *archived records are not exempt*. Today a check of form skips archived records and a move repairs the
+citations in them. Waits on the person: whether that is what they meant — then R1 says it in plain words — or the
+archive is checked too.
 
 Until a passage has its reasons, they are read from its sources at the change, by one line of `/skill-up` amended.
 The draft of it named the commit alone, and is to name the tickets and the register too; not landed, not tried.
@@ -91,5 +113,10 @@ outcome.
 4. **A reason is put to the person beside its rule whole, never beside a phrase of it** *(the person, 2026-12-30: «мне
    нужен полный контекст, увидеть файлы, а не вырванные из контекста предложения»; then «мне нужно увидеть все
    правило чтобы решить о причине», «но формат и лайаут файлов тоже покажи»)*.
+5. **The record of a rule holds more than its reason: how reliable the rule is, whether a mechanism supports it,
+   whether one could replace it whole — a mark for work to come — and perhaps its failures and firings** *(the
+   person, 2026-12-30: «речь же не только о том что правило держит... еще о том насколько оно надежно, например, и
+   есть ли у него механическая поддержка и возможна ли его заменить ею полностью - как отметка для будущей работы
+   (например line endings normalised), возможно ссылки на историю провалов или срабатываний»)*. In what form: open.
 
 Evidence: [q-vjv673](evidence/q-vjv673.md)
