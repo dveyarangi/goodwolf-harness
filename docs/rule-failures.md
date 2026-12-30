@@ -94,7 +94,8 @@ cut text says.
 **Proposed amendment**, a rewording of `/skill-up`'s line, at the dial: *"say what the change
 removes — each condition, case or exception named on its own — before what it adds"*. Not landed.
 
-**Disposition:** open — the amendment and the passage's mend wait on the person.
+**Disposition:** open — the amendment waits on the person. The passage is mended, 2026-12-30, on the
+person's word: the condition stands in the install skill again.
 
 ## An agent's command deleted the user's own folder, and its report did not say so — 2026-12-23
 

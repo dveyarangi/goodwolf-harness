@@ -7,7 +7,7 @@
 - **rung** development: a product slice, self-improvement: a rule
 - **asks** the person, 2026-12-28
 - **opened** 2026-12-28T17:17:07Z
-- **struck** 0, last 2026-12-28T17:17Z
+- **struck** 1, last 2026-12-30T00:43Z
 
 ## Where it stands
 
@@ -52,8 +52,13 @@ the harness's own check as its verification set — 2026-10-09* and the first in
 recipient, 2026-10-11: the harness's checks are wanted by a project that means to change the harness.
 The passage kept that condition for core's two checks until 404eb7cb, 2026-12-04, a cut of words that
 dropped it and added `sessions.py`: drift. The push hook runs the same eight on every pushed commit
-that carries a path under `docs/` or `.agents/`. Leaning: the set holds the project's own checks
-alone, an empty one stated; the harness's checks stay the hook's.
+that carries a path under `docs/` or `.agents/`. Decided: the set holds the project's own checks, an
+empty one stated; the harness's checks are written into it only for a project that means to change
+the harness itself, and stay the hook's everywhere *(the user, 2026-12-30: «записывай правку про
+верификационный сет», to the passage shown them before and after)*. The passage stands so in the
+skill. It was tried first on one fresh reader, who read it as meant; two wordings were mended on
+what the reader stumbled over — the hook's checks are named by the script that runs them, and the
+harness *itself*, against a reading that a project's own local rules change it. A tree installed
+before this keeps the harness's checks in its set until its keeper takes them out at its next update.
 
-Waiting on the person: the text of the two passages, shown as it would stand in the skill; and whether
-the harness's checks leave the set the installer writes.
+Waiting on the person: the text of the two passages, shown as it would stand in the skill.

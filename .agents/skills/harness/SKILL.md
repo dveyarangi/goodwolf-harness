@@ -130,10 +130,9 @@ holding secrets is a line of `local.secrets.txt`;
 
 With the answers, fill the `local.rules.md` the install left empty, in the [rules-file format](../mechanism/MECHANISM-FORMAT.md#the-rules-file): the
 project's facts, its dials, its way of working with git, and its verification set — every command
-required of landed work, read off the project's own toolchain, a project without one saying so —
-and beside them the harness's own checks, the ones its `pre-push` runs: `questions.py`,
-`sessions.py`, `tickets.py`, `product.py`, `edges.py`, `mechanisms.py`, `inject_rules.py`,
-`maintain.py`. Write the set with the interpreter the install ran under. Then
+required of landed work, read off the project's own toolchain, a project without one saying so.
+The harness's own checks, the ones `harness.py --pre-push` runs, are written into the set only for a
+project that means to change the harness itself, with the interpreter the install ran under. Then
 `inject_rules.py local --install`, and `--check`; once it passes, the install closes with its
 commit, named in the project's own convention where it states one.
 
