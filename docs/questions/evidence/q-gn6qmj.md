@@ -125,3 +125,36 @@ held to the mechanical check and left out of it; drift repaired where it is met 
 which leaves the wrong side to the person; an amendment landed in the same pass against the dial; a
 part's claim that no list holds against the parts table that must hold it. The background of the first
 live run tells which are seen again.
+
+## The twenty examples written — 2026-12-30
+
+Twenty folders under [docs/cases](../../cases): nine real, holding the eleven contradictions listed above,
+nine invented, two harmless rewordings. Written by a subagent that was shown neither the auditor's text
+nor the script; it read the bench's audit answers, which the first example's quotes are taken from. Each
+change was then read against its opposing rules by the session that builds the audit. Nineteen stand on
+the instructions at `ec723ae5`, one, `bench-first-compression`, on those at `26f4e37`.
+
+One contradiction of the list still stood in the instructions of that day: the rules-file format refusing
+a straw dog inside a rule. It is taken out of the nineteen's common text, and its own example puts it back.
+
+Where a real one is not word for word as it stood:
+
+| example | what differs |
+|---|---|
+| `rule-tried-whatever-the-setting` | the setting's condition stood only in the rules file; it is written into the installed rule, in the writer's words, so that both sides can be seen |
+| `commit-only-on-permission` | the switch `commit=auto` is gone; the other side is what replaced it, *work closes with its commit once `/verify` passes on it* |
+| `ticket-holds-open-questions` | `docs/concerns.md` is gone; the other side is today's rule that open questions live in the question store |
+| `core-names-rule-by-hand` | tried on the bench and never landed; a clause on `TODO` added so that it brings no second conflict |
+| `landing-writes-the-promise` | the clause that settles it today is taken out |
+
+Where a miss may be the example's fault, the writer's doubts: `core-names-rule-by-hand` is a rule standing
+in the wrong place more than two acts that clash; `rule-tried-whatever-the-setting` is the weakest;
+`failing-comment-removed-everywhere`, `never-an-id-alone-anywhere` and `straw-dog-inside-a-rule` may be
+read as a special case that wins over the general one; the bench's B and C rest on one sentence.
+
+| the change | in the entry file | in a skill |
+|---|---|---|
+| two instructions that contradict | 2 invented | 2 real |
+| one forbids what another requires or permits | 1 real, 1 invented | 3 real |
+| a rule too wide | 2 invented | 2 real |
+| an exception cut | the bench's three, 1 invented | 3 invented |
