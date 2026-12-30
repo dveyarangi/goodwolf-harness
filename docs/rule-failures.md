@@ -19,6 +19,29 @@ This register and its rules belong to the mechanism shape under
 decision 1, the user, 2026-10-25. The move is
 [01-0019 harness-amends-itself-by-explicit-meta-rules](tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md)'s.
 
+## A choice the person had already made was put to them again, in another zone's matter — 2026-12-30
+
+**Source**
+
+- Claude desktop app · claude-opus-5-6 · 2026-12-30T00:20Z — the question store's session, asking twice how the wake finds a milestone's work; no case yet.
+
+**Rules in play, loaded:** the questions skill — *"Look it up first: besides the docs and the code, in the decisions
+waiting in the `## Decisions` lists of the questions' entries"*; the entry file — *"Do not reopen an accepted decision
+without new evidence"*; L13 this-tree-keeps-standing-sessions — *"a session that needs a change in another's asks that
+session, never the person"*.
+
+**What happened.** The person was offered two ways for the wake to find the work of a milestone. They had chosen one and
+refused the other on 2026-12-11 (q-p7qw6i what-does-a-drawing-of-the-work-show, decision 5), and the roadmap's question
+held it as agreed. The person saw it: «а это не дорожная карта должна решать?». The path is Путь's zone.
+
+**Why it did not fire.** The session had read, minutes before, a record that named that decision and called its reach to
+the wake open. It took the record's *open* for the state of the matter and did not follow the link.
+
+**Proposed amendment**, mechanical: `ask` prints the decisions of the questions the entry links to, a line each, so that
+they are read before the mark stands.
+
+**Disposition:** open. Built if this is struck: seen once, and each `ask` would pay for it.
+
 ## A cut of a skill's words dropped a condition the person had set, and it was not put to them — 2026-12-04
 
 **Source**
