@@ -35,8 +35,9 @@ their text is still being edited with the person. Until it is settled, the role 
 that the delivery steps' own words on when a plan is judged may point at the skill. How a rule's
 behaviour is tried is handed to the role Метод, the skill keeping its line until Метод's home holds
 it *(the user, 2026-12-28)*. It holds it since a51c683f, 2026-12-30: an instruction is tried before it
-lands, on one fresh reader, while the tree's setting for it is on. Taking the line out of `/judge`
-waits on the person.
+lands, on one fresh reader, while the tree's setting for it is on. The line left `/judge` on the
+person's word *(the user, 2026-12-30: «убирай строку о пробе правила из /judge»)*; a fresh reader of
+the skill without it finds there nothing on a reworded rule, which is what the removal means.
 
 Built for a program's agent alone, which is refused a plan no judge cleared; elsewhere nothing sees a
 judge that was due and never started, and outside `/plan` and `/verify` no
@@ -62,8 +63,8 @@ decision 1 held stand now in neither the entry file nor `/judge`, by those words
 silent on them — that the builder does not stand as the case its thing is tried on *(v117)*, and
 that the judge is never another session working on a running session's unit. Whether they were
 meant to go. Leaning: nothing is added — `/judge` has the judge a subagent the builder starts, and
-a rule's behaviour tried on a fresh subagent — and decision 3 takes a note that both left by those
-words. Asked, the person, 2026-12-30: «строивший не проверяет - мы же оставляем? в широком смысле,
+an instruction is tried on a fresh reader told nothing of what was meant, by the role Метод's rule —
+and decision 3 takes a note that both left by those words. Asked, the person, 2026-12-30: «строивший не проверяет - мы же оставляем? в широком смысле,
 проверяльщиком могу быть и я» — the main rule stays, and the one who goes over the work may be the
 person: the entry file's line names no judge, and `/judge` speaks of the judge an agent starts (the
 keeper's reading); of the second thing, «этого я не понял» — told to them again, undecided. The pass
@@ -133,7 +134,9 @@ decisions wait on the person.
    [general rules](../../AGENTS.md#general-rules), v158, 2026-12-16, beside `/plan` and `/verify` at 26b6ca4f.
    Narrowed 2026-12-25 by decision 6 of q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles:
    for a program's agent, always. Widened 2026-12-30 by decision 4: with `look` at `after`, work that
-   changes what the person can look at has a judge whether or not this line asks one.
+   changes what the person can look at has a judge whether or not this line asks one. The trial of a
+   rule's behaviour left `/judge` 2026-12-30 for the rule that an instruction is tried before it lands
+   *(the user, 2026-12-30: «убирай строку о пробе правила из /judge»)*.
 
 3. The entry file's line is overloaded: who needs a judge and how one is started go into a skill; the
    entry file keeps the main rule, its moment and a pointer to the skill — the user, 2026-12-28, shown

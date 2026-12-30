@@ -37,6 +37,5 @@ A load-bearing decision in the same work keeps its judge.
 
 - The judge is a subagent you start.
 - Give it what is to be judged and where its evidence stands, never your conclusion.
-- A rule's behaviour is tried on a fresh subagent that reads only what a session would.
 
 Close on the verdict.
