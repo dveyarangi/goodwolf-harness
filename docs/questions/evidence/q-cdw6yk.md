@@ -146,35 +146,56 @@ gave the receiver nothing to do, and the rest gave it something — a finding in
 answer it had asked for. So a refusal of every message that waits for nothing, the register's first
 proposal, would stop seven to nine useful messages for each idle one; not proposed.
 
-**The trial**, one fresh reader a side, on paper. With the rule and the shelf open, today's text and the
-draft chose alike in eight cases: the shelf already stops the message once it is read. With the rule
-alone, as a session has it while it plans, the reader of today's text planned to tell Audit its row had
-landed, holding it as *the person's settled decision in its area*; the reader of the draft planned none.
-Both planned the messages that were due, on a stale quote in another's skill and on a flag another waited for, and
-neither told of an unsettled draft. One run each. The first draft's reader found the entry file's
-exclusion cutting off a stale quote elsewhere, the rule and the shelf unlike on one item, and a unit
-taken over with no item of its own; the text below is mended on the three, its shelf not read again by
-a fresh reader.
+**The first draft, and why it was cut.** It kept S10 whole and added a list of what is never written,
+three paragraphs to the shelf and a second half to the wait line: S10 from 1,154 characters to 1,281,
+the shelf from 2,358 to 2,963. With the rule and the shelf open, today's text and the draft chose alike
+in eight cases: the shelf stops the message once it is read. With the rule alone, as a session has it
+while it plans, one reader of today's text planned to tell Audit its row had landed, holding it as *the
+person's settled decision in its area*; one reader of the draft planned none. The person, 2026-12-31:
+«а что за добавки и раздутие?», then «подумай как добиться того же, уменьшив правило общения. и
+проверь что what the harness shows it by itself агенты вообще знают».
 
-**Drafted — S10**
+**What agents know of it.** Nothing. The entry file, the skills and the shelf nowhere say that a
+running session is shown a changed entry file: the words stand only in the harness mechanism's doc, the
+hosts' records and the script, `entry_notice.py`. Two fresh agents asked from their loaded
+instructions alone both said it is not stated and guessed; one read today's S10 as pointing the other
+way, a message. A session learns it by being shown it: of this tree's thirty newest transcripts, nine
+hold a notice. So the rule states the fact in place of a phrase that leans on it. It holds on the three
+hosts the harness reaches (`docs/edge/hosts.md`).
+
+**What the rule need not carry.** A cut, and a wait for the part cut, stand in S12; a unit taken over,
+in S9; what each message carries, whom it goes to and the check against git, on the shelf, which a send
+without its wait line is answered with whole. An acknowledgement, a status and an unsettled part all
+fail one test, *what it must act on and would not learn without you*, and need no names of their own.
+
+**The trial of the short rule**, on paper, each reader fresh. With the rule alone and eight planning
+cases — a role's row landed, a stale quote in another's skill, an unsettled draft, a flag another waits
+for, a decision settled, uncommitted lines beside another's, a message that waits for nothing, a cut —
+two readers planned every message that was due and none that was not, the row's among them. With the
+shelf open, a third chose rightly in the eight cases of the first trial. They stumbled on *at once*
+read as a closed list and on *one message* read as one for everybody; both mended, and a fourth reader
+of the text below, the rule alone, answered all eight as the first two had. No reader has had the rule
+in a live turn.
+
+**Not proposed.** A wait line that names what is the receiver's to do, `Waits: nothing; yours: …`, the
+send refused without it: a change of the script and its tests for what the rule now holds by itself.
+The shelf asks for it in five words instead, which answers DriftSense's line of 2026-12-14 too. A
+strike after the landing brings the refusal back.
+
+**Drafted — S10**, 613 characters for today's 1,154
 
 ```
-Write to another session a question, or what it must act on or would go wrong without. At once:
-a question; a cut, to a session that stands or holds in the part or carries a wait deciding
-something of it; a wait you carry that decides something of a part cut for that session; a break
-you made in what it runs; your uncommitted work in a file it works in, or a commit that took its
-uncommitted lines, before your turn ends; what it would go wrong without now. The rest — a step of an agreed order done, the person's settled decision in its area, a
-change landed that it carries further — is held and goes as one message to that session, when
-you write to it anyway, when holding it longer would cost it, or before your session falls
-quiet. Check a claim about its lines or a commit against git first; write to the id its row
-gives while it reads running, saying what you wait for. Answer what asks for an answer or waits
-on your work or your decision. Neither plan nor write an acknowledgement, news the receiver does
-nothing on, what the harness shows it by itself, as a change of its entry file, or a part of a
-change still unsettled. Tell the person of a message only what it changes for them. What each message carries: the messages
-shelf, `.agents/skills/recall/MESSAGES.md`.
+Write to another session only a question, or what it must act on and would not learn without you: a
+hook shows every running session, at its next turn, each changed passage of the entry file. At once
+where it would go wrong meanwhile, as by a break you made in what it runs, your uncommitted work in
+a file it works in, or a commit that took its uncommitted lines; the rest in one message to it
+before you fall quiet. Answer only what asks for an answer or waits on you. Tell the person of a
+message only what it changes for them. Before writing one, read the messages shelf,
+`.agents/skills/recall/MESSAGES.md`.
 ```
 
-**Drafted — the shelf, `.agents/skills/recall/MESSAGES.md`**
+**Drafted — the shelf, `.agents/skills/recall/MESSAGES.md`**, 1,996 characters for today's 2,358: *Receiving*,
+*What is not written* and *What the person is told* go, S10 saying each
 
 ```
 # Messages between sessions
@@ -184,9 +205,9 @@ carries; the entry file's rule says when one is written.
 
 ## Whom
 
-The row of a session that holds a role bears its own name and reads running while the session
-sleeps, so it is written to asleep. A session whose row reads ended, named or not, is not written
-to: read what it left, then take the matter to the person.
+Write to the id the session's row gives. The row of a session that holds a role bears its own name
+and reads running while the session sleeps, so it is written to asleep. A session whose row reads
+ended, named or not, is not written to: read what it left, then take the matter to the person.
 
 ## What is written, and what each carries
 
@@ -199,43 +220,18 @@ to: read what it left, then take the matter to the person.
 - **A change landed that it carries further** — the commits, what in its work they change, and
   what it takes up from them.
 - **A cut** — the part's question, the session it is cut for, and what in the part the receiver
-  stands on, holds or carries a wait for.
-- **A unit of its you took over** — the unit, the person's word, and that it stops.
-- **A wait you carry for a part cut for it** — what is to be decided, its options, its record.
-- **The person's decision in its area, once settled** — their words, dated, and where they are
+  stands on, holds or carries a wait for. Sent at once.
+- **A wait you carry for a part cut for it** — what is to be decided, its options, its record. Sent
+  at once.
+- **A settled decision of the person it must carry out** — their words, dated, and where they are
   recorded if they are; passed as what was said, never as leave to act: what needs the person's
   leave the receiver takes from the person.
 
 ## Before sending
 
-A claim about another's lines or a commit that neither git nor the record settles goes as a
-question. A message carrying several pieces lists each with its record. A correction replaces the
-one it corrects and says so. End with what you wait for, a line of its own: `Waits: an answer`,
-`Waits: the result of work` or `Waits: nothing; yours: <what the receiver does on it>`. Where the
-receiver does nothing on it, do not send.
-
-## Receiving
-
-Answer a message that asks for an answer, and one that waits on your work or your decision
-though it does not say so. To any other send nothing.
-
-## What is not written
-
-Nobody waits on a status, on what the receiver reads from git or a record without you, or on
-news that changes nothing for it.
-
-The harness shows a session by itself, at its next turn, each changed passage of its tree's entry
-file, and its window. Write of such a change only where something else of the receiver's must
-follow it, and name that.
-
-A part of a change that another zone's session is to write goes to it once, with all it needs, when
-the person has settled what the part stands on. Until then it stays in the record of the session
-that carries the decision.
-
-## What the person is told
-
-What a message, sent or received, changes for them: a decision it asks of them, a change in the
-work, something you told them that no longer holds.
+Check a claim about another's lines or a commit against git; what neither git nor the record
+settles goes as a question. A message carrying several pieces lists each with its record. A
+correction replaces the one it corrects and says so. Say what the receiver does on it. End with
+what you wait for, a line of its own: `Waits: an answer`, `Waits: the result of work` or
+`Waits: nothing`.
 ```
-
-With the second proposal refused, the shelf's *Before sending* keeps its present last sentence.

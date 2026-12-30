@@ -37,19 +37,20 @@ of a file, which waits on the record of which session holds which role, the cut'
 [q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md).
 
 **Proposed, waiting on the person**, on their words of 2026-12-30 that no session write another of
-what the harness itself shows it — «недостаточно. надо чтобы этого никто не делал». Both texts stand
-whole in the evidence, *What the harness shows is not written — 2026-12-30*:
+what the harness itself shows it — «недостаточно. надо чтобы этого никто не делал» — and of 2026-12-31,
+that the rule get there by shrinking. S10 cut to half and its shelf by a sixth, both whole in the
+evidence, *What the harness shows is not written — 2026-12-30*:
 
-- S10 and its shelf name as neither planned nor written: an acknowledgement, news the receiver does
-  nothing on, what the harness shows it by itself, as a change of its entry file, and a part of a
-  change still unsettled. Tried: a reader of today's rule planned the very message the person stopped,
-  a reader of the new one did not, and both planned the two messages that were due.
-- The wait line says what is the receiver's to do where the sender waits for nothing — `Waits: nothing;
-  yours: <what the receiver does on it>` — and the send is refused without it. It stands for two
-  earlier proposals: the refusal of every message that waits for nothing, which by a count would stop
-  the useful ones with the rest, and DriftSense's line of 2026-12-14 naming who acts and on what.
+- One test stands for the lists: a question, or what the receiver must act on and would not learn
+  without the sender. What S9, S12 and the shelf already say leaves S10.
+- S10 states that a hook shows every running session the entry file's changed passages at its next
+  turn: no instruction said so, and two fresh agents asked could only guess.
+- Tried on four fresh readers: every message due was planned, and none that was not.
 
-**Next.** The person's word on the two. The two open points are not in work: the first waits on a case
+The wait line that names what is the receiver's to do, enforced at the send, is no longer proposed; the
+shelf asks for it in words.
+
+**Next.** The person's word on the text. The two open points are not in work: the first waits on a case
 that tries it, the second on the cut's record.
 
 ## Decisions
