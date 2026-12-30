@@ -44,18 +44,20 @@ field's. What it bears on here:
 - outside measurement or nearly: work of weeks, work with other people in it, a goal that forms during the work,
   unwritten knowledge of an organisation, judgement no program can check, most trades outside computing.
 
-**Decided, 2026-12-30** (decision 1): core says the seam, the order, and that each part is judged as the whole
-was; what a part becomes and how far it is cut further, the practice's rules say. Core holds no stopping rule and
-no number of hours.
+**Decided, 2026-12-30** (decisions 1 and 2): `/impact` holds no rule of its own on where work is cut. It names the
+parts it found and judges each as the whole was; where a part is cut off, in what order, what it becomes and how far
+it is cut further, the practice's rules say. Core holds no stopping rule and no number of hours. The seam and the
+order, taken in decision 1, were given up the same day: a further cut is a cut, so a rule of core's for every cut
+and the practice's rules spoke of one thing (evidence: *The person's word on the seam*).
 
 Left on the way, each by the person's word (evidence, their words in order): the drafted line's "stop where
 nothing in the part is unclear" — cutting an unclear thing does not make it clear; a stopping rule by who takes
 the part — it holds only for a part handed over for doing; the depth as a setting beside the dial — the person
 took the word back; the agent's three purposes of a part — a practice's answer written as core's.
 
-Software's rules of depth already stand (evidence: *What software's rules already say of depth*); nothing new is
-written for software, and whether its block in `/impact` points at them is settled as the block is drafted. For
-exploring no such rule stands.
+Software's rules already stand (evidence: *What software's rules already say of depth*): `/ticket` drafts the cut
+by its slices and runs `/impact` on the draft, `/plan` cuts a ticket into stages; nothing new is written for
+software. For work of another kind nobody cuts by a rule: none stands, and the question of it is open below.
 
 Not known: whether `/impact` with these does better than today's; that is the trial's, on the whole.
 
@@ -67,9 +69,8 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the skill's text carries the four, reworded by the role Хранитель, 2026-12-30; `/impact` is shown to the
-person whole — the skill's text, the load-bearing rule in general words, software's block — and tried before
-anything lands.
+Next: the role Хранитель takes the two sentences on the seam and the order out of the skill's drafted text; the
+whole is tried before anything lands.
 
 ## Decisions
 
@@ -79,6 +80,15 @@ anything lands.
    becomes and how far it is cut further, the practice's rules say — the user, 2026-12-30, shown these four and
    asked whether to hand them to the role Хранитель for the skill's text: «Да, передать». Not: a stopping rule
    in core; nor a setting.
+   → `/impact`'s text, not yet written.
+   Narrowed 2026-12-30 by decision 2: the seam and the order leave `/impact`.
+2. `/impact` holds no rule of its own on where work is cut: of the four points of decision 1 the first two — the
+   seam and the order — leave its text; that each part is judged as the whole was, and that the practice's rules
+   say what a part becomes and how far it is cut, stay — the user, 2026-12-30, having asked whether the rule of the
+   seam contradicts a subdivision the practice may bring, shown that software's cut is drafted by `/ticket` and
+   `/plan` and that for work of another kind no rule stands, and asked «Убрать из навыка его собственное правило,
+   где резать?», the agent advising to: «ладно». Not: the seam kept as core's law, which a practice that cuts
+   otherwise would contradict.
    → `/impact`'s text, not yet written.
 
 Evidence: [q-g47shm](evidence/q-g47shm.md)

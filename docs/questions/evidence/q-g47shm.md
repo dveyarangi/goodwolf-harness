@@ -626,3 +626,25 @@ Shown the four points — the seam, the order and the judging of each part core'
 it is cut the practice's — and asked whether to hand them to the role Хранитель for the skill's text:
 
 > Да, передать
+
+## The person's word on the seam — 2026-12-30
+
+Shown `/impact` whole, with the paragraph that carried the four points of decision 1:
+
+> Split a part off only where it can be decided and checked without the others - разве это не противоречит
+> подразделению которое может придти от практики? давай ка снова установим, что вообще делает этот скил ) чет я
+> запутался
+
+Told that the proposal is to take the paragraph's first two sentences out — the seam and the order — and keep the
+list of parts with each judged as the whole: «не режет, но показывает части? я не понимаю что ты предлагаешь». Told it
+again on their own case of two servers — the skill lists the two servers and the protocol between them and says of
+each whether it is load-bearing, and no longer rules whether a part may be cut off: «а кто тогда будет это делать?».
+
+Read from the skills the same day: in software `/ticket`, step 2, drafts the cut by its rules of slices and then runs
+`/impact` on the draft, which checks the cut and does not make it; `/plan` cuts a ticket into stages and runs
+`/impact` on the planned change; the person approves the breakdown. For work of another kind no rule of cutting
+stands in the tree. Told this, with the cost of each way — taken out, work other than software has parts listed and
+nothing to cut it by until its practice writes rules; kept, every kind of work has an untried general rule a practice
+may contradict — and asked «Убрать из навыка его собственное правило, где резать?», the agent advising to take it out:
+
+> ладно

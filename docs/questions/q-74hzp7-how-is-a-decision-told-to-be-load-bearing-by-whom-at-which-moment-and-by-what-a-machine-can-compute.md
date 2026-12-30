@@ -132,17 +132,19 @@ above.
 wording and its move in the entry file *(decision 4)* and stopped at two places of the skill's own text:
 
 - the paragraph on splitting — whether *split a part off only where it can be decided and checked without the others*
-  contradicts a subdivision the practice's rules may bring; and, from it, what the skill does at all. Put to them,
-  undecided: `/impact` cuts no work — it names the parts it saw in the subject and says of each what it says of the
-  whole; every rule of cutting, the seam included, is the practice's. It would take the paragraph down to that, and
-  touches [q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md)
-  when-is-a-piece-of-work-split-into-parts, decision 1, which is theirs to change.
+  contradicts a subdivision the practice's rules may bring. **Decided the same day**: `/impact` holds no rule of its own
+  on where work is cut; the sentences on the seam and the order leave its text
+  ([q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md)
+  when-is-a-piece-of-work-split-into-parts, decision 2). What the skill does, as told to them: it says what stands on
+  the subject and what the subject stands on, whether it is load-bearing, and which parts it found, each judged as the
+  whole; it decides nothing and cuts nothing.
 - *a point not looked at makes it Load-bearing* — to them not load-bearing but its possibility, the same thing the
   skill already names as not seen, perhaps handled as the danger of load-bearing is. Put to them, undecided: the first
   line says only what was looked at; the second names the points not looked at; while it names one, the work is
   handled as load-bearing work is.
 
-Next: the person's word on the two; the skill's text is then the role Хранитель's to rewrite, and the trial follows it.
+Next: the person's word on the point not looked at; the skill's text is the role Хранитель's to rewrite, and the trial
+follows it.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
