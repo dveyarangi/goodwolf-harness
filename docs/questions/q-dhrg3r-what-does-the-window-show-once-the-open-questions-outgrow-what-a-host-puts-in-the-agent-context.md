@@ -4,8 +4,7 @@
 - **part of** q-2hilby
 - **state** open
 - **rung** self-improvement: the method, development: load-bearing
-- **lean** 2026-11-24, the agent's proposal agreed to by the person and built (9e37df11): the path, the children of each question on it in a short line, and what must be acted on; the rest by --tree; open: the wake, cut by the same cap, and the window the wake remembers as drawn
-- **asks** the person, 2026-12-04
+- **lean** 2026-11-24, agreed to by the person and built (9e37df11): the path, the children of each question on it in a short line, and what must be acted on; the rest by --tree; the wake in the same form is a ticket of its own, 2026-12-30
 - **opened** 2026-11-24T17:36:48Z
 - **struck** 2, last 2026-12-30T00:16Z
 
@@ -26,20 +25,15 @@ The window's head, what a session acts on inside the first 2,000 characters, is 
 [q-t7qsuq](q-t7qsuq-what-does-the-window-show-first-so-that-what-a-session-acts-on-stands-inside-what-the-host-shows.md)
 (the user, 2026-12-27).
 
-Open: the wake, cut by the same cap, drawn in the same form and not built (evidence of q-t7qsuq: *The drawn form*,
-*The path in the wake, redrawn*); the window remembered
-as the wake drew it, so a cleared chat holding only the wake's head was told the window had not
-changed (seen 2026-11-25); what must be acted on beyond what the window shows, which waits on
+The wake, cut by the same cap, takes the same form, as a ticket of its own (the user, 2026-12-30): [q-6e2hxz](q-6e2hxz-what-does-a-session-read-first-at-its-wake-so-that-what-it-acts-on-stands-inside-what-the-host-shows.md)
+what-does-a-session-read-first-at-its-wake. It no longer repeats the window, so a chat that holds only a wake's head is
+no longer told that a window it never saw has not changed (seen 2026-11-25).
+
+Open: what must be acted on beyond what the window shows, which waits on
 [q-2ng6nb](q-2ng6nb-which-session-puts-a-question-that-asks-the-person-and-how-is-it-known-that-it-was-put.md);
 and Q1's word for a message the short window holds no place for, a change the person refused for
 now (2026-11-24). The short window is still drawn whole at nearly every message, some 1.8 thousand
 tokens each.
-
-Waits on the person, both on the wake: whether it takes the drawn form, as a ticket of its own, counting the other roles'
-waits where it now lists them, recommended once the questions carry their roles
-([01-0011.0100.0090](../tickets/01-0011.0100.0090-every-open-question-is-read-for-its-role.md) every-open-question-is-read-for-its-role);
-and how a roadmap row finds its work there: by what the milestone's question depends on, recommended, or by the answers that
-serve its pains.
 
 ## Decisions
 
