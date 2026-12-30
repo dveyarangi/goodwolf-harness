@@ -62,7 +62,8 @@ cap does not cut it; and the wake itself, 16 thousand characters, its head alone
 
 **What the short window costs, 2026-11-25.** Read from one chat since its last compaction: 32 windows, 186 KB,
 some 55 thousand of its 457 thousand tokens of messages, about 1.8 thousand each, beside 334 KB of
-command output and the 170 thousand tokens the model wrote, its thinking and its calls counted. It is drawn
-whole at nearly every message, since any entry's bytes move its fingerprint.
+command output and the 170 thousand tokens the model wrote, its thinking and its calls counted. It was then
+drawn whole at nearly every message, since any entry's bytes moved its fingerprint; what it shows moves it
+now, and it is drawn whole at one in eight (2026-12-30).
 
 Evidence: [q-dhrg3r](evidence/q-dhrg3r.md)
