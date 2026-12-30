@@ -16,7 +16,8 @@ would read it that is not served now, and how it could be scanned or derived.
 
 What stands: the edge has its record, [docs/edge/settings.md](../edge/settings.md), and its derived
 table, `inject_rules.py --settings`, rendered on request and never committed (R4 render an index on
-request). The table holds what a mechanism declares as a setting, and that is `debug` alone.
+request). The table holds what a mechanism declares as a setting: `debug`, and since
+2026-12-30 the mechanism shape's `instruction-trial` and `look`.
 `judge` did not join it: when a judge is needed is an archetype's value, held by `passes.py` and,
 where the person changes it, by a row in the local rules beside the dial
 ([q-jmphl2 how-does-passes-py-learn-which-archetype-is-calling](q-jmphl2-how-does-passes-py-learn-which-archetype-is-calling-and-in-what-form-does-it-read-that-archetypes.md),
@@ -43,7 +44,7 @@ it. The files closed to agents are answered in a file of their own, outside the 
 
 Who is not served:
 
-- the person who asks what they can set: shown one row;
+- the person who asks what they can set: shown the declared settings and none of the nine answers above;
 - the agent that fills the local file after a first install: it works from a list in the harness
   skill's prose, and nothing says which answer is missing
   ([q-z6aomq](q-z6aomq-what-tells-a-session-that-it-woke-in-a-tree-whose-first-install-was-never-closed-core-in-place-the.md)
@@ -175,7 +176,7 @@ the decided values and reads from `GW_ARCHETYPE` what started the agent; a row t
 ones carries none.
 
 The settings table shows the archetypes' values, and the edge's promise of every setting in the
-one table stands *(decision 1)*. Not built: `inject_rules.py --settings` shows `debug` alone, and
+one table stands *(decision 1)*. Not built: `inject_rules.py --settings` shows the declared settings alone, and
 the values `passes.py` holds, with a row of the local rules over them, are in no table. The
 table's form is the format shelf's and its script the mechanism-shape mechanism's, both in Метод's
 zone, and the values' declaring is delivery's, in Практика's: the build is handed to Метод with

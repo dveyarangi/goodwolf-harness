@@ -167,7 +167,7 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   a register nobody asks for is a register nobody needed.
 
 - **Its rules file** — *what must always hold* — `mechanism-shape.rules.md`, read by the installer alone, and by whoever
-  amends a rule of the shape that other skills read. Its block is installed in `/maintain`, in
+  amends a rule of the shape that other skills read. It declares two settings, `instruction-trial` and `look`. Its block is installed in `/maintain`, in
   `/align`, in this mechanism's own skill, which reads R1 *records are checked by their
   maintainer script* and R4 *an index is derived* at incept, R5 *a mechanism's rule reaches the
   entry file installed* when a rule is written and R6 *a part names its mechanism* and R8 *an

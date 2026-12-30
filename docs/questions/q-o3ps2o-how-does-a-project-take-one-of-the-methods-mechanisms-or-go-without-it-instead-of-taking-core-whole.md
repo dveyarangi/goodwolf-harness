@@ -11,7 +11,7 @@
 ## Where it stands
 
 An install takes core whole: every mechanism's scripts sit in core's one scripts directory, and a
-tree's settings switch only the text a mechanism declares — `debug` is the only setting there is.
+tree's settings switch only the text a mechanism declares — none switches a mechanism.
 Yet the mechanism that owns a root can be swapped, a study project taking a learning mechanism
 where the product one stands
 ([q-5wbvz6](q-5wbvz6-what-is-a-projects-product-document-to-the-method-and-which-of-the-methods-mechanisms-keeps-it-and-the.md),

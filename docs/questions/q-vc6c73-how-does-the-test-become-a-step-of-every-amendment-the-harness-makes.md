@@ -28,8 +28,8 @@ Proposed only, by
 Planned: `/skill-up` and `/mechanism` carry an installed rule that an amendment passes its test
 before it lands, the next amendment through either seen tested by someone who did not make it; the
 cases and the runs declared as records, the case folder a door declared rather than held by the
-leak check by hand. The ticket still has a self-amendment mechanism declared to own them; under
-decision 1 that declaration is the mechanism shape's.
+leak check by hand. The mechanism shape declares them, as the ticket has it by q-tt733j
+how-does-the-harness-amend-its-own-rules-by-stated-meta-rules, decision 1.
 
 Until the bench makes that step, two things are told apart (decision 1). Whether instructions are tried in a
 tree at all is a setting of the tree, whatever its dial. Where they are, who may leave one untried is read
@@ -68,8 +68,8 @@ Open: which amendments take the corpus audit, the test's other layer — every o
 question's, what the auditor reads being
 [q-gn6qmj how-is-the-corpus-audit-run-against-a-change](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md)'s
 *(the person, 2026-12-30, as Аудит и обслуживание quotes it: «что читает аудитор - это один, когда он работает
-это другой»)*. As planned an audit is 7 model calls, 6 of them over the whole corpus, about 200 kB each, if
-the person takes the whole corpus ([its RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)).
+это другой»)*. As planned an audit is 7 model calls, 6 of them over the whole corpus, about 200 kB each —
+the person took the whole corpus, 2026-12-30, one call or pieces being the planted contradictions' to decide ([its RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)).
 Whichever amendments are left out, decision 1 bears on
 it: an agent's judgement of weight alone skips no check unseen. It is put
 to the person once the audit is built and what it catches is measured, not before.

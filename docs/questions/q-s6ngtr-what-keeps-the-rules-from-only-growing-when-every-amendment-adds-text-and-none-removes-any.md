@@ -55,6 +55,12 @@ in its local file, leaves `/verify` and stays in the entry file, which the sessi
 already. It was put there on purpose, for the moment a drifted block is found (the plan of 2026-09-10); what
 is lost is the reminder at that moment.
 
+Four passages found to say what stands elsewhere, by the pass with no person, 2026-12-30 (its record:
+[sweep-2026-12-30-0341ba9d1b](../mechanisms/sweep-2026-12-30-0341ba9d1b.md)): in `/mechanism`, the saying *the doc is
+the instruction's why* and the paragraph on where a rule lives; in `/skill-up`, the rule that a skill is no story
+and the clause on reading a grown body whole. None is cut: a cut is the person's, put to them with what the passage
+holds (q-vjv673 how-is-it-seen-for-each-rule-what-it-holds), and the saying is the person's own, 2026-09-06.
+
 Open: what bounds the rule set as a whole; whether a rule that keeps failing may be removed rather
 than reworded, which the register now refuses; who reads for what need no longer exist, and when.
 
