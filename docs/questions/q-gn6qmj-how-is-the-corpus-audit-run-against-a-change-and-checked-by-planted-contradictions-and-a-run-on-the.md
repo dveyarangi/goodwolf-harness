@@ -36,11 +36,13 @@ Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-p
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
 of planning 01-0019.0030 — 2026-12-09*). Nothing is built.
 
-The *auditor* is a word of the ticket and the RFC alone; no glossary holds it. As planned it is a fresh
-model call that a script makes, told neither what changed nor which version it reads, that lists the
-places where two rules of the text it is given contradict each other. It clears nothing and refuses
-nothing. Read here as a judge with one question; whether it is called one waits on the person, who asked
-on 2026-12-30 «что вообще такое аудитор? это судья?».
+The *auditor* is a kind of judge with rules of its own, and keeps its name *(the person, 2026-12-30:
+«аудитор это тип судьи со своими правилами, верно? можно продолжать звать его аудитором»)*. It is a
+fresh model call, told neither what changed nor which version it reads, that lists the places where two
+rules of the text it is given contradict each other; it clears nothing and refuses nothing. It was
+run by hand on 2026-10-19, on
+[the doc-rule bench's first compression](../research/doc-rule-bench/results/run-1.md); what is planned
+is the script that runs it. No glossary holds the word: its entry lands with the auditor's text.
 
 *When* it runs is not this question's *(the person, 2026-12-30: what the auditor reads is one question,
 when it works another)*. That the test, this audit in it, stands between proposing an amendment and
