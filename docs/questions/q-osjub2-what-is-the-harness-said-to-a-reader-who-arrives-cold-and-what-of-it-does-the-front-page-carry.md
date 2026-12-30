@@ -113,6 +113,18 @@ answer for the page alone: when it is made, how it is kept — by hand, checked 
 document — and how it is judged — by cold readers, at the person's word. It is in nobody's work,
 and nothing of the page changes by it; where it is taken up, the page's answers are its first case.
 
+An outside audit, 2026-12-30 ([the audit](../research/external-audit-2026-12-30.md)), on the page:
+its three host badges — Claude Code, Codex, Cursor — all read *supported*, where the tree's own
+records do not hold the three alike: Cursor is reached in part, with no wake, no window and no
+notice of a changed entry file reaching the agent ([its record](../hosts/cursor.md)); Codex is
+reached in full with four lines unobserved ([its record](../hosts/codex.md)). Checked against both
+records by the audit's session and by this one; it is so. The auditor proposes a support table on
+the page, which the person's standing word — a hole that matters is closed, not listed — speaks
+against. The agent's reading, not decided: one badge claims more than its record bears, and the
+page's claims are held to their records; Cursor's badge may say *in part* in one word, with no
+table. The audit's second point, that the page's English is dense and inverted and hard to take in
+within two minutes, is the auditor's judgement; no reader was tried on it.
+
 Open: whether the product document and the page say what the person has and how one works in it,
 and in which words — not put to the person here while the install passage's text is before them
 on q-rchbv4; what they decide there this question follows, the page being the one text the
@@ -121,7 +133,8 @@ installing agent introduces from; whether the page's checks are the right ones �
 the numbers it may tell —
 [q-ecxzr5](q-ecxzr5-which-numbers-say-what-the-harness-gives-so-that-the-product-document-carries-them-and-the-front-page.md),
 [q-pkpo3l](q-pkpo3l-what-does-the-harness-cost-and-save-counted-rather-than-guessed.md); whether it
-shows the diagram; and the installing agent's words, not yet graded by a first install.
+shows the diagram; what the Cursor badge says, waiting on the person; and the installing agent's
+words, not yet graded by a first install.
 
 Next: a fresh session in xuanxue-cabinet grades the page as it stands against these words, its new
 opening first, a run that is the person's to start.
