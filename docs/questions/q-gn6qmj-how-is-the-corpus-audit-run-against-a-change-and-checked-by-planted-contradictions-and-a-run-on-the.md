@@ -42,7 +42,7 @@ the pieces cannot show is a conflict between two skills standing in different on
 
 Planned 2026-12-09: [the RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
 judged by a fresh reader — sound with amendments — and amended on its findings (evidence: *Impact
-of planning 01-0019.0030 — 2026-12-09*). Built 2026-12-30, on a fake host alone: the script that runs the
+of planning 01-0019.0030 — 2026-12-09*). Built 2026-12-30, tested on a fake host: the script that runs the
 audit and tries the auditor, with its tests. The twenty examples stand under
 `docs/cases/` (evidence: *The twenty examples written — 2026-12-30*). The 67 calls run since
 2026-12-30, 11:21, on the person's «запускай».
@@ -94,9 +94,10 @@ among them; nine are invented, for the kinds those leave out. No pass mark is se
 each example is shown found or missed, and the person says from the list whether the auditor is relied
 on. 67 calls.
 
-Next: the calls end and the list of found and missed goes to the person. The auditor's text, tried on two
-fresh readers, waits on their word too; it lands with the script and the mechanism shape's declaration
-in one commit, and a change to it has the 67 calls run again. The ticket stays HITL: the list is the
+Next: the calls end and the list of found and missed goes to the person. The auditor's text,
+tried on two fresh readers, is taken as it stands *(the person, 2026-12-30: «Принимаю»)* and landed with the
+script and the mechanism shape's declaration; a change to it, or to the script, has the 67 calls run
+again. The ticket stays HITL: the list is the
 person's to judge.
 
 That the plants are not written by who writes the auditor's text is the RFC's own choice since
