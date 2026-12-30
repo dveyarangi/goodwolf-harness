@@ -12,9 +12,9 @@ One row per mechanism per level, then each file that level was checked against, 
 | delivery | output | 58e07b2804c5ef6114185aad84500870df9852a4ed385b8746dd76dddce1aa92 | 2026-12-29 | nothing to change |
 | edge | parts | d58940faf672bc1789b50fd988d7fb2f54ad4269205100e1ff2e96d57ee46e4c | 2026-12-10 | nothing to change |
 | edge | output | 0bfa3042b41a8a7e7b7a4af981a828e07af8cc560b5bcf368dbdf76d08099ee6 | 2026-12-29 | nothing to change |
-| harness | parts | 06c4e06e81c9113b07ea86e51c7ade1b86046464fb2b1b77be636b6ea9c231c2 | 2026-12-28 | nothing to change |
+| harness | parts | 6abe94fa27ae16ae62056d24c198f1b1aee8b66d72e061ee235a973a7869257a | 2026-12-30 | nothing to change |
 | harness | output | 2a117625d215bfdabf31d6b02edff6710ebbf20453b56276e4da2da8407f35fc | 2026-12-29 | nothing to change |
-| maintain | parts | 19e13a5b8d75cf7e0f276770b1e3a5b7b335e355284c3130b3eac7a212682f30 | 2026-12-10 | amended |
+| maintain | parts | c9e592ec36b0e03c039d1c8fb6e71773c0d3b862b0cf522e5bf9ff939cefab96 | 2026-12-30 | nothing to change |
 | maintain | output | fcdcf42851b76777e3d380b51824d8d88e8b66eec6df0d1e3747c786ce10ad8c | 2026-12-29 | nothing to change |
 | mechanism-shape | parts | 797518b53659afca1d7ff4c4f17798119d8774701234fce1eadf9de53492fe5e | 2026-12-28 | nothing to change |
 | mechanism-shape | output | c53c2fab0bb73a605a6b1046727576300481497ad98bae952795df9feec214c2 | 2026-12-25 | nothing to change |
@@ -22,15 +22,15 @@ One row per mechanism per level, then each file that level was checked against, 
 | pathfinder | output | 2338ec4625a8ad8b48b47d4249560f7f99dba0ffe043b4b56102753bc735157c | 2026-12-29 | nothing to change |
 | practice | parts | 7b77bf6606de235cbacb38815d10a3eebb6d7c6e90650b34f215712691c313ee | 2026-12-05 | nothing to change |
 | practice | output | 13e3272e2299a17653a240dab203442cd47c4d1f7f199a67a7055d341a9c41f9 | 2026-12-29 | nothing to change |
-| product | parts | aa5aa399b4d070b86a0a2f7f6b737ac70f2ff58f2e70a172fab226d8bfcf7645 | 2026-12-23 | nothing to change |
+| product | parts | b144156a602da0bf1e3a6e019b84f22c773c41662a6d8d391ea29e5bbaecfcb6 | 2026-12-30 | nothing to change |
 | product | output | 7ea5fc8890b722aeabdb116e857a27e9fc0b2604935c8f34415143726d071681 | 2026-12-29 | nothing to change |
-| questions | parts | 98048998097e14f6bbbc1087390d745b053c1eb0b5463e38517ea145c285a7df | 2026-12-29 | nothing to change |
-| questions | output | d464726c25fdb93fdbffd075aaea8b4fb11b89be6bbc6d6e071feb5a0ddc6c5c | 2026-12-29 | nothing to change |
-| session | parts | d50325e53bd8392e7c8a3b513e4e3c730b1f5b15b5fbefda11f4738851498bff | 2026-12-29 | nothing to change |
-| session | output | 19c3cbc7db20051b3c0bd5b3dbfa4ad07ca33ab8b9b69ce2ba7757015b2a87b1 | 2026-12-29 | nothing to change |
-| ticket | parts | bd049688cd19ba2ac56337c2278a5033d0e0033fda37d022e09f3d4b83a2dc07 | 2026-12-28 | nothing to change |
-| ticket | output | 619d3073d37fcb35bea012522c514625b0c076665dcda8c21faaaa12afeeed6e | 2026-12-23 | nothing to change |
-| * | decisions | 0d789fb395bcce7929e024f3ac1162c661ff0a32 | 2026-12-29 | nothing to change |
+| questions | parts | e0d195f185d1622afdaf275be606c776c4f48d2e441d53085f153a4e49af4a7b | 2026-12-30 | nothing to change |
+| questions | output | e7c0b607e53c24c616126fadf7767240cf4ebda7a9b69f8da2968e46143eddf5 | 2026-12-30 | nothing to change |
+| session | parts | 227948422e27c8284abac0c45cf8a378f499cf288c07510a7095d8cb10a7ab8f | 2026-12-30 | nothing to change |
+| session | output | 83e7369d4aaf85976413992deb4b1f5e278a6b5d50d8be74e31b8d7aeb26b9d2 | 2026-12-30 | nothing to change |
+| ticket | parts | b7ea954b0bebae865c7a60a38b874cf9e5e2f38eaf96650682f6e9684dde5d64 | 2026-12-30 | nothing to change |
+| ticket | output | 9646f4b8a061f48212d928629d67db23f99df255e7f00f522f9d0ea5e8bd4f82 | 2026-12-30 | nothing to change |
+| * | decisions | 0341ba9d1b323ed7c66c9f1fb062e9cb6fd647b7 | 2026-12-30 | nothing to change |
 
 | mechanism | level | file | fingerprint |
 |---|---|---|---|
@@ -78,10 +78,10 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | parts | .agents/scripts/gw/test/test_entry_notice.py | ff09bb67241c415ad8621f652fa287798001f40e1975e116791447ff815a764a |
 | harness | parts | .agents/scripts/gw/test/test_harness.py | 5277faf0d2cb850228b191751ed10b53a9a736b7769d151f4e871f59d72bead7 |
 | harness | parts | .agents/skills/harness/MEETING.md | 6735a2f30c0dc9908b37465632d7c4bfe74f7bc6986b670124314ee66a528e0d |
-| harness | parts | .agents/skills/harness/SKILL.md | 0beb090efda14f1d39450abed8838fa2cedf6cc901700203e97ebac3f022e6d6 |
+| harness | parts | .agents/skills/harness/SKILL.md | e4c7b54c5e9cbb6f56e22ea1235e4de60f31b4a481f17f2147fe7b5d15e858ed |
 | harness | parts | .agents/skills/harness/ci/.github/workflows/goodwolf.yml | ec0d2eb402c371207de47edd3387e39d281dcc9f748322f51b4bb7a1eb2204b6 |
 | harness | parts | .agents/skills/harness/hooks/.claude/settings.json | 090f9c74f4c0190c6104dfebd19a3932088cfbf2d4cf2b8fd4baa2fe73b13c99 |
-| harness | parts | AGENTS.md | b9cbd74797385ff7f669f07966dd0838b3aa0797e2f6a8b245ab35067250c5f2 |
+| harness | parts | AGENTS.md | 2bd50eedc19e634c1f02211441b6b2b1cd281ddf1afe75fa95664e76ac1318ba |
 | harness | parts | CLAUDE.md | 336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49 |
 | harness | output | .agents/mechanisms/harness/harness.md | 6b8695e2109c9f746525ce4b32337f8594e9493a911f4ff58038fe9765f9f0c0 |
 | harness | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
@@ -92,7 +92,7 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | output | .agents/skills/harness/hooks/.claude/settings.json | 090f9c74f4c0190c6104dfebd19a3932088cfbf2d4cf2b8fd4baa2fe73b13c99 |
 | harness | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7739bc7511a5be1f6d902d7d702deadd118c04bdd3842ad084ba04f35b5f3fc |
 | harness | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
-| maintain | parts | .agents/mechanisms/maintain/maintain.rules.md | e256a928a3515d95f728e99398bc4f6d54903d0237698ef2d840a4622e10b14b |
+| maintain | parts | .agents/mechanisms/maintain/maintain.rules.md | ebfc7c73156fe0aa04790cbc87c60303b7b46219dd25c066a676782455e2e764 |
 | maintain | parts | .agents/scripts/gw/maintain.py | 2a62a73589be3288fef51cf1658ff481e90c44cfe6f7591b4a923b89159771bb |
 | maintain | parts | .agents/scripts/gw/straw_dogs.py | 6e169f0c77bea615f32088f66596f70728ae299f1277eb2863eaa009493e6048 |
 | maintain | parts | .agents/scripts/gw/test/test_maintain.py | 2dfe44f293487906d67e0f3472a1f4b278f54d645f3e83b8c6887eb50145ea6c |
@@ -160,10 +160,10 @@ One row per mechanism per level, then each file that level was checked against, 
 | practice | output | .agents/skills/tdd/refactoring.md | 54fced22dd1911b7094c3fe7979b7c1a40d40be307482c4adf7dc0588f27d6cc |
 | practice | output | .agents/skills/tdd/tests.md | e12182f5c4c6a844b7c6ab4b8d2623b642aaaae5460fe58ed087efd4f3d5fb8a |
 | product | parts | .agents/mechanisms/product/product.rules.md | 2eb225879fba710455931a360a066dd0573076d3c310535fca07af6f728c1a28 |
-| product | parts | .agents/scripts/gw/product.py | aaa86a6ed1c9a4db4865e7fe4e3d1e64c78e7b0a9467359e43fb84f4e2fc5ccd |
-| product | parts | .agents/scripts/gw/test/test_product.py | bf420dc63e5ab1e0950defe4c7119c3b2507df7a2426014f16c7d9a5069a5781 |
+| product | parts | .agents/scripts/gw/product.py | 0bab1b29ba3ff31f38b9db7dec46a43fde567de375dd8532cc10912dd0e9fb83 |
+| product | parts | .agents/scripts/gw/test/test_product.py | 5b52b25103c2e002c9346d4a902f64d0e21b51bf05ffdc0aaa54d9dfc076cb58 |
 | product | parts | .agents/skills/product/PRODUCT-ARRIVAL.md | 73d847edbbaa82f4201c6d74c730ba25b39fb3a350bc87e628be5bf7a2280960 |
-| product | parts | .agents/skills/product/PRODUCT-FORMAT.md | 24b465403ab2ad9ac2e469572804930b955e995b66096659f7f9cb49b0e1487d |
+| product | parts | .agents/skills/product/PRODUCT-FORMAT.md | a54842ea29823858d1e375478b482849babbba307966ccf42f5740776b8470cf |
 | product | parts | .agents/skills/product/SKILL.md | 2cadff9efabf998e942fe89f2e27374ffdde4324327d6ac46b4b14a25b21ca03 |
 | product | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
 | product | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
@@ -175,10 +175,10 @@ One row per mechanism per level, then each file that level was checked against, 
 | product | output | .agents/skills/product/PRODUCT-FORMAT.md | 24b465403ab2ad9ac2e469572804930b955e995b66096659f7f9cb49b0e1487d |
 | product | output | .agents/skills/product/SKILL.md | 2cadff9efabf998e942fe89f2e27374ffdde4324327d6ac46b4b14a25b21ca03 |
 | questions | parts | .agents/.gitattributes | bd95d1f719ab960c7d638d202a762ab72f356be5be7270623165327a47e28149 |
-| questions | parts | .agents/mechanisms/questions/questions.rules.md | 8f758494400946f988e251eae3c9a1d3d6ddd86d0c3ae762c0ef48d9c05f6d56 |
+| questions | parts | .agents/mechanisms/questions/questions.rules.md | b40b68355dc06799a5fa8894a0b8fb083fd8d8cf618e1b164f656497860fe0cb |
 | questions | parts | .agents/scripts/gw/bring_to_form.py | d3117c523c211a5fe05a5082ed5f746639a9bad96af85e7a7ab521648d0dadcf |
 | questions | parts | .agents/scripts/gw/migrate_ids.py | 8c3d8c34d0ab3ba31d8c59087606fc0161cccdc6ee47c059e58c5a28a25a5f0f |
-| questions | parts | .agents/scripts/gw/questions.py | 5d1cdf546cb5e8cd53fd0d80e3714d4442d02631890c92d0da9c3ba52c3864bc |
+| questions | parts | .agents/scripts/gw/questions.py | 996662a05b0dca151c72cbad7a7c004f4a23a0f6916ba1542b4c6afb1bd1134a |
 | questions | parts | .agents/scripts/gw/test/test_bring_to_form.py | 566d7b91e34a9ff9c739ac62b2121a8d54262ee00c8bb54571217f068ed95626 |
 | questions | parts | .agents/scripts/gw/test/test_migrate_ids.py | 1f08d756862f3ecc017d8fcdbb6ed881787702f4de3ab48ded5c8e355403609d |
 | questions | parts | .agents/scripts/gw/test/test_questions.py | 5f91faeef37ec93f4ae97989deccc3f2f2c800cba160c4a35b592d1d6227f051 |
@@ -188,11 +188,11 @@ One row per mechanism per level, then each file that level was checked against, 
 | questions | parts | .agents/skills/questions/hooks/.claude/settings.json | 0e5dfec272d2be8e3c14aff51caed99417c68d9bc289484557160c02f40144dd |
 | questions | parts | .agents/skills/questions/hooks/.codex/hooks.json | dee1313d892392fe04424e44608c4f5c7d44f608dbf80cc7822afa43b6f37ca4 |
 | questions | parts | .agents/skills/questions/hooks/.cursor/hooks.json | f26fb2ace2e616e7b5902c57a63489fde425ac411a5f54284f30bd67cbc99e6e |
-| questions | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
-| questions | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| questions | output | .agents/mechanisms/questions/questions.md | 3a9664aa613106f27acf25de10668fe84d218122615a5298d89641e251a713bc |
-| questions | output | .agents/mechanisms/questions/questions.rules.md | 8f758494400946f988e251eae3c9a1d3d6ddd86d0c3ae762c0ef48d9c05f6d56 |
-| questions | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7739bc7511a5be1f6d902d7d702deadd118c04bdd3842ad084ba04f35b5f3fc |
+| questions | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 50a8600442464e15a5063a1fb59aeddacd4ad1ba9a866b7b4c6e148ed472edc9 |
+| questions | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | d9a87e3a549ca150161b549d0efe4e26b4b032a8797ed9aebde80cf5700b7b93 |
+| questions | output | .agents/mechanisms/questions/questions.md | dbac2039c05f973eaf1defbeb454bba61bd812afda1132ac4aa42470d26236e7 |
+| questions | output | .agents/mechanisms/questions/questions.rules.md | b40b68355dc06799a5fa8894a0b8fb083fd8d8cf618e1b164f656497860fe0cb |
+| questions | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7b7a63c5913d531f6f27b913d20b3fbd23bad3805b7fa30da47b1047c35e491 |
 | questions | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
 | questions | output | .agents/skills/questions/QUESTION-FORMAT.md | 662d668803120d3adfc5083d3f4544c8a9e2bb5cc872e1b85263b6be831faec6 |
 | questions | output | .agents/skills/questions/SKILL.md | 5a3594c74dd68ebd7dec2d18d6bdf5c7272fc6eb38d9e7173898dc1b2e97f3d6 |
@@ -206,16 +206,16 @@ One row per mechanism per level, then each file that level was checked against, 
 | session | parts | .agents/scripts/gw/sessions.py | a53e58f2a3e0db93f5efee952ec843550a3df0bc180312f6b12fa81378042114 |
 | session | parts | .agents/scripts/gw/test/test_before_send.py | ca1d4ffdbb1023c2d18a3c69f3dfb963f716fcf08dffeda044a076370024b78d |
 | session | parts | .agents/scripts/gw/test/test_pre_commit.py | 8d699dc94a54694b8cf2562f4a844da94d8958ad63afa65ee0402b72492583f7 |
-| session | parts | .agents/scripts/gw/test/test_sessions.py | 196ac9169c9a85c1ddeec70d90c8cd011fb1c761c2cdb433b81ff8448d52edc1 |
+| session | parts | .agents/scripts/gw/test/test_sessions.py | 74d4082ccb37ed0e47509acce3e931619a8afd38f578f2045bc05535fe7fb00f |
 | session | parts | .agents/skills/conclude/SKILL.md | 81840509c79032df16d104db7244b9aa062810f6ea4834c4773b30114995851c |
 | session | parts | .agents/skills/recall/MESSAGES.md | 426327e753a795f5b914030165391253cad864d3987891c00ed7dff2438932d4 |
 | session | parts | .agents/skills/recall/SKILL.md | 3537356829325a889175f732cfe1006a8bf40d9b8da1f8c7b05237557acaecf0 |
-| session | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
-| session | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| session | output | .agents/mechanisms/session/session.md | a52f844cc56bd991fb78376d15663512df185c014d94c92c7cf79eb94b9ee329 |
+| session | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 50a8600442464e15a5063a1fb59aeddacd4ad1ba9a866b7b4c6e148ed472edc9 |
+| session | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | d9a87e3a549ca150161b549d0efe4e26b4b032a8797ed9aebde80cf5700b7b93 |
+| session | output | .agents/mechanisms/session/session.md | 97250a09536b0e8af3aae0f1a6d3a62b751cb2b2c5883b0883db4ac6164d9ebc |
 | session | output | .agents/mechanisms/session/session.rules.md | 73a4df73c6dc2bedd06dead665f9da2c32ed720bd34aeb89f30fe83c145968a8 |
 | session | output | .agents/skills/conclude/SKILL.md | 81840509c79032df16d104db7244b9aa062810f6ea4834c4773b30114995851c |
-| session | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7739bc7511a5be1f6d902d7d702deadd118c04bdd3842ad084ba04f35b5f3fc |
+| session | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7b7a63c5913d531f6f27b913d20b3fbd23bad3805b7fa30da47b1047c35e491 |
 | session | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
 | session | output | .agents/skills/recall/MESSAGES.md | 426327e753a795f5b914030165391253cad864d3987891c00ed7dff2438932d4 |
 | session | output | .agents/skills/recall/SKILL.md | 3537356829325a889175f732cfe1006a8bf40d9b8da1f8c7b05237557acaecf0 |
@@ -228,13 +228,13 @@ One row per mechanism per level, then each file that level was checked against, 
 | ticket | parts | .agents/scripts/gw/test/test_refusals.py | 4e4d4b918efe307d36b3489724539cc70edfe20c10e12e0a927425c7cab1970e |
 | ticket | parts | .agents/scripts/gw/test/test_tickets.py | f0125ad65acfefdded18ac9abed0e1845c3fc1be18838e517087d32f06eabd15 |
 | ticket | parts | .agents/scripts/gw/tickets.py | aca3f726a5a4a565987e4a716cb33e0cbeb1e7115efa6eba1d9f22a6dd1aeba1 |
-| ticket | parts | .agents/skills/ticket/SKILL.md | 1b77982c547642bf80e126b729dd2713ef49f7f8c0e81bce82b3d084c06d856c |
-| ticket | parts | .agents/skills/ticket/TICKET-FORMAT.md | f3b460d56e00742aa541fac541985681d1f7a4ab11b40fe416707c0d24f7d5d1 |
-| ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
-| ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
-| ticket | output | .agents/mechanisms/ticket/ticket.md | 56e3597e33207fabcb6bb7913c21c08a928aa098a1c6fb7f1e2ea127a03ffd9d |
+| ticket | parts | .agents/skills/ticket/SKILL.md | 1c2a4919329ae70b66c1df32e95f0b119b58ee74ff85074cca6c07f3ad46b87d |
+| ticket | parts | .agents/skills/ticket/TICKET-FORMAT.md | c33b6ce07f1cc0a64dab342dbdd4af373058c4ec56f29f2346e1388cbd36be6e |
+| ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 50a8600442464e15a5063a1fb59aeddacd4ad1ba9a866b7b4c6e148ed472edc9 |
+| ticket | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | d9a87e3a549ca150161b549d0efe4e26b4b032a8797ed9aebde80cf5700b7b93 |
+| ticket | output | .agents/mechanisms/ticket/ticket.md | 27b195c9b91daa2ff4c7adddbd91dcc61dad222e89bd55ba683ddbafa7fc33a1 |
 | ticket | output | .agents/mechanisms/ticket/ticket.rules.md | bcc50023e0db4a791f30852db05e6eeaba0e8b4a48f1bbcefd03832909e94fc1 |
-| ticket | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | fd234dae8e17cdd05aa9342c7b14ffbfc0d83549780df025e7196abae19d461a |
+| ticket | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7b7a63c5913d531f6f27b913d20b3fbd23bad3805b7fa30da47b1047c35e491 |
 | ticket | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
-| ticket | output | .agents/skills/ticket/SKILL.md | 1b77982c547642bf80e126b729dd2713ef49f7f8c0e81bce82b3d084c06d856c |
-| ticket | output | .agents/skills/ticket/TICKET-FORMAT.md | 1f7aed9a1765f69691eb7eb57a3cb69701b178242f3cc9c8157873568db29e5b |
+| ticket | output | .agents/skills/ticket/SKILL.md | 1c2a4919329ae70b66c1df32e95f0b119b58ee74ff85074cca6c07f3ad46b87d |
+| ticket | output | .agents/skills/ticket/TICKET-FORMAT.md | c33b6ce07f1cc0a64dab342dbdd4af373058c4ec56f29f2346e1388cbd36be6e |
