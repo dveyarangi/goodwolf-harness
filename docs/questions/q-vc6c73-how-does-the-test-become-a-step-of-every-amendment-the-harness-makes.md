@@ -6,6 +6,7 @@
 - **owner** [01-0019.0070 every-amendment-is-tested-before-it-lands](../tickets/01-0019.0070-every-amendment-is-tested-before-it-lands.md)
 - **rung** self-improvement: the method
 - **lean** 2026-10-24: minted as its slice of 01-0019, Planned
+- **asks** the person, 2026-12-30
 - **opened** 2026-10-26T15:07:48Z
 - **struck** 2, last 2026-12-29T23:43Z
 
@@ -59,10 +60,23 @@ in all ten situations.
 The setting is `on` or `off`, off by default, set by the person; off, the rule is absent and an instruction is
 tried when they ask. On, the dial does the rest: at *a rule*, as here, the person decides that one goes untried; at *the method* the
 agent does. The rung is fixed, never the change's own: were it the change's, an agent that took a change for a
-wording would skip the trial unseen, which decision 1 refuses. It takes the place of the line in
-`/judge`, *a rule's behaviour is tried on a fresh subagent that reads only what a session would*, which
-names no moment and was read as several subagents for a one-line change; the person handed that line to the
-role Метод *(2026-12-28, as Хранитель quotes it)*.
+wording would skip the trial unseen, which decision 1 refuses. It is the trial's only home: the line in
+`/judge`, *a rule's behaviour is tried on a fresh subagent that reads only what a session would*, which named
+no moment and was read as several subagents for a one-line change, is out, 52a6f954 *(the person, 2026-12-30,
+as Хранитель quotes it: «убирай строку о пробе правила из /judge»)*. So a tree with the setting off says
+nothing of a trial, as decision 1 means it: there an instruction is tried when the person asks.
+
+Open, the person's: whether a commit that changes an instruction is refused unless it names its trial, or the
+person's word that it goes untried — proposed by the register's entry
+[An instruction landed untried, minutes after the rule that it be tried had landed](../rule-failures.md),
+2026-12-30. For it: a rule held by its words alone is missed by a session whose copy of the skill is older than
+the rule, as there. Against it: it has happened once, by a rule landing in the middle of a session's work; the
+commit shows that a trial is named, not that it was made; and git hands the message to another hook than the
+one each clone has, so every clone is given one more. Three ways: build it now; leave it until the slip repeats
+among sessions that had the rule before them; or build one gate with the register's other proposal, that the
+host asks the person before an agent writes an instruction (entry *A yes, but which moment? was taken as the
+yes*) — the person then sees each text as it lands, and whether it was tried can be said to them there.
+Recommended: leave it until it repeats. The entry stays open until the person decides.
 
 Open: which amendments take the corpus audit, the test's other layer — every one, or only some. It is this
 question's, what the auditor reads being
