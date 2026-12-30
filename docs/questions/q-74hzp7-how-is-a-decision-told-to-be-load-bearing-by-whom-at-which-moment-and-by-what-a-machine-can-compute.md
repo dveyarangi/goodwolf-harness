@@ -4,7 +4,6 @@
 - **part of** q-ggpx2r
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-30
 - **opened** 2026-12-21T07:30:17Z
 - **struck** 3, last 2026-12-30T09:11Z
 
@@ -150,7 +149,10 @@ times to one. Of the question kind it labelled three of four wrongly — twice o
 once Local where the project's path was not looked at — and today's answer was held the better all four times. Who
 is hurt was found no better: two of five for three.
 
-Next: the person hears the result and says whether the text is mended for the question kind before it lands.
+Mended before it lands, by decision 6: where the subject is split into parts, the label stands on each part and
+the whole carries none. The skill's text is the role Хранитель's to mend; asked, 2026-12-30.
+
+Next: on the mended text, the four subjects of the question kind are tried again, eight agents and a grader.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
@@ -180,5 +182,10 @@ After it, what makes `/impact` run at all, the first question the six changes ra
    которые в скиле уже упоминаются. то есть отношение к ним может быть такое же как к "опасности" load-bearing, не
    знаю»; shown the two ways and asked «Ярлык «несущее» ставить только по проверенным пунктам?»: «Да, так». Not: the
    label given by a point nobody looked at, which says more than the pass knows.
+6. The new `/impact` is mended before it lands: where the subject is split into parts, load-bearing or local is said
+   of each part and not of the whole; then the four subjects of the question kind are tried again — the user,
+   2026-12-30, told the trial's result and, having asked what the label is, that one label on a whole of differing
+   parts holds up the harmless ones with the rest, with the recommendation to mend: «хорошо». Not: landing the text
+   as it is, which gains on code at once and holds up harmless work wherever a subject has several parts.
 
 Evidence: [q-74hzp7](evidence/q-74hzp7.md)
