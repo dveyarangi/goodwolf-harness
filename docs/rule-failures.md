@@ -2657,6 +2657,33 @@ guard as the answer does not hold for this case. It is a second case on that dec
 q-5jcptm which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the-act-made-without-it,
 with no answer; nothing is built before the guard's trigger.
 
+**Struck 2026-12-30, counted by the second reading of the skills' use.** The session of the role
+Метод sent it from that reading, `docs/research/skill-use-2026-12-30/REPORT.md`: over six days a
+rule was written or proposed 36 times and `/skill-up` was not invoked in 8, all in that one
+session. It never invoked the skill: it printed the skill's file through the shell and drew six
+frames after that, then two more after a compaction had taken the printed file out of its context.
+In every other session the skill was in context, 26 of 28 times as a load carried across a
+compaction.
+
+**Source, no case yet:**
+
+- Claude desktop app · unknown · 2026-12-27T15:25Z — the first frame with the file printed and the skill not invoked, as that session read its own transcript; five more to 2026-12-30T08:51Z.
+- Claude desktop app · claude-fable-5-2 · 2026-12-30T09:15Z — the first of two frames with neither, the second at 2026-12-30T10:06Z.
+
+**Why it did not fire.** That session's reading, no model-internal cause established: the host
+carries an invoked skill across a compaction and a printed file not at all, so *drafted through
+`/skill-up`*, read as *its file read*, holds until the first compaction.
+
+**Amendment**: none new. The mechanical one is the guard above,
+[01-0010.0125 the-host-blocks-what-a-rule-forbids](tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md);
+its test, the skill loaded in the session's context, would have fired on all eight. Whether it is
+built on this reading the role Метод has put to the person on
+[q-b4um7c](questions/q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md).
+A rewording of the entry file's clause to say the skill is invoked is held for the person's word
+on the guard, which holds the same by the host.
+
+**Disposition:** open.
+
 ## 75. Two sessions numbered one version of the entry contract — 2026-10-25
 
 **Source cases, retrospective extraction:**
