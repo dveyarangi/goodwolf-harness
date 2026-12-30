@@ -92,11 +92,7 @@ service, a store or an API.
 [q-g47shm](q-g47shm-when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop.md)
 when-is-a-piece-of-work-split-into-parts-and-where-does-the-splitting-stop, decision 1: what `/impact` says of
 splitting — the seam, the order, each part judged as the whole was, and the practice's rules saying what a part
-becomes and how far it is cut. The skill's text carries it, reworded by the role Хранитель the same day.
-
-Held for the text too: a point of the test not looked at makes the work *load-bearing*, what else is unsettled does
-not, by answer A12 of [the product document](../product.md), *doubt counts as load* (evidence: *What was left unclear in
-the trial*).
+becomes and how far it is cut. Narrowed the same day by decision 2 there: the seam and the order left the skill's text.
 
 The whole is tried against today's `/impact` before it lands, on questions as well as on code, by the role Практика.
 
@@ -143,8 +139,12 @@ wording and its move in the entry file *(decision 4)* and stopped at two places 
   by the points looked at; the second names the points not looked at; while it names one, the work is handled as
   load-bearing work is.
 
-Next: the role Хранитель rewrites the skill's text by the two decisions; the trial of the whole against today's, on
-questions as well as code, waits on the person's go-ahead, asked 2026-12-30 and not answered.
+The role Хранитель rewrote the skill's text by the two decisions, 2026-12-30, on
+[q-xxoz5p](q-xxoz5p-what-does-impact-own.md): a body of 37 lines for today's 36; with the rule and the practice's
+block, 80 lines for today's 58. Nothing is landed.
+
+Next: the trial of the whole against today's, on questions as well as code, waits on the person's go-ahead, asked
+2026-12-30 and not answered.
 After it, what makes `/impact` run at all, the first question the six changes raise; then on the model.
 
 ## Decisions
