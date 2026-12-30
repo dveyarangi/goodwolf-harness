@@ -6,7 +6,7 @@
 - **rung** development: load-bearing, self-improvement: the method
 - **asks** the person, 2026-12-14
 - **opened** 2026-11-15T19:06:38Z
-- **struck** 1, last 2026-11-16T09:22Z
+- **struck** 2, last 2026-12-30T17:16Z
 
 ## Where it stands
 
@@ -36,17 +36,21 @@ eighth candidate, left out untried. Which session a message goes to where no row
 of a file, which waits on the record of which session holds which role, the cut's at
 [q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md).
 
-**Proposed, waiting on the person.** A message names who acts on it and on what: DriftSense's harness
-session, on its person's words of 2026-12-14 that a message should leave no doubt who is to act and how,
-proposed a line before the wait line naming the actor — the receiver, the sender or the person — and
-what. The wait line says what the sender waits for, not who acts: a change landed that the receiver
-carries further goes with `Waits: nothing` and still asks the receiver to act. The agent's lean: no new
-line; the message's first line, the one a host shows as its preview, says what the receiver is to do —
-answer, act on what, put what to the person — or that it is only to know. Хранитель's lean was to fold
-the actor into the wait line.
+**Proposed, waiting on the person**, on their words of 2026-12-30 that no session write another of
+what the harness itself shows it — «недостаточно. надо чтобы этого никто не делал». Both texts stand
+whole in the evidence, *What the harness shows is not written — 2026-12-30*:
 
-**Next.** The two open points are not in work: the first waits on a case that tries it, the second on
-the cut's record. The actor's line waits on the person.
+- S10 and its shelf name as neither planned nor written: an acknowledgement, news the receiver does
+  nothing on, what the harness shows it by itself, as a change of its entry file, and a part of a
+  change still unsettled. Tried: a reader of today's rule planned the very message the person stopped,
+  a reader of the new one did not, and both planned the two messages that were due.
+- The wait line says what is the receiver's to do where the sender waits for nothing — `Waits: nothing;
+  yours: <what the receiver does on it>` — and the send is refused without it. It stands for two
+  earlier proposals: the refusal of every message that waits for nothing, which by a count would stop
+  the useful ones with the rest, and DriftSense's line of 2026-12-14 naming who acts and on what.
+
+**Next.** The person's word on the two. The two open points are not in work: the first waits on a case
+that tries it, the second on the cut's record.
 
 ## Decisions
 
