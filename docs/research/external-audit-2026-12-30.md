@@ -31,7 +31,7 @@ Read in the code by Философ at `e0a3edec`, and again by the session Ау�
 | The pre-commit script leans on names Git does not document | holds, and is said at the head of the script |
 | The voice of the local rule L9 is shipped to other trees | does not hold — the rule is local; the reviewer took the correction. That the English of the skills and the front page is heavy stands apart from it |
 | The entry file keeps growing | does not hold for December — 28,511 bytes on 2026-12-01, 29,843 on 2026-12-30. That nothing takes rules away holds |
-| Names of the person's other projects stand in public files | holds — outside the cases, by a count of tracked text files: DriftSense 88, frost_map 93, the xuanxue trees 84, fimonitor 56, game-delta 48; three of them are files core ships, all naming fimonitor |
+| Names of the person's other projects stand in public files | holds — outside the cases, by a count of tracked text files: DriftSense 88, frost_map 93, the xuanxue trees 84, fimonitor 56, game-delta 48; three of them were files core ships, all naming fimonitor. Mended 2026-12-30: no file core ships names one |
 
 Not checked: the sizes and line counts of the first round, the time `pre_push` takes over its
 worktree, the reviewer's count of straw dogs in the first round beyond the correction it took.

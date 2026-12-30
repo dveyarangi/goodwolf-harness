@@ -1,11 +1,11 @@
 # q-bsvbx7 May the names of the person's other projects, and what is told of them, stand in this repository's public files outside the cases?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-mhwbg3
-- **state** open
+- **state** closed:decided
 - **role** Аудит и обслуживание
+- **answer** [external-audit](../research/external-audit-2026-12-30.md) — the user, 2026-12-30
 - **rung** development: a feature
-- **asks** the person, 2026-12-30
 - **opened** 2026-12-30T10:40:41Z
 - **struck** 0, last 2026-12-30T10:40Z
 
@@ -24,17 +24,13 @@ public repository under the account this one is published from. What is told of 
 the harness fared there: which rule failed, whose session said what. Two records are whole readings
 of such a project's working method,
 [DriftSense](../research/harness-in-driftsense-audit.md) and
-[game-delta](../research/game-delta-orchestration-audit-2026-11-15.md). Three files core ships name
-fimonitor, so its name is copied into every tree that installs the harness: `edge.md`, `harness.md`
-and `harness.py`.
+[game-delta](../research/game-delta-orchestration-audit-2026-11-15.md). Three files core ships
+named fimonitor, so its name was copied into every tree that installs the harness: `edge.md`,
+`harness.md` and `harness.py`.
 
-Three ways:
+Decided by the user, 2026-12-30, «Да, убрать»: the names leave what core ships and stay in `docs/`.
+The three lines say *a recipient* or *another project*; a search of what core ships for the five
+names finds none. What is already pushed stays in the history.
 
-1. The names leave what core ships and stay in `docs/`. Three lines reworded, the evidence whole.
-   The recommendation: what is already pushed stays in the history whatever the files say.
-2. The names are replaced by invented ones everywhere outside the history, and a check keeps new
-   ones out. 290 tracked files changed, by the same day's count; whoever reads the history still finds them.
-3. Everything stays as it is.
-
-Open: which of the three; and whether any of these projects must not be named in public at all,
-which only the person knows and which would call for the second way for that one.
+Not taken: the names replaced by invented ones everywhere, 290 tracked files, which whoever reads
+the history would still find; and everything left as it stood.

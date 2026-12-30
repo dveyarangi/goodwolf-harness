@@ -62,7 +62,7 @@ installer adds and an uninstaller removes.
 | E4 — a landed change at an edge writes its record, a live observation the extension's conformance | the user, 2026-10-10 |
 | an edge is met by consumers and extenders, plugin-like shapes included | the user, 2026-10-10 |
 | the record in `docs/edge/`, informing and never depended on | the user, 2026-10-10 |
-| the general checks in the record, each extension's specifics in its own document, never the edge's | the user, 2026-10-10; in fimonitor, 2026-12-08: «edge не должен описывать какие клиенты существуют, он должен описывать как строить клиент и шов» |
+| the general checks in the record, each extension's specifics in its own document, never the edge's | the user, 2026-10-10; in another project, 2026-12-08: «edge не должен описывать какие клиенты существуют, он должен описывать как строить клиент и шов» |
 | `Contract`, `Invariants` with inline validators, `Concerns`, `Roadmap`, the three statuses | with the selected skills, 2026-09-05 |
 
 ## Moments

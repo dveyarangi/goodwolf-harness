@@ -151,7 +151,7 @@ exclude entries alone and never fails the hook; its one line joins the installer
 the command where the platform refused, or that the skills load from the worktree's next session,
 a host reading them before its start hook runs. Before writing, it opens every file it will
 replace, and one it cannot open stops the run with nothing written, each such file named
-*(fimonitor's orchestrator, 2026-12-08)*; a run that fails after it began writing stops,
+*(a recipient's orchestrator, 2026-12-08)*; a run that fails after it began writing stops,
 reports what it wrote, what was pending and the path that failed, and rolls nothing back: the
 person recovers from the files as they stand.
 

@@ -1118,8 +1118,8 @@ def _holds(target: Path, path: str, shipped: dict[str, str]) -> bool:
 def _write(target: Path, shipment: Shipment, previous: Shipment | None, report: Report) -> None:
     """Every manifest file, then what left the manifest since the previous ref. Every file already
     there is first opened for writing, and one that refuses — a lock, a read-only mark, a virus
-    scanner holding it — stops the copy before any file is written, all of them named: a tree in
-    fimonitor was left with 27 files of the new ref and the rest of the old. A failure partway past
+    scanner holding it — stops the copy before any file is written, all of them named: a
+    recipient was left with 27 files of the new ref and the rest of the old. A failure partway past
     that is reported in the mover's form — done, pending, the failed path — and nothing is rolled
     back."""
     planned = list(shipment.files.items())
