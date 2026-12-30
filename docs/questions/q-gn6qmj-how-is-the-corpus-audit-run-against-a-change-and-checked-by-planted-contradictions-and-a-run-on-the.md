@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
-- **lean** 2026-12-30: the auditor reads the whole corpus, the plants deciding between one call and pieces; three choices ask the person, the counting rule and the bench answer decided together
+- **lean** 2026-12-30: the auditor reads the whole corpus, a case is one folder; two choices ask the person, what counts as a finding and what the October case demands
 - **asks** the person, 2026-12-09
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 1, last 2026-12-09T01:46Z
@@ -57,25 +57,30 @@ when it works another)*. That the test, this audit in it, stands between proposi
 landing it is agreed; whether every amendment takes it or only some is
 [q-vc6c73 how-does-the-test-become-a-step-of-every-amendment](q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md)'s.
 
-Asks the person, three choices the RFC leaves open, each in its *For /align* with what it costs, by its
-number there:
+**A case is one folder** under `docs/cases/`, one `case.json` holding the pinned corpus, the
+substitution and the expected conflicts *(the person, 2026-12-30: «Да, одной папкой»)*;
+q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test decision 12, which keeps instruction versions
+out of a case, is of replayed failures.
 
-2. **Where a plant is kept**, against q-j5s7gp how-is-a-recorded-rule-failure-replayed-as-a-test
-   decision 12, which puts instruction versions in the experiment and not the case. Recommended:
-   one folder per case under `docs/cases/` with one `case.json` — the pinned corpus, the
-   substitution, the expected conflicts — decision 12 read as speaking of replay cases.
-3. **The bench's known answer on another model.** The bench found its three conflicts on one model
-   over five runs, one of them two times in five; the audit runs on Codex, three runs. Recommended:
-   strict — each must stand above the background, a miss fails the criterion and comes to the
-   person.
-4. **What counts above the background.** Three changed runs against three on the unchanged text,
-   counted "more in the changed", lets a standing conflict through about one audit in three, and
-   nothing measures false findings on changed text. Recommended together: null plants, rewordings
-   that keep the meaning, giving a false-finding rate; a conflict known by the sentences it quotes,
-   not by their blocks; and a finding counted at two changed runs of three and none in the
-   background — a standing conflict through about one time in sixteen. That rule reaches the
-   bench's rarest conflict about one time in three, so under choice 3's strict reading the third
-   criterion would fail about two runs in three: choices 3 and 4 are decided together.
+Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
+
+- **Two null cases** stand beside the eight plants, one in the entry file and one in a skill: a block
+  reworded, its meaning kept. What the auditor reports as new there is a false finding, given as a rate.
+- **A conflict is counted within an arm by its two blocks, and meets the background by its blocks or by
+  the sentences it quotes**, so a reworded block does not make an old conflict new.
+
+Asks the person, two choices, each answerable on its own, by its number in the RFC's *For /align*:
+
+3. **What the October case demands.** The bench found two of its three conflicts in five runs of five and
+   the third in two of five. Recommended: the first two must be found, a miss failing the criterion and
+   coming to the person; the third is reported and not demanded, since the bench itself found it less
+   often than not. This replaces the recommendation of 2026-12-09, all three demanded, which the
+   recommended rule of choice 4 would have failed about two times in three.
+4. **What counts as a finding.** Recommended: reported in at least two of three runs on the changed text
+   and in none on the unchanged. An old conflict noticed half the time then passes for new about one
+   time in sixteen, and a new one noticed two times in five is caught about one time in three. The
+   other: reported more often on the changed text than on the unchanged — one time in three, and about
+   four times in five.
 
 Next: on the person's word, `/implement` by the RFC's stages; the ticket is Ready and AFK from there.
 

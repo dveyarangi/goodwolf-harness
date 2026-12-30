@@ -73,7 +73,9 @@ shape waits on the person.
 11. Replay input preserves necessary original messages and tool results verbatim, in order and
     with their roles, without an authored summary — the user, whole shape confirmed 2026-11-09.
 12. Instruction versions belong to the experiment; the case does not depend on a particular
-    amendment — the user, whole shape confirmed 2026-11-09.
+    amendment — the user, whole shape confirmed 2026-11-09. It is of replayed failures: a case that
+    plants a contradiction for the corpus audit holds its altered text — the person, 2026-12-30,
+    [q-gn6qmj how-is-the-corpus-audit-run-against-a-change](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md).
 13. Original evidence stays unchanged. Explicit, logged substitutions of tested-instruction
     fragments are allowed only in the experiment copy — the user, whole shape confirmed
     2026-11-09.
