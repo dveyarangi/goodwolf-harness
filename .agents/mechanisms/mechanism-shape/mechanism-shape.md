@@ -68,6 +68,8 @@ absence is honestly classified, are judgements it records and never makes.
 | telling an inceptor what to hand `/maintain` | `.agents/skills/mechanism/SKILL.md` | |
 | amending a declared one, editing a skill that is an instruction file included | `.agents/skills/mechanism/SKILL.md` | |
 | running one experiment, a case run under three instruction conditions, with blind calibrated judging | `.agents/scripts/gw/amendment.py` | |
+| auditing a change: the conflicts it brings to the instructions it joins, told from those that stood before it | `.agents/scripts/gw/amendment.py` | |
+| trying the auditor on contradictions known beforehand | `.agents/scripts/gw/amendment.py` | |
 | retiring a declared one | `.agents/skills/mechanism/SKILL.md` | |
 | installing a declared mechanism into a tree, with the rest of core | `.agents/scripts/gw/harness.py` | |
 | removing one declared mechanism from a tree | — | <straw-dog question="q-qzeuf3">not yet</straw-dog> |
@@ -110,8 +112,8 @@ absence is honestly classified, are judgements it records and never makes.
 | the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — running every mechanism's hook line, and its own: the local time with its offset, at every event | `.agents/scripts/gw/hook.sh` |
 | the wrapper's tests of its call before a send | `.agents/scripts/gw/test/test_hook.py` |
 | the test harness's tests | `.agents/scripts/gw/test/test_repository.py` |
-| one-case instruction experiment | `.agents/scripts/gw/amendment.py` |
-| the experiment's tests | `.agents/scripts/gw/test/test_amendment.py` |
+| the instruction experiments: one case under three conditions, the audit of a change, the auditor's trial | `.agents/scripts/gw/amendment.py` |
+| the experiments' tests | `.agents/scripts/gw/test/test_amendment.py` |
 | the rule-failure register's attribution check | `.agents/scripts/gw/rule_failures.py` |
 | the attribution check's tests | `.agents/scripts/gw/test/test_rule_failures.py` |
 | the check that what is the person's own stands in no file | `.agents/scripts/gw/personal.py` |
@@ -196,9 +198,21 @@ claimant is the always-on mechanism, so no uninstall can remove what another mec
   mechanism: it is the file's own line, and no file lists them *(the user, 2026-09-20; every part
   that names its mechanism, 2026-10-11)*.
 
-- **An instruction experiment's files** — *what happened* — written to the caller's explicit output directory: staged inputs, events and process results, the invocation ledger, condition key and final report. The caller reads the report; an independent reader checks it against the raw files. The runner refuses an existing output directory and preserves failed calls.
+- **An audit case** — *what must always hold* — `docs/cases/<id>/case.json`: a change to the
+  instructions and the conflicts the auditor should find in it, none for a harmless one. It holds the
+  instructions as they stood, whole and pinned by a fingerprint; the passages replaced in them; each
+  conflict expected, by its file, a quote and the quotes it may be reported against; and where it was
+  taken from. Written by an agent never shown the auditor's text; read by
+  `amendment.py --audit-cases`, which refuses one its own texts do not bear out.
+- **An instruction experiment's files** — *what happened* — written to the output directory the
+  caller names, outside any Git checkout: staged inputs, events and process results, the ledger of
+  calls, the condition key or the order of the runs, and the final report. The caller reads the
+  report; an independent reader checks it against the raw files; an audit of a change reads the
+  report of the auditor's trial, and refuses one made on another model or another text of the script.
+  A failed call is kept. An existing output directory is refused, save by an audit completing its
+  own unfinished run.
 
-Apart from these experiment files, it writes no records beyond the mechanism directories that are its records.
+Apart from the audit cases and these files, it writes no records beyond the mechanism directories that are its records.
 
 ## Not yet at the shape
 

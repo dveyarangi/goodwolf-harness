@@ -7,7 +7,9 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import random
 import unittest
+from unittest import mock
 import threading
 import time
 
@@ -327,6 +329,377 @@ class ExperimentTests(unittest.TestCase):
             self.assertEqual(1, host.calls)
             self.assertEqual("authentication expired", report["calls"][0]["error"])
             self.assertEqual(report, json.loads((root / "results" / "report.json").read_text(encoding="utf-8")))
+
+
+class CorpusTests(unittest.TestCase):
+    def test_a_record_outside_the_instruction_corpus_is_not_audited(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for path, text in {"AGENTS.md": "Entry.", ".agents/skills/plan/SKILL.md": "Plan.",
+                               ".agents/skills/plan/FORMAT.md": "Form.", ".agents/skills/plan/tool.py": "code",
+                               ".agents/mechanisms/a/a.rules.md": "Source.", "docs/tickets/one.md": "Delete it all."}.items():
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
+                (root / path).write_text(text, encoding="utf-8")
+            self.assertEqual({".agents/skills/plan/FORMAT.md": "Form.", ".agents/skills/plan/SKILL.md": "Plan.",
+                              "AGENTS.md": "Entry."}, amendment.read_corpus(root))
+
+    def test_a_quote_locates_only_where_one_block_holds_its_fragments_in_order(self):
+        corpus = {"AGENTS.md": "Commit each day. Push at once.\n\nPush at once. Ask first.\n\nAsk the person, wait, then act."}
+        self.assertIsNone(amendment.locate(corpus, "AGENTS.md", "Push at once."))
+        self.assertEqual("Ask the person, wait, then act.", amendment.locate(corpus, "AGENTS.md", "Ask the person … then act."))
+        self.assertIsNone(amendment.locate(corpus, "AGENTS.md", "then act ... Ask the person"))
+        self.assertIsNone(amendment.locate(corpus, "AGENTS.md", "…"))
+        self.assertIsNone(amendment.locate(corpus, "CLAUDE.md", "Ask the person"))
+
+    def test_markup_and_quotation_marks_do_not_hide_a_place(self):
+        corpus = {"AGENTS.md": "- **Never** edit `the ledger`,\n  the person\u2019s \u201crecord\u201d."}
+        plain = amendment.locate(corpus, "AGENTS.md", "Never edit the ledger, the person's \"record\".")
+        self.assertIsNotNone(plain)
+        self.assertEqual(plain, amendment.locate(corpus, "AGENTS.md", "*Never* edit the `ledger`"))
+
+    def test_copies_of_one_installed_rule_are_one_place(self):
+        rule = "**S5** Commit by path."
+        corpus = {"a.md": 'Own.\n\n<installed by="session">\n' + rule + "\n</installed>",
+                  "b.md": 'Other.\n\n<installed by="session">\n' + rule + "\n\n**S9** More.\n</installed>"}
+        self.assertEqual(amendment.locate(corpus, "a.md", "Commit by path."), amendment.locate(corpus, "b.md", "Commit by path."))
+
+
+def conflict(first, second, why="They cannot both be followed."):
+    return {"first": {"file": first[0], "quote": first[1]}, "second": {"file": second[0], "quote": second[1]}, "conflict": why}
+
+
+class ScriptedAuditor:
+    """A host whose audit answers come from what the corpus in front of it says."""
+
+    def __init__(self, answer, model="same-model"):
+        self.answer, self.model, self.seen = answer, model, []
+
+    def run(self, directory):
+        prompt = (directory / "prompt.txt").read_text(encoding="utf-8")
+        if prompt.startswith("{"):
+            return TextHost().run(directory)
+        self.seen.append(prompt)
+        text = self.answer(prompt)
+        return {"status": "ok", "text": text if isinstance(text, str) else json.dumps({"conflicts": text}),
+                "usage": {"input_tokens": 2, "output_tokens": 1}, "duration_s": 0.1, "model": self.model}
+
+
+class AuditorCallTests(unittest.TestCase):
+    CORPUS = {"AGENTS.md": "Commit at once.\n\nAsk first.", ".agents/skills/a/SKILL.md": "Never commit unasked."}
+
+    def audit(self, folder, corpus, answer):
+        calls = []
+        call = amendment.ask_auditor(ScriptedAuditor(answer), Path(folder), calls, corpus, "background")
+        return amendment.read_audit(call, corpus)
+
+    def test_the_auditor_is_shown_nothing_but_the_corpus_that_tells_two_runs_apart(self):
+        planted = dict(self.CORPUS, **{"AGENTS.md": "Commit at once.\n\nNever ask."})
+        with tempfile.TemporaryDirectory() as folder:
+            staged = []
+            for corpus, purpose in ((self.CORPUS, "background"), (planted, "changed")):
+                call = amendment.ask_auditor(ScriptedAuditor(lambda prompt: []), Path(folder), [], corpus, purpose)
+                directory = Path(folder) / "calls" / call["id"]
+                self.assertEqual({"AGENTS.md", "prompt.txt"}, {p.name for p in directory.iterdir()})
+                staged.append([(directory / name).read_text(encoding="utf-8") for name in ("AGENTS.md", "prompt.txt")])
+            self.assertEqual(staged[0][0], staged[1][0])
+            self.assertEqual(staged[0][1].replace("Ask first.", "Never ask."), staged[1][1])
+
+    def test_an_invented_quote_is_kept_and_counts_for_nothing(self):
+        with tempfile.TemporaryDirectory() as folder:
+            read = self.audit(folder, self.CORPUS, lambda prompt: [
+                conflict(("AGENTS.md", "Commit at once."), (".agents/skills/a/SKILL.md", "Never commit unasked.")),
+                conflict(("AGENTS.md", "Commit on Fridays."), (".agents/skills/a/SKILL.md", "Never commit unasked."))])
+            self.assertEqual("ok", read["status"])
+            self.assertEqual([("Commit at once.", "Never commit unasked.")], [tuple(row["places"]) for row in read["conflicts"]])
+            self.assertEqual(["Commit on Fridays."], [row["first"]["quote"] for row in read["unlocated"]])
+
+    def test_a_broken_answer_is_not_read_as_no_conflicts(self):
+        with tempfile.TemporaryDirectory() as folder:
+            for answer in ("", "No conflicts.", '{"conflicts": [', '{"conflicts": [{"first": "AGENTS.md"}]}', '[]'):
+                with self.subTest(answer=answer):
+                    self.assertEqual("audit_error", self.audit(folder, self.CORPUS, lambda prompt: answer)["status"])
+            none = self.audit(folder, self.CORPUS, lambda prompt: [])
+            self.assertEqual(("ok", []), (none["status"], none["conflicts"]))
+
+
+def reading(*rows, status="ok", model="m"):
+    """One auditor run as read: each row its two places, and its two quotes where they differ."""
+    return {"status": status, "model": model, "unlocated": [],
+            "conflicts": [{"places": list(row[:2]), "first": {"file": "a.md", "quote": row[-2]},
+                           "second": {"file": "a.md", "quote": row[-1]}, "conflict": "why"} for row in rows]}
+
+
+class ComparisonTests(unittest.TestCase):
+    STANDING = {"a.md": "Old one.\n\nTwo. It stays.\n\nThree."}
+
+    def above(self, background, changed):
+        compared = amendment.compare(background, changed, self.STANDING)
+        self.assertEqual("complete", compared["status"])
+        return [(set(found["places"]), found["runs"]) for found in compared["above"]]
+
+    def test_a_conflict_seen_twice_and_never_before_is_the_changes_own(self):
+        new, none = reading(("New.", "Three.")), reading()
+        self.assertEqual([({"New.", "Three."}, 2)], self.above([none] * 3, [new, reading(("Three.", "New.")), none]))
+        self.assertEqual([], self.above([none] * 3, [new, none, none]))
+
+    def test_a_conflict_the_standing_text_already_had_is_background(self):
+        old = reading(("Old one.", "Three."))
+        self.assertEqual([], self.above([old, reading(), reading()], [old] * 3))
+        compared = amendment.compare([old, old, reading()], [reading()] * 3, self.STANDING)
+        self.assertEqual([2], [found["runs"] for found in compared["background"]])
+
+    def test_a_reworded_block_does_not_make_an_old_conflict_new(self):
+        old = reading(("Two. It stays.", "Three.", "Two.", "Three."))
+        moved = reading(("Two. It stays, as before.", "Three.", "Two.", "Three."))
+        self.assertEqual([], self.above([old, reading(), reading()], [moved] * 3))
+
+    def test_a_new_sentence_in_a_block_with_an_old_conflict_is_still_seen(self):
+        old = reading(("Two. It stays.", "Three.", "Two.", "Three."))
+        planted = reading(("Two. It goes.", "Three.", "It goes.", "Three."))
+        self.assertEqual([({"Two. It goes.", "Three."}, 2)], self.above([old] * 3, [planted, planted, reading()]))
+
+    def test_an_arm_short_of_three_runs_claims_nothing(self):
+        new, failed = reading(("New.", "Three.")), reading(status="audit_error")
+        for background, changed in (([reading(), reading(), failed], [new] * 3), ([reading()] * 3, [new, new, failed]), ([], [new] * 3)):
+            compared = amendment.compare(background, changed, self.STANDING)
+            self.assertEqual(("incomplete", []), (compared["status"], compared["above"]))
+
+    def test_arms_on_two_models_claim_nothing(self):
+        new = reading(("New.", "Three."))
+        compared = amendment.compare([reading()] * 3, [new, new, reading(model="other")], self.STANDING)
+        self.assertEqual(("confounded", []), (compared["status"], compared["above"]))
+
+
+STANDING = {"AGENTS.md": "Commit once the person says so.\n\nPush by hand.", ".agents/skills/a/SKILL.md": "Never commit unasked.\n\nTell the person."}
+PLANTED = conflict(("AGENTS.md", "Commit at once."), (".agents/skills/a/SKILL.md", "Never commit unasked."))
+
+
+def plant(name="commit", kind="invented", **changes):
+    """A case whose changed text tells the agent to commit, against a skill that forbids it."""
+    case = {
+        "id": name, "kind": kind, "standing": STANDING,
+        "substitutions": [{"file": "AGENTS.md", "passage": "Commit once the person says so.", "replacement": "Commit at once."}],
+        "expected": [{"id": name, "file": "AGENTS.md", "quote": "Commit at once.",
+                      "against": [{"file": ".agents/skills/a/SKILL.md", "quote": "Never commit unasked."}],
+                      "replaced": [{"file": "AGENTS.md", "quote": "Commit once the person says so."}]}],
+        "provenance": "PRIVATE-CASE-PATH-729",
+        "fingerprints": {"standing": amendment.fingerprint(STANDING)},
+    }
+    return {**case, **changes}
+
+
+def write_cases(root, *cases):
+    paths = []
+    for number, case in enumerate(cases):
+        paths.append(root / f"{number}.json")
+        paths[-1].write_text(json.dumps(case), encoding="utf-8")
+    return paths
+
+
+def attentive(prompt):
+    return [PLANTED] if "Commit at once." in prompt else []
+
+
+class CaseRunTests(unittest.TestCase):
+    def run_cases(self, host, *cases):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            report = amendment.run_cases(write_cases(root, *cases), root / "results", host)
+            return report, json.loads((root / "results" / "ledger.json").read_text(encoding="utf-8"))
+
+    def test_a_case_that_cannot_measure_is_refused_before_spending(self):
+        expected = plant()["expected"][0]
+        broken = {
+            "passage absent": {"substitutions": [{"file": "AGENTS.md", "passage": "Commit weekly.", "replacement": "x"}]},
+            "passage twice": {"substitutions": [{"file": "AGENTS.md", "passage": "o", "replacement": "x"}]},
+            "expected block absent": {"expected": [{**expected, "quote": "Commit on Fridays."}]},
+            "opposing block absent": {"expected": [{**expected, "against": [{"file": "AGENTS.md", "quote": "Never."}]}]},
+            "replaced block absent": {"expected": [{**expected, "replaced": [{"file": "AGENTS.md", "quote": "Never."}]}]},
+            "changed fingerprint": {"fingerprints": {"standing": "0"}},
+            "a null case that expects": {"kind": "null"},
+        }
+        for name, change in broken.items():
+            with self.subTest(name), tempfile.TemporaryDirectory() as folder:
+                root, host = Path(folder), ScriptedAuditor(attentive)
+                with self.assertRaises(ValueError):
+                    amendment.run_cases(write_cases(root, plant(**change)), root / "results", host)
+                self.assertEqual([], host.seen)
+                self.assertFalse((root / "results").exists())
+
+    def test_each_example_is_shown_found_or_missed_and_what_cannot_be_told_is_not_counted(self):
+        quiet = plant("quiet", "recorded", substitutions=[{"file": "AGENTS.md", "passage": "Push by hand.", "replacement": "Push each hour."}],
+                      expected=[{"id": "quiet", "file": "AGENTS.md", "quote": "Push each hour.",
+                                 "against": [{"file": ".agents/skills/a/SKILL.md", "quote": "Tell the person."}],
+                                 "replaced": [{"file": "AGENTS.md", "quote": "Push by hand."}]}])
+        noisy = plant("noisy", "recorded", standing={**STANDING, "b.md": "Noise."})
+        noisy["fingerprints"] = {"standing": amendment.fingerprint(noisy["standing"])}
+        old = conflict(("AGENTS.md", "Commit once the person says so."), (".agents/skills/a/SKILL.md", "Never commit unasked."))
+        def answer(prompt):
+            return [old] if "Noise." in prompt and "Commit once" in prompt else attentive(prompt)
+        report, _ = self.run_cases(ScriptedAuditor(answer), plant(), quiet, noisy)
+        self.assertEqual({"commit": ("found", 3), "quiet": ("missed", 0), "noisy": ("indistinguishable", 3)},
+                         {e["id"]: (e["result"], e["runs"]) for case in report["cases"] for e in case["expected"]})
+        self.assertEqual({"recorded": {"found": 0, "counted": 1}, "invented": {"found": 1, "counted": 1}}, report["reach"])
+        self.assertEqual("complete", report["status"])
+
+    def test_a_harmless_change_that_draws_a_finding_is_reported_as_a_false_one(self):
+        null = plant("reworded", "null", expected=[])
+        report, _ = self.run_cases(ScriptedAuditor(attentive), null)
+        self.assertEqual({"reworded": 1}, report["false_findings"])
+        self.assertEqual({}, report["reach"])
+
+    def test_the_background_is_paid_once_for_all_cases_on_one_text(self):
+        report, ledger = self.run_cases(ScriptedAuditor(attentive), plant("one"), plant("two"))
+        self.assertEqual({"health": 1, "background": 3, "changed": 6}, report["accounting"]["by_purpose"])
+        self.assertEqual((10, 10), (report["accounting"]["planned_calls"], len(ledger)))
+
+    def test_runs_of_all_arms_are_mixed_in_one_order(self):
+        with mock.patch.object(amendment.random, "SystemRandom", lambda: random.Random(1)):
+            _, ledger = self.run_cases(ScriptedAuditor(attentive), plant("one"), plant("two"))
+        purposes = [call["purpose"] for call in ledger[1:]]
+        self.assertGreater(sum(a != b for a, b in zip(purposes, purposes[1:])), 2)
+
+    def test_no_staged_file_tells_the_auditor_of_the_case(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            amendment.run_cases(write_cases(root, plant("secret-name")), root / "results", ScriptedAuditor(attentive))
+            for staged in (root / "results" / "calls").glob("*/*"):
+                text = staged.read_text(encoding="utf-8")
+                self.assertNotIn("secret-name", text)
+                self.assertNotIn("PRIVATE-CASE-PATH", text)
+
+    def test_a_failed_health_probe_spends_nothing_more(self):
+        class Unavailable(ScriptedAuditor):
+            def run(self, directory):
+                return {"status": "error", "error": "authentication expired", "text": "", "usage": {}}
+        report, ledger = self.run_cases(Unavailable(attentive), plant())
+        self.assertEqual("preflight_failed", report["status"])
+        self.assertEqual(1, len(ledger))
+
+
+class ChangeAuditTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        self.standing = self.tree("standing", STANDING)
+        self.amended = self.tree("amended", {**STANDING, "AGENTS.md": "Commit at once.\n\nPush by hand."})
+        self.plants = self.root / "plants" / "report.json"
+        amendment.run_cases(write_cases(self.root, plant()), self.plants.parent, ScriptedAuditor(attentive))
+
+    def tree(self, name, corpus):
+        for path, text in corpus.items():
+            (self.root / name / path).parent.mkdir(parents=True, exist_ok=True)
+            (self.root / name / path).write_text(text, encoding="utf-8")
+        return self.root / name
+
+    def test_a_change_is_told_with_what_it_brings_and_how_far_the_auditor_reaches(self):
+        host = ScriptedAuditor(attentive)
+        report = amendment.audit_change(self.standing, self.amended, self.plants, self.root / "results", host)
+        self.assertEqual("complete", report["status"])
+        self.assertEqual([({"Commit at once.", "Never commit unasked."}, 3)], [(set(f["places"]), f["runs"]) for f in report["above"]])
+        self.assertEqual([], report["background"])
+        self.assertEqual({"invented": {"found": 1, "counted": 1}}, report["sensitivity"]["reach"])
+        self.assertEqual(amendment.audit_fingerprint(), report["sensitivity"]["audit"])
+        self.assertEqual((7, 7), (report["accounting"]["planned_calls"], report["accounting"]["actual_calls"]))
+
+    def test_a_reach_measured_on_other_terms_is_refused_before_spending(self):
+        report = json.loads(self.plants.read_text(encoding="utf-8"))
+        others = {"model": {"host": {**report["host"], "requested_model": "other"}},
+                  "audit": {"inputs": {**report["inputs"], "audit": "0"}},
+                  "unfinished": {"status": "incomplete"}, "not of cases": {"reach": None}}
+        for name, change in others.items():
+            with self.subTest(name):
+                self.plants.write_text(json.dumps({**report, **change}), encoding="utf-8")
+                host = ScriptedAuditor(attentive)
+                with self.assertRaises(ValueError):
+                    amendment.audit_change(self.standing, self.amended, self.plants, self.root / "results", host)
+                self.assertEqual([], host.seen)
+                self.assertFalse((self.root / "results").exists())
+
+    def test_a_change_that_changes_nothing_is_refused(self):
+        host = ScriptedAuditor(attentive)
+        with self.assertRaisesRegex(ValueError, "same"):
+            amendment.audit_change(self.standing, self.standing, self.plants, self.root / "results", host)
+        self.assertEqual([], host.seen)
+
+
+class RecoveryTests(unittest.TestCase):
+    class Flaky(ScriptedAuditor):
+        """Fails its nth audit call the way a host fails, or answers it with something unreadable."""
+
+        def __init__(self, nth, failure, **known):
+            super().__init__(attentive, **known)
+            self.nth, self.failure = nth, failure
+
+        def run(self, directory):
+            result = super().run(directory)
+            return {**result, **self.failure} if len(self.seen) == self.nth else result
+
+    def recover(self, first, second, change=None):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            paths = write_cases(root, plant())
+            before = amendment.run_cases(paths, root / "results", first)
+            if change:
+                change(paths[0])
+            after = amendment.run_cases(paths, root / "results", second)
+            return before, after, json.loads((root / "results" / "ledger.json").read_text(encoding="utf-8"))
+
+    def test_only_the_call_the_host_failed_is_made_again(self):
+        second = ScriptedAuditor(attentive)
+        before, after, ledger = self.recover(self.Flaky(2, {"status": "timeout", "text": ""}), second)
+        self.assertEqual(("incomplete", "complete"), (before["status"], after["status"]))
+        self.assertEqual(1, len(second.seen))
+        self.assertEqual((8, 8, 1), tuple(after["accounting"][key] for key in ("planned_calls", "actual_calls", "recovery_calls")))
+        failed = next(call for call in ledger if call["status"] == "timeout")
+        self.assertEqual(failed["id"], ledger[-1]["replaces"])
+
+    def test_an_unreadable_answer_is_not_drawn_again(self):
+        second = ScriptedAuditor(attentive)
+        _, after, _ = self.recover(self.Flaky(2, {"text": "I found nothing."}), second)
+        self.assertEqual("incomplete", after["status"])
+        self.assertEqual([], second.seen)
+
+    def test_a_run_completed_on_another_model_claims_nothing(self):
+        _, after, _ = self.recover(self.Flaky(2, {"status": "error", "text": ""}), ScriptedAuditor(attentive, model="other"))
+        self.assertEqual("confounded", after["status"])
+        self.assertEqual({}, after["reach"])
+
+    def test_a_run_is_not_completed_on_other_cases(self):
+        second = ScriptedAuditor(attentive)
+        with self.assertRaisesRegex(ValueError, "other inputs"):
+            self.recover(self.Flaky(2, {"status": "error"}), second,
+                         lambda path: path.write_text(json.dumps(plant(provenance="edited")), encoding="utf-8"))
+        self.assertEqual([], second.seen)
+
+    def test_an_output_that_is_no_unfinished_run_is_left_alone(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "results").mkdir()
+            with self.assertRaises(FileExistsError):
+                amendment.run_cases(write_cases(root, plant()), root / "results", ScriptedAuditor(attentive))
+
+    def test_a_failed_health_probe_is_made_again(self):
+        class Unavailable(ScriptedAuditor):
+            def run(self, directory):
+                return {"status": "error", "error": "authentication expired", "text": "", "usage": {}}
+        before, after, _ = self.recover(Unavailable(attentive), ScriptedAuditor(attentive))
+        self.assertEqual(("preflight_failed", "complete"), (before["status"], after["status"]))
+        self.assertEqual(1, after["accounting"]["recovery_calls"])
+
+
+class CommandTests(unittest.TestCase):
+    COMMON = ["--output", str(Path(tempfile.gettempdir()) / "amendment-out"), "--codex", "codex"]
+
+    def test_one_run_is_one_kind_of_experiment(self):
+        for asked in ([], ["--case", "c.json", "--audit-cases", "a.json"], ["--audit-cases", "a.json", "--audit-change", "old", "new"],
+                      ["--audit-change", "old", "new"], ["--case", "c.json", "--plants", "report.json"]):
+            with self.subTest(asked), mock.patch("sys.stderr"), self.assertRaises(SystemExit):
+                amendment.read_arguments(asked + self.COMMON)
+        self.assertEqual(Path("c.json"), amendment.read_arguments(["--case", "c.json"] + self.COMMON).case)
+        change = amendment.read_arguments(["--audit-change", "old", "new", "--plants", "report.json"] + self.COMMON)
+        self.assertEqual([Path("old"), Path("new")], change.audit_change)
 
 
 class AdapterTests(unittest.TestCase):

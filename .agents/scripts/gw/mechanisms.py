@@ -81,6 +81,9 @@ PAINTED_DOORS = frozenset(
         # The single sessions file a store from before holds, read until its first write carries it.
         "docs/questions/sessions",
         "docs/mechanisms/",
+        # TODO q-la5n2i: the audit's cases, declared in the mechanism shape's prose; this row goes
+        # when `record-bearing` parses.
+        "docs/cases/",
         # TODO q-la5n2i: the maintain mechanism's marks, declared in its skill's prose until each
         # mechanism's records are declared where a script reads them.
         "docs/mechanisms/maintenance.md",
