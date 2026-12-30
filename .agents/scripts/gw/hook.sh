@@ -12,7 +12,8 @@
 # every host and platform, from whatever folder the host's shell stands in. Git's own `pre-push` is
 # launched by the clone's hook file, `sh .agents/scripts/gw/hook.sh pre-push <remote> <url>`, from
 # the same top level. The interpreter is the one the link step recorded in this clone's common Git
-# directory, a worktree's own record read first: a bare `python` may be the Windows Store stub, and `uv` is one machine's habit.
+# directory, a worktree's own record read first: a bare `python` may be the Windows Store stub, and
+# `uv` is one machine's habit. What a hook says is run under it by `hook.py`.
 #
 # The host branches never fail the host, and a refusal is not a failure. Three branches refuse by
 # design: `before-tool`, a call that names a file the tree closes to agents, through the harness
@@ -40,7 +41,7 @@ interpreter() {
 
 recorded() {
     # The clone's record read into `python` with no process started, which `interpreter` costs
-    # four of: the call before a tool is paid by every tool call. A linked worktree, whose `.git`
+    # four of: every message and every tool call waits for a hook. A linked worktree, whose `.git`
     # is a file, and a record that names no file are left to `interpreter`.
     [ -f .git/gw-interpreter ] || return 1
     IFS= read -r python < .git/gw-interpreter || [ -n "$python" ] || return 1
@@ -121,66 +122,11 @@ EOF
     exit $?
 fi
 
-if python=$(interpreter); then
-    # The payload is kept whole for the store's hook; it is read here only to tell a session's
-    # start, where the installer's check runs and its one line — a tree whose installed blocks
-    # are out of step with its rules files and settings — is handed to the store's hook, which
-    # prints what it is handed, in the host's own form: first, or after a window's opening where it
-    # is long. Nothing here may fail the host: a
-    # check that cannot run says nothing.
-    payload=$(mktemp 2>/dev/null || echo "${TMPDIR:-/tmp}/gw-hook-$$")
-    cat > "$payload"
-    # At a start in a worktree that lacks its host's link to the skills — a new worktree has none,
-    # the links being outside every commit — the link step makes them, and its line joins the
-    # installer's. Codex reads the skills in place and has no link.
-    notice=""
-    if grep -qiE 'hook_event_name"[[:space:]]*:[[:space:]]*"sessionstart"' "$payload" 2>/dev/null; then
-        if [ -f .agents/scripts/gw/inject_rules.py ]; then
-            notice=$("$python" .agents/scripts/gw/inject_rules.py --check --line 2>/dev/null)
-        fi
-        # A tree that lists files closed to agents, whose host is not set to hold the list, or whose
-        # list still stands under its former name: the harness mechanism's line says so, and which
-        # step sets it.
-        # TODO q-j2ryiq: the former name is looked for until an update can say once what it asks.
-        if { [ -f local.secrets.txt ] || [ -f local.closed.txt ]; } && [ -f .agents/scripts/gw/before_tool.py ]; then
-            unheld=$("$python" .agents/scripts/gw/before_tool.py --line "$host" 2>/dev/null)
-            if [ -n "$unheld" ]; then
-                notice="${notice:+$notice
-}$unheld"
-            fi
-        fi
-        case "$host" in
-            claude-code) link=.claude/skills ;;
-            cursor) link=.cursor/skills ;;
-            *) link="" ;;
-        esac
-        if [ -n "$link" ] && [ -d .agents/skills ] && [ -f .agents/scripts/gw/harness.py ] \
-            && [ ! -e "$link" ] && [ ! -L "$link" ]; then
-            linked=$("$python" .agents/scripts/gw/harness.py . --links --line 2>/dev/null)
-            if [ -n "$linked" ]; then
-                notice="${notice:+$notice
-}$linked"
-            fi
-        fi
-    fi
-    # The harness mechanism's line, at every event: what changed in the entry file under a running
-    # session, printed only at a message the agent reads. It decides by the payload it is handed.
-    if [ -f .agents/scripts/gw/entry_notice.py ]; then
-        moved=$("$python" .agents/scripts/gw/entry_notice.py --hook "$host" < "$payload" 2>/dev/null)
-        if [ -n "$moved" ]; then
-            notice="${notice:+$notice
-}$moved"
-        fi
-    fi
-    # The local time with its offset, last, at every event: the model has no clock between its
-    # commands, and neither a person's message nor another session's carries one.
-    zone=$(date +%z)
-    notice="${notice:+$notice
-}local time: $(date '+%Y-%m-%d %H:%M:%S') ${zone%??}:${zone#???}"
-    GW_NOTICE="$notice" "$python" .agents/scripts/gw/questions.py --hook "$host" < "$payload"
-    status=$?
-    rm -f "$payload"
-    exit $status
+if recorded || python=$(interpreter); then
+    # Every message waits for this branch, and each process it starts is part of the wait, so the
+    # shell starts none but the interpreter: the lines the mechanisms add, and the store's hook that
+    # prints them, are run by `hook.py` in one.
+    exec "$python" .agents/scripts/gw/hook.py "$host"
 fi
 
 # No interpreter: say which step makes the record, in the form the host reads, and exit 0 — a

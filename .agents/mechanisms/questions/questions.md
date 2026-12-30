@@ -196,7 +196,8 @@ roles, is not settled.</straw-dog>
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
 | the shape check | `.agents/scripts/gw/mechanisms.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
-| the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — which runs the store's hook and hands it what the other mechanisms' hook lines print: the installer's, the harness mechanism's; and, last, its own line, the local time with its offset | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — which finds the interpreter | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the wrapper's part under the interpreter, which runs the store's hook and hands it what the other mechanisms' hook lines print: the installer's, the harness mechanism's; and, last, its own line, the local time with its offset | `.agents/scripts/gw/hook.py` | `mechanism-shape` |
 | the refusal of a message to another session without its wait line, which Claude Code's shelf here wires before a send | `.agents/scripts/gw/before_send.py` | `session` |
 | the interpreter record the wrapper reads, made by the link step | `.agents/scripts/gw/harness.py` | `harness` |
 | the rows' script, for each session's row and the table of the tree's roles | `.agents/scripts/gw/sessions.py` | `session` |

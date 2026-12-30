@@ -138,14 +138,15 @@ def cited_record(root: Path, citing: str, target: Target) -> str | None:
     return inside.as_posix()
 
 
-def corpus(root: Path) -> list[str]:
-    """Every file the repository speaks for: tracked plus untracked-but-unignored, exact case.
+def corpus(root: Path, folder: str = ".") -> list[str]:
+    """Every file the repository speaks for, or those under one folder of it: tracked plus
+    untracked-but-unignored, exact case.
 
     Exact-case names come from Git so case drift a Windows working tree hides stays visible, and
     untracked files are included so a record minted this session resolves before `git add`.
     """
     listing = subprocess.run(
-        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", folder],
         cwd=root,
         capture_output=True,
         encoding="utf-8",

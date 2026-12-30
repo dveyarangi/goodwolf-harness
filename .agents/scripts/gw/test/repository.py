@@ -170,11 +170,11 @@ def folder_committed(root: Path, folder: str) -> list[str]:
     return [name for name in folder_listing(root) if name.startswith(f"{folder}/")]
 
 
-def folder_listing(root: Path) -> list[str]:
+def folder_listing(root: Path, folder: str = ".") -> list[str]:
     """What the scripts' Git listing names for a tree nothing is ignored in: every file beneath
-    the root, `.git` aside, root-relative and in Git's order."""
+    the root, or beneath one folder of it, `.git` aside, root-relative and in Git's order."""
     return sorted(
         path.relative_to(root).as_posix()
-        for path in root.rglob("*")
+        for path in (root / folder).rglob("*")
         if path.is_file() and ".git" not in path.relative_to(root).parts
     )

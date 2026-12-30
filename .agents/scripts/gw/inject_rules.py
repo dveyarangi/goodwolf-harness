@@ -1231,7 +1231,11 @@ def _orphans(
     for name in listed:
         if not name.endswith(".md"):
             continue
-        seen = without_code(_read(root / name))
+        text = _read(root / name)
+        # Few files hold a block, and blanking the code of every other one is most of the check's time.
+        if not INSTALLED_OPENING.search(text):
+            continue
+        seen = without_code(text)
         for opening in INSTALLED_OPENING.finditer(seen):
             slug = opening.group(1)
             rules = files.get(slug)

@@ -563,9 +563,8 @@ def _entry_files(root: Path) -> list[str]:
     """Every markdown file under the store but the table of former ids and the entries' evidence."""
     return sorted(
         name
-        for name in corpus(root)
-        if name.startswith(f"{STORE}/")
-        and name.endswith(".md")
+        for name in corpus(root, STORE)
+        if name.endswith(".md")
         and name != FORMER_IDS
         and not name.startswith(f"{EVIDENCE}/")
     )
@@ -2438,6 +2437,8 @@ def _keep_marks(root: Path, tag: str, reply: str, now: datetime) -> None:
     holds is not worked without the person's word), and is not written. A write another writer
     refused is tried again on what it wrote."""
     waits = _named_under_the_table(reply)
+    if not waits:
+        return
     for attempt in range(1, MARK_ATTEMPTS + 1):
         store = read_store(root)
         index = store.index

@@ -81,6 +81,7 @@ class AScriptGivenNoRoot(unittest.TestCase):
 class TheFolderListing(unittest.TestCase):
     def test_answers_the_scripts_listing_with_every_file_in_gits_order(self) -> None:
         listed: list[str] = []
+        under_a: list[str] = []
 
         class Unmarked(RepositoryCase):
             def test_lists(self) -> None:
@@ -88,11 +89,13 @@ class TheFolderListing(unittest.TestCase):
                 self.write("a/z.md", "z\n")
                 self.write("a.md", "a\n")
                 listed.extend(docs_corpus.corpus(self.root))
+                under_a.extend(docs_corpus.corpus(self.root, "a"))
 
         result = outcome(Unmarked)
 
         self.assertEqual([], result.failures + result.errors)
         self.assertEqual(["a.md", "a/z.md", "b.md"], listed)
+        self.assertEqual(["a/z.md"], under_a)
 
     def test_gives_git_back_when_the_case_ends_even_to_a_module_imported_during_it(self) -> None:
         git_listing = docs_corpus.corpus

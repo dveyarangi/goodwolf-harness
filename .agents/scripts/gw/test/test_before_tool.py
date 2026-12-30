@@ -286,7 +286,7 @@ class TheStartsLine(Calls):
 HOOK_COMMAND = 'git -c "alias.gw-hook=!sh .agents/scripts/gw/hook.sh" gw-hook'
 # The wrapper's time line, always last, is left out.
 NOTICING_STORE = (
-    "import os, re, sys\nprint('noticed', ascii(re.sub(r'\\n?local time: [^\\n]*$', '', os.environ.get('GW_NOTICE', ''))))\n"
+    "import os, re\ndef main(argv, root):\n    print('noticed', ascii(re.sub(r'\\n?local time: [^\\n]*$', '', os.environ.get('GW_NOTICE', ''))))\n"
 )
 
 
@@ -298,7 +298,7 @@ class ThroughTheWrapper(RepositoryCase):
 
     def setUp(self) -> None:
         super().setUp()
-        for script in ("hook.sh", "before_tool.py"):
+        for script in ("hook.sh", "hook.py", "before_tool.py"):
             self.write(f".agents/scripts/gw/{script}", (SCRIPTS / script).read_text(encoding="utf-8"))
         self.write(before_tool.LIST, f"{LISTED}\n")
         (self.root / "sub").mkdir()

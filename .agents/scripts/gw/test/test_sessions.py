@@ -1769,6 +1769,12 @@ class TheMarksAtATurnsEnd(Hooked):
         entry = next(read for read in questions.read_store(self.root).index.values() if read.identity == identity)
         return f"[{identity}](docs/questions/{Path(entry.record).name})"
 
+    def test_a_reply_that_puts_no_decision_reads_no_entry(self) -> None:
+        with mock.patch.object(questions, "read_store", side_effect=AssertionError("the store was read")):
+            status, said = self.ended("The commit landed.\n")
+
+        self.assertEqual((0, ""), (status, said.strip()))
+
     def test_a_question_linked_under_the_table_is_marked_and_nothing_is_said(self) -> None:
         status, said = self.ended(f"Done.\n\n{self.TABLE}| Close {self.link('q-0007')}: yes or no. |\n")
 
