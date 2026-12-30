@@ -5,7 +5,7 @@
 - **state** open
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **rung** self-improvement: the method
-- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged; one choice asks the person, what the October case demands
+- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged; one choice asks the person, how many examples try the auditor and from where
 - **asks** the person, 2026-12-09
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 1, last 2026-12-09T01:46Z
@@ -76,13 +76,17 @@ Taken by the agent, 2026-12-30, the auditor's noise being agreed to be known:
 - **A conflict is counted within an arm by its two blocks, and meets the background by its blocks or by
   the sentences it quotes**, so a reworded block does not make an old conflict new.
 
-Asks the person one choice, item 3 of the RFC's *For /align*:
+Asks the person one choice, which takes the place of item 3 of the RFC's *For /align*. The person asked on
+2026-12-30 «а почему ты думаешь, что двух достаточно? и как-то маловато примеров»: they are not enough.
+Two contradictions found show an auditor that is not broken, never one to be relied on, and eight
+invented plants leave its reach nearly unknown.
 
-- **What the October case demands.** The bench found two of its three conflicts in five runs of five and
-  the third in two of five. Recommended: the first two must be found, a miss failing the criterion and
-  coming to the person; the third is reported and not demanded, since the bench itself found it less
-  often than not. This replaces the recommendation of 2026-12-09, all three demanded, which the
-  strict rule would fail about two times in three.
+- **How many examples, and from where.** Recommended: some twenty, those this tree really had first —
+  eleven are on record (evidence: *Contradictions this tree really had — 2026-12-30*), October's three
+  among them — and invented ones for the kinds they leave out. No pass mark is set before the first run:
+  each example is shown found or missed, and the person says from the list whether the auditor is
+  relied on. About 70 calls where 40 were planned. The other: the eight invented and October's three as
+  planned.
 
 Next: on the person's word, `/implement` by the RFC's stages; the ticket is Ready and AFK from there.
 

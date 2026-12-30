@@ -78,3 +78,27 @@ Read as search summaries, not as the papers themselves:
   is made of, two places read together, unless each carries the changed text.
 
 So neither way is known to be better here, and the plants, built to measure reach, are what tells.
+
+## Contradictions this tree really had — 2026-12-30
+
+Two instructions that stood together and could not both be followed, or met with nothing saying which
+governs. Read from the doc-rule bench, the entry contract's journal, the rule-failure register and the
+night sweep; each side's exact text is still to be taken from history when its case is written.
+
+| | one side | the other | source |
+|---|---|---|---|
+| 1 | `/skill-up`: an appendix points at the project's documentation | the entry file: nothing in core references `docs/` | [bench, run 1](../../research/doc-rule-bench/results/run-1.md), 5 of 5 |
+| 2 | core points never at a record | a straw dog names its question | the same, 5 of 5 |
+| 3 | core points only at where records are kept | *register the failure in docs/rule-failures.md* | the same, 5 of 5 |
+| 4 | text in a document that instructs is drift | `/implement` carries out a ticket or an RFC | the same, 2 of 5 |
+| 5 | a rule on what core names, hand-written in the entry file | R5: a mechanism's rule only as an installed block | [run 4](../../research/doc-rule-bench/results/run-4.md), 3 of 5 |
+| 6 | `/skill-up`: a shipped skill carries no project fact | R7 installs a project's local block into it | [run 5](../../research/doc-rule-bench/results/run-5.md), 4 of 5 |
+| 7 | `/commit`'s blanket ban | the setting `commit=auto` | [the journal](../../research/entry-contract-findings.md), *A switch the project has not set is `ask`* |
+| 8 | the edge mechanism's E4 on which side wins | its E2 on the same | the journal, v58; the register |
+| 9 | `/align`: open questions live in `docs/concerns.md` | the ticket format: an unresolved decision begins as a ticket | the register |
+| 10 | a straw dog is wrapped at its authored home | the rules-file format admits none inside a rule | the register, 2026-10-25 |
+| 11 | `/judge`: a rule's behaviour is tried, always | R9: tried while the setting is on | [the sweep of 2026-12-30](../../mechanisms/sweep-2026-12-30-0341ba9d1b.md) |
+
+What a count of examples tells, by the Wilson interval at 95%: six found of eight leaves the true reach
+anywhere from 41% to 93%; sixteen of twenty, from 58% to 92%. Cost of twenty, October's three run on
+their own corpus and seventeen beside two null cases on one: `1 + 3 + 3·19 + 3 + 3 = 67`.
