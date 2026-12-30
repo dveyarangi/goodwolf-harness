@@ -147,7 +147,7 @@ class CitationForms(RepositoryCase):
     def test_an_absolute_path_in_another_repository_is_evidence_not_a_citation(self) -> None:
         self.write(
             "docs/queue.md",
-            "# Queue\n\n[source](D:/Dev/AI/meteoscape/docs/tickets/01-0010.0040-install-plan.md)\n",
+            "# Queue\n\n[source](D:/work/another-project/docs/tickets/01-0010.0040-install-plan.md)\n",
         )
         before = self.read("docs/queue.md")
 

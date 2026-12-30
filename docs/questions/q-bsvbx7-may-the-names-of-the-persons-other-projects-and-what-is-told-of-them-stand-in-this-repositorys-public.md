@@ -29,8 +29,9 @@ named fimonitor, so its name was copied into every tree that installs the harnes
 `harness.md` and `harness.py`.
 
 Decided by the user, 2026-12-30, «Да, убрать»: the names leave what core ships and stay in `docs/`.
-The three lines say *a recipient* or *another project*; a search of what core ships for the five
-names finds none. What is already pushed stays in the history.
+The three lines say *a recipient* or *another project*, and so does a fixture's path in
+`test_citations.py`, which the count of five names had missed, found by the role Хранитель. A search
+of what core ships for the name of every project folder on the person's machine finds none. What is already pushed stays in the history.
 
 Not taken: the names replaced by invented ones everywhere, 290 tracked files, which whoever reads
 the history would still find; and everything left as it stood.
