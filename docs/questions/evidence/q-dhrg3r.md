@@ -76,3 +76,18 @@ The order, the store keeper's: the wake is drawn beside the window under
 [01-0011.0100.0100 the-window-opens-with-what-is-acted-on](../../tickets/done/01-0011.0100.0100-the-window-opens-with-what-is-acted-on.md),
 so that the person sees both forms at once; its building is a ticket of its own, proposed with that
 drawing. The path ahead within it is Путь's, asked before the drawing.
+
+## How often the window is drawn whole — 2026-12-30
+
+Raised by an outside audit, passed on by the session Философ: the window ends with the count of open
+questions under the root and lists the children beside the path, so a question opened or closed under
+the root changes the fingerprint of every session there. Counted over the last fourteen days in this
+tree's transcripts on Claude Code, 49 sessions, by the text the hook gave at each message: 696
+windows came as the one line and 108 whole, 13%, a whole one's median length 6,706 characters. Of the
+99 whole ones with an earlier whole one in the same session to compare: 34 differed in something the
+window lists, 25 in the position, 16 in that count alone, and in 24 nothing below the head differed.
+In one session, by Философ's count, 90 and 15.
+
+What it says: the count alone redraws the window at 2% of messages, which is no reason to take it out
+of the fingerprint; and the entry's line that the window is drawn whole at nearly every message no
+longer holds.

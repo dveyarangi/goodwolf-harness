@@ -33,8 +33,8 @@ window out, and that ends.
 Open: what must be acted on beyond what the window shows, which waits on
 [q-2ng6nb](q-2ng6nb-which-session-puts-a-question-that-asks-the-person-and-how-is-it-known-that-it-was-put.md);
 and Q1's word for a message the short window holds no place for, a change the person refused for
-now (2026-11-24). The short window is still drawn whole at nearly every message, some 1.8 thousand
-tokens each.
+now (2026-11-24). The window is drawn whole at about one message in eight, some 6,700 characters
+each, and at the rest is one line (evidence: *How often the window is drawn whole — 2026-12-30*).
 
 ## Decisions
 
