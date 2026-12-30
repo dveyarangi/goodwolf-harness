@@ -36,7 +36,8 @@ what the answer is:
   answer: a retired or replaced one keeps its row and its id; a new answer takes the next.
 - **The name** is what a trace link quotes, word for word: renaming an answer means re-quoting
   every link that names it.
-- **A group heading** is a row whose first cell alone is filled; it is no answer.
+- **A group heading** is a row whose first cell alone is filled and opens with no lead; it is no
+  answer. A row that opens with a lead is an answer, whatever else it holds.
 - **Causes**, the second column, names the causes the answer acts on.
 - **The pain and goal columns**, each headed by a pain's number or a goal's `G<n>`, mark with `●`
   what the answer serves; a pain or a goal an answer serves that has no column yet gets one,

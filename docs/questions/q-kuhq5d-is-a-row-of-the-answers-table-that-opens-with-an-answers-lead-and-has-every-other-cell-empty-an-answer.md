@@ -1,11 +1,12 @@
 # q-kuhq5d Is a row of the answers table that opens with an answer's lead and has every other cell empty an answer the check reads, where it now passes over it as a group heading without a word?
 
-- **record of** what it intends to become
+- **record of** what happened
 - **part of** q-5wbvz6
-- **state** open
+- **state** closed:decided
+- **answer** [product.py](../../.agents/scripts/gw/product.py), `read_answers` — the user, 2026-12-30
 - **rung** development: a feature
 - **opened** 2026-12-21T07:44:16Z
-- **struck** 0, last 2026-12-21T07:44Z
+- **struck** 1, last 2026-12-30T00:14Z
 
 ## Where it stands
 
@@ -24,5 +25,13 @@ passing with fewer answers than the document shows. Each then filled the causes 
 reading so that the row would count, and said the cell was not the person's word. Core's own
 document holds no such row (read 2026-12-21).
 
-Ways not weighed so far: the check reads every row with an answer's lead as an answer; the check
-reports such a row; the format says what a decided answer's row holds beside its lead.
+Since 2026-12-30 the check reads such a row as an answer, and the format says so, by decision 1.
+
+## Decisions
+
+1. **A row that opens with an answer's lead is an answer, whatever else it holds** *(the user,
+   2026-12-30: «Да, читать как ответ»)*. A group heading is a row whose first cell alone is filled
+   and opens with no lead. Not: the check reports such a row and counts no answer — the agent
+   filling the document keeps its reason to write a cause the person did not name; the format asks
+   more of a decided answer's row than its lead — it would have the person name a cause where they
+   named none. → [the product format](../../.agents/skills/product/PRODUCT-FORMAT.md)

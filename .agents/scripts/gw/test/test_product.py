@@ -388,6 +388,14 @@ class TheDocumentsForm(Product):
 
         self.assertEqual((0, 2, []), (status, report["answers"], report["diagnostics"]))
 
+    def test_a_row_that_opens_with_an_answers_lead_and_holds_nothing_else_is_an_answer(self) -> None:
+        self.write(DOCUMENT, document(answer("A1", "One"), "| **A2 Decided, no cause named** | | | |"))
+
+        status, report = self.checked()
+
+        self.assertEqual((0, 2), (status, report["answers"]))
+        self.assertIn("answer A2 Decided, no cause named is unrealized", [note["finding"] for note in report["findings"]])
+
     def test_an_id_written_twice(self) -> None:
         self.write(DOCUMENT, document(answer("A1", "One"), answer("A1", "Again")))
 

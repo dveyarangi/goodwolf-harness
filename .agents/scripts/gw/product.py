@@ -513,7 +513,9 @@ def _under(index: dict[str, questions.Entry], identity: str, root: str) -> bool:
 
 def read_answers(text: str) -> tuple[list[Answer], list[Note]]:
     """The answers the document's answers table holds, and whatever in it the format does not
-    admit. A row whose first cell alone is filled is a group heading, no answer. A row whose cells
+    admit. A row whose first cell alone is filled, and opens with no answer's lead, is a group
+    heading, no answer; one that opens with a lead is an answer whatever else it holds, a decided
+    answer with no cause named being such a row (the user, 2026-12-30). A row whose cells
     are not the header's is a problem and still an answer, so that a link naming it is not
     reported beside it. A document with no answers heading is not in the format at all: read as
     holding no answer, it would pass in silence (the user, 2026-10-14)."""
@@ -525,7 +527,7 @@ def read_answers(text: str) -> tuple[list[Answer], list[Note]]:
     width = len(table.header)
     for number, cells in table.rows:
         lead = _LEAD.match(cells[0])
-        if not any(cells[1:]) and (lead is None or len(cells) == width):
+        if lead is None and not any(cells[1:]):
             continue
         if lead is None:
             problems.append(Note(DOCUMENT, number, "an answer row whose first cell does not open with `**A<n> <name>**`"))
