@@ -53,6 +53,13 @@ thing cannot be done *(the person, 2026-11-21)*. Of the kinds, one is said: the 
 kind of judge with its own rules and keeps its name *(the person, 2026-12-30, as the role Аудит и
 обслуживание quotes them: «аудитор это тип судьи со своими правилами, верно? можно продолжать звать
 его аудитором»)*; it lists contradictions and gives no verdict.
+The glossary takes no entry for the auditor, and what tells an auditor from a judge is left to this
+question *(the person, 2026-12-30, as the role Метод quotes them: «Не заводить»)*; their test of such a
+definition, as the question of the corpus audit records it: what a reader is to conclude from it, a
+security audit being an audit too. Found by the role Метод on the way, not decided: four readers are
+started fresh and told no conclusion — the judge, the corpus auditor, the reader an instruction is
+tried on, and the one `/discover` hands a shape to — differing in scope, criteria, who and result,
+with no common name; no glossary defines *judge*.
 
 DriftSense's `/peer-review` left this question on 2026-12-30, on the person's words: it judges an
 exhibit, the judge skill has no part in it, and it alone is not enough. It stands with q-my7q43
