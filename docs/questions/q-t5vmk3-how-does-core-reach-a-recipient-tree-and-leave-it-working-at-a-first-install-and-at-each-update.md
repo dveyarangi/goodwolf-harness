@@ -61,4 +61,12 @@ in the update, the ticket left to that tree.
 
 Next: weigh the open faults into tickets; which are taken, and in what order, waits on the person.
 
+**An order between two mends** *(an outside audit, read against the records by the role Философ,
+2026-12-30)*: the pre-push hook is written at an update only after the checks hear a tree's local
+overrides, which [q-veooj7](q-veooj7-how-do-projects-share-one-development-method-without-losing-their-own-conventions.md) holds
+open. Mended first, the hook arrives at a recipient's next update and the push's checks —
+`PUSH_CHECKS` in `harness.py` — stop its pushes of the method's records wherever a check reads an
+overridden shape as a fault. What an install fetches from its source is
+[q-huv55u](q-huv55u-what-does-an-install-or-an-update-fetch-from-its-source-and-how-is-that-cut-to-what-it-reads.md)'s.
+
 Evidence: [q-t5vmk3](evidence/q-t5vmk3.md)

@@ -26,6 +26,10 @@ settings call for ([q-b55e5r](q-b55e5r-how-does-a-project-choose-which-of-the-me
 Open: an override reaches the text an agent reads and never the script that carries the rule out.
 In DriftSense core's ticket check gives 173 diagnostics, every one from the shape its local rules
 override, so the push gate could not stand there (evidence: *Measured in a recipient, 2026-11-27*).
+This is mended before the pre-push hook is written at an update,
+[q-t5vmk3](q-t5vmk3-how-does-core-reach-a-recipient-tree-and-leave-it-working-at-a-first-install-and-at-each-update.md)'s:
+the hook arriving first would stop a recipient's pushes on those diagnostics *(an outside audit,
+read against the records by the role Философ, 2026-12-30)*.
 Three ways were named and none weighed — a setting a mechanism declares for its scripts, a check a
 tree may replace by name, the push's list of checks being the tree's own (evidence: *From a
 production tree, 2026-11-24*). The entry file's own prose bears no rule's id, so an override of it
