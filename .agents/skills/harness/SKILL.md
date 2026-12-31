@@ -69,9 +69,8 @@ Asked to open one, the person does it, never you: they remove its line and, in
 A refusal names its cause and its step: read it and take the step. One met before the copy has
 written nothing. What its message does not say:
 
-- **A link the platform refused** is no refusal: the rest landed, and the report's `pending` lines
-  are the exact commands. Give the person those for the hosts they work in, verbatim, to run once
-  in an elevated prompt; then run `--links` yourself.
+- **A link the platform refused** is no refusal: the rest landed. Give the person the report's
+  `pending` commands as printed, those for the hosts they work in; then run `--links` yourself.
 - **A folder with files of its own that is no repository**, and **a target Git refuses for dubious
   ownership**: `git init` there, and Git's `safe.directory` command, are the person's to run.
 - **A core file that differs from the announced ref**: carry the edit into `local.rules.md` as the
