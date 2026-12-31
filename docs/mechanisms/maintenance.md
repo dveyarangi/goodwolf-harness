@@ -12,10 +12,10 @@ One row per mechanism per level, then each file that level was checked against, 
 | delivery | output | 156b2f67e7c4a755240bdee8b95827ca9ffd6e55382a8acf685d7027af54bf73 | 2026-12-31 | nothing to change |
 | edge | parts | d58940faf672bc1789b50fd988d7fb2f54ad4269205100e1ff2e96d57ee46e4c | 2026-12-10 | nothing to change |
 | edge | output | f7f030237c8d0ab08ab603c5b416a9393f1e5258ea806e7ccfc158a22a00cced | 2026-12-31 | nothing to change |
-| harness | parts | 6abe94fa27ae16ae62056d24c198f1b1aee8b66d72e061ee235a973a7869257a | 2026-12-30 | nothing to change |
+| harness | parts | 6061f5fa57fc325dd7a068fb142b15f723612c3765bd79c33f8308be5a47608b | 2026-12-31 | amended |
 | harness | output | af16d36633f115be64357b64ef1a44dcac72b5732740b4077c2bd0b14c9dd0e1 | 2026-12-31 | nothing to change |
-| maintain | parts | c9e592ec36b0e03c039d1c8fb6e71773c0d3b862b0cf522e5bf9ff939cefab96 | 2026-12-30 | nothing to change |
-| maintain | output | fcdcf42851b76777e3d380b51824d8d88e8b66eec6df0d1e3747c786ce10ad8c | 2026-12-29 | nothing to change |
+| maintain | parts | c63c59420d696e5e8865a7837562cac2dadf021ed884183b453fed89be62cacf | 2026-12-31 | amended |
+| maintain | output | 69bf68a28e82f661757e63755a01692df8a370fb28cd3bd80282d9a55d954494 | 2026-12-31 | nothing to change |
 | mechanism-shape | parts | 797518b53659afca1d7ff4c4f17798119d8774701234fce1eadf9de53492fe5e | 2026-12-28 | nothing to change |
 | mechanism-shape | output | 4424e6a2bab0889c54f51afd57e59aedcd70541030e78eeaf5c77849246710aa | 2026-12-31 | nothing to change |
 | pathfinder | parts | 7b1eb950bb6e20171b9d3d77b75d9ffcfb349d2984a4ad21d489e47d78c0db28 | 2026-12-31 | nothing to change |
@@ -72,13 +72,13 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | parts | .agents/scripts/gw/before_tool.py | c2d321dd6a10bdd83549ced640d5a69907408da88bebbaaae6c7b376872b4bce |
 | harness | parts | .agents/scripts/gw/delete_guard.py | df21170d081ee52fa61d53072b22eb5d1c525458c8fef4bccdf04427992b2f3c |
 | harness | parts | .agents/scripts/gw/entry_notice.py | 36d99dfdcf697fc4540f80a24ac76cad6af18db7e608bfa2549d6f30763c7d63 |
-| harness | parts | .agents/scripts/gw/harness.py | 8a4462824d6930aff4e2c5b964932c34ef2a7705994a12cf95c8b9842549f4e9 |
-| harness | parts | .agents/scripts/gw/test/test_before_tool.py | acb2601c830f790eeafdd466f8c71b911f5b230062fff63db4479d06c1152aed |
+| harness | parts | .agents/scripts/gw/harness.py | 2bec3700814b7df2152eae0b88416132e8c96fae99f8df2082bd62aa8de2f118 |
+| harness | parts | .agents/scripts/gw/test/test_before_tool.py | 1550cb979fbad22ebc7dd6a82c9e01e7d8fb8f1d56e7bced5d73c0426a415b8c |
 | harness | parts | .agents/scripts/gw/test/test_delete_guard.py | 3f511b9d5c32bdf6b51b98c45c572967e8220750e39368d31f45ee128faa01ee |
 | harness | parts | .agents/scripts/gw/test/test_entry_notice.py | ff09bb67241c415ad8621f652fa287798001f40e1975e116791447ff815a764a |
-| harness | parts | .agents/scripts/gw/test/test_harness.py | 5277faf0d2cb850228b191751ed10b53a9a736b7769d151f4e871f59d72bead7 |
+| harness | parts | .agents/scripts/gw/test/test_harness.py | 391ad02a55efdaecc97ac5207f7969e8db06f4444f6f62cff952002bca07e2fe |
 | harness | parts | .agents/skills/harness/MEETING.md | 6735a2f30c0dc9908b37465632d7c4bfe74f7bc6986b670124314ee66a528e0d |
-| harness | parts | .agents/skills/harness/SKILL.md | e4c7b54c5e9cbb6f56e22ea1235e4de60f31b4a481f17f2147fe7b5d15e858ed |
+| harness | parts | .agents/skills/harness/SKILL.md | 25aac8563262eb95e9c4aed771954578fddbadabd5981230196e14ddc259fc49 |
 | harness | parts | .agents/skills/harness/ci/.github/workflows/goodwolf.yml | ec0d2eb402c371207de47edd3387e39d281dcc9f748322f51b4bb7a1eb2204b6 |
 | harness | parts | .agents/skills/harness/hooks/.claude/settings.json | 090f9c74f4c0190c6104dfebd19a3932088cfbf2d4cf2b8fd4baa2fe73b13c99 |
 | harness | parts | AGENTS.md | 2bd50eedc19e634c1f02211441b6b2b1cd281ddf1afe75fa95664e76ac1318ba |
@@ -93,19 +93,19 @@ One row per mechanism per level, then each file that level was checked against, 
 | harness | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | cab01b9c49729b58085bc5c8f502ac6d4ef1ff1ccad22513984b602a585bf666 |
 | harness | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
 | maintain | parts | .agents/mechanisms/maintain/maintain.rules.md | ebfc7c73156fe0aa04790cbc87c60303b7b46219dd25c066a676782455e2e764 |
-| maintain | parts | .agents/scripts/gw/maintain.py | 2a62a73589be3288fef51cf1658ff481e90c44cfe6f7591b4a923b89159771bb |
+| maintain | parts | .agents/scripts/gw/maintain.py | 8441b5270b306daea4e4d003e20e635f6c5545275b46f04214277fa6dbb20ef1 |
 | maintain | parts | .agents/scripts/gw/straw_dogs.py | 6e169f0c77bea615f32088f66596f70728ae299f1277eb2863eaa009493e6048 |
 | maintain | parts | .agents/scripts/gw/test/test_maintain.py | 2dfe44f293487906d67e0f3472a1f4b278f54d645f3e83b8c6887eb50145ea6c |
 | maintain | parts | .agents/scripts/gw/test/test_straw_dogs.py | 6f2421bb9f0836671ab5dd0c6c5ec49ae3a07ee15007f6f83610373a394e79b7 |
 | maintain | parts | .agents/skills/maintain/MARKS-FORMAT.md | 2b261eaeae609809b2e66840efb8a5e265895f88c2dae3b177abcfa590461849 |
 | maintain | parts | .agents/skills/maintain/SKILL.md | 587aa786df5f3d3ec28217f59f6da0695480f42cf8ffe011698f3b364749b499 |
-| maintain | output | .agents/mechanisms/maintain/maintain.md | 6ff5de4ba5225ebdeb71d414987ed1e1c699ce4d1af774ad954ec1e620a6d7d9 |
-| maintain | output | .agents/mechanisms/maintain/maintain.rules.md | e256a928a3515d95f728e99398bc4f6d54903d0237698ef2d840a4622e10b14b |
-| maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | 905f1cb542a950d3366d2ef68b6296be406b71f4de0fec70db6ad12187f8ff40 |
-| maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
+| maintain | output | .agents/mechanisms/maintain/maintain.md | 28edfb622ee46797d2948ea37af529e18231f15fb5de476f0b886865b9409813 |
+| maintain | output | .agents/mechanisms/maintain/maintain.rules.md | ebfc7c73156fe0aa04790cbc87c60303b7b46219dd25c066a676782455e2e764 |
+| maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.md | ca27eddad4fafe90dea600c4d14a74cbc516e9ad408e72847af6a4d3e992e560 |
+| maintain | output | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 3f197d0ede00c16b0eab2a17d4806d5a5e6e38bf7c5a58ff0edf34f9c4befb15 |
 | maintain | output | .agents/skills/maintain/MARKS-FORMAT.md | 2b261eaeae609809b2e66840efb8a5e265895f88c2dae3b177abcfa590461849 |
 | maintain | output | .agents/skills/maintain/SKILL.md | 587aa786df5f3d3ec28217f59f6da0695480f42cf8ffe011698f3b364749b499 |
-| maintain | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | a7739bc7511a5be1f6d902d7d702deadd118c04bdd3842ad084ba04f35b5f3fc |
+| maintain | output | .agents/skills/mechanism/MECHANISM-FORMAT.md | cab01b9c49729b58085bc5c8f502ac6d4ef1ff1ccad22513984b602a585bf666 |
 | maintain | output | .agents/skills/mechanism/SKILL.md | 7f54d937d100f70ae702ed821158d3f847609590df82eb83eb60ccc1e075f9a5 |
 | mechanism-shape | parts | .agents/mechanisms/mechanism-shape/mechanism-shape.rules.md | 265359d6d726005386c68cf36fc9a23558c6246cfa463582908ccece3eb5f7e9 |
 | mechanism-shape | parts | .agents/scripts/gw/amendment.py | 7d7faf69e45792edae0c10e28adfb33c4760fc6d722eaa41a1e04190838bc36e |
