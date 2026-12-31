@@ -7,7 +7,7 @@
 - **role** Аудит и обслуживание
 - **rung** self-improvement: the method
 - **opened** 2026-12-30T09:17:15Z
-- **struck** 0, last 2026-12-30T09:17Z
+- **struck** 1, last 2026-12-31T04:21Z
 
 ## Where it stands
 
@@ -27,7 +27,9 @@ Three ways, none chosen:
   reads its reach from there, one on another model is refused as now;
 - it audits and says plainly that the reach is unknown.
 
-Recommended: leave it refusing until a tree asks to audit a change. No recipient has, and whether an
-amendment is audited at all, in this tree even, is
+Recommended: leave it refusing until a tree asks to audit a change. No recipient has, and in this tree
+no change is audited until more examples of real contradictions gather (the person, 2026-12-30,
+[q-gn6qmj how-is-the-corpus-audit-run-against-a-change](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md));
+which amendments take the audit after that is
 [q-vc6c73 how-does-the-test-become-a-step-of-every-amendment](q-vc6c73-how-does-the-test-become-a-step-of-every-amendment-the-harness-makes.md)'s,
 still open.

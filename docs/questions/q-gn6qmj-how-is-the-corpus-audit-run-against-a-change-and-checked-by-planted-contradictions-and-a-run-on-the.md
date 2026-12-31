@@ -6,7 +6,7 @@
 - **owner** [01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)
 - **answer** until ten contradictions without dispute that arose by themselves are on record in its evidence, three on 2026-12-30, meanwhile no change is audited and the auditor is not relied on — the user, 2026-12-30
 - **rung** self-improvement: the method
-- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged, twenty examples, the real first; every choice answered, to be built
+- **lean** 2026-12-30: whole corpus, one folder a case, a finding is two changed runs of three and no unchanged, twenty examples, the real first; every choice answered, built, and waiting until more examples gather
 - **opened** 2026-10-26T15:07:45Z
 - **struck** 2, last 2026-12-30T09:20Z
 
@@ -16,7 +16,7 @@ An amendment to an instruction can contradict another rule of the corpus. The au
 the amended text against the corpus for the conflicts it brings, and is itself checked so that its
 reach and its noise are known
 ([01-0019.0030 the-audit-is-checked-against-planted-contradictions](../tickets/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md),
-In progress since 2026-12-30, HITL).
+Blocked until more examples gather, HITL).
 
 Agreed, within
 [q-7f4anv](q-7f4anv-how-is-an-amendment-to-an-instruction-tested-before-it-lands-against-which-cases-chosen-how-run-with-no.md#decisions)'s

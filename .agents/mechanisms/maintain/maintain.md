@@ -101,7 +101,7 @@ the dial sets it, recording the cause in the evidence.
 | G1–G4 | the user, 2026-10-25 — a sweep across mechanisms, its tree-wide mark, the section of its own; their text, the user, 2026-10-29; G2's finding told to the session whose work holds it, counted as swept, the user, 2026-11-17, its *running or not* dropped by a maintenance pass, 2026-11-18; G3's finding left neither repaired, told nor asked, and the pass's own row ended last, the person, 2026-11-21; G2's and G3's calls written out and G4 reworded, the person's word of 2026-12-04; G3's findings file, the sweep marked only with it and a level only against committed text, the person's word of 2026-12-09; G2's opening *Repair what stands below the dial, in your own work or nobody's:* cut, the person's word of 2026-12-09 |
 | H1–H3 | `/denoise` as selected, 2026-09-05; E1–E3 until 2026-12-04, renumbered beside the edge mechanism's installed E1 *the records are checked by their maintainer* and E2 *a record is held to what it names* |
 | H4 | the person, 2026-12-04 — a skill weighed for what restates another home is maintain's work, as drift; the due skills read together by one reader in a pass, the person, the same day |
-| the mechanism shape's block, R1–R4 | the user, 2026-09-07, in the shape's rules file; installed here |
+| the mechanism shape's block, R1, R3 and R4 | the user, 2026-09-07, in the shape's rules file; installed here |
 | the ticket mechanism's block, P1, P2, P3, P5 | in the ticket mechanism's rules file, where each rule carries its own authority; installed here |
 ## Moments
 
