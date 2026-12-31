@@ -69,8 +69,9 @@ model each kind of work needs,
 [q-32otep](q-32otep-how-strong-a-model-does-each-kind-of-work-need-and-where-is-that-set-the-archetype-the-work-or-the.md),
 which the measurements bear on too.
 
-Next: the role Хранитель takes the two sentences on the seam and the order out of the skill's drafted text; the
-whole is tried before anything lands.
+Next: nothing here. The two sentences on the seam and the order have left the skill's drafted text
+([q-xxoz5p](q-xxoz5p-what-does-impact-own.md)); the whole was tried, and its landing waits on the person's word,
+asked on [q-74hzp7](q-74hzp7-how-is-a-decision-told-to-be-load-bearing-by-whom-at-which-moment-and-by-what-a-machine-can-compute.md).
 
 ## Decisions
 
