@@ -111,7 +111,7 @@ absence is honestly classified, are judgements it records and never makes.
 | the installer's tests | `.agents/scripts/gw/test/test_inject_rules.py` |
 | the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — finding the interpreter and starting the one process each hook waits for | `.agents/scripts/gw/hook.sh` |
 | the wrapper's part under the interpreter, running every mechanism's hook line, its own — the local time with its offset, at every event — and the store's hook in that one process | `.agents/scripts/gw/hook.py` |
-| the wrapper's tests of its call before a send | `.agents/scripts/gw/test/test_hook.py` |
+| the wrapper's tests of its call before a send; of the hook line it runs, `TheWrapper` in `.agents/scripts/gw/test/test_harness.py` and `ThroughTheWrapper` in `.agents/scripts/gw/test/test_before_tool.py` | `.agents/scripts/gw/test/test_hook.py` |
 | the test harness's tests | `.agents/scripts/gw/test/test_repository.py` |
 | the instruction experiments: one case under three conditions, the audit of a change, the auditor's trial | `.agents/scripts/gw/amendment.py` |
 | the experiments' tests | `.agents/scripts/gw/test/test_amendment.py` |

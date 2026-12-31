@@ -44,7 +44,8 @@ none, beside a name and a record the person has not settled. Not: the practice's
 ([q-n2fnvg](q-n2fnvg-how-many-of-the-load-bearing-factors-make-a-thing-load-bearing-or-which-suffice-alone.md)),
 keeps its meaning; their word of 2026-12-30, that the block reads as core's «но опять же в форме не софтовой»
 (q-74hzp7 how-is-a-decision-told-to-be-load-bearing, decision 3), is read as making its wording general. The
-reading is the roles Практика's and Метод's, and goes to the person with the text:
+person took the general wording, 2026-12-30 (q-74hzp7 how-is-a-decision-told-to-be-load-bearing, decision 4), and
+the role Практика's trial of the whole new `/impact` found nothing against it (b3ff3c8a):
 
 ```
 What makes a thing load-bearing:
@@ -70,7 +71,10 @@ already names service boundaries, data ownership and event flows, and what a bou
 
 The rule lands once the person has taken `/impact` whole — the role Хранитель's text of the skill, this rule,
 the practice's block, put together, shown and tried by the role Практика; the copy goes under the skill's last
-section, *Conclusion*. The move of the section within the entry file is the person's to decide.
+section, *Conclusion*. The move of the section within the entry file is
+decided: the test leaves its own section for *Project-local*, beside R7, until the entry file has a section per
+owner, landing wrapped as a straw dog (q-74hzp7 how-is-a-decision-told-to-be-load-bearing, decision 4, the user,
+2026-12-30).
 
 Open: the mechanism's name; the record it keeps — the method's glossary, the entry contract's
 history, or another; and the skill it owns, which its declaration must name. `/impact` is a candidate, the

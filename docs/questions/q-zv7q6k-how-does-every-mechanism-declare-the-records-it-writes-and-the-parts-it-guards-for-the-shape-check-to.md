@@ -36,5 +36,5 @@ Open: how the table's row reads for a record a script alone writes. A skill with
 waits on its own question under
 [q-gbt7cy](q-gbt7cy-does-each-skill-state-only-what-it-owns.md).
 
-Next: nothing is built until q-b4um7c's second reading calls for the guard; nothing waits on the
-person until then.
+Next: the second reading is taken (q-b4um7c do-sessions-load-the-skill-their-act-needs, 2026-12-30);
+whether the guard is built on this reading waits on the person there.

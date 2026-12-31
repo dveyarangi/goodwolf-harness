@@ -23,14 +23,16 @@ user, 2026-10-26). The guard is a reinforcement held back: its ticket,
 [01-0010.0125.0010 an-edit-waits-for-the-skill-that-keeps-its-file](../tickets/01-0010.0125.0010-an-edit-waits-for-the-skill-that-keeps-its-file.md),
 is Blocked on its parent's trigger — the second reading of
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
-taken once the system of roles is built, showing sessions still acting without their skill (the
-user, 2026-11-25).
+showing sessions still acting without their skill (the user, 2026-11-25). The reading was taken
+2026-12-30, the roles standing since 2026-12-25; whether the guard is built on it is the person's
+decision.
 
 Open, for its plan: where a load is written, the session rows being tracked in git; whether a
 subagent's edit passes on its parent's load, a subagent not seeing its parent's skills; and how the
 guard reaches the sessions running and the recipients when it lands.
 
-Next: nothing until the trigger fires, then `/plan` on the ticket; nothing waits on the person.
+Next: nothing until the trigger fires, then `/plan` on the ticket; whether the guard is built on the
+second reading waits on the person at q-b4um7c do-sessions-load-the-skill-their-act-needs.
 
 ## Decisions
 

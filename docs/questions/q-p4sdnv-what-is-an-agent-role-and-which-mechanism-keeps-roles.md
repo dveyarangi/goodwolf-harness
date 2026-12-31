@@ -26,8 +26,10 @@ answered for across chats, is another; who is working is the third.
   4. a judge, or a reader a rule is tried on — started by another player, shown what is to be judged and
      never its builder's conclusion; it settles nothing, writes nothing and returns a verdict, and a stop
      goes to the player that started it. Its own settings: whether it may run what it judges, how many
-     read apart. Nobody judges it; it is trusted by being shown to fail a wrong result
-     ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md)).
+     read apart. Nobody judges it: a judge at `/verify` is asked only not to have built the thing, and no
+     check of that judge is built until one is recorded passing a wrong result
+     ([q-vo5njx](q-vo5njx-is-a-judge-at-verify-shown-to-tell-a-right-result-from-a-wrong-one-before-its-verdict-counts-as-the.md),
+     set aside, the person, 2026-12-31).
 - *A standing role* is a zone laid over the first archetype: what the session answers for, and at
   most an act kept to it alone, such as the push. It sets no dial and no judge.
 - *An instance* — who, on which machine, under which host, in which zone — sets nothing and is only shown.

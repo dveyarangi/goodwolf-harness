@@ -60,7 +60,8 @@ school does. Open:
 (whether a fresh author fares better), and the remaining slices of
 [01-0019 harness-amends-itself-by-explicit-meta-rules](../tickets/01-0019-harness-amends-itself-by-explicit-meta-rules.md) (evidence: *Impact of
 the split, 2026-10-21*): the audit
-([q-gn6qmj](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md)),
+([q-gn6qmj](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md),
+set aside on the user's word, 2026-12-30, until ten contradictions that arose by themselves are on record),
 a noticed failure's case
 ([q-j5s7gp](q-j5s7gp-how-is-a-recorded-rule-failure-replayed-as-a-test-against-the-amended-rule.md)),
 the subset and its cost

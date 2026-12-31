@@ -15,7 +15,8 @@ The person decided that the one settings table shows the archetypes' values (202
 [q-pbm36t](q-pbm36t-where-does-whoever-sets-up-or-reads-a-tree-see-everything-a-project-may-set-or-answer-of-its-harness.md)
 decision 1). There are two such settings, how many blocking passes trip the breaker and when a judge is
 needed, each with a value for a session, a schedule and a program. `inject_rules.py --settings` shows
-`debug` alone.
+three settings — `debug`, `instruction-trial`, `look` — each with one value for the tree, none with a value
+for each archetype.
 
 What stands in the way of the form there is: a setting is declared in its mechanism's rules file, with a
 closed list of values and one default. A breaker's limit is any number from one, a default here is three,

@@ -22,8 +22,9 @@ work closes with its commit, and a push follows the project's way of working wit
 ([q-xmk75m](q-xmk75m-which-of-the-agents-acts-need-the-persons-yes-and-which-does-it-do-on-its-own.md)). The guard on the files a mechanism controls is aligned under [q-5jcptm](q-5jcptm-which-skill-must-be-read-before-a-file-is-edited-or-a-rule-proposed-and-how-does-the-host-refuse-the.md), its
 `Where it stands` accepted 2026-10-25, and cut into four slices *(the user, 2026-10-26)*;
 [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md) is Blocked on its
-trigger, taken only if the second reading of [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md), once the new system of roles is built,
-shows sessions still acting without their skill *(the user, 2026-11-25)*.
+trigger, taken only if the second reading of [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md)
+shows sessions still acting without their skill *(the user, 2026-11-25)*. The reading was taken 2026-12-30, the roles
+standing since 2026-12-25; whether the guard is built on it is the person's decision.
 
 Built: one refusal — in Claude Code, a call naming a file on the project's list of secret holders
 ([01-0120.0010 claude-code-refuses-a-call-that-names-a-listed-file](../tickets/done/01-0120.0010-claude-code-refuses-a-call-that-names-a-listed-file.md),

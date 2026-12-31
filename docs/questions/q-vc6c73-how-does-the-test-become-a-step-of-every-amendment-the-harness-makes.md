@@ -82,18 +82,21 @@ Open: which amendments take the corpus audit, the test's other layer — every o
 question's, what the auditor reads being
 [q-gn6qmj how-is-the-corpus-audit-run-against-a-change](q-gn6qmj-how-is-the-corpus-audit-run-against-a-change-and-checked-by-planted-contradictions-and-a-run-on-the.md)'s
 *(the person, 2026-12-30, as Аудит и обслуживание quotes it: «что читает аудитор - это один, когда он работает
-это другой»)*. As planned an audit is 7 model calls, 6 of them over the whole corpus, about 200 kB each —
-the person took the whole corpus, 2026-12-30, one call or pieces being the planted contradictions' to decide ([its RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)).
+это другой»)*. An audit is 7 model calls, 6 of them over the whole corpus, about 200 kB each —
+the person took the whole corpus, 2026-12-30, in one call, a run in pieces starting on their word alone ([its RFC](../rfc/01-0019.0030-the-audit-is-checked-against-planted-contradictions.md)).
 Whichever amendments are left out, decision 1 bears on
-it: an agent's judgement of weight alone skips no check unseen. It is put
-to the person once the audit is built and what it catches is measured, not before.
+it: an agent's judgement of weight alone skips no check unseen. The audit is built
+and was tried on twenty examples: of twelve contradictions without dispute the auditor found ten. Whether the
+auditor is relied on waits for more examples (the person, 2026-12-30), and until then no change is audited by
+it; which amendments take it is put to the person when the examples have run again, at ten contradictions that
+arose by themselves, three on record on 2026-12-30.
 
 Open too: the plan, with no RFC yet.
 
 Next: the ticket waits on
 [01-0019.0040 a-noticed-failure-leaves-a-case](../tickets/01-0019.0040-a-noticed-failure-leaves-a-case.md) and
-[01-0019.0050 an-amendment-runs-on-the-skills-it-touches](../tickets/01-0019.0050-an-amendment-runs-on-the-skills-it-touches.md), both Ready
-since 2026-11-20; its rule lands on the word of the person.
+[01-0019.0050 an-amendment-runs-on-the-skills-it-touches](../tickets/01-0019.0050-an-amendment-runs-on-the-skills-it-touches.md), the first
+Ready since 2026-11-20, the second Planned since 2026-12-17; its rule lands on the word of the person.
 
 ## Decisions
 

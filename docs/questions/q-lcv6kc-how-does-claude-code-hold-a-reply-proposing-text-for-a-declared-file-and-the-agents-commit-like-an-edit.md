@@ -40,5 +40,5 @@ so the plan reads them where that rule then stands. A commit made outside any ag
 hook's,
 [q-c2qp5n](q-c2qp5n-how-do-the-harnesss-checks-run-without-the-agent-at-push-and-in-the-projects-ci-beside-its-own-gates.md).
 
-Next: nothing is built until q-b4um7c's second reading shows sessions still acting without their
-skill; nothing waits on the person until then.
+Next: the second reading is taken (q-b4um7c do-sessions-load-the-skill-their-act-needs, 2026-12-30);
+whether the guard is built on this reading waits on the person there.

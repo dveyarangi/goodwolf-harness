@@ -34,7 +34,7 @@ roles and the short sessions leave skills unread (evidence: *The person on when 
 built, 2026-11-25*). [01-0010.0125 the-host-blocks-what-a-rule-forbids](../tickets/01-0010.0125-the-host-blocks-what-a-rule-forbids.md)
 is Blocked on that trigger — the second reading of
 [q-b4um7c](q-b4um7c-do-sessions-load-the-skill-their-act-needs-counted-from-the-hosts-transcripts-before-and-after-a-change.md),
-taken once the roles are built — and its four slices wait with it.
+taken 2026-12-30, the roles standing since 2026-12-25 — and its four slices wait with it.
 
 **Open, for the build.** The person's two points against holding the reply: the frame becomes a
 part the guard stands on, and a proposal the person passes over is held for nothing (evidence:
@@ -44,8 +44,8 @@ case of 2026-12-13 (evidence: *A second case the test passes, a recipient's, 202
 Whether a subagent's hook carries its own id on Claude Code; whether git's pre-commit holds a
 commit made outside any agent; Cursor's skill load, observed live.
 
-Next: nothing is built until q-b4um7c's second reading shows sessions still acting without their
-skill; nothing waits on the person until then.
+Next: the second reading is taken (q-b4um7c do-sessions-load-the-skill-their-act-needs, 2026-12-30);
+whether the guard is built on this reading waits on the person there.
 
 ## Decisions
 
