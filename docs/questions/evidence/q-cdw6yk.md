@@ -182,7 +182,7 @@ send refused without it: a change of the script and its tests for what the rule 
 The shelf asks for it in five words instead, which answers DriftSense's line of 2026-12-14 too. A
 strike after the landing brings the refusal back.
 
-**Drafted — S10**, 613 characters for today's 1,154
+**Landed 2026-12-31, on the person's word, «Да, вноси» — S10**, 613 characters for the 1,154 before
 
 ```
 Write to another session only a question, or what it must act on and would not learn without you: a
@@ -194,7 +194,7 @@ message only what it changes for them. Before writing one, read the messages she
 `.agents/skills/recall/MESSAGES.md`.
 ```
 
-**Drafted — the shelf, `.agents/skills/recall/MESSAGES.md`**, 1,996 characters for today's 2,358: *Receiving*,
+**Landed with it — the shelf, `.agents/skills/recall/MESSAGES.md`**, 1,996 characters for the 2,358 before: *Receiving*,
 *What is not written* and *What the person is told* go, S10 saying each
 
 ```

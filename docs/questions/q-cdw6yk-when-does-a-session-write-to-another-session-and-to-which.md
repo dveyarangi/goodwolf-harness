@@ -4,7 +4,6 @@
 - **part of** q-ja5mp4
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
-- **asks** the person, 2026-12-14
 - **opened** 2026-11-15T19:06:38Z
 - **struck** 2, last 2026-12-30T17:16Z
 
@@ -17,13 +16,14 @@ evidence — 2026-11-16*). The question is when a session writes to another, wha
 which.
 
 **Agreed, and landed.** S10 of the session mechanism, in the entry file, its detail on the messages
-shelf, `.agents/skills/recall/MESSAGES.md` *(the user, 2026-11-16 and 2026-11-17; grouped,
-2026-11-21)*: a session writes a question, or what the receiver must act on or would go wrong
-without; the urgent goes at once and the rest is held for one message to that receiver; a claim
-about another's lines is checked against git first; the sender says what it waits for, and the
-receiver answers what asks for an answer or waits on its work or decision, and nothing else; no
-acknowledgement; the person is told of a message only what it changes for them. S10 is a straw dog
-bound to
+shelf, `.agents/skills/recall/MESSAGES.md` *(the user, 2026-11-16 to 2026-12-31)*. One test decides: a
+session writes only a question, or what the receiver must act on and would not learn without it; and
+the rule tells every session that a hook shows it the entry file's changed passages at its next turn.
+What the receiver would go wrong without meanwhile goes at once, a cut and a wait carried for the part
+cut among it, as the shelf says; the rest in one message. The receiver answers what asks for an answer
+or waits on it, and nothing else; the person is told of a message only what it changes for them. The
+sender checks a claim about another's lines against git and closes on what it waits for, the shelf's
+part. S10 is a straw dog bound to
 [q-gus5k2](q-gus5k2-how-is-each-areas-knowledge-kept-apart-so-a-session-holds-its-own-areas-context-and-the-boundary-stays.md).
 A session that holds a role keeps a running row through any sleep and is written to asleep, the
 rows' part answered at
@@ -36,21 +36,12 @@ eighth candidate, left out untried. Which session a message goes to where no row
 of a file, which waits on the record of which session holds which role, the cut's at
 [q-jz3mlm](q-jz3mlm-how-does-a-project-cut-its-work-into-standing-sessions-and-how-does-the-cut-change-as-the-project-grows.md).
 
-**Proposed, waiting on the person**, on their words of 2026-12-30 that no session write another of
-what the harness itself shows it — «недостаточно. надо чтобы этого никто не делал» — and of 2026-12-31,
-that the rule get there by shrinking. S10 cut to half and its shelf by a sixth, both whole in the
-evidence, *What the harness shows is not written — 2026-12-30*:
+**Unseen.** The short rule was tried on paper, on four fresh readers, never in a live turn. A strike in
+the register after its landing brings back the refusal it was landed without: a send whose wait line
+does not name what is the receiver's to do (evidence, *What the harness shows is not written —
+2026-12-30*).
 
-- One test stands for the lists: a question, or what the receiver must act on and would not learn
-  without the sender. What S9, S12 and the shelf already say leaves S10.
-- S10 states that a hook shows every running session the entry file's changed passages at its next
-  turn: no instruction said so, and two fresh agents asked could only guess.
-- Tried on four fresh readers: every message due was planned, and none that was not.
-
-The wait line that names what is the receiver's to do, enforced at the send, is no longer proposed; the
-shelf asks for it in words.
-
-**Next.** The person's word on the text. The two open points are not in work: the first waits on a case
+**Next.** Nothing is in work. The two open points wait: the first on a case
 that tries it, the second on the cut's record.
 
 ## Decisions
@@ -76,5 +67,12 @@ that tries it, the second on the cut's record.
    and what it rests on under *The person, 2026-11-21* below. Landed the same day in S10 and its
    shelf (b14e1956), at the entry contract's
    [v139](../research/entry-contract-findings.md#v139--2026-11-21).
+5. **The rule cut to one test, and says what the harness itself shows** — the user, 2026-12-31: "Да,
+   вноси", to both texts whole, on their words of 2026-12-30, «надо чтобы этого никто не делал», and
+   2026-12-31, «подумай как добиться того же, уменьшив правило общения». S10 from 1,154 characters to
+   613, the shelf from 2,358 to 1,996. Not: a list of what is never written beside the old rule, which
+   swelled it; a refusal of every message that waits for nothing, which would stop seven to nine useful
+   ones for each idle one; the wait line's enforced second half, held for a strike.
+   → [session.rules.md](../../.agents/mechanisms/session/session.rules.md), [the messages shelf](../../.agents/skills/recall/MESSAGES.md)
 
 Evidence: [q-cdw6yk](evidence/q-cdw6yk.md)

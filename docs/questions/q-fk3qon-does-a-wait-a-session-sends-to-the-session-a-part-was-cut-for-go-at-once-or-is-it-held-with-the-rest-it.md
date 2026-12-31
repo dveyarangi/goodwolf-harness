@@ -3,7 +3,7 @@
 - **record of** what happened
 - **part of** q-cdw6yk
 - **state** closed:decided
-- **answer** [S10 what one session writes to another](../../.agents/mechanisms/session/session.rules.md) — the user, 2026-12-09
+- **answer** [the messages shelf](../../.agents/skills/recall/MESSAGES.md) — the user, 2026-12-09
 - **realizes** derived
 - **rung** development: load-bearing, self-improvement: the method
 - **opened** 2026-12-09T04:16:41Z
@@ -12,10 +12,10 @@
 ## Where it stands
 
 Decided, at once *(the user, 2026-12-09: «разрезание сессии должно доноситься немедленно, это как раз
-срочное сообщение»)*: S10, what one session writes to another, lists among what goes at once a cut,
-to a session that stands or holds in the part or carries a wait deciding something of it, and a wait
-carried for a part cut for a session, to that session
-([session.rules.md](../../.agents/mechanisms/session/session.rules.md), S10).
+срочное сообщение»)*: the messages shelf has a cut, and a wait carried for a part cut for a session,
+sent at once ([MESSAGES.md](../../.agents/skills/recall/MESSAGES.md)); S12, a part cut for a session
+takes what the others carry for it, says to whom each goes. The words stood in S10, what one session
+writes to another, until 2026-12-31, when q-cdw6yk when-does-a-session-write-to-another-session cut it.
 
 The options were: 1, at once, recommended — until it is sent the part's session does not know the
 wait exists, and the teller's mark stays on work no longer its own; 2, held with the rest, fewer

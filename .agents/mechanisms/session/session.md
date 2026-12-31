@@ -70,7 +70,7 @@ messages between sessions stand in for that place, each unreliable, and nothing 
 beyond what they are used for below.</straw-dog>
 
 **Sessions see each other** through the rows alone: the window and the wake's read name the other
-running sessions, their positions and the unit each holds. <straw-dog question="q-2gw24v">A host may let one session message another; the method uses it to tell a holder its unit was taken, a session what another found or opened in the subtree of the question it stands on or in the unit it holds *(the user, 2026-10-25)*, and a session a question or what it must act on or would go wrong without, as S10 (what one session writes to another) lists them, a session that holds a role written to asleep *(the user, 2026-11-16)*. It relies on it for nothing.</straw-dog> One folder in
+running sessions, their positions and the unit each holds. <straw-dog question="q-2gw24v">A host may let one session message another; the method uses it to tell a holder its unit was taken, a session what another found or opened in the subtree of the question it stands on or in the unit it holds *(the user, 2026-10-25)*, and a session a question or what it must act on and would not learn without the sender, as S10 (what one session writes to another) has it *(the user, 2026-12-31)*, a session that holds a role written to asleep *(the user, 2026-11-16)*. It relies on it for nothing.</straw-dog> One folder in
 the working tree is how they see each other, so sessions that do not share the directory do not.
 
 **The table of roles.** A tree that has roles holds them in its `local.rules.md`, in one table
