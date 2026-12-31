@@ -1387,9 +1387,13 @@ shows the receiver as never written, a change of the entry file first; the guard
 proposed at the first occurrence, stays the mechanical form a third strike takes. Sent to the role
 Лесник 2026-12-30, the person's words with it and the two proposals above.
 
-**Disposition:** open, struck three times — the second strike's amendment landed; the guard on the
-send, the rewording on when a part is handed over and the naming of what the harness itself shows,
-the session mechanism's, are neither landed nor refused.
+**Disposition:** closed 2026-12-31 — S10 landed rewritten on the person's word to the role Лесник,
+«Да, вноси» (0e991793): it names what the harness itself shows, and its one test, *what it must
+act on and would not learn without you*, covers when a part is handed over. The guard on the send
+is refused in the same decision: a refusal of every message that waits for nothing would stop seven
+to nine useful ones for each idle one. A strike after this landing brings back the narrower form,
+a wait line that must name what is the receiver's to do. The rule was tried on fresh readers on
+paper, in no live turn.
 
 ## A turn's answer was left unwritten, the host's closing box standing for it — 2026-11-22
 
