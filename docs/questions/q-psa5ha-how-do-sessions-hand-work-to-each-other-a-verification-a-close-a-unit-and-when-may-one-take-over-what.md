@@ -31,7 +31,9 @@ slices are done.
   finds in another running session's subtree or unit it tells that session, writing nothing into
   its records *(the user, 2026-10-24 and 2026-10-25)*. S9 and S7 of the session mechanism.
 - A judge is a subagent the builder starts, given what is judged and where its evidence stands,
-  never the builder's conclusion; no session judges another's unit *(the user, 2026-10-25)*. Who the
+  never the builder's conclusion *(the user, 2026-10-25)*. That no session judges another's unit,
+  agreed the same day, no instruction carries now, and nothing is added for it *(the user,
+  2026-12-30, decision 3 of q-7rmmpw how-is-produced-work-gone-over-again)*. Who the
   judge is and what it is given stand in the [judge skill](../../.agents/skills/judge/SKILL.md),
   *Starting one*, which the entry file's *The builder does not judge* sends to; both are bound to
   [q-7rmmpw](q-7rmmpw-how-is-produced-work-gone-over-again-over-what-scope-by-what-criteria-by-whom-and-to-what-result.md).

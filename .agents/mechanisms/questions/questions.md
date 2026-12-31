@@ -200,7 +200,7 @@ roles, is not settled.</straw-dog>
 | the wrapper's part under the interpreter, which runs the store's hook and hands it what the other mechanisms' hook lines print: the installer's, the harness mechanism's; and, last, its own line, the local time with its offset | `.agents/scripts/gw/hook.py` | `mechanism-shape` |
 | the refusal of a message to another session without its wait line, which Claude Code's shelf here wires before a send | `.agents/scripts/gw/before_send.py` | `session` |
 | the interpreter record the wrapper reads, made by the link step | `.agents/scripts/gw/harness.py` | `harness` |
-| the rows' script, for each session's row and the table of the tree's roles | `.agents/scripts/gw/sessions.py` | `session` |
+| the rows' script, for each session's row, the table of the tree's roles, and the write that replaces a file whole, tried again while Windows refuses it | `.agents/scripts/gw/sessions.py` | `session` |
 | <straw-dog question="q-2zouxq">the ticket maintainer, for the live tickets the counters count and the path reads</straw-dog> | `.agents/scripts/gw/tickets.py` | `ticket` |
 | the product document's reader, for how much of each answer is built, which the path shows | `.agents/scripts/gw/product.py` | `product` |
 | the roadmap's keeper — its rows the path prints first, once the person has ordered the work | `.agents/skills/pathfinder/SKILL.md` | `pathfinder` |

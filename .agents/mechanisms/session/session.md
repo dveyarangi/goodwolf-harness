@@ -156,7 +156,8 @@ before a send to another session, which `before_send.py` answers.
 | the shelf of Claude Code's hook wiring | `.agents/skills/questions/hooks/.claude/settings.json` | `questions` |
 | the shelf of Codex's hook wiring | `.agents/skills/questions/hooks/.codex/hooks.json` | `questions` |
 | the shelf of Cursor's hook wiring | `.agents/skills/questions/hooks/.cursor/hooks.json` | `questions` |
-| the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the hooks' wrapper — a host's hooks launched by a Git alias, Git's `pre-push` by the clone's hook file — which finds the interpreter, and runs the refusal before a send | `.agents/scripts/gw/hook.sh` | `mechanism-shape` |
+| the wrapper's part under the interpreter, which runs the store's hook, and through it the rows | `.agents/scripts/gw/hook.py` | `mechanism-shape` |
 | the shape check | `.agents/scripts/gw/mechanisms.py` | `mechanism-shape` |
 | the installer | `.agents/scripts/gw/inject_rules.py` | `mechanism-shape` |
 | test harness | `.agents/scripts/gw/test/repository.py` | `mechanism-shape` |
