@@ -9,7 +9,7 @@
 [![Dependencies: standard library only](https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen.svg)](#use-it-instructions-for-your-agent)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-supported-D97757?logo=claude&logoColor=white)](#use-it-instructions-for-your-agent)
 [![Codex](https://img.shields.io/badge/Codex-supported-412991?logo=openai&logoColor=white)](#use-it-instructions-for-your-agent)
-[![Cursor](https://img.shields.io/badge/Cursor-supported-000000?logo=cursor&logoColor=white)](#use-it-instructions-for-your-agent)
+[![Grok Build](https://img.shields.io/badge/Grok%20Build-supported-000000)](#use-it-instructions-for-your-agent)
 [![Last commit](https://img.shields.io/github/last-commit/dveyarangi/goodwolf-harness)](https://github.com/dveyarangi/goodwolf-harness/commits/main)
 
 GoodWolf develops two things at once: your project, and the way you and your agents work on it.
@@ -32,7 +32,7 @@ woods. The cost comes in four ways:
 - **You can't tell what works** — neither in your own project nor in what you are offered.
 
 GoodWolf answers all four from your own files: plain Markdown and a few standard-library Python
-scripts, in Claude Code, Codex and Cursor. Fewer steps, each more precise: at every step the agent
+scripts, in Claude Code, Codex and Grok Build. Fewer steps, each more precise: at every step the agent
 knows what is needed now — which rule, which record, which question — and does that, not the rest.
 
 ## It works, or it seems to work
@@ -193,7 +193,7 @@ On Windows, run the scripts with `py -3` where these steps say `python`: a bare 
 the Microsoft Store stub.
 
 What lands: `.agents/`, `AGENTS.md` (the rules every session reads) and a one-line `CLAUDE.md`
-pointing to it; an empty `local.rules.md`, which your answers fill; `docs/` is written as you work. Claude Code and Cursor reach
+pointing to it; an empty `local.rules.md`, which your answers fill; `docs/` is written as you work. Claude Code and Grok Build reach
 the skills through symbolic links: the install makes them in its clone, and
 `python .agents/scripts/gw/harness.py . --links` makes them in every fresh clone after; on Windows,
 where creating one may need an elevated prompt, it prints the command to run.

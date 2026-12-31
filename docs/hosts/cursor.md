@@ -1,6 +1,6 @@
-# Cursor
+# Grok Build
 
-A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in part: no wake, no window and no notice of a changed entry file reach the agent, the entry file's rule stands in; registration leaves a second line.
+The desktop app, which reads its project configuration from `.cursor/`; the harness's code names it `cursor`. A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in part: no wake, no window and no notice of a changed entry file reach the agent, the entry file's rule stands in; registration leaves a second line.
 
 ## Integration
 
@@ -16,7 +16,7 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
   input the console's code page could not read.
 - Its hook cases in `.agents/scripts/gw/test/test_sessions.py`, its merge in
   `.agents/scripts/gw/test/test_harness.py`.
-- Version in use 2026-10-02: 3.22.7. The host's Hooks output channel is where a hook's run is seen.
+- Version in use 2026-12-31: 3.32.23. The host's Hooks output channel is where a hook's run is seen.
 - Its command line, reported by DriftSense from its trial of 2026-12-15, not seen here: it loads the
   rules of the signed-in account unasked, does not load a nested project's `.cursor/rules/*.md`, and
   runs its web tools at the vendor's, past a network wall, where a `preToolUse` hook refuses them.
@@ -25,10 +25,15 @@ A host the harness reaches; at the [Hosts](../edge/hosts.md) edge, reached in pa
   owner's `--install`, its entry under `beforeShellExecution` stands in the hook file the host
   reads for the whole machine and its copy in `hooks/` beside that file, in no tree's hook
   file.</straw-dog>
-- Its hooks documentation, 2026-12-24: `cursor.com/docs/hooks` and `cursor.com/docs/agent/hooks`
-  redirect to a page of another product, *Agents Window hooks*, written in Cursor's format;
-  whether it describes the Cursor in use is not established, and the links under **Edit refusal**
-  lead there now.
+- Its hooks documentation is [Agents Window hooks](https://docs.grok.com/build/agents-window/hooks),
+  where the `cursor.com/docs/agent/hooks` link below leads.
+- By its documentation it also runs the hooks of `.claude/settings.json`, unless its setting for
+  third-party configs is off
+  ([third-party hooks](https://docs.grok.com/build/agents-window/reference/third-party-hooks), read
+  2026-12-31); what the harness's Claude Code entries do when it runs them is unobserved.
+- Its Terminal UI is a second surface with hooks of its own
+  ([how the two differ](https://docs.grok.com/build/agents-window/hooks), read 2026-12-30); nothing
+  here was observed in it.
 
 ## Conformance — [Hosts](../edge/hosts.md)
 
