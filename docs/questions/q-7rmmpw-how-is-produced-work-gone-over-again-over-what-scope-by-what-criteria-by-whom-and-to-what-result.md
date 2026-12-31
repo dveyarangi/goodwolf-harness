@@ -6,7 +6,7 @@
 - **owner** [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md)
 - **realizes** A22 "Every mechanism graded from outside"
 - **rung** development: load-bearing, self-improvement: the method
-- **lean** the user, 2026-12-28: the entry file holds the main rule and a pointer, /judge who needs a judge and how one is started; the judge a subagent briefed without the builder's conclusion; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work, no other skill does; since 2026-12-25 a program's agent's work always has one
+- **lean** the user, 2026-12-28: the entry file holds the main rule and a pointer, /judge who needs a judge and how one is started; the judge a subagent briefed without the builder's conclusion; since 2026-12-16 /plan and /verify ask for a judge on load-bearing work; since 2026-12-25 a program's agent's work always has one; since 2026-12-30 the project's setting look, read by /judge, puts one on work that changes what the person can look at
 - **opened** 2026-10-05T18:58:35Z
 - **struck** 8, last 2026-12-29T23:45Z
 
@@ -119,8 +119,8 @@ the person's word moves the setting to where it only asks to look.
 Open: whether going over work has one shape — the pass
 [01-0030 a-second-look-is-a-pass](../tickets/01-0030-a-second-look-is-a-pass.md) frames, its performer a parameter;
 whether the review of the front page by outside agents, kept at the user's word, becomes a skill or
-a case of the pass; when a judge must happen outside `/plan` and `/verify`, where no skill asks for
-one yet; whether judging is a mechanism, and whose.
+a case of the pass; when a judge must happen outside `/plan` and `/verify`, where nothing asks for
+one but the project's `look` *(decision 4)*; whether judging is a mechanism, and whose.
 
 Next: the align on it after `/pack` is built *(the user, 2026-11-21: "После /pack")*; its
 decisions wait on the person.
