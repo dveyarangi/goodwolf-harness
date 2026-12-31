@@ -30,7 +30,7 @@ paragraph's first two sentences left the draft and its last two stay. The descri
 splits* and the *Parts* line stand: the skill still names the parts, by the practice's rules.
 
 The skill's own text, drafted 2026-12-30 in no words of software's. The role Практика puts it
-together with the two blocks, shows the person one whole `/impact` and tries it against today's, on
+together with the installed blocks, shows the person one whole `/impact` and tries it against today's, on
 questions as well as on code, before any of it lands:
 
 ```
@@ -96,8 +96,10 @@ load-bearing work is. Of a split subject, only what no part's own line holds.
 not split.
 ```
 
-The two installed blocks follow the conclusion, the test first. The skill's `Mechanism:` line stays
-as it is.
+The installed blocks follow the conclusion, the test first: the test, the practice's block, and a
+block from the questions mechanism that tells `/impact` what a question touches (q-74hzp7
+how-is-a-decision-told-to-be-load-bearing, decision 7, the user, 2026-12-30). The skill's
+`Mechanism:` line stays as it is.
 
 What it takes out of the skill as it stands: the list of places to check — code and composition,
 product and API behavior, tests and fixtures, RFCs — which is the practice's block's; and the name
@@ -120,7 +122,8 @@ The conclusion was tried before the division (evidence: *The closing section tri
 2026-12-27*; [q-74hzp7](evidence/q-74hzp7.md), its evidence: *The trial's result: the verdict is
 said, the hurt found no better — 2026-12-28*): asked for each point of the test in writing, it said
 load-bearing or local, and rightly, in six of six past changes, where the skill as it stands said it
-in three. *One label of the two*, and everything above the conclusion, is untried.
+in three. *One label of the two*, and everything above the conclusion, were untried then; the
+trials of the whole are told below.
 
 Open:
 - Which mechanism owns `/impact`.
@@ -134,8 +137,13 @@ rightly; on four subjects of the question kind it labelled three wrongly — twi
 label of its widest part while most parts under it were rightly Local, once Local with the project's
 path not looked at. What that may ask of this text: the first line's label where the parts differ.
 
-Next: nothing lands. The role Практика assembles the whole again and tries the four subjects of the
-question kind on it, then sends the person's words here; landing the skill's own text, a fresh
-reader first, is the role Хранитель's, once the person has said so.
+The four subjects of the question kind were tried again on the mended text, and the questions
+mechanism's block, reworded by the role Лесник, a fourth time, 2026-12-30 (q-74hzp7's evidence,
+*The fourth trial, the block reworded*).
+
+Next: nothing lands. The person's word on landing the text with the reworded block is asked on
+q-74hzp7 how-is-a-decision-told-to-be-load-bearing by the role Практика, which sends it here;
+landing the skill's own text, a fresh reader first, is the role Хранитель's, once the person has
+said so.
 
 Evidence: [q-xxoz5p](evidence/q-xxoz5p.md)

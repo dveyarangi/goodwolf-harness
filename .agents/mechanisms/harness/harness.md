@@ -257,7 +257,7 @@ its own.
 | the CI workflow's source, which a project's `.github/workflows/goodwolf.yml` copies byte for byte<straw-dog question="q-jcxu4t">, written by hand: no install writes it</straw-dog> | `.agents/skills/harness/ci/.github/workflows/goodwolf.yml` |
 | this doc | `.agents/mechanisms/harness/harness.md` |
 | the script | `.agents/scripts/gw/harness.py` |
-| its tests | `.agents/scripts/gw/test/test_harness.py` |
+| its tests; the file's class `TheWrapper` is the mechanism shape's, of the hooks' wrapper | `.agents/scripts/gw/test/test_harness.py` |
 | the hook line that shows a running session what changed in the entry file | `.agents/scripts/gw/entry_notice.py` |
 | that line's tests | `.agents/scripts/gw/test/test_entry_notice.py` |
 | the script that answers a host's call before a tool, in a tree that lists files closed to agents | `.agents/scripts/gw/before_tool.py` |
