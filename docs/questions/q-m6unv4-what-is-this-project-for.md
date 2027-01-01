@@ -4,6 +4,7 @@
 - **state** open
 - **rung** development: the whole product
 - **lean** 2026-10-13: the purpose root by its words; its open questions wait as undecided answers A15, A21, A51 and A52 in docs/product.md
+- **asks** the person, 2027-01-01
 - **opened** 2026-10-10T12:19:56Z
 - **struck** 8, last 2027-01-01T19:29Z
 
@@ -91,13 +92,35 @@ with the person, the Diary's work from its monitor and a research or study mode 
 opening holds — *a core of memory and self-improvement, and the method for the work at hand
 installed on it* says one method installed for the work at hand, and says nothing of choosing it;
 no answer row says it either, nor does any part of the harness's own trouble, *the method doesn't
-fit the project*; and as the tree stands an install installs every mechanism and chooses none. The
-agent's draft: one open part under that trouble, bound to that question — *An install does not
-choose a method: it installs every mechanism.* — the opening left as it stands until the align
-words what a method is. Not weighed: whether the document's list of work — research, learning, a
-diary, development — still names the methods, now that work with no person is counted one.
+fit the project*; and as the tree stands an install installs every mechanism and chooses none.
+Later the same day, at the same align (evidence there: *The person on the abstraction —
+2027-01-01*): «нам нужо уметь настроить среду для метода - путь даже через частичную или
+сконфигурированую инсталляцию среза харнесса над тем же репозиторием - и это должен мочь сделать
+любой реципиент харнесса» — so the ability is every recipient's, which makes it the product's and
+not this tree's arrangement, and more than one method may work one repository, where the opening
+says *the method*. The agent's draft: one open part under that trouble, bound to that question —
+*A project cannot set the harness up for one method: an install installs every mechanism.* — the
+opening left as it stands until the align words what a method is. Not weighed: whether the
+document's list of work — research, learning, a diary, development — still names the methods, now
+that work with no person is counted one.
 
-**Next:** the draft above waits on the person; the root decides nothing else of its own, and the
-work goes on in its children, in the roadmap's order.
+**Put to the person, not decided**, 2027-01-01: what goes to an automaton. Their words, same
+evidence: «в идеале, здесь - текущему нашему способу работы - останутся продукитовый метод и
+открытие, а так же случаи эскалации (и их надо проработать отдельно) а исполнение тикетов
+достанется автомату». Weighed against the document: *Where the person stands* holds and is not
+narrowed — the words are of this tree's way of working with the person, the agent's reading, and
+what they keep for it falls inside the section's places; the fourth goal, the person's places
+visible as autonomy grows, is the goal they move toward. Not in the document: no answer says how
+work with no person brings a decision to the person — the checkpoints and the dial, A13, speak of
+an agent that recommends to a person who is there. And they bear on
+[q-aam4ad does-the-harness-start-and-run-the-agents-itself](q-aam4ad-does-the-harness-start-and-run-the-agents-itself-the-hosts-carrying-them-out-or-stay-around-the-chats.md),
+deferred by the person on 2026-11-25 until a measurement or their word before it, the harness
+meanwhile staying around the chats the person opens: whether these words, said as an ideal, lift
+that deferral is theirs to say. The agent's reading: they do not yet — what an automaton is and
+what escalates are being worked at the align — and the document gains nothing until that align
+lands.
+
+**Next:** the two drafts above wait on the person; the root decides nothing else of its own, and
+the work goes on in its children, in the roadmap's order.
 
 Evidence: [q-m6unv4](evidence/q-m6unv4.md)
