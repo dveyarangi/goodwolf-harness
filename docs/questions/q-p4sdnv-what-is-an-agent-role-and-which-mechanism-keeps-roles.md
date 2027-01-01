@@ -129,31 +129,37 @@ work the person left unsettled, to be seen as it works.
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
 
-**Met by the slice.** The person decided, 2027-01-02, that a slice is a thing of its own beside a method —
-what one kind of session gets of the harness: the mechanisms it works by, their settings, its opening
-skill, where its stop goes — and leaned that a role is a third
-([q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)
-decision 4). The keeper puts to them there whether the archetype is one field of a slice. Метод's
-reading, told to the keeper and not decided: decisions 5 and 6 hold if
-- a slice names its archetype and sets none of its values: many slices share one archetype, the values
-  are decided once to an archetype, and `passes.py` reads three names;
-- where a stop goes is read from the archetype and stands in the slice's own list no second time;
-- the judge, and a subagent, have no slice of their own: they are started inside another player's, so the
-  archetypes are not all reached through a slice;
-- *alone holds settings* is read among a role's three layers: a slice's settings are its mechanisms',
-  which today have one value to a tree, and a value of a slice's own needs a home as decision 6 gave the
-  archetype's one.
+**Decided: an archetype is a slice's field** *(the user, 2027-01-02,
+[q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)
+decision 6: «архетип поле среза»)*. A slice is what one kind of session gets of the harness — the
+mechanisms it works by, their settings, its opening skill (decision 4 there); what was listed as methods
+are slices of a method (decision 5 there). A slice names one of the four archetypes and sets none of its
+values, so decisions 5 and 6 here stand as they are: many slices share one archetype, the values are
+decided once to an archetype, and `passes.py` reads three names. Where a slice's stop goes is read from
+its archetype. A judge has no slice, nor a subagent: each is started inside another player's. The
+person leaned, the same day, that a role is a word of its own beside method and slice: «роль видимо
+тоже».
 
-What a slice settles here: the skill set granted with a role, open below, is the slice's and not the
-archetype's; and the lock asked of the person next is what a slice is.
+So the skill set an agent starts with is its slice's and no setting of the archetype: decision 5's list
+stands without it, and decision 49 of
+[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
+is carried by the slice.
 
-**Asked of the person: does a session's lock to one method survive decision 5?** On 2026-10-22 they
+Метод's reading, not decided: *alone holds settings* is said among a role's three layers. A slice's
+settings are its mechanisms', which today have one value to a tree; a value of a slice's own needs a home
+as decision 6 gave the archetype's, and is
+[q-oyhnh6](q-oyhnh6-how-does-a-mechanism-declare-a-setting-whose-value-each-archetype-holds-and-how-does-the-one-settings.md)'s
+to word.
+
+**Asked of the person: is a session's lock to one method now its slice?** On 2026-10-22 they
 settled that a setting at a session's start may lock it to one method
 ([q-zxnc6y](q-zxnc6y-what-is-a-session-to-the-harness-and-which-mechanism-keeps-its-lifecycle.md) decision
 3); by decision 5 the archetype alone holds settings, and its list has no such lock. Nothing builds the
-lock. Either
-- it goes: a session works the method its question names, and one that must keep to a method is a new
-  setting to ask for when a case brings it — recommended, no case having come since it was settled; or
+lock. Since 2027-01-02 a session is of a slice and a slice is of a method, so either
+- the lock is read from the slice and is no setting: a session works the method its slice is cut from —
+  recommended; what it leaves open is whether one session may hold two slices, as a session of this tree
+  that works both the product and development would; or
+- it goes whole: a session works the method its question names, whatever its slice; or
 - it stays, as one more setting of the archetype, its value *free* for a session with its operator.
 
 The words to change stand in the session mechanism's doc, *Free unless locked*, which is Лесник's.
@@ -168,10 +174,8 @@ script or the local rules need one, say what starts the player: `session`, `sche
 *pass*, which in `passes.py` is a judge's, nor *agent*, which all of them are. A judge has none.
 
 **Open**: where a role's rights are declared and what checks them, and whether a host's hook is shown a
-scheduled start apart from an operator's; which mechanism keeps the roles an
-agent starts with; whether a skill set is granted with them, as
-[01-0011.0100 the-open-questions-are-kept-by-a-mechanism](../tickets/01-0011.0100-the-open-questions-are-kept-by-a-mechanism.md)
-decision 49 has it and decision 5's list of settings does not say.
+scheduled start apart from an operator's; which mechanism keeps the archetypes, and which the
+slices that name them.
 
 Next: the person's word on the lock; then where a role's rights are declared is worked here. How a standing role is
 taken up stays q-mvd4pi's, its whole waiting on the person: its first trial by a fresh session ran
