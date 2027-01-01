@@ -593,3 +593,19 @@ directory is loaded, each added to the others; a setting leaves a file out by it
 file to one run; a bare run leaves out the entry file together with the hooks and the skills; what the
 setting and the flag do together is not stated. Its command line is not on this machine's path, and
 Codex's is; neither was tried.
+
+## The person on the installer and a slice's declaration — 2027-01-02
+
+Asked «Каждому срезу — свой вводный файл, собранный установщиком, вместо решения 7?», and told that a
+host takes the entry file from where it is started:
+
+> 1) конечно установщик. но надо хорошенько продумать как у нас декларируются срезы для установщика, и чего не хватает чтобы это заработало - в том числе что делать с недостающими механизмами
+> 2) не очень понимаю какой принцип позволит хосту брать по месту запуска, поясни. я думал - разные срезы - разные инсталляции - разные вводные файлы
+
+As the tree stands that day: the rules-file format holds a values table, in the project's local file
+alone, and a `when` condition on a rule; four rules carry one, in two mechanisms; three settings are
+declared and two set. The delivery mechanism's doc declares reliances on parts owned by the ticket
+mechanism, the store, maintain and mechanism-shape; the ticket mechanism's on delivery, the store and
+mechanism-shape; practice's on delivery. The plan skill's own text names the question store and the
+ticket skill. Beside the core directory the installer writes the entry file and the hosts' skills
+folders.

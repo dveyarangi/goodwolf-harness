@@ -37,11 +37,10 @@ Agreed:
   [01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
   Planned; eleven skills name no mechanism.
 
-In doubt: whether two slices over one repository share one entry file. Decision 7 had them share it,
-a slice's own text arriving as its session opens, on the condition that no rule is lost; the person
-then refused its arrival by the start hook as unreliable and leans to slices installed differently,
-each with an entry file of its own (2027-01-02, «видимо»; evidence: *The person on separate entry
-files*). Not a decision yet.
+Agreed, 2027-01-02 (decision 8): each slice is an installation of its own, its entry file written
+by the installer; decision 7 is replaced. The person asks that three things be thought through
+before anything is built: how a slice is declared to the installer, what is lacking for it to work,
+and what is done with a mechanism that is missing.
 
 The person, 2027-01-01, besides (evidence: *The person on the abstraction*): the aim is that the
 product method, discovery and the cases returned stay with the person and the carrying out of
@@ -59,18 +58,33 @@ it of a reply and a person it has not. A host takes the entry file from where it
 Code adds the file of every directory above the working one, so a folder inside the tree adds to the
 root's file and replaces nothing; it documents a setting that leaves a file out by its path and a
 flag that adds one to a run, their effect together undocumented (its documentation, read
-2027-01-02). Codex is not looked up, and nothing is tried on either. The installer writes one entry
-file, at a tree's root.
+2027-01-02). Codex is not looked up, and nothing is tried on either. The installer writes one
+installation, to a tree's root: the entry file, the skills' folders the hosts read, the hooks.
+
+What a declaration can stand on: the project's local file already holds a table of the tree's values,
+one value to a setting; a rule is installed under a condition on a setting's value, four rules today;
+a mechanism's doc declares each part it relies on with its owner, which the check reads. What it
+lacks: the entry file's hand-written part is no mechanism's, so no install can leave it out; eleven
+skills name no mechanism; a skill's own text names another mechanism's skill or records where no
+block carries it; the archetype is no setting, read by one script from the environment; a setting
+holds one value to a tree; the installer has one place to write to.
 
 The keeper's reading, put to the person and not agreed:
-- A slice's entry file is written by the install from the general rules and the sections of the
-  mechanisms the slice names, never by hand, so that two files cannot drift; it waits on a section
-  of the entry file per mechanism. The file at the tree's root is the slice with the person's, a
-  session with a person being started by hand where the host looks; a slice with no person is
-  started by a launcher, which names its file to the host, and the start hook refuses a session
-  whose launcher names one slice while the host read another's file. It rests on a host being
-  startable on a file other than the root's with its hooks and skills kept, untried; the other way
-  is a checkout of its own for the slice.
+- A slice is declared by four things — its name, its archetype, the mechanisms it works by, the
+  values of settings it sets — in the grammar the tree's values table has; core ships the slices it
+  knows and a project declares its own in its local file. The opening skill is no field: the rule
+  that names it is a mechanism's, installed under the archetype as its condition.
+- A slice that names a mechanism and leaves out one it declares it relies on is refused by the
+  installer, which names the reliance, unless the relying mechanism marks it optional; what is
+  refused on the first real slice is the list of seams to cut. The person's own case meets it: the
+  delivery and the ticket mechanisms each declare a reliance on the store, which the carrying out
+  of tickets with no person would go without.
+- A skill no mechanism claims is named by a slice by itself until a mechanism claims it; the
+  carrying out of tickets needs three such — the judge, the commit and the impact.
+- Where a second installation stands is open. A host finds the entry file, the skills and the hooks
+  by fixed names in the folder it is started in, so two installations are two folders or a host
+  told other names; a second checkout holds the same committed files, and no host is tried on
+  other names. Asked of the person: which of the two they pictured.
 - What every slice shares is the general rules alone; core's other mechanisms a slice names as it
   names a method's.
 - Core's pass with no person and a project's diary are slices of no method.
@@ -84,8 +98,8 @@ memory rather than the ring's output (evidence: *The outside view: what the one-
 out, 2026-10-22*); how *method* here meets the method, practice and machinery layers of
 [q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md); and the glossary entries' wording.
 
-Next: the person's word on separate entry files and on where a second one stands; a host tried on
-a file other than the root's; then this section put to them whole to accept, and
+Next: the person's word on the declaration, on a missing mechanism and on where a second
+installation stands; what that leaves to be tried on a host; then this section put to them whole to accept, and
 *method*, *slice* and *practice* in the glossary with decision 2 restated. Nothing is built before
 the person accepts this section.
 
@@ -116,6 +130,7 @@ the person accepts this section.
    slice's own text arrives as its session opens** *(the user, 2027-01-02)*: put against starting
    the automaton from another folder with an entry file of its own: «согласен. но надо проверить
    что правила не пропадают». It holds on that condition, the check being part of the work. Put in doubt by the person the same night, asked whether a slice's rules arrive by the start hook: «нет, это ненадежно. видимо разные срезы надо инсталлировать по разному, чтобы у них были разные вводные файлы» — the hook refused, an entry file to each slice a lean and not yet a decision.
+8. **Each slice is an installation of its own, its entry file written by the installer; decision 7 is replaced** *(the user, 2027-01-02)*: asked «Каждому срезу — свой вводный файл, собранный установщиком, вместо решения 7?»: «конечно установщик», and «я думал - разные срезы - разные инсталляции - разные вводные файлы». Theirs with it, to be thought through before anything is built: how a slice is declared to the installer, what is lacking, and what is done with a mechanism that is missing.
 
 The user, 2026-10-22: a discovery on what this tree's method actually is, every aspect of it and
 not only its being the machinery of a root question, before the terms land in the glossary.
