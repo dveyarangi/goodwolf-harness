@@ -71,3 +71,21 @@ program takes the mode out of a tree at a named commit.
 **The recipient keeper's reading:** the mode is the third archetype's values applied to a tree,
 generated from the same rules, the changed entry file derived and no second home; a skill's turn to
 the person is that archetype's stop.
+
+## The person on what the mode is — 2027-01-01
+
+Said to the keeper in this tree, at the align, in answer to three questions: what the mode is for, what
+the skill in recall's place does, what differs in the changed entry file.
+
+> режим это по сути ролевая автономная сессия. ее вводная может быть любым навыком, из подготовленных
+> для автономии, взамет recall. ее conclude может работать как обычно, но надо проверить подходит ли он.
+> набор навыков доступный автономному агенту может быть любым.
+>
+> видоизмененный agents.md подстраивает цикл работы автономной сессии, опять же в зависимости от вида
+> сессии. надо подумать какие виды работы есть. вероятно не все они могут быть исполнены одним агентом.
+> например автономный цикл дрифтсенс это исследование ошибки, планирование починки с судьей, починка,
+> верификация починки судьей - хотя и напоминает общий цикл харнесс, все же видоизменен. чуть позже у
+> нас будет цикл который принимает отмеченый для автономного решения тикет, и запускает похожий цикл.
+> возможно разница двух вышеуказаных - только в триггере.
+>
+> но надо подумать хорошенько
