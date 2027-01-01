@@ -92,6 +92,14 @@ land in the questions mechanism:
 > named. A question the store does not hold yet is written out, never named after the ticket it
 > will belong to.
 
+The person, 2027-01-02: «но каким образом эти правила скажут не повторять вопрос в шапке?» They do so
+only inside the text: the slug no longer stands beside the words. The commits row above it still
+carries the slug, by D3 · a reply shows its machinery, "the short hash and the subject's head". Put to
+the person with the rest, in Голос's own mechanism, debugging: "the short hash and what it did". From
+one reply to the next the question is still said again, by *A reply speaks the method*, "which question
+the work is on"; decision 5 wants it in the header, so nothing is proposed there, and striking those
+words would end it.
+
 Next: the person's acceptance. Any other cut is proposed again when a reply that goes wrong by its form
 gives it a ground; what keeps the rules from growing is
 [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md)'s.
