@@ -2,12 +2,13 @@
 
 - **record of** what it intends to become
 - **part of** q-bsd3ga
+- **depends on** q-lalnk2
 - **state** open
 - **owner** [01-0010.0125.0050 cursor-refuses-a-deletion-outside-its-project](../tickets/01-0010.0125.0050-cursor-refuses-a-deletion-outside-its-project.md)
 - **rung** development: load-bearing, self-improvement: the method
 - **asks** the person, 2026-12-25
 - **opened** 2026-12-23T23:48:15Z
-- **struck** 0, last 2026-12-23T23:48Z
+- **struck** 1, last 2027-01-01T04:14Z
 
 ## Where it stands
 
@@ -23,8 +24,11 @@ variable's folder whole; PowerShell keeps `$HOME` read-only, so the assignment f
 went on, and the deletion ran on the user's own folder (evidence: *The case, 2026-12-23*).
 
 Known: what the hook is documented to receive and answer, read on 2026-12-24 at the address
-Cursor's own redirects to, a page that calls itself another product's — whether it describes the
-Cursor installed on the person's machine is not established. Not stated there: whether the hook
+Cursor's own redirects to, a page of Grok Build's. Grok Build has stood in Cursor's place among the
+hosts since 2026-12-31
+([q-kecvv7 how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor](q-kecvv7-how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor.md#decisions),
+decision 2), and [its document](../hosts/cursor.md) takes that page as the host's own; the hook is
+tried nowhere. Not stated there: whether the hook
 fires for a helper's command, and the accident was a helper's (evidence: *What the hooks page
 says, 2026-12-24*). A draft by the recipient's harness session stands outside every tree, turned
 on nowhere and judged by nobody but its builder (evidence: *The recipient's draft, 2026-12-24*).
@@ -128,6 +132,15 @@ among them. By (c) the ticket and this question close on it.
 
 Not asked for and not built: the same hold in Claude Code and Codex, where the same command does
 the same. The seam is kept: nothing in the rules is Cursor's own but the form of the answer.
+
+This entry, the ticket, its plan, the script and the records that tell of the guard still name
+Cursor as the host it holds
+([the sweep of 2027-01-01](../mechanisms/sweep-2027-01-01-1a1550b81a.md), its three findings on the
+guard). They are renamed in one pass, once the person has answered two things: whether decision 1
+holds for Grok Build as it stands, asked in
+[q-lalnk2 do-the-decisions-taken-for-cursor-before-grok-build-took-its-place-hold-for-grok-build-as-they-stand](q-lalnk2-do-the-decisions-taken-for-cursor-before-grok-build-took-its-place-hold-for-grok-build-as-they-stand.md),
+and the rule's form above. By (c) the guard closes unbuilt, and a decision taken anew rewrites what
+a renaming now would have written.
 
 An outside audit, kept by the role Аудит и обслуживание, 2026-12-30, would move `delete_guard.py`
 out of core. Nothing is opened for it: it is weighed with the rule's form, which waits on the
