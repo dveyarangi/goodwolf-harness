@@ -67,8 +67,12 @@ The keeper's reading, put to the person and not agreed:
   slice need not see the store.
 - Where the work comes from and where the stop goes are a slice's, not a method's; the keeper's
   earlier reading that they define a method is withdrawn.
-- A slice overlaps the archetype of q-p4sdnv's decision 5, which says who is at the turns and alone
-  holds the settings of the judge and the breaker: read as one field of a slice.
+- A slice overlaps the archetype of q-p4sdnv's decision 5, which says who is at the turns and where
+  a stop goes, and alone holds the settings of the judge and the breaker. Read, checked against
+  decisions 5 and 6 there: a slice names one archetype and sets none of its values; where its stop
+  goes it reads from the archetype, naming at most the record that takes it; a judge has no slice,
+  being started inside another's. A setting of a slice's own has no home while a tree holds one
+  value to a setting.
 - A role's mechanisms are those a session keeps, whose rules it writes; a slice's are those it
   works by.
 - One section per mechanism written into one entry file (q-nlec4j, decision 8) gives two slices
