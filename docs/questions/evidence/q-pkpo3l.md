@@ -12,6 +12,8 @@
   their development under the harness starting the week of 2026-10-12.
 - **Tokens are counted where a host records them** — Claude Code and Codex. Cursor keeps typed turns
   and tool calls in its local transcripts and no tokens; there it is counted by turns and steps.
+  Grok Build, which took its place 2026-12-31, keeps the same: no field of tokens or usage in the
+  transcript of its session in this tree of that day, read 2027-01-01.
 - **A governing tree declares the repositories it governs in its `local.rules.md`**, so a session
   started in the tree is joined to the commits landing in them.
 - **The question store is installed in that third tree**, so a question closed by the

@@ -7,7 +7,7 @@
 - **realizes** A39 "Its cost counted"
 - **rung** development: a product slice
 - **opened** 2026-10-03T10:08:00Z
-- **struck** 3, last 2026-12-24T23:16Z
+- **struck** 4, last 2026-12-30T17:59Z
 
 ## Where it stands
 
@@ -18,7 +18,8 @@ is In progress, its align held in decisions 1 and 2.
 
 **Agreed** *(the user, 2026-10-11)*: it is measured on real product development, not on this tree,
 whose work is conceptual; tokens are
-counted where a host records them, Claude Code and Codex, and Cursor by turns and steps; a governing
+counted where a host records them, Claude Code and Codex, and Grok Build, in Cursor's place since
+2026-12-31, by turns and steps, its transcripts holding no tokens either; a governing
 tree declares the repositories it governs in its `local.rules.md`; the question store is installed
 in a product's governing tree; and a comparison with development without the harness stands beside
 the trend. The ledger an install's report keeps of a tree that already has a method is one of its
