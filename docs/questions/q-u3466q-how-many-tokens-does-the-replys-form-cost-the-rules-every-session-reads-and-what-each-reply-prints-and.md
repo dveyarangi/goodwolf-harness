@@ -4,8 +4,9 @@
 - **part of** q-53jkvy
 - **state** open
 - **rung** self-improvement: the method, development: a product slice
+- **asks** the person, 2027-01-01
 - **opened** 2026-12-04T00:05:12Z
-- **struck** 0, last 2026-12-04T00:05Z
+- **struck** 1, last 2027-01-01T20:55Z
 
 ## Where it stands
 
@@ -68,8 +69,31 @@ the decision told out is about 9%: the ⚖️ table 4.8%, commits and counters 3
 frames 0.6%; the reply side is mostly cut. Proposed and landed frames are 25% of the replies not in
 Russian, other trees' sessions; how much of them is a landed text shown again was not counted.
 
-Next: nothing is put to the person. A cut is proposed again when a reply that goes wrong by its
-form gives it a ground; what keeps the rules from growing is
+**A ground for a cut**, the person, 2027-01-01: «почему сессии все время повторяют», of a reply that
+told q-5jy2c3 what-is-a-method by its slug and by its words, under a commits row with the slug once
+more: «это трижды повтор того же текста». Counted over this tree's 576 final replies since
+2026-12-25: 195 tell a question in its words, 175 of them its slug too, 88 three times or more, and
+69 the same question's words as the reply before. Two rules cause it:
+
+- Q5 · a question is named by a link and its words asks the slug at every mention and the words beside
+  it at the first; a slug is the question's words in a file name, so the rule orders the repeat.
+- *A reply speaks the method* asks which question the work is on, and says nothing of a reply where it
+  has not changed.
+
+Waits on the person, each answerable alone, recommended by Голос; not tried on fresh agents:
+
+1. Q5, landed by Лесник in the questions mechanism:
+> A reply says a question's words once: at its first mention in the text, and again in the decision
+> told out, the id is a link to its entry and its question follows as its entry writes it, no slug
+> beside it. Every other mention is its whole id and its slug, the entry's file name after the id,
+> cut to the opening words that tell it, unlinked; a row of the `⚖️ Decisions` table names it by
+> its id alone. No word stands in … (the rest unchanged)
+2. *A reply speaks the method*, landed by Хранитель in the entry file:
+> **A reply speaks the method:** which question the work is on, where the last reply stood on another,
+> the method's step as the person would name it, … (the rest unchanged)
+
+Next: the person's choice. Any other cut is proposed again when a reply that goes wrong by its form
+gives it a ground; what keeps the rules from growing is
 [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md)'s.
 
 ## Decisions

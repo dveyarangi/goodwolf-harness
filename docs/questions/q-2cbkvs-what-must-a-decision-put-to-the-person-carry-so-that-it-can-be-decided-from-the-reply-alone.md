@@ -64,11 +64,23 @@ count). Options:
    ([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
    Until then a told-out wait under a table with no heading goes unmarked, as now.
 
+**The person on the heading**, 2027-01-01: «почему двойной заголовок ⚖️ Decisions». The table's label is
+v36's, the person's of 2026-10-08, when no heading stood over it; v144 put the heading, and the label
+stayed: 128 of 192 replies with decisions since 2026-12-25 carry both. Голос now recommends over
+options 1 and 4:
+5. The heading alone is labelled. Hook unchanged: run on such a reply, it marked both rows and the
+   decision told out. In the entry file's ⚖️ paragraph, landed by Хранитель:
+   > What waits on the person's decision closes the reply under the heading `## ⚖️ Decisions`: the waits …
+   >
+   > The rest are rows of a table under the heading, above the decision told out, its
+   > header row naming its columns and never the heading again: one plain line each, after its
+   > question's id, saying what is to be decided; a table left empty is not drawn.
+
 Of two or three decisions told out together the hook marks the first alone (Лесник, 2026-12-30, from
 an outside audit). Nothing is built for it: of 218 replies in this tree since 2026-12-05 with text
 under a ⚖️ heading, two told out more than one, and there the second already carried its mark or its
 session had made the `ask` itself; no bold opening line linked two questions. Should the layout stay,
-options 1 to 3, the form is Лесник's: each told-out decision opens with a line in bold whose first
+options 1 to 3 or 5, the form is Лесник's: each told-out decision opens with a line in bold whose first
 link is its own question, and the hook marks the first link of each such line.
 
 ## Decisions
