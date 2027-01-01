@@ -509,6 +509,22 @@ peer and as code on a branch, with no load-bearing record written. Sent up on th
 
 - Claude desktop app · claude-opus-5-5 · 2026-12-20T08:13Z — a fimonitor session, as fimonitor's orchestrator reported it.
 
+**Struck 2027-01-01 — in core, the keeper's own.** A recipient's keeper relayed the person's words
+asking that core itself separate out what an agent with no person takes of a tree. The keeper formed
+the shape itself — a command of the installer, the skills in it, what stands in recall's place — sent
+it to that keeper as its draft, and put it to the person as build or not. Nothing was built. The
+person: «что ты уже собрался строить? со мной поговорить не хочешь, поспрашивать?». In play besides
+*Autonomy*: the loop's line that a load-bearing shape is aligned on its question, and `/align`, which
+opens by saying what the work is and asks before it proposes. Neither fired: a decision told out with
+options and a recommendation passed for asking. No load-bearing record was written, so the
+pre-commit check proposed above would not have held here either. The keeper's proposal, a
+rewording, not landed: the rule on what closes a reply says that a shape whose question has no
+accepted `Where it stands` is not told out as a decision — its align is opened, with questions.
+
+**Source, no case yet:**
+
+- Claude desktop app · claude-fable-5-2 · 2027-01-01T17:12Z — this tree's keeper, at its reply to the person.
+
 **Disposition:** open — waits on the person.
 
 ## A reply bridged its argument into a decision still waiting on the person, as if the decision followed — 2026-12-09
