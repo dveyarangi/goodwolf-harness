@@ -8,7 +8,7 @@
 - **lean** a role is three layers: an archetype, which alone holds settings; a standing role, a zone laid over the first archetype; and an instance, which is only shown
 - **asks** the person, 2026-12-24
 - **opened** 2026-10-02T16:26:21Z
-- **struck** 1, last 2026-12-24T20:44Z
+- **struck** 2, last 2027-01-01T22:14Z
 
 ## Where it stands
 
@@ -128,6 +128,24 @@ work the person left unsettled, to be seen as it works.
   window all along. So a zone also names where its standing rules stand, and a session reads them on
   taking the role, which is
   [q-mvd4pi](q-mvd4pi-how-does-a-session-take-on-a-standing-role-learn-it-and-hand-it-on-so-the-role-outlives-any-one-chat.md)'s.
+
+**Met by the slice.** The person decided, 2027-01-02, that a slice is a thing of its own beside a method —
+what one kind of session gets of the harness: the mechanisms it works by, their settings, its opening
+skill, where its stop goes — and leaned that a role is a third
+([q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)
+decision 4). The keeper puts to them there whether the archetype is one field of a slice. Метод's
+reading, told to the keeper and not decided: decisions 5 and 6 hold if
+- a slice names its archetype and sets none of its values: many slices share one archetype, the values
+  are decided once to an archetype, and `passes.py` reads three names;
+- where a stop goes is read from the archetype and stands in the slice's own list no second time;
+- the judge, and a subagent, have no slice of their own: they are started inside another player's, so the
+  archetypes are not all reached through a slice;
+- *alone holds settings* is read among a role's three layers: a slice's settings are its mechanisms',
+  which today have one value to a tree, and a value of a slice's own needs a home as decision 6 gave the
+  archetype's one.
+
+What a slice settles here: the skill set granted with a role, open below, is the slice's and not the
+archetype's; and the lock asked of the person next is what a slice is.
 
 **Asked of the person: does a session's lock to one method survive decision 5?** On 2026-10-22 they
 settled that a setting at a session's start may lock it to one method
