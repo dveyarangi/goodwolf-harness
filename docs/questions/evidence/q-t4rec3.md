@@ -50,3 +50,24 @@ step back from where a fault shows to where it starts: both wrong mends stopped 
 `/improve-comments` in eleven; finished work records in seven; the glossary in five.
 
 **The host**, Cursor's command line: [cursor.md](../../hosts/cursor.md), *Integration*.
+
+## The person asks that core separate the mode out — 2027-01-01
+
+Reported by DriftSense's Harness session, which read the words in the transcript of the session that
+holds the project's agent, typed by the person there: «целиком релевантные скиллы и архитектура. но
+как раз рекол не нужен, вместо него автономный контекстный скил и видоизмененный agents.md», and
+«самое главное - этот режим должно уметь выделять само ядро, а не ад-хок у нас в проекте». Said in
+that tree of that agent, not to core.
+
+**The case.** A program starts an agent on one fault in a closed container. Each mend is to be made
+three times — with the method, with the documents alone, with neither — and the time and the tokens
+counted. A selection made by the project would measure the project's selection, so the run with the
+method waits on core's cut, while core's entry waited on a second round before any shape.
+
+**Asked by the session that holds the agent:** whether core takes it, in what form and when; which
+skills are in the mode, by core's rule; what a skill does there where it turns to the person; how a
+program takes the mode out of a tree at a named commit.
+
+**The recipient keeper's reading:** the mode is the third archetype's values applied to a tree,
+generated from the same rules, the changed entry file derived and no second home; a skill's turn to
+the person is that archetype's stop.

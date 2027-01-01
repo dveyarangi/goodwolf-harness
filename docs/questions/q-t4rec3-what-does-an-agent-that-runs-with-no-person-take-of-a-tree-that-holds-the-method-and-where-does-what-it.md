@@ -4,8 +4,9 @@
 - **part of** q-p4sdnv
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
+- **asks** the person, 2027-01-01
 - **opened** 2026-12-15T19:35:30Z
-- **struck** 0, last 2026-12-15T19:35Z
+- **struck** 1, last 2027-01-01T17:07Z
 
 ## Where it stands
 
@@ -36,7 +37,7 @@ Proposed, as the smallest cut for DriftSense's trial, not as core's shape:
   which a session with a person takes into the store.
 - **The run closes nothing.** A session in the tree runs `/verify` on what it made.
 
-Not proposed: an entry contract of its own for such an agent, a second home for the same rules; a
+Not proposed then: an entry contract of its own for such an agent, a second home for the same rules; a
 setting by which the installer writes a smaller tree, with no run yet to say what belongs in it.
 
 DriftSense's trial, 2026-12-15, on ten real faults, reported by its Harness session: seven mends and
@@ -49,14 +50,26 @@ of the cut:
   touched, the lines counted.
 - A run's report of what it was given is not evidence: asked, it named files that do not exist.
 
-Proposed next, the keeper's: no shape for core from this run, three of whose seven mends were not right;
-a second round with those limits in the program, then the shape.
+Proposed then, the keeper's: no shape for core from this run, three of whose seven mends were not right;
+a second round with those limits in the program, then the shape. The second round turned out to wait on
+the shape: the project means to make each mend with the method, with the documents alone and with
+neither, and a selection of its own making would measure that selection (evidence: *The person asks
+that core separate the mode out — 2027-01-01*).
+
+Put to the person, 2027-01-01, the keeper's first cut, which that round would correct: a command of the
+installer writes into a folder, from a tree at a named commit, what the third archetype takes — an
+entry file derived from the same rules, each saying whether a run with no person reads it; the skills
+the job calls, whole; the project's architecture, decisions and glossary; and one skill that finds the
+job's context with no person, in recall's place. Where a skill turns to the person the run stops and
+reports, as the archetype's stop has it. The person's words asking for core's own mode were said in
+DriftSense's tree and reached core through its keeper; nothing is built until they say so here.
 
 Open: whether core ships such a cut, as a role's declared files and rights or otherwise; whether rules
 for writing code, now installed in `/implement` beside the hold, want a home such an
 agent can be given alone; who must read its reports, and by when.
 
-Next: a round of DriftSense's agent with its limits held by a program; then a shape is put to the
-person.
+Next: the person's word on whether core builds the first cut, and in that form. Given, how a rule says
+which archetype reads it goes to the role Метод, whose the rules' format is; then the round of
+DriftSense's agent, its limits held by a program, corrects the cut.
 
 Evidence: [q-t4rec3](evidence/q-t4rec3.md)
