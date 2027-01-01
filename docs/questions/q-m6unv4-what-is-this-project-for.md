@@ -5,7 +5,7 @@
 - **rung** development: the whole product
 - **lean** 2026-10-13: the purpose root by its words; its open questions wait as undecided answers A15, A21, A51 and A52 in docs/product.md
 - **opened** 2026-10-10T12:19:56Z
-- **struck** 7, last 2026-12-29T23:37Z
+- **struck** 8, last 2027-01-01T19:29Z
 
 ## Where it stands
 
@@ -80,7 +80,24 @@ and the two under it) is named on no row until the work on it settles, its first
 landed as a section and a goal; `product.py --check` reports those three, where it reported eight.
 Not: a waiting row for each question.
 
-**Next:** nothing waits on the person here; the root decides nothing of its own, and the work goes
-on in its children, in the roadmap's order.
+**Put to the person, not decided**, 2027-01-01: what the product document says of more than one
+method. The person's words, to the keeper that day: «если методов много, харнесс должен уметь их
+выбирать и переключать - не обязательно динамически, но должен быть способ установить харнесс в
+режиме какого-то метода» — the methods being the cases of work with no person, this tree's work
+with the person, the Diary's work from its monitor and a research or study mode to come: «это
+генерализация метода». Their record, and the align on how it is done, are
+[q-5jy2c3 what-is-a-method-a-root-question-with-the-ring-that-works-it](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)'s
+(evidence: *The person generalises the method — 2027-01-01*). Weighed against the document: its
+opening holds — *a core of memory and self-improvement, and the method for the work at hand
+installed on it* says one method installed for the work at hand, and says nothing of choosing it;
+no answer row says it either, nor does any part of the harness's own trouble, *the method doesn't
+fit the project*; and as the tree stands an install installs every mechanism and chooses none. The
+agent's draft: one open part under that trouble, bound to that question — *An install does not
+choose a method: it installs every mechanism.* — the opening left as it stands until the align
+words what a method is. Not weighed: whether the document's list of work — research, learning, a
+diary, development — still names the methods, now that work with no person is counted one.
+
+**Next:** the draft above waits on the person; the root decides nothing else of its own, and the
+work goes on in its children, in the roadmap's order.
 
 Evidence: [q-m6unv4](evidence/q-m6unv4.md)
