@@ -560,3 +560,19 @@ one; what defines a method in place of the root; whether a role is a slice too o
 > роль видимо тоже.
 
 The second was not answered.
+
+## The person on slices, the archetype and the entry file — 2027-01-02
+
+The keeper had asked three things: whether what was listed the day before are slices, with three methods
+now and two to come; whether the archetype is a slice's field, narrowed after the check against decisions
+5 and 6 of q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles; and how two slices share one
+entry file — the file keeping what every slice shares and the rest arriving as the session opens, or the
+automaton started from another folder with an entry file of its own.
+
+> 1 - хорошо, это срезы метода. архетип поле среза
+> 3 - согласен. но надо проверить что правила не пропадают
+
+As the tree stands that day: four rule failures are struck against q-c5x3mh
+does-each-rule-reach-the-occasion-it-is-for, a rule in a skill passing unread where the skill is not
+opened; the hosts' edge record promises, of every host reached, the entry file read at a session's start
+and the tree's hook run then and before every message; Codex's record reads *compaction not watched*.
