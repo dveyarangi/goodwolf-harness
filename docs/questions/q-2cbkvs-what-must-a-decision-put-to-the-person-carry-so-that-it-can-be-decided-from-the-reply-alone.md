@@ -4,7 +4,6 @@
 - **part of** q-53jkvy
 - **state** open
 - **rung** self-improvement: the method
-- **asks** the person, 2026-12-12
 - **opened** 2026-11-26T23:36:41Z
 - **struck** 2, last 2026-12-04T01:25Z
 
@@ -20,7 +19,7 @@ Agreed and landed (decisions 1 to 5; the person, 2026-12-02; the entry file sinc
 retiring the carry by memory agreed in q-g2zdu7 how-does-a-reply-report-by-the-agents-dial): what
 waits closes the reply under ⚖️; the next is told out once under the heading — what was found, each
 option with its cost, the recommendation — related ones, each answerable on its own, at most three,
-together; the rest are rows of the `| ⚖️ Decisions |` table that opens the frame, above the decision
+together; the rest are rows of a table with no title (decision 9, v162), above the decision
 told out, one plain line each saying what is to be decided — not what each is about, where it comes
 from and whose it is, which decision 6 withdrew (v149 and v150, dabc673c, 6b16b27c); a table left
 empty is not drawn. A row opens with its question's id alone (decision 7): the entry file's ⚖️
@@ -43,43 +42,18 @@ Open: which rule carries `/align`'s part; whether the form holds in every kind o
 when the person asks to be brought up to date. Not yet weighed: rows in portions, and DriftSense's
 L6.
 
-Waits on the person — whether the entry file says the ⚖️ heading stands over the table (found by
-the pass with no person, 2026-12-12, docs/mechanisms/sweep-2026-12-12-7530a1f83a.md). Since
-38e46f8e the turn-end hook marks nothing named in text under a table no ⚖️ heading or bold line
-stands over; the entry file's ⚖️ paragraph says the decision told out stands "under the heading"
-and the `| ⚖️ Decisions |` table "opens the frame, above the decision told out" — read as table
-first, it yields a told-out wait the hook does not mark (40 of 2680 replies, by 38e46f8e's
-count). Options:
-1. The entry file follows the hook: "closes the reply under a `⚖️ Decisions` heading", and the
-   rest "are rows of a table that opens the section, above the decision told out" — two phrases,
-   one line more per reply; the layout decided here (table above the decision told out) kept.
-2. The hook reads a table's ⚖️ header row as a heading again — the fault 38e46f8e fixed comes
-   back: a mark taken off in a turn put back by the same reply; Лесник's script.
-3. The decision told out above the table — overturns this question's layout, decided by the
-   person on 2026-12-02.
-4. Held for the first view of what is being done
-   ([q-pcnqd5 how-does-the-person-see-the-whole-state-of-the-work-at-a-glance](q-pcnqd5-how-does-the-person-see-the-whole-state-of-the-work-at-a-glance-the-questions-as-a-graph-the-records.md)),
-   recommended by Голос since 2026-12-30 over the first: should what waits stand in that view, the
-   table leaves the reply and the heading with it
-   ([q-my7q43 how-do-agents-present-their-work-to-a-reader-through-exhibits](q-my7q43-how-do-agents-present-their-work-to-a-reader-through-exhibits-when-is-one-made-how-is-it-kept-and-how.md)).
-   Until then a told-out wait under a table with no heading goes unmarked, as now.
-
-**The person on the heading**, 2027-01-01: «почему двойной заголовок ⚖️ Decisions». The table's label is
-v36's, the person's of 2026-10-08, when no heading stood over it; v144 put the heading, and the label
-stayed: 128 of 192 replies with decisions since 2026-12-25 carry both. Голос now recommends over
-options 1 and 4:
-5. The heading alone is labelled, in fewer words (the person, 2027-01-02: «надо укорачивать правила а
-   не удлинять»). Hook unchanged: run on such a reply, it marked both rows and the decision told out.
-   In the entry file's ⚖️ paragraph, for Хранитель to land:
-   > The rest are rows of an untitled table above it, one plain line each, after its
-   > question's id, saying what is to be decided.
+The ⚖️ heading stands once, over the table, which has no title of its own (decision 9): a table drawn
+under no heading, whose told-out wait the hook does not mark (found 2026-12-12,
+docs/mechanisms/sweep-2026-12-12-7530a1f83a.md), is not the form any more. The title was v36's, of
+2026-10-08, when no heading stood over it; v144 put the heading and left the title, and 128 of 192
+replies with decisions since 2026-12-25 carried both.
 
 Of two or three decisions told out together the hook marks the first alone (Лесник, 2026-12-30, from
 an outside audit). Nothing is built for it: of 218 replies in this tree since 2026-12-05 with text
 under a ⚖️ heading, two told out more than one, and there the second already carried its mark or its
-session had made the `ask` itself; no bold opening line linked two questions. Should the layout stay,
-options 1 to 3 or 5, the form is Лесник's: each told-out decision opens with a line in bold whose first
-link is its own question, and the hook marks the first link of each such line.
+session had made the `ask` itself; no bold opening line linked two questions. The
+layout stays, so the script may take it up, Лесник's: the first question of each bold line that opens
+a told-out decision, with no rule's text added.
 
 ## Decisions
 
@@ -143,5 +117,10 @@ link is its own question, and the hook marks the first link of each such line.
    is reported as taken and its mark taken off, never brought again, as the entry file's ⚖️
    paragraph has it; "brought again" named the cost of a missed `unask`, not what a reply does,
    2026-12-05
+9. The heading `⚖️ Decisions` stands once; the table of the waits under it has no title: the person's
+   «почему двойной заголовок ⚖️ Decisions» *(2027-01-01)*, and to the text shown whole, «Вноси оба»
+   *(the person, 2027-01-02, to the Голос session)*. Overturns the title of 2026-10-08, v36. Not: held
+   for the first view of what is being done, Голос's advice of 2026-12-30; nor a ⚖️ title read by the
+   hook as a heading.
 
 Evidence: [q-2cbkvs](evidence/q-2cbkvs.md)

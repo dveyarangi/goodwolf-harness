@@ -15,6 +15,16 @@ short commit otherwise — so a recipient announces which core it holds and the 
 back. The hand-bumped version is the origin's, whose entry file cannot carry its own commit, and
 this record keeps recording what each bump changed.
 
+## v162 — 2027-01-02
+
+**A reply says its question and its decisions' heading once.** *A reply speaks the method* no longer
+asks which question the work is on: Q5 · a question is named by a link and its words, the questions
+mechanism's, puts it at the reply's head. The table of waits loses its title, `⚖️ Decisions`, v36's,
+which stood under the same heading since v144: of 192 replies with decisions since 2026-12-25, 128
+carried both. Both texts grew shorter. q-u3466q how-many-tokens-does-the-replys-form-cost decisions 5
+and 6, q-2cbkvs what-must-a-decision-put-to-the-person-carry decision 9, the person, 2027-01-02:
+«надо укорачивать правила а не удлинять»; to the texts shown: «Вноси оба».
+
 ## v161 — 2026-12-28
 
 **The dial has two states** — below it the agent settles and acts on its own; at or above it the

@@ -4,7 +4,6 @@
 - **part of** q-53jkvy
 - **state** open
 - **rung** self-improvement: the method, development: a product slice
-- **asks** the person, 2027-01-01
 - **opened** 2026-12-04T00:05:12Z
 - **struck** 1, last 2027-01-01T20:55Z
 
@@ -80,28 +79,14 @@ more: «это трижды повтор того же текста». Counted o
 - *A reply speaks the method* asks which question the work is on, and says nothing of a reply where it
   has not changed.
 
-Decided: a question's id and the question itself in the reply's language, no slug; the rules grow
-shorter and take no new logic (decision 5). It withdraws Голос's two longer wordings of 2027-01-01,
-one of them saying the question only where it changed (d5f07e00).
+Decided: the question stands once, at the reply's head, by its id and its words in the reply's
+language, and elsewhere by its id alone; the rules grow shorter and take no new logic (decisions 5 and
+6). *A reply speaks the method* no longer asks for it, entry contract v162; Q5's text, as the person
+took it, is with Лесник to land in the questions mechanism. Withdrawn on the way: two longer wordings
+(d5f07e00), Q5's with a question cut short after its first mention (c1b42c01) and the commits row's
+(0e98fa14).
 
-The person asked how that wording stops the repeat in the header — it did not, in the commits row —
-and then: «так может достаточно указать правила для заголовка?» (2027-01-02). It is enough: a rule for
-the header alone takes the place of Голос's two wordings of that day, Q5's (c1b42c01) and the commits
-row's (0e98fa14).
-
-Waits on the person: the wording, shown before it lands; not tried on fresh agents. Q5, for Лесник to
-land in the questions mechanism:
-> A reply is headed by the question the work is on: its id, linked, and the question itself in the
-> reply's language. Elsewhere in the reply that question is named by its id alone, as is any
-> question in a row of the `⚖️ Decisions` table. No word stands in for a question a reader has not
-> been shown — *as before*, *the same* — it is named. A question the store does not hold yet is
-> written out, never named after the ticket it will belong to.
-
-and "which question the work is on," leaves the entry file's *A reply speaks the method*, for Хранитель
-to land. Any other question a reply names goes by *Never an id alone*, its id and its slug; the link at
-its first mention is no longer asked.
-
-Next: the person's acceptance. Any other cut is proposed again when a reply that goes wrong by its form
+Next: Q5 landed. Any other cut is proposed again when a reply that goes wrong by its form
 gives it a ground; what keeps the rules from growing is
 [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md)'s.
 
@@ -126,7 +111,12 @@ gives it a ground; what keeps the rules from growing is
    удлинять - ведь результат выходит короче, значит и правил должно бы быть меньше, не? новой логики
    не надо. достаточно в шапке указать не слаг а идентификатор вопроса + сам вопрос на языке ответа»
    *(the person, 2027-01-02, to the Голос session)*. Overturns, in a reply, the slug at every mention
-   of Q5 · a question is named by a link and its words, and its words as the entry writes them. That
-   later mentions carry the question cut short in place of the slug is Голос's reading.
+   of Q5 · a question is named by a link and its words, and its words as the entry writes them.
+6. A rule for the reply's header is enough: the question stands there whole and is not repeated in the
+   reply, its id alone naming it elsewhere, in the commits row too: the person's «так может достаточно
+   указать правила для заголовка?», «и не повторять вопрос в ответе?», and to the texts shown whole,
+   «Вноси оба» *(the person, 2027-01-02, to the Голос session)*. Not: a wording of the commits row of
+   its own, nor the question cut short at its later mentions. Any other question a reply names goes by
+   its id and its slug.
 
 Evidence: [q-u3466q](evidence/q-u3466q.md)

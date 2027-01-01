@@ -1,6 +1,6 @@
 # Entry contract
 
-Entry contract: v161, 2026-12-28.
+Entry contract: v162, 2027-01-02.
 
 ## General rules
 
@@ -53,8 +53,8 @@ nothing about being load-bearing — an implementation method is a shape too. �
 </straw-dog>
 
 <straw-dog question="q-awqz6b">
-**A reply speaks the method:** which question the work is on, the method's step as the person would
-name it, what is decided, what is next, where it stops, what it needs from the person; what more
+**A reply speaks the method:** the method's step as the person would name it, what is decided, what is
+next, where it stops, what it needs from the person; what more
 the person hears at an occasion, a skill's `What the person hears` says. It says what a thing is,
 never an id in its place. It never retells a report: an outcome is one sentence, a failure is what
 the person does. A stop at or above a ladder's dial is said once — `✋ <the decision, as the ladder shows it>` — the ladder's and the rung's names
@@ -85,9 +85,8 @@ from the store</straw-dog>, a wait marked on its question as it arises — never
 the agent's own included, which the reply reports as taken and the person overturns by saying so.
 The next is told out under the heading, once: what was found, each option with what it costs or
 changes, the recommendation; related ones, each answerable on its own, at most three, are told out
-together. The rest are rows of the `| ⚖️ Decisions |` table that opens the frame, above the
-decision told out, one plain line each, after its question's id, saying what is to be decided; a
-table left empty is not drawn.
+together. The rest are rows of an untitled table above it, one plain line each, after its
+question's id, saying what is to be decided.
 
 A reply in a turn another session's message started carries no table and no frame, over D3 — a
 reply shows its machinery, save the ⚖️ table where the turn changed what waits on the user; text
