@@ -80,7 +80,8 @@ Found since, the keeper's reading, not agreed:
 - The delivery ring with no person is the ring as it stands, a judge at the plan and at the
   verification, and a stop with a report where the ring would return to `/align`. A fault and a ticket
   differ in what starts the run and in one step: a fault is investigated until it says what a ticket
-  says. A ticket carries the mark already, its `Type` reading `AFK`.
+  says. No ticket carries the mark *(the person, 2027-01-01)*: `AFK` says only that no decision is
+  left for them, and they start each ticket by hand; the pool is one, and the run chooses from it.
 - `/conclude` as written does not fit: it refuses a session that holds a role and sends it to the
   person, commits and pushes, and renames the session. Its going-over and its record of what happened
   fit, the record being close to the report the archetype's stop asks.

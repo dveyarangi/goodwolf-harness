@@ -511,3 +511,41 @@ As the tree stands that day: all twelve mechanisms read `owner core` and none sa
 of; the installer installs every mechanism and chooses none; the entry file's own text holds the
 delivery ring, development's ladder and the rules on load-bearing documents beside what every method
 shares.
+
+## The person on the abstraction — 2027-01-01
+
+Said to the keeper after it laid development on the abstraction, read a method's mode as a named set of
+mechanisms whose parts of the entry file arrive as installed blocks, and asked whether a method is such a
+set, how many methods this tree holds, and whether self-improvement is a method or core.
+
+> метод — именованный набор механизмов - при условии что все части метода в agents.md разнесены по
+> механизмам, как и все навыки, которые нужны разным методам.
+>
+> то, что текущий метод запускает без человека тикет AFK - мне кажется это во первых не совсем так -
+> тикеты в интерактивном методе все же я запускаю в ручную, AFK лишь указывает что в нем не осталось
+> решений для меня. во вторых, автономный софтверный метод все равно будет иметь дело с HITL тикетами -
+> методы не разнесены на разные проекты и смотрят в один пул. автономный софтвер метод должен будет
+> уметь выбирать правильные тикеты - текущий АФК это набросок и держит тикеты которые я пока не готов
+> передать автомату - и уметь эскалировать задачи в HITL.
+>
+> в идеале, здесь - текущему нашему способу работы - останутся продукитовый метод и открытие, а так же
+> случаи эскалации (и их надо проработать отдельно) а исполнение тикетов достанется автомату.
+>
+> переходы пока не нужны. обрати внимание - у нас уже есть долгосрочные сессии и они тоже по сути
+> опреденелы списком механизмов по их ответственностью. нам нужо уметь настроить среду для метода -
+> путь даже через частичную или сконфигурированую инсталляцию среза харнесса над тем же репозиторием -
+> и это должен мочь сделать любой реципиент харнесса
+>
+> насчет корня я больше не уверен. автономные методы совсем необязательно будут вообще иметь доступ к
+> вопросам или их созданию.
+>
+> давай думать еще над абстракцией. не соглашайся ради согласиться, думай )
+
+As the tree stands that day: every rule of the entry file belonging to a mechanism is agreed and not
+built (q-nlec4j does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism,
+the user, 2026-10-25 and 26); eleven skills name no mechanism — advise, align, celebrate, commit, devops,
+discover, dream, impact, judge, review-architecture, skill-up; the ticket format reads `AFK` as *merges
+unattended*; core's own pass with no person leaves what it may not settle as a question marked for the
+person, so it writes to the store, while two projects' single-skill runs know no store; *environment* in
+this tree names a project's toolchain, its checks and its pipeline (q-t3p7na
+is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does).
