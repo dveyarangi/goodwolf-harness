@@ -54,23 +54,26 @@ the user, 2026-10-25 and 26), under
 [01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
 Planned; eleven skills name no mechanism.
 
+Agreed (the user, 2027-01-02): a method and a slice are two things under two words (decision 4).
+Leaning, the same day, asked whether a role is a slice too or a thing of its own: «роль видимо
+тоже» — a role a word of its own as well; what a role is stays
+[q-p4sdnv](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md)'s.
+
 The keeper's reading, put to the person and not agreed:
-- A set of mechanisms does not tell development with the person from the carrying out of tickets
-  with none: the set is nearly the same. The two differ in who stands at the steps, what opens the
-  session, where a stop goes and what is taken from the pool. So what an install configures is not a
-  method but what one kind of session gets — the person's *slice*: the mechanisms it works by, their
-  settings, its opening skill, where its stop goes. *Environment* is taken in this tree for a
-  project's toolchain.
-- A role and a slice are both lists of mechanisms and are not one thing: a role's are those a
-  session keeps, whose rules it writes; a slice's are those it works by.
-- The root does not define a method; where its work comes from and where its stop goes do: a root
-  question, a pool of records or an event; the person in the session, a question marked for them, a
-  record returned, a report to the program. Core's own pass with no person writes questions; two
-  projects' single-skill runs know no store.
-- One pool means a record is its mechanism's, not a method's, and methods meet at records; a record
-  two methods meet at carries two marks, released to the one and returned to the other.
-- Not checked, and load-bearing: a repository gives every session one entry file, whatever its
-  slice.
+- With two words, most of what was listed as methods are slices. Development with the person, the
+  carrying out of tickets with none and a fault mended are slices of development, and look into one
+  pool for that reason; core's pass with no person and a project's diary are slices of no method;
+  research and study would be methods. The root then stays in decision 1: a method has one, and a
+  slice need not see the store.
+- Where the work comes from and where the stop goes are a slice's, not a method's; the keeper's
+  earlier reading that they define a method is withdrawn.
+- A slice overlaps the archetype of q-p4sdnv's decision 5, which says who is at the turns and alone
+  holds the settings of the judge and the breaker: read as one field of a slice.
+- A role's mechanisms are those a session keeps, whose rules it writes; a slice's are those it
+  works by.
+- One section per mechanism written into one entry file (q-nlec4j, decision 8) gives two slices
+  over one repository the same text. What a slice alone reads would arrive as its session opens, or
+  its agent be started where another entry file stands. Not checked on any host.
 
 Open, besides: what the definitions take from the discovery the user asked for before the terms
 land — the outside passes found the one-line account silent on who holds authority, on
@@ -80,8 +83,9 @@ output (evidence: *The outside view: what the one-line account leaves out, 2026-
 [q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md);
 and the glossary entries' wording.
 
-Next: the person's answers to the reading; then *method* and *practice* in the glossary with
-decision 2 restated. Nothing is built before the person accepts this section.
+Next: the person's answers to the reading — which of the listed are methods, whether the archetype
+is a slice's field, how two slices share one entry file; then *method*, *slice* and *practice* in
+the glossary with decision 2 restated. Nothing is built before the person accepts this section.
 
 ## Decisions
 
@@ -94,6 +98,12 @@ decision 2 restated. Nothing is built before the person accepts this section.
 3. **A practice is what a project swaps inside one method** without leaving it *(the user,
    2026-10-22)*: how tests are written, how architecture is documented, inside development. A
    practice is a method's parameter, as a method is the harness's.
+4. **A method and a slice are two things under two words** *(the user, 2027-01-02)*: a method says
+   what the work is; a slice is what one kind of session gets of the harness — the mechanisms it
+   works by, their settings, its opening skill, where its stop goes. Asked «Метод и срез — два
+   слова или одно?», with what each costs — one word making the carrying out of tickets with no
+   person a method of its own, two leaving development one method whose ring is cut at the ticket:
+   «Метод и срез — два слова». *Slice* is the person's own word, «срез».
 
 The user, 2026-10-22: a discovery on what this tree's method actually is, every aspect of it and
 not only its being the machinery of a root question, before the terms land in the glossary.

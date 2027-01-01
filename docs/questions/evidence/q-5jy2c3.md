@@ -549,3 +549,14 @@ unattended*; core's own pass with no person leaves what it may not settle as a q
 person, so it writes to the store, while two projects' single-skill runs know no store; *environment* in
 this tree names a project's toolchain, its checks and its pipeline (q-t3p7na
 is-a-projects-environment-its-toolchain-its-checks-its-pipeline-a-mechanism-of-the-method-and-what-does).
+
+## The person on method, slice and role — 2027-01-02
+
+The keeper had answered that a set of mechanisms does not tell development with the person from the
+carrying out of tickets with none, and asked three things: whether a method and a slice are two words or
+one; what defines a method in place of the root; whether a role is a slice too or a thing of its own.
+
+> Метод и срез — два слова
+> роль видимо тоже.
+
+The second was not answered.
