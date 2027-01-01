@@ -69,9 +69,9 @@ window shows no role; `--tree` does.</straw-dog>
 
 **Delivery.** Where a host's hooks can add context, the window comes from them, and the session
 mechanism's registration with it; the rule stays the floor every host reads. Claude Code
-and Codex take context at session start and before every message; Cursor's hooks put none in front
-of its agent, so the agent draws the wake and the window by the rule, and the hooks only register
-the session and mark it seen. At a turn's end, where the host has a hook there — Claude Code's
+and Codex take context at session start and before every message; Grok Build's hooks put none in
+front of its agent, so the agent draws the wake and the window by the rule, and the hooks only
+register the session and mark it seen. At a turn's end, where the host has a hook there — Claude Code's
 `Stop` — the store reads the finished reply and keeps the marks of its decisions. From the first line
 opening with ⚖️ on, a wait is named by the first question in a table's row, and in the decision
 told out under a ⚖️ heading, which a table's header row is not, the rows between left out — linked
@@ -185,7 +185,7 @@ roles, is not settled.</straw-dog>
 | <straw-dog question="q-rslc3e">its tests</straw-dog> | `.agents/scripts/gw/test/test_bring_to_form.py` |
 | the shelf of Claude Code's hook wiring | `.agents/skills/questions/hooks/.claude/settings.json` |
 | the shelf of Codex's hook wiring | `.agents/skills/questions/hooks/.codex/hooks.json` |
-| the shelf of Cursor's hook wiring | `.agents/skills/questions/hooks/.cursor/hooks.json` |
+| the shelf of Grok Build's hook wiring | `.agents/skills/questions/hooks/.cursor/hooks.json` |
 | its line endings, kept LF in every clone | `.agents/.gitattributes` |
 
 ## Relies on, and does not own

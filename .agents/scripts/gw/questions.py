@@ -2219,10 +2219,10 @@ def _hook_specific(event: str, context: str, tag: str) -> str:
 
 
 def _cursor_answer(event: str, context: str, tag: str) -> str:
-    """Cursor drops a start hook's context (a confirmed host defect), and passes its `env` to
-    every later hook of the session, so the session's tag goes there too, for whatever the agent's
-    shell can read of it. Its prompt hook can only allow or block, and always allows: nothing here
-    may hold back the person's message."""
+    """Grok Build drops a start hook's context (a host defect, confirmed when the host was Cursor),
+    and passes its `env` to every later hook of the session, so the session's tag goes there too,
+    for whatever the agent's shell can read of it. Its prompt hook can only allow or block, and
+    always allows: nothing here may hold back the person's message."""
     if event == "beforeSubmitPrompt":
         return json.dumps({"continue": True})
     answer: dict = {"additional_context": context}
@@ -2249,8 +2249,9 @@ HOSTS = {
         peers=re.compile(r"\s*(?:Another Claude session sent a message:\s*)?<cross-session-message\s"),
     ),
     "codex": Host("session_id", None, "SessionStart", "UserPromptSubmit", ("PostCompact",), _hook_specific, ""),
-    # Cursor's prompt hook can only allow or block, so its agent draws the window by the rule, and
-    # the hook only marks the session seen: in practice the agent draws none (rule failure 28).
+    # Grok Build, under the key of the host whose place it took. Its prompt hook can only allow or
+    # block, so its agent draws the window by the rule, and the hook only marks the session seen: in
+    # Cursor the agent drew none (rule failure 28).
     "cursor": Host(
         "conversation_id",
         None,

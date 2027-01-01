@@ -14,12 +14,13 @@ One chat can stand as two sessions: the host's hook registers it under the host'
 and the person is told a session is working that is not (evidence: *The case, 2026-11-24*).
 
 Known: the session mechanism's S1 keeps a bare `--wake` for a host whose hook registered none.
-Cursor is where it bites: its start hook's context never reaches the agent, and the tag the hook
-hands on reaches only later hooks, so its agent can learn no tag but the one it mints, as [Cursor's
-own document](../hosts/cursor.md) records under *Registration*.
+Grok Build is where it bites, as seen when the host was Cursor, whose place it took: its start hook's
+context never reaches the agent, and the tag the hook hands on reaches only later hooks, so its agent
+can learn no tag but the one it mints, as [the host's own document](../hosts/cursor.md) records under
+*Registration*.
 
 Proposed, neither decided: a bare `--wake` adopts the line the hook registered for the same chat; or
-Cursor's hook registers nothing, the agent's own wake the one line. Both are named in
+Grok Build's hook registers nothing, the agent's own wake the one line. Both are named in
 [01-0010.0120 what-each-host-says-without-being-asked](../tickets/01-0010.0120-what-each-host-says-without-being-asked.md) and left
 undecided there.
 
