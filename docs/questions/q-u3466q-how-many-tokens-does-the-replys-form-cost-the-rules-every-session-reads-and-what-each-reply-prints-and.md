@@ -84,21 +84,22 @@ Decided: a question's id and the question itself in the reply's language, no slu
 shorter and take no new logic (decision 5). It withdraws Голос's two longer wordings of 2027-01-01,
 one of them saying the question only where it changed (d5f07e00).
 
+The person asked how that wording stops the repeat in the header — it did not, in the commits row —
+and then: «так может достаточно указать правила для заголовка?» (2027-01-02). It is enough: a rule for
+the header alone takes the place of Голос's two wordings of that day, Q5's (c1b42c01) and the commits
+row's (0e98fa14).
+
 Waits on the person: the wording, shown before it lands; not tried on fresh agents. Q5, for Лесник to
 land in the questions mechanism:
-> A reply names a question by its id and the question itself in the reply's language, linked and
-> whole at its first mention, cut short after; a row of the `⚖️ Decisions` table, by its id alone.
-> No word stands in for a question a reader has not been shown — *as before*, *the same* — it is
-> named. A question the store does not hold yet is written out, never named after the ticket it
-> will belong to.
+> A reply is headed by the question the work is on: its id, linked, and the question itself in the
+> reply's language. Elsewhere in the reply that question is named by its id alone, as is any
+> question in a row of the `⚖️ Decisions` table. No word stands in for a question a reader has not
+> been shown — *as before*, *the same* — it is named. A question the store does not hold yet is
+> written out, never named after the ticket it will belong to.
 
-The person, 2027-01-02: «но каким образом эти правила скажут не повторять вопрос в шапке?» They do so
-only inside the text: the slug no longer stands beside the words. The commits row above it still
-carries the slug, by D3 · a reply shows its machinery, "the short hash and the subject's head". Put to
-the person with the rest, in Голос's own mechanism, debugging: "the short hash and what it did". From
-one reply to the next the question is still said again, by *A reply speaks the method*, "which question
-the work is on"; decision 5 wants it in the header, so nothing is proposed there, and striking those
-words would end it.
+and "which question the work is on," leaves the entry file's *A reply speaks the method*, for Хранитель
+to land. Any other question a reply names goes by *Never an id alone*, its id and its slug; the link at
+its first mention is no longer asked.
 
 Next: the person's acceptance. Any other cut is proposed again when a reply that goes wrong by its form
 gives it a ground; what keeps the rules from growing is
