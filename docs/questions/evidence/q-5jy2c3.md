@@ -576,3 +576,20 @@ As the tree stands that day: four rule failures are struck against q-c5x3mh
 does-each-rule-reach-the-occasion-it-is-for, a rule in a skill passing unread where the skill is not
 opened; the hosts' edge record promises, of every host reached, the entry file read at a session's start
 and the tree's hook run then and before every message; Codex's record reads *compaction not watched*.
+
+## The person on separate entry files — 2027-01-02
+
+Asked whether a slice's rules arrive by the start hook, its opening skill carrying the act alone:
+
+> нет, это ненадежно. видимо разные срезы надо инсталлировать по разному, чтобы у них были разные вводные файлы.
+> а мы здесь используем несколько срезов уже? или только один?
+
+As the tree stands that day: every session with the person, under any of the nine roles, reads the one
+entry file and opens with the same skill; core's pass with no person is started on a host's schedule by
+its own prompt, reads the same entry file, and takes its rules from a section of the maintenance skill;
+one script reads which archetype a run is of, from the environment, and nothing else tells the two
+apart. Claude Code's documentation, read that day: the entry file of every directory above the working
+directory is loaded, each added to the others; a setting leaves a file out by its path; a flag adds a
+file to one run; a bare run leaves out the entry file together with the hooks and the skills; what the
+setting and the flag do together is not stated. Its command line is not on this machine's path, and
+Codex's is; neither was tried.

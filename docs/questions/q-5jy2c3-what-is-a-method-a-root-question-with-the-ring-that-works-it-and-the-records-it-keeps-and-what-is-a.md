@@ -31,14 +31,17 @@ Agreed:
 - What was listed on 2027-01-01 as methods are slices (decision 5): development with the person,
   the carrying out of tickets with none and a fault mended are slices of development, and look into
   one pool of tickets for that reason. A slice need not see the store; the root stays its method's.
-- Two slices over one repository share one entry file, which keeps what every slice shares; what a
-  slice alone reads arrives as its session opens — on the condition that it is checked that no rule
-  is lost (decision 7, the user, 2027-01-02).
 - Every part of a method in the entry file, and every skill methods need, belongs to a mechanism
   (the person, 2027-01-01). It is agreed work already: a section of the entry file per mechanism
   ([q-nlec4j](q-nlec4j-does-every-rule-of-the-entry-file-belong-to-a-mechanism-so-that-an-install-adds-the-method-a-mechanism.md), the user, 2026-10-25 and 26), under
   [01-0010.0150.0020 the-two-modes-of-taking-a-trees-method-in](../tickets/01-0010.0150.0020-the-two-modes-of-taking-a-trees-method-in.md),
   Planned; eleven skills name no mechanism.
+
+In doubt: whether two slices over one repository share one entry file. Decision 7 had them share it,
+a slice's own text arriving as its session opens, on the condition that no rule is lost; the person
+then refused its arrival by the start hook as unreliable and leans to slices installed differently,
+each with an entry file of its own (2027-01-02, «видимо»; evidence: *The person on separate entry
+files*). Not a decision yet.
 
 The person, 2027-01-01, besides (evidence: *The person on the abstraction*): the aim is that the
 product method, discovery and the cases returned stay with the person and the carrying out of
@@ -48,16 +51,26 @@ shape; transitions between methods are not needed yet. Leaning, 2027-01-02, aske
 a slice too: «роль видимо тоже» — a word of its own as well, its mechanisms those a session keeps,
 a slice's those it works by; what a role is stays q-p4sdnv's.
 
-Found, bearing on decision 7's condition: a rule moved into a skill has been lost where the skill
-was not opened, four rule failures struck against [q-c5x3mh](q-c5x3mh-does-each-rule-reach-the-occasion-it-is-for.md); every host reached runs the
-tree's hook at a session's start and puts its output before the agent; on one host the harness does
-not watch a compaction, after which what arrived at the start may be gone.
+Found, bearing on it: a rule moved into a skill has been lost where the skill was not opened, four
+rule failures struck against [q-c5x3mh](q-c5x3mh-does-each-rule-reach-the-occasion-it-is-for.md). The tree runs two slices today on one entry file,
+neither declared: the session with the person, under nine roles, and core's pass with no person,
+told apart only by the prompt that starts it and a section of its skill, the entry file speaking to
+it of a reply and a person it has not. A host takes the entry file from where it is started: Claude
+Code adds the file of every directory above the working one, so a folder inside the tree adds to the
+root's file and replaces nothing; it documents a setting that leaves a file out by its path and a
+flag that adds one to a run, their effect together undocumented (its documentation, read
+2027-01-02). Codex is not looked up, and nothing is tried on either. The installer writes one entry
+file, at a tree's root.
 
 The keeper's reading, put to the person and not agreed:
-- A slice's rules arrive by the hook at the session's start, its opening skill carrying the act
-  alone. The check lists, slice by slice, the rules a session receives, fails where a rule of a
-  mechanism the slice names reaches it nowhere, and shows the slice of a session with the person
-  receiving after the split what it receives today.
+- A slice's entry file is written by the install from the general rules and the sections of the
+  mechanisms the slice names, never by hand, so that two files cannot drift; it waits on a section
+  of the entry file per mechanism. The file at the tree's root is the slice with the person's, a
+  session with a person being started by hand where the host looks; a slice with no person is
+  started by a launcher, which names its file to the host, and the start hook refuses a session
+  whose launcher names one slice while the host read another's file. It rests on a host being
+  startable on a file other than the root's with its hooks and skills kept, untried; the other way
+  is a checkout of its own for the slice.
 - What every slice shares is the general rules alone; core's other mechanisms a slice names as it
   names a method's.
 - Core's pass with no person and a project's diary are slices of no method.
@@ -71,7 +84,8 @@ memory rather than the ring's output (evidence: *The outside view: what the one-
 out, 2026-10-22*); how *method* here meets the method, practice and machinery layers of
 [q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md); and the glossary entries' wording.
 
-Next: the person's answers to the reading; then this section put to them whole to accept, and
+Next: the person's word on separate entry files and on where a second one stands; a host tried on
+a file other than the root's; then this section put to them whole to accept, and
 *method*, *slice* and *practice* in the glossary with decision 2 restated. Nothing is built before
 the person accepts this section.
 
@@ -101,7 +115,7 @@ the person accepts this section.
 7. **Two slices over one repository share one entry file, which keeps what every slice shares; a
    slice's own text arrives as its session opens** *(the user, 2027-01-02)*: put against starting
    the automaton from another folder with an entry file of its own: «согласен. но надо проверить
-   что правила не пропадают». It holds on that condition, the check being part of the work.
+   что правила не пропадают». It holds on that condition, the check being part of the work. Put in doubt by the person the same night, asked whether a slice's rules arrive by the start hook: «нет, это ненадежно. видимо разные срезы надо инсталлировать по разному, чтобы у них были разные вводные файлы» — the hook refused, an entry file to each slice a lean and not yet a decision.
 
 The user, 2026-10-22: a discovery on what this tree's method actually is, every aspect of it and
 not only its being the machinery of a root question, before the terms land in the glossary.
