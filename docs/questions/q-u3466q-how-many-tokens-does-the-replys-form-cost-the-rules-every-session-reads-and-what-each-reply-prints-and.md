@@ -80,19 +80,19 @@ more: «это трижды повтор того же текста». Counted o
 - *A reply speaks the method* asks which question the work is on, and says nothing of a reply where it
   has not changed.
 
-Waits on the person, each answerable alone, recommended by Голос; not tried on fresh agents:
+Decided: a question's id and the question itself in the reply's language, no slug; the rules grow
+shorter and take no new logic (decision 5). It withdraws Голос's two longer wordings of 2027-01-01,
+one of them saying the question only where it changed (d5f07e00).
 
-1. Q5, landed by Лесник in the questions mechanism:
-> A reply says a question's words once: at its first mention in the text, and again in the decision
-> told out, the id is a link to its entry and its question follows as its entry writes it, no slug
-> beside it. Every other mention is its whole id and its slug, the entry's file name after the id,
-> cut to the opening words that tell it, unlinked; a row of the `⚖️ Decisions` table names it by
-> its id alone. No word stands in … (the rest unchanged)
-2. *A reply speaks the method*, landed by Хранитель in the entry file:
-> **A reply speaks the method:** which question the work is on, where the last reply stood on another,
-> the method's step as the person would name it, … (the rest unchanged)
+Waits on the person: the wording, shown before it lands; not tried on fresh agents. Q5, for Лесник to
+land in the questions mechanism:
+> A reply names a question by its id and the question itself in the reply's language, linked and
+> whole at its first mention, cut short after; a row of the `⚖️ Decisions` table, by its id alone.
+> No word stands in for a question a reader has not been shown — *as before*, *the same* — it is
+> named. A question the store does not hold yet is written out, never named after the ticket it
+> will belong to.
 
-Next: the person's choice. Any other cut is proposed again when a reply that goes wrong by its form
+Next: the person's acceptance. Any other cut is proposed again when a reply that goes wrong by its form
 gives it a ground; what keeps the rules from growing is
 [q-s6ngtr what-keeps-the-rules-from-only-growing](q-s6ngtr-what-keeps-the-rules-from-only-growing-when-every-amendment-adds-text-and-none-removes-any.md)'s.
 
@@ -112,5 +112,12 @@ gives it a ground; what keeps the rules from growing is
 4. The head table goes, with its rows — the question, those opened and closed, the delivery step,
    the skills read: the same "Оба" *(the person, 2026-12-04, to the Голос session)*. Not kept for
    the 🌱 and ✅ rows: the reply says in words what it opened and closed.
+5. A reply names the question it stands on by its id and the question itself in the reply's language,
+   with no slug, and the rules are cut, not lengthened: the person's «надо укорачивать правила а не
+   удлинять - ведь результат выходит короче, значит и правил должно бы быть меньше, не? новой логики
+   не надо. достаточно в шапке указать не слаг а идентификатор вопроса + сам вопрос на языке ответа»
+   *(the person, 2027-01-02, to the Голос session)*. Overturns, in a reply, the slug at every mention
+   of Q5 · a question is named by a link and its words, and its words as the entry writes them. That
+   later mentions carry the question cut short in place of the slug is Голос's reading.
 
 Evidence: [q-u3466q](evidence/q-u3466q.md)

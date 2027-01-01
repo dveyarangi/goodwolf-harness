@@ -68,13 +68,11 @@ count). Options:
 v36's, the person's of 2026-10-08, when no heading stood over it; v144 put the heading, and the label
 stayed: 128 of 192 replies with decisions since 2026-12-25 carry both. Голос now recommends over
 options 1 and 4:
-5. The heading alone is labelled. Hook unchanged: run on such a reply, it marked both rows and the
-   decision told out. In the entry file's ⚖️ paragraph, landed by Хранитель:
-   > What waits on the person's decision closes the reply under the heading `## ⚖️ Decisions`: the waits …
-   >
-   > The rest are rows of a table under the heading, above the decision told out, its
-   > header row naming its columns and never the heading again: one plain line each, after its
-   > question's id, saying what is to be decided; a table left empty is not drawn.
+5. The heading alone is labelled, in fewer words (the person, 2027-01-02: «надо укорачивать правила а
+   не удлинять»). Hook unchanged: run on such a reply, it marked both rows and the decision told out.
+   In the entry file's ⚖️ paragraph, for Хранитель to land:
+   > The rest are rows of an untitled table above it, one plain line each, after its
+   > question's id, saying what is to be decided.
 
 Of two or three decisions told out together the hook marks the first alone (Лесник, 2026-12-30, from
 an outside audit). Nothing is built for it: of 218 replies in this tree since 2026-12-05 with text
