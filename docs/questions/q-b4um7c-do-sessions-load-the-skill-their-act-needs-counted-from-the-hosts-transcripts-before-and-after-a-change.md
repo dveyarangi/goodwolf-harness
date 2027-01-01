@@ -42,7 +42,7 @@ the first reading cannot be taken again.
   in context as the host put it back after a compaction — its text whole, its invocation old.
 
 **Open**: whether the guard is built on this reading — the person's, on the rung *a product
-slice*; Claude Code alone is read — Codex and Cursor record a skill's load differently; no reading
+slice*; Claude Code alone is read — Codex and Grok Build record a skill's load differently; no reading
 of short sessions exists, none being run.
 
 Next: the person's decision on the guard; told it, the session Метод tells the session that keeps

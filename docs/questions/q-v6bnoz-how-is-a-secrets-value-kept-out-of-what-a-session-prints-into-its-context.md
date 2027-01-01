@@ -28,7 +28,7 @@ the call is refused, on trial under
 Settled by the keeper beneath those: the list is the project's, one tracked file of paths, and a
 tree that keeps none has nothing wired; the reader shows a listed file's names and structure and
 never a value, and nothing of a form it does not know; the hosts come one at a time, Claude Code,
-then Codex, then Cursor, a host's record claiming the refusal only once it was seen live there — a
+then Codex, then Grok Build, a host's record claiming the refusal only once it was seen live there — a
 helper's own call in Claude Code aside, taken on the host's documentation by the person's decision
 of 2026-11-30
 ([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)
@@ -48,7 +48,7 @@ passed by a judge that did not build it, and closed on 2026-11-30 —
 [q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md),
 whose decisions it keeps: the host's deny rule and the hook both hold it, the agent reads the host's
 own words or the reason by the way of access and the host, and a line may leave the tree by `..`.
-The reader, Codex and Cursor (`.0020` to `.0040`) are planned and not begun. Whether the host's own
+The reader, Codex and Grok Build (`.0020` to `.0040`) are planned and not begun. Whether the host's own
 rule holds a line that leaves the tree is open as
 [q-m743ob](q-m743ob-can-the-list-of-closed-files-name-a-file-outside-the-tree-in-a-repository-beside-it-that-a-session.md).
 

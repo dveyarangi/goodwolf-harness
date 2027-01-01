@@ -1,4 +1,4 @@
-# q-x2uge7 How do Codex and Cursor hold the guard, each as far as its hooks reach?
+# q-x2uge7 How do Codex and Grok Build hold the guard, each as far as its hooks reach?
 
 - **record of** what it intends to become
 - **part of** q-5jcptm
@@ -18,13 +18,17 @@ asks how the two hosts other than Claude Code hold it, each as far as its hooks 
 
 **Agreed**, with the parent's `Where it stands`, the user, 2026-10-25: Codex holds all three acts,
 its skill's lifetime the turn, by its `turn_id`, since its own catalog tells the model not to carry
-a skill further; Cursor holds what its hooks reach, and while no hook is seen to load a skill its
-edits are not refused, the commit standing in and its reply's end able only to add a follow-up. The
+a skill further; Grok Build holds what its hooks reach, and while no hook is seen to load a skill its
+edits are not refused, the commit standing in and its reply's end able only to add a follow-up — agreed
+when the host in its place was Cursor
+([q-kecvv7](q-kecvv7-how-does-the-harness-reach-more-hosts-than-claude-code-codex-and-cursor.md) decision 2, the user,
+2026-12-31); whether it holds for Grok Build as it stands is asked of the person at
+[q-lalnk2](q-lalnk2-do-the-decisions-taken-for-cursor-before-grok-build-took-its-place-hold-for-grok-build-as-they-stand.md). The
 hosts edge carries each host's **Edit refusal**, **Skill load** and **Skill lifetime** as observed.
 Since 2026-12-08 (e8557123) host standing lives in each host's own document under its
 conformance to the [hosts edge](../edge/hosts.md), never in the record.
 
-**Open.** Cursor's skill load, observed live or recorded absent; Codex's three acts observed live
+**Open.** Grok Build's skill load, observed live or recorded absent; Codex's three acts observed live
 by someone who did not build them.
 
 Next: the build is

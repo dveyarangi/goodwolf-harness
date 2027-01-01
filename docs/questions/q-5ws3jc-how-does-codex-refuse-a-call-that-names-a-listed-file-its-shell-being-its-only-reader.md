@@ -19,7 +19,7 @@ Agreed above it, on
 [q-v6bnoz](q-v6bnoz-how-is-a-secrets-value-kept-out-of-what-a-session-prints-into-its-context.md)
 *(the user, 2026-11-26 and 27)*: the host refuses every call of an agent's that names a listed file,
 the masking reader alone let through. Settled there by its keeper: the hosts come one at a time,
-Claude Code, then Codex, then Cursor, and a host's record claims the refusal only once it was seen
+Claude Code, then Codex, then Grok Build, and a host's record claims the refusal only once it was seen
 live there — a helper's own call in Claude Code aside, taken on the host's documentation by the
 person's decision of 2026-11-30
 ([q-wjv4mi](q-wjv4mi-how-does-claude-code-refuse-an-agents-call-that-names-a-file-on-the-projects-list-of-secret-holders.md)

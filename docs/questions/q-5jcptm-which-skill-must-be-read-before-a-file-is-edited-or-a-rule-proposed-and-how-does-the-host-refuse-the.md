@@ -24,8 +24,10 @@ in the session's context as the host keeps it, not whether it was read lately. E
 `HOSTS` declares the events that load a skill and how long it stays loaded; what each host gives
 stands at the [hosts edge](../edge/hosts.md). Three acts are held by that test: an edit to a
 declared file; a reply proposing text for one, sent back at its end; and the agent's `git commit`
-while a staged declared file's skill is not loaded. Cursor, which sees no skill load, is guarded in
-part.
+while a staged declared file's skill is not loaded. Grok Build, which sees no skill load, is guarded in
+part — decided when the host in its place was Cursor (decision 4); whether that holds for Grok Build as it
+stands is asked of the person at
+[q-lalnk2](q-lalnk2-do-the-decisions-taken-for-cursor-before-grok-build-took-its-place-hold-for-grok-build-as-they-stand.md).
 Since 2026-12-08 (e8557123) host standing lives in each host's own document under its
 conformance to the [hosts edge](../edge/hosts.md), never in the record.
 
@@ -42,7 +44,7 @@ part the guard stands on, and a proposal the person passes over is held for noth
 passes the test (evidence: *A case the test passes, 2026-11-24*), and so does a recipient's
 case of 2026-12-13 (evidence: *A second case the test passes, a recipient's, 2026-12-23*).
 Whether a subagent's hook carries its own id on Claude Code; whether git's pre-commit holds a
-commit made outside any agent; Cursor's skill load, observed live.
+commit made outside any agent; Grok Build's skill load, observed live.
 
 Next: the second reading is taken (q-b4um7c do-sessions-load-the-skill-their-act-needs, 2026-12-30);
 whether the guard is built on this reading waits on the person there.

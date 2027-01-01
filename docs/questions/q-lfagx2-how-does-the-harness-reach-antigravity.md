@@ -44,7 +44,7 @@ Open:
    gated on `invocationNum == 0`, and `Stop` (reading `transcriptPath` for decision marks), and
    whether closing `local.secrets.txt` (`PreToolUse` / `before_tool.py`) stays a separate slice
    under [01-0120 a-file-that-holds-secrets-is-closed-to-agents](../tickets/01-0120-a-file-that-holds-secrets-is-closed-to-agents.md)
-   as for Codex and Cursor, or lands together here.
+   as for Codex and Grok Build, or lands together here.
 
 Next: the person decides the first three alignment forks — `.agents/hooks.json` merging inside
 `.agents/`, handling of the 24,000-byte `AGENTS.md` cap, and whether `local.secrets.txt` call

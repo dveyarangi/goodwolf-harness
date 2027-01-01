@@ -25,7 +25,7 @@ decision 44)*.
 
 Observed and recorded: each host's own document, under its conformance to the
 [hosts edge](../edge/hosts.md), holds that host's cells, seen live or read from documentation,
-kept apart. Claude Code and Codex are reached in full; Cursor
+kept apart. Claude Code and Codex are reached in full; Grok Build
 in part — its start context does not reach the agent, and its `env` reaches later hooks alone.
 Compaction, helper ids and Codex's start-hook attribution are unwatched. The hooks have since also
 carried the notice of a changed entry file and, where a list is kept, the refusal before a tool,
