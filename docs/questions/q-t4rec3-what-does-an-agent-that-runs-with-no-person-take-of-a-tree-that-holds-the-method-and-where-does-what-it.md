@@ -2,6 +2,7 @@
 
 - **record of** what it intends to become
 - **part of** q-p4sdnv
+- **depends on** q-5jy2c3
 - **state** open
 - **rung** development: load-bearing, self-improvement: the method
 - **asks** the person, 2027-01-01
@@ -86,12 +87,19 @@ Found since, the keeper's reading, not agreed:
 - Decision 5 of the parent lays a standing role over a session with its operator only. A session with
   no person that bears a role widens it; what a role is, is the role Метод's to land.
 
-Open: which kinds of work there are, and whether one agent carries a whole cycle; whether the kind of
-session is the archetype, the role, or a layer of its own; what the changed entry file keeps of the
+The person, 2027-01-01, to the five cases: they, this tree's own work with the person and a research or
+study mode to come are different methods — «это генерализация метода». So the mode is two things at
+once: which method's ring runs, and who is at its turns. What a method declares and how a tree is
+installed with one is aligned in
+[q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md);
+this question keeps what is the run with no person's alone: its opening, its close, its stop and the
+report.
+
+Open: whether one agent carries a whole cycle; whether a role stands over a session with no person; what the changed entry file keeps of the
 whole one; whether rules for writing code, now installed in `/implement` beside the hold, want a home
 such an agent can be given alone; who must read its reports, and by when.
 
-Next: the person's answers to the align's questions — the kinds of work, who carries a cycle's steps,
-what a role is here.
+Next: the align on what a method declares, in q-5jy2c3; then, here, who carries a cycle's steps and
+what a role is for a session with no person.
 
 Evidence: [q-t4rec3](evidence/q-t4rec3.md)

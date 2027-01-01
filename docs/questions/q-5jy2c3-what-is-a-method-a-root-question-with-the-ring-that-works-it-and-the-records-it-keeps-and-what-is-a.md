@@ -5,8 +5,9 @@
 - **state** open
 - **rung** self-improvement: the method, development: the whole product
 - **lean** the user, 2026-10-22: a method is the machinery of a root question, core what methods share, a practice what a project swaps inside one; the roots each their method's; the discovery filed, nine families and what the one-line account misses; its align puts method and practice into the glossary
+- **asks** the person, 2026-12-09
 - **opened** 2026-10-22T00:32:45Z
-- **struck** 0, last 2026-10-22T00:17Z
+- **struck** 1, last 2027-01-01T19:26Z
 
 ## Where it stands
 

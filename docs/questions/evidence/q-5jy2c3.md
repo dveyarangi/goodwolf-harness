@@ -490,3 +490,24 @@ product session found no step of an install that asks the project's type. By the
 would be the method's, and a practice is what a project swaps inside one; the person's word here is *practice*,
 and which of the two is meant is not asked yet. The product session's record of it: q-ycdjv3
 what-does-an-agent-filling-an-empty-product-document-from-the-persons-first-account-still-have-to.
+
+## The person generalises the method — 2027-01-01
+
+Said to the keeper at the align on what an agent with no person takes of a tree, after the keeper listed
+five cases of work with no person: core's pass, two projects' single-skill runs, a fault mended, a ticket
+taken.
+
+> речь не только о методах работы без человека. твой список + наша здесь работа + работа Дневника из
+> монитора + будущая работа исследовательского или обучающего режима - это разные ... кто? угадай
+
+The keeper guessed *methods*, by decision 1 here. The person:
+
+> все верно, молодчина, это генерализация метода. давай попробуем раскрыть эту абстракцию и посмотрим
+> как уже существующий метод ложится на нее. и самое главное - если методов много, харнесс должен уметь
+> их выбирать и переключать - не обязательно динамически, но должен быть способ установить харнесс в
+> режиме какого-то метода. и что еще я пропустил?
+
+As the tree stands that day: all twelve mechanisms read `owner core` and none says which method it is
+of; the installer installs every mechanism and chooses none; the entry file's own text holds the
+delivery ring, development's ladder and the rules on load-bearing documents beside what every method
+shares.
