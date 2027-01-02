@@ -150,6 +150,10 @@ The person, 2026-12-23, to Практика, a thought put as a question and no 
     program with no person may mend, read and write — in a local rule of roles, in a host's
     scheduled task, in the command a program is started with. A row for a permission would say
     what holds it, text or a program.
+    Decided since: each slice — what one kind of session gets of the harness — is an installation
+    of its own, its entry file written by the installer *(the user, 2027-01-02,
+    [q-5jy2c3 what-is-a-method](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md#decisions)
+    decision 8)*; nothing of it is built, and what it changes of this reading is not weighed.
   - What an archetype is, and its values with their home — the local rules beside the dial — are
     settled in
     [q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md),
