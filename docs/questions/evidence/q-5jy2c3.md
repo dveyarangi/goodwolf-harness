@@ -624,3 +624,15 @@ host under `.claude/worktrees`, on a branch of the host's naming. The accepted s
 copies is q-7ebz2f how-do-sessions-on-separate-branches-share-one-question-store's: worktrees of one clone, a second clone on
 one machine not provided for (decision 15, the user, 2026-10-30); its ticket for the harness in a
 worktree is done, the one that moves the questions to a branch of their own is not built.
+
+Later that evening, told that the second copy's branch lives for one unit of work and the slice's
+files are written over the committed ones and never committed, the person, 22:00:
+
+> ммм тоесть долговременного автономного агента нам не получить таким образом (я не уверен пока, что он нужен, но интересно рассмотреть юзкейсы)
+
+and, shown the cases — a pass on a schedule, a diary, the carrying out of tickets, a fault mended in a
+program, and an agent on duty holding one session — 22:02:
+
+> пока не делаем дежурного
+
+> хотя архитектура должна быть к нему готова

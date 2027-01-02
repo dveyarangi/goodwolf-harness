@@ -46,6 +46,9 @@ Agreed, 2027-01-02 (decision 9): a further slice's installation stands in a seco
 repository, a folder of its own; one folder with the host told other names is set aside. The person
 asks how it works: whether both copies look at one repository, and whether at different branches.
 
+Set aside, 2027-01-02 (decision 10): an agent with no person that holds one session for days and
+waits for events is not built for now, and the architecture is to be ready for it.
+
 The person, 2027-01-01, besides (evidence: *The person on the abstraction*): the aim is that the
 product method, discovery and the cases returned stay with the person and the carrying out of
 tickets goes to the automaton; any recipient can set a slice up; `AFK` as it stands is a sketch, and
@@ -105,7 +108,14 @@ The keeper's reading, put to the person and not agreed:
   for the slice with its installation committed, which every landing must go round; and no
   installation committed at all, each copy written by the installer, which leaves a worktree the
   host makes with no entry file. One pool of tickets across the two copies is as wide as the
-  merges, which meets q-cn7gef which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code. Nothing of it is tried.
+  merges, which meets q-cn7gef which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code. A folder may live long: before each run
+  its starter restores the committed files, takes main in and installs the slice again; a branch
+  is cut from main for each unit of work. The cases of work with no person this tree knows ask no
+  more: a pass on a schedule and a diary, a fresh session to a run; the carrying out of tickets, a
+  branch to a ticket; a fault mended in a program, a fresh clone to a fault. Ready for an agent that holds one session for days, as the keeper
+  reads it: nothing in a slice's declaration or in the installer ties a session to one run, one
+  branch or one unit of work, and a slice is installed again into a folder whose session lives;
+  which archetype such an agent is stays q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles's. Nothing of it is tried.
 - What every slice shares is the general rules alone; core's other mechanisms a slice names as it
   names a method's.
 - Core's pass with no person and a project's diary are slices of no method.
@@ -155,6 +165,7 @@ the person accepts this section.
    что правила не пропадают». It holds on that condition, the check being part of the work. Put in doubt by the person the same night, asked whether a slice's rules arrive by the start hook: «нет, это ненадежно. видимо разные срезы надо инсталлировать по разному, чтобы у них были разные вводные файлы» — the hook refused, an entry file to each slice a lean and not yet a decision.
 8. **Each slice is an installation of its own, its entry file written by the installer; decision 7 is replaced** *(the user, 2027-01-02)*: asked «Каждому срезу — свой вводный файл, собранный установщиком, вместо решения 7?»: «конечно установщик», and «я думал - разные срезы - разные инсталляции - разные вводные файлы». Theirs with it, to be thought through before anything is built: how a slice is declared to the installer, what is lacking, and what is done with a mechanism that is missing.
 9. **A further slice's installation stands in a second copy of the repository** *(the user, 2027-01-02)*: asked which of the two they pictured — two folders, or one folder with the second installation under other names told to the host: «я за вторую копия». Theirs with it, asked of the keeper: «но как это технически будет работать? обе будут смотреть в один репо? в разные бранчи, может быть?».
+10. **An agent that holds one session for days is not built for now, and the architecture is to be ready for it** *(the user, 2027-01-02)*: the keeper had put the cases of work with no person against the second copy — only an agent on duty, one session waiting for events over days, strains it, by the host and not by git — and asked whether any case needs an agent to remember between runs what the records lack: «пока не делаем дежурного», and at once: «хотя архитектура должна быть к нему готова».
 
 The user, 2026-10-22: a discovery on what this tree's method actually is, every aspect of it and
 not only its being the machinery of a root question, before the terms land in the glossary.
