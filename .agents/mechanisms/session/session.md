@@ -84,8 +84,9 @@ asks for one, nor says that a table under another header is not read</straw-dog>
 
 **Free unless locked.** A session is not of one method: the question it stands on names its root,
 the root its method, and a free session runs whichever ring that is. A setting at its start may
-lock it to one method, and <straw-dog question="q-p4sdnv">a role may grant its skill set and rights; the row admits both as a
-seam, and nothing writes either yet *(the user, 2026-10-22)*.</straw-dog>
+lock it to one method, and <straw-dog question="q-p4sdnv">its archetype may grant its rights; the row admits
+both as a seam, and nothing writes either yet *(the user, 2026-10-22)*. Its skill set belongs to what
+its kind of session gets of the harness, and no archetype grants it *(the user, 2027-01-02)*.</straw-dog>
 
 **Delivery.** The hook wiring and the hook's entry are the questions mechanism's, relied on here:
 <straw-dog question="q-hpwq4t">one hook serves both, the question script's hook
@@ -129,7 +130,7 @@ before a send to another session, which `before_send.py` answers.
 | checking the rows and the table of roles | `.agents/scripts/gw/sessions.py` | |
 | a chat resumed under a new id its host does not keep steady | — | <straw-dog question="q-ou6kps">not yet</straw-dog> |
 | sessions reaching each other beyond one working directory | — | <straw-dog question="q-2gw24v">not yet</straw-dog> |
-| a session locked to one method, or started with a role | — | <straw-dog question="q-p4sdnv">not yet</straw-dog> |
+| a session locked to one method, or started with an archetype | — | <straw-dog question="q-p4sdnv">not yet</straw-dog> |
 | installing this mechanism into a tree, with the rest of core | `.agents/scripts/gw/harness.py` | |
 
 ## Install adds, uninstall removes

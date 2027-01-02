@@ -129,8 +129,9 @@ it, and the agent tries.
 
 **Rights.** An agent's rights over the store come from the archetype it starts with.
 <straw-dog question="q-p4sdnv">Every archetype that reaches the store holds every right, so the store
-checks none; whether an archetype also grants a skill set, and which mechanism keeps archetypes and
-roles, is not settled.</straw-dog>
+checks none. The skill set an agent starts with is no part of its archetype: it belongs to what its
+kind of session gets of the harness. Which mechanism keeps archetypes and roles is not
+settled.</straw-dog>
 
 ## Moments
 
