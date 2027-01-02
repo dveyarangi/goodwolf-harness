@@ -81,28 +81,35 @@ and the two under it) is named on no row until the work on it settles, its first
 landed as a section and a goal; `product.py --check` reports those three, where it reported eight.
 Not: a waiting row for each question.
 
-**Put to the person, not decided**, 2027-01-01: what the product document says of more than one
-method. The person's words, to the keeper that day: «если методов много, харнесс должен уметь их
-выбирать и переключать - не обязательно динамически, но должен быть способ установить харнесс в
-режиме какого-то метода» — the methods being the cases of work with no person, this tree's work
-with the person, the Diary's work from its monitor and a research or study mode to come: «это
-генерализация метода». Their record, and the align on how it is done, are
-[q-5jy2c3 what-is-a-method-a-root-question-with-the-ring-that-works-it](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)'s
-(evidence: *The person generalises the method — 2027-01-01*). Weighed against the document: its
-opening holds — *a core of memory and self-improvement, and the method for the work at hand
-installed on it* says one method installed for the work at hand, and says nothing of choosing it;
-no answer row says it either, nor does any part of the harness's own trouble, *the method doesn't
-fit the project*; and as the tree stands an install installs every mechanism and chooses none.
-Later the same day, at the same align (evidence there: *The person on the abstraction —
-2027-01-01*): «нам нужо уметь настроить среду для метода - путь даже через частичную или
-сконфигурированую инсталляцию среза харнесса над тем же репозиторием - и это должен мочь сделать
-любой реципиент харнесса» — so the ability is every recipient's, which makes it the product's and
-not this tree's arrangement, and more than one method may work one repository, where the opening
-says *the method*. The agent's draft: one open part under that trouble, bound to that question —
-*A project cannot set the harness up for one method: an install installs every mechanism.* — the
-opening left as it stands until the align words what a method is. Not weighed: whether the
-document's list of work — research, learning, a diary, development — still names the methods, now
-that work with no person is counted one.
+**Put to the person, not decided**, 2027-01-01, reworded 2027-01-02: what the product document
+says of a harness set up for one kind of session. The person's words, to the keeper on 2027-01-01:
+«если методов много, харнесс должен уметь их выбирать и переключать - не обязательно динамически,
+но должен быть способ установить харнесс в режиме какого-то метода», and later that day «нам нужо
+уметь настроить среду для метода - путь даже через частичную или сконфигурированую инсталляцию
+среза харнесса над тем же репозиторием - и это должен мочь сделать любой реципиент харнесса». What
+they listed then as methods — work with no person, this tree's work with the person, a research or
+study mode to come — they named slices of a method on 2027-01-02: a method says what the work is, a
+slice is what one kind of session gets of the harness, and each slice is an installation of its
+own. The record and the align are
+[q-5jy2c3 what-is-a-method-a-root-question-with-the-ring-that-works-it](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)'s,
+decisions 4, 5 and 8. Weighed against the document: its opening holds as written — *a core of
+memory and self-improvement, and the method for the work at hand installed on it* — development
+staying one method; its list of work — research, learning, a diary, development — still names
+methods. Nothing in it says that a project installs the part of the harness one kind of session
+works by: no answer row, and no part of the harness's own trouble, *the method doesn't fit the
+project*; as the tree stands an install gives every session every mechanism and one entry file.
+The ability is every recipient's by the person's words, so it is the product's and not this tree's
+arrangement. The agent's draft: one open part under that trouble, bound to that question — *An
+install gives every kind of session the whole harness: a project cannot install the part one kind
+of session works by.* — in plain words, *slice* naming a piece of delivered work elsewhere in the
+document.
+
+Noted, not put: A47, agent roles, gives the bounding of an agent's skills to its role, where the
+same decisions give a session's mechanisms and opening skill to its slice (the maintenance pass of
+2027-01-02, a weak finding). The agent's reading: no contradiction yet — what a role is stands open
+on
+[q-p4sdnv what-is-an-agent-role-and-which-mechanism-keeps-roles](q-p4sdnv-what-is-an-agent-role-and-which-mechanism-keeps-roles.md)
+— and the answer's words are the person's to change when that lands.
 
 **Put to the person, not decided**, 2027-01-01: what goes to an automaton. Their words, same
 evidence: «в идеале, здесь - текущему нашему способу работы - останутся продукитовый метод и
