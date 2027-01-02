@@ -157,8 +157,9 @@ settled that a setting at a session's start may lock it to one method
 3); by decision 5 the archetype alone holds settings, and its list has no such lock. Nothing builds the
 lock. Since 2027-01-02 a session is of a slice and a slice is of a method, so either
 - the lock is read from the slice and is no setting: a session works the method its slice is cut from —
-  recommended; what it leaves open is whether one session may hold two slices, as a session of this tree
-  that works both the product and development would; or
+  recommended. Each slice being an installation of its own (decision 8 there, the user, 2027-01-02), a
+  session started in one has one slice; what it leaves open is whether one installation carries slices
+  of two methods, as this tree's does, whose sessions work both the product and development; or
 - it goes whole: a session works the method its question names, whatever its slice; or
 - it stays, as one more setting of the archetype, its value *free* for a session with its operator.
 

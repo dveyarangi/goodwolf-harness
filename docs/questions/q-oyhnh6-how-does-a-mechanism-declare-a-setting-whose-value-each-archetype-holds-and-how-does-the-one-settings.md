@@ -28,7 +28,12 @@ Proposed by the agent, not decided:
   table its values, each archetype's decided one and this tree's, and who sets it: `passes.py` by one
   public function, over the reading it has.
 - **The table shows a row to an archetype**, in the columns it has: six rows more today.
-- **No rule is conditioned on such a setting**, a rule's text being installed for every session alike.
+- **No rule is conditioned on such a setting**, a rule's text being installed for every session alike —
+  as built. The person has decided since that each slice is an installation of its own, its entry file
+  written by the installer, a slice naming one archetype
+  ([q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md)
+  decisions 6 and 8, 2027-01-02): a slice's text could then carry its archetype's value, and this point is
+  put again when a slice's entry file is built.
 - **It is changed as now**, by the archetype's row in the local rules on the person's word; `--set`
   refuses it and names that row, where today it says no mechanism declares it. One row sets both of an
   archetype's values, so the refusal writes out the whole row, the other value as the tree has it.

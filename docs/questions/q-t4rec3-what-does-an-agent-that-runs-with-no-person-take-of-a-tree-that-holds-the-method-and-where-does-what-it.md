@@ -39,7 +39,10 @@ Proposed, as the smallest cut for DriftSense's trial, not as core's shape:
 - **The run closes nothing.** A session in the tree runs `/verify` on what it made.
 
 Not proposed then: an entry contract of its own for such an agent, a second home for the same rules; a
-setting by which the installer writes a smaller tree, with no run yet to say what belongs in it.
+setting by which the installer writes a smaller tree, with no run yet to say what belongs in it. Decided
+since, the other way: each slice is an installation of its own, its entry file written by the installer
+(q-5jy2c3 what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a,
+decision 8, the user, 2027-01-02) — the rules keep one home, the installer writing each file from it.
 
 DriftSense's trial, 2026-12-15, on ten real faults, reported by its Harness session: seven mends and
 three refusals. A judge found every refusal right and four of the seven mends; one was half done and
@@ -89,18 +92,20 @@ Found since, the keeper's reading, not agreed:
   no person that bears a role widens it; what a role is, is the role Метод's to land.
 
 The person, 2027-01-01, to the five cases: they, this tree's own work with the person and a research or
-study mode to come are different methods — «это генерализация метода». So the mode is two things at
-once: which method's ring runs, and who is at its turns. What a method declares and how a tree is
-installed with one is aligned in
-[q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md);
-this question keeps what is the run with no person's alone: its opening, its close, its stop and the
-report.
+study mode to come are different methods — «это генерализация метода». Overturned by them the next day,
+in [q-5jy2c3](q-5jy2c3-what-is-a-method-a-root-question-with-the-ring-that-works-it-and-the-records-it-keeps-and-what-is-a.md):
+what was listed are slices of a method («хорошо, это срезы метода», decision 5), a slice names its
+archetype and sets none of its values (decision 6), and each slice is an installation of its own, its
+entry file written by the installer (decision 8). So the mode is a slice: what the run gets of the
+harness, and, through the archetype it names, who is at its turns. How a slice is declared to the
+installer is aligned there; this question keeps what is the run with no person's alone: its opening, its
+close, its stop and the report.
 
 Open: whether one agent carries a whole cycle; whether a role stands over a session with no person; what the changed entry file keeps of the
 whole one; whether rules for writing code, now installed in `/implement` beside the hold, want a home
 such an agent can be given alone; who must read its reports, and by when.
 
-Next: the align on what a method declares, in q-5jy2c3; then, here, who carries a cycle's steps and
+Next: the align on how a slice is declared to the installer, in q-5jy2c3; then, here, who carries a cycle's steps and
 what a role is for a session with no person.
 
 Evidence: [q-t4rec3](evidence/q-t4rec3.md)
