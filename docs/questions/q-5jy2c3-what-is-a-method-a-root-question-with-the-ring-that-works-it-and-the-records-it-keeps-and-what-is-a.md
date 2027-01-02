@@ -84,14 +84,18 @@ The keeper's reading, put to the person and not agreed:
 - Where a second installation stands is open. A host finds the entry file, the skills and the hooks
   by fixed names in the folder it is started in, so two installations are two folders or a host
   told other names; a second checkout holds the same committed files, and no host is tried on
-  other names. Asked of the person: which of the two they pictured.
+  other names. The installer holds that one installation is one tree, its target the top level of
+  a git work tree: two folders keep that rule, two installations in one folder change it. Asked of
+  the person: which of the two they pictured.
 - What every slice shares is the general rules alone; core's other mechanisms a slice names as it
   names a method's.
 - Core's pass with no person and a project's diary are slices of no method.
 - A setting of a slice's own has no home while a tree holds one value to a setting; it meets
   [q-oyhnh6](q-oyhnh6-how-does-a-mechanism-declare-a-setting-whose-value-each-archetype-holds-and-how-does-the-one-settings.md).
 
-Open, besides: who writes a slice and where it is declared; what the definitions take from the
+Open, besides: the word itself — *slice* already names a piece of delivered work, a ticket's
+vertical slice and the ladder's *a product slice*, and the method's glossary holds *rule slice*; the
+collision is settled before the glossary entry is written; who writes a slice and where it is declared; what the definitions take from the
 discovery the user asked for before the terms land — the outside passes found the one-line account
 silent on who holds authority, on self-improvement's second loop, and on the records as the agent's
 memory rather than the ring's output (evidence: *The outside view: what the one-line account leaves
