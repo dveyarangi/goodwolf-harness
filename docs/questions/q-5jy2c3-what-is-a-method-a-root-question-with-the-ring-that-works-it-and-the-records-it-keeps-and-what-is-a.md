@@ -42,6 +42,10 @@ by the installer; decision 7 is replaced. The person asks that three things be t
 before anything is built: how a slice is declared to the installer, what is lacking for it to work,
 and what is done with a mechanism that is missing.
 
+Agreed, 2027-01-02 (decision 9): a further slice's installation stands in a second copy of the
+repository, a folder of its own; one folder with the host told other names is set aside. The person
+asks how it works: whether both copies look at one repository, and whether at different branches.
+
 The person, 2027-01-01, besides (evidence: *The person on the abstraction*): the aim is that the
 product method, discovery and the cases returned stay with the person and the carrying out of
 tickets goes to the automaton; any recipient can set a slice up; `AFK` as it stands is a sketch, and
@@ -60,6 +64,17 @@ root's file and replaces nothing; it documents a setting that leaves a file out 
 flag that adds one to a run, their effect together undocumented (its documentation, read
 2027-01-02). Codex is not looked up, and nothing is tried on either. The installer writes one
 installation, to a tree's root: the entry file, the skills' folders the hosts read, the hooks.
+
+The tree holds an accepted shape for work in several copies at once
+([q-7ebz2f](q-7ebz2f-how-do-sessions-on-separate-branches-share-one-question-store-and-one-registry-of-sessions.md), the user, 2026-11-09): worktrees of one clone, each on a
+branch of its own, one store and one set of sessions' rows seen from every one; the harness runs in
+a worktree; a second clone on one machine is not provided for (its decision 15), another machine's
+clone a seam only. Git gives one branch to one worktree. Which records travel with the code is
+proposed only ([q-cn7gef](q-cn7gef-which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code.md)), the tickets among them: across branches a
+ticket's state is seen where its branch is merged. The landing on main is a role this tree has not
+opened, every session committing to main itself. Of an installation, the hosts' skills links are
+made in each clone and never committed ([ADR-0003](../adr/0003-one-physical-home-for-skills-reached-by-link.md)); the entry file and the hosts' hook
+settings are committed, so a worktree the host makes itself starts with them.
 
 What a declaration can stand on: the project's local file already holds a table of the tree's values,
 one value to a setting; a rule is installed under a condition on a setting's value, four rules today;
@@ -81,12 +96,16 @@ The keeper's reading, put to the person and not agreed:
   of tickets with no person would go without.
 - A skill no mechanism claims is named by a slice by itself until a mechanism claims it; the
   carrying out of tickets needs three such — the judge, the commit and the impact.
-- Where a second installation stands is open. A host finds the entry file, the skills and the hooks
-  by fixed names in the folder it is started in, so two installations are two folders or a host
-  told other names; a second checkout holds the same committed files, and no host is tried on
-  other names. The installer holds that one installation is one tree, its target the top level of
-  a git work tree: two folders keep that rule, two installations in one folder change it. Asked of
-  the person: which of the two they pictured.
+- How the second copy stands in git, asked by the person. Both copies are one repository. The
+  second is a worktree of the one clone, as q-7ebz2f how-do-sessions-on-separate-branches-share-one-question-store has it, on a work branch of its own as git
+  asks, its commits landing on main by merge. The slice's installation is written there by the
+  installer before the host is started, over the committed files, and is never committed, a
+  refusal holding that, since a merge would carry it into main; the slice with the person stays
+  committed, so a worktree nobody installed into is that slice's. The other ways: a branch kept
+  for the slice with its installation committed, which every landing must go round; and no
+  installation committed at all, each copy written by the installer, which leaves a worktree the
+  host makes with no entry file. One pool of tickets across the two copies is as wide as the
+  merges, which meets q-cn7gef which-kinds-of-record-are-written-through-the-server-and-which-travel-with-the-code. Nothing of it is tried.
 - What every slice shares is the general rules alone; core's other mechanisms a slice names as it
   names a method's.
 - Core's pass with no person and a project's diary are slices of no method.
@@ -102,8 +121,8 @@ memory rather than the ring's output (evidence: *The outside view: what the one-
 out, 2026-10-22*); how *method* here meets the method, practice and machinery layers of
 [q-awqz6b](q-awqz6b-where-is-the-line-between-the-method-a-person-works-by-the-questions-the-steps-the-stops-the-replys.md); and the glossary entries' wording.
 
-Next: the person's word on the declaration, on a missing mechanism and on where a second
-installation stands; what that leaves to be tried on a host; then this section put to them whole to accept, and
+Next: the person's word on the declaration, on a missing mechanism and on how the second
+copy stands in git; what that leaves to be tried on a host; then this section put to them whole to accept, and
 *method*, *slice* and *practice* in the glossary with decision 2 restated. Nothing is built before
 the person accepts this section.
 
@@ -135,6 +154,7 @@ the person accepts this section.
    the automaton from another folder with an entry file of its own: «согласен. но надо проверить
    что правила не пропадают». It holds on that condition, the check being part of the work. Put in doubt by the person the same night, asked whether a slice's rules arrive by the start hook: «нет, это ненадежно. видимо разные срезы надо инсталлировать по разному, чтобы у них были разные вводные файлы» — the hook refused, an entry file to each slice a lean and not yet a decision.
 8. **Each slice is an installation of its own, its entry file written by the installer; decision 7 is replaced** *(the user, 2027-01-02)*: asked «Каждому срезу — свой вводный файл, собранный установщиком, вместо решения 7?»: «конечно установщик», and «я думал - разные срезы - разные инсталляции - разные вводные файлы». Theirs with it, to be thought through before anything is built: how a slice is declared to the installer, what is lacking, and what is done with a mechanism that is missing.
+9. **A further slice's installation stands in a second copy of the repository** *(the user, 2027-01-02)*: asked which of the two they pictured — two folders, or one folder with the second installation under other names told to the host: «я за вторую копия». Theirs with it, asked of the keeper: «но как это технически будет работать? обе будут смотреть в один репо? в разные бранчи, может быть?».
 
 The user, 2026-10-22: a discovery on what this tree's method actually is, every aspect of it and
 not only its being the machinery of a root question, before the terms land in the glossary.

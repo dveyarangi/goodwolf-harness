@@ -609,3 +609,18 @@ mechanism, the store, maintain and mechanism-shape; the ticket mechanism's on de
 mechanism-shape; practice's on delivery. The plan skill's own text names the question store and the
 ticket skill. Beside the core directory the installer writes the entry file and the hosts' skills
 folders.
+
+## The person on the second copy — 2027-01-02
+
+Asked which of the two pictures of *different installations* they meant — two folders, or one folder
+with the second installation under other names told to the host — the person, 21:15:
+
+> я за вторую копия, но как это технически будет работать? обе будут смотреть в один репо? в разные бранчи, может быть?
+
+As the tree stands that day: `.claude/skills` and `.cursor/skills` are links made in each clone and
+ignored by git; `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, `.codex/hooks.json` and
+`.cursor/hooks.json` are committed. The clone has one worktree besides its main one, made by the
+host under `.claude/worktrees`, on a branch of the host's naming. The accepted shape for several
+copies is q-7ebz2f how-do-sessions-on-separate-branches-share-one-question-store's: worktrees of one clone, a second clone on
+one machine not provided for (decision 15, the user, 2026-10-30); its ticket for the harness in a
+worktree is done, the one that moves the questions to a branch of their own is not built.
