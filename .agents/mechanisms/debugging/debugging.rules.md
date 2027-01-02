@@ -43,7 +43,8 @@ name or record's internals.
   line were put at the reply's end», and here as the debug reading of a pair, 2026-10-25; the 🪶
   table opening the reply, no 🪢 table before it (v146), and the ⚙️ skills row gone with the head
   table (v147), the person, 2026-12-04, q-u3466q how-many-tokens-does-the-replys-form-cost
-  decisions 2 and 4
+  decisions 2 and 4; the question heading the reply stands above it, the same question's decision 6,
+  2027-01-02
 
 <rule>
 A reply shows the machinery behind it beside the method; an item shown for that alone and

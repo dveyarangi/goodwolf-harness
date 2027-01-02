@@ -102,7 +102,9 @@ gives it a ground; what keeps the rules from growing is
    person's "Оба", to that cut and the next, put together *(the person, 2026-12-04, to the Голос
    session)*. — as landed in Q5 · a question is named by a link and its words: linked again in the
    decision told out, and named by its id alone in a row of the ⚖️ table, q-2cbkvs
-   what-must-a-decision-put-to-the-person-carry decision 7, 2026-12-04
+   what-must-a-decision-put-to-the-person-carry decision 7, 2026-12-04 — narrowed by decisions 5 and
+   6, 2027-01-02: the question the work is on is linked at the reply's head and named by its id alone
+   after it; any other goes by its id and slug, no link asked
 4. The head table goes, with its rows — the question, those opened and closed, the delivery step,
    the skills read: the same "Оба" *(the person, 2026-12-04, to the Голос session)*. Not kept for
    the 🌱 and ✅ rows: the reply says in words what it opened and closed.
@@ -117,6 +119,8 @@ gives it a ground; what keeps the rules from growing is
    указать правила для заголовка?», «и не повторять вопрос в ответе?», and to the texts shown whole,
    «Вноси оба» *(the person, 2027-01-02, to the Голос session)*. Not: a wording of the commits row of
    its own, nor the question cut short at its later mentions. Any other question a reply names goes by
-   its id and its slug.
+   its id and its slug. — the question stands first and the commits table of D3 · a reply shows its
+   machinery next under it, as the replies showing the texts had it; no word is added to D3 for it,
+   2027-01-02
 
 Evidence: [q-u3466q](evidence/q-u3466q.md)
