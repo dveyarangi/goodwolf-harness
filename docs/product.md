@@ -90,7 +90,7 @@ An answer not chosen yet is bound in *waits on* to its purpose question.
 |---|---|---|---|---|---|---|---|---|---|
 | **The shared exploration space** — memory keeps it; alignment keeps it matching the person's ideas | | | | | | | |  | |
 | **A1 The question store** — open questions as a tree, each with its lean and what it waits on; every message placed on its question before the reply; questions returned to rise | C3, C4 | ● | ● | ● | |  |  |  |  |
-| **A2 The store handed over every message** — its neighbourhood, at session start too; on Cursor the agent fetches it before a message by rule | C4 | ● | ● | ● | |  |  |  |  |
+| **A2 The store handed over every message** — its neighbourhood, at session start too; on Grok Build the agent fetches it before a message by rule | C4 | ● | ● | ● | |  |  |  |  |
 | **A3 A position kept through compaction and resume** — a resume under a new identity included | C4 | ● | ● |  | |  |  |  |  |
 | **A4 A session resumes at its step** | C4 | ● | ● |  | |  |  |  |  |
 | **A5 Provisional text bound to its question** — answers under a changed answer marked suspect | C3, C6 |  |  | ● | | ● |  |  |  |
